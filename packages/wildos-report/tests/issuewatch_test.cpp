@@ -51,7 +51,52 @@ private Q_SLOTS:
     {
         const QByteArray reply = list({issue(57, QStringLiteral("2026-11-14T10:03:00Z"),
                                              QStringLiteral("[wildos-report-1000.zip](https://github.com/user-attachments/files/1/wildos-report-1000.zip)"))});
-        QCOMPARE(IssueWatch::find(reply, zip, opened).number, 57);
+        const IssueWatch::Posted posted = IssueWatch::find(reply, zip, opened);
+        QCOMPARE(posted.number, 57);
+        QVERIFY(posted.attached);
+        QCOMPARE(posted.created, QDateTime::fromString(QStringLiteral("2026-11-14T10:03:00Z"), Qt::ISODate));
+    }
+
+    void namedButNotAttached()
+    {
+        const QByteArray reply = list({issue(57, QStringLiteral("2026-11-14T10:03:00Z"),
+                                             QStringLiteral("**Report:** drag `wildos-report-1000.zip` from your Downloads folder into this box."))});
+        const IssueWatch::Posted posted = IssueWatch::find(reply, zip, opened);
+        QCOMPARE(posted.number, 57);
+        QVERIFY(!posted.attached);
+    }
+
+    void seesAttachedZips()
+    {
+        QVERIFY(IssueWatch::hasZip(QStringLiteral("[wildos-report-1541.zip](https://github.com/user-attachments/files/36508241/wildos-report-1541.zip)")));
+        QVERIFY(IssueWatch::hasZip(QStringLiteral("Here https://github.com/user-attachments/files/1/renamed.ZIP")));
+        QVERIFY(IssueWatch::hasZip(QStringLiteral("[x.zip](https://github.com/wildorigins/wildos/files/123/x.zip)")));
+        QVERIFY(IssueWatch::hasZip(QStringLiteral("<a href=\"https://github.com/user-attachments/files/9/wildos-report-1000-2.zip\">zip</a>")));
+    }
+
+    void ignoresWhatIsNotAnAttachedZip()
+    {
+        QVERIFY(!IssueWatch::hasZip(QStringLiteral("drag `wildos-report-1000.zip` from your Downloads folder")));
+        QVERIFY(!IssueWatch::hasZip(QStringLiteral("[Uploading wildos-report-1000.zip\u2026]()")));
+        QVERIFY(!IssueWatch::hasZip(QStringLiteral("![video](https://github.com/user-attachments/assets/0b1c-4d)")));
+        QVERIFY(!IssueWatch::hasZip(QStringLiteral("https://github.com/user-attachments/files/1/log.txt")));
+        QVERIFY(!IssueWatch::hasZip(QStringLiteral("https://github.com/user-attachments/files/1/x.zip.txt")));
+        QVERIFY(!IssueWatch::hasZip(QStringLiteral("https://example.com/files/1/x.zip")));
+        QVERIFY(!IssueWatch::hasZip(QString()));
+    }
+
+    void findsAZipInTheIssueOrItsComments()
+    {
+        QVERIFY(!IssueWatch::attachedIn(issue(57, QStringLiteral("2026-11-14T10:03:00Z"), QStringLiteral("no zip"))));
+        QVERIFY(IssueWatch::attachedIn(issue(57, QStringLiteral("2026-11-14T10:03:00Z"),
+                                             QStringLiteral("[a.zip](https://github.com/user-attachments/files/5/a.zip)"))));
+        const QByteArray comments = "[{\"body\":\"Thanks for the report\"},"
+                                    "{\"body\":\"[wildos-report-1000.zip](https://github.com/user-attachments/files/7/wildos-report-1000.zip)\"}]";
+        QVERIFY(IssueWatch::attachedIn(comments));
+        QVERIFY(!IssueWatch::attachedIn("[{\"body\":\"Thanks\"}]"));
+        QVERIFY(!IssueWatch::attachedIn("[]"));
+        QVERIFY(!IssueWatch::attachedIn("{\"message\":\"API rate limit exceeded\"}"));
+        QVERIFY(!IssueWatch::attachedIn("not json"));
     }
 
     void ignoresAnOlderIssueWithTheSameName()

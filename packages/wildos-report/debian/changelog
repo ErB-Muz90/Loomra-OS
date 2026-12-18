@@ -1,3 +1,14 @@
+wildos-report (0.1.25) trixie; urgency=medium
+
+  * Report a problem makes the report zip hard to miss when you post on
+    GitHub. The zip is a tile you drag straight from the window into the
+    browser, a small card with it stays on top of the browser until it is
+    attached, and the issue text now starts with the line to drag it in.
+  * If your issue goes up without the zip, a notification a few minutes
+    later says so, with buttons to open the issue and show the file.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:36:11 +0000
+
 wildos-report (0.1.24) trixie; urgency=medium
 
   * Wild OS guide in Start opens a short guide to Wild OS in your language:

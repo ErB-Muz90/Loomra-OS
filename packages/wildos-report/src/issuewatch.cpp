@@ -3,6 +3,7 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QRegularExpression>
 
 namespace IssueWatch
 {
@@ -28,9 +29,32 @@ Posted find(const QByteArray &json, const QString &zipName, const QDateTime &sin
         const QString url = issue.value(QLatin1String("html_url")).toString();
         const int number = issue.value(QLatin1String("number")).toInt();
         if (named && number > 0 && url == prefix + QString::number(number)) {
-            return {number, url};
+            return {number, url, created, hasZip(issue.value(QLatin1String("body")).toString())};
         }
     }
     return {};
+}
+
+bool hasZip(const QString &markdown)
+{
+    // user-attachments is where uploads go now; owner/repo/files is where
+    // they went before, and older issues still link there.
+    static const QRegularExpression link(QStringLiteral("https://github\\.com/(?:user-attachments|[\\w.-]+/[\\w.-]+)/files/\\d+/[^\\s()\\[\\]<>]+\\.zip(?=[\\s)\\]>\"]|$)"),
+                                         QRegularExpression::CaseInsensitiveOption);
+    return link.match(markdown).hasMatch();
+}
+
+bool attachedIn(const QByteArray &json)
+{
+    const QJsonDocument document = QJsonDocument::fromJson(json);
+    if (document.isObject()) {
+        return hasZip(document.object().value(QLatin1String("body")).toString());
+    }
+    for (const QJsonValue &value : document.array()) {
+        if (hasZip(value.toObject().value(QLatin1String("body")).toString())) {
+            return true;
+        }
+    }
+    return false;
 }
 }

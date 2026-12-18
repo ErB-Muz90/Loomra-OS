@@ -45,6 +45,7 @@ UI.AppWindow {
             window.requestActivate();
         }
         function onRaiseRequested() {
+            window.show();
             window.raise();
             window.requestActivate();
         }
@@ -61,7 +62,17 @@ UI.AppWindow {
     }
 
     Component.onCompleted: what.focusDescription()
-    onClosing: Qt.quit()
+    // Closed while the issue is still being looked for or checked for the
+    // zip, the app stays on unseen to finish, and to say if the zip is
+    // missing.
+    onClosing: close => {
+        if (Report.stayAfterClose()) {
+            close.accepted = false;
+            window.hide();
+        } else {
+            Qt.quit();
+        }
+    }
 
     ColumnLayout {
         anchors.fill: parent
@@ -220,10 +231,13 @@ UI.AppWindow {
         id: handoffDialog
         stage: Report.handoff
         zipName: Report.handoffZip
+        zipUrl: Report.handoffZipUrl
         videoNames: Report.handoffVideos
+        videoUrls: Report.handoffVideoUrls
         issueNumber: Report.postedNumber
         watching: Report.watching
-        onShowReport: Report.showSaved()
+        attachment: Report.attachment
+        onShowReport: Report.showHandoffZip()
         onOpenAgain: Report.reopenGitHub()
         onViewIssue: Report.viewPosted()
         onCloseWindow: window.close()
@@ -239,6 +253,11 @@ UI.AppWindow {
                 }
             }
         }
+    }
+
+    AttachCard {
+        id: attachCard
+        visible: attachCard.wanted && !attachCard.dismissed && window.visible
     }
 
     UI.Toast {

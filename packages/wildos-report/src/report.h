@@ -11,9 +11,11 @@
 #include <QQmlEngine>
 #include <QTemporaryDir>
 #include <QTimer>
+#include <QUrl>
 #include <QVariantList>
 #include <QWindow>
 
+class KNotification;
 class QNetworkAccessManager;
 class QNetworkReply;
 
@@ -96,6 +98,13 @@ class Report : public QObject
     // so they play on the issue.
     Q_PROPERTY(QStringList handoffVideos READ handoffVideos NOTIFY handoffChanged)
     Q_PROPERTY(int postedNumber READ postedNumber NOTIFY handoffChanged)
+    // Once the issue is up: "missing" until a zip shows up on it, in its
+    // description or a comment, then "attached". Empty before.
+    Q_PROPERTY(QString attachment READ attachment NOTIFY handoffChanged)
+    // The zip and videos in Downloads as file:// addresses, for dragging
+    // them out of the window into the browser.
+    Q_PROPERTY(QUrl handoffZipUrl READ handoffZipUrl NOTIFY handoffChanged)
+    Q_PROPERTY(QList<QUrl> handoffVideoUrls READ handoffVideoUrls NOTIFY handoffChanged)
 
 public:
     static Report *instance();
@@ -151,6 +160,9 @@ public:
     QString handoffZip() const { return m_handoffZip; }
     QStringList handoffVideos() const { return m_handoffVideos; }
     int postedNumber() const { return m_postedNumber; }
+    QString attachment() const { return m_attachment; }
+    QUrl handoffZipUrl() const;
+    QList<QUrl> handoffVideoUrls() const;
 
     // Step 2 opens: gather for the chosen part and time, unless that is
     // what was last gathered, and remove personal details from it all.
@@ -190,6 +202,14 @@ public:
     Q_INVOKABLE void reopenGitHub();
     Q_INVOKABLE void endHandoff();
     Q_INVOKABLE void viewPosted();
+    Q_INVOKABLE void showHandoffZip();
+    // Closing the window while the issue is still being looked for, or
+    // checked for the zip: true when the app stays on, out of sight, to
+    // finish that and say if the zip is missing, then quits by itself.
+    Q_INVOKABLE bool stayAfterClose();
+    // Asks KWin to keep `window` above the others, in the bottom right
+    // corner, clear of the browser's description box.
+    Q_INVOKABLE void keepAbove(QWindow *window);
     Q_INVOKABLE bool saveTo(const QUrl &file);
     Q_INVOKABLE void copyDescription();
     Q_INVOKABLE void copyPreview();
@@ -288,6 +308,10 @@ private:
     void setHandoff(const QString &state);
     void watchNext(int seconds);
     void watchOnce();
+    void checkAttached();
+    void setAttachment(const QString &state);
+    void nudge();
+    void quitIfDone();
 
     QString m_part = QStringLiteral("other");
     QString m_when = QStringLiteral("now");
@@ -350,4 +374,15 @@ private:
     QByteArray m_watchTag;
     int m_postedNumber = 0;
     QString m_postedUrl;
+    QDateTime m_postedAt;
+    QString m_handoffFolder;
+    QString m_attachment;
+    bool m_checking = false;
+    QByteArray m_issueTag;
+    QByteArray m_commentsTag;
+    bool m_issueAttached = false;
+    bool m_commentsAttached = false;
+    bool m_nudged = false;
+    QPointer<KNotification> m_nudge;
+    bool m_quitWhenDone = false;
 };

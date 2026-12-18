@@ -7,3 +7,8 @@ DesktopEntry=org.wildos.report
 Name=An app closed unexpectedly
 Comment=An app crashed, with the offer to report it
 Action=Popup
+
+[Event/notattached]
+Name=A report isn't on its issue yet
+Comment=An issue went up on GitHub without the report zip, with the offer to add it
+Action=Popup

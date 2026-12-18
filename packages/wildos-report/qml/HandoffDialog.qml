@@ -7,14 +7,21 @@ import WildOS.UI as UI
 // where this app can't see; it only learns it was posted by finding it on
 // GitHub, so until then it says what to do there rather than claiming
 // anything was sent. `stage` is Report.handoff: opening, waiting, posted.
+// Most issues used to go up without the zip, so the zip is a tile to drag
+// straight from here into the browser, and the dialog stays until the
+// person closes it or the zip is on the issue.
 UI.Dialog {
     id: dialog
 
     property string stage
     property string zipName
+    property url zipUrl
     property var videoNames: []
+    property var videoUrls: []
     property int issueNumber
     property bool watching
+    // Report.attachment: "missing" or "attached" once the issue is up.
+    property string attachment
 
     signal showReport()
     signal openAgain()
@@ -22,15 +29,18 @@ UI.Dialog {
     signal closeWindow()
 
     readonly property bool posted: stage === "posted"
+    readonly property bool missing: posted && attachment === "missing"
 
     title: stage === "opening" ? qsTr("Opening GitHub in your browser")
+        : missing ? qsTr("Your report isn't on the issue yet")
         : posted ? qsTr("Issue submitted")
         : qsTr("Finish in your browser")
-    iconName: posted ? "check" : ""
+    iconName: posted && !missing ? "check" : ""
     text: stage === "opening" ? qsTr("Saving the report to Downloads, then opening a new issue with your title and description filled in.")
+        : missing ? qsTr("Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:").arg(issueNumber)
         : posted ? qsTr("Thank you. Your report is issue #%1 on GitHub. It's safe to close this window.").arg(issueNumber)
         : qsTr("Your title and description are filled in on the new issue page. To send it:")
-    closePolicy: stage === "opening" ? T.Popup.NoAutoClose : T.Popup.CloseOnEscape
+    closePolicy: posted && !missing ? T.Popup.CloseOnEscape : T.Popup.NoAutoClose
 
     RowLayout {
         visible: dialog.stage === "opening"
@@ -57,14 +67,10 @@ UI.Dialog {
         Repeater {
             model: [
                 qsTr("Sign in to GitHub if it asks."),
-                qsTr("Drag %1 from your Downloads folder into the description box.").arg(dialog.zipName)
-            ].concat(dialog.videoNames.length === 0 ? [] : [
-                // The zip has the video too, but GitHub only plays one
-                // dragged in on its own.
-                dialog.videoNames.length === 1
-                    ? qsTr("To show the video on the issue, also drag %1 into the box.").arg(dialog.videoNames[0])
-                    : qsTr("To show the videos on the issue, also drag %1 into the box.").arg(dialog.videoNames.join(", "))
-            ]).concat([qsTr("Submit the issue.")])
+                dialog.videoNames.length === 0
+                    ? qsTr("Drag the report below into the description box.")
+                    : qsTr("Drag the report and the video below into the description box.")
+            ]
 
             delegate: RowLayout {
                 id: stepRow
@@ -97,6 +103,44 @@ UI.Dialog {
                     elide: Text.ElideNone
                     color: UI.Style.inkStatus
                 }
+            }
+        }
+
+        AttachTiles {
+            Layout.leftMargin: 30
+            Layout.topMargin: 2
+            Layout.bottomMargin: 2
+            zipUrl: dialog.zipUrl
+            zipName: dialog.zipName
+            videoUrls: dialog.videoUrls
+            videoNames: dialog.videoNames
+        }
+
+        RowLayout {
+            Layout.fillWidth: true
+            spacing: 10
+
+            Rectangle {
+                Layout.alignment: Qt.AlignTop
+                implicitWidth: 20
+                implicitHeight: 20
+                radius: 10
+                color: UI.Style.accentAlpha(0.14, 0.10)
+
+                UI.Label {
+                    anchors.centerIn: parent
+                    text: "3"
+                    size: 11.5
+                    font.weight: UI.Style.weightSemiBold
+                    color: UI.Style.accentText
+                }
+            }
+            UI.Label {
+                Layout.fillWidth: true
+                text: qsTr("Once it has uploaded, submit the issue.")
+                wrapMode: Text.WordWrap
+                elide: Text.ElideNone
+                color: UI.Style.inkStatus
             }
         }
 
@@ -143,6 +187,35 @@ UI.Dialog {
         }
     }
 
+    ColumnLayout {
+        visible: dialog.missing
+        Layout.fillWidth: true
+        spacing: 8
+
+        AttachTiles {
+            zipUrl: dialog.zipUrl
+            zipName: dialog.zipName
+            videoUrls: dialog.videoUrls
+            videoNames: dialog.videoNames
+            comment: true
+        }
+        UI.LinkButton {
+            Layout.topMargin: 4
+            text: qsTr("Show the report in its folder")
+            size: 13
+            onClicked: dialog.showReport()
+        }
+        UI.Label {
+            Layout.fillWidth: true
+            Layout.topMargin: 4
+            text: qsTr("This window will say when the report is on the issue.")
+            size: 12.5
+            wrapMode: Text.WordWrap
+            elide: Text.ElideNone
+            color: UI.Style.inkMuted
+        }
+    }
+
     // Close window closes it, so it stays at the right-hand end, as Close does
     // on Windows.
     primaryLast: true
@@ -154,13 +227,14 @@ UI.Dialog {
         },
         UI.Button {
             visible: dialog.posted
-            text: qsTr("View issue")
+            kind: dialog.missing ? "primary" : "secondary"
+            text: dialog.missing ? qsTr("Open the issue") : qsTr("View issue")
             iconName: "external"
             onClicked: dialog.viewIssue()
         },
         UI.Button {
             visible: dialog.stage !== "opening"
-            kind: "primary"
+            kind: dialog.missing ? "secondary" : "primary"
             text: qsTr("Close window")
             onClicked: dialog.closeWindow()
         }

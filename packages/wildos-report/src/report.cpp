@@ -6,6 +6,7 @@
 #include "sysinfo.h"
 #include "videos.h"
 
+#include <KNotification>
 #include <KWaylandExtras>
 #include <KWindowSystem>
 #include <KZip>
@@ -17,6 +18,7 @@
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusMetaType>
+#include <QDBusPendingCall>
 #include <QDesktopServices>
 #include <QDir>
 #include <QEventLoop>
@@ -39,6 +41,7 @@
 #include <QProcess>
 #include <QRegularExpression>
 #include <QStandardPaths>
+#include <QTemporaryFile>
 #include <QUrl>
 #include <QtConcurrentRun>
 
@@ -410,6 +413,7 @@ void Report::handle(const QStringList &arguments)
     if (!part.isEmpty() && Parts::known(part) && m_description.trimmed().isEmpty()) {
         setPart(part);
     }
+    m_quitWhenDone = false;
     Q_EMIT raiseRequested();
 }
 
@@ -1651,8 +1655,22 @@ QString Report::issueBody(const QString &zipName, int budget) const
     if (budget >= 0 && words.size() > budget) {
         words = words.left(qMax(0, budget)).trimmed() + QStringLiteral("...\n\n(The rest is in the report.)");
     }
+    // The drag comes first, where it can't be missed. The name stays in the
+    // issue: it is how the app finds the issue once it is up.
+    QStringList lines;
+    if (!zipName.isEmpty()) {
+        lines << QStringLiteral("**Drag `%1` from your Downloads folder into this box to attach the report.**").arg(zipName);
+        if (!m_handoffVideos.isEmpty()) {
+            QStringList names;
+            for (const QString &name : m_handoffVideos) {
+                names << QLatin1Char('`') + name + QLatin1Char('`');
+            }
+            lines << QString() << QStringLiteral("Drag %1 in too, to play the video here.").arg(names.join(QStringLiteral(" and ")));
+        }
+        lines << QString();
+    }
     const auto [since, until] = window();
-    QStringList lines{words, QString(), QStringLiteral("| | |"), QStringLiteral("|---|---|")};
+    lines << words << QString() << QStringLiteral("| | |") << QStringLiteral("|---|---|");
     lines << QStringLiteral("| Part of Wild OS | %1 |").arg(partName());
     lines << QStringLiteral("| When | %1 |").arg(m_crashTime.isValid() ? m_crashTime.toString(QStringLiteral("d MMMM yyyy, HH:mm"))
                                                   : m_eventTime.isValid() ? m_eventTime.toString(QStringLiteral("d MMMM yyyy, HH:mm"))
@@ -1666,18 +1684,6 @@ QString Report::issueBody(const QString &zipName, int budget) const
     const Section *about = section(QStringLiteral("about"));
     if (about && about->included && !SysInfo::model().isEmpty()) {
         lines << QStringLiteral("| PC | %1 |").arg(SysInfo::model());
-    }
-    if (!zipName.isEmpty()) {
-        lines << QString() << QStringLiteral("**Logs and details:** drag `%1` from your Downloads folder into this box to attach it.").arg(zipName);
-    }
-    if (!m_handoffVideos.isEmpty()) {
-        QStringList names;
-        for (const QString &name : m_handoffVideos) {
-            names << QLatin1Char('`') + name + QLatin1Char('`');
-        }
-        lines << QString()
-              << QStringLiteral("**Video:** it is in the zip too; drag %1 from your Downloads folder into this box as well to play it here.")
-                     .arg(names.join(QStringLiteral(" and ")));
     }
     return lines.join(QLatin1Char('\n'));
 }
@@ -1696,6 +1702,8 @@ void Report::openGitHub()
     endHandoff();
     m_postedNumber = 0;
     m_postedUrl.clear();
+    m_attachment.clear();
+    m_nudged = false;
     setHandoff(QStringLiteral("opening"));
     const int serial = m_handoffSerial;
     // Writing the zip holds up the window for a moment, so the dialog that
@@ -1741,6 +1749,7 @@ void Report::openGitHub()
         }
         m_handoffUrl = url;
         m_handoffZip = zipName;
+        m_handoffFolder = folder;
         m_handoffAt = QDateTime::currentDateTimeUtc();
         if (!QDesktopServices::openUrl(QUrl::fromEncoded(url.toLatin1()))) {
             setHandoff({});
@@ -1772,7 +1781,15 @@ void Report::endHandoff()
     ++m_handoffSerial;
     m_watchTimer.stop();
     m_watching = false;
+    m_checking = false;
     m_watchTag.clear();
+    m_issueTag.clear();
+    m_commentsTag.clear();
+    m_issueAttached = false;
+    m_commentsAttached = false;
+    if (m_nudge) {
+        m_nudge->close();
+    }
     if (m_watchReply) {
         m_watchReply->abort();
     }
@@ -1794,9 +1811,20 @@ void Report::viewPosted()
 // then every minute until half an hour stays under the limit.
 void Report::watchNext(int seconds)
 {
-    if (m_handoffAt.secsTo(QDateTime::currentDateTimeUtc()) + seconds > 30 * 60) {
+    if (m_checking) {
+        // A minute or so of checking is spent before the nudge; after it,
+        // the issue is checked a while longer so the window catches up
+        // with a zip added late.
+        if (m_postedAt.secsTo(QDateTime::currentDateTimeUtc()) + seconds > 15 * 60) {
+            m_checking = false;
+            Q_EMIT handoffChanged();
+            quitIfDone();
+            return;
+        }
+    } else if (m_handoffAt.secsTo(QDateTime::currentDateTimeUtc()) + seconds > 30 * 60) {
         m_watching = false;
         Q_EMIT handoffChanged();
+        quitIfDone();
         return;
     }
     m_watchTimer.start(seconds * 1000);
@@ -1804,6 +1832,10 @@ void Report::watchNext(int seconds)
 
 void Report::watchOnce()
 {
+    if (m_checking) {
+        checkAttached();
+        return;
+    }
     if (!m_net) {
         m_net = new QNetworkAccessManager(this);
     }
@@ -1830,13 +1862,225 @@ void Report::watchOnce()
             if (posted.number > 0) {
                 m_postedNumber = posted.number;
                 m_postedUrl = posted.url;
+                m_postedAt = posted.created.isValid() ? posted.created.toUTC() : QDateTime::currentDateTimeUtc();
                 m_watching = false;
+                m_attachment = posted.attached ? QStringLiteral("attached") : QStringLiteral("missing");
                 setHandoff(QStringLiteral("posted"));
+                if (posted.attached) {
+                    quitIfDone();
+                } else {
+                    // GitHub takes a moment to list a comment made just
+                    // after the issue, so the first check waits a little.
+                    m_checking = true;
+                    m_watchTimer.start(30 * 1000);
+                }
                 return;
             }
         }
         const bool limited = status == 403 || status == 429;
         watchNext(limited ? 120 : m_handoffAt.secsTo(QDateTime::currentDateTimeUtc()) < 600 ? 20 : 60);
+    });
+}
+
+// The issue and its comments, each with the tag of its last answer so an
+// unchanged one costs nothing against the limit. Either can hold the zip:
+// the description edited after posting, or a comment.
+void Report::checkAttached()
+{
+    if (!m_net) {
+        m_net = new QNetworkAccessManager(this);
+    }
+    const int serial = m_handoffSerial;
+    const auto ask = [this](const QString &path, const QByteArray &tag) {
+        QNetworkRequest request(QUrl(QStringLiteral("https://api.github.com/repos/wildorigins/wildos/issues/%1%2").arg(m_postedNumber).arg(path)));
+        request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Wild OS Report a problem"));
+        request.setRawHeader("Accept", "application/vnd.github+json");
+        request.setRawHeader("X-GitHub-Api-Version", "2022-11-28");
+        if (!tag.isEmpty()) {
+            request.setRawHeader("If-None-Match", tag);
+        }
+        request.setTransferTimeout(20000);
+        return m_net->get(request);
+    };
+    QNetworkReply *issue = ask(QString(), m_issueTag);
+    m_watchReply = issue;
+    connect(issue, &QNetworkReply::finished, this, [this, serial, issue, ask]() {
+        issue->deleteLater();
+        if (serial != m_handoffSerial) {
+            return;
+        }
+        const int status = issue->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
+        if (status == 200) {
+            m_issueTag = issue->rawHeader("ETag");
+            m_issueAttached = IssueWatch::attachedIn(issue->readAll());
+        }
+        if (status == 403 || status == 429) {
+            watchNext(120);
+            return;
+        }
+        QNetworkReply *comments = ask(QStringLiteral("/comments?per_page=30"), m_commentsTag);
+        m_watchReply = comments;
+        connect(comments, &QNetworkReply::finished, this, [this, serial, comments]() {
+            comments->deleteLater();
+            if (serial != m_handoffSerial) {
+                return;
+            }
+            const int status = comments->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
+            if (status == 200) {
+                m_commentsTag = comments->rawHeader("ETag");
+                m_commentsAttached = IssueWatch::attachedIn(comments->readAll());
+            }
+            if (m_issueAttached || m_commentsAttached) {
+                m_checking = false;
+                if (m_nudge) {
+                    m_nudge->close();
+                }
+                setAttachment(QStringLiteral("attached"));
+                quitIfDone();
+                return;
+            }
+            const qint64 age = m_postedAt.secsTo(QDateTime::currentDateTimeUtc());
+            if (!m_nudged && age >= 3 * 60) {
+                nudge();
+            }
+            const bool limited = status == 403 || status == 429;
+            watchNext(limited ? 120 : age < 3 * 60 ? 30 : 60);
+        });
+    });
+}
+
+void Report::setAttachment(const QString &state)
+{
+    if (m_attachment != state) {
+        m_attachment = state;
+        Q_EMIT handoffChanged();
+    }
+}
+
+// Once, a few minutes after the issue went up without the zip. Not while
+// the window is in front: the dialog there already says so.
+void Report::nudge()
+{
+    m_nudged = true;
+    if (QGuiApplication::applicationState() == Qt::ApplicationActive) {
+        return;
+    }
+    auto *notification = new KNotification(QStringLiteral("notattached"));
+    notification->setComponentName(QStringLiteral("wildos-report"));
+    notification->setTitle(tr("Your report isn't on issue #%1 yet").arg(m_postedNumber));
+    notification->setText(tr("Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.").arg(m_handoffZip));
+    notification->setIconName(QStringLiteral("wildos-report"));
+    notification->setHint(QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.report"));
+    notification->setHint(QStringLiteral("resident"), true);
+    auto *issue = notification->addAction(tr("Open the issue"));
+    connect(issue, &KNotificationAction::activated, this, [this]() {
+        viewPosted();
+    });
+    auto *file = notification->addAction(tr("Show the file"));
+    connect(file, &KNotificationAction::activated, this, [this]() {
+        showHandoffZip();
+    });
+    connect(notification, &KNotification::closed, this, [this]() {
+        m_nudge = nullptr;
+        quitIfDone();
+    });
+    // Its buttons only work while the app is still running, and a closed
+    // window keeps it running only for as long as this is left.
+    QTimer::singleShot(60 * 60 * 1000, notification, &KNotification::close);
+    m_nudge = notification;
+    notification->sendEvent();
+}
+
+bool Report::stayAfterClose()
+{
+    m_quitWhenDone = m_watching || m_checking || m_nudge;
+    return m_quitWhenDone;
+}
+
+void Report::quitIfDone()
+{
+    if (m_quitWhenDone && !m_watching && !m_checking && !m_nudge) {
+        QCoreApplication::quit();
+    }
+}
+
+QUrl Report::handoffZipUrl() const
+{
+    return m_handoffZip.isEmpty() ? QUrl() : QUrl::fromLocalFile(QDir(m_handoffFolder).filePath(m_handoffZip));
+}
+
+QList<QUrl> Report::handoffVideoUrls() const
+{
+    QList<QUrl> urls;
+    for (const QString &name : m_handoffVideos) {
+        urls << QUrl::fromLocalFile(QDir(m_handoffFolder).filePath(name));
+    }
+    return urls;
+}
+
+void Report::showHandoffZip()
+{
+    const QUrl zip = handoffZipUrl();
+    if (zip.isEmpty()) {
+        return;
+    }
+    QProcess::startDetached(QStringLiteral("dbus-send"),
+                            {QStringLiteral("--session"), QStringLiteral("--type=method_call"), QStringLiteral("--dest=org.freedesktop.FileManager1"),
+                             QStringLiteral("/org/freedesktop/FileManager1"), QStringLiteral("org.freedesktop.FileManager1.ShowItems"),
+                             QStringLiteral("array:string:") + zip.toString(), QStringLiteral("string:")});
+}
+
+// On Wayland a window can't put itself above the others or say where it
+// goes; KWin can, so a short script asks it to.
+void Report::keepAbove(QWindow *window)
+{
+    if (!window || !KWindowSystem::isPlatformWayland()) {
+        return;
+    }
+    const QString title = window->title();
+    // The window has to be mapped before KWin can find it.
+    QTimer::singleShot(250, this, [title]() {
+        auto *file = new QTemporaryFile(QDir::temp().filePath(QStringLiteral("wildos-report-XXXXXX.js")));
+        if (!file->open()) {
+            delete file;
+            return;
+        }
+        QString quoted = title;
+        quoted.replace(QLatin1Char('\\'), QLatin1String("\\\\")).replace(QLatin1Char('"'), QLatin1String("\\\""));
+        static const char script[] = R"(
+for (const w of workspace.windowList()) {
+    if (w.pid === %1 && w.caption === %2) {
+        w.keepAbove = true;
+        const area = workspace.clientArea(KWin.PlacementArea, w);
+        const g = w.frameGeometry;
+        w.frameGeometry = {x: area.x + area.width - g.width - 24, y: area.y + area.height - g.height - 24, width: g.width, height: g.height};
+    }
+}
+)";
+        file->write(QString::fromLatin1(script).arg(QCoreApplication::applicationPid()).arg(QLatin1Char('"') + quoted + QLatin1Char('"')).toUtf8());
+        file->flush();
+
+        const auto call = [](const QString &path, const QString &interface, const QString &method, const QVariantList &arguments) {
+            QDBusMessage message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), path, interface, method);
+            message.setArguments(arguments);
+            return message;
+        };
+        const QString plugin = QStringLiteral("wildos-report-keep-above");
+        QDBusConnection bus = QDBusConnection::sessionBus();
+        bus.call(call(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("unloadScript"), {plugin}), QDBus::Block, 500);
+        const QDBusMessage loaded =
+            bus.call(call(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("loadScript"), {file->fileName(), plugin}),
+                     QDBus::Block, 500);
+        const int id = loaded.arguments().value(0).toInt();
+        if (loaded.type() == QDBusMessage::ReplyMessage && id >= 0) {
+            bus.call(call(QStringLiteral("/Scripting/Script%1").arg(id), QStringLiteral("org.kde.kwin.Script"), QStringLiteral("run"), {}), QDBus::Block, 500);
+        }
+        // KWin has read the file once the script runs; it is unloaded when
+        // it has had time to.
+        QTimer::singleShot(2000, [file, plugin, call]() {
+            QDBusConnection::sessionBus().asyncCall(call(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("unloadScript"), {plugin}));
+            delete file;
+        });
     });
 }
 
