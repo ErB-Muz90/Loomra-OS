@@ -36,6 +36,7 @@ qt_add_qml_module(wildos-dialogs
         src/verifier.cpp src/verifier.h
         src/security.cpp src/security.h
         src/prompts.cpp src/prompts.h
+        src/updaterestart.cpp src/updaterestart.h
         src/session.cpp src/session.h
         src/devices.cpp src/devices.h
         src/installs.cpp src/installs.h
@@ -49,6 +50,18 @@ target_link_libraries(wildos-dialogs PRIVATE
     PolkitQt6-1::Agent PolkitQt6-1::Core
     PkgConfig::UDEV
 )
+
+# The update restart's browser handling against a /proc made by the test.
+# cmake -DWILDOS_DIALOGS_TESTS=ON, then ctest.
+option(WILDOS_DIALOGS_TESTS "Build the unit tests" OFF)
+if(WILDOS_DIALOGS_TESTS)
+    find_package(Qt6 REQUIRED COMPONENTS Test)
+    enable_testing()
+    qt_add_executable(updaterestart-test tests/updaterestart_test.cpp src/updaterestart.cpp)
+    target_include_directories(updaterestart-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(updaterestart-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME updaterestart COMMAND updaterestart-test)
+endif()
 
 # Runs inside whatever started a 32-bit program, sandboxes included, so it
 # carries its own C library (see the file).

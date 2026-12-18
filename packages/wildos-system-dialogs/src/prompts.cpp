@@ -1,6 +1,7 @@
 #include "prompts.h"
 
 #include "clockformat.h"
+#include "updaterestart.h"
 
 #include <KConfigGroup>
 #include <KIdleTime>
@@ -26,6 +27,8 @@
 #include <QSocketNotifier>
 #include <QStandardPaths>
 
+#include <algorithm>
+#include <cerrno>
 #include <csignal>
 #include <cstddef>
 #include <cstring>
@@ -48,6 +51,11 @@ constexpr int snoozeHours = 4;
 // The screen-wide countdown before a restart nobody clicked, and the
 // notification that comes this many minutes before it.
 constexpr int warningSeconds = 120;
+// Once the countdown has run out with nobody there: how long browsers get
+// to close by themselves, then how long the sign-out gets before the PC
+// restarts regardless of any app still asking a question (#232).
+constexpr int browserCloseSeconds = 10;
+constexpr int signOutGraceSeconds = 30;
 constexpr int noticeMinutes = 15;
 // Nobody has touched the PC for this long: it counts as not in use, as
 // Windows judges it for restarting outside active hours.
@@ -321,10 +329,24 @@ Prompts::Prompts(QObject *parent)
         if (--m_countdown <= 0) {
             m_countdownTimer.stop();
             m_countdown = 0;
-            restartNow();
+            restartUnattended();
         }
         Q_EMIT countdownChanged();
     });
+    m_browserWait.setInterval(250);
+    connect(&m_browserWait, &QTimer::timeout, this, [this] {
+        m_closingBrowsers.erase(std::remove_if(m_closingBrowsers.begin(), m_closingBrowsers.end(),
+                                               [](qint64 pid) { return ::kill(pid_t(pid), 0) != 0 && errno == ESRCH; }),
+                                m_closingBrowsers.end());
+        if (m_closingBrowsers.isEmpty() || m_browserWaitClock.hasExpired(browserCloseSeconds * 1000)) {
+            m_browserWait.stop();
+            restartNow();
+            m_forceTimer.start();
+        }
+    });
+    m_forceTimer.setSingleShot(true);
+    m_forceTimer.setInterval(signOutGraceSeconds * 1000);
+    connect(&m_forceTimer, &QTimer::timeout, this, &Prompts::forceReboot);
     // Connected once here: Qt 6 refuses Qt::UniqueConnection for a lambda,
     // which left the minute before Windows apps' work is kept never ending.
     m_shutdownTimer.setInterval(1000);
@@ -376,6 +398,13 @@ void Prompts::watch()
         setScheduled({});
     }
     m_snoozedUntil = QDateTime::currentDateTime().addSecs(120);
+
+    // Browsers an update restart closed come back with their tabs, once
+    // the desktop around them is up.
+    const QList<QStringList> reopen = UpdateRestart::takeReopen(reopenFile(), bootTime());
+    if (!reopen.isEmpty()) {
+        QTimer::singleShot(5000, this, [reopen] { reopenBrowsers(reopen); });
+    }
 
     // Whether someone is at the PC, for automatic restarts. KIdleTime only
     // says when a stretch without input passes and when input comes back.
@@ -857,6 +886,9 @@ void Prompts::setScheduled(const QDateTime &when)
 
 void Prompts::checkRestart()
 {
+    if (m_unattended) {
+        return;
+    }
     const QDateTime now = QDateTime::currentDateTime();
     const QDateTime at = scheduled();
     // Settings may ask for a restart PackageKit reported without leaving
@@ -1146,6 +1178,72 @@ void Prompts::showRestart()
     show(QStringLiteral("restart"));
 }
 
+// The countdown ran out and nobody chose Snooze: the restart goes ahead
+// whatever apps say, the one case Wild OS ends apps without asking (#232).
+// Browsers close first, then the sign-out gives every app its usual
+// chance to save; forceReboot ends whatever is still holding it.
+void Prompts::restartUnattended()
+{
+    if (m_demo) {
+        restartNow();
+        return;
+    }
+    m_unattended = true;
+    m_autoCountdown = false;
+    m_showing.clear();
+    Q_EMIT showingChanged();
+    m_closingBrowsers.clear();
+    QList<QStringList> reopen;
+    for (const UpdateRestart::Browser &browser : UpdateRestart::browsers(QStringLiteral("/proc"), ::getuid())) {
+        if (::kill(pid_t(browser.pid), SIGTERM) == 0) {
+            m_closingBrowsers << browser.pid;
+            reopen << browser.reopen;
+        }
+    }
+    if (!reopen.isEmpty()) {
+        UpdateRestart::saveReopen(reopenFile(), reopen);
+    }
+    m_browserWaitClock.start();
+    m_browserWait.start();
+}
+
+// Still running this long after the sign-out began means it was stopped
+// or is stuck. logind restarts the PC as the power menu would, which ends
+// every app; with the interactive flag off, nothing can ask for a password
+// nobody is there to type. Someone else signed in, or a program of another
+// account holding restarts off (a backup), still keeps the PC up.
+void Prompts::forceReboot()
+{
+    qWarning("wildos-dialogs: the sign-out for the update restart did not finish; restarting anyway");
+    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.login1"), QStringLiteral("/org/freedesktop/login1"),
+                                                  QStringLiteral("org.freedesktop.login1.Manager"), QStringLiteral("Reboot"));
+    message << false;
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::systemBus().asyncCall(message, 30000), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
+        watcher->deleteLater();
+        if (!watcher->isError()) {
+            return;
+        }
+        qWarning("wildos-dialogs: the update restart could not happen: %s", qPrintable(watcher->error().message()));
+        m_unattended = false;
+        reopenBrowsers(UpdateRestart::takeReopen(reopenFile(), {}));
+    });
+}
+
+QString Prompts::reopenFile()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + QStringLiteral("/wildos/reopen-after-update");
+}
+
+// kstart gives each its own place in the session, as Start does, so it
+// outlives this service.
+void Prompts::reopenBrowsers(const QList<QStringList> &commands)
+{
+    for (const QStringList &command : commands) {
+        QProcess::startDetached(QStringLiteral("kstart"), QStringList{QStringLiteral("--")} + command);
+    }
+}
+
 void Prompts::restartNow()
 {
     m_countdownTimer.stop();
@@ -1307,6 +1405,13 @@ void Prompts::useWindowsMode()
 
 void Prompts::askWindowsShutdown(const QString &action, const QString &appsJson, const QDBusMessage &reply)
 {
+    // An update restart nobody stopped keeps the Windows apps' work at once
+    // rather than waiting a minute for an answer.
+    if (m_unattended && !action.startsWith(QLatin1String("windows-"))) {
+        m_shutdownAction = action;
+        QDBusConnection::sessionBus().send(reply.createReply(safeShutdownAnswer()));
+        return;
+    }
     // A second ask while one is showing (two sign-outs at once) settles the
     // first the safe way.
     if (m_shutdownReply.type() == QDBusMessage::MethodCallMessage) {

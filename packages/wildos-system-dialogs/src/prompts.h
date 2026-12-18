@@ -2,6 +2,7 @@
 
 #include <QDBusMessage>
 #include <QDateTime>
+#include <QElapsedTimer>
 #include <QObject>
 #include <QTimer>
 #include <QVariantList>
@@ -31,8 +32,11 @@
 //             notification comes 15 minutes ahead; the countdown has
 //             Restart now and Snooze, and using the PC again during an
 //             automatic one stops it. The restart signs out as Plasma
-//             does, so an app with unsaved work can ask to save (and so
-//             stop it).
+//             does, so an app with unsaved work can ask to save. Once the
+//             countdown has run out nothing but the person can stop it:
+//             browsers are closed first (they save their tabs and open
+//             again at the next sign-in), and a sign-out still held up 30
+//             seconds later by an app asking a question restarts anyway.
 //
 // One-shot, as a process of its own:
 //   notresponding  in place of KWin's kill helper, with KWin's arguments
@@ -161,6 +165,10 @@ private:
     bool away() const;
     bool busy(bool strict) const;
     bool aloneOnPc() const;
+    void restartUnattended();
+    void forceReboot();
+    static QString reopenFile();
+    static void reopenBrowsers(const QList<QStringList> &commands);
     void notifyRestart(const QString &title, const QString &body);
     void closeRestartNotice();
 
@@ -195,6 +203,12 @@ private:
     // input.
     bool m_idle = false;
     uint m_noticeId = 0;
+    // From the countdown running out until the PC restarts.
+    bool m_unattended = false;
+    QList<qint64> m_closingBrowsers;
+    QTimer m_browserWait;
+    QElapsedTimer m_browserWaitClock;
+    QTimer m_forceTimer;
 
     qint64 m_pid = 0;
     QString m_windowsId;

@@ -1,3 +1,16 @@
+wildos-system-dialogs (0.1.49) trixie; urgency=medium
+
+  * Once the update restart's two minute countdown has run out without
+    anyone choosing Snooze, no app can stop the restart any more (#232).
+    Browsers such as Brave close first, saving their tabs without asking
+    whether to close them, and open again with those tabs at the next
+    sign-in. Every other app still gets the usual chance to save as the
+    session ends, but one still holding it up 30 seconds later, with a
+    question nobody is there to answer, no longer keeps the PC from
+    restarting. Restart now and Snooze in the countdown work as before.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:08:16 +0000
+
 wildos-system-dialogs (0.1.48) trixie; urgency=medium
 
   * The permission prompt, the install card and every other system dialog
