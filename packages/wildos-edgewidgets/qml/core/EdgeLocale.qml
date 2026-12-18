@@ -4,8 +4,8 @@ import QtQuick
 
 // Day and month names in the display language chosen in Settings
 // (LANGUAGE), with dates still laid out in the regional format
-// (Qt.locale(), from LC_TIME), as Mail's and the taskbar clock's
-// Formats.js do. Qt.locale() alone follows the regional format, so a Dutch
+// (LC_TIME), as Mail's and the taskbar clock's Formats.js do. The regional
+// format's names alone would be wrong for the display language: a Dutch
 // display language with an English region said "Thursday".
 QtObject {
     readonly property var names: {

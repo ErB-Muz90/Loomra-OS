@@ -101,11 +101,11 @@ PlasmoidItem {
     // on the 12 or 24-hour clock chosen in Settings > Date and time,
     // as the clock writes them (org.wildos.clock's Formats.js).
     function timeText(when: var): string {
-        return Qt.locale().toString(when, UI.TimeFormat.shortFormat);
+        return Qt.locale(UI.RegionFormat.time).toString(when, UI.TimeFormat.shortFormat);
     }
 
     function dateText(when: var): string {
-        return Qt.locale(qsTr("en_GB", "locale for day and month names")).toString(when, Qt.locale().dateFormat(Locale.ShortFormat));
+        return Qt.locale(qsTr("en_GB", "locale for day and month names")).toString(when, Qt.locale(UI.RegionFormat.time).dateFormat(Locale.ShortFormat));
     }
 
     // "just now", "10 minutes ago", "today at 13:10", "yesterday at 13:10",

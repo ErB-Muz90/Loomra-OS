@@ -18,7 +18,7 @@ EdgeWidget {
 
     function speed(bytes) {
         const value = bytes / megabyte
-        return value.toLocaleString(Qt.locale(), "f", value < 10 ? 1 : 0)
+        return value.toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", value < 10 ? 1 : 0)
     }
 
     title: qsTr("Network")

@@ -151,7 +151,7 @@ ColumnLayout {
         }
         const decimals = value < 10 ? 1 : 0;
         const rounded = Number(value.toFixed(decimals));
-        return units[unit].arg(rounded.toLocaleString(Qt.locale(), "f", rounded % 1 === 0 ? 0 : decimals));
+        return units[unit].arg(rounded.toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", rounded % 1 === 0 ? 0 : decimals));
     }
 
     function timeLeft(): string {
@@ -399,9 +399,9 @@ ColumnLayout {
         UI.Label {
             visible: job.totalItems > 0
             text: job.bytesKnown
-                ? qsTr("Items left: %1 (%2)").arg(Math.max(0, job.totalItems - job.processedItems).toLocaleString(Qt.locale(), "f", 0))
+                ? qsTr("Items left: %1 (%2)").arg(Math.max(0, job.totalItems - job.processedItems).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 0))
                     .arg(job.size(Math.max(0, job.totalBytes - job.processedBytes)))
-                : qsTr("Items left: %1").arg(Math.max(0, job.totalItems - job.processedItems).toLocaleString(Qt.locale(), "f", 0))
+                : qsTr("Items left: %1").arg(Math.max(0, job.totalItems - job.processedItems).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 0))
             size: 12
             color: UI.Style.inkStatus
         }

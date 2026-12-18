@@ -20,11 +20,11 @@ EdgeWidget {
     property var cities: []
 
     readonly property bool twelveHour: /a/i.test(UI.TimeFormat.shortFormat.replace(/'[^']*'/g, ""))
-    readonly property string marker: twelveHour ? (now.getHours() < 12 ? Qt.locale().amText : Qt.locale().pmText) : ""
+    readonly property string marker: twelveHour ? (now.getHours() < 12 ? Qt.locale(UI.RegionFormat.time).amText : Qt.locale(UI.RegionFormat.time).pmText) : ""
 
     // The regional long date without its year: "Tuesday 30 November",
     // "Tuesday, November 30", "Dienstag, 30. November".
-    readonly property string dateFormat: Qt.locale().dateFormat(Locale.LongFormat)
+    readonly property string dateFormat: Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat)
         .replace(/[\s,.\/-]*y+[\s,.年년]*/g, " ").trim().replace(/[,.]$/, "")
 
     AppsConfig {

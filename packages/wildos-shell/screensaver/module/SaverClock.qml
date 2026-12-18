@@ -33,7 +33,7 @@ Item {
         font.family: UI.Style.fontFamily
         font.pixelSize: Math.max(1, clock.height * 0.09)
         font.weight: 300
-        text: clock.now.toLocaleTimeString(Qt.locale(), Locale.ShortFormat)
+        text: Qt.locale(UI.RegionFormat.time).toString(clock.now, UI.TimeFormat.shortFormat)
     }
 
     Text {
@@ -43,6 +43,6 @@ Item {
         opacity: 0.9
         font.family: UI.Style.fontFamily
         font.pixelSize: Math.max(1, clock.height * 0.032)
-        text: clock.now.toLocaleDateString(Qt.locale(), "dddd d MMMM")
+        text: clock.now.toLocaleDateString(Qt.locale(UI.RegionFormat.time), "dddd d MMMM")
     }
 }

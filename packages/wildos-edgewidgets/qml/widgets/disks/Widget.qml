@@ -20,9 +20,9 @@ EdgeWidget {
     function free(bytes) {
         const gigabytes = bytes / gib
         if (gigabytes >= 1000) {
-            return qsTr("%1 TB free").arg((gigabytes / 1024).toLocaleString(Qt.locale(), "f", 1))
+            return qsTr("%1 TB free").arg((gigabytes / 1024).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 1))
         }
-        return qsTr("%1 GB free").arg(gigabytes.toLocaleString(Qt.locale(), "f", gigabytes < 10 ? 1 : 0))
+        return qsTr("%1 GB free").arg(gigabytes.toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", gigabytes < 10 ? 1 : 0))
     }
 
     title: qsTr("Disks")

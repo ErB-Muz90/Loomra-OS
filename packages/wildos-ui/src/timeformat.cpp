@@ -1,6 +1,7 @@
 #include "timeformat.h"
 
 #include "clockformat.h"
+#include "regionformat.h"
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -20,6 +21,16 @@ TimeFormat::TimeFormat(QObject *parent)
             }
         });
     }
+    // The regional format's clock is the one chosen for dates and times in
+    // Settings > Language and region, which can change without signing out.
+    m_formatsWatcher = KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals));
+    if (m_formatsWatcher) {
+        connect(m_formatsWatcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
+            if (group.name() == QLatin1String("Formats")) {
+                read();
+            }
+        });
+    }
     read();
 }
 
@@ -29,15 +40,18 @@ void TimeFormat::read()
     config->reparseConfiguration();
     const int value = config->group(QStringLiteral("Clock")).readEntry("Hours", 0);
     const int hours = value == 12 || value == 24 ? value : 0;
-    if (hours != m_hours) {
+    KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals)->reparseConfiguration();
+    const QLocale locale(RegionFormat::locale(QStringLiteral("LC_TIME")));
+    if (hours != m_hours || locale != m_locale) {
         m_hours = hours;
+        m_locale = locale;
         Q_EMIT changed();
     }
 }
 
 QString TimeFormat::shortFormat() const
 {
-    return ClockFormat::rewrite(QLocale::system().timeFormat(QLocale::ShortFormat), m_hours);
+    return ClockFormat::rewrite(m_locale.timeFormat(QLocale::ShortFormat), m_hours);
 }
 
 QString TimeFormat::secondsFormat() const
@@ -47,5 +61,5 @@ QString TimeFormat::secondsFormat() const
 
 QString TimeFormat::withoutMarker(const QDateTime &when) const
 {
-    return ClockFormat::withoutMarker(QLocale::system(), when.toLocalTime().time(), shortFormat());
+    return ClockFormat::withoutMarker(m_locale, when.toLocalTime().time(), shortFormat());
 }

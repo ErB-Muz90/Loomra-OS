@@ -24,7 +24,7 @@ Depends:
  qml6-module-qtqml-models,
  qml6-module-qtquick-shapes,
  qml6-module-qtquick-templates,
- wildos-ui (>= 0.1.42),
+ wildos-ui (>= 0.1.71),
 # The sticky keys shortcut shows its prompt (StickyKeysShortcut on D-Bus).
  wildos-system-dialogs (>= 0.1.28),
 Description: Wild OS changes to Plasma and KWin

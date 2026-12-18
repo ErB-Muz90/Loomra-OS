@@ -43,7 +43,7 @@ PlasmoidItem {
     }
 
     function timeText(seconds: real): string {
-        return Qt.locale().toString(new Date(seconds * 1000), UI.TimeFormat.shortFormat);
+        return Qt.locale(UI.RegionFormat.time).toString(new Date(seconds * 1000), UI.TimeFormat.shortFormat);
     }
 
     // Day and month names in the display language chosen in Settings, as the

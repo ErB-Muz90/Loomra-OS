@@ -152,9 +152,9 @@ EdgeWidget {
         }
         const then = new Date(time);
         if (then.toDateString() === now.toDateString()) {
-            return Qt.locale().toString(then, UI.TimeFormat.shortFormat);
+            return Qt.locale(UI.RegionFormat.time).toString(then, UI.TimeFormat.shortFormat);
         }
-        return Qt.locale().toString(then, Locale.ShortFormat);
+        return Qt.locale(UI.RegionFormat.time).toString(then, Locale.ShortFormat);
     }
 
     // "2 min" moves on with the minute; it is text, so it ticks whatever

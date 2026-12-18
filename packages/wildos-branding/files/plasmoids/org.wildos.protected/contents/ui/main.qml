@@ -175,7 +175,7 @@ PlasmoidItem {
         if (minutes < 60) {
             return qsTr("Checked %1 min ago").arg(minutes);
         }
-        return qsTr("Checked at %1").arg(Qt.locale().toString(new Date(lastChecked), UI.TimeFormat.shortFormat));
+        return qsTr("Checked at %1").arg(Qt.locale(UI.RegionFormat.time).toString(new Date(lastChecked), UI.TimeFormat.shortFormat));
     }
 
     P5Support.DataSource {

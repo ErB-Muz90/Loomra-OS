@@ -1,3 +1,15 @@
+wildos-ui (0.1.71) trixie; urgency=medium
+
+  * New UI.RegionFormat: the dates and times, numbers and measurement
+    units chosen in Settings > Time and language > Language and region,
+    read from plasma-localerc and followed as they change (#278, #279).
+    Qt.locale() takes them from the environment given at sign-in, so the
+    taskbar clock kept the old short date and the Weather stayed in
+    Celsius with US measurements chosen. TimeFormat's regional clock
+    follows the same choice.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:45:12 +0000
+
 wildos-ui (0.1.70) trixie; urgency=medium
 
   * Menus are wide enough for their longest row: it was sometimes half a

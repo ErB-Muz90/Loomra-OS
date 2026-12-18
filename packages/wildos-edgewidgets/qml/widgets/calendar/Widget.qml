@@ -182,7 +182,7 @@ EdgeWidget {
                 size: 12.5
                 color: UI.Style.inkMuted
                 font.features: { "tnum": 1 }
-                text: line.modelData.allDay ? qsTr("All day") : Qt.locale().toString(line.modelData.start, UI.TimeFormat.shortFormat)
+                text: line.modelData.allDay ? qsTr("All day") : Qt.locale(UI.RegionFormat.time).toString(line.modelData.start, UI.TimeFormat.shortFormat)
             }
 
             UI.Label {

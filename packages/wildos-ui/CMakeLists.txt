@@ -46,6 +46,7 @@ qt_add_qml_module(wildosui
         src/nopopupresize.cpp src/nopopupresize.h
         src/secretcopy.cpp src/secretcopy.h
         src/timeformat.cpp src/timeformat.h src/clockformat.h
+        src/regionformat.cpp src/regionformat.h
         src/translations.cpp
         src/smoothwheel.cpp
 )
@@ -87,7 +88,8 @@ if(WILDOS_UI_GALLERY)
 endif()
 
 # Touchpad scrolling on a page with something drawn over it, with the
-# events arriving in a pile as they do on a busy PC:
+# events arriving in a pile as they do on a busy PC, and the regional
+# formats read from what Settings writes:
 # cmake -DWILDOS_UI_TESTS=ON, then ctest.
 option(WILDOS_UI_TESTS "Build the tests" OFF)
 if(WILDOS_UI_TESTS)
@@ -99,6 +101,12 @@ if(WILDOS_UI_TESTS)
     add_dependencies(smoothwheel-test wildosui)
     add_test(NAME smoothwheel COMMAND smoothwheel-test)
     set_tests_properties(smoothwheel PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+    add_executable(regionformat-test tests/regionformat_test.cpp src/regionformat.cpp src/timeformat.cpp)
+    set_target_properties(regionformat-test PROPERTIES AUTOMOC ON)
+    target_include_directories(regionformat-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(regionformat-test PRIVATE Qt6::Qml Qt6::DBus Qt6::Test KF6::ConfigCore)
+    add_test(NAME regionformat COMMAND regionformat-test)
 endif()
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

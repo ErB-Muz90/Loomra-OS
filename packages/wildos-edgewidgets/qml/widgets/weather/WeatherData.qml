@@ -1,6 +1,7 @@
 import QtQuick
 import org.kde.plasma.plasma5support as P5Support
 import org.kde.plasma.private.weather as Weather
+import WildOS.UI as UI
 import org.wildos.edgewidgets
 
 // The weather for one place from Plasma's weather engine, the provider and
@@ -12,9 +13,10 @@ Item {
     id: weather
 
     property string weatherSource: ""
-    // "c" or "f" from the widget's own setting; empty follows the region.
+    // "c" or "f" from the widget's own setting; empty follows the measurement
+    // units chosen in Settings > Language and region.
     property string unit: ""
-    readonly property bool fahrenheit: unit === "f" || (unit !== "c" && Qt.locale().measurementSystem === Locale.ImperialUSSystem)
+    readonly property bool fahrenheit: unit === "f" || (unit !== "c" && UI.RegionFormat.fahrenheit)
     readonly property bool byCoordinates: weatherSource.startsWith("wildos-openmeteo|")
     readonly property var report: weatherSource.length === 0 ? null
         : byCoordinates ? openMeteo.report : weatherEngine.data[weatherSource] || null

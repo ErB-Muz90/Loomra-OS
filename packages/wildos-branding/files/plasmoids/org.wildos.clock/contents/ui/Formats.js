@@ -1,11 +1,11 @@
 // Dates and times in the regional format chosen in Settings > Language and
-// region (LC_TIME, which Qt.locale() follows), with day and month names in
+// region (LC_TIME, from UI.RegionFormat, which follows a change at once where
+// Qt.locale() waits for the next sign-in), with day and month names in
 // the display language chosen in Settings (LANGUAGE), as Mail's Formats.js
 // does, so a French taskbar says "lundi" whatever the regional format.
-// Times also follow the
-// 12 or 24-hour clock chosen in Settings > Date and time, through UI, the
-// WildOS.UI import of the file that imports this one (a .import here would
-// hide QtQuick's Locale from it).
+// Times also follow the 12 or 24-hour clock chosen in Settings > Date and
+// time. Both come through UI, the WildOS.UI import of the file that imports
+// this one (a .import here would hide QtQuick's Locale from it).
 
 function names() {
     const languages = Qt.locale().uiLanguages;
@@ -16,16 +16,16 @@ function names() {
 // The formats are TimeFormat's properties, so a binding that calls this
 // follows a change of clock in Settings straight away.
 function time(when, seconds) {
-    return Qt.locale().toString(when, seconds ? UI.TimeFormat.secondsFormat : UI.TimeFormat.shortFormat);
+    return Qt.locale(UI.RegionFormat.time).toString(when, seconds ? UI.TimeFormat.secondsFormat : UI.TimeFormat.shortFormat);
 }
 
 function shortDate(when) {
-    return names().toString(when, Qt.locale().dateFormat(Locale.ShortFormat));
+    return names().toString(when, Qt.locale(UI.RegionFormat.time).dateFormat(Locale.ShortFormat));
 }
 
 // Qt writes UK dates as "Monday, 9 November"; the design has no comma.
 function longFormat() {
-    return Qt.locale().dateFormat(Locale.LongFormat).replace(/^dddd, d MMMM/, "dddd d MMMM");
+    return Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat).replace(/^dddd, d MMMM/, "dddd d MMMM");
 }
 
 function longDate(when) {
@@ -42,7 +42,7 @@ function dayAndMonth(when) {
 // US, "09.11" in Germany. For the clock on a rail, where a year will not
 // fit. Formats without a day and month fall back to the UK's.
 function dayMonthFormat() {
-    const parts = Qt.locale().dateFormat(Locale.ShortFormat).match(/d+|M+|y+|[^dMy]+/g) || [];
+    const parts = Qt.locale(UI.RegionFormat.time).dateFormat(Locale.ShortFormat).match(/d+|M+|y+|[^dMy]+/g) || [];
     const day = parts.findIndex(part => part === "d" || part === "dd");
     const month = parts.findIndex(part => part === "M" || part === "MM");
     if (day < 0 || month < 0) {
@@ -59,5 +59,5 @@ function dayMonth(when) {
 
 // 0 for Sunday to 6 for Saturday, as Date.getDay() numbers them.
 function firstDayOfWeek() {
-    return Qt.locale().firstDayOfWeek;
+    return Qt.locale(UI.RegionFormat.time).firstDayOfWeek;
 }

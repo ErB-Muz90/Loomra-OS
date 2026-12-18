@@ -198,7 +198,7 @@ EdgeWidget {
             visible: phone.callNew
             color: UI.Style.inkMuted
             lead: qsTr("Missed call")
-            rest: Qt.formatTime(phone.callWhen, Qt.locale().timeFormat(Locale.ShortFormat))
+            rest: Qt.locale(UI.RegionFormat.time).toString(phone.callWhen, UI.TimeFormat.shortFormat)
         }
     }
 

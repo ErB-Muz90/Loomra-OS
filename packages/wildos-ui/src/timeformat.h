@@ -3,6 +3,7 @@
 #include <KConfigWatcher>
 
 #include <QDateTime>
+#include <QLocale>
 #include <QObject>
 #include <QQmlEngine>
 
@@ -11,7 +12,7 @@
 // applied, for every Wild OS clock drawn in QML. The formats are properties
 // so a binding that uses them follows a change in Settings straight away:
 //
-//     Qt.locale().toString(now, UI.TimeFormat.shortFormat)
+//     Qt.locale(UI.RegionFormat.time).toString(now, UI.TimeFormat.shortFormat)
 //
 // clockformat.h holds the rules, shared with the C++ apps.
 class TimeFormat : public QObject
@@ -44,5 +45,7 @@ private:
     void read();
 
     KConfigWatcher::Ptr m_watcher;
+    KConfigWatcher::Ptr m_formatsWatcher;
     int m_hours = 0;
+    QLocale m_locale;
 };

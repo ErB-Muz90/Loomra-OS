@@ -1,3 +1,10 @@
+wildos-shell (0.1.114) trixie; urgency=medium
+
+  * The screen saver's clock follows the date format and the 12 or
+    24-hour clock chosen in Settings (#279).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:38:01 +0000
+
 wildos-shell (0.1.113) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.

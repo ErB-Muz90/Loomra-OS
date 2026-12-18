@@ -61,7 +61,7 @@ EdgeWidget {
 
         Label {
             width: parent.width
-            text: qsTr("%1 GB").arg((Memory.used / widget.gib).toLocaleString(Qt.locale(), "f", 1))
+            text: qsTr("%1 GB").arg((Memory.used / widget.gib).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 1))
             font.pixelSize: widget.strip ? 23 : 27
             font.weight: UI.Style.weightLight
         }

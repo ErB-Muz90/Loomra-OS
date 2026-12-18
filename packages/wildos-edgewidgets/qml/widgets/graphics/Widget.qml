@@ -180,7 +180,7 @@ EdgeWidget {
                 width: parent.width
                 visible: text.length > 0
                 text: Graphics.asleep ? qsTr("Asleep")
-                    : Graphics.memoryTotal > 0 ? qsTr("%1 GB used").arg((Graphics.memoryUsed / widget.gib).toLocaleString(Qt.locale(), "f", 1))
+                    : Graphics.memoryTotal > 0 ? qsTr("%1 GB used").arg((Graphics.memoryUsed / widget.gib).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 1))
                     : ""
                 font.pixelSize: 12
                 color: UI.Style.inkMuted

@@ -287,7 +287,7 @@ FocusScope {
         }
         case "awake": {
             const until = quick.keepAwakeUntil > 0
-                ? qsTr("Until %1").arg(Qt.locale().toString(new Date(quick.keepAwakeUntil), UI.TimeFormat.shortFormat)) : "";
+                ? qsTr("Until %1").arg(Qt.locale(UI.RegionFormat.time).toString(new Date(quick.keepAwakeUntil), UI.TimeFormat.shortFormat)) : "";
             return {
                 label: qsTr("Keep awake"),
                 status: quick.keepingAwake ? until : "",
