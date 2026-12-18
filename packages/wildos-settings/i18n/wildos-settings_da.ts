@@ -22093,20 +22093,12 @@
             <translation>Installer opdateringer automatisk</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS-opdateringer hentes og installeres i baggrunden. Du vælger kun, hvornår der skal genstartes.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS finder opdateringer og venter på, at du installerer dem.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>Aktive timer</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>Wild OS genstarter ikke for opdateringer mellem %1 og %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>Genstart, når ingen bruger pc'en</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

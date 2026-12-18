@@ -22093,20 +22093,12 @@
             <translation>Автоматично инсталиране на актуализации</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Актуализациите на Wild OS се изтеглят и инсталират във фонов режим. Вие избирате само кога да рестартирате.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS намира актуализации и чака да ги инсталирате.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>Активни часове</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>Wild OS няма да рестартира за актуализации между %1 и %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>Рестартиране, когато никой не използва компютъра</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

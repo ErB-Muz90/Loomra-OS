@@ -22079,20 +22079,12 @@
             <translation>자동으로 업데이트 설치</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS 업데이트는 백그라운드에서 다운로드되고 설치됩니다. 다시 시작할 시기만 선택하면 됩니다.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS가 업데이트를 찾고 설치할 때까지 기다립니다.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>사용 시간</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>%1부터 %2까지는 Wild OS가 업데이트를 위해 다시 시작하지 않습니다.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22133,6 +22125,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>아무도 PC를 사용하지 않을 때 다시 시작</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -22093,20 +22093,12 @@
             <translation>புதுப்பிப்புகளைத் தானாக நிறுவு</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS புதுப்பிப்புகள் பின்னணியில் பதிவிறங்கி நிறுவப்படும். எப்போது மறுதொடக்கம் செய்வது என்பதை மட்டும் நீங்கள் தேர்ந்தெடுக்கலாம்.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS புதுப்பிப்புகளைக் கண்டறிந்து, நீங்கள் நிறுவும் வரை காத்திருக்கும்.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>செயல்பாட்டு நேரம்</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>%1 முதல் %2 வரை புதுப்பிப்புகளுக்காக Wild OS மறுதொடக்கம் செய்யாது.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>கணினியை யாரும் பயன்படுத்தாதபோது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

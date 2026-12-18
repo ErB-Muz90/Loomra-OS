@@ -22093,20 +22093,12 @@
             <translation>Kusang i-install ang mga update</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Dina-download at ini-install ang mga update ng Wild OS sa background. Ikaw lang ang pipili kung kailan magre-restart.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Naghahanap ang Wild OS ng mga update at hinihintay kang i-install ang mga ito.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>Mga aktibong oras</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>Hindi magre-restart ang Wild OS para sa mga update sa pagitan ng %1 at %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>Mag-restart kapag walang gumagamit ng PC</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

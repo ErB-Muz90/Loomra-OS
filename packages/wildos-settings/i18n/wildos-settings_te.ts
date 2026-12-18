@@ -22093,20 +22093,12 @@
             <translation>నవీకరణలను ఆటోమేటిక్‌గా ఇన్‌స్టాల్ చేయి</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS నవీకరణలు నేపథ్యంలో డౌన్‌లోడ్ అయి ఇన్‌స్టాల్ అవుతాయి. ఎప్పుడు పునఃప్రారంభించాలో మాత్రమే మీరు ఎంచుకుంటారు.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS నవీకరణలను కనుగొని, మీరు వాటిని ఇన్‌స్టాల్ చేసే వరకు వేచి ఉంటుంది.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>యాక్టివ్ గంటలు</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>%1 మరియు %2 మధ్య Wild OS నవీకరణల కోసం పునఃప్రారంభించదు.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>కంప్యూటర్‌ను ఎవరూ ఉపయోగించనప్పుడు పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

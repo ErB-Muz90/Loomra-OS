@@ -22149,20 +22149,12 @@
             <translation>تثبيت التحديثات تلقائيًا</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>تُنزَّل تحديثات Wild OS وتُثبَّت في الخلفية. أنت تختار فقط وقت إعادة التشغيل.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>يعثر Wild OS على التحديثات وينتظرك لتثبيتها.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>ساعات النشاط</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>لن يعيد Wild OS التشغيل للتحديثات بين %1 و%2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22203,6 +22195,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>إعادة التشغيل عندما لا يستخدم أحد الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

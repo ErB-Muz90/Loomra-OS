@@ -22093,20 +22093,12 @@
             <translation>Installer les mises à jour automatiquement</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Les mises à jour de Wild OS se téléchargent et s'installent en arrière-plan. Vous choisissez seulement quand redémarrer.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS trouve les mises à jour et attend que vous les installiez.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>Heures d'activité</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>Wild OS ne redémarrera pas pour les mises à jour entre %1 et %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>Redémarrer quand personne n'utilise le PC</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

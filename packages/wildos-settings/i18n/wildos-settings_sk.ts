@@ -22107,20 +22107,12 @@
             <translation>Inštalovať aktualizácie automaticky</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Aktualizácie Wild OS sa sťahujú a inštalujú na pozadí. Vy iba vyberiete, kedy reštartovať.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS nájde aktualizácie a počká, kým ich nainštalujete.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>Aktívne hodiny</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>Wild OS sa nebude kvôli aktualizáciám reštartovať medzi %1 a %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22161,6 +22153,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>Reštartovať, keď počítač nikto nepoužíva</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -470,7 +470,7 @@ PageScroll {
 
             UI.SettingRow {
                 title: qsTr("Install updates automatically")
-                description: page.policy.autoInstall === true ? qsTr("Wild OS updates download and install in the background. You only choose when to restart.")
+                description: page.policy.autoInstall === true ? qsTr("Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.")
                     : qsTr("Wild OS finds updates and waits for you to install them.")
                 enabled: page.policy.available === true
                 status: page.policy.autoInstall === true ? qsTr("On") : qsTr("Off")
@@ -524,7 +524,7 @@ PageScroll {
             UI.SettingRow {
                 title: qsTr("Active hours")
                 description: {
-                    const span = qsTr("Wild OS won't restart for updates between %1 and %2.").arg(page.hourText(page.activeStart)).arg(page.hourText(page.activeEnd));
+                    const span = qsTr("Updates still install, but Wild OS won't restart for them between %1 and %2.").arg(page.hourText(page.activeStart)).arg(page.hourText(page.activeEnd));
                     if (page.policy.activeAuto !== true) {
                         return span;
                     }

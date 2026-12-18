@@ -22093,20 +22093,12 @@
             <translation>স্বয়ংক্রিয়ভাবে আপডেট ইনস্টল করুন</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS আপডেট ব্যাকগ্রাউন্ডে ডাউনলোড ও ইনস্টল হয়। আপনি শুধু কখন রিস্টার্ট করবেন তা বেছে নেন।</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS আপডেট খুঁজে নেয় এবং আপনি ইনস্টল না করা পর্যন্ত অপেক্ষা করে।</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>সক্রিয় সময়</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>%1 থেকে %2-এর মধ্যে Wild OS আপডেটের জন্য রিস্টার্ট করবে না।</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22139,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>কেউ পিসি ব্যবহার না করলে রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

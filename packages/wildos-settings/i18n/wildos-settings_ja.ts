@@ -22079,20 +22079,12 @@
             <translation>更新を自動的にインストールする</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS の更新はバックグラウンドでダウンロードされ、インストールされます。選ぶのは再起動のタイミングだけです。</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS は更新を見つけると、インストールするまで待機します。</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>アクティブ時間</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>%1 から %2 の間は、Wild OS は更新のために再起動しません。</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22133,6 +22125,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>PC が使用されていないときに再起動</translation>
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
