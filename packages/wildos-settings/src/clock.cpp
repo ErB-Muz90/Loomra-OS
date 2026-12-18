@@ -6,12 +6,15 @@
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QDBusVariant>
+#include <KConfigGroup>
+#include <KSharedConfig>
 #include <QFile>
 #include <QFileSystemWatcher>
 #include <QProcess>
 #include <QRegularExpression>
 #include <QTimeZone>
 
+#include "clockformat.h"
 #include "securetime.h"
 
 #include <algorithm>
@@ -212,6 +215,23 @@ QVariantList Clock::timeZones() const
         list.append(QVariantMap{{QStringLiteral("value"), zone.id}, {QStringLiteral("text"), zone.text}});
     }
     return list;
+}
+
+void Clock::setHours(int hours)
+{
+    auto config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    config->group(QStringLiteral("Clock")).writeEntry("Hours", hours == 12 || hours == 24 ? hours : 0, KConfig::Notify);
+    config->sync();
+    followInGtk();
+}
+
+void Clock::followInGtk()
+{
+    const int hours = ClockFormat::hours();
+    const bool twelve = hours == 12 || (hours == 0 && ClockFormat::isTwelveHour(RegionLocale::time().timeFormat(QLocale::ShortFormat)));
+    QProcess::startDetached(QStringLiteral("gsettings"),
+                            {QStringLiteral("set"), QStringLiteral("org.gnome.desktop.interface"), QStringLiteral("clock-format"),
+                             twelve ? QStringLiteral("12h") : QStringLiteral("24h")});
 }
 
 void Clock::setTimeZone(const QString &id)

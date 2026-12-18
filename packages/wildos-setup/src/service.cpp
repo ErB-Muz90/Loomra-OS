@@ -738,11 +738,12 @@ bool SetupService::SetLocale(const QString &language, const QString &formats)
         return refuse(QStringLiteral("Failed"), QStringLiteral("Wild OS could not prepare that language."));
     }
 
+    // The formats are written even when they are the language's: without
+    // LC_TIME, wildos.sh gives US English the UK date and 24-hour clock,
+    // which someone who picked US formats here did not ask for.
     QByteArray text = "LANG=" + language.toUtf8() + "\n";
-    if (formats != language) {
-        for (const char *key : {"LC_NUMERIC", "LC_TIME", "LC_MONETARY", "LC_PAPER", "LC_MEASUREMENT"}) {
-            text += QByteArray(key) + '=' + formats.toUtf8() + '\n';
-        }
+    for (const char *key : {"LC_NUMERIC", "LC_TIME", "LC_MONETARY", "LC_PAPER", "LC_MEASUREMENT"}) {
+        text += QByteArray(key) + '=' + formats.toUtf8() + '\n';
     }
     if (!writeAtomically(QStringLiteral("/etc/default/locale"), text, 0644)) {
         return refuse(QStringLiteral("Failed"), QStringLiteral("The language could not be saved."));

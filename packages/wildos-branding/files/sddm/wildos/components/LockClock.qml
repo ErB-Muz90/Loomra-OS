@@ -3,9 +3,9 @@ import QtQuick.Effects
 import WildOS.UI as UI
 
 // The date over a large time, as on the lock screen, both in the regional
-// format and the clock chosen in Settings (the sign-in screen, which cannot
-// read a person's settings, keeps the regional format's own); the time
-// leaves out AM and PM, as Windows does here. The time
+// format and the clock chosen in Settings, which greeter-access copies to
+// the sign-in screen from whoever last signed in or out; the time leaves
+// out AM and PM, as Windows does here. The time
 // box is exactly 136px tall like the design's line-height: 1, so the glyphs
 // are shifted up by half the font's extra leading.
 Item {
@@ -13,7 +13,7 @@ Item {
 
     property date now: new Date()
 
-    readonly property string dateFormat: Qt.locale().dateFormat(Locale.LongFormat).replace(/[,.\s]*y+[.年]?/, "").trim()
+    readonly property string dateFormat: Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat).replace(/[,.\s]*y+[.年]?/, "").trim()
         .replace(/^dddd, d MMMM$/, "dddd d MMMM")
 
     implicitWidth: Math.max(dateLabel.implicitWidth, timeLabel.implicitWidth)

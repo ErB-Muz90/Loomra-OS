@@ -1,15 +1,18 @@
 .pragma library
+.import WildOS.UI 1.0 as UI
 
 // Numbers as Windows Task Manager writes them: binary units under their
 // usual names (1 GB is 1024 MB), one decimal for sizes and rates, whole
-// numbers for per cents and temperatures, the regional separators.
+// numbers for per cents and temperatures, the separators of the number
+// format chosen in Settings (UI.RegionFormat, which follows a change at
+// once where Qt.locale() waits for the next sign-in).
 
 function fixed(value, decimals) {
-    return Number(value).toLocaleString(Qt.locale(), "f", decimals);
+    return Number(value).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", decimals);
 }
 
 function whole(value) {
-    return Number(Math.round(value)).toLocaleString(Qt.locale(), "f", 0);
+    return Number(Math.round(value)).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 0);
 }
 
 function percent(value) {

@@ -1,3 +1,18 @@
+wildos-settings (0.1.254) trixie; urgency=medium
+
+  * Time examples on Language and region follow the 12 or 24-hour clock
+    chosen on Date and time.
+  * The clock choice and the regional format's clock reach GNOME and
+    Flatpak apps too (org.gnome.desktop.interface clock-format).
+  * A new regional format is passed to apps started by systemd or D-Bus at
+    once, as the taskbar passes it to the apps it starts.
+  * Formats chosen apart from the display language during first-run setup
+    show as the regional format, not as five separate choices, and a
+    Brazilian Portuguese or Chinese session without LANGUAGE is named
+    as such instead of plain Portuguese or Chinese.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-settings (0.1.253) trixie; urgency=medium
 
   * Settings > Windows mode shows the memory Windows is using out of what

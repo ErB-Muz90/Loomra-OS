@@ -130,6 +130,22 @@ else
 fi
 copy_int kcminputrc Mouse cursorSize 24 16 256
 
+# The clock (Settings > Date and time: 0 the regional format's own, 12 or
+# 24) and the regional format for dates and times (Settings > Language and
+# region), so the sign-in screen's clock reads as the taskbar's. The format
+# is taken only as a locale this computer has made.
+copy_int wildosrc Clock Hours 0 0 24
+time_format=$(read_key plasma-localerc Formats LC_TIME "")
+case $time_format in
+    '' | *[!A-Za-z0-9_.@-]*) time_format= ;;
+esac
+if [ -n "$time_format" ]; then
+    bare=$(printf '%s\n' "$time_format" | sed 's/\.[Uu][Tt][Ff]-\{0,1\}8//')
+    if locale -a 2>/dev/null | sed 's/\.[Uu][Tt][Ff]-\{0,1\}8//' | grep -qx -- "$bare"; then
+        write_key plasma-localerc Formats LC_TIME --type=string "$time_format"
+    fi
+fi
+
 # Num Lock (Settings > Keyboard): 0 on, 1 off, 2 as it was. The sign-in
 # screen's KWin sets it as it starts, so a PIN can be typed on the number
 # pad straight away.

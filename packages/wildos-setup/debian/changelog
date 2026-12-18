@@ -1,3 +1,11 @@
+wildos-setup (0.1.12) trixie; urgency=medium
+
+  * The formats chosen in first-run setup are always written out, so US
+    English with US formats keeps the US date and 12-hour clock instead
+    of being given the UK ones.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-setup (0.1.11) trixie; urgency=medium
 
   * Saved passwords open after a fingerprint sign-in on the sign-in screen,

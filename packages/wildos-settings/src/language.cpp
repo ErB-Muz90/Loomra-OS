@@ -1,4 +1,6 @@
 #include "language.h"
+#include "clock.h"
+#include "clockformat.h"
 
 #include <KConfigGroup>
 #include <KFormat>
@@ -115,10 +117,26 @@ Language::Language(QObject *parent)
         m_sessionFormat = fallbackFormat;
     }
     if (m_sessionLanguage.isEmpty() || m_sessionLanguage == QLatin1String("en")) {
-        m_sessionLanguage = m_sessionFormat.startsWith(QLatin1String("en_")) ? fallbackLanguage : m_sessionFormat.section(QLatin1Char('_'), 0, 0);
+        // Without LANGUAGE, gettext reads LANG whole: Brazilian Portuguese
+        // is pt_BR, not the pt the box would otherwise show.
+        const bool whole = QFile::exists(QStringLiteral("/usr/share/wildos/translations/wildos-settings_%1.qm").arg(m_sessionFormat));
+        m_sessionLanguage = m_sessionFormat.startsWith(QLatin1String("en_")) ? fallbackLanguage
+            : whole ? m_sessionFormat
+                    : m_sessionFormat.section(QLatin1Char('_'), 0, 0);
     }
     for (const QString &key : shownCategories) {
         m_sessionCategories.insert(key, canonical(qEnvironmentVariable(key.toLatin1().constData())));
+    }
+    // First-run setup keeps LANG for the display language and gives every
+    // format part its own variable, so when they all agree, that is the
+    // regional format the person chose, not five separate choices.
+    const QString first = m_sessionCategories.value(shownCategories.first()).toString();
+    bool agree = !first.isEmpty();
+    for (const QString &key : shownCategories) {
+        agree = agree && m_sessionCategories.value(key).toString() == first;
+    }
+    if (agree) {
+        m_sessionFormat = first;
     }
     read();
 }
@@ -321,7 +339,8 @@ QVariantMap Language::examples(const QString &format) const
     return {
         {QStringLiteral("shortDate"), locale.toString(now.date(), QLocale::ShortFormat)},
         {QStringLiteral("longDate"), locale.toString(now.date(), QLocale::LongFormat)},
-        {QStringLiteral("time"), locale.toString(now.time(), QLocale::ShortFormat)},
+        // On the clock chosen in Settings > Date and time, as the taskbar shows it.
+        {QStringLiteral("time"), locale.toString(now.time(), ClockFormat::rewrite(locale.timeFormat(QLocale::ShortFormat), ClockFormat::hours()))},
         {QStringLiteral("number"), locale.toString(1234567.89, 'f', 2)},
         {QStringLiteral("currency"), locale.toCurrencyString(1234.5)},
         {QStringLiteral("firstDay"), QLocale(QStringLiteral("en_GB")).dayName(locale.firstDayOfWeek())},
@@ -397,6 +416,8 @@ void Language::setFormat(const QString &locale)
             formats.writeEntry(key, chosen, KConfig::Notify);
         }
         config->sync();
+        Clock::followInGtk();
+        publishFormats();
         read();
     });
 }
@@ -413,7 +434,8 @@ QString Language::example(const QString &category, const QString &format) const
     }
     if (category == QLatin1String("LC_TIME")) {
         const QDateTime now = QDateTime::currentDateTime();
-        return locale.toString(now.date(), QLocale::ShortFormat) + QStringLiteral(", ") + locale.toString(now.time(), QLocale::ShortFormat);
+        return locale.toString(now.date(), QLocale::ShortFormat) + QStringLiteral(", ")
+            + locale.toString(now.time(), ClockFormat::rewrite(locale.timeFormat(QLocale::ShortFormat), ClockFormat::hours()));
     }
     if (category == QLatin1String("LC_MEASUREMENT")) {
         switch (locale.measurementSystem()) {
@@ -459,12 +481,35 @@ void Language::setCategory(const QString &category, const QString &locale)
         // the reason setFormat writes every part.
         formats.writeEntry(category, chosen.isEmpty() ? m_format : chosen, KConfig::Notify);
         config->sync();
+        if (category == QLatin1String("LC_TIME")) {
+            Clock::followInGtk();
+        }
+        publishFormats();
         read();
     };
     if (chosen.isEmpty()) {
         write();
     } else {
         ensure({chosen}, write);
+    }
+}
+
+// Apps started by systemd or D-Bus (a folder opened from another app, a
+// link's handler) get the session's environment from the systemd user
+// manager, which startplasma fills at sign-in. The new formats go there
+// too, so they open in them; the taskbar passes them to what it starts.
+void Language::publishFormats()
+{
+    const KConfigGroup formats(KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals), QStringLiteral("Formats"));
+    QStringList assignments = {QStringLiteral("--systemd")};
+    for (const QString &key : QStringList{QStringLiteral("LANG")} + categories) {
+        const QString value = formats.readEntry(key, QString());
+        if (!value.isEmpty()) {
+            assignments << key + QLatin1Char('=') + value;
+        }
+    }
+    if (assignments.size() > 1) {
+        QProcess::startDetached(QStringLiteral("dbus-update-activation-environment"), assignments);
     }
 }
 

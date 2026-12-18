@@ -69,6 +69,7 @@ Q_SIGNALS:
 
 private:
     void read();
+    void publishFormats();
     void ensure(const QStringList &locales, const std::function<void()> &then);
 
     QString m_language;

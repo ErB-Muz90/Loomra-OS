@@ -4,6 +4,10 @@ wildos-branding (0.1.234) trixie; urgency=medium
     and the top bar's Weather follow the date format and measurement units
     chosen in Settings at once, through UI.RegionFormat (#278, #279). US
     measurements show the weather in Fahrenheit; UK ones keep Celsius.
+  * The top bar's readings use the number format chosen in Settings.
+  * The sign-in screen's clock follows the 12 or 24-hour clock and the date
+    order of whoever last signed in or out, as its accessibility settings
+    already do.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:45:12 +0000
 
