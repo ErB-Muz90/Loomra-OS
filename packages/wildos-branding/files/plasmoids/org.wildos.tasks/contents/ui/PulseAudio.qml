@@ -4,8 +4,8 @@
     SPDX-License-Identifier: GPL-2.0-or-later
 
     Wild OS fork of the Plasma 6.3.6 task manager's PulseAudio.qml, changed
-    to take the task manager backend as a property and to expose each
-    stream's name.
+    to take the task manager backend as a property, to expose each stream's
+    name and to say when a stream starts playing.
 */
 
 pragma ComponentBehavior: Bound
@@ -20,6 +20,17 @@ QtObject {
     required property var backend
 
     signal streamsChanged()
+    // A stream began playing, or playing again after a pause.
+    signal streamStarted(var stream)
+
+    // Streams already playing when the taskbar loads did not start now, so
+    // whatever window is active then says nothing about them.
+    property bool settled: false
+    readonly property Timer settleTimer: Timer {
+        interval: 3000
+        running: true
+        onTriggered: pulseAudio.settled = true
+    }
 
     // It's a JS object so we can do key lookup and don't need to take care of filtering duplicates.
     property var pidMatches: new Set()
@@ -107,6 +118,15 @@ QtObject {
             // whether there is nothing actually going on on that stream
             readonly property bool corked: model.Corked
             readonly property int volume: model.Volume
+            // Ids of the windows that were active each time it started.
+            property var startedIn: []
+
+            onCorkedChanged: {
+                if (!corked && pulseAudio.settled) {
+                    pulseAudio.streamStarted(delegate);
+                    pulseAudio.streamsChanged();
+                }
+            }
 
             function mute(): void {
                 model.Muted = true;
@@ -116,7 +136,12 @@ QtObject {
             }
         }
 
-        onObjectAdded: (index, object) => pulseAudio.streamsChanged()
+        onObjectAdded: (index, object) => {
+            if (!object.corked && pulseAudio.settled) {
+                pulseAudio.streamStarted(object);
+            }
+            pulseAudio.streamsChanged();
+        }
         onObjectRemoved: (index, object) => pulseAudio.streamsChanged()
     }
 

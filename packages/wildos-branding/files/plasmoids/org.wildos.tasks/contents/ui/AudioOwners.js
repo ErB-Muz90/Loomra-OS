@@ -3,10 +3,12 @@
 // Several taskbar buttons can share one process: a Chromium browser (Brave,
 // Chrome, Chromium, Edge, Vivaldi) runs its installed web apps in the same
 // process as its own windows, and every stream it plays belongs to that
-// process. Chromium names every stream "Playback", so the stream alone
-// cannot say which window it came from. What can: the page's media title,
-// which the browser reports over MPRIS (and Firefox puts in the stream name),
-// and which shows up in the window title of the page playing it.
+// process and is named just "Playback". Window titles do not tell them
+// apart either: a web app with one window is titled with the app's name
+// ("YouTube"), not the page, so the media title is never in it. What does
+// is where the person was when the sound started, since play is pressed in
+// the window that plays. Each stream keeps the windows that were active
+// each time it started, newest last.
 
 // Installed web apps carry the 32 letter Chromium app id in their desktop id
 // or window class: brave-<id>-Default, chrome-<id>-Default, msedge-<id>-Default,
@@ -31,32 +33,54 @@ function usableTitles(titles) {
     return Array.from(seen);
 }
 
-// buttons: [{ id, appId, titles: [window titles] }], every button sharing the
-// process. playing: titles of what is playing (media titles, stream names).
-// activeStreams: how many of the shared streams are making sound.
-// Returns the ids of the buttons that should show the speaker.
-function owners(buttons, playing, activeStreams) {
-    if (buttons.length <= 1) {
-        return buttons.map(button => button.id);
-    }
-    const wanted = usableTitles(playing);
-    const matched = buttons.filter(button => button.titles.some(title => {
+function namesAny(button, wanted) {
+    return button.titles.some(title => {
         const clean = normalise(title);
         return wanted.some(want => clean.indexOf(want) >= 0);
-    }));
-    const browsers = buttons.filter(button => !isWebApp(button.appId));
-    let chosen;
-    if (matched.length === 0) {
-        // A web app is one page, so a page playing that no window title
-        // names is in a background tab of the browser itself.
-        chosen = browsers.length > 0 ? browsers : buttons;
-    } else {
-        chosen = matched;
-        // More streams making sound than windows named: the rest are
-        // background tabs.
-        if (activeStreams > matched.length) {
-            chosen = chosen.concat(browsers.filter(button => matched.indexOf(button) < 0));
-        }
+    });
+}
+
+// buttons: [{ id, appId, titles: [window titles], windows: [window ids] }],
+// every button sharing the process.
+// streams: [{ name, startedIn: [window ids active when it started] }].
+// media: titles the browser says are playing (its MPRIS track).
+// Returns, for each stream, the ids of the buttons it belongs to.
+function owners(buttons, streams, media) {
+    if (buttons.length <= 1) {
+        return streams.map(() => buttons.map(button => button.id));
     }
-    return chosen.map(button => button.id);
+    return streams.map(stream => {
+        const wanted = usableTitles([stream.name].concat(media || []));
+
+        // A stream picked up again with a media key, or by a web app going
+        // on to its next video, starts while some other window is in front.
+        // So a browser window that was in front but does not show what is
+        // playing gives way to the window the stream started in before it.
+        const started = stream.startedIn || [];
+        let newest = null;
+        for (let i = started.length - 1; i >= 0; --i) {
+            const id = String(started[i]);
+            const button = buttons.find(candidate => candidate.windows.some(window => String(window) === id));
+            if (!button) {
+                continue;
+            }
+            if (isWebApp(button.appId) || namesAny(button, wanted)) {
+                return [button.id];
+            }
+            newest = newest || button;
+        }
+        if (newest) {
+            return [newest.id];
+        }
+
+        // Started before the taskbar was watching: go by the window that
+        // names what is playing, as a browser window does for its front tab.
+        const matched = buttons.filter(button => namesAny(button, wanted));
+        if (matched.length > 0) {
+            return matched.map(button => button.id);
+        }
+        // Nothing names it: a background tab of the browser.
+        const browsers = buttons.filter(button => !isWebApp(button.appId));
+        return (browsers.length > 0 ? browsers : buttons).map(button => button.id);
+    });
 }

@@ -452,21 +452,21 @@ Item {
                 streams = pa.streamsForAppName(model.AppName);
             }
         }
-        // A browser's web apps share its process and so its streams; only
-        // the button whose window is playing gets the speaker.
-        const owns = streams.length > 0 ? tasksRoot.ownsAudio(index, streams) : null;
-        sharedAudio = owns !== null;
-        if (owns === false) {
-            streams = [];
-        }
-        audioStreams = streams;
+        // A browser's web apps share its process and so its streams; each
+        // button gets only the streams its own windows play.
+        processAudio = streams.length > 0;
+        const mine = processAudio ? tasksRoot.ownsAudio(index, streams) : null;
+        sharedAudio = mine !== null;
+        audioStreams = mine ?? streams;
     }
 
-    // Window titles and media titles change as pages and tracks change,
-    // without the streams changing, so a button with sound looks again.
+    // Windows of the same process opening and closing, window titles and
+    // media titles change who plays without the streams changing, so a
+    // button whose process has sound looks again.
+    property bool processAudio: false
     property bool sharedAudio: false
     readonly property int audioRevision: tasksRoot.modelRevision
-    onAudioRevisionChanged: if (sharedAudio) audioRecheck.restart()
+    onAudioRevisionChanged: if (processAudio) audioRecheck.restart()
     Timer {
         id: audioRecheck
         interval: 300

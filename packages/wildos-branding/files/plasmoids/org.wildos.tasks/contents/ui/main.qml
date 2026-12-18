@@ -564,7 +564,25 @@ PlasmoidItem {
         return titles;
     }
 
-    // Whether the button at row `at` is the one playing `streams`, when
+    function windowIds(at: int): var {
+        return Array.from(tasksModel.data(tasksModel.makeModelIndex(at), atm.WinIdList) ?? [], String);
+    }
+
+    // Each stream remembers the window that was active when it started:
+    // with a browser and its web apps in one process, that is how the
+    // speaker finds the window playing.
+    Connections {
+        target: tasks.pulseAudio
+        ignoreUnknownSignals: true
+        function onStreamStarted(stream: var): void {
+            const ids = tasksModel.data(tasksModel.activeTask, atm.WinIdList) ?? [];
+            if (ids.length > 0) {
+                stream.startedIn = stream.startedIn.concat([String(ids[0])]).slice(-8);
+            }
+        }
+    }
+
+    // Of `streams`, the ones that belong to the button at row `at`, when
     // other buttons share its process (a browser and its web apps); null
     // when no other button does.
     function ownsAudio(at: int, streams: var): var {
@@ -573,23 +591,28 @@ PlasmoidItem {
             return null;
         }
         const buttons = [];
-        const playing = streams.map(stream => stream.name);
+        const media = [];
         for (let i = 0; i < tasksModel.count; ++i) {
             const index = tasksModel.makeModelIndex(i);
             if (tasksModel.data(index, atm.IsWindow) !== true || (tasksModel.data(index, atm.AppPid) ?? 0) !== pid) {
                 continue;
             }
-            buttons.push({ id: i, appId: String(tasksModel.data(index, atm.AppId) || ""), titles: windowTitles(i) });
+            buttons.push({
+                id: i,
+                appId: String(tasksModel.data(index, atm.AppId) || ""),
+                titles: windowTitles(i),
+                windows: windowIds(i),
+            });
             const player = mpris2Source.playerForLauncherUrl(tasksModel.data(index, atm.LauncherUrlWithoutIcon), pid);
             if (player && player.track) {
-                playing.push(player.track);
+                media.push(player.track);
             }
         }
         if (buttons.length <= 1) {
             return null;
         }
-        const active = streams.filter(stream => !stream.corked).length;
-        return AudioOwners.owners(buttons, playing, active).indexOf(at) >= 0;
+        const owners = AudioOwners.owners(buttons, streams.map(stream => ({ name: stream.name, startedIn: stream.startedIn })), media);
+        return streams.filter((stream, i) => owners[i].indexOf(at) >= 0);
     }
 
     Connections {
