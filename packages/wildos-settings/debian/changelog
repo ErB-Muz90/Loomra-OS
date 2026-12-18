@@ -1,3 +1,10 @@
+wildos-settings (0.1.249) trixie; urgency=medium
+
+  * Open volume mixer on the taskbar opens Settings > Sound at the
+    volume mixer, and a search for it lands there too (#276).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:35:14 +0000
+
 wildos-settings (0.1.248) trixie; urgency=medium
 
   * Settings > Updates counts every Flatpak app update again, from any

@@ -1,3 +1,12 @@
+wildos-branding (0.1.229) trixie; urgency=medium
+
+  * Right-clicking the network, sound or battery icon on the taskbar opens
+    that icon's own menu, as on Windows 11: the connection and Network and
+    internet settings, the outputs with Open volume mixer and Sound
+    settings, or Battery saver and Power and battery settings (#276).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:35:14 +0000
+
 wildos-branding (0.1.228) trixie; urgency=medium
 
   * Start no longer resizes when an edge or corner is caught by accident:

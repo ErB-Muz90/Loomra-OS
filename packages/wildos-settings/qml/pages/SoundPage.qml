@@ -721,11 +721,18 @@ PageScroll {
         Layout.fillWidth: true
         spacing: 10
 
+        // A title and description make the heading a place Settings can
+        // scroll to and light up, for a search and for the taskbar's Open
+        // volume mixer.
         SectionTitle {
+            readonly property string title: text
+            readonly property string description: mixerDescription.text
+
             text: qsTr("Volume mixer")
         }
 
         UI.Label {
+            id: mixerDescription
             Layout.fillWidth: true
             text: qsTr("Set the volume and output for each app on its own. Apps appear here while they're playing sound.")
             size: 12

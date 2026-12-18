@@ -3088,6 +3088,46 @@
             <source>Sound settings</source>
             <translation>Impostazioni audio</translation>
         </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation>La modalità aereo è attiva</translation>
+        </message>
+        <message>
+            <source>Ethernet</source>
+            <translation>Ethernet</translation>
+        </message>
+        <message>
+            <source>%1, sign-in needed</source>
+            <translation>%1, accesso necessario</translation>
+        </message>
+        <message>
+            <source>%1, no internet</source>
+            <translation>%1, nessuna connessione a Internet</translation>
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation>%1, connesso</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Apri la pagina di accesso</translation>
+        </message>
+        <message>
+            <source>Network and internet settings</source>
+            <translation>Impostazioni di rete e Internet</translation>
+        </message>
+        <message>
+            <source>Open volume mixer</source>
+            <translation>Apri il mixer del volume</translation>
+        </message>
+        <message>
+            <source>Battery saver</source>
+            <translation>Risparmio batteria</translation>
+        </message>
+        <message>
+            <source>Power and battery settings</source>
+            <translation>Impostazioni di alimentazione e batteria</translation>
+        </message>
     </context>
     <context>
         <name>TrayPopup</name>

@@ -63,6 +63,15 @@ UI.AppWindow {
             Navigator.request = "camera-mic";
             id = "history";
         }
+        // The taskbar's Open volume mixer: Sound, scrolled to the mixer, as
+        // Windows opens it. The words are the section's own, so they match
+        // in every language.
+        if (id === "volumemixer") {
+            id = "sound";
+            revealQuery = qsTranslate("SoundPage", "Volume mixer");
+            revealTries = 0;
+            revealTimer.restart();
+        }
         // Start's Uninstall for an app that installed itself in the home
         // folder: Installed apps opens with the app's dialog.
         if (id.startsWith("uninstall:")) {

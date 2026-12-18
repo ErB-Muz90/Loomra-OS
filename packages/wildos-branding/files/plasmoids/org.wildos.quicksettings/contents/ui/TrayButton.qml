@@ -47,11 +47,73 @@ MouseArea {
         }
     }
 
-    // MenusShell.dc "Tray icon": the sound outputs and Sound settings. A left
-    // click still opens quick settings. Wild OS has no per-app volume mixer
-    // yet, so the board's Volume mixer row is left out. On a rail it opens
-    // beside the bar, level with the click.
-    function openMenu(px: real, py: real): void {
+    // Which glyph a right click was meant for: the one under the pointer,
+    // or in the padding and gaps the nearest one along the row, so every
+    // spot on the button still opens a menu.
+    function partAt(px: real, py: real): string {
+        const parts = [["network", networkIcon]];
+        if (volumeIcon.visible) {
+            parts.push(["sound", volumeIcon]);
+        }
+        if (batteryIcon.visible) {
+            parts.push(["battery", batteryIcon]);
+        }
+        if (batteryLabel.visible) {
+            parts.push(["battery", batteryLabel]);
+        }
+        let best = "network";
+        let bestDistance = Number.POSITIVE_INFINITY;
+        for (const [name, item] of parts) {
+            const at = item.mapToItem(button, 0, 0);
+            const start = vertical ? at.y : at.x;
+            const length = vertical ? item.height : item.width;
+            const pos = vertical ? py : px;
+            const distance = pos < start ? start - pos : pos > start + length ? pos - start - length : 0;
+            if (distance < bestDistance) {
+                best = name;
+                bestDistance = distance;
+            }
+        }
+        return best;
+    }
+
+    // Windows 11 gives each tray glyph its own right-click menu. Left click
+    // still opens quick settings whichever glyph it lands on.
+    function menuEntries(part: string): var {
+        if (part === "network") {
+            return networkEntries();
+        }
+        if (part === "battery") {
+            return batteryEntries();
+        }
+        return soundEntries();
+    }
+
+    // The connection in use, as a heading, then the way to its settings.
+    // Wild OS has no network troubleshooter, so the board's Diagnose row is
+    // left out.
+    function networkEntries(): var {
+        const net = quick.network;
+        let summary = quick.connectionWords;
+        if (net && net.flightMode && !quick.connected) {
+            summary = qsTr("Flight mode is on");
+        } else if (quick.connected) {
+            const where = net.wifiConnected ? net.activeWifiName : qsTr("Ethernet");
+            summary = net.portal ? qsTr("%1, sign-in needed").arg(where)
+                : net.internetKnown && !net.internet ? qsTr("%1, no internet").arg(where)
+                : qsTr("%1, connected").arg(where);
+        }
+        const entries = [{ header: summary }];
+        if (net && net.portal) {
+            entries.push({ text: qsTr("Open sign-in page"), icon: "globe", run: () => Qt.openUrlExternally(net.networkCheckUrl) });
+        }
+        entries.push({ text: qsTr("Network and internet settings"), icon: "menu-settings", run: () => quick.openSettings("network") });
+        return entries;
+    }
+
+    // MenusShell.dc "Tray icon": the sound outputs, the volume mixer and
+    // Sound settings.
+    function soundEntries(): var {
         const entries = [];
         const outputs = showVolume ? quick.audio.outputs() : [];
         if (outputs.length > 0) {
@@ -62,8 +124,32 @@ MouseArea {
             })) });
             entries.push({ separator: true });
         }
+        entries.push({ text: qsTr("Open volume mixer"), icon: "menu-volume-mixer", run: () => quick.openSettings("volumemixer") });
         entries.push({ text: qsTr("Sound settings"), icon: "menu-settings", run: () => quick.openSettings("sound") });
-        menu.entries = entries;
+        return entries;
+    }
+
+    // Battery saver is the power-saver mode, as Settings > Power and battery
+    // describes it, so turning it off goes back to Balanced.
+    function batteryEntries(): var {
+        const entries = [];
+        const power = quick.power;
+        const modes = power && power.powerModesAvailable ? power.powerModes : [];
+        if (modes.includes("power-saver")) {
+            const saving = power.powerMode === "power-saver";
+            const otherwise = modes.includes("balanced") ? "balanced" : modes.find(mode => mode !== "power-saver");
+            if (!saving || otherwise) {
+                entries.push({ text: qsTr("Battery saver"), icon: "battery", checked: saving, run: () => power.setPowerMode(saving ? otherwise : "power-saver") });
+                entries.push({ separator: true });
+            }
+        }
+        entries.push({ text: qsTr("Power and battery settings"), icon: "menu-settings", run: () => quick.openSettings("power") });
+        return entries;
+    }
+
+    // On a rail it opens beside the bar, level with the click.
+    function openMenu(px: real, py: real): void {
+        menu.entries = menuEntries(partAt(px, py));
         if (vertical) {
             const place = WildOS.TaskbarStyle.popupPosition(button, menu.implicitWidth, menu.implicitHeight, px, py);
             menu.x = Math.round(place.x);
@@ -122,6 +208,7 @@ MouseArea {
         rowSpacing: Math.round(12 * button.s)
 
         Item {
+            id: networkIcon
             Layout.alignment: button.vertical ? Qt.AlignHCenter : 0
             Layout.preferredWidth: Math.round(18 * button.s)
             Layout.preferredHeight: Math.round(18 * button.s)
@@ -157,6 +244,7 @@ MouseArea {
 
         // Always there, with a cross when there is nothing to play sound on.
         VolumeGlyph {
+            id: volumeIcon
             Layout.alignment: button.vertical ? Qt.AlignHCenter : 0
             Layout.preferredWidth: Math.round(18 * button.s)
             Layout.preferredHeight: Math.round(18 * button.s)
@@ -166,6 +254,7 @@ MouseArea {
         }
 
         BatteryGlyph {
+            id: batteryIcon
             visible: button.showBattery
             Layout.alignment: button.vertical ? Qt.AlignHCenter : 0
             Layout.preferredWidth: Math.round(22 * button.s)
@@ -179,6 +268,7 @@ MouseArea {
         }
 
         UI.Label {
+            id: batteryLabel
             visible: button.showBattery && WildOS.TaskbarStyle.batteryPercent
             // Under the battery on a rail, closer to it than the gap between
             // glyphs, as it is beside it on a bar.
