@@ -1,0 +1,22 @@
+[Unit]
+Description=Update Flatpak apps installed for everyone
+Documentation=file:///usr/libexec/wildos/store-system-update
+# Overnight on mains power only, as the Store's Updates page promises, and
+# only where something was ever installed for everyone.
+ConditionACPower=true
+ConditionPathExists=/var/lib/flatpak/repo
+ConditionKernelCommandLine=!wildos.mode=recovery
+ConditionKernelCommandLine=!wildos.snapshot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# Off once every account has switched "Update automatically" off in the
+# Store.
+ExecCondition=/usr/libexec/wildos/store-system-update wanted
+# Masked apps (flatpak mask) are left alone, as flatpak update always does.
+# A running app keeps its version until it is closed.
+ExecStart=/usr/bin/flatpak update --system --noninteractive --assumeyes
+Nice=10
+IOSchedulingClass=idle

@@ -1,3 +1,15 @@
+wildos-store (0.1.43) trixie; urgency=medium
+
+  * The Updates page lists every Flatpak app with an update, from any
+    source on the PC (a source added with the flatpak command too) and
+    installed for everyone as well as for you, with the source each comes
+    from. Apps the Store's catalogue doesn't list show the name and icon
+    they installed. Apps installed for everyone update after the
+    administrator password, and overnight with Update automatically.
+    Apps held back with flatpak mask are left alone (#261).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:23:01 +0000
+
 wildos-store (0.1.42) trixie; urgency=medium
 
   * Writes down which Flatpak apps its catalogue lists, so Settings >

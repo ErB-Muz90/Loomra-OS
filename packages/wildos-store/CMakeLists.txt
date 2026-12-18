@@ -72,6 +72,9 @@ install(FILES data/org.wildos.store.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/ico
 install(FILES data/icons/wildos-ganger.svg data/icons/wildos-cooler.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/WildOS/scalable/apps)
 install(FILES data/60wildos-store-icons DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/apt/apt.conf.d)
 install(FILES data/wildos-store-update.service data/wildos-store-update.timer data/wildos-store-prefetch.service data/wildos-store-prefetch.timer DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
+# Apps installed for everyone update as root, beside each account's own.
+install(FILES data/wildos-store-system-update.service data/wildos-store-system-update.timer DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
+install(PROGRAMS data/store-system-update DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.

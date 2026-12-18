@@ -1047,6 +1047,10 @@ Pasilaikykite viską, ką darote.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Nepavyko pašalinti šaltinio. Bandykite dar kartą po akimirkos.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Atidaryti Parametrus</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Iš %1</translation>
         </message>
     </context>
     <context>

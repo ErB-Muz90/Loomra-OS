@@ -1047,6 +1047,10 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Kaynak kaldırılamadı. Biraz sonra yeniden deneyin.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Ayarlar'ı aç</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Kaynak: %1</translation>
         </message>
     </context>
     <context>

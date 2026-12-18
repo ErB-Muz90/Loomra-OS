@@ -1047,6 +1047,10 @@ Behold alt du gjør.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Kilden kunne ikke fjernes. Prøv på nytt om et øyeblikk.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Behold alt du gjør.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Åpne Innstillinger</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Fra %1</translation>
         </message>
     </context>
     <context>

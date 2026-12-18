@@ -1,0 +1,48 @@
+#!/usr/bin/python3
+"""Whether the overnight update of Flatpak apps installed for everyone
+(wildos-store-system-update.service) should run. Runs as root from systemd.
+
+The Store's "Update automatically" switch is per account: switching it off
+masks that account's wildos-store-update.timer, which updates the apps
+installed for that person alone. Apps installed for everyone (by Discover
+or the flatpak command) belong to every account, so they update while at
+least one account on the PC still has the switch on.
+
+  store-system-update wanted    exits 0 when some account has it on.
+"""
+
+import os
+import pwd
+import sys
+
+TIMER = ".config/systemd/user/wildos-store-update.timer"
+
+
+def switched_off(home):
+    path = os.path.join(home, TIMER)
+    try:
+        return os.path.islink(path) and os.readlink(path) == "/dev/null"
+    except OSError:
+        return False
+
+
+def wanted():
+    for entry in pwd.getpwall():
+        # People's accounts, not the system's own.
+        if not 1000 <= entry.pw_uid < 60000 or entry.pw_shell.endswith(("/nologin", "/false")):
+            continue
+        if os.path.isdir(entry.pw_dir) and not switched_off(entry.pw_dir):
+            return True
+    return False
+
+
+def main():
+    command = sys.argv[1] if len(sys.argv) > 1 else ""
+    if command == "wanted":
+        return 0 if wanted() else 1
+    print("usage: store-system-update wanted", file=sys.stderr)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

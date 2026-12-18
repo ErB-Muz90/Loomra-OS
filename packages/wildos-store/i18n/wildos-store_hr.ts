@@ -1047,6 +1047,10 @@ Zadržite sve što radite.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Izvor nije mogao biti uklonjen. Pokušajte ponovno za trenutak.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Zadržite sve što radite.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Otvori Postavke</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">S %1</translation>
         </message>
     </context>
     <context>

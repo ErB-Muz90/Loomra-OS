@@ -13,7 +13,9 @@
 // installation: no password is needed, and the Flathub remote is added there
 // the first time the Store runs. Other sources someone adds in the Store's
 // Settings go into the same installation, so they reach that person's
-// account alone and never what Wild OS itself installs.
+// account alone and never what Wild OS itself installs. Apps someone put in
+// the installation everyone shares (Discover and the flatpak command do by
+// default) are only updated there, never installed.
 //
 // The work runs on three threads, each with its own FlatpakInstallation, so
 // none waits on another: one keeps the catalogue and the update list fresh,
@@ -59,6 +61,23 @@ struct FlatpakSource {
 Q_DECLARE_METATYPE(FlatpakSource)
 using FlatpakSources = QList<FlatpakSource>;
 
+// An installed app with a newer version in the source it came from, in the
+// person's own installation or in the one everyone on the PC shares. Apps
+// the Store's catalogues don't list are named and drawn from what the app
+// itself installed.
+struct FlatpakUpdate {
+    QString id;
+    QString ref;
+    QString origin;
+    QString originTitle;
+    bool system = false;
+    QString name;
+    QString icon;
+    qint64 size = -1;
+};
+Q_DECLARE_METATYPE(FlatpakUpdate)
+using FlatpakUpdates = QList<FlatpakUpdate>;
+
 // Each enabled source with a catalogue on disk and that catalogue's folder,
 // Flathub first, which is the order an app's sources are offered in.
 using RemoteDirs = QList<QPair<QString, QString>>;
@@ -80,7 +99,9 @@ public:
     // transaction, so a runtime two of them need is fetched once.
     void install(const FlatpakBatch &jobs);
     void uninstall(int job, const QString &ref);
-    void update(int job, const QStringList &refs);
+    // system updates the installation everyone shares, which asks for the
+    // administrator password through Flatpak's own helper.
+    void update(int job, const QStringList &refs, bool system = false);
     // Stops the transaction the job is in, at once, from this thread.
     void cancel(int job);
     void fetchDetails(const QString &appId, const QString &remote, const QString &ref);
@@ -106,7 +127,11 @@ public:
     // Each installed app's full ref, whose branch depends on the source.
     QHash<QString, QString> installedRefs() const { return m_installedRefs; }
     QSet<QString> installed() const { return m_installed; }
+    // Apps with an update, by app ID: the person's own copies, and the
+    // copies installed for everyone.
     QSet<QString> updates() const { return m_updates; }
+    QSet<QString> systemUpdates() const { return m_systemUpdates; }
+    FlatpakUpdates pendingUpdates() const { return m_pending; }
     QHash<QString, qint64> installedSizes() const { return m_sizes; }
     // When each installed version arrived, and what each update downloads.
     QHash<QString, qint64> updatedTimes() const { return m_updated; }
@@ -138,7 +163,7 @@ Q_SIGNALS:
     void requestStart();
     void requestInstall(const FlatpakBatch &jobs);
     void requestUninstall(int job, const QString &ref);
-    void requestUpdate(int job, const QStringList &refs);
+    void requestUpdate(int job, const QStringList &refs, bool system);
     void requestDetails(const QString &appId, const QString &remote, const QString &ref);
     void requestAddSource(const QString &name, const QByteArray &data);
     void requestSourceEnabled(const QString &name, bool enabled);
@@ -163,6 +188,8 @@ private:
     QHash<QString, QString> m_installedRefs;
     QSet<QString> m_installed;
     QSet<QString> m_updates;
+    QSet<QString> m_systemUpdates;
+    FlatpakUpdates m_pending;
     QHash<QString, qint64> m_sizes;
     QHash<QString, qint64> m_updated;
     QHash<QString, qint64> m_updateSizes;
@@ -185,7 +212,7 @@ public Q_SLOTS:
     void start();
     void install(const FlatpakBatch &jobs);
     void uninstall(int job, const QString &ref);
-    void update(int job, const QStringList &refs);
+    void update(int job, const QStringList &refs, bool system);
     void installFile(int job, const QString &path, bool bundle);
     void details(const QString &appId, const QString &remote, const QString &ref);
     bool appstream(bool force);
@@ -202,7 +229,7 @@ Q_SIGNALS:
     void sourceFinished(const QString &op, const QString &name, bool ok, const QString &error);
     void installedListed(const QStringList &apps, const QHash<QString, qint64> &sizes, const QHash<QString, qint64> &updated,
                          const QHash<QString, QString> &origins, const QHash<QString, QString> &refs);
-    void updatesListed(const QStringList &updates, const QHash<QString, qint64> &sizes);
+    void updatesListed(const FlatpakUpdates &updates);
     void progress(int job, int percent, const QString &status, const QString &detail, qint64 done, qint64 total);
     void finished(int job, bool ok, const QString &error);
     void metadataReady(const QString &appId, const QString &remote, const QString &metadata);
@@ -213,16 +240,22 @@ Q_SIGNALS:
 private:
     enum class Op { Install, Uninstall, Update, InstallRefFile, InstallBundle };
     bool ensureInstallation();
+    // The installation everyone on the PC shares, opened on first use.
+    // Reading it needs no password; changing it goes through Flatpak's
+    // system helper, which asks polkit.
+    bool ensureSystem();
+    void listUpdates(struct _FlatpakInstallation *installation, bool system, FlatpakUpdates &out);
     void listInstalled();
     void listSources();
     // Enabled sources that list their apps, Flathub first.
     QStringList enabledRemotes();
-    void runTransaction(const QList<int> &jobs, Op op, const QStringList &refs, const QStringList &remotes = {});
+    void runTransaction(const QList<int> &jobs, Op op, const QStringList &refs, const QStringList &remotes = {}, bool system = false);
     bool plan(const QString &appId, const QString &remote, const QString &ref);
-    QHash<QString, qint64> updateSizes(const QStringList &refs);
+    QHash<QString, qint64> updateSizes(struct _FlatpakInstallation *installation, const QStringList &refs);
 
     const char *m_role;
     struct _FlatpakInstallation *m_installation = nullptr;
+    struct _FlatpakInstallation *m_system = nullptr;
     // Which change to the sources this worker's installation has seen.
     int m_remotesSeen = 0;
     // The catalogues last announced, so a check that changes nothing says

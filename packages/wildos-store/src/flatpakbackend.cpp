@@ -14,6 +14,7 @@
 #include <flatpak.h>
 #include <unistd.h>
 
+#include <algorithm>
 #include <atomic>
 
 namespace
@@ -69,6 +70,11 @@ QString platformLabel(const QString &name)
 QString plainError(const QString &message)
 {
     const QString m = message.toLower();
+    // Flatpak's system helper, when the password prompt was closed or the
+    // account may not change software.
+    if (m.contains(QLatin1String("not allowed")) || m.contains(QLatin1String("authoriz")) || m.contains(QLatin1String("polkit"))) {
+        return QCoreApplication::translate("FlatpakBackend", "Apps installed for everyone on this PC need the administrator password to update.");
+    }
     if (m.contains(QLatin1String("resolve")) || m.contains(QLatin1String("connect")) || m.contains(QLatin1String("network"))
         || m.contains(QLatin1String("timeout")) || m.contains(QLatin1String("timed out")) || m.contains(QLatin1String("curl"))) {
         return QCoreApplication::translate("FlatpakBackend", "Couldn't reach Flathub. Check you're online.");
@@ -293,6 +299,7 @@ FlatpakBackend::FlatpakBackend(QObject *parent)
     qRegisterMetaType<FlatpakBatch>();
     qRegisterMetaType<FlatpakSources>();
     qRegisterMetaType<RemoteDirs>();
+    qRegisterMetaType<FlatpakUpdates>();
 
     m_catalogue = new FlatpakWorker("catalogue");
     m_details = new FlatpakWorker("details");
@@ -349,12 +356,32 @@ FlatpakBackend::FlatpakBackend(QObject *parent)
         Q_EMIT sourceFinished(op, name, ok, error);
         checkUpdatesSoon();
     });
-    connect(m_catalogue, &FlatpakWorker::updatesListed, this, [this](const QStringList &updates, const QHash<QString, qint64> &sizes) {
+    connect(m_catalogue, &FlatpakWorker::updatesListed, this, [this](const FlatpakUpdates &pending) {
         m_updateCheckQueued = false;
-        const QSet<QString> fresh(updates.begin(), updates.end());
-        if (fresh != m_updates || sizes != m_updateSizes) {
-            m_updates = fresh;
+        QSet<QString> user;
+        QSet<QString> system;
+        QHash<QString, qint64> sizes;
+        for (const FlatpakUpdate &u : pending) {
+            if (u.system) {
+                system.insert(u.id);
+            } else {
+                user.insert(u.id);
+                if (u.size >= 0) {
+                    sizes.insert(u.id, u.size);
+                }
+            }
+        }
+        const auto same = [](const FlatpakUpdates &a, const FlatpakUpdates &b) {
+            return std::equal(a.cbegin(), a.cend(), b.cbegin(), b.cend(), [](const FlatpakUpdate &x, const FlatpakUpdate &y) {
+                return x.id == y.id && x.ref == y.ref && x.system == y.system && x.origin == y.origin && x.originTitle == y.originTitle
+                    && x.name == y.name && x.icon == y.icon && x.size == y.size;
+            });
+        };
+        if (!same(pending, m_pending)) {
+            m_updates = user;
+            m_systemUpdates = system;
             m_updateSizes = sizes;
+            m_pending = pending;
             Q_EMIT updatesChanged();
         }
     });
@@ -428,9 +455,9 @@ void FlatpakBackend::uninstall(int job, const QString &ref)
     Q_EMIT requestUninstall(job, ref);
 }
 
-void FlatpakBackend::update(int job, const QStringList &refs)
+void FlatpakBackend::update(int job, const QStringList &refs, bool system)
 {
-    Q_EMIT requestUpdate(job, refs);
+    Q_EMIT requestUpdate(job, refs, system);
 }
 
 void FlatpakBackend::cancel(int job)
@@ -492,6 +519,7 @@ FlatpakWorker::FlatpakWorker(const char *role)
 FlatpakWorker::~FlatpakWorker()
 {
     g_clear_object(&m_installation);
+    g_clear_object(&m_system);
 }
 
 void FlatpakWorker::cancel(int job)
@@ -558,6 +586,29 @@ bool FlatpakWorker::ensureInstallation()
         return false;
     }
     flatpak_installation_drop_caches(m_installation, nullptr, nullptr);
+    return true;
+}
+
+bool FlatpakWorker::ensureSystem()
+{
+    if (m_system) {
+        // Sources and apps there change outside the Store (Discover, the
+        // flatpak command, the overnight update), so nothing is trusted
+        // from last time.
+        flatpak_installation_drop_caches(m_system, nullptr, nullptr);
+        return true;
+    }
+    // A PC where nothing was ever installed for everyone has no repository
+    // yet, and reading would only create one.
+    if (!QFileInfo::exists(QStringLiteral("/var/lib/flatpak/repo"))) {
+        return false;
+    }
+    GError *error = nullptr;
+    m_system = flatpak_installation_new_system(nullptr, &error);
+    if (!m_system) {
+        qCWarning(lcStore) << "the installation for everyone can't be read:" << takeError(error);
+        return false;
+    }
     return true;
 }
 
@@ -842,7 +893,7 @@ gboolean onSizesReady(FlatpakTransaction *transaction, gpointer data)
 }
 }
 
-QHash<QString, qint64> FlatpakWorker::updateSizes(const QStringList &refs)
+QHash<QString, qint64> FlatpakWorker::updateSizes(FlatpakInstallation *installation, const QStringList &refs)
 {
     // Resolved and stopped before it downloads, like the install plans.
     SizesState state;
@@ -852,7 +903,7 @@ QHash<QString, qint64> FlatpakWorker::updateSizes(const QStringList &refs)
     GMainContext *context = g_main_context_new();
     g_main_context_push_thread_default(context);
     GError *error = nullptr;
-    FlatpakTransaction *transaction = flatpak_transaction_new_for_installation(m_installation, nullptr, &error);
+    FlatpakTransaction *transaction = flatpak_transaction_new_for_installation(installation, nullptr, &error);
     if (transaction) {
         flatpak_transaction_set_no_interaction(transaction, TRUE);
         for (const QString &ref : refs) {
@@ -868,34 +919,89 @@ QHash<QString, qint64> FlatpakWorker::updateSizes(const QStringList &refs)
     return state.sizes;
 }
 
+namespace
+{
+// The app's own icon as it put it on the PC, largest first.
+QString installedIcon(FlatpakInstalledRef *ref, const QString &id)
+{
+    const QString icons = QString::fromUtf8(flatpak_installed_ref_get_deploy_dir(ref)) + QStringLiteral("/export/share/icons/hicolor/");
+    const QStringList candidates = {
+        icons + QStringLiteral("scalable/apps/") + id + QStringLiteral(".svg"),
+        icons + QStringLiteral("256x256/apps/") + id + QStringLiteral(".png"),
+        icons + QStringLiteral("128x128/apps/") + id + QStringLiteral(".png"),
+        icons + QStringLiteral("64x64/apps/") + id + QStringLiteral(".png"),
+        icons + QStringLiteral("48x48/apps/") + id + QStringLiteral(".png"),
+    };
+    for (const QString &path : candidates) {
+        if (QFileInfo::exists(path)) {
+            return path;
+        }
+    }
+    return {};
+}
+}
+
+void FlatpakWorker::listUpdates(FlatpakInstallation *installation, bool system, FlatpakUpdates &out)
+{
+    GError *error = nullptr;
+    FlatpakUpdates found;
+    QStringList full;
+    // Asks each source for its current summary, so it never runs where
+    // something waits on it. Masked apps (flatpak mask) are left out by
+    // libflatpak, as flatpak update leaves them alone.
+    GPtrArray *refs = flatpak_installation_list_installed_refs_for_update(installation, nullptr, &error);
+    if (refs) {
+        for (guint i = 0; i < refs->len; ++i) {
+            auto ref = static_cast<FlatpakInstalledRef *>(g_ptr_array_index(refs, i));
+            if (flatpak_ref_get_kind(FLATPAK_REF(ref)) != FLATPAK_REF_KIND_APP) {
+                continue;
+            }
+            FlatpakUpdate u;
+            u.id = QString::fromUtf8(flatpak_ref_get_name(FLATPAK_REF(ref)));
+            char *formatted = flatpak_ref_format_ref(FLATPAK_REF(ref));
+            u.ref = QString::fromUtf8(formatted);
+            g_free(formatted);
+            u.origin = QString::fromUtf8(flatpak_installed_ref_get_origin(ref));
+            u.system = system;
+            u.name = QString::fromUtf8(flatpak_installed_ref_get_appdata_name(ref)).trimmed();
+            u.icon = installedIcon(ref, u.id);
+            FlatpakRemote *remote = flatpak_installation_get_remote_by_name(installation, flatpak_installed_ref_get_origin(ref), nullptr, nullptr);
+            if (remote) {
+                u.originTitle = remoteText(flatpak_remote_get_title(remote));
+                g_object_unref(remote);
+            }
+            if (u.originTitle.isEmpty()) {
+                u.originTitle = u.origin == QLatin1String(remoteName) ? QStringLiteral("Flathub") : u.origin;
+            }
+            found << u;
+            full << u.ref;
+        }
+        g_ptr_array_unref(refs);
+    }
+    const QString message = takeError(error);
+    if (!message.isEmpty()) {
+        qCWarning(lcStore) << "update check" << (system ? "for everyone" : "for this person") << "incomplete:" << message;
+    }
+    const QHash<QString, qint64> sizes = updateSizes(installation, full);
+    for (FlatpakUpdate &u : found) {
+        u.size = sizes.value(u.id, -1);
+    }
+    out << found;
+}
+
 void FlatpakWorker::checkUpdates()
 {
     if (!ensureInstallation()) {
         return;
     }
     const qint64 began = storeClock();
-    GError *error = nullptr;
-    QStringList updates;
-    QStringList full;
-    // Asks Flathub for the current summary, so it never runs where something
-    // waits on it.
-    GPtrArray *refs = flatpak_installation_list_installed_refs_for_update(m_installation, nullptr, &error);
-    if (refs) {
-        for (guint i = 0; i < refs->len; ++i) {
-            auto ref = static_cast<FlatpakInstalledRef *>(g_ptr_array_index(refs, i));
-            if (flatpak_ref_get_kind(FLATPAK_REF(ref)) == FLATPAK_REF_KIND_APP) {
-                updates << QString::fromUtf8(flatpak_ref_get_name(FLATPAK_REF(ref)));
-                char *formatted = flatpak_ref_format_ref(FLATPAK_REF(ref));
-                full << QString::fromUtf8(formatted);
-                g_free(formatted);
-            }
-        }
-        g_ptr_array_unref(refs);
+    FlatpakUpdates updates;
+    listUpdates(m_installation, false, updates);
+    if (ensureSystem()) {
+        listUpdates(m_system, true, updates);
     }
-    takeError(error);
-    const QHash<QString, qint64> sizes = updateSizes(full);
-    qCInfo(lcStore) << "timing: Flathub update check took" << storeClock() - began << "ms";
-    Q_EMIT updatesListed(updates, sizes);
+    qCInfo(lcStore) << "timing: Flatpak update check took" << storeClock() - began << "ms," << updates.size() << "apps to update";
+    Q_EMIT updatesListed(updates);
 }
 
 void FlatpakWorker::install(const FlatpakBatch &jobs)
@@ -916,9 +1022,9 @@ void FlatpakWorker::uninstall(int job, const QString &ref)
     runTransaction({job}, Op::Uninstall, {ref});
 }
 
-void FlatpakWorker::update(int job, const QStringList &refs)
+void FlatpakWorker::update(int job, const QStringList &refs, bool system)
 {
-    runTransaction({job}, Op::Update, refs);
+    runTransaction({job}, Op::Update, refs, {}, system);
 }
 
 void FlatpakWorker::installFile(int job, const QString &path, bool bundle)
@@ -926,9 +1032,9 @@ void FlatpakWorker::installFile(int job, const QString &path, bool bundle)
     runTransaction({job}, bundle ? Op::InstallBundle : Op::InstallRefFile, {path});
 }
 
-void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringList &refs, const QStringList &remotes)
+void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringList &refs, const QStringList &remotes, bool system)
 {
-    if (!ensureInstallation()) {
+    if (!ensureInstallation() || (system && !ensureSystem())) {
         for (int job : jobs) {
             Q_EMIT finished(job, false, QCoreApplication::translate("FlatpakBackend", "Flathub is not available right now."));
         }
@@ -940,17 +1046,24 @@ void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringL
     GMainContext *context = g_main_context_new();
     g_main_context_push_thread_default(context);
 
+    FlatpakInstallation *installation = system ? m_system : m_installation;
     GError *error = nullptr;
-    FlatpakTransaction *transaction = flatpak_transaction_new_for_installation(m_installation, nullptr, &error);
+    FlatpakTransaction *transaction = flatpak_transaction_new_for_installation(installation, nullptr, &error);
     QString failure;
     TransactionState state{this, jobs};
     state.batch = jobs.size() > 1;
     if (!transaction) {
         failure = takeError(error);
     } else {
-        flatpak_transaction_set_no_interaction(transaction, TRUE);
-        // Runtimes already in the system installation are used from there.
-        flatpak_transaction_add_default_dependency_sources(transaction);
+        if (system) {
+            // Flatpak's system helper changes it, and polkit asks for the
+            // administrator password, which needs interaction allowed.
+            flatpak_transaction_set_no_interaction(transaction, FALSE);
+        } else {
+            flatpak_transaction_set_no_interaction(transaction, TRUE);
+            // Runtimes already in the system installation are used from there.
+            flatpak_transaction_add_default_dependency_sources(transaction);
+        }
         if (op == Op::Uninstall) {
             // Runtimes nothing else uses go with the app, as Windows would.
             flatpak_transaction_set_include_unused_uninstall_ops(transaction, TRUE);
@@ -958,7 +1071,7 @@ void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringL
 
         QStringList targets = refs;
         if (op == Op::Update && targets.isEmpty()) {
-            GPtrArray *pending = flatpak_installation_list_installed_refs_for_update(m_installation, nullptr, &error);
+            GPtrArray *pending = flatpak_installation_list_installed_refs_for_update(installation, nullptr, &error);
             if (pending) {
                 for (guint i = 0; i < pending->len; ++i) {
                     char *full = flatpak_ref_format_ref(FLATPAK_REF(g_ptr_array_index(pending, i)));
@@ -1069,7 +1182,7 @@ void FlatpakWorker::runTransaction(const QList<int> &jobs, Op op, const QStringL
     g_main_context_pop_thread_default(context);
     g_main_context_unref(context);
 
-    flatpak_installation_drop_caches(m_installation, nullptr, nullptr);
+    flatpak_installation_drop_caches(installation, nullptr, nullptr);
     listInstalled();
 
     if (op != Op::Install || !state.batch) {

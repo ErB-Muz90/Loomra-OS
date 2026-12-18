@@ -1,3 +1,12 @@
+wildos-settings (0.1.248) trixie; urgency=medium
+
+  * Settings > Updates counts every Flatpak app update again, from any
+    source and installed for you or for everyone, now that the Store
+    lists and installs all of them. Apps held back with flatpak mask
+    aren't counted (#261).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:23:01 +0000
+
 wildos-settings (0.1.247) trixie; urgency=medium
 
   * Active hours in Settings > Updates says that updates still install and

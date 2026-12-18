@@ -33,6 +33,8 @@
 #include <QUrl>
 
 #include <algorithm>
+#include <functional>
+#include <memory>
 
 namespace
 {
@@ -2163,49 +2165,152 @@ void System::setUpdateSchedule(const QStringList &request)
     process->start(QStringLiteral("pkexec"), QStringList{scheduleHelper} + request);
 }
 
+namespace
+{
+// The apps someone held back with flatpak mask in one installation, as
+// flatpak reads them (flatpak_filter_glob_to_regexp): "org.example.App",
+// "org.example.*" or "app/org.example.App/x86_64/stable".
+QList<QRegularExpression> flatpakMasks(const QString &repo)
+{
+    QList<QRegularExpression> out;
+    QFile file(repo + QStringLiteral("/config"));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return out;
+    }
+    bool core = false;
+    for (const QByteArray &raw : file.readAll().split('\n')) {
+        const QString line = QString::fromUtf8(raw).trimmed();
+        if (line.startsWith(QLatin1Char('['))) {
+            core = line == QLatin1String("[core]");
+            continue;
+        }
+        if (!core || !line.startsWith(QLatin1String("xa.masked="))) {
+            continue;
+        }
+        const QString part = QStringLiteral("[.\\-_a-zA-Z0-9]*");
+        for (QString glob : line.mid(10).split(QLatin1Char(';'), Qt::SkipEmptyParts)) {
+            glob = glob.trimmed();
+            QString regexp;
+            if (glob.startsWith(QLatin1String("app/"))) {
+                regexp = QStringLiteral("app/");
+                glob.remove(0, 4);
+            } else if (glob.startsWith(QLatin1String("runtime/"))) {
+                regexp = QStringLiteral("runtime/");
+                glob.remove(0, 8);
+            } else {
+                regexp = QStringLiteral("(app|runtime)/");
+            }
+            const QStringList parts = glob.split(QLatin1Char('/'));
+            if (glob.isEmpty() || parts.size() > 3) {
+                continue;
+            }
+            for (int i = 0; i < 3; ++i) {
+                if (i > 0) {
+                    regexp += QLatin1Char('/');
+                }
+                const QString p = parts.value(i);
+                if (p.isEmpty()) {
+                    regexp += part;
+                    continue;
+                }
+                for (const QChar c : p) {
+                    regexp += c == QLatin1Char('*') ? part : c == QLatin1Char('.') ? QStringLiteral("\\.") : QRegularExpression::escape(QString(c));
+                }
+            }
+            out << QRegularExpression(QRegularExpression::anchoredPattern(regexp));
+        }
+    }
+    return out;
+}
+
+// The apps with an update in one installation: none when nothing was ever
+// installed there. Each source is asked on its own, as one whose summary
+// was never fetched (the Flathub source Kicksecure adds for everyone, say)
+// makes a single remote-ls fail for all of them.
+void listFlatpakUpdates(QObject *context, const QString &option, const QString &repo, const std::function<void(bool, const QSet<QString> &)> &done)
+{
+    if (!QFileInfo::exists(repo)) {
+        done(true, {});
+        return;
+    }
+    auto remotes = new QProcess(context);
+    QObject::connect(remotes, &QProcess::finished, context, [context, remotes, option, repo, done](int code, QProcess::ExitStatus status) {
+        remotes->deleteLater();
+        if (status != QProcess::NormalExit || code != 0) {
+            done(false, {});
+            return;
+        }
+        QStringList names;
+        for (const QString &line : QString::fromUtf8(remotes->readAllStandardOutput()).split(QLatin1Char('\n'), Qt::SkipEmptyParts)) {
+            if (!line.trimmed().isEmpty()) {
+                names << line.trimmed();
+            }
+        }
+        if (names.isEmpty()) {
+            done(true, {});
+            return;
+        }
+        struct Pending {
+            qsizetype left = 0;
+            QSet<QString> apps;
+        };
+        auto pending = std::make_shared<Pending>();
+        pending->left = names.size();
+        const QList<QRegularExpression> masks = flatpakMasks(repo);
+        for (const QString &name : std::as_const(names)) {
+            auto process = new QProcess(context);
+            QObject::connect(process, &QProcess::finished, context, [process, pending, masks, done](int code, QProcess::ExitStatus status) {
+                process->deleteLater();
+                if (status == QProcess::NormalExit && code == 0) {
+                    const auto lines = QString::fromUtf8(process->readAllStandardOutput()).split(QLatin1Char('\n'), Qt::SkipEmptyParts);
+                    for (const QString &line : lines) {
+                        const QString ref = line.trimmed();
+                        const QString id = ref.section(QLatin1Char('/'), 1, 1);
+                        const bool masked = std::any_of(masks.cbegin(), masks.cend(), [&ref](const QRegularExpression &m) {
+                            return m.match(ref).hasMatch();
+                        });
+                        if (!id.isEmpty() && !masked) {
+                            pending->apps.insert(id);
+                        }
+                    }
+                }
+                if (--pending->left == 0) {
+                    done(true, pending->apps);
+                }
+            });
+            process->start(QStringLiteral("flatpak"), {QStringLiteral("remote-ls"), option, QStringLiteral("--updates"), QStringLiteral("--cached"),
+                                                        QStringLiteral("--app"), QStringLiteral("--columns=ref"), name});
+        }
+    });
+    remotes->start(QStringLiteral("flatpak"), {QStringLiteral("remotes"), option, QStringLiteral("--columns=name")});
+}
+}
+
 // Apps from the Store are Flatpaks, which update there rather than with the
 // system updates. The count comes from the summaries Flatpak already has, so
-// checking costs no download. It must match the Store's own Updates list, so
-// it only counts what the Store can show and update: apps installed for this
-// person (the Store doesn't update ones installed for everyone), and only
-// apps its catalogue lists, which it writes down each time it builds one.
+// checking costs no download. It matches the Store's Updates list, which
+// shows every app with an update from any source, installed for this person
+// or for everyone, except ones held back with flatpak mask. Each
+// installation is asked on its own, as each has its own masks, and an app
+// in both counts once. If one can't be read the count stays as it was.
 void System::refreshAppUpdates()
 {
     if (!hasProgram(QStringLiteral("flatpak"))) {
         return;
     }
-    auto process = new QProcess(this);
-    connect(process, &QProcess::finished, this, [this, process](int code, QProcess::ExitStatus status) {
-        process->deleteLater();
-        if (status != QProcess::NormalExit || code != 0) {
+    const QString userRepo = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/flatpak/repo");
+    listFlatpakUpdates(this, QStringLiteral("--user"), userRepo, [this](bool ok, const QSet<QString> &user) {
+        if (!ok) {
             return;
         }
-        QSet<QString> listed;
-        bool haveList = false;
-        QFile file(QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/flatpak-apps"));
-        if (file.open(QIODevice::ReadOnly)) {
-            haveList = true;
-            for (const QByteArray &line : file.readAll().split('\n')) {
-                const QString id = QString::fromUtf8(line).trimmed();
-                if (!id.isEmpty()) {
-                    listed.insert(id);
-                }
+        listFlatpakUpdates(this, QStringLiteral("--system"), QStringLiteral("/var/lib/flatpak/repo"), [this, user](bool ok, const QSet<QString> &system) {
+            if (!ok) {
+                return;
             }
-        }
-        const auto lines = QString::fromUtf8(process->readAllStandardOutput()).split(QLatin1Char('\n'), Qt::SkipEmptyParts);
-        QSet<QString> apps;
-        for (const QString &line : lines) {
-            const QString id = line.trimmed();
-            if (!id.isEmpty() && (!haveList || listed.contains(id))) {
-                apps.insert(id);
-            }
-        }
-        m_appUpdates = apps.size();
-        Q_EMIT appUpdatesChanged();
+            m_appUpdates = (user | system).size();
+            Q_EMIT appUpdatesChanged();
+        });
     });
-    process->start(QStringLiteral("flatpak"),
-                   {QStringLiteral("remote-ls"), QStringLiteral("--user"), QStringLiteral("--updates"), QStringLiteral("--cached"), QStringLiteral("--app"),
-                    QStringLiteral("--columns=application")});
 }
 
 QString System::storeApp() const

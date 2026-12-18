@@ -1047,6 +1047,10 @@ Conserva tot el que fas.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>No s'ha pogut eliminar la font. Torna-ho a provar d'aquí a una estona.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Conserva tot el que fas.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Obre Configuració</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">De %1</translation>
         </message>
     </context>
     <context>

@@ -1047,6 +1047,10 @@ Keep everything you do.</source>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>மூலத்தை அகற்ற முடியவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Keep everything you do.</source>
         <message>
             <source>Open Settings</source>
             <translation>அமைப்புகளைத் திற</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">%1 இலிருந்து</translation>
         </message>
     </context>
     <context>

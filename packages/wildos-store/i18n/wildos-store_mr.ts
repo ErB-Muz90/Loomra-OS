@@ -1047,6 +1047,10 @@ Keep everything you do.</source>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>स्रोत काढता आला नाही. थोड्या वेळाने पुन्हा प्रयत्न करा.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Keep everything you do.</source>
         <message>
             <source>Open Settings</source>
             <translation>सेटिंग्ज उघडा</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">%1 वरून</translation>
         </message>
     </context>
     <context>

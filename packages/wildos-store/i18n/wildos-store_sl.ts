@@ -1047,6 +1047,10 @@ Obdržite vse, kar počnete.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Vira ni bilo mogoče odstraniti. Poskusite znova čez trenutek.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Obdržite vse, kar počnete.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Odpri Nastavitve</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Iz %1</translation>
         </message>
     </context>
     <context>

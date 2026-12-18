@@ -1047,6 +1047,10 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Sumber tidak dapat dialih keluar. Cuba lagi sebentar nanti.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Kekalkan semua yang anda lakukan.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Buka Tetapan</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Daripada %1</translation>
         </message>
     </context>
     <context>

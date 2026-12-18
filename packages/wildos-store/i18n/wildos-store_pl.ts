@@ -1047,6 +1047,10 @@ Zachowaj wszystko, co robisz.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Nie można usunąć źródła. Spróbuj ponownie za chwilę.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Zachowaj wszystko, co robisz.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Otwórz Ustawienia</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Z %1</translation>
         </message>
     </context>
     <context>

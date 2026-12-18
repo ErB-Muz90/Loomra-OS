@@ -1047,6 +1047,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Hindi naalis ang pinagmulan. Subukan ulit sa ilang saglit.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Buksan ang Mga Setting</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Mula sa %1</translation>
         </message>
     </context>
     <context>

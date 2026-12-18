@@ -1047,6 +1047,10 @@ Säilytä kaikki, mitä teet.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Lähdettä ei voitu poistaa. Yritä hetken kuluttua uudelleen.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Avaa Asetukset</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Lähde: %1</translation>
         </message>
     </context>
     <context>

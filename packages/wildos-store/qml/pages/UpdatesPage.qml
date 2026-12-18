@@ -156,6 +156,11 @@ PageFlick {
                                         if (a.updateSizeText.length > 0) {
                                             parts.push(a.updateSizeText);
                                         }
+                                        // Every Flatpak source on the PC
+                                        // updates here, so each says which.
+                                        if (a.remoteTitle.length > 0) {
+                                            parts.push(qsTr("From %1").arg(a.remoteTitle));
+                                        }
                                         return parts.join(", ");
                                     }
                                     size: 12.5

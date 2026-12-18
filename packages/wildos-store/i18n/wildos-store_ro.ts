@@ -1047,6 +1047,10 @@ Păstrați tot ce faceți.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Sursa nu a putut fi eliminată. Încercați din nou peste puțin timp.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Deschidere Setări</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Din %1</translation>
         </message>
     </context>
     <context>

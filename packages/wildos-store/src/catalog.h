@@ -27,6 +27,7 @@ class PackageKitBackend;
 class SteamInstaller;
 class PackageSizes;
 struct FlatpakPlan;
+struct FlatpakUpdate;
 
 // Hand-picked details that AppStream does not carry: what an app replaces
 // on Windows, the short lines the design shows on cards, and which source to
@@ -353,6 +354,8 @@ private:
         QString installer;
         bool running = false;
         bool all = false;
+        // An update to the Flatpak installation everyone shares.
+        bool system = false;
     };
 
     void loadCurated();
@@ -387,6 +390,14 @@ private:
     QSet<QString> systemFlatpaks() const;
     void removeSystemFlatpak(int job, const QString &appId);
     void checkWaitingApps();
+    // Installed Flatpak apps with an update that no catalogue lists (from
+    // a source added with the flatpak command, say), so the Updates page
+    // shows them too. Kept apart from the catalogue's records, under keys
+    // of their own, so they never reach browsing, search or the snapshot.
+    void refreshLooseUpdates();
+    // What the update check found for an app in one installation, or
+    // nothing.
+    std::optional<FlatpakUpdate> pendingUpdate(const QString &appId, bool system) const;
 
     static Catalog *s_instance;
 
@@ -421,6 +432,7 @@ private:
     QStringList m_wildos;
 
     QHash<QString, Record> m_records;
+    QHash<QString, Record> m_loose;
     QHash<QString, QString> m_aliases;
     mutable QSet<QString> m_systemFlatpaks;
     mutable qint64 m_systemFlatpaksRead = -1;

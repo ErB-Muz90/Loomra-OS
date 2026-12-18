@@ -1047,6 +1047,10 @@ Zachovejte vše, co děláte.</translation>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Zdroj se nepodařilo odebrat. Zkuste to za chvíli znovu.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Zachovejte vše, co děláte.</translation>
         <message>
             <source>Open Settings</source>
             <translation>Otevřít Nastavení</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">Z %1</translation>
         </message>
     </context>
     <context>

@@ -1047,6 +1047,10 @@ Keep everything you do.</source>
             <source>The source couldn't be removed. Try again in a moment.</source>
             <translation>Източникът не можа да бъде премахнат. Опитайте отново след малко.</translation>
         </message>
+        <message>
+            <source>Apps installed for everyone on this PC need the administrator password to update.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -2170,6 +2174,10 @@ Keep everything you do.</source>
         <message>
             <source>Open Settings</source>
             <translation>Отваряне на Настройки</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation type="unfinished">От %1</translation>
         </message>
     </context>
     <context>

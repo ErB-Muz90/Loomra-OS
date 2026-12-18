@@ -521,11 +521,11 @@ QString snapshotPath()
     return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/catalogue.bin");
 }
 
-// Read by wildos-settings (System::refreshAppUpdates), which keeps the same
-// path.
-QString flatpakAppsPath()
+// Keys of the apps only the update check knows about. No catalogue key has
+// a colon.
+QString looseKey(const QString &appId)
 {
-    return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/flatpak-apps");
+    return QStringLiteral("flatpak:") + appId;
 }
 
 template<typename Work, typename Then>
@@ -605,7 +605,10 @@ Catalog::Catalog(QObject *parent)
     connect(m_flatpak, &FlatpakBackend::installedChanged, this, installsChanged);
     // Titles of the sources an app's page names.
     connect(m_flatpak, &FlatpakBackend::sourcesChanged, this, &Catalog::bumpState);
-    connect(m_flatpak, &FlatpakBackend::updatesChanged, this, &Catalog::bumpState);
+    connect(m_flatpak, &FlatpakBackend::updatesChanged, this, [this] {
+        refreshLooseUpdates();
+        bumpState();
+    });
     connect(m_flatpak, &FlatpakBackend::unavailable, this, [this] {
         // No Flathub catalogue is coming, so stop waiting for one.
         if (!m_flatLoaded) {
@@ -1003,6 +1006,7 @@ void Catalog::adopt(CatalogData data, qint64 built)
     m_remoteOnly = std::move(data.remoteOnly);
     m_aptCount = data.aptCount;
     m_fromSnapshot = false;
+    refreshLooseUpdates();
 
     for (auto it = m_apps.begin(); it != m_apps.end();) {
         if (it.value()) {
@@ -1111,23 +1115,6 @@ void Catalog::saveSnapshot()
         if (file.open(QIODevice::WriteOnly) && file.write(bytes) == bytes.size() && file.commit()) {
             qCInfo(lcStore) << "timing: snapshot saved," << bytes.size() << "bytes in" << storeClock() - began << "ms";
         }
-
-        // Settings > Updates counts app updates without opening the Store, and
-        // must only count apps the Store lists, or it points at an update the
-        // Store can't show.
-        QStringList ids;
-        for (const Record &r : saved.records) {
-            if (!r.flatpakId.isEmpty()) {
-                ids << r.flatpakId;
-            }
-        }
-        ids.sort();
-        ids.removeDuplicates();
-        QSaveFile list(flatpakAppsPath());
-        if (list.open(QIODevice::WriteOnly)) {
-            list.write(ids.join(QLatin1Char('\n')).toUtf8() + '\n');
-            list.commit();
-        }
     });
 }
 
@@ -1161,7 +1148,60 @@ void Catalog::stateChangedFor(const QString &key)
 const Record *Catalog::record(const QString &key) const
 {
     auto it = m_records.constFind(key);
-    return it == m_records.cend() ? nullptr : &it.value();
+    if (it != m_records.cend()) {
+        return &it.value();
+    }
+    auto loose = m_loose.constFind(key);
+    return loose == m_loose.cend() ? nullptr : &loose.value();
+}
+
+std::optional<FlatpakUpdate> Catalog::pendingUpdate(const QString &appId, bool system) const
+{
+    for (const FlatpakUpdate &u : m_flatpak->pendingUpdates()) {
+        if (u.id == appId && u.system == system) {
+            return u;
+        }
+    }
+    return std::nullopt;
+}
+
+void Catalog::refreshLooseUpdates()
+{
+    QSet<QString> listed;
+    for (const QString &key : std::as_const(m_sorted)) {
+        const Record *r = record(key);
+        if (r && !r->flatpakId.isEmpty()) {
+            listed.insert(r->flatpakId);
+        }
+    }
+    QHash<QString, Record> loose;
+    // The person's own copy comes first in the list, so it names the app
+    // when both installations have one.
+    for (const FlatpakUpdate &u : m_flatpak->pendingUpdates()) {
+        const QString key = looseKey(u.id);
+        if (listed.contains(u.id) || loose.contains(key)) {
+            continue;
+        }
+        Record r;
+        r.key = key;
+        r.flatpakId = u.id;
+        r.flatpakRef = u.ref;
+        r.flatRemotes = {u.origin};
+        r.flatRefs = {u.ref};
+        r.hasFlat = true;
+        r.flatName = u.name.isEmpty() ? u.id : u.name;
+        r.flatIcon = u.icon.isEmpty() ? QString() : QUrl::fromLocalFile(u.icon).toString();
+        r.searchName = r.flatName.toLower();
+        loose.insert(key, r);
+    }
+    // One that has just updated stays known, so its page and the line
+    // under its button still have a name until the Store closes.
+    for (auto it = m_loose.cbegin(); it != m_loose.cend(); ++it) {
+        if (!loose.contains(it.key()) && !listed.contains(it->flatpakId)) {
+            loose.insert(it.key(), it.value());
+        }
+    }
+    m_loose = std::move(loose);
 }
 
 QString Catalog::keyFor(const QString &id) const
@@ -1259,6 +1299,12 @@ QString Catalog::flatRemote(const QString &key) const
             return origin;
         }
     }
+    // Only installed for everyone, which may be from a source of its own.
+    if (!r->flatpakId.isEmpty()) {
+        if (const auto system = pendingUpdate(r->flatpakId, true)) {
+            return system->origin;
+        }
+    }
     const QString chosen = m_states.value(key).chosenRemote;
     if (!chosen.isEmpty() && r->flatRemotes.contains(chosen)) {
         return chosen;
@@ -1287,6 +1333,13 @@ QString Catalog::sourceTitle(const QString &remote) const
     for (const FlatpakSource &s : m_flatpak->sources()) {
         if (s.name == remote) {
             return s.title;
+        }
+    }
+    // A source of the installation everyone shares, which only the update
+    // check reads.
+    for (const FlatpakUpdate &u : m_flatpak->pendingUpdates()) {
+        if (u.origin == remote) {
+            return u.originTitle;
         }
     }
     return remote == QLatin1String(flathubRemote) ? QStringLiteral("Flathub") : remote;
@@ -1398,7 +1451,7 @@ bool Catalog::hasUpdate(const QString &key) const
     }
     const QString from = installedSource(key);
     if (from == QLatin1String("flatpak")) {
-        return m_flatpak->updates().contains(r->flatpakId);
+        return m_flatpak->updates().contains(r->flatpakId) || m_flatpak->systemUpdates().contains(r->flatpakId);
     }
     if (from == QLatin1String("apt")) {
         const QSet<QString> pending = m_packagekit->updates();
@@ -1774,8 +1827,9 @@ QStringList Catalog::updates() const
     QStringList out;
     // Only installed apps can have updates; there are far fewer of those.
     const QSet<QString> flat = m_flatpak->updates();
+    const QSet<QString> system = m_flatpak->systemUpdates();
     const QSet<QString> apt = m_packagekit->updates();
-    if (flat.isEmpty() && apt.isEmpty()) {
+    if (flat.isEmpty() && system.isEmpty() && apt.isEmpty()) {
         return out;
     }
     for (const QString &key : m_sorted) {
@@ -1783,7 +1837,16 @@ QStringList Catalog::updates() const
             out << key;
         }
     }
-    return out;
+    QStringList loose;
+    for (auto it = m_loose.cbegin(); it != m_loose.cend(); ++it) {
+        if (hasUpdate(it.key())) {
+            loose << it.key();
+        }
+    }
+    std::sort(loose.begin(), loose.end(), [this](const QString &a, const QString &b) {
+        return m_loose.value(a).searchName < m_loose.value(b).searchName;
+    });
+    return out + loose;
 }
 
 qint64 Catalog::updatedTime(const QString &key) const
@@ -1813,7 +1876,12 @@ qint64 Catalog::updateSize(const QString &key) const
     if (!r || installedSource(key) != QLatin1String("flatpak")) {
         return -1;
     }
-    return m_flatpak->updateSizes().value(r->flatpakId, -1);
+    const qint64 own = m_flatpak->updateSizes().value(r->flatpakId, -1);
+    const auto system = pendingUpdate(r->flatpakId, true);
+    if (own >= 0 && system && system->size >= 0) {
+        return own + system->size;
+    }
+    return own >= 0 ? own : system ? system->size : -1;
 }
 
 qint64 Catalog::updatesBytes() const
@@ -2144,7 +2212,15 @@ void Catalog::update(const QString &key)
     }
     const QString from = installedSource(key);
     if (from == QLatin1String("flatpak")) {
-        enqueue(JobKind::Update, from, {key}, {flatRef(key)});
+        // Each copy that has an update, the person's own first: an app can
+        // be installed both for them and for everyone.
+        if (m_flatpak->updates().contains(r->flatpakId)) {
+            enqueue(JobKind::Update, from, {key}, {flatRef(key)});
+        }
+        if (const auto system = pendingUpdate(r->flatpakId, true)) {
+            enqueue(JobKind::Update, from, {key}, {system->ref});
+            m_jobs.last().system = true;
+        }
     } else {
         enqueue(JobKind::Update, from, {key}, r->packages);
     }
@@ -2195,19 +2271,26 @@ void Catalog::installEssentials()
 
 void Catalog::updateAll()
 {
-    QStringList aptKeys, aptPackages, flatKeys;
+    QStringList aptKeys, aptPackages, flatKeys, systemKeys;
     const QSet<QString> pending = m_packagekit->updates();
+    const QSet<QString> flatPending = m_flatpak->updates();
+    const QSet<QString> systemPending = m_flatpak->systemUpdates();
     for (const QString &key : updates()) {
         AppState &s = m_states[key];
-        if (s.busy || s.queued) {
+        const Record *r = record(key);
+        if (s.busy || s.queued || !r) {
             continue;
         }
-        const Record &r = m_records[key];
         if (installedSource(key) == QLatin1String("flatpak")) {
-            flatKeys << key;
+            if (flatPending.contains(r->flatpakId)) {
+                flatKeys << key;
+            }
+            if (systemPending.contains(r->flatpakId)) {
+                systemKeys << key;
+            }
         } else {
             aptKeys << key;
-            for (const QString &p : r.packages) {
+            for (const QString &p : r->packages) {
                 if (pending.contains(p)) {
                     aptPackages << p;
                 }
@@ -2218,6 +2301,12 @@ void Catalog::updateAll()
         // An empty list updates every Flathub app and runtime together, so
         // shared runtimes are fetched once.
         enqueue(JobKind::Update, QStringLiteral("flatpak"), flatKeys, {}, true);
+    }
+    if (!systemKeys.isEmpty()) {
+        // The same for the installation everyone shares, after the person's
+        // own and behind one password prompt.
+        enqueue(JobKind::Update, QStringLiteral("flatpak"), systemKeys, {}, true);
+        m_jobs.last().system = true;
     }
     if (!aptKeys.isEmpty()) {
         enqueue(JobKind::Update, QStringLiteral("apt"), aptKeys, aptPackages, true);
@@ -2413,7 +2502,7 @@ void Catalog::start(const QList<int> &ids)
                 m_flatpak->uninstall(j->id, j->targets.value(0));
                 break;
             case JobKind::Update:
-                m_flatpak->update(j->id, j->targets);
+                m_flatpak->update(j->id, j->targets, j->system);
                 break;
             }
         } else if (!j->installer.isEmpty()) {
