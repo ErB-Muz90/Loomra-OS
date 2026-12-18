@@ -1,4 +1,5 @@
 #include "senderimages.h"
+#include "workoffline.h"
 
 #include <QBuffer>
 #include <QCoreApplication>
@@ -656,7 +657,7 @@ void SenderImages::enqueue(const QString &domain)
 void SenderImages::pump()
 {
     m_running.removeAll(QPointer<LogoFetch>());
-    while (m_running.size() < maxRunning && !m_queue.isEmpty() && m_logos) {
+    while (m_running.size() < maxRunning && !m_queue.isEmpty() && m_logos && !WorkOffline::instance()->active()) {
         const QString domain = m_queue.takeFirst();
         auto *fetch = new LogoFetch(domain, orgDomain(domain) != domain, m_net,
                                     [this, domain](LogoFetch *f, const QString &state, bool transient) {

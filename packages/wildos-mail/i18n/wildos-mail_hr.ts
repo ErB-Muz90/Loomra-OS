@@ -936,6 +936,10 @@
             <source>Show the calendars</source>
             <translation>Prikaži kalendare</translation>
         </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -2820,6 +2824,33 @@
         </message>
     </context>
     <context>
+        <name>MailTray</name>
+        <message>
+            <source>Mail</source>
+            <translation type="unfinished">Pošta</translation>
+        </message>
+        <message>
+            <source>Open Mail</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Work offline</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Quit Mail</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Working offline</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Checking for new mail</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>Calendar</source>
@@ -3360,6 +3391,26 @@ Izbriši: Delete
 Provjeri ima li nove pošte: F5, Ctrl+M
 Ispiši: Ctrl+P
 Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
+        </message>
+        <message>
+            <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Work online</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send and receive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Check for new mail and send what is waiting in the Outbox</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -4774,6 +4825,10 @@ je pročitana %4.</translation>
         <message>
             <source>Help</source>
             <translation>Pomoć</translation>
+        </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6897,6 +6952,21 @@ je pročitana %4.</translation>
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>WorkOfflineButton</name>
+        <message>
+            <source>Work offline</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Working offline. Turn off to connect again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

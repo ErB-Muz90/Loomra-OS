@@ -1,4 +1,5 @@
 #include "tasksengine.h"
+#include "workoffline.h"
 #include "reminders.h"
 #include "formats.h"
 
@@ -187,6 +188,12 @@ TasksEngine::TasksEngine(QObject *parent)
     m_syncHold.setSingleShot(true);
     m_syncHold.setInterval(700);
     connect(&m_syncHold, &QTimer::timeout, this, &TasksEngine::syncingChanged);
+    // Back online: catch up now rather than at the next timed sync.
+    connect(WorkOffline::instance(), &WorkOffline::activeChanged, this, [this]() {
+        if (!WorkOffline::instance()->active()) {
+            refresh();
+        }
+    });
     m_reloadTimer.setSingleShot(true);
     m_reloadTimer.setInterval(150);
     connect(&m_reloadTimer, &QTimer::timeout, this, &TasksEngine::reloadPending);
@@ -1395,6 +1402,9 @@ void TasksEngine::refresh()
 
 void TasksEngine::startRefresh(EClient *client)
 {
+    if (WorkOffline::instance()->active()) {
+        return;
+    }
     if (m_syncing++ == 0) {
         m_syncHold.start();
         Q_EMIT syncingChanged();

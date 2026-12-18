@@ -1,4 +1,5 @@
 #include "peopleengine.h"
+#include "workoffline.h"
 
 #include <QBuffer>
 #include <QCollator>
@@ -320,6 +321,12 @@ PeopleEngine::PeopleEngine(QObject *parent)
     m_syncHold.setSingleShot(true);
     m_syncHold.setInterval(700);
     connect(&m_syncHold, &QTimer::timeout, this, &PeopleEngine::syncingChanged);
+    // Back online: catch up now rather than at the next timed sync.
+    connect(WorkOffline::instance(), &WorkOffline::activeChanged, this, [this]() {
+        if (!WorkOffline::instance()->active()) {
+            refresh();
+        }
+    });
 }
 
 PeopleEngine::~PeopleEngine()
@@ -489,6 +496,9 @@ void PeopleEngine::onClientConnected(GObject *, GAsyncResult *result, gpointer d
 // unchanged contacts are skipped by their etags, so it stays cheap.
 void PeopleEngine::syncGoogle(EBookClient *client, const QString &uid)
 {
+    if (WorkOffline::instance()->active()) {
+        return;
+    }
     const QString path = QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation)
         + QStringLiteral("/evolution/addressbook/%1/cache.db").arg(uid);
     sqlite3 *db = nullptr;
@@ -504,6 +514,9 @@ void PeopleEngine::syncGoogle(EBookClient *client, const QString &uid)
 
 void PeopleEngine::startRefresh(EClient *client)
 {
+    if (WorkOffline::instance()->active()) {
+        return;
+    }
     if (m_syncing++ == 0) {
         m_syncHold.start();
         Q_EMIT syncingChanged();

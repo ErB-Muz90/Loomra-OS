@@ -814,9 +814,11 @@ UI.AppWindow {
             }
         }
 
-        // You're offline (MailMsStates.dc).
+        // You're offline (MailMsStates.dc), or working offline by choice,
+        // which holds Calendar, People and Tasks too, so it shows on every
+        // tab.
         Rectangle {
-            visible: !MailEngine.online && MailEngine.hasAccounts && window.section === "mail"
+            visible: MailEngine.hasAccounts && (WorkOffline.active || (!MailEngine.online && window.section === "mail"))
             Layout.fillWidth: true
             implicitHeight: 40
             color: UI.Style.warningSoft
@@ -833,14 +835,22 @@ UI.AppWindow {
                 }
                 UI.Label {
                     Layout.fillWidth: true
-                    text: qsTr("You're offline. New mail will arrive when you reconnect, and anything you send waits in the Outbox.")
+                    text: WorkOffline.active
+                        ? qsTr("You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.")
+                        : qsTr("You're offline. New mail will arrive when you reconnect, and anything you send waits in the Outbox.")
                     size: 13
                     elide: Text.ElideRight
                 }
                 UI.Button {
                     size: "small"
-                    text: qsTr("Try again")
-                    onClicked: MailEngine.refresh()
+                    text: WorkOffline.active ? qsTr("Work online") : qsTr("Try again")
+                    onClicked: {
+                        if (WorkOffline.active) {
+                            WorkOffline.active = false;
+                        } else {
+                            MailEngine.refresh();
+                        }
+                    }
                 }
             }
         }
@@ -1034,7 +1044,7 @@ UI.AppWindow {
 
                             Repeater {
                                 model: window.composing ? [{ id: "message", name: qsTr("Message") }]
-                                    : [{ id: "home", name: qsTr("Home") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
+                                    : [{ id: "home", name: qsTr("Home") }, { id: "sendreceive", name: qsTr("Send / Receive") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
                                 delegate: Item {
                                     id: tab
                                     required property var modelData
@@ -1272,6 +1282,29 @@ UI.AppWindow {
                             iconName: "refresh"
                             spinning: MailEngine.syncing
                             onClicked: MailEngine.refresh()
+                        }
+
+                        // Send / Receive
+                        RowLayout {
+                            visible: !window.composing && tabs.current === "sendreceive"
+                            anchors.fill: parent
+                            anchors.leftMargin: 8
+                            anchors.rightMargin: 8
+                            spacing: 2
+
+                            CommandButton {
+                                text: qsTr("Send and receive")
+                                tip: qsTr("Check for new mail and send what is waiting in the Outbox")
+                                iconName: "refresh"
+                                enabled: !WorkOffline.active
+                                spinning: MailEngine.syncing
+                                onClicked: MailEngine.refresh()
+                            }
+                            RibbonDivider {}
+                            WorkOfflineButton {}
+                            Item {
+                                Layout.fillWidth: true
+                            }
                         }
 
                         // View

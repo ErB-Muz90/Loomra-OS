@@ -4,12 +4,13 @@ import WildOS.Mail
 import WildOS.UI as UI
 
 // The ribbon of People and Tasks (MailPeople.dc, MailTasks.dc), drawn as
-// Mail's and Calendar's: Home, View and Help over a 46px card. Each tab's
-// commands are a row inside it, shown while `current` is that tab.
+// Mail's and Calendar's: Home, Send / Receive, View and Help over a 46px
+// card. Each tab's commands are a row inside it, shown while `current` is
+// that tab.
 ColumnLayout {
     id: ribbon
 
-    property var tabs: [{ id: "home", name: qsTr("Home") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
+    property var tabs: [{ id: "home", name: qsTr("Home") }, { id: "sendreceive", name: qsTr("Send / Receive") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
     property string current: "home"
     default property alias content: card.data
 

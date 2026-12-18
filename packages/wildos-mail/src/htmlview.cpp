@@ -1,4 +1,5 @@
 #include "htmlview.h"
+#include "workoffline.h"
 
 #include <cmath>
 
@@ -1186,7 +1187,9 @@ void HtmlView::fetch(const QString &url)
     request.setHeader(QNetworkRequest::UserAgentHeader, QStringLiteral("Mozilla/5.0"));
     request.setAttribute(QNetworkRequest::CookieLoadControlAttribute, QNetworkRequest::Manual);
     request.setAttribute(QNetworkRequest::CookieSaveControlAttribute, QNetworkRequest::Manual);
-    request.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::PreferCache);
+    // Working offline, only pictures already on this PC show.
+    request.setAttribute(QNetworkRequest::CacheLoadControlAttribute,
+                         WorkOffline::instance()->active() ? QNetworkRequest::AlwaysCache : QNetworkRequest::PreferCache);
     request.setTransferTimeout(20000);
     QNetworkReply *reply = network()->get(request);
     const int generation = m_htmlGeneration;

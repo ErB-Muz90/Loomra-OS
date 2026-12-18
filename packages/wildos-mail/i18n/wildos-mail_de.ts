@@ -936,6 +936,10 @@
             <source>Show the calendars</source>
             <translation>Kalender anzeigen</translation>
         </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -2816,6 +2820,33 @@
         </message>
     </context>
     <context>
+        <name>MailTray</name>
+        <message>
+            <source>Mail</source>
+            <translation type="unfinished">E-Mail</translation>
+        </message>
+        <message>
+            <source>Open Mail</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Work offline</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Quit Mail</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Working offline</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Checking for new mail</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>Calendar</source>
@@ -3356,6 +3387,26 @@ Löschen: Entf
 Auf neue E-Mails prüfen: F5, Strg+M
 Drucken: Strg+P
 Konto nach oben oder unten verschieben: Alt+Nach oben, Alt+Nach unten</translation>
+        </message>
+        <message>
+            <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Work online</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Send and receive</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Check for new mail and send what is waiting in the Outbox</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -4768,6 +4819,10 @@ wurde am %4 gelesen.</translation>
         <message>
             <source>Help</source>
             <translation>Hilfe</translation>
+        </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6891,6 +6946,21 @@ wurde am %4 gelesen.</translation>
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>WorkOfflineButton</name>
+        <message>
+            <source>Work offline</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Working offline. Turn off to connect again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

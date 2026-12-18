@@ -373,7 +373,7 @@ Item {
                             onClicked: window.sideShown = !window.sideShown
                         }
                         Repeater {
-                            model: [{ id: "home", name: qsTr("Home") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
+                            model: [{ id: "home", name: qsTr("Home") }, { id: "sendreceive", name: qsTr("Send / Receive") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
                             delegate: Item {
                                 id: tab
                                 required property var modelData
@@ -495,6 +495,25 @@ Item {
                                 canSync: CalendarEngine.canSync
                                 syncing: CalendarEngine.syncing
                                 onClicked: CalendarEngine.refresh()
+                            }
+                        }
+
+                        // Send / Receive
+                        RowLayout {
+                            visible: tabs.current === "sendreceive"
+                            anchors.fill: parent
+                            anchors.leftMargin: 8
+                            anchors.rightMargin: 8
+                            spacing: 2
+                            SyncButton {
+                                canSync: CalendarEngine.canSync
+                                syncing: CalendarEngine.syncing
+                                onClicked: CalendarEngine.refresh()
+                            }
+                            RibbonDivider {}
+                            WorkOfflineButton {}
+                            Item {
+                                Layout.fillWidth: true
                             }
                         }
 

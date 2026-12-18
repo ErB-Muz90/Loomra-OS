@@ -581,6 +581,8 @@ private:
     QString m_anchor;
     void setFlags(const QString &key, guint32 mask, guint32 set);
     void setOnline(bool online);
+    void updateOnline();
+    void applyWorkOffline();
     void setProblem(const QString &id, const QString &kind, const QString &text);
     void setSyncStatus(const QString &status);
     // Accounts still downloading mail to keep; the status stays until the
@@ -719,6 +721,8 @@ private:
     int m_generation = 0;
     int m_loading = 0;
     bool m_online = true;
+    // The network as the PC sees it; m_online is that and not Work offline.
+    bool m_networkUp = true;
     QTimer m_reloadTimer;
     QThreadPool m_localPool;
     QTimer m_pollTimer;

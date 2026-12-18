@@ -1,3 +1,17 @@
+wildos-mail (0.2.45) trixie; urgency=medium
+
+  * Mail shows its icon in the taskbar's corner while it runs, out on the
+    taskbar while it checks mail with its window closed, with Open Mail,
+    Work offline and Quit Mail in its menu. Quit Mail ends it until Mail is
+    opened again or the next sign-in.
+  * Work offline, on the new Send / Receive tab of Mail, Calendar, People
+    and Tasks and in the tray icon's menu, stops every connection they make,
+    evolution-data-server's calendar and contact syncing included, until it
+    is turned off. What is sent waits in the Outbox. It is kept across
+    restarts.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:43:03 +0000
+
 wildos-mail (0.2.44) trixie; urgency=medium
 
   * Sync in Mail, Calendar, People and Tasks turns with the Updates orbit,

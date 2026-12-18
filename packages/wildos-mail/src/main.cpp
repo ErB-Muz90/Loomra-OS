@@ -22,8 +22,10 @@
 #include "dataservice.h"
 #include "googlesignin.h"
 #include "mailengine.h"
+#include "mailtray.h"
 #include "notifier.h"
 #include "reminders.h"
+#include "workoffline.h"
 
 #include <QCoreApplication>
 #include <QDate>
@@ -35,9 +37,14 @@
 #include <QDBusServiceWatcher>
 #include <QGuiApplication>
 #include <QThread>
+#include <QFile>
 #include <QFileInfo>
+#include <QLocale>
+#include <QPointer>
 #include <QProcess>
 #include <QSessionManager>
+#include <QStandardPaths>
+#include <QTranslator>
 #include <QSocketNotifier>
 #include <sys/socket.h>
 #include <unistd.h>
@@ -170,6 +177,48 @@ public Q_SLOTS:
 
 namespace
 {
+// Quit Mail in the tray icon's menu holds until Mail is opened again or the
+// next sign-in: nothing may start the background copy before then. Kept in
+// the runtime folder, which goes with the session, with the session's id in
+// case that folder outlives it.
+QString quitMarkPath()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QStringLiteral("/wildos-mail-quit");
+}
+
+bool quitThisSession()
+{
+    QFile mark(quitMarkPath());
+    if (!mark.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QByteArray session = mark.readAll().trimmed();
+    const QByteArray current = qgetenv("XDG_SESSION_ID");
+    return session.isEmpty() || current.isEmpty() || session == current;
+}
+
+void markQuit(bool quit)
+{
+    if (!quit) {
+        QFile::remove(quitMarkPath());
+        return;
+    }
+    QFile mark(quitMarkPath());
+    if (mark.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
+        mark.write(qgetenv("XDG_SESSION_ID"));
+    }
+}
+
+// A click on the tray icon passes on its activation token, so the window
+// comes forward instead of only flashing on the taskbar.
+void takeActivationToken(MailTray *tray)
+{
+    const QString token = tray->activationToken();
+    if (!token.isEmpty()) {
+        qputenv("XDG_ACTIVATION_TOKEN", token.toUtf8());
+    }
+}
+
 // New mail notifications while Mail is closed: on in Settings (both the
 // notification and its "while Mail is closed" switch) and at least one
 // account. A PC with no mail account never runs it.
@@ -280,16 +329,33 @@ void openWindow(const QStringList &arguments)
 // shows notifications only if they're wanted in the background.
 int runBackground(int argc, char *argv[], bool forData)
 {
-    // Nothing is drawn; the notification server shows the notifications.
+    // Nothing is drawn; the notification server shows the notifications,
+    // and the taskbar the tray icon and its menu. A QApplication for the
+    // menu, which is a widget even when only its items are handed over.
     qputenv("QT_QPA_PLATFORM", "offscreen");
-    QGuiApplication app(argc, argv);
+    QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-mail"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
     app.setDesktopFileName(QStringLiteral("org.wildos.mail"));
+    app.setQuitOnLastWindowClosed(false);
+    // No QML here to load WildOS.UI, which loads every app's translations
+    // for the others.
+    auto *translator = new QTranslator(&app);
+    if (translator->load(QLocale(), QStringLiteral("wildos-mail"), QStringLiteral("_"), QStringLiteral("/usr/share/wildos/translations"))) {
+        QCoreApplication::installTranslator(translator);
+    } else {
+        delete translator;
+    }
     QDBusConnection bus = QDBusConnection::sessionBus();
-    const bool notify = backgroundWanted();
+    // After Quit Mail, a program asking for mail still gets what is kept on
+    // this PC, but nothing connects and nothing shows.
+    const bool quit = quitThisSession();
+    const bool notify = backgroundWanted() && !quit;
     if (!bus.isConnected() || registered(serviceName) || registered(backgroundService) || (!notify && !forData)) {
         return 0;
+    }
+    if (quit) {
+        WorkOffline::instance()->holdForThisRun();
     }
     bus.registerObject(backgroundPath, new BackgroundRemote(&app), QDBusConnection::ExportScriptableSlots);
     if (!bus.registerService(backgroundService)) {
@@ -305,6 +371,21 @@ int runBackground(int argc, char *argv[], bool forData)
         notifier = std::make_unique<Notifier>();
         QObject::connect(notifier.get(), &Notifier::openRequested, &app, [](const QString &key) {
             openWindow({QStringLiteral("--message"), key});
+        });
+    }
+    std::unique_ptr<MailTray> tray;
+    if (!quit) {
+        tray = std::make_unique<MailTray>();
+        MailTray *t = tray.get();
+        QObject::connect(t, &MailTray::openRequested, &app, [t]() {
+            takeActivationToken(t);
+            openWindow({});
+        });
+        // As quit() above: at once, without waiting for server calls.
+        QObject::connect(t, &MailTray::quitRequested, &app, []() {
+            markQuit(true);
+            QDBusConnection::sessionBus().unregisterService(backgroundService);
+            std::_Exit(0);
         });
     }
     // New mail is noticed in the Inbox view, as in the window.
@@ -511,8 +592,20 @@ public:
                 } else {
                     m_release.start();
                 }
+                if (m_tray) {
+                    m_tray->setWindowShown(visible);
+                }
             });
         }
+    }
+
+    void setTray(MailTray *tray)
+    {
+        m_tray = tray;
+        auto *window = m_engine ? qobject_cast<QWindow *>(m_engine->rootObjects().value(0)) : nullptr;
+        // Built behind the splash, the window may not be shown yet: it will
+        // be, so it counts as shown.
+        tray->setWindowShown(window != nullptr);
     }
 
 private:
@@ -536,6 +629,8 @@ private:
 
     std::unique_ptr<QQmlApplicationEngine> m_engine;
     QTimer m_release;
+    // Ends before the window does when Mail quits.
+    QPointer<MailTray> m_tray;
 };
 
 // Opening Mail again (or a mailto: link) brings the window forward instead
@@ -697,8 +792,24 @@ int main(int argc, char *argv[])
     // asks for another the splash is that tab's too.
     const bool lastWasCalendar = section.isEmpty() && arg.isEmpty()
         && QSettings().value(QStringLiteral("Window/section")).toString() == QLatin1String("calendar");
+    // Opening Mail undoes Quit Mail.
+    markQuit(false);
     WindowHost host(nullptr);
     host.build(calendar || lastWasCalendar, true);
+    MailTray tray;
+    host.setTray(&tray);
+    QObject::connect(&tray, &MailTray::openRequested, &host, [&host, &tray]() {
+        takeActivationToken(&tray);
+        host.raise();
+    });
+    // Drafts are saved as on signing out, and Mail ends without handing
+    // over to the background copy.
+    QObject::connect(&tray, &MailTray::quitRequested, &app, []() {
+        markQuit(true);
+        Composer::flushAll();
+        handOverOnQuit = false;
+        QCoreApplication::quit();
+    });
 
     auto *remote = new Remote(&host);
     if (bus.isConnected()) {

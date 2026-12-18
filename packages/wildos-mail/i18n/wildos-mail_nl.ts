@@ -936,6 +936,10 @@
             <source>Show the calendars</source>
             <translation>De agenda's tonen</translation>
         </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation>Verzenden/ontvangen</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -2816,6 +2820,33 @@
         </message>
     </context>
     <context>
+        <name>MailTray</name>
+        <message>
+            <source>Mail</source>
+            <translation>Mail</translation>
+        </message>
+        <message>
+            <source>Open Mail</source>
+            <translation>Mail openen</translation>
+        </message>
+        <message>
+            <source>Work offline</source>
+            <translation>Offline werken</translation>
+        </message>
+        <message>
+            <source>Quit Mail</source>
+            <translation>Mail afsluiten</translation>
+        </message>
+        <message>
+            <source>Working offline</source>
+            <translation>Je werkt offline</translation>
+        </message>
+        <message>
+            <source>Checking for new mail</source>
+            <translation>Controleert op nieuwe mail</translation>
+        </message>
+    </context>
+    <context>
         <name>Main</name>
         <message>
             <source>Calendar</source>
@@ -3356,6 +3387,26 @@ Verwijderen: Delete
 Op nieuwe e-mail controleren: F5, Ctrl+M
 Afdrukken: Ctrl+P
 Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
+        </message>
+        <message>
+            <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
+            <translation>Je werkt offline. Er wordt geen verbinding gemaakt tot je weer online gaat, en alles wat je verstuurt wacht in Postvak UIT.</translation>
+        </message>
+        <message>
+            <source>Work online</source>
+            <translation>Online werken</translation>
+        </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation>Verzenden/ontvangen</translation>
+        </message>
+        <message>
+            <source>Send and receive</source>
+            <translation>Verzenden en ontvangen</translation>
+        </message>
+        <message>
+            <source>Check for new mail and send what is waiting in the Outbox</source>
+            <translation>Nieuwe mail ophalen en versturen wat in Postvak UIT wacht</translation>
         </message>
     </context>
     <context>
@@ -4768,6 +4819,10 @@ is gelezen op %4.</translation>
         <message>
             <source>Help</source>
             <translation>Help</translation>
+        </message>
+        <message>
+            <source>Send / Receive</source>
+            <translation>Verzenden/ontvangen</translation>
         </message>
     </context>
     <context>
@@ -6891,6 +6946,21 @@ is gelezen op %4.</translation>
         <message>
             <source>%1, %2</source>
             <translation>%1, %2</translation>
+        </message>
+    </context>
+    <context>
+        <name>WorkOfflineButton</name>
+        <message>
+            <source>Work offline</source>
+            <translation>Offline werken</translation>
+        </message>
+        <message>
+            <source>Working offline. Turn off to connect again.</source>
+            <translation>Je werkt offline. Zet dit uit om weer verbinding te maken.</translation>
+        </message>
+        <message>
+            <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
+            <translation>Mail, Agenda, Contacten en Taken maken geen verbinding tot je dit uitzet</translation>
         </message>
     </context>
 </TS>

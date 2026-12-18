@@ -18,6 +18,8 @@ Build-Depends:
  libsqlite3-dev,
  liblitehtml-dev,
  libkf6sonnet-dev,
+ libkf6statusnotifieritem-dev,
+ libglib2.0-dev,
  qt6-tools-dev,
  qt6-l10n-tools,
 Standards-Version: 4.7.0
@@ -34,6 +36,7 @@ Depends:
  pst-utils,
  wildos-ui (>= 0.1.54),
  evolution-data-server-common,
+ dconf-gsettings-backend | gsettings-backend,
  qml6-module-qtcore,
  qml6-module-qtquick,
  qml6-module-qtquick-controls,

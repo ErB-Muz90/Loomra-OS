@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.25)
-project(wildos-mail VERSION 0.1.0 LANGUAGES CXX)
+project(wildos-mail VERSION 0.1.0 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -8,6 +8,7 @@ include(GNUInstallDirs)
 find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Network PrintSupport Qml Quick QuickControls2 Svg)
 find_package(Qt6Keychain REQUIRED)
 find_package(KF6Sonnet REQUIRED)
+find_package(KF6StatusNotifierItem REQUIRED)
 find_package(litehtml REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(CAMEL REQUIRED IMPORTED_TARGET camel-1.2)
@@ -16,6 +17,7 @@ pkg_check_modules(ECAL REQUIRED IMPORTED_TARGET libecal-2.0)
 pkg_check_modules(EBOOK REQUIRED IMPORTED_TARGET libebook-1.2)
 pkg_check_modules(EBACKEND REQUIRED IMPORTED_TARGET libebackend-1.2)
 pkg_check_modules(SQLITE REQUIRED IMPORTED_TARGET sqlite3)
+pkg_check_modules(GIO REQUIRED IMPORTED_TARGET gio-2.0)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
@@ -58,6 +60,8 @@ qt_add_qml_module(wildos-mail
         src/dataservice.cpp src/dataservice.h
         src/searchindex.cpp src/searchindex.h
         src/focused.cpp src/focused.h
+        src/mailtray.cpp src/mailtray.h
+        src/workoffline.cpp src/workoffline.h
         src/apps.h
         src/formats.h
 )
@@ -68,6 +72,7 @@ target_link_libraries(wildos-mail PRIVATE Qt6::Widgets
     Qt6::Gui Qt6::DBus Qt6::Network Qt6::PrintSupport Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg
     qt6keychain
     KF6::SonnetCore
+    KF6::StatusNotifierItem
     litehtml
     PkgConfig::CAMEL
     PkgConfig::EDS
@@ -78,6 +83,12 @@ target_link_libraries(wildos-mail PRIVATE Qt6::Widgets
 )
 
 install(TARGETS wildos-mail RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+
+# Work offline's network monitor for evolution-data-server (src/workoffline.cpp).
+add_library(wildos-work-offline MODULE gio/offlinemonitor.c)
+target_link_libraries(wildos-work-offline PRIVATE PkgConfig::GIO)
+set_target_properties(wildos-work-offline PROPERTIES PREFIX "lib" C_VISIBILITY_PRESET hidden)
+install(TARGETS wildos-work-offline LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}/gio/modules)
 # Calendar is the same program started by another name (main.cpp).
 install(CODE "execute_process(COMMAND ${CMAKE_COMMAND} -E create_symlink wildos-mail \$ENV{DESTDIR}${CMAKE_INSTALL_FULL_BINDIR}/wildos-calendar)")
 

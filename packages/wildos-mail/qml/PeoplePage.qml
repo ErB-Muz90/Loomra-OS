@@ -315,6 +315,25 @@ Item {
                     }
                 }
 
+                // Send / Receive
+                RowLayout {
+                    visible: ribbon.current === "sendreceive"
+                    anchors.fill: parent
+                    anchors.leftMargin: 8
+                    anchors.rightMargin: 8
+                    spacing: 2
+                    SyncButton {
+                        canSync: PeopleEngine.canSync
+                        syncing: PeopleEngine.syncing
+                        onClicked: PeopleEngine.refresh()
+                    }
+                    RibbonDivider {}
+                    WorkOfflineButton {}
+                    Item {
+                        Layout.fillWidth: true
+                    }
+                }
+
                 // View
                 RowLayout {
                     visible: ribbon.current === "view"

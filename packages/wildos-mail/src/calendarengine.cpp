@@ -1,4 +1,5 @@
 #include "calendarengine.h"
+#include "workoffline.h"
 #include "reminders.h"
 #include "formats.h"
 #include "microsoftsignin.h"
@@ -203,6 +204,12 @@ CalendarEngine::CalendarEngine(QObject *parent)
     m_syncHold.setSingleShot(true);
     m_syncHold.setInterval(700);
     connect(&m_syncHold, &QTimer::timeout, this, &CalendarEngine::syncingChanged);
+    // Back online: catch up now rather than at the next timed sync.
+    connect(WorkOffline::instance(), &WorkOffline::activeChanged, this, [this]() {
+        if (!WorkOffline::instance()->active()) {
+            refresh();
+        }
+    });
     const QString zoneId = QSettings().value(QStringLiteral("calendar/timeZone")).toString();
     m_zone = zoneId.isEmpty() ? QTimeZone::systemTimeZone() : QTimeZone(zoneId.toUtf8());
     const QByteArray second = QSettings().value(QStringLiteral("calendar/secondTimeZone")).toString().toUtf8();
@@ -1852,6 +1859,9 @@ void CalendarEngine::refresh()
 
 void CalendarEngine::startRefresh(EClient *client)
 {
+    if (WorkOffline::instance()->active()) {
+        return;
+    }
     if (m_syncing++ == 0) {
         m_syncHold.start();
         Q_EMIT syncingChanged();

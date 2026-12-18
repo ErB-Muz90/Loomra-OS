@@ -43,6 +43,7 @@
 #include "camelsession.h"
 #include "focused.h"
 #include "searchindex.h"
+#include "workoffline.h"
 
 #include <gio/gio.h>
 
@@ -445,11 +446,17 @@ MailEngine::MailEngine(QObject *parent)
 
     if (QNetworkInformation::loadBackendByFeatures(QNetworkInformation::Feature::Reachability)) {
         auto *info = QNetworkInformation::instance();
-        m_online = info->reachability() != QNetworkInformation::Reachability::Disconnected;
+        m_networkUp = info->reachability() != QNetworkInformation::Reachability::Disconnected;
         connect(info, &QNetworkInformation::reachabilityChanged, this, [this](QNetworkInformation::Reachability r) {
-            setOnline(r != QNetworkInformation::Reachability::Disconnected);
+            m_networkUp = r != QNetworkInformation::Reachability::Disconnected;
+            updateOnline();
         });
     }
+    m_online = m_networkUp && !WorkOffline::instance()->active();
+    if (WorkOffline::instance()->active()) {
+        camel_session_set_online(Session::instance().camel(), FALSE);
+    }
+    connect(WorkOffline::instance(), &WorkOffline::activeChanged, this, &MailEngine::applyWorkOffline);
 
     connect(&m_store, &AccountStore::changed, this, &MailEngine::accountsChanged);
     for (const Account &account : m_store.accounts()) {
@@ -878,6 +885,37 @@ void MailEngine::setSyncStatus(const QString &status)
     if (status != m_syncStatus) {
         m_syncStatus = status;
         Q_EMIT syncStatusChanged();
+    }
+}
+
+void MailEngine::updateOnline()
+{
+    setOnline(m_networkUp && !WorkOffline::instance()->active());
+}
+
+// Going offline by choice, the accounts are still connected, and IMAP IDLE
+// keeps each connection open: every store is taken offline, which closes
+// it, and stays so until connectAccount brings it back.
+void MailEngine::applyWorkOffline()
+{
+    updateOnline();
+    if (!WorkOffline::instance()->active()) {
+        return;
+    }
+    QMutexLocker lock(&m_folderLock);
+    for (const Live &live : std::as_const(m_live)) {
+        if (!live.store) {
+            continue;
+        }
+        CamelOfflineStore *store = CAMEL_OFFLINE_STORE(live.store);
+        g_object_ref(store);
+        run([store]() {
+            // Turned off again before this ran: connectAccount has it.
+            if (WorkOffline::instance()->active()) {
+                camel_offline_store_set_online_sync(store, FALSE, nullptr, nullptr);
+            }
+            g_object_unref(store);
+        });
     }
 }
 
