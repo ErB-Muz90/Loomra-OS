@@ -1,10 +1,12 @@
 import QtQuick
 import QtQuick.Layouts
+import WildOS.Settings
 import WildOS.UI as UI
 
 // What one or more Wild OS builds changed, under New, Improved and Fixed,
 // one short line each. A computer several builds behind gets every build's
 // lines together. Past `limit` lines the rest wait behind "Show all".
+// A line about a new setting carries a link that opens it.
 ColumnLayout {
     id: notes
 
@@ -12,6 +14,11 @@ ColumnLayout {
     property var builds: []
     property int limit: 6
     property bool expanded: false
+    // Whether a line about a new setting gets a link to it.
+    property bool links: true
+
+    // A link was followed, for a dialog around the notes to close.
+    signal opened()
 
     readonly property var sections: [
         { category: "new", title: qsTr("New") },
@@ -91,14 +98,33 @@ ColumnLayout {
                         lineHeight: 1.35
                     }
 
-                    UI.Label {
+                    ColumnLayout {
                         Layout.fillWidth: true
-                        text: line.modelData.text
-                        size: 13
-                        color: UI.Style.inkStatus
-                        lineHeight: 1.35
-                        wrapMode: Text.Wrap
-                        elide: Text.ElideNone
+                        spacing: 0
+
+                        UI.Label {
+                            Layout.fillWidth: true
+                            text: line.modelData.text
+                            size: 13
+                            color: UI.Style.inkStatus
+                            lineHeight: 1.35
+                            wrapMode: Text.Wrap
+                            elide: Text.ElideNone
+                        }
+
+                        // A line about a new setting leads straight to it,
+                        // named the way the page's own title bar reads.
+                        UI.LinkButton {
+                            readonly property string target: Pages.resolve(line.modelData.settings || "")
+                            Layout.leftMargin: -4
+                            visible: notes.links && (line.modelData.settings || "").length > 0 && Pages.exists(target)
+                            text: visible ? Pages.trail(target).map(id => Pages.page(id).title).join(" > ") : ""
+                            Accessible.name: qsTr("Open %1 in Settings").arg(Pages.page(target) ? Pages.page(target).title : "")
+                            onClicked: {
+                                notes.opened();
+                                Navigator.openSetting(target, line.modelData.setting || "");
+                            }
+                        }
                     }
                 }
             }

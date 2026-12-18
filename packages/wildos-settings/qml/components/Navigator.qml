@@ -17,4 +17,13 @@ QtObject {
             window.openPage(id);
         }
     }
+
+    // Opens a page scrolled to one of its settings and lights it, as a
+    // search result does. setting is the row's English title, as the page
+    // writes it, so it is matched in the display language.
+    function openSetting(id, setting) {
+        if (window) {
+            window.openSetting(id, setting);
+        }
+    }
 }

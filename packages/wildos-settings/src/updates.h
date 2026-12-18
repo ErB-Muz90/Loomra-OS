@@ -66,7 +66,9 @@ class Updates : public QObject
     Q_PROPERTY(int pendingBuild READ pendingBuild NOTIFY updatesChanged)
     // What each recent build changed, newest first, from notes.json on the
     // update site: {build, date, items: [{category, text}]}, category new,
-    // improved or fixed. Empty when it could never be fetched.
+    // improved or fixed, and for a line about a new setting the Settings
+    // page it is on (settings) and its row there (setting). Empty when it
+    // could never be fetched.
     Q_PROPERTY(QVariantList notes READ notes NOTIFY notesChanged)
 
 public:

@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Layouts
-import QtQuick.Templates as T
 import WildOS.Settings
 import WildOS.UI as UI
 
@@ -214,8 +213,6 @@ PageScroll {
         ? Updates.notesBetween(Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1, Updates.pendingBuild) : []
     readonly property string pendingSummary: Updates.notes, Updates.pendingBuild > 0
         ? Updates.summary(Updates.installedBuild > 0 ? Updates.installedBuild : Updates.pendingBuild - 1, Updates.pendingBuild) : ""
-    // The builds this computer has had, newest first, for "What's new".
-    readonly property var installedNotes: Updates.notes.filter(b => b.build <= Updates.installedBuild).slice(0, 10)
     readonly property int newestRelease: Updates.history.findIndex(e => e.kind === "update" && e.succeeded && e.packages.some(n => n.startsWith("wildos")))
 
     function sentence(text) {
@@ -647,19 +644,26 @@ PageScroll {
 
                         UI.LinkButton {
                             anchors.verticalCenter: parent.verticalCenter
-                            visible: index === page.newestRelease && page.installedNotes.length > 0
+                            visible: index === page.newestRelease && WhatsNew.builds.length > 0
                             text: qsTr("What's new")
-                            onClicked: notesDialog.open()
+                            onClicked: Navigator.open("whatsnew")
                         }
                     }
                 }
 
                 UI.SettingRow {
-                    visible: page.installedNotes.length > 0
+                    visible: WhatsNew.builds.length > 0
                     title: qsTr("What's new in Wild OS")
-                    description: page.installedNotes.length > 0 ? qsTr("You have build %1. See what recent builds changed.").arg(Updates.installedBuild) : ""
+                    description: WhatsNew.builds.length > 0 ? qsTr("You have build %1. See what recent builds changed.").arg(Updates.installedBuild) : ""
                     chevron: true
-                    onClicked: notesDialog.open()
+                    onClicked: Navigator.open("whatsnew")
+
+                    // Until What's new has been opened since the update.
+                    UI.Chip {
+                        anchors.verticalCenter: parent.verticalCenter
+                        visible: WhatsNew.unseen
+                        text: qsTr("New")
+                    }
                 }
 
                 UI.SettingRow {
@@ -694,71 +698,5 @@ PageScroll {
 
     GoBackDialog {
         id: goBackDialog
-    }
-
-    UI.Dialog {
-        id: notesDialog
-        title: qsTr("What's new in Wild OS")
-        text: qsTr("You have build %1. Newest first.").arg(Updates.installedBuild)
-
-        Flickable {
-            id: notesScroll
-            Layout.fillWidth: true
-            Layout.preferredHeight: Math.min(contentHeight, 440)
-            contentHeight: notesColumn.implicitHeight
-            clip: true
-            boundsBehavior: Flickable.StopAtBounds
-            T.ScrollBar.vertical: UI.ScrollBar {}
-
-            ColumnLayout {
-                id: notesColumn
-                width: notesScroll.width - 12
-                spacing: 20
-
-                Repeater {
-                    model: notesDialog.visible ? page.installedNotes : []
-
-                    ColumnLayout {
-                        id: buildNotes
-                        required property var modelData
-                        Layout.fillWidth: true
-                        spacing: 8
-
-                        UI.Label {
-                            Layout.fillWidth: true
-                            text: Format.isValid(buildNotes.modelData.date)
-                                ? qsTr("Build %1, %2").arg(buildNotes.modelData.build).arg(Format.dayText(buildNotes.modelData.date))
-                                : qsTr("Build %1").arg(buildNotes.modelData.build)
-                            size: 15
-                            font.weight: UI.Style.weightSemiBold
-                            Accessible.role: Accessible.Heading
-                        }
-
-                        BuildNotes {
-                            Layout.fillWidth: true
-                            visible: buildNotes.modelData.items.length > 0
-                            builds: [buildNotes.modelData]
-                            limit: 4
-                        }
-
-                        UI.Label {
-                            Layout.fillWidth: true
-                            visible: buildNotes.modelData.items.length === 0
-                            text: qsTr("Small changes under the surface.")
-                            size: 13
-                            color: UI.Style.inkStatus
-                        }
-                    }
-                }
-            }
-        }
-
-        buttons: [
-            UI.Button {
-                text: qsTr("Close")
-                kind: "primary"
-                onClicked: notesDialog.close()
-            }
-        ]
     }
 }

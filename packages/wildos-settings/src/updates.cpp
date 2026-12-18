@@ -1489,9 +1489,23 @@ bool Updates::readNotes(const QByteArray &json)
             const QJsonObject item = entry.toObject();
             const QString category = item.value(QStringLiteral("category")).toString();
             const QString text = item.value(QStringLiteral("text")).toString().trimmed();
-            if (!text.isEmpty() && categories.contains(category)) {
-                items.append(QVariantMap{{QStringLiteral("category"), category}, {QStringLiteral("text"), text}});
+            if (text.isEmpty() || !categories.contains(category)) {
+                continue;
             }
+            QVariantMap line{{QStringLiteral("category"), category}, {QStringLiteral("text"), text}};
+            // A line about a new setting names the Settings page it is on
+            // and, if it helps, the row there, so What's new can open it.
+            // Only a plain page id is taken: the file comes off the network.
+            static const QRegularExpression pageId(QStringLiteral("^[a-z0-9-]{1,40}$"));
+            const QString page = item.value(QStringLiteral("settings")).toString();
+            if (pageId.match(page).hasMatch()) {
+                line.insert(QStringLiteral("settings"), page);
+                const QString setting = item.value(QStringLiteral("setting")).toString().trimmed();
+                if (!setting.isEmpty() && setting.size() <= 80) {
+                    line.insert(QStringLiteral("setting"), setting);
+                }
+            }
+            items.append(line);
         }
         notes.append(QVariantMap{
             {QStringLiteral("build"), number},

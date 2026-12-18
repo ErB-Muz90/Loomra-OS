@@ -164,6 +164,17 @@ UI.AppWindow {
         }
     }
 
+    function openSetting(id, setting) {
+        const key = Pages.resolve(id);
+        openPage(key);
+        const page = Pages.all[key];
+        if (setting && page && page.component) {
+            revealQuery = qsTranslate(page.component, setting);
+            revealTries = 0;
+            revealTimer.restart();
+        }
+    }
+
     function openResult(index) {
         const ids = searchFound.ids;
         if (ids.length > 0) {
@@ -506,6 +517,7 @@ UI.AppWindow {
                     iconName: Pages.page(modelData).icon
                     text: Pages.page(modelData).title
                     current: Pages.category(window.currentId) === modelData
+                    badge: modelData === "update" && WhatsNew.unseen
                     onClicked: window.openPage(modelData)
                 }
             }

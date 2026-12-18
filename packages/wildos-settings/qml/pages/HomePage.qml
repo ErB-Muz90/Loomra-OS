@@ -177,17 +177,23 @@ PageScroll {
             Layout.fillWidth: true
             Layout.maximumWidth: 210
             Layout.preferredWidth: 210
-            iconName: "update"
-            iconColor: Updates.updates.length > 0 ? UI.Style.accent : UI.Style.iconInk
+            // After an update with something to say, and until What's new
+            // has been opened, the line says so and leads there.
+            readonly property bool news: Updates.updates.length === 0 && WhatsNew.unseen
+            iconName: news ? "star" : "update"
+            iconColor: Updates.updates.length > 0 || news ? UI.Style.accent : UI.Style.iconInk
             title: Updates.updates.length > 0
                 ? (Updates.updates.length === 1 ? qsTr("1 update ready") : qsTr("%1 updates ready").arg(Updates.updates.length))
                 : qsTr("Up to date")
             caption: {
+                if (news) {
+                    return qsTr("See what's new in build %1").arg(WhatsNew.latest);
+                }
                 page.now;
                 const when = Format.ago(Updates.lastChecked);
                 return when.length > 0 ? qsTr("Last checked %1").arg(when) : qsTr("Not checked yet");
             }
-            onClicked: Navigator.open("update")
+            onClicked: Navigator.open(news ? "whatsnew" : "update")
         }
     }
 

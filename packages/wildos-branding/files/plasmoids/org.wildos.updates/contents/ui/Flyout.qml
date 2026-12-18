@@ -270,5 +270,15 @@ FocusScope {
             text: qsTr("Open Updates settings")
             onClicked: flyout.updates.openUpdates()
         }
+
+        // What the builds installed here changed, with links to any new
+        // settings (Settings > Updates > What's new).
+        UI.LinkButton {
+            anchors.right: parent.right
+            anchors.rightMargin: Metrics.pad - 4
+            anchors.verticalCenter: parent.verticalCenter
+            text: qsTr("What's new")
+            onClicked: flyout.updates.openSettings("whatsnew")
+        }
     }
 }

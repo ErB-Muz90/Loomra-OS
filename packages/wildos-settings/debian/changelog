@@ -1,3 +1,17 @@
+wildos-settings (0.1.256) trixie; urgency=medium
+
+  * Personalisation > Taskbar has Taskbar corner icons: switches for the
+    Security, Updates, linked phone and arranged windows icons, as
+    Windows 11 lets its own corner icons be hidden (#281).
+  * Updates > What's new is a page of its own: what the builds installed
+    here changed, newest first, with a link straight to any new setting
+    a line talks about. A dot on Updates in the sidebar and a line on
+    Home say there is something new after an update, until the page is
+    opened. It replaces the What's new dialog (#281).
+  * Italian for the new strings.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:20:00 +0000
+
 wildos-settings (0.1.255) trixie; urgency=medium
 
   * Keyboard > Keys: After Print Screen takes a screenshot, show a

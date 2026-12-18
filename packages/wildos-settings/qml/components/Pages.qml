@@ -180,7 +180,7 @@ QtObject {
             keywords: "screen saver screensaver idle wallpapers photos pictures slideshow aurora mist matrix hive warp wild os blank black screen oled burn in password lock come back preview" },
         "taskbar": { title: QT_TR_NOOP("Taskbar"), parent: "personalisation", icon: "taskbar", component: "TaskbarPage",
             description: QT_TR_NOOP("Hiding the taskbar, End task, Windows mode status"),
-            keywords: "taskbar panel auto hide autohide hide taskbar clock seconds full date battery percentage show desktop peek end task kill force close force quit not responding frozen hung windows mode status virtual machine widget widgets network speed traffic monitor plasmoid unlock taskbar taskbar size small taskbar large taskbar bigger taskbar smaller taskbar resize taskbar taller shorter height dock size small icons big icons task view button hide task view divider separator line taskbar items" },
+            keywords: "taskbar panel auto hide autohide hide taskbar clock seconds full date battery percentage show desktop peek end task kill force close force quit not responding frozen hung windows mode status virtual machine widget widgets network speed traffic monitor plasmoid unlock taskbar taskbar size small taskbar large taskbar bigger taskbar smaller taskbar resize taskbar taller shorter height dock size small icons big icons task view button hide task view divider separator line taskbar items taskbar corner icons system tray icons tray icons notification area hide icons show icons security icon shield icon updates icon update icon phone icon arranged windows icon hidden icons overflow" },
         "topbar": { title: QT_TR_NOOP("Top bar"), parent: "personalisation", icon: "topbar", component: "TopBarPage",
             description: QT_TR_NOOP("Shortcuts, what is playing and live readings along the top"),
             keywords: "top bar topbar menu bar menubar status bar second bar second panel top panel panel at the top bar at the top mac gnome shortcuts launcher pinned folder clipboard capture screenshot now playing music media controls processor cpu memory ram graphics gpu usage network speed disk battery second clock world clock time zone weather cooler liquid temperature readings monitor meters stats hide auto hide autohide left right vertical compact slim glass clear transparent edit customise customize" },
@@ -324,7 +324,10 @@ QtObject {
             keywords: "activity history recent files recently opened documents clear history forget" },
 
         "update": { title: QT_TR_NOOP("Updates"), icon: "update", component: "UpdatePage",
-            keywords: "update updates upgrade patch security updates check for updates install windows update update channel beta stable whats new release notes restart pause pause updates resume updates install automatically automatic updates active hours restart time" }
+            keywords: "update updates upgrade patch security updates check for updates install windows update update channel beta stable whats new release notes restart pause pause updates resume updates install automatically automatic updates active hours restart time" },
+        "whatsnew": { title: QT_TR_NOOP("What's new"), parent: "update", icon: "star", component: "WhatsNewPage",
+            description: QT_TR_NOOP("What the latest updates changed, with links to new settings"),
+            keywords: "whats new what's new new features news changes changelog change log release notes patch notes build notes latest update recent updates new settings new options what changed improvements fixes" }
     })
 
     // The pages as shown: title and description in the display language.
@@ -366,6 +369,8 @@ QtObject {
         "time-language": "time",
         "windows-apps": "windowsapps",
         "updates": "update",
+        "whats-new": "whatsnew",
+        "release-notes": "whatsnew",
         // The Updates icon on the taskbar's Install button: the page, which
         // then installs what is waiting.
         "update-install": "update",

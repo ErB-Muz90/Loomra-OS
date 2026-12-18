@@ -12,6 +12,9 @@ T.AbstractButton {
 
     property string iconName
     property bool current: false
+    // A small accent dot after the label, for something new on the page
+    // (What's new after an update).
+    property bool badge: false
 
     implicitHeight: Math.max(38, label.implicitHeight + 16)
     width: parent ? parent.width : implicitWidth
@@ -20,6 +23,7 @@ T.AbstractButton {
     focusPolicy: Qt.StrongFocus
     Accessible.role: Accessible.PageTab
     Accessible.name: text
+    Accessible.description: badge ? qsTr("Something new to see") : ""
     Accessible.selected: current
 
     background: Rectangle {
@@ -62,6 +66,15 @@ T.AbstractButton {
                 anchors.verticalCenter: parent.verticalCenter
                 text: item.text
                 color: item.down ? UI.Style.inkPressed : UI.Style.ink
+            }
+
+            Rectangle {
+                visible: item.badge
+                anchors.verticalCenter: parent.verticalCenter
+                width: 7
+                height: 7
+                radius: 3.5
+                color: UI.Style.accent
             }
         }
     }
