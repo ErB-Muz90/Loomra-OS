@@ -16,8 +16,10 @@
 #include <QJsonObject>
 #include <QThread>
 
+#include <cerrno>
 #include <grp.h>
 #include <pwd.h>
+#include <signal.h>
 #include <unistd.h>
 
 namespace
@@ -26,6 +28,10 @@ const QString objectPath = QStringLiteral("/org/wildos/PolicyKit1/Authentication
 constexpr int triesBeforeWait = 3;
 constexpr int triesBeforeNo = 6;
 constexpr int waitLength = 30;
+// pam_unix waits two seconds, give or take a quarter, before a wrong
+// password fails; a failure well inside that never reached it.
+constexpr int quickFailureMs = 1000;
+constexpr int brokenRunsBeforeStop = 3;
 
 QString fullNameOf(const passwd *pw)
 {
@@ -49,6 +55,16 @@ Agent::Agent(QObject *parent)
     m_retry.setSingleShot(true);
     m_retry.setInterval(5000);
     connect(&m_retry, &QTimer::timeout, this, &Agent::start);
+    // polkit's agent library registers again by itself when polkitd comes
+    // back, but every request it was holding went with the old one.
+    m_polkitWatcher.setConnection(QDBusConnection::systemBus());
+    m_polkitWatcher.addWatchedService(QStringLiteral("org.freedesktop.PolicyKit1"));
+    m_polkitWatcher.setWatchMode(QDBusServiceWatcher::WatchForOwnerChange);
+    connect(&m_polkitWatcher, &QDBusServiceWatcher::serviceOwnerChanged, this, [this](const QString &, const QString &oldOwner, const QString &) {
+        if (!oldOwner.isEmpty()) {
+            polkitGone();
+        }
+    });
 }
 
 Agent::~Agent()
@@ -112,9 +128,66 @@ bool Agent::initiateAuthenticationFinish()
     return true;
 }
 
+// polkit-qt does not say which request polkit called off. With one
+// showing and none waiting it is that one. Otherwise it is the ones whose
+// app has gone; failing that, all of them are closed, since a request
+// polkit no longer holds turns down every password and the apps can ask
+// again.
 void Agent::cancelAuthentication()
 {
-    cancel();
+    if (m_queue.isEmpty()) {
+        cancel();
+        return;
+    }
+    const bool activeGone = m_active && askerGone(m_request);
+    const qsizetype waiting = m_queue.size();
+    completeQueued(&Agent::askerGone);
+    if (activeGone) {
+        cancel();
+    } else if (m_queue.size() == waiting) {
+        completeQueued([](const Request &) { return true; });
+        cancel();
+    }
+}
+
+void Agent::completeQueued(const std::function<bool(const Request &)> &which)
+{
+    QQueue<Request> keep;
+    while (!m_queue.isEmpty()) {
+        Request request = m_queue.dequeue();
+        if (which(request)) {
+            if (request.result) {
+                request.result->setCompleted();
+            }
+        } else {
+            keep.enqueue(request);
+        }
+    }
+    m_queue = keep;
+}
+
+// The program that asked polkit, or failing that the one it asked for, has
+// exited. A process of another account still answers kill() with EPERM.
+bool Agent::askerGone(const Request &request)
+{
+    QString pid = request.details.value(QStringLiteral("polkit.caller-pid"));
+    if (pid.isEmpty()) {
+        pid = request.details.value(QStringLiteral("polkit.subject-pid"));
+    }
+    bool ok = false;
+    const int number = pid.toInt(&ok);
+    return ok && number > 0 && ::kill(number, 0) != 0 && errno == ESRCH;
+}
+
+void Agent::polkitGone()
+{
+    completeQueued([](const Request &) { return true; });
+    if (m_active && !m_demo) {
+        if (m_request.result) {
+            m_request.result->setCompleted();
+        }
+        finish();
+    }
 }
 
 void Agent::begin(const Request &request)
@@ -122,6 +195,10 @@ void Agent::begin(const Request &request)
     m_request = request;
     m_cancelled = false;
     m_failures = 0;
+    m_quickFailures = 0;
+    m_brokenRuns = 0;
+    m_hasPending = false;
+    m_pending.clear();
     m_waitSeconds = 0;
     m_wait.stop();
     m_error.clear();
@@ -242,6 +319,8 @@ void Agent::startSession()
     dropSession();
     m_prompted = false;
     m_listening = false;
+    m_answered = false;
+    m_sessionMessage.clear();
     m_fingerEnd = FingerEnd::None;
     if (m_people.isEmpty()) {
         setError(tr("No account on this computer can allow this."));
@@ -258,11 +337,11 @@ void Agent::startSession()
         }
         m_prompted = true;
         m_promptEcho = echo;
+        m_brokenRuns = 0;
         if (m_hasPending) {
             m_hasPending = false;
-            m_session->setResponse(m_pending);
+            answer(m_pending);
             m_pending.clear();
-            m_prompted = false;
         } else {
             listen();
         }
@@ -441,6 +520,9 @@ void Agent::onMessage(const QString &text, bool error)
         return;
     }
     if (!text.contains(QLatin1String("finger"), Qt::CaseInsensitive) && !text.contains(QLatin1String("Verification"))) {
+        if (!text.contains(QLatin1String("Authentication failure"), Qt::CaseInsensitive)) {
+            m_sessionMessage = text;
+        }
         setError(text);
         return;
     }
@@ -563,10 +645,56 @@ void Agent::onCompleted(bool gained)
         startSession();
         return;
     }
-    ++m_failures;
+    m_info.clear();
+    if (!m_answered) {
+        // The helper ended before it was given anything: polkit's side
+        // failed, not the person. Started again a few times, then left for
+        // the next Yes, with any password already typed kept for it.
+        ++m_brokenRuns;
+        m_error = !m_sessionMessage.isEmpty() ? m_sessionMessage : tr("Wild OS couldn't check passwords just now. Select Yes to try again.");
+        dropSession();
+        if (m_brokenRuns < brokenRunsBeforeStop) {
+            const int serial = m_serial;
+            QTimer::singleShot(1000, this, [this, serial] {
+                if (m_active && serial == m_serial && !m_session) {
+                    startSession();
+                }
+            });
+        } else {
+            m_busy = false;
+            m_hasPending = false;
+            m_pending.clear();
+        }
+        Q_EMIT stateChanged();
+        return;
+    }
     m_busy = false;
     m_hasPending = false;
-    m_info.clear();
+    if (!m_answeredEmpty && m_answeredClock.elapsed() < quickFailureMs) {
+        // Not the password (see agent.h). An app that has gone needs no
+        // answer; otherwise the next try runs on a fresh helper, and a
+        // second one like it means polkit has let the request go.
+        if (askerGone(m_request)) {
+            if (m_request.result) {
+                m_request.result->setCompleted();
+            }
+            finish();
+            return;
+        }
+        ++m_quickFailures;
+        if (!m_sessionMessage.isEmpty()) {
+            m_error = m_sessionMessage;
+        } else if (m_quickFailures >= 2) {
+            m_error = tr("This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.");
+        } else {
+            m_error = tr("Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.");
+        }
+        Q_EMIT stateChanged();
+        startSession();
+        return;
+    }
+    m_quickFailures = 0;
+    ++m_failures;
     if (m_failures >= triesBeforeNo) {
         if (m_request.result) {
             m_request.result->setCompleted();
@@ -578,7 +706,9 @@ void Agent::onCompleted(bool gained)
         m_waitSeconds = waitLength;
         m_error = tr("Too many wrong tries.");
         m_wait.start();
-    } else if (m_error.isEmpty() || m_error.contains(QLatin1String("Authentication failure"), Qt::CaseInsensitive)) {
+    } else if (!m_sessionMessage.isEmpty()) {
+        m_error = m_sessionMessage;
+    } else {
         m_error = tr("That password isn't right. Try again.");
     }
     Q_EMIT stateChanged();
@@ -596,11 +726,15 @@ void Agent::finish()
     m_wait.stop();
     m_active = false;
     m_busy = false;
+    m_hasPending = false;
+    m_pending.clear();
     m_request = {};
     Q_EMIT stateChanged();
     Q_EMIT activeChanged();
     if (!m_queue.isEmpty()) {
         QTimer::singleShot(300, this, [this] {
+            // One whose app went while it waited would only be refused.
+            completeQueued(&Agent::askerGone);
             if (!m_active && !m_queue.isEmpty()) {
                 begin(m_queue.dequeue());
             }
@@ -654,12 +788,31 @@ void Agent::submit(const QString &password)
     m_info.clear();
     Q_EMIT stateChanged();
     if (m_session && m_prompted) {
-        m_prompted = false;
-        m_session->setResponse(password);
+        answer(password);
     } else {
         m_pending = password;
         m_hasPending = true;
+        // A helper that failed on its own was left for this Yes.
+        if (!m_session) {
+            m_brokenRuns = 0;
+            startSession();
+            if (!m_session) {
+                m_busy = false;
+                m_hasPending = false;
+                m_pending.clear();
+                Q_EMIT stateChanged();
+            }
+        }
     }
+}
+
+void Agent::answer(const QString &password)
+{
+    m_prompted = false;
+    m_answered = true;
+    m_answeredEmpty = password.isEmpty();
+    m_answeredClock.start();
+    m_session->setResponse(password);
 }
 
 void Agent::cancel()

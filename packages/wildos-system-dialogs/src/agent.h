@@ -7,11 +7,14 @@
 #include <PolkitQt1/Details>
 #include <PolkitQt1/Identity>
 
+#include <QDBusServiceWatcher>
 #include <QElapsedTimer>
 #include <QPointer>
 #include <QQueue>
 #include <QTimer>
 #include <QVariantList>
+
+#include <functional>
 
 // The Wild OS permission prompt: a polkit authentication agent in place of
 // KDE's, for the session it runs in. Polkit hands it a request (an action
@@ -24,7 +27,16 @@
 // it takes another; after six polkit is told no and the prompt closes, so
 // the app that asked is not left waiting for ever. Messages from the
 // password system itself (an account locked after too many tries, an
-// expired password) are shown as they come.
+// expired password) are shown as they come, and stay in place of "wrong
+// password" when that try fails.
+//
+// Not every no is a wrong password (#266). pam_unix holds a wrong password
+// for about two seconds before it answers, so a no that comes back sooner
+// was decided elsewhere: most often polkit had already called the request
+// off, and then every password would be turned down. Those are never
+// counted as wrong tries and say so in their own words, and a request
+// whose app has gone is closed. A helper that ends before it was given
+// anything is started again rather than counted.
 //
 // Fingerprints: Wild OS's PAM profile (wildos-desktop's
 // wildos-fingerprint) takes an empty password as "use my finger" for an
@@ -156,6 +168,10 @@ private:
     void checkFingerprint();
     void listen();
     void stopListening();
+    void answer(const QString &password);
+    void completeQueued(const std::function<bool(const Request &)> &which);
+    void polkitGone();
+    static bool askerGone(const Request &request);
 
     QQueue<Request> m_queue;
     Request m_request;
@@ -171,6 +187,15 @@ private:
     bool m_demo = false;
     QString m_pending;
     bool m_hasPending = false;
+    // The typed password has gone to this session's helper.
+    bool m_answered = false;
+    bool m_answeredEmpty = false;
+    QElapsedTimer m_answeredClock;
+    // What the password system said during this session's try.
+    QString m_sessionMessage;
+    // Tries in a row that failed without a wrong password.
+    int m_quickFailures = 0;
+    int m_brokenRuns = 0;
     int m_failures = 0;
     int m_waitSeconds = 0;
     int m_serial = 0;
@@ -189,4 +214,5 @@ private:
     Verdict m_verdict;
     QTimer m_wait;
     QTimer m_retry;
+    QDBusServiceWatcher m_polkitWatcher;
 };

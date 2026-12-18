@@ -95,6 +95,18 @@
             <source>Touch your security key.</source>
             <translation>உங்கள் பாதுகாப்புச் சாவியைத் தொடவும்.</translation>
         </message>
+        <message>
+            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>AutoPlayCard</name>

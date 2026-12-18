@@ -3,6 +3,11 @@ wildos-system-dialogs (0.1.48) trixie; urgency=medium
   * The permission prompt, the install card and every other system dialog
     open on the screen you are using, the one with the pointer, instead
     of the first screen in the hardware list. The prompt dims the others.
+  * The permission prompt no longer says a right password is wrong when
+    polkit had already let the request go: such tries are not counted,
+    say so in their own words, and a request whose app has gone closes.
+    Messages from the password system, such as a locked account, stay in
+    place of "wrong password".
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:22 +0000
 
