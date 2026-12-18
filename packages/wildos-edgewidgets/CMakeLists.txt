@@ -24,7 +24,8 @@ qt_add_library(wildos-edgewidgets SHARED)
 set_target_properties(wildos-edgewidgets PROPERTIES OUTPUT_NAME wildos-edgewidgets-core)
 
 file(GLOB CORE_QML RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} qml/core/*.qml)
-set_source_files_properties(qml/core/EdgeMetrics.qml qml/core/EdgeLocale.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+set_source_files_properties(qml/core/EdgeMetrics.qml qml/core/EdgeLocale.qml qml/widgets/notifications/NotificationFeed.qml
+    PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 # Each widget folder holds a Widget.qml, so the files are compiled into the
 # module but kept out of its qmldir, where the names would clash. The core
