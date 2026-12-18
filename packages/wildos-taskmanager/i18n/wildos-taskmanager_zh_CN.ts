@@ -1492,11 +1492,11 @@
         </message>
         <message>
             <source>Memory in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows 中的内存</translation>
         </message>
         <message>
             <source>Taken from this PC</source>
-            <translation type="unfinished" />
+            <translation>取自这台电脑</translation>
         </message>
     </context>
     <context>

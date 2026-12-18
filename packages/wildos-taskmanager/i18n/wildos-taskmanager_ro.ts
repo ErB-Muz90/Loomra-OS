@@ -1492,11 +1492,11 @@
         </message>
         <message>
             <source>Memory in Windows</source>
-            <translation type="unfinished" />
+            <translation>Memorie în Windows</translation>
         </message>
         <message>
             <source>Taken from this PC</source>
-            <translation type="unfinished" />
+            <translation>Preluată de la acest PC</translation>
         </message>
     </context>
     <context>

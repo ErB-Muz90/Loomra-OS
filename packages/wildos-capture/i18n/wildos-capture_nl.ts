@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Schermopname is nu niet beschikbaar.</translation>
+            <translation>Schermopname is nu niet beschikbaar.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>De opname kon niet worden opgeslagen.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Schermafbeelding gekopieerd naar klembord en opgeslagen</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Schermafbeelding gekopieerd naar klembord</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Selecteer hier om de afbeelding te markeren en te delen.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Markeren</translation>
+            <translation>Markeren</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 van %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Na een schermafbeelding</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Een melding weergeven</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>De editor meteen openen</translation>
         </message>
     </context>
 </TS>

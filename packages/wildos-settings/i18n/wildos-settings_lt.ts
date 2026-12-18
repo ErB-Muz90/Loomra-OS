@@ -3416,7 +3416,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti %1 nustatymuose</translation>
         </message>
     </context>
     <context>
@@ -7152,7 +7152,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Ši „NVIDIA“ tvarkyklės versija nepalaiko šios vaizdo plokštės, todėl tvarkyklė nebuvo pakeista.</translation>
         </message>
     </context>
     <context>
@@ -7295,31 +7295,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Įdiegta dabar. 550 versija tokia, kokią pateikia „Debian“, ir „Wild OS“ jos šiai plokštei nebesiūlo: joje daugiau klaidų, ypač su VSync. Išjungus VSync žaidimai gali mirgėti ir plyšti, o per „Xwayland“ veikiantys žaidimai, pavyzdžiui, „Minecraft Java Edition“, viso ekrano režimu gali strigti. Aukščiau esanti paties „NVIDIA“ versija tai ištaiso.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Greitesnė žaidimuose ir 3D nei atvirojo kodo tvarkyklė. 550 versija tokia, kokią pateikia „Debian“, vienintelė šiai plokštei siūloma „NVIDIA“ tvarkyklė. Joje daugiau klaidų nei paties „NVIDIA“ versijoje, ypač su VSync: išjungus VSync žaidimai gali mirgėti ir plyšti, o per „Xwayland“ veikiantys žaidimai, pavyzdžiui, „Minecraft Java Edition“, viso ekrano režimu gali strigti. Įjungus VSync žaidimo nustatymuose išvengiama daugumos šių problemų.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Nė viena „Wild OS“ siūloma versija nepalaiko šios plokštės, todėl ji negali jos naudoti.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Dabartinės „NVIDIA“ tvarkyklės šios plokštės nebepalaiko, todėl jai skirta atvirojo kodo tvarkyklė. Ji veikia su darbalaukiu, vaizdo įrašais ir lengvesniais žaidimais.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Perjungti į paties „NVIDIA“ versiją, %1 versija</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Įdiegti „Debian“ „NVIDIA“ tvarkyklę</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>„NVIDIA“ tvarkyklės tiesiai iš „NVIDIA“. Žemiau pasirinkite versiją: išvardytos tik tos, kurios palaiko šią plokštę. Jos atnaujinimai pateikiami kartu su „Wild OS“ naujinimais.</translation>
         </message>
     </context>
     <context>
@@ -9593,7 +9593,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Žiūrėti, kas naujo %1 versijoje</translation>
         </message>
     </context>
     <context>
@@ -10354,19 +10354,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Kai Print Screen padaro ekrano nuotrauką</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Taip pat galioja „Windows“ klavišui + Shift + S. Paveikslėlis nukopijuojamas ir išsaugomas abiem atvejais.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Rodyti pranešimą</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Iškart atidaryti rengyklę</translation>
         </message>
     </context>
     <context>
@@ -10513,6 +10513,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Išdėstymai kalboms, kuriomis rašote</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Tokia pati kaip ekrano kalba (%1)</translation>
         </message>
     </context>
     <context>
@@ -11171,7 +11175,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Yra kas nauja</translation>
         </message>
     </context>
     <context>
@@ -13150,11 +13154,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Kas naujo</translation>
+            <translation>Kas naujo</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Ką pakeitė naujausi naujinimai, su nuorodomis į naujus nustatymus</translation>
         </message>
     </context>
     <context>
@@ -20884,39 +20888,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Sauga</translation>
+            <translation>Sauga</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Skydas. Jis vis tiek rodomas, kai kam nors reikia jūsų dėmesio</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Naujinimai</translation>
+            <translation>Naujinimai</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Jis vis tiek rodomas, kol diegiamas naujinimas arba reikia paleisti iš naujo</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Susietas telefonas</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Jo baterija ir failai, kai telefonas susietas</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Išdėstyti langai</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Darbalaukio, kurio langai išdėstyti, maketas</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Užduočių juostos kampo piktogramos</translation>
         </message>
     </context>
     <context>
@@ -22267,7 +22271,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nauja</translation>
+            <translation>Nauja</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Naujinti ir išjungti</translation>
         </message>
     </context>
     <context>
@@ -22536,15 +22544,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Turite „Wild OS“ %1 versiją. Štai ką pakeitė naujausi naujinimai, naujausi viršuje. Jei naujinimas pridėjo nustatymą, jo nuoroda nuveda jus į jį.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Kol kas nėra ką rodyti</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Pastabos gaunamos iš „Wild OS“ naujinimų svetainės ir pasirodo, kai Nustatymai ją pasiekia.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22556,7 +22564,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nauja</translation>
+            <translation>Nauja</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23944,7 +23952,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 iš %2</translation>
+            <translation>%1 iš %2</translation>
         </message>
     </context>
     <context>

@@ -3416,7 +3416,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Otvori %1 u Postavkama</translation>
         </message>
     </context>
     <context>
@@ -7152,7 +7152,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Ova verzija NVIDIA upravljačkog programa ne podržava ovu grafičku karticu, pa upravljački program nije promijenjen.</translation>
         </message>
     </context>
     <context>
@@ -7295,31 +7295,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Instalirano. Verzija 550 kakvu isporučuje Debian, koju Wild OS za ovu karticu više ne nudi: ima više grešaka, osobito s VSync-om. Kad je VSync isključen, igre mogu treperiti i imati cijepanje slike, a igre koje rade preko Xwaylanda, poput igre Minecraft Java Edition, mogu se rušiti na cijelom zaslonu. NVIDIA-ina vlastita verzija iznad to rješava.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Brži u igrama i 3D-u od otvorenog upravljačkog programa. Verzija 550 kakvu isporučuje Debian, jedini NVIDIA upravljački program ponuđen za ovu karticu. Ima više grešaka od NVIDIA-ine vlastite verzije, osobito s VSync-om: kad je VSync isključen, igre mogu treperiti i imati cijepanje slike, a igre koje rade preko Xwaylanda, poput igre Minecraft Java Edition, mogu se rušiti na cijelom zaslonu. Uključivanje VSync-a u postavkama igre izbjegava većinu toga.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Nijedna verzija koju Wild OS nudi ne podržava ovu karticu, pa se ne može koristiti.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA-ini trenutačni upravljački programi više ne podržavaju ovu karticu, pa je za nju otvoreni upravljački program. Pokreće radnu površinu, video i lakše igre.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Prijeđi na NVIDIA-inu vlastitu verziju, verzija %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Instaliraj Debianov NVIDIA upravljački program</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA-ini upravljački programi, izravno od NVIDIA-e. Odaberite verziju u nastavku: navedene su samo one koje podržavaju ovu karticu. Ažuriranja unutar nje stižu uz ažuriranja sustava Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9593,7 +9593,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Pogledajte što je novo u verziji %1</translation>
         </message>
     </context>
     <context>
@@ -10354,19 +10354,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Nakon snimke zaslona tipkom Print Screen</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Vrijedi i za tipke Windows + Shift + S. Slika se u oba slučaja kopira i sprema.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Prikaži obavijest</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Odmah otvori uređivač</translation>
         </message>
     </context>
     <context>
@@ -10513,6 +10513,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Rasporedi za jezike na kojima tipkate</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Isto kao jezik prikaza (%1)</translation>
         </message>
     </context>
     <context>
@@ -11171,7 +11175,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Ima nešto novo za vidjeti</translation>
         </message>
     </context>
     <context>
@@ -13150,11 +13154,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Što je novo</translation>
+            <translation>Što je novo</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Što su promijenila posljednja ažuriranja, s poveznicama na nove postavke</translation>
         </message>
     </context>
     <context>
@@ -20884,39 +20888,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Sigurnost</translation>
+            <translation>Sigurnost</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Štit. I dalje se prikazuje kad nešto traži vašu pozornost</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Ažuriranja</translation>
+            <translation>Ažuriranja</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>I dalje se prikazuje dok se ažuriranje instalira ili kad je potrebno ponovno pokretanje</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Povezani telefon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Njegova baterija i datoteke, nakon povezivanja telefona</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Posloženi prozori</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Raspored radne površine s posloženim prozorima</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Ikone u kutu programske trake</translation>
         </message>
     </context>
     <context>
@@ -22267,7 +22271,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Novo</translation>
+            <translation>Novo</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Ažuriraj i isključi</translation>
         </message>
     </context>
     <context>
@@ -22536,15 +22544,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Imate verziju %1 sustava Wild OS. Evo što su promijenila posljednja ažuriranja, od najnovijeg. Ako je ažuriranje dodalo postavku, njezina poveznica vodi do nje.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Zasad nema ničega za prikaz</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Bilješke dolaze s web-mjesta za ažuriranja sustava Wild OS i pojavljuju se kad ih Postavke dohvate.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22556,7 +22564,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Novo</translation>
+            <translation>Novo</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23944,7 +23952,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 od %2</translation>
+            <translation>%1 od %2</translation>
         </message>
     </context>
     <context>

@@ -92,10 +92,6 @@
             <translation>วิดีโอ</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>เล่นต่อจาก %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>เริ่มใหม่</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>ไฟล์ทั้งหมด (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>กำลังเล่นจาก %1 ตำแหน่งที่คุณหยุดไว้</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>กำลังเล่นตั้งแต่ต้น</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>กลับไปที่ %1</translation>
         </message>
     </context>
     <context>

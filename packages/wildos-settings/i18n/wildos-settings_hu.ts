@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>%1 megnyitása a Beállításokban</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Az NVIDIA illesztőprogramjának ez a verziója nem támogatja ezt a videokártyát, ezért az illesztőprogram nem változott.</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Jelenleg telepítve. A Debian által szállított 550-es verzió, amelyet a Wild OS már nem kínál ehhez a kártyához, mert hibásabb, különösen VSync mellett. Kikapcsolt VSync esetén a játékok villoghatnak és szakadhatnak, az Xwayland alatt futó játékok, például a Minecraft Java Edition, pedig összeomolhatnak teljes képernyőn. A fent látható, NVIDIA-féle build ezt javítja.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Gyorsabb játékokban és 3D-ben, mint a nyílt illesztőprogram. A Debian által szállított 550-es verzió, az egyetlen NVIDIA-illesztőprogram, amely ehhez a kártyához elérhető. Hibásabb az NVIDIA saját buildjénél, különösen VSync mellett: kikapcsolt VSync esetén a játékok villoghatnak és szakadhatnak, az Xwayland alatt futó játékok, például a Minecraft Java Edition, pedig összeomolhatnak teljes képernyőn. A játék beállításaiban a VSync bekapcsolása a legtöbb problémát megoldja.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS által kínált verziók egyike sem támogatja ezt a kártyát, ezért nem használható.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Az NVIDIA jelenlegi illesztőprogramjai már nem támogatják ezt a kártyát, ezért ehhez a nyílt illesztőprogram való. Az asztalt, a videót és a könnyebb játékokat futtatja.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Váltás az NVIDIA saját buildjére, verzió: %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>A Debian NVIDIA-illesztőprogramjának telepítése</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Az NVIDIA illesztőprogramjai közvetlenül az NVIDIA-tól. Válassza ki lent a verziót, csak a kártyát támogatók szerepelnek a listán. A frissítések ezen belül a Wild OS frissítéseivel érkeznek.</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Újdonságok a(z) %1. buildben</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Ha a Print Screen képernyőképet készít</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>A Windows billentyű + Shift + S is működik. A kép mindkét esetben a vágólapra kerül, és el is mentődik.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Értesítés megjelenítése</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Szerkesztő megnyitása azonnal</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Kiosztások a gépeléshez használt nyelvekhez</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Megegyezik a megjelenítési nyelvvel (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Valami új látnivaló van</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Újdonságok</translation>
+            <translation>Újdonságok</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Mit változtattak a legutóbbi frissítések, az új beállításokra mutató hivatkozásokkal</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Biztonság</translation>
+            <translation>Biztonság</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>A pajzs. Akkor is megjelenik, ha valami odafigyelést igényel</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Frissítések</translation>
+            <translation>Frissítések</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Akkor is megjelenik, amíg frissítés települ vagy újraindítás szükséges</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Összekapcsolt telefon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Az akkumulátora és a fájljai, ha egy telefon össze van kapcsolva</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Elrendezett ablakok</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Az elrendezett ablakokat tartalmazó asztal elrendezése</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Tálca sarokikonjai</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Új</translation>
+            <translation>Új</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Frissítés és leállítás</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS %1. buildjét használja. Itt látható, mit változtattak a legutóbbi frissítések, a legújabbal kezdve. Ha egy frissítés új beállítást adott hozzá, a hivatkozása oda vezet.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Még nincs mit megjeleníteni</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>A jegyzetek a Wild OS frissítési webhelyéről érkeznek, és akkor jelennek meg, ha a Beállítások elérte azt.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Új</translation>
+            <translation>Új</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 / %2</translation>
+            <translation>%1 / %2</translation>
         </message>
     </context>
     <context>

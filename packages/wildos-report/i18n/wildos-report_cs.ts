@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Aby se video zobrazilo v problému, přetáhněte do pole také %1.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Aby se videa zobrazila v problému, přetáhněte do pole také %1.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Snímky obrazovky a videa</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, přes limit GitHubu 10 MB</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Zmenšit</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Nahrávání</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Nahrát video</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Vybrat video</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Nahrajte video, na kterém bude problém vidět, až na minutu. Vyberte, co se má nahrát, a pak nahrávání zastavte na panelu v horní části obrazovky.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Sem přetáhněte obrázky nebo videa</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Video, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Příprava</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Zmenšování</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Stále má přes 10 MB. Nahrajte kratší video nebo ho k problému připojte ze své složky.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>Soubor %1 má přes 10 MB, což je limit GitHubu pro videa. Vyberte pod ním možnost Zmenšit.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Váš popis a video</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Váš popis a videa</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Váš popis, snímky obrazovky a videa</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 video, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>Videa: %1, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Velikost hlášení %1 přesahuje limit GitHubu 25 MB. Odeberte video nebo ho zmenšete.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Videa</translation>
+            <translation>Videa</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Vybrat video</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>Tento soubor neobsahuje video</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>Video se nepodařilo přečíst</translation>
         </message>
     </context>
     <context>

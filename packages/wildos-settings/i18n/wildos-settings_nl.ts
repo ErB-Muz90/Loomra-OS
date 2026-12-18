@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>%1 openen in Instellingen</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Deze versie van het NVIDIA-stuurprogramma ondersteunt deze grafische kaart niet, dus het stuurprogramma is niet gewijzigd.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Nu geïnstalleerd. Versie 550 zoals Debian die levert, en die Wild OS niet meer aanbiedt voor deze kaart: ze bevat meer bugs, vooral met VSync. Met VSync uit kunnen games flikkeren en tearing vertonen, en games die via Xwayland draaien, zoals Minecraft Java Edition, kunnen in volledig scherm crashen. De eigen build van NVIDIA hierboven verhelpt dat.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Sneller in games en 3D dan het open stuurprogramma. Versie 550 zoals Debian die levert, het enige NVIDIA-stuurprogramma dat voor deze kaart wordt aangeboden. Het bevat meer bugs dan de eigen build van NVIDIA, vooral met VSync: met VSync uit kunnen games flikkeren en tearing vertonen, en games die via Xwayland draaien, zoals Minecraft Java Edition, kunnen in volledig scherm crashen. Als je VSync inschakelt in de instellingen van een game, voorkom je het meeste.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Geen van de versies die Wild OS aanbiedt ondersteunt deze kaart, dus de kaart kan het stuurprogramma niet gebruiken.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>De huidige stuurprogramma's van NVIDIA ondersteunen deze kaart niet meer, dus het open stuurprogramma is de juiste keuze. Het draait het bureaublad, video en lichtere games.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Overstappen op de eigen build van NVIDIA, versie %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Het NVIDIA-stuurprogramma van Debian installeren</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>De stuurprogramma's van NVIDIA, rechtstreeks van NVIDIA. Kies hieronder de versie: alleen de versies die deze kaart ondersteunen staan in de lijst. Updates binnen die versie komen mee met die van Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Bekijk wat er nieuw is in build %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Na een schermafbeelding met Print Screen</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Geldt ook voor Windows-logotoets + Shift + S. De afbeelding wordt in beide gevallen gekopieerd en opgeslagen.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Een melding weergeven</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>De editor meteen openen</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Indelingen voor de talen waarin je typt</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Hetzelfde als weergavetaal (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Er is iets nieuws te zien</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Wat is er nieuw</translation>
+            <translation>Wat is er nieuw</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Wat de laatste updates hebben gewijzigd, met koppelingen naar nieuwe instellingen</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Beveiliging</translation>
+            <translation>Beveiliging</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Het schild. Het verschijnt toch als iets je aandacht nodig heeft</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Updates</translation>
+            <translation>Updates</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Het verschijnt toch terwijl een update wordt geïnstalleerd of opnieuw opstarten nodig is</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Gekoppelde telefoon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>De batterij en bestanden, zodra een telefoon is gekoppeld</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Gerangschikte vensters</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>De indeling van een bureaublad waarvan de vensters zijn gerangschikt</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Hoekpictogrammen van de taakbalk</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nieuw</translation>
+            <translation>Nieuw</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Bijwerken en afsluiten</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Je hebt Wild OS build %1. Hier zie je wat de laatste updates hebben gewijzigd, de nieuwste eerst. Als een update een instelling heeft toegevoegd, brengt de koppeling je er rechtstreeks naartoe.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Nog niets om te tonen</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>De notities komen van de updatesite van Wild OS en verschijnen zodra Instellingen die heeft bereikt.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nieuw</translation>
+            <translation>Nieuw</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 van %2</translation>
+            <translation>%1 van %2</translation>
         </message>
     </context>
     <context>

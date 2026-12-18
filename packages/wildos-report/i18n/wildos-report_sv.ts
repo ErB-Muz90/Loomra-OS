@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Om du vill visa videon i ärendet drar du även %1 till rutan.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Om du vill visa videorna i ärendet drar du även %1 till rutan.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Skärmbilder och videor</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, över GitHubs gräns på 10 MB</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Gör mindre</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Spelar in</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Spela in en video</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Välj en video</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Spela in en video som visar problemet medan det händer, i upp till en minut. Välj vad som ska spelas in och stoppa sedan inspelningen från fältet högst upp på skärmen.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Släpp bilder eller videor här</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Video, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Förbereder</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Förminskar</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Den är fortfarande över 10 MB. Spela in en kortare video eller bifoga den till ärendet från din egen mapp.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1 är över GitHubs gräns på 10 MB för videor. Välj Gör mindre under den.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Din beskrivning och video</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Din beskrivning och dina videor</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Din beskrivning, skärmbilder och videor</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 video, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 videor, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Rapportens storlek är %1, över GitHubs gräns på 25 MB. Ta bort en video eller gör den mindre.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Videoklipp</translation>
+            <translation>Videor</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Välj en video</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>Den här filen innehåller ingen video</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>Det gick inte att läsa videon</translation>
         </message>
     </context>
     <context>

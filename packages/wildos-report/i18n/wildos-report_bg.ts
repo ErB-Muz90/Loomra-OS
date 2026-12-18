@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>За да се покаже видеоклипът в проблема, плъзнете и %1 в полето.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>За да се покажат видеоклиповете в проблема, плъзнете и %1 в полето.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Екранни снимки и видеоклипове</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, над 10 МБ на GitHub</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Намаляване</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Записва се</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Запис на видеоклип</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Избор на видеоклип</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Запишете видеоклип, за да покажете проблема в действие, до една минута. Изберете какво да се записва, след което спрете записа от лентата в горната част на екрана.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Пуснете тук изображения или видеоклипове</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Видеоклип, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Подготвяне</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Намаляване на размера</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Все още е над 10 МБ. Запишете по-кратък видеоклип или го прикачете към проблема от своята папка.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1 е над 10 МБ, които GitHub приема за видеоклипове. Изберете „Намаляване“ под него.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Вашето описание и видеоклипът</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Вашето описание и видеоклиповете</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Вашето описание, екранните снимки и видеоклиповете</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 видеоклип, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 видеоклипа, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Размерът на доклада е %1, над 25 МБ на GitHub. Премахнете видеоклип или го намалете.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Видеоклипове</translation>
+            <translation>Видеоклипове</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Избор на видеоклип</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>В този файл няма видеоклип</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>Видеоклипът не можа да се прочете</translation>
         </message>
     </context>
     <context>

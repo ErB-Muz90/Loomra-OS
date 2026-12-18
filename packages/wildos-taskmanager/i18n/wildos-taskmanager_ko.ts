@@ -1492,11 +1492,11 @@
         </message>
         <message>
             <source>Memory in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows의 메모리</translation>
         </message>
         <message>
             <source>Taken from this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC에서 가져옴</translation>
         </message>
     </context>
     <context>

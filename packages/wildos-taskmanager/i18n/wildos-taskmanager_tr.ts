@@ -1492,11 +1492,11 @@
         </message>
         <message>
             <source>Memory in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows'taki bellek</translation>
         </message>
         <message>
             <source>Taken from this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayardan alınır</translation>
         </message>
     </context>
     <context>

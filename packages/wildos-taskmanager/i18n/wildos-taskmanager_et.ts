@@ -1492,11 +1492,11 @@
         </message>
         <message>
             <source>Memory in Windows</source>
-            <translation type="unfinished" />
+            <translation>Mälu Windowsis</translation>
         </message>
         <message>
             <source>Taken from this PC</source>
-            <translation type="unfinished" />
+            <translation>Võetud sellelt arvutilt</translation>
         </message>
     </context>
     <context>

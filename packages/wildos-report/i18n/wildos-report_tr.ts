@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Videoyu sorunda göstermek için %1 dosyasını da kutuya sürükleyin.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Videoları sorunda göstermek için %1 dosyasını da kutuya sürükleyin.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Ekran görüntüleri ve videolar</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, GitHub'ın 10 MB sınırını aşıyor</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Küçült</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Kaydediliyor</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Video kaydet</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Video seç</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Sorunun yaşandığı anı göstermek için en fazla bir dakikalık video kaydedin. Kaydedilecek şeyi seçin, ardından ekranın üstündeki çubuktan durdurun.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Resimleri veya videoları buraya bırakın</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Video, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Hazırlanıyor</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Küçültülüyor</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Hâlâ 10 MB'ın üzerinde. Daha kısa bir video kaydedin veya kendi klasörünüzden soruna ekleyin.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1, GitHub'ın video sınırı olan 10 MB'ı aşıyor. Altındaki Küçült'ü seçin.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Açıklamanız ve videonuz</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Açıklamanız ve videolarınız</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Açıklamanız, ekran görüntüleriniz ve videolarınız</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 video, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 video, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Rapor boyutu %1, GitHub'ın 25 MB sınırını aşıyor. Bir videoyu kaldırın veya küçültün.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Videolar</translation>
+            <translation>Videolar</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Video seç</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>Bu dosyada video yok</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>Video okunamadı</translation>
         </message>
     </context>
     <context>

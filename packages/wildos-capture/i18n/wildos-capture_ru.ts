@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Запись экрана сейчас недоступна.</translation>
+            <translation>Запись экрана сейчас недоступна.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Не удалось сохранить запись.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Снимок экрана скопирован в буфер обмена и сохранён</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Снимок экрана скопирован в буфер обмена</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Нажмите здесь, чтобы добавить пометки и поделиться изображением.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Пометки</translation>
+            <translation>Пометки</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 из %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>После снимка экрана</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Показать уведомление</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Сразу открыть редактор</translation>
         </message>
     </context>
 </TS>

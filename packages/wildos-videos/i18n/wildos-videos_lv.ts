@@ -92,10 +92,6 @@
             <translation>Video</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Turpināts no %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Sākt no sākuma</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Visi faili (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Atskaņo no %1, kur beidzāt</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Atskaņo no sākuma</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Atpakaļ uz %1</translation>
         </message>
     </context>
     <context>

@@ -92,10 +92,6 @@
             <translation>ビデオ</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1 から再開しました</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>最初から再生</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>すべてのファイル (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>%1 から再生しています (前回の続き)</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>最初から再生しています</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1 に戻る</translation>
         </message>
     </context>
     <context>

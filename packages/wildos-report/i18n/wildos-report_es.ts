@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Para mostrar el vídeo en la incidencia, arrastra también %1 al cuadro.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Para mostrar los vídeos en la incidencia, arrastra también %1 al cuadro.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Capturas de pantalla y vídeos</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, supera los 10 MB de GitHub</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Reducir</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Grabando</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Grabar un vídeo</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Elegir un vídeo</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Graba un vídeo para mostrar el problema mientras ocurre, de hasta un minuto. Elige qué grabar y detén la grabación desde la barra de la parte superior de la pantalla.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Suelta aquí imágenes o vídeos</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Vídeo, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Preparando</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Reduciendo tamaño</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Sigue superando los 10 MB. Graba un vídeo más corto o adjúntalo a la incidencia desde tu propia carpeta.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1 supera los 10 MB que GitHub admite para vídeos. Elige Reducir debajo.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Tu descripción y el vídeo</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Tu descripción y los vídeos</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Tu descripción, capturas de pantalla y vídeos</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 vídeo, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 vídeos, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Tamaño del informe %1, por encima de los 25 MB de GitHub. Quita un vídeo o reduce su tamaño.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Vídeos</translation>
+            <translation>Vídeos</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Elegir un vídeo</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>Este archivo no contiene ningún vídeo</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>No se pudo leer el vídeo</translation>
         </message>
     </context>
     <context>

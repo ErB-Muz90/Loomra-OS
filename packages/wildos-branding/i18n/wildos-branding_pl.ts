@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Co nowego</translation>
         </message>
     </context>
     <context>
@@ -2811,6 +2811,14 @@
             <source>Shut down or sign out</source>
             <translation>Zamknij lub wyloguj się</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Zaktualizuj i zamknij</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Zaktualizuj i uruchom ponownie</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2849,6 +2857,14 @@
         <message>
             <source>Shut down</source>
             <translation>Zamknij</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Zaktualizuj i uruchom ponownie</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Zaktualizuj i zamknij</translation>
         </message>
     </context>
     <context>
@@ -3096,43 +3112,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Tryb samolotowy jest włączony</translation>
+            <translation>Tryb samolotowy jest włączony</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, wymagane logowanie</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, brak internetu</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, połączono</translation>
+            <translation>%1, połączono</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Otwórz stronę logowania</translation>
+            <translation>Otwórz stronę logowania</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Ustawienia sieci i Internetu</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Otwórz mikser głośności</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Oszczędzanie baterii</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Ustawienia zasilania i baterii</translation>
         </message>
     </context>
     <context>
@@ -5036,7 +5052,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>System Windows używa %1 z %2</translation>
         </message>
     </context>
     <context>

@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Kas jauns</translation>
         </message>
     </context>
     <context>
@@ -2811,6 +2811,14 @@
             <source>Shut down or sign out</source>
             <translation>Izslēgt vai izrakstīties</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Atjaunināt un izslēgt</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Atjaunināt un restartēt</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2849,6 +2857,14 @@
         <message>
             <source>Shut down</source>
             <translation>Izslēgt</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Atjaunināt un restartēt</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Atjaunināt un izslēgt</translation>
         </message>
     </context>
     <context>
@@ -3096,43 +3112,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Lidojuma režīms ir ieslēgts</translation>
+            <translation>Lidojuma režīms ir ieslēgts</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, nepieciešama pierakstīšanās</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, nav interneta</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, savienots</translation>
+            <translation>%1, savienots</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Atvērt pierakstīšanās lapu</translation>
+            <translation>Atvērt pierakstīšanās lapu</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Tīkla un interneta iestatījumi</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Atvērt skaļuma mikseri</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Akumulatora taupītājs</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Barošanas un akumulatora iestatījumi</translation>
         </message>
     </context>
     <context>
@@ -5036,7 +5052,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows izmanto %1 no %2</translation>
         </message>
     </context>
     <context>

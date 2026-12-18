@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Åbn %1 i Indstillinger</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Denne version af NVIDIA's driver understøtter ikke dette grafikkort, så driveren blev ikke ændret.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Installeret nu. Version 550, som Debian leverer den, og som Wild OS ikke længere tilbyder til dette kort: den har flere fejl, især med VSync. Med VSync slået fra kan spil flimre og rive, og spil, der kører via Xwayland, som Minecraft Java Edition, kan gå ned i fuld skærm. NVIDIA's egen version ovenfor løser det.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Hurtigere i spil og 3D end den åbne driver. Version 550, som Debian leverer den, den eneste NVIDIA-driver, der findes til dette kort. Den har flere fejl end NVIDIA's egen version, især med VSync: med VSync slået fra kan spil flimre og rive, og spil, der kører via Xwayland, som Minecraft Java Edition, kan gå ned i fuld skærm. Hvis du slår VSync til i spillets indstillinger, undgår du det meste.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Ingen af de versioner, Wild OS tilbyder, understøtter dette kort, så det kan ikke bruge den.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA's nuværende drivere understøtter ikke længere dette kort, så den åbne driver er den rigtige til det. Den kører skrivebordet, video og lettere spil.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Skift til NVIDIA's egen version, version %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Installer Debians NVIDIA-driver</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA's drivere, direkte fra NVIDIA. Vælg version nedenfor: kun dem, der understøtter dette kort, vises. Opdateringer inden for den kommer med Wild OS' egne.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Se, hvad der er nyt i build %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Efter Print Screen tager et skærmbillede</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Gælder også Windows-tasten + Skift + S. Billedet bliver kopieret og gemt uanset hvad.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Vis en meddelelse</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Åbn editoren med det samme</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Layouts til de sprog, du skriver på</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Samme som visningssproget (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Der er noget nyt at se</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Nyheder</translation>
+            <translation>Nyheder</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Hvad de seneste opdateringer har ændret, med links til nye indstillinger</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Sikkerhed</translation>
+            <translation>Sikkerhed</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Skjoldet. Det vises stadig, når noget kræver din opmærksomhed</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Opdateringer</translation>
+            <translation>Opdateringer</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Det vises stadig, mens en opdatering installeres, eller en genstart er nødvendig</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Tilknyttet telefon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Dens batteri og filer, når en telefon er tilknyttet</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Arrangerede vinduer</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Layoutet for et skrivebord, hvor vinduerne er arrangeret</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Ikoner i hjørnet af proceslinjen</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nyt</translation>
+            <translation>Ny</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Opdater og luk ned</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Du har Wild OS build %1. Her er, hvad de seneste opdateringer har ændret, nyeste først. Hvis en opdatering har tilføjet en indstilling, fører linket dig hen til den.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Intet at vise endnu</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Noterne kommer fra Wild OS' opdateringsside og vises, når Indstillinger har fået forbindelse til den.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nyt</translation>
+            <translation>Ny</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 af %2</translation>
+            <translation>%1 af %2</translation>
         </message>
     </context>
     <context>

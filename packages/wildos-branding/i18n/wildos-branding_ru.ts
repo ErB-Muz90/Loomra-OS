@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Что нового</translation>
         </message>
     </context>
     <context>
@@ -2811,6 +2811,14 @@
             <source>Shut down or sign out</source>
             <translation>Завершение работы или выход</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Обновить и завершить работу</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Обновить и перезагрузить</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2849,6 +2857,14 @@
         <message>
             <source>Shut down</source>
             <translation>Завершение работы</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Обновить и перезагрузить</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Обновить и завершить работу</translation>
         </message>
     </context>
     <context>
@@ -3096,43 +3112,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Режим «в самолёте» включён</translation>
+            <translation>Режим «в самолёте» включён</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, требуется вход</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, нет подключения к Интернету</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, подключён</translation>
+            <translation>%1, подключено</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Открыть страницу входа</translation>
+            <translation>Открыть страницу входа</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Параметры сети и Интернета</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Открыть микшер громкости</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Экономия заряда</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Параметры питания и батареи</translation>
         </message>
     </context>
     <context>
@@ -5036,7 +5052,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows использует %1 из %2</translation>
         </message>
     </context>
     <context>

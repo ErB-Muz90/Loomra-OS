@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Η εγγραφή οθόνης δεν είναι διαθέσιμη αυτή τη στιγμή.</translation>
+            <translation>Η εγγραφή οθόνης δεν είναι διαθέσιμη αυτή τη στιγμή.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η αποθήκευση της εγγραφής.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Το στιγμιότυπο αντιγράφηκε στο πρόχειρο και αποθηκεύτηκε</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Το στιγμιότυπο αντιγράφηκε στο πρόχειρο</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Επιλέξτε εδώ για σχολιασμό και κοινοποίηση της εικόνας.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Σχολιασμός</translation>
+            <translation>Σχολιασμός</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 από %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Μετά από ένα στιγμιότυπο</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση ειδοποίησης</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Άμεσο άνοιγμα του προγράμματος επεξεργασίας</translation>
         </message>
     </context>
 </TS>

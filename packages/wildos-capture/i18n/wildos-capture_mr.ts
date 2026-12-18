@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">स्क्रीन रेकॉर्डिंग सध्या उपलब्ध नाही.</translation>
+            <translation>स्क्रीन रेकॉर्डिंग सध्या उपलब्ध नाही.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>रेकॉर्डिंग जतन करता आले नाही.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉट क्लिपबोर्डवर कॉपी केला आणि जतन केला</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉट क्लिपबोर्डवर कॉपी केला</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>चित्रावर खुणा करण्यासाठी आणि ते शेअर करण्यासाठी येथे निवडा.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">खुणा करा</translation>
+            <translation>खुणा करा</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 पैकी %1</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉटनंतर</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>सूचना दाखवा</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>एडिटर लगेच उघडा</translation>
         </message>
     </context>
 </TS>

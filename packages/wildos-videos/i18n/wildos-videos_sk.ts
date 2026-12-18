@@ -92,10 +92,6 @@
             <translation>Videá</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Pokračuje sa od %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Začať odznova</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Všetky súbory (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Prehrávanie od %1, kde ste skončili</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Prehrávanie od začiatku</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Späť na %1</translation>
         </message>
     </context>
     <context>

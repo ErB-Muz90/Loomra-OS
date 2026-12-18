@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Ano'ng bago</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>I-shut down o mag-sign out</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>I-update at i-shut down</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>I-update at i-restart</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>I-shut down</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>I-update at i-restart</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>I-update at i-shut down</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Naka-on ang airplane mode</translation>
+            <translation>Naka-on ang airplane mode</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, kailangang mag-sign in</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, walang internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, nakakonekta</translation>
+            <translation>%1, nakakonekta</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Buksan ang page ng pag-sign in</translation>
+            <translation>Buksan ang pahina ng pag-sign in</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Mga setting ng network at internet</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Buksan ang volume mixer</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Battery saver</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Mga setting ng power at baterya</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Gumagamit ang Windows ng %1 sa %2</translation>
         </message>
     </context>
     <context>

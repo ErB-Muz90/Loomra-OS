@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>सेटिंग्जमध्ये %1 उघडा</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA ड्रायव्हरची ही आवृत्ती या ग्राफिक्स कार्डला सपोर्ट करत नाही, म्हणून ड्रायव्हर बदलला नाही.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>आता इन्स्टॉल केलेले आहे. Debian देते तशी आवृत्ती 550, जी Wild OS आता या कार्डसाठी देत नाही: यात जास्त बग आहेत, विशेषतः VSync सह. VSync बंद असताना गेम फ्लिकर आणि टिअर होऊ शकतात, आणि Xwayland वरून चालणारे गेम, जसे Minecraft Java Edition, फुल स्क्रीनमध्ये क्रॅश होऊ शकतात. वरील NVIDIA चा स्वतःचा बिल्ड हे दुरुस्त करतो.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>गेम आणि 3D मध्ये ओपन ड्रायव्हरपेक्षा वेगवान. Debian देते तशी आवृत्ती 550, या कार्डसाठी उपलब्ध असलेला एकमेव NVIDIA ड्रायव्हर. NVIDIA च्या स्वतःच्या बिल्डपेक्षा यात जास्त बग आहेत, विशेषतः VSync सह: VSync बंद असताना गेम फ्लिकर आणि टिअर होऊ शकतात, आणि Xwayland वरून चालणारे गेम, जसे Minecraft Java Edition, फुल स्क्रीनमध्ये क्रॅश होऊ शकतात. गेमच्या सेटिंग्जमध्ये VSync चालू केल्यास यातले बहुतेक टळते.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS देत असलेल्या आवृत्त्यांपैकी कोणतीही या कार्डला सपोर्ट करत नाही, म्हणून ते वापरता येत नाही.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA चे सध्याचे ड्रायव्हर आता या कार्डला सपोर्ट करत नाहीत, म्हणून यासाठी ओपन ड्रायव्हर आहे. तो डेस्कटॉप, व्हिडिओ आणि हलके गेम चालवतो.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA च्या स्वतःच्या बिल्डवर स्विच करा, आवृत्ती %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Debian चा NVIDIA ड्रायव्हर इन्स्टॉल करा</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA चे ड्रायव्हर, थेट NVIDIA कडून. खाली आवृत्ती निवडा: फक्त या कार्डला सपोर्ट करणाऱ्याच दाखवल्या आहेत. त्यातील अपडेट्स Wild OS च्या अपडेट्ससोबत येतात.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>बिल्ड %1 मध्ये नवीन काय आहे ते पहा</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Print Screen ने स्क्रीनशॉट घेतल्यानंतर</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows की + Shift + S ला देखील लागू. चित्र दोन्ही प्रकारे कॉपी आणि जतन केले जाते.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>सूचना दाखवा</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>एडिटर लगेच उघडा</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>तुम्ही ज्या भाषांमध्ये टाइप करता त्यांचे लेआउट</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>डिस्प्ले भाषेप्रमाणेच (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>पाहण्यासाठी काहीतरी नवीन आहे</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">नवीन काय आहे</translation>
+            <translation>नवीन काय आहे</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>नवीनतम अपडेट्सनी काय बदलले, नवीन सेटिंग्जच्या लिंकसह</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">सुरक्षा</translation>
+            <translation>सुरक्षा</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>शील्ड. एखाद्या गोष्टीकडे तुमचे लक्ष हवे असेल तेव्हा तो तरीही दिसतो</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">अपडेट्स</translation>
+            <translation>अपडेट्स</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>अपडेट इन्स्टॉल होत असताना किंवा रीस्टार्ट आवश्यक असताना तो तरीही दिसतो</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>लिंक केलेला फोन</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>फोन लिंक केल्यानंतर त्याची बॅटरी आणि फाइल्स</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>व्यवस्थित केलेल्या विंडो</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>ज्या डेस्कटॉपवर विंडो व्यवस्थित केल्या आहेत त्याचा लेआउट</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>टास्कबार कोपऱ्यातील आयकॉन</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">नवीन</translation>
+            <translation>नवीन</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>अपडेट करा आणि शट डाउन करा</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>तुमच्याकडे Wild OS बिल्ड %1 आहे. नवीनतम अपडेट्सनी काय बदलले ते येथे आहे, सर्वात नवीन आधी. एखाद्या अपडेटने सेटिंग जोडले असेल, तर त्याची लिंक तुम्हाला तिथे घेऊन जाते.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>अजून दाखवण्यासारखे काही नाही</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>नोट्स Wild OS अपडेट साइटवरून येतात आणि सेटिंग्ज तिथे पोहोचल्यावर दिसतात.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">नवीन</translation>
+            <translation>नवीन</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%2 पैकी %1</translation>
+            <translation>%2 पैकी %1</translation>
         </message>
     </context>
     <context>

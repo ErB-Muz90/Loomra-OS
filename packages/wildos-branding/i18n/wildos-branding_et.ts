@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Mis on uut</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Lülita välja või logi välja</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Värskenda ja lülita välja</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Värskenda ja taaskäivita</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Lülita välja</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Värskenda ja taaskäivita</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Värskenda ja lülita välja</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Lennurežiim on sees</translation>
+            <translation>Lennurežiim on sisse lülitatud</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, vaja on sisse logida</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, internetiühendus puudub</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, ühendatud</translation>
+            <translation>%1, ühendatud</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Ava sisselogimisleht</translation>
+            <translation>Ava sisselogimisleht</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Võrgu ja interneti sätted</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Ava helitugevuse mikser</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Akusäästja</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Toite ja aku sätted</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows kasutab %1 / %2</translation>
         </message>
     </context>
     <context>

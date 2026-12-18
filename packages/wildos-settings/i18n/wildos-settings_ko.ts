@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>설정에서 %1 열기</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>이 버전의 NVIDIA 드라이버는 이 그래픽 카드를 지원하지 않아 드라이버를 변경하지 않았습니다.</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>현재 설치되어 있습니다. Debian에서 제공하는 버전 550이며, 이 카드에는 Wild OS에서 더 이상 제공하지 않습니다. 오류가 더 많고 특히 VSync에서 두드러집니다. VSync를 끄면 게임에서 깜박임이나 화면 찢어짐이 생길 수 있고, Minecraft Java Edition처럼 Xwayland로 실행되는 게임은 전체 화면에서 충돌할 수 있습니다. 위의 NVIDIA 자체 빌드로 해결됩니다.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>오픈 드라이버보다 게임과 3D에서 더 빠릅니다. Debian에서 제공하는 버전 550이며, 이 카드에 제공되는 유일한 NVIDIA 드라이버입니다. NVIDIA 자체 빌드보다 오류가 많고 특히 VSync에서 두드러집니다. VSync를 끄면 게임에서 깜박임이나 화면 찢어짐이 생길 수 있고, Minecraft Java Edition처럼 Xwayland로 실행되는 게임은 전체 화면에서 충돌할 수 있습니다. 게임 설정에서 VSync를 켜면 대부분 피할 수 있습니다.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS에서 제공하는 어떤 버전도 이 카드를 지원하지 않아 사용할 수 없습니다.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA의 최신 드라이버는 더 이상 이 카드를 지원하지 않으므로 오픈 드라이버를 사용합니다. 바탕 화면, 비디오, 가벼운 게임을 실행할 수 있습니다.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 자체 빌드 버전 %1(으)로 전환</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Debian의 NVIDIA 드라이버 설치</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA에서 직접 제공하는 드라이버입니다. 아래에서 버전을 선택하세요. 이 카드를 지원하는 버전만 표시됩니다. 같은 버전 안의 업데이트는 Wild OS 업데이트와 함께 제공됩니다.</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>빌드 %1의 새로운 기능 보기</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Print Screen 키로 스크린샷을 찍은 후</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows 키 + Shift + S도 같습니다. 어느 쪽이든 그림은 복사되고 저장됩니다.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>알림 표시</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>바로 편집기 열기</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>입력하는 언어의 레이아웃</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>표시 언어와 동일 (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>새로 확인할 내용이 있습니다</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">새로운 기능</translation>
+            <translation>새로운 기능</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>최근 업데이트에서 바뀐 내용과 새 설정으로 가는 링크를 보여 줍니다</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">보안</translation>
+            <translation>보안</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>방패 아이콘입니다. 주의가 필요할 때는 계속 표시됩니다</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">업데이트</translation>
+            <translation>업데이트</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>업데이트를 설치하는 중이거나 다시 시작해야 할 때는 계속 표시됩니다</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>연결된 휴대폰</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>휴대폰을 연결하면 배터리와 파일이 표시됩니다</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>정렬된 창</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>창이 정렬된 바탕 화면의 레이아웃</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>작업 표시줄 모퉁이 아이콘</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">새 기능</translation>
+            <translation>신규</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>업데이트 후 시스템 종료</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 빌드 %1을(를) 사용 중입니다. 최근 업데이트에서 바뀐 내용을 최신순으로 보여 줍니다. 업데이트에서 설정이 추가된 경우 링크를 누르면 해당 설정으로 이동합니다.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>아직 표시할 내용이 없습니다</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>노트는 Wild OS 업데이트 사이트에서 가져오며, 설정이 해당 사이트에 연결되면 표시됩니다.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">새 기능</translation>
+            <translation>신규</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%2 중 %1</translation>
+            <translation>%2 중 %1</translation>
         </message>
     </context>
     <context>

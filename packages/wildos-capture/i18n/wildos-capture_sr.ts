@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Снимање екрана тренутно није доступно.</translation>
+            <translation>Снимање екрана тренутно није доступно.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Снимак није могао да се сачува.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Снимак екрана је копиран у клипборд и сачуван</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Снимак екрана је копиран у клипборд</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Изаберите овде да означите и поделите слику.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Означи</translation>
+            <translation>Означи</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 од %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>После снимка екрана</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Прикажи обавештење</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Одмах отвори уређивач</translation>
         </message>
     </context>
 </TS>

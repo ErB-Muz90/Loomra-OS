@@ -92,10 +92,6 @@
             <translation>Video</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Tiếp tục từ %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Bắt đầu lại</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Tất cả tệp (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Đang phát từ %1, nơi bạn đã dừng</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Đang phát từ đầu</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Quay lại %1</translation>
         </message>
     </context>
     <context>

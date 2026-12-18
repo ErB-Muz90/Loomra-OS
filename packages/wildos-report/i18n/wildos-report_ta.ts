@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>வீடியோவை சிக்கலில் காட்ட, %1 ஐயும் பெட்டிக்குள் இழுக்கவும்.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>வீடியோக்களை சிக்கலில் காட்ட, %1 ஐயும் பெட்டிக்குள் இழுக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>திரைப்பிடிப்புகள் மற்றும் வீடியோக்கள்</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, GitHub இன் 10 MB ஐ விட அதிகம்</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>சிறியதாக்கு</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>பதிவுசெய்கிறது</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>வீடியோவைப் பதிவுசெய்</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>வீடியோவைத் தேர்ந்தெடு</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>சிக்கல் நடப்பதைக் காட்ட, ஒரு நிமிடம் வரை வீடியோவைப் பதிவுசெய்யவும். எதைப் பதிவுசெய்வது என்பதைத் தேர்ந்தெடுத்து, திரையின் மேலே உள்ள பட்டியிலிருந்து நிறுத்தவும்.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>படங்கள் அல்லது வீடியோக்களை இங்கே விடவும்</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>வீடியோ, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>தயார்செய்கிறது</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>சிறியதாக்குகிறது</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>இது இன்னும் 10 MB ஐ விட அதிகமாக உள்ளது. சிறிய வீடியோவைப் பதிவுசெய்யவும், அல்லது உங்கள் கோப்புறையிலிருந்து சிக்கலில் இணைக்கவும்.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>வீடியோக்களுக்கான GitHub இன் 10 MB ஐ %1 தாண்டுகிறது. அதன் கீழுள்ள "சிறியதாக்கு" என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் விளக்கமும் வீடியோவும்</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் விளக்கமும் வீடியோக்களும்</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் விளக்கம், திரைப்பிடிப்புகள் மற்றும் வீடியோக்கள்</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 வீடியோ, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 வீடியோக்கள், %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>அறிக்கையின் அளவு %1, GitHub இன் 25 MB ஐ விட அதிகம். ஒரு வீடியோவை அகற்றவும் அல்லது சிறியதாக்கவும்.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">வீடியோக்கள்</translation>
+            <translation>வீடியோக்கள்</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>வீடியோவைத் தேர்ந்தெடு</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கோப்பில் வீடியோ இல்லை</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>வீடியோவைப் படிக்க முடியவில்லை</translation>
         </message>
     </context>
     <context>

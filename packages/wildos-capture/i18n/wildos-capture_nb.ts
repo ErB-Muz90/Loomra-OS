@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Skjermopptak er ikke tilgjengelig akkurat nå.</translation>
+            <translation>Skjermopptak er ikke tilgjengelig akkurat nå.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Opptaket kunne ikke lagres.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Skjermbildet er kopiert til utklippstavlen og lagret</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Skjermbildet er kopiert til utklippstavlen</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Velg her for å markere og dele bildet.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Marker</translation>
+            <translation>Marker</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 av %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Etter et skjermbilde</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Vis et varsel</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Åpne redigeringsprogrammet med en gang</translation>
         </message>
     </context>
 </TS>

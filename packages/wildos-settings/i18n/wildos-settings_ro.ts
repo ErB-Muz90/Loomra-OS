@@ -3416,7 +3416,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Deschidere %1 în Setări</translation>
         </message>
     </context>
     <context>
@@ -7152,7 +7152,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Această versiune a driverului NVIDIA nu acceptă această placă grafică, așa că driverul nu a fost schimbat.</translation>
         </message>
     </context>
     <context>
@@ -7295,31 +7295,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Instalat acum. Versiunea 550, așa cum o livrează Debian, pe care Wild OS nu o mai oferă pentru această placă: are mai multe erori, mai ales cu VSync. Cu VSync dezactivat, jocurile pot pâlpâi și pot avea tearing, iar jocurile care rulează prin Xwayland, precum Minecraft Java Edition, se pot bloca în ecran complet. Versiunea proprie NVIDIA, de mai sus, rezolvă asta.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Mai rapid în jocuri și în 3D decât driverul deschis. Versiunea 550, așa cum o livrează Debian, singurul driver NVIDIA disponibil pentru această placă. Are mai multe erori decât versiunea proprie NVIDIA, mai ales cu VSync: cu VSync dezactivat, jocurile pot pâlpâi și pot avea tearing, iar jocurile care rulează prin Xwayland, precum Minecraft Java Edition, se pot bloca în ecran complet. Activarea VSync în setările jocului evită majoritatea problemelor.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Niciuna dintre versiunile oferite de Wild OS nu acceptă această placă, așa că nu o poate folosi.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Driverele actuale NVIDIA nu mai acceptă această placă, așa că driverul deschis este cel potrivit pentru ea. Rulează desktopul, videoclipurile și jocurile mai ușoare.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Comutare la versiunea proprie NVIDIA, versiunea %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Instalare driver NVIDIA de la Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Driverele NVIDIA, direct de la NVIDIA. Alegeți mai jos versiunea: apar doar cele care acceptă această placă. Actualizările din cadrul ei vin împreună cu cele Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9593,7 +9593,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Aflați ce e nou în versiunea %1</translation>
         </message>
     </context>
     <context>
@@ -10354,19 +10354,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>După ce Print Screen face o captură de ecran</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Funcționează și cu tasta Windows + Shift + S. Imaginea este copiată și salvată în ambele cazuri.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Afișare notificare</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Deschidere imediată a editorului</translation>
         </message>
     </context>
     <context>
@@ -10513,6 +10513,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Aranjamente pentru limbile în care tastați</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>La fel ca limba de afișare (%1)</translation>
         </message>
     </context>
     <context>
@@ -11171,7 +11175,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Este ceva nou de văzut</translation>
         </message>
     </context>
     <context>
@@ -13150,11 +13154,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Noutăți</translation>
+            <translation>Noutăți</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Ce au schimbat ultimele actualizări, cu linkuri către setările noi</translation>
         </message>
     </context>
     <context>
@@ -20884,39 +20888,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Securitate</translation>
+            <translation>Securitate</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Scutul. Apare oricum când ceva necesită atenția dvs.</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Actualizări</translation>
+            <translation>Actualizări</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Apare oricum cât timp se instalează o actualizare sau când este necesară o repornire</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Telefon conectat</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Bateria și fișierele lui, după conectarea unui telefon</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Ferestre aranjate</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Aspectul unui desktop cu ferestre aranjate</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Pictograme din colțul barei de activități</translation>
         </message>
     </context>
     <context>
@@ -22267,7 +22271,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nou</translation>
+            <translation>Nou</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualizare și închidere</translation>
         </message>
     </context>
     <context>
@@ -22536,15 +22544,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Aveți versiunea %1 de Wild OS. Iată ce au schimbat ultimele actualizări, începând cu cea mai nouă. Dacă o actualizare a adăugat o setare, linkul ei vă duce direct la ea.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Nu există încă nimic de afișat</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Notele vin de pe site-ul de actualizări Wild OS și apar după ce Setări îl accesează.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22556,7 +22564,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nou</translation>
+            <translation>Nou</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23944,7 +23952,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 din %2</translation>
+            <translation>%1 din %2</translation>
         </message>
     </context>
     <context>

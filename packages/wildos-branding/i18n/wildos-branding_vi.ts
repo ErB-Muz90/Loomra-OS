@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Có gì mới</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>Tắt máy hoặc đăng xuất</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Cập nhật và tắt máy</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Cập nhật và khởi động lại</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>Tắt máy</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Cập nhật và khởi động lại</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Cập nhật và tắt máy</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Chế độ trên máy bay đang bật</translation>
+            <translation>Chế độ trên máy bay đang bật</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, cần đăng nhập</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, không có internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, đã kết nối</translation>
+            <translation>%1, đã kết nối</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Mở trang đăng nhập</translation>
+            <translation>Mở trang đăng nhập</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt mạng và internet</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Mở bộ trộn âm lượng</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Tiết kiệm pin</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt nguồn và pin</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows đang dùng %1 trong tổng số %2</translation>
         </message>
     </context>
     <context>

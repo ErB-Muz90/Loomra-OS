@@ -92,10 +92,6 @@
             <translation>Βίντεο</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Συνέχιση από τις %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Έναρξη από την αρχή</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Όλα τα αρχεία (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Αναπαραγωγή από το %1, όπου μείνατε</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Αναπαραγωγή από την αρχή</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Επιστροφή στο %1</translation>
         </message>
     </context>
     <context>

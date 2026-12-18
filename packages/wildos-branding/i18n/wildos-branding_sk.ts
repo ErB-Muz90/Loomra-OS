@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Čo je nové</translation>
         </message>
     </context>
     <context>
@@ -2811,6 +2811,14 @@
             <source>Shut down or sign out</source>
             <translation>Vypnúť alebo odhlásiť</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Aktualizovať a vypnúť</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Aktualizovať a reštartovať</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2849,6 +2857,14 @@
         <message>
             <source>Shut down</source>
             <translation>Vypnúť</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Aktualizovať a reštartovať</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Aktualizovať a vypnúť</translation>
         </message>
     </context>
     <context>
@@ -3096,43 +3112,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Režim v lietadle je zapnutý</translation>
+            <translation>Režim v lietadle je zapnutý</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, vyžaduje sa prihlásenie</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, bez internetu</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, pripojený</translation>
+            <translation>%1, pripojené</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Otvoriť prihlasovaciu stránku</translation>
+            <translation>Otvoriť prihlasovaciu stránku</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Nastavenia siete a internetu</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Otvoriť zmiešavač hlasitosti</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Šetrič batérie</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Nastavenia napájania a batérie</translation>
         </message>
     </context>
     <context>
@@ -5036,7 +5052,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows využíva %1 z %2</translation>
         </message>
     </context>
     <context>

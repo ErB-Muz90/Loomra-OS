@@ -92,10 +92,6 @@
             <translation>Video</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Disambung semula pada %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Mula semula</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Semua fail (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Dimainkan dari %1, tempat anda berhenti</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Dimainkan dari awal</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Kembali ke %1</translation>
         </message>
     </context>
     <context>

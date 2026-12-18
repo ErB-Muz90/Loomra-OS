@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>لعرض الفيديو في المشكلة، اسحب %1 أيضًا إلى المربع.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>لعرض مقاطع الفيديو في المشكلة، اسحب %1 أيضًا إلى المربع.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>لقطات الشاشة ومقاطع الفيديو</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1، يتجاوز حد GitHub البالغ 10 ميغابايت</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>تصغير الحجم</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>جارٍ التسجيل</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>تسجيل فيديو</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>اختيار فيديو</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>سجّل فيديو لإظهار المشكلة أثناء حدوثها، لمدة تصل إلى دقيقة. اختر ما تريد تسجيله، ثم أوقفه من الشريط في أعلى الشاشة.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>أفلت الصور أو مقاطع الفيديو هنا</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>فيديو، %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>جارٍ التحضير</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>جارٍ تصغير الحجم</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>لا يزال أكبر من 10 ميغابايت. سجّل فيديو أقصر، أو أرفقه بالمشكلة من مجلدك.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>حجم %1 يتجاوز حد GitHub البالغ 10 ميغابايت للفيديو. اختر تصغير الحجم أسفله.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>وصفك والفيديو</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>وصفك ومقاطع الفيديو</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>وصفك ولقطات الشاشة ومقاطع الفيديو</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>فيديو واحد، %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 مقاطع فيديو، %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>حجم التقرير %1، يتجاوز حد GitHub البالغ 25 ميغابايت. أزل فيديو أو صغّر حجمه.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">مقاطع الفيديو</translation>
+            <translation>مقاطع الفيديو</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>اختيار فيديو</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>لا يحتوي هذا الملف على فيديو</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>تعذرت قراءة الفيديو</translation>
         </message>
     </context>
     <context>

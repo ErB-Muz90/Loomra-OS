@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Nytt</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Slå av eller logg av</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Oppdater og slå av</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Oppdater og start på nytt</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Slå av</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Oppdater og start på nytt</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Oppdater og slå av</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Flymodus er på</translation>
+            <translation>Flymodus er på</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, pålogging kreves</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, ingen Internett-tilgang</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, tilkoblet</translation>
+            <translation>%1, tilkoblet</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Åpne påloggingssiden</translation>
+            <translation>Åpne påloggingssiden</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Innstillinger for nettverk og Internett</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Åpne volumblanderen</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Batterisparing</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Innstillinger for strøm og batteri</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows bruker %1 av %2</translation>
         </message>
     </context>
     <context>

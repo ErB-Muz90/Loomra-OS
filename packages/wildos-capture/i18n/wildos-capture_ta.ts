@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">திரைப் பதிவு இப்போது கிடைக்கவில்லை.</translation>
+            <translation>திரைப் பதிவு இப்போது கிடைக்கவில்லை.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>பதிவைச் சேமிக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>திரைப்பிடிப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டு சேமிக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>திரைப்பிடிப்பு கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>படத்தில் குறியிட்டுப் பகிர இங்கே தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">குறியிடு</translation>
+            <translation>குறியிடு</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 இல் %1</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>திரைப்பிடிப்புக்குப் பிறகு</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>அறிவிப்பைக் காட்டு</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>உடனே எடிட்டரைத் திற</translation>
         </message>
     </context>
 </TS>

@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Yenilikler</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>Kapat veya oturumu kapat</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Güncelleştir ve kapat</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Güncelleştir ve yeniden başlat</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Güncelleştir ve yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Güncelleştir ve kapat</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Uçak modu açık</translation>
+            <translation>Uçak modu açık</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, oturum açılması gerekiyor</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, internet yok</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, bağlı</translation>
+            <translation>%1, bağlı</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Oturum açma sayfasını aç</translation>
+            <translation>Oturum açma sayfasını aç</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Ağ ve internet ayarları</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Ses düzeyi karıştırıcısını aç</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Pil tasarrufu</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Güç ve pil ayarları</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows %2 içinden %1 kullanıyor</translation>
         </message>
     </context>
     <context>

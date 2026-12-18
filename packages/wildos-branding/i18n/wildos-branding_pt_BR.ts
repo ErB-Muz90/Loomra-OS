@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Novidades</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Desligar ou sair</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Atualizar e desligar</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Atualizar e reiniciar</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Desligar</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Atualizar e reiniciar</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Atualizar e desligar</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">O modo avião está ativado</translation>
+            <translation>O modo avião está ativado</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, login necessário</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, sem internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, conectado</translation>
+            <translation>%1, conectado</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Abrir página de entrada</translation>
+            <translation>Abrir a página de login</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Configurações de rede e internet</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Abrir o mixer de volume</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Economia de bateria</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Configurações de energia e bateria</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>O Windows está usando %1 de %2</translation>
         </message>
     </context>
     <context>

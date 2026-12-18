@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Abrir %1 en Configuración</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Esta versión del controlador de NVIDIA no admite esta tarjeta gráfica, así que no se ha cambiado el controlador.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Instalado ahora. Versión 550 tal como la distribuye Debian, que Wild OS ya no ofrece para esta tarjeta: tiene más fallos, sobre todo con VSync. Con VSync desactivado, los juegos pueden parpadear y mostrar desgarros de imagen, y los que se ejecutan con Xwayland, como Minecraft Java Edition, pueden cerrarse de golpe en pantalla completa. La versión propia de NVIDIA que aparece arriba lo soluciona.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Más rápido en juegos y 3D que el controlador abierto. Versión 550 tal como la distribuye Debian, el único controlador de NVIDIA disponible para esta tarjeta. Tiene más fallos que la versión propia de NVIDIA, sobre todo con VSync: con VSync desactivado, los juegos pueden parpadear y mostrar desgarros de imagen, y los que se ejecutan con Xwayland, como Minecraft Java Edition, pueden cerrarse de golpe en pantalla completa. Activar VSync en los ajustes de un juego evita la mayoría de estos problemas.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Ninguna de las versiones que ofrece Wild OS admite esta tarjeta, así que no puede usarlo.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Los controladores actuales de NVIDIA ya no admiten esta tarjeta, así que el controlador abierto es el indicado. Ejecuta el escritorio, el vídeo y los juegos más ligeros.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Cambiar a la versión propia de NVIDIA, versión %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Instalar el controlador de NVIDIA de Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Los controladores de NVIDIA, directamente de NVIDIA. Elige la versión abajo: solo aparecen las que admiten esta tarjeta. Las actualizaciones dentro de ella llegan con las de Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Ver las novedades de la compilación %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Después de una captura con Impr Pant</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>También vale para la tecla Windows + Mayús + S. La imagen se copia y se guarda en ambos casos.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Mostrar una notificación</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Abrir el editor al instante</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Distribuciones para los idiomas en los que escribes</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Igual que el idioma de visualización (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Hay algo nuevo que ver</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Novedades</translation>
+            <translation>Novedades</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Qué han cambiado las últimas actualizaciones, con enlaces a ajustes nuevos</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Seguridad</translation>
+            <translation>Seguridad</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>El escudo. Aparece igualmente cuando algo necesita tu atención</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Actualizaciones</translation>
+            <translation>Actualizaciones</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Aparece igualmente mientras se instala una actualización o hace falta reiniciar</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Teléfono vinculado</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Su batería y archivos, una vez vinculado un teléfono</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Ventanas organizadas</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>El diseño de un escritorio cuyas ventanas están organizadas</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Iconos de esquina de la barra de tareas</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Novedades</translation>
+            <translation>Nuevo</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualizar y apagar</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Tienes la compilación %1 de Wild OS. Esto es lo que han cambiado las últimas actualizaciones, de la más reciente a la más antigua. Si una actualización añadió un ajuste, su enlace te lleva a él.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Todavía no hay nada que mostrar</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Las notas vienen del sitio de actualizaciones de Wild OS y aparecen cuando Configuración lo ha alcanzado.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Novedades</translation>
+            <translation>Nuevo</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 de %2</translation>
+            <translation>%1 de %2</translation>
         </message>
     </context>
     <context>

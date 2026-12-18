@@ -92,10 +92,6 @@
             <translation>वीडियो</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1 से जारी रखा गया</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>फिर से शुरू करें</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>सभी फ़ाइलें (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>%1 से चल रहा है, जहाँ आपने छोड़ा था</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>शुरुआत से चल रहा है</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1 पर वापस जाएँ</translation>
         </message>
     </context>
     <context>

@@ -92,10 +92,6 @@
             <translation>ভিডিও</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1 থেকে শুরু হয়েছে</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>প্রথম থেকে শুরু করুন</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>সব ফাইল (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>%1 থেকে চলছে, যেখানে আপনি থেমেছিলেন</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>শুরু থেকে চলছে</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1-এ ফিরে যান</translation>
         </message>
     </context>
     <context>

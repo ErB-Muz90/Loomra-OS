@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Buka %1 di Pengaturan</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Driver NVIDIA versi ini tidak mendukung kartu grafis ini, jadi driver tidak diubah.</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Terpasang saat ini. Versi 550 seperti yang disertakan Debian, yang tidak lagi ditawarkan Wild OS untuk kartu ini: lebih banyak bug, terutama dengan VSync. Saat VSync mati, game bisa berkedip dan mengalami tearing, dan game yang berjalan lewat Xwayland, seperti Minecraft Java Edition, bisa crash dalam layar penuh. Versi buatan NVIDIA di atas memperbaikinya.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Lebih cepat di game dan 3D dibanding driver terbuka. Versi 550 seperti yang disertakan Debian, satu-satunya driver NVIDIA yang tersedia untuk kartu ini. Lebih banyak bug dibanding versi buatan NVIDIA, terutama dengan VSync: saat VSync mati, game bisa berkedip dan mengalami tearing, dan game yang berjalan lewat Xwayland, seperti Minecraft Java Edition, bisa crash dalam layar penuh. Mengaktifkan VSync di pengaturan game menghindari sebagian besar masalah itu.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Tidak ada versi yang ditawarkan Wild OS yang mendukung kartu ini, jadi kartu ini tidak dapat menggunakannya.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Driver NVIDIA terbaru tidak lagi mendukung kartu ini, jadi driver terbuka adalah yang cocok untuknya. Driver ini menjalankan desktop, video, dan game yang lebih ringan.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Beralih ke versi buatan NVIDIA, versi %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Pasang driver NVIDIA dari Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Driver NVIDIA, langsung dari NVIDIA. Pilih versi di bawah: hanya yang mendukung kartu ini yang tercantum. Pembaruan di dalam versi itu datang bersama pembaruan Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Lihat yang baru di build %1</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Setelah Print Screen mengambil tangkapan layar</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Bisa juga dengan tombol Windows + Shift + S. Gambar disalin dan disimpan dalam kedua kasus.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Tampilkan notifikasi</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Langsung buka editor</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Tata letak untuk bahasa yang Anda ketik</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Sama dengan bahasa tampilan (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Ada hal baru untuk dilihat</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Yang baru</translation>
+            <translation>Yang baru</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Apa yang diubah oleh pembaruan terbaru, dengan tautan ke pengaturan baru</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Keamanan</translation>
+            <translation>Keamanan</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Ikon perisai. Tetap muncul saat ada yang perlu Anda perhatikan</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Pembaruan</translation>
+            <translation>Pembaruan</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Tetap muncul saat pembaruan sedang dipasang atau mulai ulang diperlukan</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Ponsel tertaut</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Baterai dan berkasnya, setelah ponsel ditautkan</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Jendela tertata</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Tata letak desktop dengan jendela yang tertata</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Ikon sudut bilah tugas</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Baru</translation>
+            <translation>Baru</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Perbarui dan matikan</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Anda memakai Wild OS build %1. Berikut yang diubah oleh pembaruan terbaru, dari yang paling baru. Jika pembaruan menambahkan pengaturan, tautannya membawa Anda ke sana.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Belum ada yang ditampilkan</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Catatan berasal dari situs pembaruan Wild OS, dan muncul setelah Pengaturan berhasil menjangkaunya.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Baru</translation>
+            <translation>Baru</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 dari %2</translation>
+            <translation>%1 dari %2</translation>
         </message>
     </context>
     <context>

@@ -92,10 +92,6 @@
             <translation>Vaizdo įrašai</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Tęsiama nuo %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Pradėti iš pradžių</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Visi failai (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Grojama nuo %1, kur sustojote</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Grojama nuo pradžios</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Atgal į %1</translation>
         </message>
     </context>
     <context>

@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">A képernyőfelvétel jelenleg nem érhető el.</translation>
+            <translation>A képernyőfelvétel jelenleg nem érhető el.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>A felvételt nem sikerült menteni.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>A képernyőkép a vágólapra másolva és mentve</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>A képernyőkép a vágólapra másolva</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Kattintson ide a kép megjelöléséhez és megosztásához.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Megjelölés</translation>
+            <translation>Megjelölés</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Képernyőkép után</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Értesítés megjelenítése</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Szerkesztő megnyitása azonnal</translation>
         </message>
     </context>
 </TS>

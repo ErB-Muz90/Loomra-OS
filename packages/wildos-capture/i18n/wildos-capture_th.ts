@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">การบันทึกหน้าจอไม่พร้อมใช้งานในขณะนี้</translation>
+            <translation>ขณะนี้ไม่สามารถบันทึกหน้าจอได้</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>ไม่สามารถบันทึกไฟล์การบันทึกได้</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>คัดลอกภาพหน้าจอไปยังคลิปบอร์ดและบันทึกแล้ว</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>คัดลอกภาพหน้าจอไปยังคลิปบอร์ดแล้ว</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>เลือกที่นี่เพื่อทำเครื่องหมายและแชร์ภาพ</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">ทำเครื่องหมาย</translation>
+            <translation>ทำเครื่องหมาย</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 จาก %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>หลังจากถ่ายภาพหน้าจอ</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>แสดงการแจ้งเตือน</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>เปิดตัวแก้ไขทันที</translation>
         </message>
     </context>
 </TS>

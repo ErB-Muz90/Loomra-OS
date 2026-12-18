@@ -1,3 +1,9 @@
+wildos-capture (0.1.26) trixie; urgency=medium
+
+  * Translations for the newest strings in all 43 languages.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+
 wildos-capture (0.1.25) trixie; urgency=medium
 
   * Print Screen brings up the frozen screen at once, as Snipping Tool

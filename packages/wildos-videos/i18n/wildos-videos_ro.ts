@@ -92,10 +92,6 @@
             <translation>Videoclipuri</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Reluat de la %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Reluare de la început</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Toate fișierele (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Se redă de la %1, de unde ați rămas</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Se redă de la început</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Înapoi la %1</translation>
         </message>
     </context>
     <context>

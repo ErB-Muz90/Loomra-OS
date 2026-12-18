@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>புதிய அம்சங்கள்</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>நிறுத்து அல்லது வெளியேறு</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>புதுப்பித்து நிறுத்து</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>புதுப்பித்து மறுதொடக்கம் செய்</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>நிறுத்து</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>புதுப்பித்து மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>புதுப்பித்து நிறுத்து</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">விமானப் பயன்முறை இயக்கத்தில் உள்ளது</translation>
+            <translation>விமானப் பயன்முறை இயக்கத்தில் உள்ளது</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>ஈதர்நெட்</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, உள்நுழைவு தேவை</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, இணையம் இல்லை</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, இணைக்கப்பட்டது</translation>
+            <translation>%1, இணைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">உள்நுழைவுப் பக்கத்தைத் திற</translation>
+            <translation>உள்நுழைவுப் பக்கத்தைத் திற</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>நெட்வொர்க் மற்றும் இணைய அமைப்புகள்</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>ஒலியளவு கலவையைத் திற</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>பேட்டரி சேமிப்பான்</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>பவர் மற்றும் பேட்டரி அமைப்புகள்</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows %2 இல் %1 ஐப் பயன்படுத்துகிறது</translation>
         </message>
     </context>
     <context>

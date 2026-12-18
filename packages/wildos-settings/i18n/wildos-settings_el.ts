@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα της σελίδας %1 στις Ρυθμίσεις</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Αυτή η έκδοση του προγράμματος οδήγησης της NVIDIA δεν υποστηρίζει αυτή την κάρτα γραφικών, επομένως το πρόγραμμα οδήγησης δεν άλλαξε.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Εγκατεστημένο τώρα. Έκδοση 550 όπως την παρέχει το Debian, την οποία το Wild OS δεν προσφέρει πια για αυτή την κάρτα: έχει περισσότερα σφάλματα, ιδίως με το VSync. Με απενεργοποιημένο VSync τα παιχνίδια μπορεί να τρεμοπαίζουν και να εμφανίζουν σχίσιμο εικόνας, ενώ τα παιχνίδια που τρέχουν μέσω Xwayland, όπως το Minecraft Java Edition, μπορεί να καταρρεύσουν σε πλήρη οθόνη. Η έκδοση της ίδιας της NVIDIA παραπάνω το διορθώνει αυτό.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Πιο γρήγορο σε παιχνίδια και 3D από το ανοιχτό πρόγραμμα οδήγησης. Έκδοση 550 όπως την παρέχει το Debian, το μοναδικό πρόγραμμα οδήγησης NVIDIA που προσφέρεται για αυτή την κάρτα. Έχει περισσότερα σφάλματα από την έκδοση της ίδιας της NVIDIA, ιδίως με το VSync: με απενεργοποιημένο VSync τα παιχνίδια μπορεί να τρεμοπαίζουν και να εμφανίζουν σχίσιμο εικόνας, ενώ τα παιχνίδια που τρέχουν μέσω Xwayland, όπως το Minecraft Java Edition, μπορεί να καταρρεύσουν σε πλήρη οθόνη. Η ενεργοποίηση του VSync στις ρυθμίσεις του παιχνιδιού αποφεύγει τα περισσότερα από αυτά.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Καμία από τις εκδόσεις που προσφέρει το Wild OS δεν υποστηρίζει αυτή την κάρτα, επομένως δεν μπορεί να τη χρησιμοποιήσει.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Τα τρέχοντα προγράμματα οδήγησης της NVIDIA δεν υποστηρίζουν πια αυτή την κάρτα, επομένως για αυτήν προορίζεται το ανοιχτό πρόγραμμα οδήγησης. Εκτελεί την επιφάνεια εργασίας, το βίντεο και ελαφρύτερα παιχνίδια.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Εναλλαγή στην έκδοση %1 της ίδιας της NVIDIA</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Εγκατάσταση προγράμματος οδήγησης NVIDIA του Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Προγράμματα οδήγησης NVIDIA απευθείας από την NVIDIA. Επιλέξτε παρακάτω την έκδοση, αναφέρονται μόνο όσες υποστηρίζουν αυτή την κάρτα. Οι ενημερώσεις εντός της έκδοσης έρχονται μαζί με αυτές του Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Δείτε τι νέο υπάρχει στην έκδοση %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Μετά από στιγμιότυπο με το Print Screen</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Λειτουργεί και με Windows + Shift + S. Η εικόνα αντιγράφεται και αποθηκεύεται και στις δύο περιπτώσεις.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Εμφάνιση ειδοποίησης</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Άμεσο άνοιγμα του προγράμματος επεξεργασίας</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Διατάξεις για τις γλώσσες στις οποίες πληκτρολογείτε</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Ίδια με τη γλώσσα εμφάνισης (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Υπάρχει κάτι νέο για να δείτε</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Τι νέο υπάρχει</translation>
+            <translation>Τι νέο υπάρχει</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Τι άλλαξαν οι τελευταίες ενημερώσεις, με συνδέσμους προς τις νέες ρυθμίσεις</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Ασφάλεια</translation>
+            <translation>Ασφάλεια</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Η ασπίδα. Εμφανίζεται πάντα όταν κάτι χρειάζεται την προσοχή σας</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Ενημερώσεις</translation>
+            <translation>Ενημερώσεις</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Εμφανίζεται πάντα όσο εγκαθίσταται μια ενημέρωση ή απαιτείται επανεκκίνηση</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Συνδεδεμένο τηλέφωνο</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Η μπαταρία και τα αρχεία του, μόλις συνδεθεί ένα τηλέφωνο</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Τακτοποιημένα παράθυρα</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Η διάταξη μιας επιφάνειας εργασίας με τακτοποιημένα παράθυρα</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Εικονίδια γωνίας γραμμής εργασιών</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Νέο</translation>
+            <translation>Νέο</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Ενημέρωση και τερματισμός λειτουργίας</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Έχετε την έκδοση %1 του Wild OS. Δείτε τι άλλαξαν οι τελευταίες ενημερώσεις, με τις πιο πρόσφατες πρώτα. Όπου μια ενημέρωση πρόσθεσε ρύθμιση, ο σύνδεσμός της σας μεταφέρει εκεί.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Δεν υπάρχει τίποτα για εμφάνιση ακόμη</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Οι σημειώσεις προέρχονται από τον ιστότοπο ενημερώσεων του Wild OS και εμφανίζονται όταν οι Ρυθμίσεις τον φτάσουν.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Νέο</translation>
+            <translation>Νέο</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 από %2</translation>
+            <translation>%1 από %2</translation>
         </message>
     </context>
     <context>

@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Mở %1 trong Cài đặt</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Phiên bản trình điều khiển NVIDIA này không hỗ trợ card đồ họa này nên trình điều khiển không bị thay đổi.</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Đang dùng. Phiên bản 550 do Debian cung cấp, Wild OS không còn đề xuất cho card này: bản này nhiều lỗi hơn, nhất là với VSync. Khi tắt VSync, trò chơi có thể bị nhấp nháy và xé hình, còn các trò chơi chạy qua Xwayland, như Minecraft Java Edition, có thể bị treo ở chế độ toàn màn hình. Bản của chính NVIDIA ở trên khắc phục được điều này.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Nhanh hơn trình điều khiển mã nguồn mở trong trò chơi và đồ họa 3D. Phiên bản 550 do Debian cung cấp, là trình điều khiển NVIDIA duy nhất có cho card này. Bản này nhiều lỗi hơn bản của chính NVIDIA, nhất là với VSync: khi tắt VSync, trò chơi có thể bị nhấp nháy và xé hình, còn các trò chơi chạy qua Xwayland, như Minecraft Java Edition, có thể bị treo ở chế độ toàn màn hình. Bật VSync trong cài đặt của trò chơi sẽ tránh được phần lớn sự cố này.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Không phiên bản nào mà Wild OS cung cấp hỗ trợ card này, nên card không thể dùng trình điều khiển này.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Trình điều khiển hiện tại của NVIDIA không còn hỗ trợ card này, nên trình điều khiển mã nguồn mở là lựa chọn dành cho nó. Trình điều khiển này chạy tốt màn hình nền, video và các trò chơi nhẹ.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Chuyển sang bản của chính NVIDIA, phiên bản %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Cài đặt trình điều khiển NVIDIA của Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Trình điều khiển của NVIDIA, tải trực tiếp từ NVIDIA. Chọn phiên bản bên dưới: chỉ liệt kê những phiên bản hỗ trợ card này. Các bản cập nhật trong phiên bản đó đi kèm với bản cập nhật của Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Xem có gì mới trong bản dựng %1</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Sau khi Print Screen chụp màn hình</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Áp dụng cả cho phím Windows + Shift + S. Ảnh luôn được sao chép và lưu trong cả hai trường hợp.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Hiện thông báo</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Mở trình chỉnh sửa ngay</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Bố cục cho các ngôn ngữ bạn gõ</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Giống ngôn ngữ hiển thị (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Có nội dung mới để xem</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Có gì mới</translation>
+            <translation>Có gì mới</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Những thay đổi trong các bản cập nhật mới nhất, kèm liên kết đến các cài đặt mới</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Bảo mật</translation>
+            <translation>Bảo mật</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Biểu tượng khiên. Biểu tượng vẫn hiện khi có việc cần bạn chú ý</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Bản cập nhật</translation>
+            <translation>Bản cập nhật</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Vẫn hiện khi đang cài đặt bản cập nhật hoặc cần khởi động lại</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Điện thoại đã liên kết</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Pin và tệp của điện thoại, sau khi liên kết điện thoại</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Cửa sổ đã sắp xếp</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Bố cục của màn hình nền có các cửa sổ được sắp xếp</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Biểu tượng góc thanh tác vụ</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Mới</translation>
+            <translation>Mới</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Cập nhật và tắt máy</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS của bạn đang ở bản dựng %1. Đây là những thay đổi trong các bản cập nhật mới nhất, mới nhất ở trên cùng. Nếu một bản cập nhật có thêm cài đặt, liên kết của nó sẽ đưa bạn đến đó.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Chưa có gì để hiển thị</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Ghi chú được lấy từ trang cập nhật của Wild OS và sẽ xuất hiện khi Cài đặt kết nối được tới trang đó.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Mới</translation>
+            <translation>Mới</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 trên %2</translation>
+            <translation>%1/%2</translation>
         </message>
     </context>
     <context>

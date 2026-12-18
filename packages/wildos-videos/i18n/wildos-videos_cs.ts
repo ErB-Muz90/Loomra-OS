@@ -92,10 +92,6 @@
             <translation>Videa</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Pokračuje se od %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Začít znovu</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Všechny soubory (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Přehrávání od %1, kde jste skončili</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Přehrávání od začátku</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Zpět na %1</translation>
         </message>
     </context>
     <context>

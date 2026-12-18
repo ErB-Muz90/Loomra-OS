@@ -92,10 +92,6 @@
             <translation>Video's</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Hervat bij %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Opnieuw beginnen</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Alle bestanden (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Afspelen vanaf %1, waar je was gebleven</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Afspelen vanaf het begin</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Terug naar %1</translation>
         </message>
     </context>
     <context>

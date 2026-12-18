@@ -1,3 +1,9 @@
+wildos-videos (0.1.13) trixie; urgency=medium
+
+  * Translations for the newest strings in all 43 languages.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+
 wildos-videos (0.1.12) trixie; urgency=medium
 
   * A reopened video says plainly that it is playing from where you left

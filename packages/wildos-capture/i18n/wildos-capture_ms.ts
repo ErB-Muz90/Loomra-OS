@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Rakaman skrin tidak tersedia sekarang.</translation>
+            <translation>Rakaman skrin tidak tersedia sekarang.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Rakaman tidak dapat disimpan.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Tangkapan skrin disalin ke papan keratan dan disimpan</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Tangkapan skrin disalin ke papan keratan</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Pilih di sini untuk menandakan dan berkongsi gambar.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Tanda</translation>
+            <translation>Tandakan</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 daripada %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Selepas tangkapan skrin</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Tunjukkan pemberitahuan</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Buka editor serta-merta</translation>
         </message>
     </context>
 </TS>

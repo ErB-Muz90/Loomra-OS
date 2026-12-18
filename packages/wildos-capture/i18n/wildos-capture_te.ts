@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">స్క్రీన్ రికార్డింగ్ ఇప్పుడు అందుబాటులో లేదు.</translation>
+            <translation>స్క్రీన్ రికార్డింగ్ ఇప్పుడు అందుబాటులో లేదు.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>రికార్డింగ్‌ను సేవ్ చేయలేకపోయాం.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్‌షాట్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడి సేవ్ చేయబడింది</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్‌షాట్ క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>చిత్రంపై గుర్తులు పెట్టి షేర్ చేయడానికి ఇక్కడ ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">గుర్తులు పెట్టు</translation>
+            <translation>గుర్తులు పెట్టు</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2లో %1</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్‌షాట్ తర్వాత</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>నోటిఫికేషన్ చూపించు</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>వెంటనే ఎడిటర్‌ను తెరువు</translation>
         </message>
     </context>
 </TS>

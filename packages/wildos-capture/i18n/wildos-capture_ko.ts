@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">지금은 화면 녹화를 사용할 수 없습니다.</translation>
+            <translation>지금은 화면 녹화를 사용할 수 없습니다.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>녹화를 저장하지 못했습니다.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>스크린샷을 클립보드에 복사하고 저장했습니다</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>스크린샷을 클립보드에 복사했습니다</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>여기를 선택하면 그림에 표시하고 공유할 수 있습니다.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">표시</translation>
+            <translation>표시</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 중 %1</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>스크린샷 후</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>알림 표시</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>바로 편집기 열기</translation>
         </message>
     </context>
 </TS>

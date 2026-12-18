@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Ekrano įrašymas šiuo metu nepasiekiamas.</translation>
+            <translation>Ekrano įrašymas šiuo metu nepasiekiamas.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Įrašo nepavyko išsaugoti.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Ekrano nuotrauka nukopijuota į mainų sritį ir išsaugota</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Ekrano nuotrauka nukopijuota į mainų sritį</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkite čia, kad pažymėtumėte ir bendrintumėte paveikslėlį.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Žymėti</translation>
+            <translation>Žymėti</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 iš %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Po ekrano nuotraukos</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Rodyti pranešimą</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Iškart atidaryti rengyklę</translation>
         </message>
     </context>
 </TS>

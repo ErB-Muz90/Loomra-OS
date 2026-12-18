@@ -92,10 +92,6 @@
             <translation>Vídeos</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Continuat a les %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Comença de nou</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Tots els fitxers (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Reproduint des de %1, on ho vas deixar</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Reproduint des de l'inici</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Torna a %1</translation>
         </message>
     </context>
     <context>

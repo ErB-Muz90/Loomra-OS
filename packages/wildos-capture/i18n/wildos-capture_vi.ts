@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Hiện không thể ghi màn hình.</translation>
+            <translation>Hiện không thể ghi màn hình.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Không thể lưu bản ghi.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép ảnh chụp màn hình vào bảng nhớ tạm và lưu</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Đã sao chép ảnh chụp màn hình vào bảng nhớ tạm</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Chọn tại đây để đánh dấu và chia sẻ ảnh.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Đánh dấu</translation>
+            <translation>Đánh dấu</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1/%2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Sau khi chụp màn hình</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Hiện thông báo</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Mở trình chỉnh sửa ngay</translation>
         </message>
     </context>
 </TS>

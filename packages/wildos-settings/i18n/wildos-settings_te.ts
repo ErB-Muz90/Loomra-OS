@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>సెట్టింగ్‌లలో %1ను తెరువు</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA డ్రైవర్ యొక్క ఈ వెర్షన్ ఈ గ్రాఫిక్స్ కార్డ్‌కు మద్దతు ఇవ్వదు, కాబట్టి డ్రైవర్ మార్చబడలేదు.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>ఇప్పుడు ఇన్‌స్టాల్ చేయబడింది. Debian అందించే వెర్షన్ 550, ఈ కార్డ్ కోసం Wild OS ఇకపై అందించదు. ఇందులో బగ్‌లు ఎక్కువ, ముఖ్యంగా VSyncతో. VSync ఆఫ్‌లో ఉంటే గేమ్‌లు మినుకుమినుకుమనవచ్చు మరియు చిరగవచ్చు, Minecraft Java Edition వంటి Xwayland ద్వారా నడిచే గేమ్‌లు పూర్తి స్క్రీన్‌లో క్రాష్ కావచ్చు. పైన ఉన్న NVIDIA సొంత బిల్డ్ దీన్ని సరిచేస్తుంది.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>ఓపెన్ డ్రైవర్ కంటే గేమ్‌లు మరియు 3Dలో వేగంగా ఉంటుంది. Debian అందించే వెర్షన్ 550, ఈ కార్డ్ కోసం అందుబాటులో ఉన్న ఏకైక NVIDIA డ్రైవర్. ఇది NVIDIA సొంత బిల్డ్ కంటే ఎక్కువ బగ్‌లు కలిగి ఉంది, ముఖ్యంగా VSyncతో: VSync ఆఫ్‌లో ఉంటే గేమ్‌లు మినుకుమినుకుమనవచ్చు మరియు చిరగవచ్చు, Minecraft Java Edition వంటి Xwayland ద్వారా నడిచే గేమ్‌లు పూర్తి స్క్రీన్‌లో క్రాష్ కావచ్చు. గేమ్ సెట్టింగ్‌లలో VSync ఆన్ చేస్తే చాలావరకు తప్పించుకోవచ్చు.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS అందించే వెర్షన్‌లు ఏవీ ఈ కార్డ్‌కు మద్దతు ఇవ్వవు, కాబట్టి దీన్ని ఉపయోగించలేరు.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA ప్రస్తుత డ్రైవర్‌లు ఈ కార్డ్‌కు ఇకపై మద్దతు ఇవ్వవు, కాబట్టి దీనికి ఓపెన్ డ్రైవర్ సరైనది. ఇది డెస్క్‌టాప్, వీడియో మరియు తేలికపాటి గేమ్‌లను నడుపుతుంది.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA సొంత బిల్డ్, వెర్షన్ %1కి మారు</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Debian యొక్క NVIDIA డ్రైవర్‌ను ఇన్‌స్టాల్ చేయి</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA డ్రైవర్‌లు, నేరుగా NVIDIA నుండి. కింద వెర్షన్‌ను ఎంచుకోండి: ఈ కార్డ్‌కు మద్దతు ఇచ్చేవి మాత్రమే జాబితాలో ఉన్నాయి. దానిలోని నవీకరణలు Wild OS నవీకరణలతో వస్తాయి.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>బిల్డ్ %1లో కొత్తగా ఏముందో చూడండి</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Print Screen స్క్రీన్‌షాట్ తీసిన తర్వాత</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows కీ + Shift + S కూడా అంతే. ఏ విధంగా అయినా చిత్రం కాపీ చేయబడి సేవ్ అవుతుంది.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>నోటిఫికేషన్ చూపించు</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>వెంటనే ఎడిటర్‌ను తెరువు</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>మీరు టైప్ చేసే భాషల కోసం లేఅవుట్‌లు</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>ప్రదర్శన భాషతో సమానం (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>చూడటానికి కొత్తది ఉంది</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">కొత్తగా ఏముంది</translation>
+            <translation>కొత్తగా ఏముంది</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>తాజా నవీకరణలు ఏం మార్చాయో, కొత్త సెట్టింగ్‌లకు లింక్‌లతో</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">భద్రత</translation>
+            <translation>భద్రత</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>షీల్డ్ చిహ్నం. మీ దృష్టి అవసరమైనప్పుడు ఇది ఇంకా చూపబడుతుంది</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">నవీకరణలు</translation>
+            <translation>నవీకరణలు</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణ ఇన్‌స్టాల్ అవుతున్నప్పుడు లేదా పునఃప్రారంభం అవసరమైనప్పుడు ఇది ఇంకా చూపబడుతుంది</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>లింక్ చేసిన ఫోన్</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>ఫోన్ లింక్ చేసిన తర్వాత దాని బ్యాటరీ మరియు ఫైల్‌లు</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>అమర్చిన విండోలు</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>విండోలు అమర్చిన డెస్క్‌టాప్ యొక్క లేఅవుట్</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>టాస్క్‌బార్ మూల చిహ్నాలు</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">కొత్తది</translation>
+            <translation>కొత్తది</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>నవీకరించి షట్ డౌన్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>మీ దగ్గర Wild OS బిల్డ్ %1 ఉంది. తాజా నవీకరణలు ఏం మార్చాయో ఇక్కడ ఉంది, కొత్తవి మొదట. నవీకరణ ఏదైనా సెట్టింగ్‌ను జోడించి ఉంటే, దాని లింక్ మిమ్మల్ని అక్కడికి తీసుకెళ్తుంది.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>చూపించడానికి ఇంకా ఏమీ లేదు</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>గమనికలు Wild OS నవీకరణ సైట్ నుండి వస్తాయి, సెట్టింగ్‌లు దాన్ని చేరుకున్న తర్వాత కనిపిస్తాయి.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">కొత్తది</translation>
+            <translation>కొత్తది</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%2లో %1</translation>
+            <translation>%2లో %1</translation>
         </message>
     </context>
     <context>

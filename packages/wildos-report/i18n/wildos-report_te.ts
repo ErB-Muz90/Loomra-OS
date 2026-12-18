@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>సమస్యలో వీడియోను చూపడానికి, %1ను కూడా పెట్టెలోకి లాగండి.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>సమస్యలో వీడియోలను చూపడానికి, %1ను కూడా పెట్టెలోకి లాగండి.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>స్క్రీన్‌షాట్‌లు మరియు వీడియోలు</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, GitHub యొక్క 10 MB కంటే ఎక్కువ</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>చిన్నది చేయి</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>రికార్డ్ అవుతోంది</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>వీడియో రికార్డ్ చేయి</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>వీడియో ఎంచుకో</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>సమస్య జరుగుతున్నప్పుడు చూపడానికి, ఒక నిమిషం వరకు వీడియో రికార్డ్ చేయండి. ఏం రికార్డ్ చేయాలో ఎంచుకుని, స్క్రీన్ పైన ఉన్న బార్ నుండి ఆపండి.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>చిత్రాలు లేదా వీడియోలను ఇక్కడ వదలండి</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>వీడియో, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>సిద్ధం చేస్తోంది</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>చిన్నది చేస్తోంది</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>ఇది ఇంకా 10 MB కంటే ఎక్కువగా ఉంది. తక్కువ నిడివి గల వీడియో రికార్డ్ చేయండి, లేదా మీ ఫోల్డర్ నుండి సమస్యకు జత చేయండి.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1 వీడియోలకు GitHub యొక్క 10 MB కంటే ఎక్కువగా ఉంది. దాని కింద ఉన్న "చిన్నది చేయి" ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>మీ వివరణ మరియు వీడియో</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>మీ వివరణ మరియు వీడియోలు</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>మీ వివరణ, స్క్రీన్‌షాట్‌లు మరియు వీడియోలు</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 వీడియో, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 వీడియోలు, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>నివేదిక పరిమాణం %1, GitHub యొక్క 25 MB కంటే ఎక్కువ. ఒక వీడియోను తీసివేయండి లేదా చిన్నది చేయండి.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">వీడియోలు</translation>
+            <translation>వీడియోలు</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>వీడియో ఎంచుకో</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>ఈ ఫైల్‌లో వీడియో లేదు</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>వీడియోను చదవలేకపోయాం</translation>
         </message>
     </context>
     <context>

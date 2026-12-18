@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Arresta o disconnetti</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Aggiorna e arresta</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Aggiorna e riavvia</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Arresta il sistema</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Aggiorna e riavvia</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Aggiorna e arresta</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows sta usando %1 di %2</translation>
         </message>
     </context>
     <context>

@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>அமைப்புகளில் %1 ஐத் திற</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இயக்கியின் இந்தப் பதிப்பு இந்த வரைகலை அட்டையை ஆதரிக்கவில்லை, எனவே இயக்கி மாற்றப்படவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>இப்போது நிறுவப்பட்டுள்ளது. Debian வழங்கும் பதிப்பு 550, இந்த அட்டைக்கு Wild OS இனி வழங்காதது. இதில் பிழைகள் அதிகம், குறிப்பாக VSync இல். VSync முடக்கத்தில் இருந்தால் விளையாட்டுகளில் மினுமினுப்பும் கிழிவும் ஏற்படலாம், Minecraft Java Edition போன்ற Xwayland வழியாக இயங்கும் விளையாட்டுகள் முழுத்திரையில் செயலிழக்கலாம். மேலே உள்ள NVIDIA இன் சொந்த பதிப்பு இதைச் சரிசெய்கிறது.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>திறந்த இயக்கியை விட விளையாட்டுகளிலும் 3D யிலும் வேகமானது. Debian வழங்கும் பதிப்பு 550, இந்த அட்டைக்குக் கிடைக்கும் ஒரே NVIDIA இயக்கி. இது NVIDIA இன் சொந்த பதிப்பை விடப் பிழைகள் அதிகம் கொண்டது, குறிப்பாக VSync இல்: VSync முடக்கத்தில் இருந்தால் விளையாட்டுகளில் மினுமினுப்பும் கிழிவும் ஏற்படலாம், Minecraft Java Edition போன்ற Xwayland வழியாக இயங்கும் விளையாட்டுகள் முழுத்திரையில் செயலிழக்கலாம். விளையாட்டின் அமைப்புகளில் VSync ஐ இயக்கினால் பெரும்பாலானவை தவிர்க்கப்படும்.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS வழங்கும் பதிப்புகள் எதுவும் இந்த அட்டையை ஆதரிக்கவில்லை, எனவே இதைப் பயன்படுத்த முடியாது.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இன் தற்போதைய இயக்கிகள் இந்த அட்டையை இனி ஆதரிக்கவில்லை, எனவே இதற்குத் திறந்த இயக்கியே பொருத்தம். இது டெஸ்க்டாப், வீடியோ மற்றும் இலகுவான விளையாட்டுகளை இயக்கும்.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இன் சொந்த பதிப்பு %1 க்கு மாறு</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Debian இன் NVIDIA இயக்கியை நிறுவு</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA இயக்கிகள், நேரடியாக NVIDIA இடமிருந்து. கீழே பதிப்பைத் தேர்ந்தெடுக்கவும்: இந்த அட்டையை ஆதரிப்பவை மட்டுமே பட்டியலிடப்பட்டுள்ளன. அதற்குள் வரும் புதுப்பிப்புகள் Wild OS புதுப்பிப்புகளுடன் வரும்.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>பில்ட் %1 இல் புதியவற்றைப் பார்</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Print Screen திரைப்பிடிப்பு எடுத்த பிறகு</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows விசை + Shift + S க்கும் இது பொருந்தும். எப்படியிருந்தாலும் படம் நகலெடுக்கப்பட்டு சேமிக்கப்படும்.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>அறிவிப்பைக் காட்டு</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>உடனே எடிட்டரைத் திற</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>நீங்கள் தட்டச்சு செய்யும் மொழிகளுக்கான அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>காட்சி மொழியைப் போலவே (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>பார்க்க புதியது ஒன்று உள்ளது</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">புதிய அம்சங்கள்</translation>
+            <translation>புதிய அம்சங்கள்</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>சமீபத்திய புதுப்பிப்புகள் மாற்றியவை, புதிய அமைப்புகளுக்கான இணைப்புகளுடன்</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">பாதுகாப்பு</translation>
+            <translation>பாதுகாப்பு</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>கவச வடிவம். உங்கள் கவனம் தேவைப்படும்போது இது இன்னும் காட்டப்படும்</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">புதுப்பிப்புகள்</translation>
+            <translation>புதுப்பிப்புகள்</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்பு நிறுவப்படும்போது அல்லது மறுதொடக்கம் தேவைப்படும்போது இது இன்னும் காட்டப்படும்</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>இணைக்கப்பட்ட தொலைபேசி</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>தொலைபேசி இணைக்கப்பட்டதும் அதன் பேட்டரியும் கோப்புகளும்</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>அடுக்கப்பட்ட சாளரங்கள்</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>சாளரங்கள் அடுக்கப்பட்ட டெஸ்க்டாப்பின் அமைப்பு</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>பணிப்பட்டி மூலை ஐகான்கள்</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">புதியது</translation>
+            <translation>புதியது</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>புதுப்பித்து நிறுத்து</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>உங்களிடம் Wild OS பில்ட் %1 உள்ளது. சமீபத்திய புதுப்பிப்புகள் மாற்றியவை இதோ, புதியது முதலில். ஒரு புதுப்பிப்பு அமைப்பைச் சேர்த்திருந்தால், அதன் இணைப்பு உங்களை அங்கே கொண்டு செல்லும்.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>காட்ட இன்னும் எதுவும் இல்லை</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>குறிப்புகள் Wild OS புதுப்பிப்புத் தளத்திலிருந்து வருகின்றன, அமைப்புகள் அதை அடைந்ததும் தோன்றும்.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">புதியது</translation>
+            <translation>புதியது</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%2 இல் %1</translation>
+            <translation>%2 இல் %1</translation>
         </message>
     </context>
     <context>

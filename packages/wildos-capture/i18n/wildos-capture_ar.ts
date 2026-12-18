@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">تسجيل الشاشة غير متاح الآن.</translation>
+            <translation>تسجيل الشاشة غير متاح الآن.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>تعذر حفظ التسجيل.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>تم نسخ لقطة الشاشة إلى الحافظة وحفظها</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>تم نسخ لقطة الشاشة إلى الحافظة</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>حدد هنا لوضع علامات على الصورة ومشاركتها.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">وضع علامات</translation>
+            <translation>وضع علامات</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 من %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>بعد لقطة الشاشة</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>إظهار إشعار</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>فتح المحرر فورًا</translation>
         </message>
     </context>
 </TS>

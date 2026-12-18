@@ -92,10 +92,6 @@
             <translation>Mga Video</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Nagpatuloy sa %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Magsimula ulit</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Lahat ng file (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Nagpe-play mula %1, kung saan ka huminto</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Nagpe-play mula sa simula</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Bumalik sa %1</translation>
         </message>
     </context>
     <context>

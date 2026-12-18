@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>समस्या में वीडियो दिखाने के लिए, %1 को बॉक्स में भी खींचें।</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>समस्या में वीडियो दिखाने के लिए, सभी %1 को बॉक्स में भी खींचें।</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉट और वीडियो</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, GitHub की 10 MB सीमा से अधिक</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>छोटा करें</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>रिकॉर्ड हो रहा है</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>वीडियो रिकॉर्ड करें</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>वीडियो चुनें</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>समस्या होते हुए दिखाने के लिए एक मिनट तक का वीडियो रिकॉर्ड करें। चुनें कि क्या रिकॉर्ड करना है, फिर स्क्रीन के ऊपर वाले बार से उसे रोकें।</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>चित्र या वीडियो यहाँ छोड़ें</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>वीडियो, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>तैयार किया जा रहा है</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>छोटा किया जा रहा है</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>यह अब भी 10 MB से बड़ा है। छोटा वीडियो रिकॉर्ड करें, या उसे अपने फ़ोल्डर से समस्या में संलग्न करें।</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1 वीडियो के लिए GitHub की 10 MB सीमा से अधिक है। उसके नीचे “छोटा करें” चुनें।</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>आपका विवरण और वीडियो</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>आपका विवरण और वीडियो</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>आपका विवरण, स्क्रीनशॉट और वीडियो</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 वीडियो, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 वीडियो, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>रिपोर्ट का आकार %1 है, जो GitHub की 25 MB सीमा से अधिक है। कोई वीडियो हटाएँ या उसे छोटा करें।</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">वीडियो</translation>
+            <translation>वीडियो</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>वीडियो चुनें</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>इस फ़ाइल में कोई वीडियो नहीं है</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>वीडियो पढ़ा नहीं जा सका</translation>
         </message>
     </context>
     <context>

@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Buksan ang %1 sa Mga Setting</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Hindi sinusuportahan ng bersyong ito ng driver ng NVIDIA ang graphics card na ito, kaya hindi pinalitan ang driver.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Naka-install ngayon. Bersyon 550 gaya ng ibinibigay ng Debian, na hindi na iniaalok ng Wild OS para sa card na ito: mas marami itong bug, lalo na sa VSync. Kapag naka-off ang VSync, puwedeng mag-flicker at mag-tear ang mga laro, at puwedeng mag-crash sa full screen ang mga larong tumatakbo sa Xwayland, tulad ng Minecraft Java Edition. Naaayos iyon ng sariling build ng NVIDIA sa itaas.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Mas mabilis sa mga laro at 3D kaysa sa open driver. Bersyon 550 gaya ng ibinibigay ng Debian, ang tanging driver ng NVIDIA na iniaalok para sa card na ito. Mas marami itong bug kaysa sa sariling build ng NVIDIA, lalo na sa VSync: kapag naka-off ang VSync, puwedeng mag-flicker at mag-tear ang mga laro, at puwedeng mag-crash sa full screen ang mga larong tumatakbo sa Xwayland, tulad ng Minecraft Java Edition. Naiiwasan ang karamihan nito kapag in-on ang VSync sa mga setting ng laro.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Walang bersyong iniaalok ng Wild OS ang sumusuporta sa card na ito, kaya hindi nito ito magagamit.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Hindi na sinusuportahan ng mga kasalukuyang driver ng NVIDIA ang card na ito, kaya ang open driver ang gagamitin dito. Tumatakbo rito ang desktop, video at mas magagaan na laro.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Lumipat sa sariling build ng NVIDIA, bersyon %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>I-install ang driver ng NVIDIA ng Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Mga driver ng NVIDIA, diretso mula sa NVIDIA. Piliin ang bersyon sa ibaba: mga sumusuporta lang sa card na ito ang nakalista. Kasama ng mga update ng Wild OS ang mga update sa loob nito.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Tingnan ang bago sa build %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Pagkatapos mag-screenshot ng Print Screen</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Para rin sa Windows key + Shift + S. Nakokopya at nase-save ang larawan sa alinmang paraan.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Magpakita ng notification</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Buksan agad ang editor</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Mga layout para sa mga wikang ginagamit mo sa pag-type</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Kapareho ng display language (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>May bagong makikita</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Ano'ng bago</translation>
+            <translation>Ano'ng bago</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Ang mga binago ng pinakabagong update, may mga link sa mga bagong setting</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Seguridad</translation>
+            <translation>Seguridad</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Ang kalasag. Lumalabas pa rin ito kapag may kailangang pansinin</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Mga Update</translation>
+            <translation>Mga Update</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Lumalabas pa rin ito habang nag-i-install ang update o kailangan ng restart</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Naka-link na telepono</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Ang baterya at mga file nito, kapag may naka-link nang telepono</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Mga naka-arrange na window</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Ang layout ng desktop na may mga naka-arrange na window</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Mga icon sa sulok ng taskbar</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Bago</translation>
+            <translation>Bago</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>I-update at i-shut down</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Build %1 ng Wild OS ang gamit mo. Narito ang mga binago ng pinakabagong update, mula sa pinakabago. Kapag may idinagdag na setting ang isang update, dadalhin ka ng link nito roon.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Wala pang maipapakita</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Galing sa update site ng Wild OS ang mga tala, at lilitaw kapag naabot na ito ng Settings.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Bago</translation>
+            <translation>Bago</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 sa %2</translation>
+            <translation>%1 sa %2</translation>
         </message>
     </context>
     <context>

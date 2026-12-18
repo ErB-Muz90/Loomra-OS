@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Novetats</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Apaga o tanca la sessió</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualitza i apaga</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Actualitza i reinicia</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Apaga</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Actualitza i reinicia</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualitza i apaga</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">El mode avió està activat</translation>
+            <translation>El mode avió està activat</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, cal iniciar la sessió</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, sense Internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, connectat</translation>
+            <translation>%1, connectat</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Obre la pàgina d'inici de sessió</translation>
+            <translation>Obre la pàgina d'inici de sessió</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Configuració de la xarxa i d'Internet</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Obre el mesclador de volum</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Estalvi de bateria</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Configuració de l'energia i la bateria</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>El Windows està usant %1 de %2</translation>
         </message>
     </context>
     <context>

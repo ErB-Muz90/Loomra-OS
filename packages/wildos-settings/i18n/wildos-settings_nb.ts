@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Åpne %1 i Innstillinger</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Denne versjonen av NVIDIAs driver støtter ikke dette grafikkortet, så driveren ble ikke endret.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Installert nå. Versjon 550 slik Debian leverer den, som Wild OS ikke lenger tilbyr for dette kortet: den har flere feil, særlig med VSync. Med VSync av kan spill flimre og rive, og spill som kjører via Xwayland, som Minecraft Java Edition, kan krasje i fullskjerm. NVIDIAs egen versjon over løser dette.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Raskere i spill og 3D enn den åpne driveren. Versjon 550 slik Debian leverer den, den eneste NVIDIA-driveren som finnes for dette kortet. Den har flere feil enn NVIDIAs egen versjon, særlig med VSync: med VSync av kan spill flimre og rive, og spill som kjører via Xwayland, som Minecraft Java Edition, kan krasje i fullskjerm. Hvis du slår på VSync i spillets innstillinger, unngår du det meste.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Ingen av versjonene Wild OS tilbyr støtter dette kortet, så det kan ikke bruke den.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIAs nåværende drivere støtter ikke lenger dette kortet, så den åpne driveren er den som gjelder. Den kjører skrivebordet, video og lettere spill.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Bytt til NVIDIAs egen versjon, versjon %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Installer Debians NVIDIA-driver</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIAs drivere, rett fra NVIDIA. Velg versjon nedenfor: bare de som støtter dette kortet, er med. Oppdateringer innenfor den kommer med Wild OS sine.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Se hva som er nytt i build %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Etter at Print Screen tar et skjermbilde</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Gjelder også Windows-tasten + Skift + S. Bildet blir kopiert og lagret uansett.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Vis et varsel</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Åpne redigeringsprogrammet med en gang</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Oppsett for språkene du skriver på</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Samme som visningsspråket (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Noe nytt å se</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Nytt</translation>
+            <translation>Nytt</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Hva de siste oppdateringene har endret, med lenker til nye innstillinger</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Sikkerhet</translation>
+            <translation>Sikkerhet</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Skjoldet. Det vises likevel når noe trenger oppmerksomheten din</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Oppdateringer</translation>
+            <translation>Oppdateringer</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Det vises likevel mens en oppdatering installeres eller en omstart trengs</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Koblet telefon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Batteriet og filene, når en telefon er koblet til</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Ordnede vinduer</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Oppsettet for et skrivebord der vinduene er ordnet</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Ikoner i hjørnet av oppgavelinjen</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nytt</translation>
+            <translation>Ny</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Oppdater og slå av</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Du har Wild OS build %1. Her er hva de siste oppdateringene har endret, nyeste først. Hvis en oppdatering la til en innstilling, tar lenken deg dit.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Ingenting å vise ennå</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Notatene kommer fra oppdateringssiden til Wild OS og vises når Innstillinger har fått kontakt med den.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nytt</translation>
+            <translation>Ny</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 av %2</translation>
+            <translation>%1 av %2</translation>
         </message>
     </context>
     <context>

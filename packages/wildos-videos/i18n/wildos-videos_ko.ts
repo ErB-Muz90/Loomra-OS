@@ -92,10 +92,6 @@
             <translation>비디오</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1부터 이어서 재생</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>처음부터 다시 시작</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>모든 파일 (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>%1부터 재생 중입니다. 이전에 보던 위치입니다</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>처음부터 재생 중</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1(으)로 돌아가기</translation>
         </message>
     </context>
     <context>

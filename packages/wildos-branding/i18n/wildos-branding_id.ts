@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Yang baru</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>Matikan atau keluar</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Perbarui dan matikan</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Perbarui dan mulai ulang</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>Matikan</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Perbarui dan mulai ulang</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Perbarui dan matikan</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Mode pesawat aktif</translation>
+            <translation>Mode pesawat aktif</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, perlu masuk</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, tidak ada internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, tersambung</translation>
+            <translation>%1, tersambung</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Buka halaman masuk</translation>
+            <translation>Buka halaman masuk</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Pengaturan jaringan dan internet</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Buka mixer volume</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Penghemat baterai</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Pengaturan daya dan baterai</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows menggunakan %1 dari %2</translation>
         </message>
     </context>
     <context>

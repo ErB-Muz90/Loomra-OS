@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>కొత్తగా ఏముంది</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>షట్ డౌన్ లేదా సైన్ అవుట్</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>నవీకరించి షట్ డౌన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>నవీకరించి పునఃప్రారంభించండి</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>షట్ డౌన్</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>నవీకరించి పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>నవీకరించి షట్ డౌన్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">విమాన మోడ్ ఆన్‌లో ఉంది</translation>
+            <translation>విమాన మోడ్ ఆన్‌లో ఉంది</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>ఈథర్‌నెట్</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, సైన్ ఇన్ అవసరం</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, ఇంటర్నెట్ లేదు</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, కనెక్ట్ అయింది</translation>
+            <translation>%1, కనెక్ట్ అయింది</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">సైన్-ఇన్ పేజీని తెరువు</translation>
+            <translation>సైన్ ఇన్ పేజీని తెరువు</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>నెట్‌వర్క్ మరియు ఇంటర్నెట్ సెట్టింగ్‌లు</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>వాల్యూమ్ మిక్సర్‌ని తెరువు</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>బ్యాటరీ సేవర్</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>పవర్ మరియు బ్యాటరీ సెట్టింగ్‌లు</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows %2లో %1 ఉపయోగిస్తోంది</translation>
         </message>
     </context>
     <context>

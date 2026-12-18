@@ -92,10 +92,6 @@
             <translation>வீடியோக்கள்</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1 இல் தொடர்ந்தது</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>மீண்டும் தொடங்கு</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>அனைத்துக் கோப்புகள் (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>நீங்கள் நிறுத்திய %1 இலிருந்து இயங்குகிறது</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>தொடக்கத்திலிருந்து இயங்குகிறது</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1 க்குத் திரும்பு</translation>
         </message>
     </context>
     <context>

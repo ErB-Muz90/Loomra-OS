@@ -92,10 +92,6 @@
             <translation>影片</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>已從 %1 繼續</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>重新開始</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>所有檔案 (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>從 %1 開始播放，也就是上次看到的位置</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>從頭開始播放</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>返回到 %1</translation>
         </message>
     </context>
     <context>

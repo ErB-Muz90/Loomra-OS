@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>เปิด %1 ในการตั้งค่า</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>ไดรเวอร์ NVIDIA เวอร์ชันนี้ไม่รองรับการ์ดจอนี้ จึงไม่ได้เปลี่ยนไดรเวอร์</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งอยู่ในขณะนี้ เวอร์ชัน 550 ตามที่ Debian จัดส่งให้ ซึ่ง Wild OS ไม่เสนอสำหรับการ์ดนี้อีกแล้ว เพราะมีข้อบกพร่องมากกว่า โดยเฉพาะกับ VSync เมื่อปิด VSync เกมอาจกะพริบและภาพฉีก และเกมที่ทำงานผ่าน Xwayland เช่น Minecraft Java Edition อาจแครชในโหมดเต็มหน้าจอ บิลด์ของ NVIDIA เองด้านบนแก้ปัญหานี้ได้</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>เร็วกว่าไดรเวอร์โอเพนซอร์สในเกมและงาน 3D เวอร์ชัน 550 ตามที่ Debian จัดส่งให้ เป็นไดรเวอร์ NVIDIA เพียงตัวเดียวที่มีให้สำหรับการ์ดนี้ มีข้อบกพร่องมากกว่าบิลด์ของ NVIDIA เอง โดยเฉพาะกับ VSync เมื่อปิด VSync เกมอาจกะพริบและภาพฉีก และเกมที่ทำงานผ่าน Xwayland เช่น Minecraft Java Edition อาจแครชในโหมดเต็มหน้าจอ การเปิด VSync ในการตั้งค่าของเกมช่วยหลีกเลี่ยงปัญหาส่วนใหญ่ได้</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ไม่มีเวอร์ชันใดที่รองรับการ์ดนี้ จึงใช้ไม่ได้</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>ไดรเวอร์ปัจจุบันของ NVIDIA ไม่รองรับการ์ดนี้แล้ว จึงใช้ไดรเวอร์โอเพนซอร์สแทน ใช้งานเดสก์ท็อป วิดีโอ และเกมที่ไม่หนักได้</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนไปใช้บิลด์ของ NVIDIA เอง เวอร์ชัน %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งไดรเวอร์ NVIDIA ของ Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>ไดรเวอร์ของ NVIDIA ตรงจาก NVIDIA เลือกเวอร์ชันด้านล่าง โดยแสดงเฉพาะเวอร์ชันที่รองรับการ์ดนี้ การอัปเดตภายในเวอร์ชันนั้นมาพร้อมกับการอัปเดตของ Wild OS</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>ดูว่ามีอะไรใหม่ในบิลด์ %1</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก Print Screen ถ่ายภาพหน้าจอ</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>ใช้กับปุ่ม Windows + Shift + S ด้วย ภาพจะถูกคัดลอกและบันทึกไม่ว่าจะเลือกแบบใด</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>แสดงการแจ้งเตือน</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>เปิดตัวแก้ไขทันที</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>เลย์เอาต์สำหรับภาษาที่คุณพิมพ์</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>เหมือนภาษาที่ใช้แสดงผล (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>มีสิ่งใหม่ให้ดู</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">มีอะไรใหม่</translation>
+            <translation>มีอะไรใหม่</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>สิ่งที่การอัปเดตล่าสุดเปลี่ยนแปลง พร้อมลิงก์ไปยังการตั้งค่าใหม่</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">ความปลอดภัย</translation>
+            <translation>ความปลอดภัย</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>รูปโล่ ยังคงแสดงเมื่อมีสิ่งที่ต้องให้คุณสนใจ</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">การอัปเดต</translation>
+            <translation>การอัปเดต</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>ยังคงแสดงขณะติดตั้งการอัปเดตหรือต้องเริ่มระบบใหม่</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>โทรศัพท์ที่เชื่อมโยง</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>แบตเตอรี่และไฟล์ของโทรศัพท์ หลังจากเชื่อมโยงโทรศัพท์แล้ว</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>หน้าต่างที่จัดเรียง</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>เลย์เอาต์ของเดสก์ท็อปที่มีการจัดเรียงหน้าต่าง</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>ไอคอนมุมแถบงาน</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">ใหม่</translation>
+            <translation>ใหม่</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>อัปเดตและปิดเครื่อง</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ของคุณคือบิลด์ %1 นี่คือสิ่งที่การอัปเดตล่าสุดเปลี่ยนแปลง เรียงจากใหม่สุด หากการอัปเดตเพิ่มการตั้งค่าไว้ ลิงก์ของการตั้งค่านั้นจะพาคุณไปที่นั่น</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่มีอะไรให้แสดง</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>บันทึกย่อมาจากไซต์อัปเดตของ Wild OS และจะปรากฏเมื่อการตั้งค่าเชื่อมต่อไซต์ได้</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">ใหม่</translation>
+            <translation>ใหม่</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 จาก %2</translation>
+            <translation>%1 จาก %2</translation>
         </message>
     </context>
     <context>

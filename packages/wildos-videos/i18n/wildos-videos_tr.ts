@@ -92,10 +92,6 @@
             <translation>Videolar</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1 konumundan devam edildi</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Baştan başla</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Tüm dosyalar (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>%1 konumundan devam ediliyor, kaldığınız yer</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Baştan oynatılıyor</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1 konumuna dön</translation>
         </message>
     </context>
     <context>

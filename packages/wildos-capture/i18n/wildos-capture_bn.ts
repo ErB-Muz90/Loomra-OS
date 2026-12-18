@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">স্ক্রিন রেকর্ডিং এখন উপলব্ধ নেই।</translation>
+            <translation>স্ক্রিন রেকর্ডিং এখন উপলব্ধ নয়।</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>রেকর্ডিং সংরক্ষণ করা যায়নি।</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>স্ক্রিনশট ক্লিপবোর্ডে কপি ও সংরক্ষণ করা হয়েছে</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>স্ক্রিনশট ক্লিপবোর্ডে কপি করা হয়েছে</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>ছবিতে চিহ্ন দিতে ও শেয়ার করতে এখানে নির্বাচন করুন।</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">চিহ্ন দিন</translation>
+            <translation>চিহ্ন দিন</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2-এর মধ্যে %1</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>স্ক্রিনশটের পরে</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>একটি বিজ্ঞপ্তি দেখান</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>সঙ্গে সঙ্গে এডিটর খুলুন</translation>
         </message>
     </context>
 </TS>

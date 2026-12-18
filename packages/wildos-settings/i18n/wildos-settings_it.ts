@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Questa versione del driver NVIDIA non supporta questa scheda grafica, quindi il driver non è stato cambiato.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Installato ora. Versione 550 così come la fornisce Debian, che Wild OS non offre più per questa scheda: ha più bug, in particolare con VSync. Con VSync disattivato i giochi possono sfarfallare e mostrare tearing, e i giochi che girano tramite Xwayland, come Minecraft Java Edition, possono andare in crash a schermo intero. La versione di NVIDIA qui sopra risolve il problema.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Più veloce nei giochi e nel 3D rispetto al driver open. Versione 550 così come la fornisce Debian, l'unico driver NVIDIA disponibile per questa scheda. Ha più bug della versione di NVIDIA, in particolare con VSync: con VSync disattivato i giochi possono sfarfallare e mostrare tearing, e i giochi che girano tramite Xwayland, come Minecraft Java Edition, possono andare in crash a schermo intero. Attivare VSync nelle impostazioni di un gioco evita quasi tutti i problemi.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Nessuna delle versioni offerte da Wild OS supporta questa scheda, quindi non può usarla.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>I driver NVIDIA attuali non supportano più questa scheda, quindi per lei c'è il driver open. Gestisce il desktop, i video e i giochi meno pesanti.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Passa alla versione di NVIDIA, la %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Installa il driver NVIDIA di Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>I driver NVIDIA, direttamente da NVIDIA. Scegli la versione qui sotto: sono elencate solo quelle che supportano questa scheda. Gli aggiornamenti al suo interno arrivano con quelli di Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Layout per le lingue in cui scrivi</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Uguale alla lingua di visualizzazione (%1)</translation>
         </message>
     </context>
     <context>
@@ -22255,6 +22259,10 @@
             <source>New</source>
             <translation>Nuovo</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Aggiorna e arresta</translation>
+        </message>
     </context>
     <context>
         <name>Updates</name>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 di %2</translation>
+            <translation>%1 di %2</translation>
         </message>
     </context>
     <context>

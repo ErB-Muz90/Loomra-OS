@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Kas naujo</translation>
         </message>
     </context>
     <context>
@@ -2811,6 +2811,14 @@
             <source>Shut down or sign out</source>
             <translation>Išjungti arba atsijungti</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Naujinti ir išjungti</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Naujinti ir paleisti iš naujo</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2849,6 +2857,14 @@
         <message>
             <source>Shut down</source>
             <translation>Išjungti</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Naujinti ir paleisti iš naujo</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Naujinti ir išjungti</translation>
         </message>
     </context>
     <context>
@@ -3096,43 +3112,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Lėktuvo režimas įjungtas</translation>
+            <translation>Lėktuvo režimas įjungtas</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, reikia prisijungti</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, nėra interneto</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, prisijungęs</translation>
+            <translation>%1, prijungta</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Atidaryti prisijungimo puslapį</translation>
+            <translation>Atidaryti prisijungimo puslapį</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Tinklo ir interneto nustatymai</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti garsumo maišytuvą</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Akumuliatoriaus taupymas</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Energijos ir baterijos nustatymai</translation>
         </message>
     </context>
     <context>
@@ -5036,7 +5052,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ naudoja %1 iš %2</translation>
         </message>
     </context>
     <context>

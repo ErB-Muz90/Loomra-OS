@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Noutăți</translation>
         </message>
     </context>
     <context>
@@ -2811,6 +2811,14 @@
             <source>Shut down or sign out</source>
             <translation>Închidere sau deconectare</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualizare și închidere</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Actualizare și repornire</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2849,6 +2857,14 @@
         <message>
             <source>Shut down</source>
             <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Actualizare și repornire</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualizare și închidere</translation>
         </message>
     </context>
     <context>
@@ -3096,43 +3112,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Modul avion este activat</translation>
+            <translation>Modul avion este activat</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, este necesară conectarea</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, fără internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, conectat</translation>
+            <translation>%1, conectat</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Deschidere pagină de conectare</translation>
+            <translation>Deschidere pagină de conectare</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Setări pentru rețea și internet</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Deschidere mixer de volum</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Economizor de baterie</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Setări pentru alimentare și baterie</translation>
         </message>
     </context>
     <context>
@@ -5036,7 +5052,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows folosește %1 din %2</translation>
         </message>
     </context>
     <context>

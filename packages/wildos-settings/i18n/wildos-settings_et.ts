@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Ava %1 sätetes</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>See NVIDIA draiveri versioon ei toeta seda graafikakaarti, seega draiverit ei muudetud.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Praegu installitud. Versioon 550 sellisena, nagu Debian selle tarnib, ja Wild OS ei paku seda sellele kaardile enam: selles on rohkem vigu, eriti VSynciga. Kui VSync on väljas, võivad mängud vilkuda ja rebeneda ning Xwaylandi kaudu töötavad mängud, näiteks Minecraft Java Edition, võivad täisekraanil kokku joosta. NVIDIA enda versioon ülal parandab selle.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Kiirem mängudes ja 3D-s kui avatud draiver. Versioon 550 sellisena, nagu Debian selle tarnib, ainus NVIDIA draiver, mida sellele kaardile pakutakse. Selles on rohkem vigu kui NVIDIA enda versioonis, eriti VSynciga: kui VSync on väljas, võivad mängud vilkuda ja rebeneda ning Xwaylandi kaudu töötavad mängud, näiteks Minecraft Java Edition, võivad täisekraanil kokku joosta. VSynci sisselülitamine mängu sätetes väldib enamiku neist.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Ükski Wild OS-i pakutav versioon ei toeta seda kaarti, seega ei saa see seda kasutada.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA praegused draiverid ei toeta seda kaarti enam, seega sobib sellele avatud draiver. See käitab töölauda, videot ja kergemaid mänge.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Lülitu NVIDIA enda versioonile, versioon %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Installi Debiani NVIDIA draiver</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA draiverid otse NVIDIAlt. Valige allpool versioon: loetletud on ainult need, mis seda kaarti toetavad. Selle sees olevad värskendused tulevad Wild OS-i omadega.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Vaadake, mis on uut järgus %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Kui Print Screen teeb ekraanipildi</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Kehtib ka Windowsi klahvi + Tõstuklahvi + S kohta. Pilt kopeeritakse ja salvestatakse mõlemal juhul.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Kuva teatis</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Ava redaktor kohe</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Paigutused keelte jaoks, milles tipid</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Sama mis kuvakeel (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Midagi uut vaadata</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Mis on uut</translation>
+            <translation>Mis on uut</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Mida viimased värskendused muutsid, koos linkidega uutele sätetele</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Turvalisus</translation>
+            <translation>Turve</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Kilp. See kuvatakse siiski, kui miski vajab teie tähelepanu</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Värskendused</translation>
+            <translation>Värskendused</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>See kuvatakse siiski, kui värskendust installitakse või on vaja taaskäivitada</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Lingitud telefon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Selle aku ja failid, kui telefon on lingitud</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Korrastatud aknad</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Töölaua paigutus, mille aknad on korrastatud</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Tegumiriba nurgaikoonid</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Uus</translation>
+            <translation>Uus</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Värskenda ja lülita välja</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Teil on Wild OS-i järk %1. Siin on, mida viimased värskendused muutsid, uusim ees. Kui värskendus lisas sätte, viib selle link teid sinna.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Pole veel midagi kuvada</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Märkmed pärinevad Wild OS-i värskenduste saidilt ja ilmuvad, kui Sätted on sellega ühenduse saanud.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Uus</translation>
+            <translation>Uus</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 / %2</translation>
+            <translation>%1 / %2</translation>
         </message>
     </context>
     <context>

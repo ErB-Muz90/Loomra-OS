@@ -92,10 +92,6 @@
             <translation>مقاطع الفيديو</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>تابع من %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>البدء من جديد</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>كل الملفات (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>التشغيل من %1، حيث توقفت</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>التشغيل من البداية</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>العودة إلى %1</translation>
         </message>
     </context>
     <context>

@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>在「設定」中開啟%1</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>此版本的 NVIDIA 驅動程式不支援這張顯示卡，因此未變更驅動程式。</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>目前已安裝。這是 Debian 提供的 550 版，Wild OS 已不再為這張卡提供它。它的問題較多，尤其是 VSync 方面。關閉 VSync 時，遊戲可能出現閃爍和畫面撕裂，透過 Xwayland 執行的遊戲（如 Minecraft Java Edition）在全螢幕時可能當機。上方的 NVIDIA 官方版本可以解決這些問題。</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>在遊戲和 3D 方面比開放原始碼驅動程式更快。這是 Debian 提供的 550 版，也是這張卡唯一可用的 NVIDIA 驅動程式。它比 NVIDIA 官方版本問題更多，尤其是 VSync 方面：關閉 VSync 時，遊戲可能出現閃爍和畫面撕裂，透過 Xwayland 執行的遊戲（如 Minecraft Java Edition）在全螢幕時可能當機。在遊戲設定中開啟 VSync 可避免大部分問題。</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 提供的版本都不支援這張卡，因此無法使用。</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 目前的驅動程式已不再支援這張卡，因此請使用開放原始碼驅動程式。它可以執行桌面、影片和較輕量的遊戲。</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>切換到 NVIDIA 官方版本 %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>安裝 Debian 的 NVIDIA 驅動程式</translation>
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation>直接來自 NVIDIA 的驅動程式。請在下方選擇版本，只列出支援這張卡的版本。同一版本內的更新會隨 Wild OS 的更新一起提供。</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>查看組建 %1 的新功能</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>按 Print Screen 鍵擷取螢幕畫面後</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows 鍵 + Shift + S 也一樣。無論哪種方式，圖片都會被複製並儲存。</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>顯示通知</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>立即開啟編輯器</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>您輸入時使用之語言的配置</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>與顯示語言相同 (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>有新內容可查看</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">新功能</translation>
+            <translation>新功能</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>最近的更新變更了什麼，並附有新設定的連結</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">安全性</translation>
+            <translation>安全性</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>盾牌圖示。需要你注意時仍會顯示</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">更新</translation>
+            <translation>更新</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>安裝更新或需要重新啟動時仍會顯示</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>已連結的手機</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>連結手機後，顯示其電量和檔案</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>已排列的視窗</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>視窗已排列的桌面配置</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>工作列角落圖示</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">新功能</translation>
+            <translation>新</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>更新並關機</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>你目前使用的是 Wild OS 組建 %1。以下是最近更新的變更，最新的在最前。如果更新新增了設定，其連結會帶你前往該設定。</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>目前沒有內容</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>說明來自 Wild OS 更新網站，在「設定」連線到該網站後顯示。</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">新功能</translation>
+            <translation>新</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 / %2</translation>
+            <translation>%1 / %2</translation>
         </message>
     </context>
     <context>

@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>設定で %1 を開く</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>このバージョンの NVIDIA ドライバーはこのグラフィックス カードをサポートしていないため、ドライバーは変更されませんでした。</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>現在インストールされています。Debian が提供するバージョン 550 ですが、このカードでは Wild OS では提供されなくなりました。不具合が多く、特に VSync で顕著です。VSync をオフにするとゲームでちらつきやティアリングが起こることがあり、Minecraft Java Edition のように Xwayland で動作するゲームは全画面表示でクラッシュすることがあります。上の NVIDIA 公式ビルドで解消されます。</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>オープン ドライバーよりもゲームや 3D が高速です。Debian が提供するバージョン 550 で、このカードで利用できる唯一の NVIDIA ドライバーです。NVIDIA 公式ビルドより不具合が多く、特に VSync で顕著です。VSync をオフにするとゲームでちらつきやティアリングが起こることがあり、Minecraft Java Edition のように Xwayland で動作するゲームは全画面表示でクラッシュすることがあります。ゲームの設定で VSync をオンにすると、ほとんど避けられます。</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS が提供するどのバージョンもこのカードをサポートしていないため、使用できません。</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA の最新ドライバーはこのカードをサポートしなくなったため、このカードにはオープン ドライバーを使用します。デスクトップ、動画、軽めのゲームに対応しています。</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA 公式ビルド (バージョン %1) に切り替える</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Debian の NVIDIA ドライバーをインストール</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA が直接提供するドライバーです。下でバージョンを選んでください。このカードをサポートするものだけが表示されます。同じバージョン内の更新は Wild OS の更新と一緒に届きます。</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>ビルド %1 の新機能を見る</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Print Screen キーでスクリーンショットを撮った後</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows キー + Shift + S でも同じです。どちらの場合も、画像はコピーされて保存されます。</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>通知を表示する</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>すぐにエディターを開く</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>入力する言語のレイアウト</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>表示言語と同じ (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>新しい内容があります</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">新機能</translation>
+            <translation>新機能</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>最新の更新で変わった内容と、新しい設定へのリンクを表示します</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">セキュリティ</translation>
+            <translation>セキュリティ</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>シールド アイコンです。注意が必要なときは引き続き表示されます</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">更新プログラム</translation>
+            <translation>更新プログラム</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>更新プログラムのインストール中や再起動が必要なときは引き続き表示されます</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>リンクされたスマートフォン</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>スマートフォンをリンクすると、バッテリーとファイルが表示されます</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>整列したウィンドウ</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>ウィンドウが整列されたデスクトップのレイアウト</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>タスクバーのコーナー アイコン</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">新機能</translation>
+            <translation>新着</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>更新してシャットダウン</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS のビルド %1 をお使いです。最新の更新で変わった内容を、新しい順に表示します。更新で設定が追加された場合は、リンクからその設定を開けます。</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>まだ表示するものがありません</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>ノートは Wild OS の更新サイトから取得され、設定が接続できると表示されます。</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">新機能</translation>
+            <translation>新着</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 / %2</translation>
+            <translation>%2 中 %1</translation>
         </message>
     </context>
     <context>

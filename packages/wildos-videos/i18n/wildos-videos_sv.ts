@@ -92,10 +92,6 @@
             <translation>Videoklipp</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Fortsatte kl. %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Börja om</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Alla filer (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Spelar upp från %1, där du slutade</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Spelar upp från början</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Tillbaka till %1</translation>
         </message>
     </context>
     <context>

@@ -92,10 +92,6 @@
             <translation>Videod</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Jätkatud kohast %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Alusta otsast</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Kõik failid (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Esitatakse kohast %1, kus pooleli jäite</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Esitatakse algusest</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Tagasi: %1</translation>
         </message>
     </context>
     <context>

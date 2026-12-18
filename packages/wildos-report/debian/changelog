@@ -1,3 +1,9 @@
+wildos-report (0.1.23) trixie; urgency=medium
+
+  * Translations for the newest strings in all 43 languages.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+
 wildos-report (0.1.22) trixie; urgency=medium
 
   * Times and dates in the report follow the 12 or 24-hour clock and the

@@ -92,10 +92,6 @@
             <translation>వీడియోలు</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>%1 వద్ద కొనసాగించబడింది</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>మళ్లీ మొదలుపెట్టు</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>అన్ని ఫైళ్లు (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>మీరు ఆపిన %1 నుండి ప్లే అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>మొదటి నుండి ప్లే అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>%1కి తిరిగి వెళ్ళు</translation>
         </message>
     </context>
     <context>

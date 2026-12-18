@@ -3412,7 +3412,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>%1 sayfasını Ayarlar'da aç</translation>
         </message>
     </context>
     <context>
@@ -7144,7 +7144,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın sürücüsünün bu sürümü bu ekran kartını desteklemiyor, bu yüzden sürücü değiştirilmedi.</translation>
         </message>
     </context>
     <context>
@@ -7287,31 +7287,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Şu anda yüklü. Debian'ın sunduğu 550 sürümü. Wild OS artık bu kart için bu sürümü sunmuyor, çünkü daha hatalı, özellikle VSync ile. VSync kapalıyken oyunlarda titreme ve görüntü yırtılması olabilir, Xwayland üzerinden çalışan oyunlar, örneğin Minecraft Java Edition, tam ekranda çökebilir. Yukarıdaki NVIDIA'nın kendi sürümü bunu düzeltir.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Oyunlarda ve 3B işlerde açık sürücüden daha hızlı. Debian'ın sunduğu 550 sürümü, bu kart için sunulan tek NVIDIA sürücüsü. NVIDIA'nın kendi sürümünden daha hatalı, özellikle VSync ile: VSync kapalıyken oyunlarda titreme ve görüntü yırtılması olabilir, Xwayland üzerinden çalışan oyunlar, örneğin Minecraft Java Edition, tam ekranda çökebilir. Oyunun ayarlarında VSync'i açmak sorunların çoğunu önler.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS'un sunduğu sürümlerin hiçbiri bu kartı desteklemiyor, bu yüzden kullanılamıyor.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın güncel sürücüleri artık bu kartı desteklemiyor, bu yüzden bu kart için açık sürücü kullanılır. Masaüstünü, videoyu ve hafif oyunları çalıştırır.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın kendi sürümüne geç, sürüm %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Debian'ın NVIDIA sürücüsünü yükle</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>NVIDIA'nın sürücüleri, doğrudan NVIDIA'dan. Aşağıdan sürümü seçin: yalnızca bu kartı destekleyenler listelenir. Bu sürümün güncellemeleri Wild OS'un güncellemeleriyle gelir.</translation>
         </message>
     </context>
     <context>
@@ -9577,7 +9577,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>%1 numaralı yapıdaki yenilikleri gör</translation>
         </message>
     </context>
     <context>
@@ -10338,19 +10338,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Print Screen ekran görüntüsü aldıktan sonra</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>Windows tuşu + Shift + S ile de olur. Resim her iki durumda da kopyalanır ve kaydedilir.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Bildirim göster</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Düzenleyiciyi hemen aç</translation>
         </message>
     </context>
     <context>
@@ -10497,6 +10497,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Yazdığınız diller için düzenler</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>Görüntüleme dili ile aynı (%1)</translation>
         </message>
     </context>
     <context>
@@ -11155,7 +11159,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Görülecek yeni bir şey var</translation>
         </message>
     </context>
     <context>
@@ -13134,11 +13138,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Yenilikler</translation>
+            <translation>Yenilikler</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Son güncelleştirmelerin neleri değiştirdiği, yeni ayarlara bağlantılarla</translation>
         </message>
     </context>
     <context>
@@ -20858,39 +20862,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Güvenlik</translation>
+            <translation>Güvenlik</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>Kalkan simgesi. Dikkatinizi gerektiren bir şey olduğunda yine de görünür</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Güncelleştirmeler</translation>
+            <translation>Güncelleştirmeler</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Bir güncelleştirme yüklenirken veya yeniden başlatma gerektiğinde yine de görünür</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Bağlı telefon</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>Telefon bağlandıktan sonra pili ve dosyaları</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Düzenlenmiş pencereler</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>Pencereleri düzenlenmiş bir masaüstünün yerleşimi</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Görev çubuğu köşe simgeleri</translation>
         </message>
     </context>
     <context>
@@ -22239,7 +22243,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Yeni</translation>
+            <translation>Yeni</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Güncelleştir ve kapat</translation>
         </message>
     </context>
     <context>
@@ -22508,15 +22516,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1 numaralı yapıyı kullanıyorsunuz. Son güncelleştirmelerin neleri değiştirdiği, en yeniden başlayarak burada. Bir güncelleştirme ayar eklediyse, bağlantısı sizi oraya götürür.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Henüz gösterilecek bir şey yok</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Notlar Wild OS güncelleştirme sitesinden gelir ve Ayarlar siteye ulaştığında görünür.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22528,7 +22536,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Yeni</translation>
+            <translation>Yeni</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23912,7 +23920,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 / %2</translation>
+            <translation>%2 içinden %1</translation>
         </message>
     </context>
     <context>

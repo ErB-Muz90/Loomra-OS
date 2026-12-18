@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>새로운 기능</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>시스템 종료 또는 로그아웃</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>업데이트 후 시스템 종료</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>업데이트 후 다시 시작</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>시스템 종료</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>업데이트 후 다시 시작</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>업데이트 후 시스템 종료</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">항공기 탑승 모드가 켜져 있습니다</translation>
+            <translation>항공기 탑승 모드가 켜져 있습니다</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>이더넷</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, 로그인 필요</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, 인터넷 없음</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, 연결됨</translation>
+            <translation>%1, 연결됨</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">로그인 페이지 열기</translation>
+            <translation>로그인 페이지 열기</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>네트워크 및 인터넷 설정</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>볼륨 믹서 열기</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>배터리 절약 모드</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>전원 및 배터리 설정</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows에서 %2 중 %1 사용 중</translation>
         </message>
     </context>
     <context>

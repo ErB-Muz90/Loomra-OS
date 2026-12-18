@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Novosti</translation>
         </message>
     </context>
     <context>
@@ -2812,6 +2812,14 @@
             <source>Shut down or sign out</source>
             <translation>Zaustavi ali odjavi</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Posodobi in zaustavi</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Posodobi in znova zaženi</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2850,6 +2858,14 @@
         <message>
             <source>Shut down</source>
             <translation>Zaustavi</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Posodobi in znova zaženi</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Posodobi in zaustavi</translation>
         </message>
     </context>
     <context>
@@ -3098,43 +3114,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Način letala je vklopljen</translation>
+            <translation>Način letala je vklopljen</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, potrebna je prijava</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, brez interneta</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, povezan</translation>
+            <translation>%1, povezano</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Odpri stran za prijavo</translation>
+            <translation>Odpri stran za prijavo</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Omrežne in internetne nastavitve</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Odpri mešalnik glasnosti</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Varčevanje z baterijo</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Nastavitve napajanja in baterije</translation>
         </message>
     </context>
     <context>
@@ -5038,7 +5054,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows uporablja %1 od %2</translation>
         </message>
     </context>
     <context>

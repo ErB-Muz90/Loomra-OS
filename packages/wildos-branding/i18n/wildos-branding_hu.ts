@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Újdonságok</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>Leállítás vagy kijelentkezés</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Frissítés és leállítás</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Frissítés és újraindítás</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>Leállítás</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Frissítés és újraindítás</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Frissítés és leállítás</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">A repülő üzemmód be van kapcsolva</translation>
+            <translation>A repülő üzemmód be van kapcsolva</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, bejelentkezés szükséges</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, nincs internet</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, csatlakoztatva</translation>
+            <translation>%1, csatlakoztatva</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Bejelentkezési oldal megnyitása</translation>
+            <translation>Bejelentkezési oldal megnyitása</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Hálózati és internetbeállítások</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Hangerőkeverő megnyitása</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Akkumulátorkímélő mód</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Energia- és akkumulátorbeállítások</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>A Windows %2 közül %1 használ</translation>
         </message>
     </context>
     <context>

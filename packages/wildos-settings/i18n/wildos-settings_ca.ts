@@ -3414,7 +3414,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>Obre %1 a Configuració</translation>
         </message>
     </context>
     <context>
@@ -7148,7 +7148,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>Aquesta versió del controlador de NVIDIA no admet aquesta targeta gràfica, de manera que el controlador no s'ha canviat.</translation>
         </message>
     </context>
     <context>
@@ -7291,31 +7291,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>Instal·lat ara. Versió 550 tal com la distribueix Debian, que Wild OS ja no ofereix per a aquesta targeta: té més errors, sobretot amb VSync. Amb VSync desactivat, els jocs poden parpellejar i trencar la imatge, i els jocs que s'executen amb Xwayland, com Minecraft Java Edition, es poden bloquejar a pantalla completa. La versió de NVIDIA de més amunt ho soluciona.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>Més ràpid en jocs i en 3D que el controlador obert. Versió 550 tal com la distribueix Debian, l'únic controlador de NVIDIA disponible per a aquesta targeta. Té més errors que la versió de NVIDIA, sobretot amb VSync: amb VSync desactivat, els jocs poden parpellejar i trencar la imatge, i els jocs que s'executen amb Xwayland, com Minecraft Java Edition, es poden bloquejar a pantalla completa. Activar VSync a la configuració del joc evita la majoria dels problemes.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>Cap de les versions que ofereix Wild OS admet aquesta targeta, de manera que no la pot fer servir.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>Els controladors actuals de NVIDIA ja no admeten aquesta targeta, de manera que el controlador obert és el que li correspon. Executa l'escriptori, el vídeo i els jocs més lleugers.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>Canvia a la versió de NVIDIA, versió %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>Instal·la el controlador de NVIDIA de Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>Els controladors de NVIDIA, directament de NVIDIA. Tria la versió a sota: només hi surten les que admeten aquesta targeta. Les actualitzacions d'aquesta versió arriben amb les de Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9585,7 +9585,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>Descobreix les novetats de la compilació %1</translation>
         </message>
     </context>
     <context>
@@ -10346,19 +10346,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Després que Impr Pant faci una captura de pantalla</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>També amb la tecla Windows + Maj + S. La imatge es copia i es desa en tots dos casos.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Mostra una notificació</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Obre l'editor de seguida</translation>
         </message>
     </context>
     <context>
@@ -10505,6 +10505,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>Disposicions per als idiomes en què escrius</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>El mateix que l'idioma de visualització (%1)</translation>
         </message>
     </context>
     <context>
@@ -11163,7 +11167,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>Hi ha alguna cosa nova per veure</translation>
         </message>
     </context>
     <context>
@@ -13142,11 +13146,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">Novetats</translation>
+            <translation>Novetats</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>Què han canviat les últimes actualitzacions, amb enllaços a la configuració nova</translation>
         </message>
     </context>
     <context>
@@ -20871,39 +20875,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">Seguretat</translation>
+            <translation>Seguretat</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>L'escut. Encara apareix quan alguna cosa requereix la teva atenció</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">Actualitzacions</translation>
+            <translation>Actualitzacions</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>Encara apareix mentre s'instal·la una actualització o cal reiniciar</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>Telèfon enllaçat</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>La bateria i els fitxers, un cop enllaçat un telèfon</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>Finestres ordenades</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>La disposició d'un escriptori amb les finestres ordenades</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>Icones de la cantonada de la barra de tasques</translation>
         </message>
     </context>
     <context>
@@ -22253,7 +22257,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nou</translation>
+            <translation>Nou</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Actualitza i apaga</translation>
         </message>
     </context>
     <context>
@@ -22522,15 +22530,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>Tens la compilació %1 de Wild OS. Això és el que han canviat les últimes actualitzacions, de la més recent a la més antiga. Quan una actualització ha afegit una opció, l'enllaç et porta fins a ella.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>Encara no hi ha res per mostrar</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>Les notes arriben del lloc d'actualitzacions de Wild OS i apareixen quan Configuració l'ha pogut contactar.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22542,7 +22550,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">Nou</translation>
+            <translation>Nou</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23928,7 +23936,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 de %2</translation>
+            <translation>%1 de %2</translation>
         </message>
     </context>
     <context>

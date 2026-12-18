@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Kad vaizdo įrašas būtų rodomas problemoje, taip pat nuvilkite %1 į langelį.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Kad vaizdo įrašai būtų rodomi problemoje, taip pat nuvilkite %1 į langelį.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Ekrano nuotraukos ir vaizdo įrašai</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, viršija „GitHub“ 10 MB ribą</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Sumažinti</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Įrašoma</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Įrašyti vaizdo įrašą</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkti vaizdo įrašą</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Įrašykite vaizdo įrašą, kuriame matyti problema, iki vienos minutės. Pasirinkite, ką įrašyti, tada sustabdykite įrašymą juostoje ekrano viršuje.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Nuvilkite paveikslėlius ar vaizdo įrašus čia</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Vaizdo įrašas, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Ruošiama</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Mažinama</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Vis dar didesnis nei 10 MB. Įrašykite trumpesnį vaizdo įrašą arba pridėkite jį prie problemos iš savo aplanko.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>%1 viršija „GitHub“ 10 MB vaizdo įrašų ribą. Po juo pasirinkite Sumažinti.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Jūsų aprašas ir vaizdo įrašas</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Jūsų aprašas ir vaizdo įrašai</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Jūsų aprašas, ekrano nuotraukos ir vaizdo įrašai</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 vaizdo įrašas, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>Vaizdo įrašų: %1, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Ataskaitos dydis %1 viršija „GitHub“ 25 MB ribą. Pašalinkite vaizdo įrašą arba sumažinkite jį.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Vaizdo įrašai</translation>
+            <translation>Vaizdo įrašai</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Pasirinkti vaizdo įrašą</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>Šiame faile nėra vaizdo įrašo</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>Vaizdo įrašo nepavyko nuskaityti</translation>
         </message>
     </context>
     <context>

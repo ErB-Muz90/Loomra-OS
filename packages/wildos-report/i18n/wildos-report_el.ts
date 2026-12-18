@@ -100,11 +100,11 @@
         </message>
         <message>
             <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Για να εμφανιστεί το βίντεο στο ζήτημα, σύρετε και το αρχείο %1 στο πλαίσιο.</translation>
         </message>
         <message>
             <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation type="unfinished" />
+            <translation>Για να εμφανιστούν τα βίντεο στο ζήτημα, σύρετε και το αρχείο %1 στο πλαίσιο.</translation>
         </message>
     </context>
     <context>
@@ -367,35 +367,35 @@
         </message>
         <message>
             <source>Screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Στιγμιότυπα και βίντεο</translation>
         </message>
         <message>
             <source>%1, over GitHub's 10 MB</source>
-            <translation type="unfinished" />
+            <translation>%1, πάνω από το όριο των 10 MB του GitHub</translation>
         </message>
         <message>
             <source>Make smaller</source>
-            <translation type="unfinished" />
+            <translation>Μείωση μεγέθους</translation>
         </message>
         <message>
             <source>Recording</source>
-            <translation type="unfinished" />
+            <translation>Εγγραφή σε εξέλιξη</translation>
         </message>
         <message>
             <source>Record a video</source>
-            <translation type="unfinished" />
+            <translation>Εγγραφή βίντεο</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή βίντεο</translation>
         </message>
         <message>
             <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
-            <translation type="unfinished" />
+            <translation>Εγγράψτε ένα βίντεο για να δείξετε το πρόβλημα την ώρα που συμβαίνει, έως ένα λεπτό. Επιλέξτε τι θα εγγραφεί και μετά σταματήστε την εγγραφή από τη γραμμή στο επάνω μέρος της οθόνης.</translation>
         </message>
         <message>
             <source>Drop pictures or videos here</source>
-            <translation type="unfinished" />
+            <translation>Αποθέστε εδώ εικόνες ή βίντεο</translation>
         </message>
     </context>
     <context>
@@ -772,63 +772,63 @@
         </message>
         <message>
             <source>Video, %1</source>
-            <translation type="unfinished" />
+            <translation>Βίντεο, %1</translation>
         </message>
         <message>
             <source>Getting it ready</source>
-            <translation type="unfinished" />
+            <translation>Προετοιμασία</translation>
         </message>
         <message>
             <source>Making it smaller</source>
-            <translation type="unfinished" />
+            <translation>Γίνεται μείωση μεγέθους</translation>
         </message>
         <message>
             <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
-            <translation type="unfinished" />
+            <translation>Είναι ακόμη πάνω από 10 MB. Εγγράψτε ένα συντομότερο βίντεο ή επισυνάψτε το στο ζήτημα από τον φάκελό σας.</translation>
         </message>
         <message>
             <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
-            <translation type="unfinished" />
+            <translation>Το %1 υπερβαίνει τα 10 MB που δέχεται το GitHub για βίντεο. Επιλέξτε «Μείωση μεγέθους» από κάτω του.</translation>
         </message>
         <message>
             <source>Your description and video</source>
-            <translation type="unfinished" />
+            <translation>Η περιγραφή και το βίντεό σας</translation>
         </message>
         <message>
             <source>Your description and videos</source>
-            <translation type="unfinished" />
+            <translation>Η περιγραφή και τα βίντεό σας</translation>
         </message>
         <message>
             <source>Your description, screenshots and videos</source>
-            <translation type="unfinished" />
+            <translation>Η περιγραφή, τα στιγμιότυπα και τα βίντεό σας</translation>
         </message>
         <message>
             <source>1 video, %1</source>
-            <translation type="unfinished" />
+            <translation>1 βίντεο, %1</translation>
         </message>
         <message>
             <source>%1 videos, %2</source>
-            <translation type="unfinished" />
+            <translation>%1 βίντεο, %2</translation>
         </message>
         <message>
             <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
-            <translation type="unfinished" />
+            <translation>Μέγεθος αναφοράς %1, πάνω από τα 25 MB του GitHub. Αφαιρέστε ένα βίντεο ή μειώστε το μέγεθός του.</translation>
         </message>
         <message>
             <source>Videos</source>
-            <translation type="unfinished">Βίντεο</translation>
+            <translation>Βίντεο</translation>
         </message>
         <message>
             <source>Choose a video</source>
-            <translation type="unfinished" />
+            <translation>Επιλογή βίντεο</translation>
         </message>
         <message>
             <source>This file has no video in it</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το αρχείο δεν περιέχει βίντεο</translation>
         </message>
         <message>
             <source>The video couldn't be read</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η ανάγνωση του βίντεο</translation>
         </message>
     </context>
     <context>

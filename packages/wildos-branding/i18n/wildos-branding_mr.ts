@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>नवीन काय आहे</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>शट डाउन किंवा साइन आउट</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>अपडेट करा आणि शट डाउन करा</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>अपडेट करा आणि रीस्टार्ट करा</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>शट डाउन</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>अपडेट करा आणि रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>अपडेट करा आणि शट डाउन करा</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">फ्लाइट मोड चालू आहे</translation>
+            <translation>फ्लाइट मोड चालू आहे</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>इथरनेट</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, साइन इन आवश्यक</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, इंटरनेट नाही</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, कनेक्ट केलेला</translation>
+            <translation>%1, कनेक्ट केलेले</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">साइन इन पान उघडा</translation>
+            <translation>साइन-इन पेज उघडा</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>नेटवर्क आणि इंटरनेट सेटिंग्ज</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>व्हॉल्यूम मिक्सर उघडा</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>बॅटरी सेव्हर</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>पॉवर आणि बॅटरी सेटिंग्ज</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows %2 पैकी %1 वापरत आहे</translation>
         </message>
     </context>
     <context>

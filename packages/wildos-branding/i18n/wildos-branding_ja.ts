@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>新機能</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>シャットダウンまたはサインアウト</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>更新してシャットダウン</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>更新して再起動</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>シャットダウン</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>更新して再起動</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>更新してシャットダウン</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">機内モードはオンです</translation>
+            <translation>機内モードはオンです</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>イーサネット</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1、サインインが必要です</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1、インターネットなし</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1、接続済み</translation>
+            <translation>%1、接続済み</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">サインイン ページを開く</translation>
+            <translation>サインイン ページを開く</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>ネットワークとインターネットの設定</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>ボリューム ミキサーを開く</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>バッテリー節約機能</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>電源とバッテリーの設定</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows は %2 のうち %1 を使用しています</translation>
         </message>
     </context>
     <context>

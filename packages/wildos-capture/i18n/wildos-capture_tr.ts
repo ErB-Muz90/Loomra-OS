@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">Ekran kaydı şu anda kullanılamıyor.</translation>
+            <translation>Ekran kaydı şu anda kullanılamıyor.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>Kayıt kaydedilemedi.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Ekran görüntüsü panoya kopyalandı ve kaydedildi</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Ekran görüntüsü panoya kopyalandı</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Resmi işaretlemek ve paylaşmak için buraya tıklayın.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">İşaretle</translation>
+            <translation>İşaretle</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 / %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Ekran görüntüsünden sonra</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Bildirim göster</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Düzenleyiciyi hemen aç</translation>
         </message>
     </context>
 </TS>

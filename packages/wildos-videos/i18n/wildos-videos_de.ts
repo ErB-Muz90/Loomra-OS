@@ -92,10 +92,6 @@
             <translation>Videos</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Fortgesetzt bei %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Von vorn beginnen</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Alle Dateien (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Wiedergabe ab %1, wo Sie aufgehört haben</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Wiedergabe von Anfang an</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Zurück zu %1</translation>
         </message>
     </context>
     <context>

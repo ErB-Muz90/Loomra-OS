@@ -3422,7 +3422,7 @@
         </message>
         <message>
             <source>Open %1 in Settings</source>
-            <translation type="unfinished" />
+            <translation>فتح %1 في الإعدادات</translation>
         </message>
     </context>
     <context>
@@ -7164,7 +7164,7 @@
         </message>
         <message>
             <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
-            <translation type="unfinished" />
+            <translation>هذا الإصدار من برنامج تشغيل NVIDIA لا يدعم بطاقة الرسومات هذه، لذلك لم يتغير برنامج التشغيل.</translation>
         </message>
     </context>
     <context>
@@ -7307,31 +7307,31 @@
         </message>
         <message>
             <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation type="unfinished" />
+            <translation>مثبّت حاليًا. الإصدار 550 كما يوفره Debian، وهو إصدار لم يعد Wild OS يقدمه لهذه البطاقة لأن فيه أخطاء أكثر، خاصة مع VSync. عند إيقاف VSync قد تومض الألعاب وتتمزق الصورة، وقد تتعطل الألعاب التي تعمل عبر Xwayland، مثل Minecraft Java Edition، في وضع ملء الشاشة. إصدار NVIDIA نفسها أعلاه يعالج ذلك.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
-            <translation type="unfinished" />
+            <translation>أسرع في الألعاب والرسومات ثلاثية الأبعاد من برنامج التشغيل المفتوح. الإصدار 550 كما يوفره Debian، وهو برنامج تشغيل NVIDIA الوحيد المتاح لهذه البطاقة. فيه أخطاء أكثر من إصدار NVIDIA نفسها، خاصة مع VSync: عند إيقاف VSync قد تومض الألعاب وتتمزق الصورة، وقد تتعطل الألعاب التي تعمل عبر Xwayland، مثل Minecraft Java Edition، في وضع ملء الشاشة. تشغيل VSync من إعدادات اللعبة يتجنب معظم ذلك.</translation>
         </message>
         <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation type="unfinished" />
+            <translation>لا يدعم أي من الإصدارات التي يقدمها Wild OS هذه البطاقة، لذلك لا يمكنها استخدامها.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
-            <translation type="unfinished" />
+            <translation>لم تعد برامج تشغيل NVIDIA الحالية تدعم هذه البطاقة، لذلك فإن برنامج التشغيل المفتوح هو المناسب لها. يشغّل سطح المكتب والفيديو والألعاب الخفيفة.</translation>
         </message>
         <message>
             <source>Switch to NVIDIA's own build, version %1</source>
-            <translation type="unfinished" />
+            <translation>التبديل إلى إصدار NVIDIA نفسها، الإصدار %1</translation>
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
-            <translation type="unfinished" />
+            <translation>تثبيت برنامج تشغيل NVIDIA من Debian</translation>
         </message>
         <message>
             <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
+            <translation>برامج تشغيل NVIDIA، مباشرة من NVIDIA. اختر الإصدار أدناه: تظهر فقط الإصدارات التي تدعم هذه البطاقة. تصل التحديثات ضمنه مع تحديثات Wild OS.</translation>
         </message>
     </context>
     <context>
@@ -9617,7 +9617,7 @@
         </message>
         <message>
             <source>See what's new in build %1</source>
-            <translation type="unfinished" />
+            <translation>اطلع على الجديد في الإصدار %1</translation>
         </message>
     </context>
     <context>
@@ -10378,19 +10378,19 @@
         </message>
         <message>
             <source>After Print Screen takes a screenshot</source>
-            <translation type="unfinished" />
+            <translation>بعد أن تلتقط Print Screen لقطة شاشة</translation>
         </message>
         <message>
             <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
-            <translation type="unfinished" />
+            <translation>ينطبق أيضًا على مفتاح Windows + Shift + S. تُنسخ الصورة وتُحفظ في الحالتين.</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>إظهار إشعار</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>فتح المحرر فورًا</translation>
         </message>
     </context>
     <context>
@@ -10537,6 +10537,10 @@
         <message>
             <source>Layouts for the languages you type in</source>
             <translation>تخطيطات اللغات التي تكتب بها</translation>
+        </message>
+        <message>
+            <source>Same as display language (%1)</source>
+            <translation>مثل لغة العرض (%1)</translation>
         </message>
     </context>
     <context>
@@ -11195,7 +11199,7 @@
         <name>NavItem</name>
         <message>
             <source>Something new to see</source>
-            <translation type="unfinished" />
+            <translation>هناك شيء جديد لتراه</translation>
         </message>
     </context>
     <context>
@@ -13174,11 +13178,11 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished">الجديد</translation>
+            <translation>ما الجديد</translation>
         </message>
         <message>
             <source>What the latest updates changed, with links to new settings</source>
-            <translation type="unfinished" />
+            <translation>ما الذي غيّرته آخر التحديثات، مع روابط إلى الإعدادات الجديدة</translation>
         </message>
     </context>
     <context>
@@ -20923,39 +20927,39 @@
         </message>
         <message>
             <source>Security</source>
-            <translation type="unfinished">الأمان</translation>
+            <translation>الأمان</translation>
         </message>
         <message>
             <source>The shield. It still shows when something needs your attention</source>
-            <translation type="unfinished" />
+            <translation>الدرع. يظهر مع ذلك عندما يحتاج شيء إلى انتباهك</translation>
         </message>
         <message>
             <source>Updates</source>
-            <translation type="unfinished">التحديثات</translation>
+            <translation>التحديثات</translation>
         </message>
         <message>
             <source>It still shows while an update installs or a restart is needed</source>
-            <translation type="unfinished" />
+            <translation>يظهر مع ذلك أثناء تثبيت تحديث أو عند الحاجة إلى إعادة التشغيل</translation>
         </message>
         <message>
             <source>Linked phone</source>
-            <translation type="unfinished" />
+            <translation>الهاتف المرتبط</translation>
         </message>
         <message>
             <source>Its battery and files, once a phone is linked</source>
-            <translation type="unfinished" />
+            <translation>بطاريته وملفاته، بعد ربط هاتف</translation>
         </message>
         <message>
             <source>Arranged windows</source>
-            <translation type="unfinished" />
+            <translation>النوافذ المرتبة</translation>
         </message>
         <message>
             <source>The layout of a desktop whose windows are arranged</source>
-            <translation type="unfinished" />
+            <translation>تخطيط سطح مكتب نوافذه مرتبة</translation>
         </message>
         <message>
             <source>Taskbar corner icons</source>
-            <translation type="unfinished" />
+            <translation>أيقونات زاوية شريط المهام</translation>
         </message>
     </context>
     <context>
@@ -22309,7 +22313,11 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">جديد</translation>
+            <translation>جديد</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>تحديث وإيقاف التشغيل</translation>
         </message>
     </context>
     <context>
@@ -22578,15 +22586,15 @@
         <name>WhatsNewPage</name>
         <message>
             <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation type="unfinished" />
+            <translation>لديك الإصدار %1 من Wild OS. إليك ما غيّرته آخر التحديثات، بدءًا من الأحدث. إذا أضاف تحديث إعدادًا، فإن رابطه ينقلك إليه.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
-            <translation type="unfinished" />
+            <translation>لا يوجد ما يمكن عرضه بعد</translation>
         </message>
         <message>
             <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation type="unfinished" />
+            <translation>تأتي الملاحظات من موقع تحديثات Wild OS، وتظهر بمجرد أن تصل إليه الإعدادات.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22598,7 +22606,7 @@
         </message>
         <message>
             <source>New</source>
-            <translation type="unfinished">جديد</translation>
+            <translation>جديد</translation>
         </message>
         <message>
             <source>Small changes under the surface.</source>
@@ -23992,7 +24000,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished">%1 من %2</translation>
+            <translation>%1 من %2</translation>
         </message>
     </context>
     <context>

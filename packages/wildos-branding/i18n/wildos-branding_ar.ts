@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>ما الجديد</translation>
         </message>
     </context>
     <context>
@@ -2814,6 +2814,14 @@
             <source>Shut down or sign out</source>
             <translation>إيقاف التشغيل أو تسجيل الخروج</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>تحديث وإيقاف التشغيل</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>تحديث وإعادة التشغيل</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2852,6 +2860,14 @@
         <message>
             <source>Shut down</source>
             <translation>إيقاف التشغيل</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>تحديث وإعادة التشغيل</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>تحديث وإيقاف التشغيل</translation>
         </message>
     </context>
     <context>
@@ -3102,43 +3118,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">وضع الطيران قيد التشغيل</translation>
+            <translation>وضع الطيران قيد التشغيل</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1، يلزم تسجيل الدخول</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1، لا يوجد إنترنت</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1، متصل</translation>
+            <translation>%1، متصل</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">فتح صفحة تسجيل الدخول</translation>
+            <translation>فتح صفحة تسجيل الدخول</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>إعدادات الشبكة والإنترنت</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>فتح خلاط مستوى الصوت</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>توفير البطارية</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>إعدادات الطاقة والبطارية</translation>
         </message>
     </context>
     <context>
@@ -5042,7 +5058,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>يستخدم Windows ‏%1 من %2</translation>
         </message>
     </context>
     <context>

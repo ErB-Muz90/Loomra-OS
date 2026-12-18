@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Τι νέο υπάρχει</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Τερματισμός λειτουργίας ή αποσύνδεση</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Ενημέρωση και τερματισμός λειτουργίας</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Ενημέρωση και επανεκκίνηση</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Τερματισμός λειτουργίας</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Ενημέρωση και επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Ενημέρωση και τερματισμός λειτουργίας</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Η λειτουργία πτήσης είναι ενεργή</translation>
+            <translation>Η λειτουργία πτήσης είναι ενεργή</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, απαιτείται είσοδος</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, χωρίς Διαδίκτυο</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, συνδεδεμένο</translation>
+            <translation>%1, συνδεδεμένο</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Άνοιγμα σελίδας εισόδου</translation>
+            <translation>Άνοιγμα σελίδας εισόδου</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμίσεις δικτύου και Διαδικτύου</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα μείκτη έντασης</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Εξοικονόμηση μπαταρίας</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμίσεις τροφοδοσίας και μπαταρίας</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows χρησιμοποιούν %1 από %2</translation>
         </message>
     </context>
     <context>

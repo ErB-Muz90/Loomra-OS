@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>新增功能</translation>
         </message>
     </context>
     <context>
@@ -2809,6 +2809,14 @@
             <source>Shut down or sign out</source>
             <translation>关机或注销</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>更新并关机</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>更新并重启</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2847,6 +2855,14 @@
         <message>
             <source>Shut down</source>
             <translation>关机</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>更新并重启</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>更新并关机</translation>
         </message>
     </context>
     <context>
@@ -3092,43 +3108,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">飞行模式已打开</translation>
+            <translation>飞行模式已打开</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>以太网</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1，需要登录</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1，无 Internet 连接</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1，已连接</translation>
+            <translation>%1，已连接</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">打开登录页面</translation>
+            <translation>打开登录页面</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>网络和 Internet 设置</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>打开音量合成器</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>节电模式</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>电源和电池设置</translation>
         </message>
     </context>
     <context>
@@ -5032,7 +5048,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows 正在使用 %2 中的 %1</translation>
         </message>
     </context>
     <context>

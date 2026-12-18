@@ -92,10 +92,6 @@
             <translation>Videók</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Folytatva innen: %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Újrakezdés</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Minden fájl (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>%1-től folytatva, ahol abbahagyta</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Lejátszás az elejétől</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Vissza ide: %1</translation>
         </message>
     </context>
     <context>

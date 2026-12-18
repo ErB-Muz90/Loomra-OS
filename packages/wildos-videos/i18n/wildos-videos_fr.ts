@@ -92,10 +92,6 @@
             <translation>Vidéos</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Reprise à %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Recommencer</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>Speed</source>
             <translation>Vitesse</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Lecture à partir de %1, là où vous en étiez</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Lecture depuis le début</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Retour à %1</translation>
         </message>
     </context>
     <context>

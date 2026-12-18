@@ -1492,11 +1492,11 @@
         </message>
         <message>
             <source>Memory in Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows இல் நினைவகம்</translation>
         </message>
         <message>
             <source>Taken from this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியிலிருந்து எடுக்கப்பட்டது</translation>
         </message>
     </context>
     <context>

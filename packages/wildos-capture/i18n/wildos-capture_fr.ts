@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">L'enregistrement d'écran n'est pas disponible pour le moment.</translation>
+            <translation>L'enregistrement de l'écran n'est pas disponible pour le moment.</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>L'enregistrement n'a pas pu être sauvegardé.</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>Capture d'écran copiée dans le presse-papiers et enregistrée</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>Capture d'écran copiée dans le presse-papiers</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>Sélectionnez ici pour annoter et partager l'image.</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">Annoter</translation>
+            <translation>Annoter</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%1 sur %2</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>Après une capture d'écran</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>Afficher une notification</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>Ouvrir l'éditeur immédiatement</translation>
         </message>
     </context>
 </TS>

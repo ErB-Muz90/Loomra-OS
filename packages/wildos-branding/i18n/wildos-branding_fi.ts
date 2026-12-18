@@ -1280,7 +1280,7 @@
         </message>
         <message>
             <source>What's new</source>
-            <translation type="unfinished" />
+            <translation>Mitä uutta</translation>
         </message>
     </context>
     <context>
@@ -2810,6 +2810,14 @@
             <source>Shut down or sign out</source>
             <translation>Sammuta tai kirjaudu ulos</translation>
         </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Päivitä ja sammuta</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Päivitä ja käynnistä uudelleen</translation>
+        </message>
     </context>
     <context>
         <name>StartMenu</name>
@@ -2848,6 +2856,14 @@
         <message>
             <source>Shut down</source>
             <translation>Sammuta</translation>
+        </message>
+        <message>
+            <source>Update and restart</source>
+            <translation>Päivitä ja käynnistä uudelleen</translation>
+        </message>
+        <message>
+            <source>Update and shut down</source>
+            <translation>Päivitä ja sammuta</translation>
         </message>
     </context>
     <context>
@@ -3094,43 +3110,43 @@
         </message>
         <message>
             <source>Flight mode is on</source>
-            <translation type="unfinished">Lentotila on käytössä</translation>
+            <translation>Lentotila on käytössä</translation>
         </message>
         <message>
             <source>Ethernet</source>
-            <translation type="unfinished" />
+            <translation>Ethernet</translation>
         </message>
         <message>
             <source>%1, sign-in needed</source>
-            <translation type="unfinished" />
+            <translation>%1, kirjautuminen vaaditaan</translation>
         </message>
         <message>
             <source>%1, no internet</source>
-            <translation type="unfinished" />
+            <translation>%1, ei Internet-yhteyttä</translation>
         </message>
         <message>
             <source>%1, connected</source>
-            <translation type="unfinished">%1, yhdistetty</translation>
+            <translation>%1, yhdistetty</translation>
         </message>
         <message>
             <source>Open sign-in page</source>
-            <translation type="unfinished">Avaa kirjautumissivu</translation>
+            <translation>Avaa kirjautumissivu</translation>
         </message>
         <message>
             <source>Network and internet settings</source>
-            <translation type="unfinished" />
+            <translation>Verkon ja Internetin asetukset</translation>
         </message>
         <message>
             <source>Open volume mixer</source>
-            <translation type="unfinished" />
+            <translation>Avaa äänenvoimakkuuden sekoitin</translation>
         </message>
         <message>
             <source>Battery saver</source>
-            <translation type="unfinished" />
+            <translation>Virransäästö</translation>
         </message>
         <message>
             <source>Power and battery settings</source>
-            <translation type="unfinished" />
+            <translation>Virran ja akun asetukset</translation>
         </message>
     </context>
     <context>
@@ -5034,7 +5050,7 @@
         </message>
         <message>
             <source>Windows is using %1 of %2</source>
-            <translation type="unfinished" />
+            <translation>Windows käyttää %1 / %2</translation>
         </message>
     </context>
     <context>

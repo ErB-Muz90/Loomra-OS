@@ -61,27 +61,27 @@
         </message>
         <message>
             <source>Screen recording is not available right now.</source>
-            <translation type="unfinished">स्क्रीन रिकॉर्डिंग अभी उपलब्ध नहीं है।</translation>
+            <translation>स्क्रीन रिकॉर्डिंग अभी उपलब्ध नहीं है।</translation>
         </message>
         <message>
             <source>The recording could not be saved.</source>
-            <translation type="unfinished" />
+            <translation>रिकॉर्डिंग सहेजी नहीं जा सकी।</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard and saved</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉट क्लिपबोर्ड पर कॉपी किया गया और सहेजा गया</translation>
         </message>
         <message>
             <source>Screenshot copied to clipboard</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉट क्लिपबोर्ड पर कॉपी किया गया</translation>
         </message>
         <message>
             <source>Select here to mark up and share the picture.</source>
-            <translation type="unfinished" />
+            <translation>चित्र पर निशान लगाने और उसे साझा करने के लिए यहाँ चुनें।</translation>
         </message>
         <message>
             <source>Mark up</source>
-            <translation type="unfinished">निशान लगाएँ</translation>
+            <translation>निशान लगाएँ</translation>
         </message>
     </context>
     <context>
@@ -350,7 +350,7 @@
         </message>
         <message>
             <source>%1 of %2</source>
-            <translation type="unfinished" />
+            <translation>%2 में से %1</translation>
         </message>
     </context>
     <context>
@@ -884,15 +884,15 @@
         </message>
         <message>
             <source>After a screenshot</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीनशॉट के बाद</translation>
         </message>
         <message>
             <source>Show a notification</source>
-            <translation type="unfinished" />
+            <translation>सूचना दिखाएँ</translation>
         </message>
         <message>
             <source>Open the editor straight away</source>
-            <translation type="unfinished" />
+            <translation>एडिटर तुरंत खोलें</translation>
         </message>
     </context>
 </TS>

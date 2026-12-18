@@ -92,10 +92,6 @@
             <translation>Videozapisi</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Nastavljeno od %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Počni ispočetka</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Sve datoteke (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Reproduciranje od %1, gdje ste stali</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Reproduciranje od početka</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Natrag na %1</translation>
         </message>
     </context>
     <context>

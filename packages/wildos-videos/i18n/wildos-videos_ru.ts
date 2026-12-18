@@ -92,10 +92,6 @@
             <translation>Видео</translation>
         </message>
         <message>
-            <source>Picked up at %1</source>
-            <translation>Продолжено с %1</translation>
-        </message>
-        <message>
             <source>Start over</source>
             <translation>Начать сначала</translation>
         </message>
@@ -210,6 +206,18 @@
         <message>
             <source>All files (*)</source>
             <translation>Все файлы (*)</translation>
+        </message>
+        <message>
+            <source>Playing from %1, where you left off</source>
+            <translation>Воспроизведение с %1, где вы остановились</translation>
+        </message>
+        <message>
+            <source>Playing from the start</source>
+            <translation>Воспроизведение с начала</translation>
+        </message>
+        <message>
+            <source>Back to %1</source>
+            <translation>Назад к %1</translation>
         </message>
     </context>
     <context>
