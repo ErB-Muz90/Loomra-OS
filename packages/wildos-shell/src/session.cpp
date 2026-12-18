@@ -58,8 +58,12 @@ Session::Session(QObject *parent)
             m_splashShowing = false;
             Q_EMIT splashShowingChanged();
         }
+        watchDesktop();
     });
     m_splashShowing = QDBusConnection::sessionBus().interface()->isServiceRegistered(splashService);
+    if (!m_splashShowing) {
+        watchDesktop();
+    }
 
     readLocked();
     readProfile();
@@ -67,6 +71,13 @@ Session::Session(QObject *parent)
 
 void Session::desktopReady()
 {
+    if (m_desktopReady) {
+        return;
+    }
+    m_desktopReady = true;
+    if (m_desktopWatch) {
+        m_desktopWatch->stop();
+    }
     // Names this plasmashell, so a mark left by an earlier one never counts.
     QSaveFile file(QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QStringLiteral("/wildos-desktop-ready"));
     if (file.open(QIODevice::WriteOnly)) {
@@ -77,6 +88,32 @@ void Session::desktopReady()
     // desktop once it appears. It goes with plasmashell, so it never counts
     // for a later one.
     QDBusConnection::sessionBus().registerService(QStringLiteral("org.wildos.shell.DesktopReady"));
+}
+
+// Start's first draw under the splash says the desktop is ready only while
+// the splash is up. Once it has gone, or was never there (a plasmashell
+// restart, or a splash that closed before Start got that far, as on the
+// first start-up with NVIDIA's driver, #264), a window of this shell that
+// the compositor has put on screen is the proof instead. Without it the
+// driver trial took a desktop that had drawn for one that never did and put
+// the open driver back.
+void Session::watchDesktop()
+{
+    if (m_desktopReady || m_desktopWatch) {
+        return;
+    }
+    m_desktopWatch = new QTimer(this);
+    m_desktopWatch->setInterval(500);
+    connect(m_desktopWatch, &QTimer::timeout, this, [this] {
+        const auto windows = QGuiApplication::topLevelWindows();
+        for (QWindow *window : windows) {
+            if (window->isVisible() && window->isExposed()) {
+                desktopReady();
+                return;
+            }
+        }
+    });
+    m_desktopWatch->start();
 }
 
 bool Session::windowWithin(QWindow *window, QWindow *ancestor) const

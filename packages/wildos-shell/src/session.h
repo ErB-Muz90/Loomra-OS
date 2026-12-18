@@ -3,6 +3,7 @@
 #include <QObject>
 #include <QQmlEngine>
 #include <QStringList>
+#include <QTimer>
 #include <QWindow>
 
 namespace KScreen
@@ -40,6 +41,9 @@ public:
 
     // The taskbar has loaded and drawn what it draws ahead of time, so the
     // sign-in splash can go (wildos-wait-desktop, before KSplash's "ready").
+    // Also what tells the graphics driver trial (wildos-settings) that this
+    // desktop drew, so it is said once the splash has gone whatever Start
+    // did (watchDesktop).
     Q_INVOKABLE void desktopReady();
 
     // The window is this one or one opened from it (its own menu or dialog).
@@ -66,10 +70,13 @@ private:
     void readProfile();
     void setPowerSaver(bool powerSaver);
     void setScreenOff(const QString &name, bool off);
+    void watchDesktop();
 
     KScreen::Dpms *m_dpms = nullptr;
     bool m_locked = false;
     bool m_powerSaver = false;
     QStringList m_screensOff;
     bool m_splashShowing = false;
+    bool m_desktopReady = false;
+    QTimer *m_desktopWatch = nullptr;
 };

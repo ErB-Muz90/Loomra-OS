@@ -1,3 +1,13 @@
+wildos-settings (0.1.243) trixie; urgency=medium
+
+  * A working NVIDIA driver is no longer put back to the open driver 90
+    seconds after signing in (#264): the trial also takes KWin and
+    plasmashell answering in the signed-in session as a desktop that drew.
+    When the trial does put the open driver back, a notification at the
+    next sign-in says so, why, and where to try again.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
+
 wildos-settings (0.1.242) trixie; urgency=medium
 
   * Macs with a FaceTime HD camera (2013 to 2017) are offered its driver:

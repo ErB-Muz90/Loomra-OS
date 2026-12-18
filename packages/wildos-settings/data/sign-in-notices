@@ -1,0 +1,55 @@
+#!/bin/sh
+# Things root did while nobody was signed in, told to the person at their
+# next sign-in (/etc/xdg/autostart/org.wildos.sign-in-notices.desktop). Each
+# is told once per person: the time of the file that records it is kept in
+# ~/.local/state/wildos/notices, so a later event of the same kind is told
+# again.
+#
+# - graphics-driver-trial put the open driver back because NVIDIA's showed
+#   no desktop. Before this the only sign was a card in Settings > Graphics
+#   driver, which nobody opens while the PC seems to work (#264).
+
+set -u
+TOLD=${XDG_STATE_HOME:-$HOME/.local/state}/wildos/notices
+TRIAL_FAILED=/var/lib/wildos/graphics-driver/failed
+
+# Prints the file's time when it is newer than what this person was told.
+untold() {
+    [ -r "$2" ] || return 1
+    when=$(stat -c %Y "$2" 2>/dev/null) || return 1
+    [ "$(cat "$TOLD/$1" 2>/dev/null)" != "$when" ] || return 1
+    echo "$when"
+}
+
+# Autostart can run before plasmashell has taken the notifications name, and
+# a notification sent then is lost.
+notifications_up() {
+    i=0
+    while [ $i -lt 60 ]; do
+        busctl --user status org.freedesktop.Notifications >/dev/null 2>&1 && return 0
+        sleep 1
+        i=$((i + 1))
+    done
+    return 1
+}
+
+notice() {
+    key=$1 when=$2 icon=$3 page=$4 title=$5 body=$6
+    notifications_up || return 0
+    mkdir -p "$TOLD"
+    echo "$when" > "$TOLD/$key"
+    choice=$(notify-send --app-name="Wild OS" --icon="$icon" --expire-time=0 \
+        --action=default="Open Settings" --action=open="Open Settings" --wait "$title" "$body" 2>/dev/null)
+    case $choice in
+    default | open) wildos-settings --page "$page" ;;
+    esac
+}
+
+if when=$(untold graphics-driver "$TRIAL_FAILED"); then
+    reason=$(head -n 1 "$TRIAL_FAILED")
+    notice graphics-driver "$when" video-display graphicsdriver \
+        "NVIDIA's driver was taken out" \
+        "${reason:+$reason }Wild OS put the open driver back so the screen keeps working, then restarted. You can try NVIDIA's driver again or pick another version in Settings > Graphics driver. What the PC was doing is saved in /var/log/wildos/graphics-driver." &
+fi
+
+wait

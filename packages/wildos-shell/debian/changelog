@@ -1,3 +1,12 @@
+wildos-shell (0.1.107) trixie; urgency=medium
+
+  * The desktop says it has drawn once the sign-in splash has gone, even
+    when Start's first draw under the splash never happened, so the
+    graphics driver trial no longer takes a working NVIDIA desktop for a
+    black screen (#264).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
+
 wildos-shell (0.1.106) trixie; urgency=medium
 
   * Apps closed during a session no longer open again at the next start

@@ -9,7 +9,8 @@
 # and no desktop has appeared after 90 seconds, or the PC was switched off
 # during the last trial and never got that far, what the kernel and the
 # window manager were doing is saved under /var/log/wildos/graphics-driver,
-# the open driver is put back and the PC restarts.
+# the open driver is put back and the PC restarts. The person is told why at
+# their next sign-in (sign-in-notices).
 #
 #   graphics-driver-trial early   before the sign-in screen: count this start
 #   graphics-driver-trial watch   wait for a desktop
@@ -40,6 +41,39 @@ desktop_drawn() {
         [ -e "$mark" ] && return 0
     done
     return 1
+}
+
+# The mark above comes from plasmashell. Should it ever be missing on a
+# desktop that works (#264: it once depended on the sign-in splash's timing,
+# and a working driver was taken out three times), the session itself is
+# asked: the signed-in person's KWin and plasmashell both running and both
+# answering on their session bus. Each answer comes from the program's main
+# thread, the one a driver that cannot draw leaves stuck, so a black screen
+# still fails this.
+session_alive() {
+    session=$1
+    uid=$(loginctl show-session "$session" -p User --value 2>/dev/null)
+    user=$(loginctl show-session "$session" -p Name --value 2>/dev/null)
+    case $uid in '' | *[!0-9]*) return 1 ;; esac
+    [ -n "$user" ] && [ -S "/run/user/$uid/bus" ] || return 1
+    pgrep -u "$uid" -x plasmashell >/dev/null || return 1
+    pgrep -u "$uid" -x kwin_wayland >/dev/null || pgrep -u "$uid" -x kwin_x11 >/dev/null || return 1
+    ask() {
+        timeout 10 runuser -u "$user" -- env XDG_RUNTIME_DIR="/run/user/$uid" \
+            DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$uid/bus" \
+            busctl --user --timeout=5 get-property "$@" >/dev/null 2>&1
+    }
+    ask org.kde.KWin /VirtualDesktopManager org.kde.KWin.VirtualDesktopManager count || return 1
+    ask org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell editMode || return 1
+}
+
+trial_passed() {
+    rm -f "$TRIAL" "$STATE/failed"
+    # The trial let root look inside programs; back to nobody.
+    if grep -qs "graphics driver trial" "$SYSCTL"; then
+        rm -f "$SYSCTL"
+        sysctl -q -w kernel.yama.ptrace_scope=3 || true
+    fi
 }
 
 # Where a process is stuck, without needing a debugger to work: the kernel's
@@ -150,18 +184,20 @@ watch)
     signed_in=
     while [ -e "$TRIAL" ]; do
         if desktop_drawn; then
-            rm -f "$TRIAL"
-            # The trial let root look inside programs; back to nobody.
-            if grep -qs "graphics driver trial" "$SYSCTL"; then
-                rm -f "$SYSCTL"
-                sysctl -q -w kernel.yama.ptrace_scope=3 || true
-            fi
+            trial_passed
             exit 0
         fi
-        if [ -z "$signed_in" ] && [ -n "$(user_session)" ]; then
+        session=$(user_session)
+        if [ -z "$signed_in" ] && [ -n "$session" ]; then
             signed_in=$(uptime_s)
         fi
         if [ -n "$signed_in" ] && [ $(($(uptime_s) - signed_in)) -ge "$WAIT" ]; then
+            if [ -n "$session" ] && session_alive "$session"; then
+                mkdir -p "$LOGS"
+                echo "$(date '+%F %T') no desktop mark after $WAIT seconds, but KWin and plasmashell answer in session $session: the driver stays" >> "$LOGS/trial.log"
+                trial_passed
+                exit 0
+            fi
             go_back "The desktop did not appear within $WAIT seconds of signing in."
             exit 0
         fi
