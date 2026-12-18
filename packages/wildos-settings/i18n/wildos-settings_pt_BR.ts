@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>Mostrar todas as %1 alterações</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>Ativado sempre que estiver na bateria</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, tecla a segurar</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>A fonte de todos os aplicativos, instalar e remover fontes</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">Novidades</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>Arraste a borda superior ou lateral do Iniciar para caber mais aplicativos fixados. Desativado, as bordas ficam paradas e o Iniciar mantém o tamanho atual</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">Segurança</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">Atualizações</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Os aplicativos que você instalou pela Store são atualizados lá</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>Você tem a build %1. As mais recentes primeiro.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>Build %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>Build %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>Pequenas mudanças por baixo dos panos.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Fechar</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>Verificar novamente</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
             <translation>As atualizações continuam sendo instaladas, mas o Wild OS não vai reiniciar para elas entre %1 e %2.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Novo</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Esse nome de usuário já está em uso.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>Build %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>Build %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Novo</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>Pequenas mudanças por baixo dos panos.</translation>
         </message>
     </context>
     <context>

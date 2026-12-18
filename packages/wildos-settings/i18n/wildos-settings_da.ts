@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>Vis alle %1 ændringer</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>Til, når den kører på batteri</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, tast der skal holdes nede</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>Skrifttypen i alle apps, installer og fjern skrifttyper</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">Nyheder</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>Træk i den øverste kant eller sidekanten af Start for at få plads til flere fastgjorte apps. Når det er slået fra, bliver kanterne, hvor de er, og Start beholder sin størrelse</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">Sikkerhed</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">Opdateringer</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Apps, du har installeret fra Store, opdateres dér</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>Du har build %1. Nyeste først.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>Build %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>Build %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>Små ændringer under overfladen.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Luk</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>Tjek igen</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS søger efter opdateringer med få timers mellemrum og installerer dem i baggrunden, når som helst på døgnet. Kun genstarten venter på dig.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Nyt</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Det brugernavn er optaget.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>Build %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>Build %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Nyt</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>Små ændringer under overfladen.</translation>
         </message>
     </context>
     <context>

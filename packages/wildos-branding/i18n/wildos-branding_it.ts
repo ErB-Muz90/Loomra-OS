@@ -1278,6 +1278,10 @@
             <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
             <translation>Ti diamo il benvenuto in Wild OS. Sono usciti aggiornamenti dopo la creazione di questa copia, quindi conviene installarli ora. Puoi farlo anche più tardi da questa icona.</translation>
         </message>
+        <message>
+            <source>What's new</source>
+            <translation>Novità</translation>
+        </message>
     </context>
     <context>
         <name>Footer</name>

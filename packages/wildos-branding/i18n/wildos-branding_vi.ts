@@ -1278,6 +1278,10 @@
             <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
             <translation>Chào mừng bạn đến với Wild OS. Đã có bản cập nhật ra mắt sau khi bản sao này được tạo, nên bạn nên cài đặt ngay bây giờ. Bạn cũng có thể làm việc này sau từ biểu tượng này.</translation>
         </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Footer</name>

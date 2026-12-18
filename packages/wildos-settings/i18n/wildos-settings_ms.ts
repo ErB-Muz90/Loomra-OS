@@ -3410,6 +3410,10 @@
             <source>Show all %1 changes</source>
             <translation>Tunjukkan semua %1 perubahan</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9571,6 +9575,10 @@
             <source>On whenever on battery</source>
             <translation>Hidup setiap kali menggunakan bateri</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11141,6 +11149,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, kekunci untuk ditahan</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13116,6 +13131,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>Fon untuk setiap apl, pasang dan alih keluar fon</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">Perkara baharu</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20833,6 +20856,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>Seret tepi atas atau sisi Mula untuk memuatkan lebih banyak apl yang disematkan. Jika dimatikan, tepinya kekal dan Mula mengekalkan saiznya</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">Keselamatan</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">Kemas kini</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22081,26 +22140,6 @@
             <translation>Apl yang anda pasang daripada Store dikemas kini di sana</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>Anda mempunyai binaan %1. Terbaharu dahulu.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>Binaan %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>Binaan %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>Perubahan kecil di sebalik tabir.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Tutup</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>Semak semula</translation>
         </message>
@@ -22197,6 +22236,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS menyemak kemas kini setiap beberapa jam dan memasangnya di latar belakang, pada bila-bila masa. Hanya mula semula yang menunggu anda.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Baharu</translation>
         </message>
     </context>
     <context>
@@ -22459,6 +22502,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Nama pengguna itu telah diambil.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>Binaan %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>Binaan %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Baharu</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>Perubahan kecil di sebalik tabir.</translation>
         </message>
     </context>
     <context>

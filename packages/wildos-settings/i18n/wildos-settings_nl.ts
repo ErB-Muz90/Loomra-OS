@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>Alle %1 wijzigingen tonen</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>Altijd aan op batterij</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, toets om vast te houden</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>Het lettertype voor alle apps, lettertypen installeren en verwijderen</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">Wat is er nieuw</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>Sleep de boven- of zijrand van Start om meer vastgemaakte apps kwijt te kunnen. Uit, dan blijven de randen staan en houdt Start zijn huidige formaat</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">Beveiliging</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">Updates</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Apps die je uit de Store hebt geïnstalleerd, worden daar bijgewerkt</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>Je hebt build %1. Nieuwste eerst.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>Build %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>Build %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>Kleine wijzigingen onder de motorkap.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Sluiten</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>Opnieuw controleren</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS zoekt om de paar uur naar updates en installeert ze op de achtergrond, op elk moment van de dag. Alleen het opnieuw opstarten wacht op jou.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Nieuw</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Die gebruikersnaam is al in gebruik.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>Build %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>Build %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Nieuw</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>Kleine wijzigingen onder de motorkap.</translation>
         </message>
     </context>
     <context>

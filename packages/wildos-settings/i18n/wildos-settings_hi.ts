@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>सभी %1 बदलाव दिखाएँ</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>बैटरी पर होने पर हमेशा चालू</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, दबाए रखने की कुंजी</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>हर ऐप का फ़ॉन्ट, फ़ॉन्ट इंस्टॉल करें और हटाएँ</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">नया क्या है</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>ज़्यादा पिन किए गए ऐप्स के लिए स्टार्ट का ऊपरी या साइड वाला किनारा खींचें। बंद होने पर, इसके किनारे अपनी जगह रहते हैं और स्टार्ट का आकार जैसा है वैसा ही रहता है</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">सुरक्षा</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">अपडेट</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Store से इंस्टॉल किए आपके ऐप्स वहीं अपडेट होते हैं</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>आपके पास बिल्ड %1 है। सबसे नया पहले।</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>बिल्ड %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>बिल्ड %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>सतह के नीचे छोटे बदलाव।</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>बंद करें</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>फिर से जाँचें</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS हर कुछ घंटों में अपडेट की जाँच करता है और उन्हें दिन में किसी भी समय, बैकग्राउंड में इंस्टॉल करता है। केवल पुनः आरंभ आपकी प्रतीक्षा करता है।</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">नया</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>वह उपयोगकर्ता नाम लिया जा चुका है।</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>बिल्ड %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>बिल्ड %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">नया</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>सतह के नीचे छोटे बदलाव।</translation>
         </message>
     </context>
     <context>

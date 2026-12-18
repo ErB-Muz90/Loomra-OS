@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>Mostra tutte le %1 modifiche</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation>Apri %1 in Impostazioni</translation>
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>Attivo sempre quando a batteria</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation>Scopri le novità della build %1</translation>
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, tasto da tenere premuto</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation>C'è qualcosa di nuovo da vedere</translation>
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>Il tipo di carattere di tutte le app, installa e rimuovi tipi di carattere</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation>Novità</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation>Cosa hanno cambiato gli ultimi aggiornamenti, con i link alle nuove impostazioni</translation>
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>Trascina il bordo superiore o laterale di Start per far stare più app aggiunte. Se disattivato, i bordi restano fermi e Start mantiene le sue dimensioni</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation>Sicurezza</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation>Lo scudo. Compare comunque quando qualcosa richiede la tua attenzione</translation>
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation>Aggiornamenti</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation>Compare comunque mentre si installa un aggiornamento o quando serve un riavvio</translation>
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation>Telefono collegato</translation>
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation>Batteria e file, dopo aver collegato un telefono</translation>
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation>Finestre disposte</translation>
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation>Il layout di un desktop con le finestre disposte automaticamente</translation>
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation>Icone nell'angolo della barra delle applicazioni</translation>
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Le app installate dallo Store si aggiornano lì</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>Hai la build %1. Prima le più recenti.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>Build %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>Build %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>Piccole modifiche sotto la superficie.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Chiudi</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>Controlla di nuovo</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS cerca aggiornamenti ogni poche ore e li installa in background, a qualsiasi ora del giorno. Solo il riavvio aspetta te.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation>Nuovo</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Questo nome utente è già in uso.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Hai la build %1 di Wild OS. Ecco cosa hanno cambiato gli ultimi aggiornamenti, dal più recente. Se un aggiornamento ha aggiunto un'impostazione, il suo link ti porta lì.</translation>
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation>Ancora niente da mostrare</translation>
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation>Le note arrivano dal sito degli aggiornamenti di Wild OS e compaiono quando Impostazioni riesce a raggiungerlo.</translation>
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>Build %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>Build %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation>Nuovo</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>Piccole modifiche sotto la superficie.</translation>
         </message>
     </context>
     <context>

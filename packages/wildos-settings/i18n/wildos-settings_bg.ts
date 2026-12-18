@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>Показване на всичките %1 промени</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>Включено винаги при работа на батерия</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, клавиш за задържане</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>Шрифтът за всички приложения, инсталиране и премахване на шрифтове</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">Какво е новото</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>Плъзнете горния или страничния край на Старт, за да се поберат повече закачени приложения. Когато е изключено, краищата му остават на място и Старт запазва размера си</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">Защита</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">Актуализации</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Приложенията, които сте инсталирали от Store, се актуализират там</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>Имате компилация %1. Най-новите първи.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>Компилация %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>Компилация %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>Малки промени под повърхността.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>Затваряне</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>Проверка отново</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS проверява за актуализации на всеки няколко часа и ги инсталира във фонов режим по всяко време на деня. Само рестартирането ви изчаква.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Ново</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>Това потребителско име е заето.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>Компилация %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>Компилация %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">Ново</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>Малки промени под повърхността.</translation>
         </message>
     </context>
     <context>

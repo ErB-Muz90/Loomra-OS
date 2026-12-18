@@ -3410,6 +3410,10 @@
             <source>Show all %1 changes</source>
             <translation>顯示全部 %1 項變更</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9571,6 +9575,10 @@
             <source>On whenever on battery</source>
             <translation>使用電池時一律開啟</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11141,6 +11149,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1，要按住的按鍵</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13116,6 +13131,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>所有應用程式的字型，安裝和移除字型</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">新功能</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20833,6 +20856,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>拖曳「開始」的頂端或側邊邊緣，以容納更多釘選的應用程式。關閉時，邊緣固定不動，「開始」會維持目前的大小</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">安全性</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">更新</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22081,26 +22140,6 @@
             <translation>您從 Store 安裝的應用程式會在那裡更新</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>您目前是組建 %1。最新的在最前面。</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>組建 %1，%2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>組建 %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>表面之下的小變更。</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>關閉</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>重新檢查</translation>
         </message>
@@ -22197,6 +22236,10 @@
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
             <translation>更新仍會安裝，但 Wild OS 不會在 %1 到 %2 之間為了更新而重新啟動。</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">新功能</translation>
         </message>
     </context>
     <context>
@@ -22459,6 +22502,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>該使用者名稱已被使用。</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>組建 %1，%2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>組建 %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">新功能</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>表面之下的小變更。</translation>
         </message>
     </context>
     <context>

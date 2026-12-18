@@ -3412,6 +3412,10 @@
             <source>Show all %1 changes</source>
             <translation>அனைத்து %1 மாற்றங்களையும் காட்டு</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9579,6 +9583,10 @@
             <source>On whenever on battery</source>
             <translation>பேட்டரியில் இருக்கும்போதெல்லாம் இயக்கத்தில்</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11149,6 +11157,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, அழுத்திப் பிடிக்க வேண்டிய விசை</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13124,6 +13139,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>ஒவ்வொரு ஆப்புக்குமான எழுத்துரு, எழுத்துருக்களை நிறுவுதல், அகற்றுதல்</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">புதிய அம்சங்கள்</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20846,6 +20869,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>மேலும் பின் செய்த பயன்பாடுகளுக்கு இடமளிக்க, தொடக்கத்தின் மேல் அல்லது பக்க விளிம்பை இழுக்கவும். முடக்கத்தில், அதன் விளிம்புகள் அப்படியே இருக்கும், தொடக்கம் தற்போதைய அளவிலேயே இருக்கும்</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">பாதுகாப்பு</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">புதுப்பிப்புகள்</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22094,26 +22153,6 @@
             <translation>Store இலிருந்து நீங்கள் நிறுவிய பயன்பாடுகள் அங்கேயே புதுப்பிக்கப்படும்</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>உங்களிடம் பதிப்பு %1 உள்ளது. புதியது முதலில்.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>பதிப்பு %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>பதிப்பு %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>மேற்பரப்புக்குக் கீழே சிறிய மாற்றங்கள்.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>மூடு</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>மீண்டும் சரிபார்</translation>
         </message>
@@ -22211,6 +22250,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS சில மணிநேரங்களுக்கு ஒருமுறை புதுப்பிப்புகளைச் சரிபார்த்து, நாளின் எந்த நேரத்திலும் பின்னணியில் அவற்றை நிறுவும். மறுதொடக்கம் மட்டுமே உங்களுக்காகக் காத்திருக்கும்.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">புதியது</translation>
         </message>
     </context>
     <context>
@@ -22473,6 +22516,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>அந்தப் பயனர் பெயர் எடுக்கப்பட்டுவிட்டது.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>பதிப்பு %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>பதிப்பு %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">புதியது</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>மேற்பரப்புக்குக் கீழே சிறிய மாற்றங்கள்.</translation>
         </message>
     </context>
     <context>

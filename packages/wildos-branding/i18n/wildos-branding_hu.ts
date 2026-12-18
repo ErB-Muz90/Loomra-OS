@@ -1278,6 +1278,10 @@
             <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
             <translation>Üdvözli a Wild OS. A másolat elkészülte óta frissítések jelentek meg, ezért érdemes most telepíteni őket. Ezt később is megteheti erről az ikonról.</translation>
         </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Footer</name>

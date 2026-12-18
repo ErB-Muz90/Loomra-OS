@@ -3410,6 +3410,10 @@
             <source>Show all %1 changes</source>
             <translation>변경 사항 %1개 모두 보기</translation>
         </message>
+        <message>
+            <source>Open %1 in Settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CardRow</name>
@@ -9571,6 +9575,10 @@
             <source>On whenever on battery</source>
             <translation>배터리 사용 중에는 항상 켜짐</translation>
         </message>
+        <message>
+            <source>See what's new in build %1</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>HotCornersPreview</name>
@@ -11141,6 +11149,13 @@
         <message>
             <source>%1, key to hold</source>
             <translation>%1, 누르고 있을 키</translation>
+        </message>
+    </context>
+    <context>
+        <name>NavItem</name>
+        <message>
+            <source>Something new to see</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -13116,6 +13131,14 @@
         <message>
             <source>The font for every app, install and remove fonts</source>
             <translation>모든 앱의 글꼴, 글꼴 설치 및 제거</translation>
+        </message>
+        <message>
+            <source>What's new</source>
+            <translation type="unfinished">새로운 기능</translation>
+        </message>
+        <message>
+            <source>What the latest updates changed, with links to new settings</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -20833,6 +20856,42 @@
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
             <translation>시작의 위쪽 또는 옆 가장자리를 끌어 고정된 앱을 더 많이 표시합니다. 끄면 가장자리가 고정되고 시작은 현재 크기를 유지합니다</translation>
         </message>
+        <message>
+            <source>Security</source>
+            <translation type="unfinished">보안</translation>
+        </message>
+        <message>
+            <source>The shield. It still shows when something needs your attention</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates</source>
+            <translation type="unfinished">업데이트</translation>
+        </message>
+        <message>
+            <source>It still shows while an update installs or a restart is needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linked phone</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Its battery and files, once a phone is linked</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Arranged windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The layout of a desktop whose windows are arranged</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taskbar corner icons</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TextSizeBox</name>
@@ -22081,26 +22140,6 @@
             <translation>Store에서 설치한 앱은 Store에서 업데이트됩니다</translation>
         </message>
         <message>
-            <source>You have build %1. Newest first.</source>
-            <translation>빌드 %1을(를) 사용 중입니다. 최신 항목이 먼저 표시됩니다.</translation>
-        </message>
-        <message>
-            <source>Build %1, %2</source>
-            <translation>빌드 %1, %2</translation>
-        </message>
-        <message>
-            <source>Build %1</source>
-            <translation>빌드 %1</translation>
-        </message>
-        <message>
-            <source>Small changes under the surface.</source>
-            <translation>눈에 띄지 않는 작은 변경입니다.</translation>
-        </message>
-        <message>
-            <source>Close</source>
-            <translation>닫기</translation>
-        </message>
-        <message>
             <source>Check again</source>
             <translation>다시 확인</translation>
         </message>
@@ -22197,6 +22236,10 @@
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
             <translation>Wild OS는 몇 시간마다 업데이트를 확인하고 시간에 관계없이 백그라운드에서 설치합니다. 다시 시작만 사용자를 기다립니다.</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">새 기능</translation>
         </message>
     </context>
     <context>
@@ -22459,6 +22502,37 @@
         <message>
             <source>That user name is taken.</source>
             <translation>이미 사용 중인 사용자 이름입니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>WhatsNewPage</name>
+        <message>
+            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing to show yet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Build %1, %2</source>
+            <translation>빌드 %1, %2</translation>
+        </message>
+        <message>
+            <source>Build %1</source>
+            <translation>빌드 %1</translation>
+        </message>
+        <message>
+            <source>New</source>
+            <translation type="unfinished">새 기능</translation>
+        </message>
+        <message>
+            <source>Small changes under the surface.</source>
+            <translation>눈에 띄지 않는 작은 변경입니다.</translation>
         </message>
     </context>
     <context>
