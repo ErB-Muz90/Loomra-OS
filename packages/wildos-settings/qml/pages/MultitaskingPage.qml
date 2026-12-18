@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Multitasking: snapping, hot corners, Alt+Tab and the taskbar across
+// Multitasking: snapping, hot corners and edges, Alt+Tab and the taskbar across
 // desktops. The snapping and Alt+Tab settings write kwinrc and ask KWin to
 // reload, so the change applies without signing out; hot corners are
 // wildosrc settings KWin's wildos_hotcorners plugin follows as they change;
@@ -136,6 +136,7 @@ PageScroll {
                 }
 
                 HotCornersPreview {
+                    id: corners
                     x: 16
                     width: parent.width - 32
                     settings: System.hotCorners
@@ -148,7 +149,7 @@ PageScroll {
 
                 UI.SettingRow {
                     title: qsTr("Don't trigger in full-screen apps and games")
-                    description: qsTr("Corners do nothing while the app in front fills the screen")
+                    description: qsTr("Corners and edges do nothing while the app in front fills the screen")
                     status: (System.hotCorners.SkipFullScreen) ? qsTr("On") : qsTr("Off")
 
                     UI.Toggle {
@@ -161,7 +162,7 @@ PageScroll {
 
                 UI.SettingRow {
                     title: qsTr("Delay")
-                    description: qsTr("How long the pointer rests in a corner before it acts")
+                    description: qsTr("How long the pointer rests in a corner, or pushes against an edge, before it acts")
 
                     Row {
                         anchors.verticalCenter: parent.verticalCenter
@@ -178,7 +179,7 @@ PageScroll {
                                 required property var modelData
                                 text: modelData.text
                                 checked: System.hotCorners.Delay === modelData.value
-                                onClicked: System.setHotCorner(qsTr("Delay"), modelData.value)
+                                onClicked: System.setHotCorner("Delay", modelData.value)
                             }
                         }
                     }
@@ -186,13 +187,76 @@ PageScroll {
 
                 UI.SettingRow {
                     title: qsTr("Reset to defaults")
-                    description: qsTr("Task view top left, notifications top right, nothing at the bottom")
+                    description: qsTr("Every corner and edge does nothing until you choose")
 
                     UI.Button {
                         anchors.verticalCenter: parent.verticalCenter
                         text: qsTr("Reset")
                         Accessible.name: qsTr("Reset hot corners to defaults")
                         onClicked: System.resetHotCorners()
+                    }
+                }
+            }
+        }
+
+        // The middle of each side of the screen. An edge acts when the
+        // pointer pushes on against it, not when it stops there, so the
+        // bottom edge doesn't fire while you click the taskbar.
+        SectionTitle {
+            Layout.topMargin: 14
+            text: qsTr("Hot edges")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                Repeater {
+                    model: [
+                        { name: "TopEdge", text: qsTr("Top edge") },
+                        { name: "BottomEdge", text: qsTr("Bottom edge") },
+                        { name: "LeftEdge", text: qsTr("Left edge") },
+                        { name: "RightEdge", text: qsTr("Right edge") }
+                    ]
+
+                    UI.SettingRow {
+                        id: edgeRow
+                        required property var modelData
+                        readonly property string action: System.hotCorners[modelData.name] ?? "none"
+                        readonly property string key: System.hotCorners[modelData.name + "Key"] ?? "none"
+                        title: modelData.text
+                        description: qsTr("Push the pointer against the middle of the edge")
+
+                        Row {
+                            anchors.verticalCenter: parent.verticalCenter
+                            spacing: 8
+
+                            UI.ComboBox {
+                                anchors.verticalCenter: parent.verticalCenter
+                                width: 190
+                                Accessible.name: edgeRow.modelData.text
+                                model: corners.actions
+                                currentIndex: Math.max(0, model.findIndex(o => o.value === edgeRow.action))
+                                onActivated: index => System.setHotCorner(edgeRow.modelData.name, model[index].value)
+                            }
+
+                            UI.Label {
+                                anchors.verticalCenter: parent.verticalCenter
+                                text: qsTr("Hold")
+                                size: 13
+                                color: UI.Style.inkMuted
+                            }
+
+                            UI.ComboBox {
+                                anchors.verticalCenter: parent.verticalCenter
+                                Accessible.name: qsTr("%1, key to hold").arg(edgeRow.modelData.text)
+                                model: corners.keys
+                                currentIndex: Math.max(0, model.findIndex(o => o.value === edgeRow.key))
+                                onActivated: index => System.setHotCorner(edgeRow.modelData.name + "Key", model[index].value)
+                            }
+                        }
                     }
                 }
             }

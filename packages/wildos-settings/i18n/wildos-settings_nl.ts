@@ -10959,16 +10959,8 @@
             <translation>Niet activeren in apps en games op volledig scherm</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>Hoeken doen niets zolang de app op de voorgrond het scherm vult</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Vertraging</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Hoe lang de aanwijzer in een hoek blijft staan voordat er iets gebeurt</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10985,10 +10977,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Standaardwaarden herstellen</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Taakweergave linksboven, meldingen rechtsboven, niets onderaan</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11053,6 +11041,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Vensters vullen het scherm in een indeling die je kiest, zonder te overlappen</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Ingedrukt houden</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, toets om ingedrukt te houden</translation>
         </message>
     </context>
     <context>
@@ -21305,6 +21337,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Je bureaubladen staan in rijen, dus vegen omhoog of omlaag gaat naar het bureaublad eronder of erboven.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

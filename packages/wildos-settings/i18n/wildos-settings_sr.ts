@@ -10967,16 +10967,8 @@
             <translation>Не активирај у апликацијама и играма на целом екрану</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>Углови не раде док апликација у првом плану испуњава екран</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Кашњење</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Колико дуго показивач мирује у углу пре него што делује</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10993,10 +10985,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Врати на подразумевано</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Приказ задатака горе лево, обавештења горе десно, ништа доле</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11061,6 +11049,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Прозори попуњавају екран у распореду који изаберете, без преклапања</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Држи</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, тастер за држање</translation>
         </message>
     </context>
     <context>
@@ -21318,6 +21350,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Ваше радне површине су у редовима, па превлачење горе или доле води на радну површину испод или изнад.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

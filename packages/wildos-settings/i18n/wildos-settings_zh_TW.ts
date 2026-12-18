@@ -10951,16 +10951,8 @@
             <translation>在全螢幕應用程式和遊戲中不觸發</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>最前面的應用程式填滿螢幕時，螢幕角落不會有任何動作</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>延遲</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>指標在角落停留多久後才會執行動作</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10977,10 +10969,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>重設為預設值</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>左上角為工作檢視，右上角為通知，底部沒有動作</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11045,6 +11033,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>視窗會依您選擇的版面配置填滿螢幕，互不重疊</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">按住</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1，要按住的按鍵</translation>
         </message>
     </context>
     <context>
@@ -21292,6 +21324,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>您的桌面排成多列，因此向上或向下滑動會移至下方或上方的桌面。</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

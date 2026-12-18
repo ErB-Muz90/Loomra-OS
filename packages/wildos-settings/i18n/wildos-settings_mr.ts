@@ -10959,16 +10959,8 @@
             <translation>फुल-स्क्रीन ॲप्स आणि गेममध्ये सुरू करू नका</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>समोरचे ॲप स्क्रीन भरत असताना कोपरे काहीही करत नाहीत</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>विलंब</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>कृती होण्यापूर्वी पॉइंटर कोपऱ्यात किती वेळ थांबतो</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10985,10 +10977,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>डीफॉल्टवर रीसेट करा</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>वरच्या डाव्या कोपऱ्यात टास्क व्ह्यू, वरच्या उजव्या कोपऱ्यात सूचना, खाली काहीही नाही</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11053,6 +11041,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>विंडो तुम्ही निवडलेल्या लेआउटमध्ये स्क्रीन भरतात, एकमेकींवर न येता</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">धरून ठेवा</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, धरून ठेवण्याची की</translation>
         </message>
     </context>
     <context>
@@ -21305,6 +21337,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>तुमचे डेस्कटॉप ओळींमध्ये आहेत, त्यामुळे वर किंवा खाली स्वाइप केल्यास खालच्या किंवा वरच्या डेस्कटॉपवर जाता येते.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

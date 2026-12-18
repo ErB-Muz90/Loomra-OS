@@ -119,10 +119,10 @@ class System : public QObject
     Q_PROPERTY(bool altTabAllDesktops READ altTabAllDesktops WRITE setAltTabAllDesktops NOTIFY kwinChanged)
     Q_PROPERTY(bool dockedWindows READ dockedWindows WRITE setDockedWindows NOTIFY kwinChanged)
     Q_PROPERTY(bool dockedGaps READ dockedGaps WRITE setDockedGaps NOTIFY kwinChanged)
-    // Hot corners, as wildosrc [HotCorners] holds them for KWin's
-    // wildos_hotcorners plugin: TopLeft, TopRight, BottomLeft, BottomRight
-    // (an action), the same with Key after them (a key to hold), Delay (ms)
-    // and SkipFullScreen.
+    // Hot corners and edges, as wildosrc [HotCorners] holds them for KWin's
+    // wildos_hotcorners plugin: TopLeft, TopRight, BottomLeft, BottomRight,
+    // TopEdge, BottomEdge, LeftEdge, RightEdge (an action), the same with
+    // Key after them (a key to hold), Delay (ms) and SkipFullScreen.
     Q_PROPERTY(QVariantMap hotCorners READ hotCorners NOTIFY hotCornersChanged)
     // Personalisation > Top bar (board 4.19), from wildosrc [TopBar]:
     // enabled, size, position, autoHide, displays, look, layout (the main

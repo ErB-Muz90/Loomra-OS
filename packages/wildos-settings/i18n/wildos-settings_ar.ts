@@ -10991,16 +10991,8 @@
             <translation>عدم التشغيل في التطبيقات والألعاب بملء الشاشة</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>لا تفعل الزوايا شيئًا بينما يملأ التطبيق الأمامي الشاشة</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>التأخير</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>المدة التي يبقى فيها المؤشر في الزاوية قبل أن تعمل</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -11017,10 +11009,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>إعادة التعيين إلى الإعدادات الافتراضية</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>عرض المهام في أعلى اليسار، والإشعارات في أعلى اليمين، ولا شيء في الأسفل</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11085,6 +11073,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>تملأ النوافذ الشاشة بتخطيط تختاره، دون تداخل</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">اضغط مع الاستمرار</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1، مفتاح الاستمرار</translation>
         </message>
     </context>
     <context>
@@ -21357,6 +21389,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>أسطح المكتب لديك في صفوف، لذا يؤدي التمرير سريعًا لأعلى أو لأسفل إلى الانتقال إلى سطح المكتب بالأسفل أو بالأعلى.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

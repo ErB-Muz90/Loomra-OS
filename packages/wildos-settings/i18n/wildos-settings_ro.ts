@@ -10967,16 +10967,8 @@
             <translation>Nu se declanșează în aplicații și jocuri pe ecran complet</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>Colțurile nu fac nimic cât timp aplicația din față ocupă tot ecranul</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Întârziere</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Cât timp rămâne indicatorul într-un colț înainte să acționeze</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10993,10 +10985,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Revenire la valorile implicite</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Vizualizare activități sus în stânga, notificări sus în dreapta, nimic jos</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11061,6 +11049,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Ferestrele umplu ecranul în aranjamentul ales, fără să se suprapună</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Țineți apăsat</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, tastă de ținut apăsată</translation>
         </message>
     </context>
     <context>
@@ -21318,6 +21350,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Desktopurile sunt așezate pe rânduri, deci glisarea în sus sau în jos trece la desktopul de dedesubt sau de deasupra.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

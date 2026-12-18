@@ -10967,16 +10967,8 @@
             <translation>Nesuaktyvinti pilno ekrano programose ir žaidimuose</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>Kampai nieko nedaro, kol priekyje esanti programa užpildo ekraną</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Vėlinimas</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Kiek laiko žymiklis ilsisi kampe, kol veiksmas įvykdomas</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10993,10 +10985,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Atstatyti numatytuosius</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Užduočių rodinys viršuje kairėje, pranešimai viršuje dešinėje, apačioje nieko</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11061,6 +11049,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Langai užpildo ekraną jūsų pasirinktame makete, nepersidengdami</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Laikyti nuspaudus</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, laikomas klavišas</translation>
         </message>
     </context>
     <context>
@@ -21318,6 +21350,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Jūsų darbalaukiai išdėstyti eilėmis, todėl perbraukus aukštyn ar žemyn pereinama į darbalaukį apačioje ar viršuje.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

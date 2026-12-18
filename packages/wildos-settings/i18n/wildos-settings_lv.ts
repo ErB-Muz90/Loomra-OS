@@ -10967,16 +10967,8 @@
             <translation>Neaktivizēt pilnekrāna lietotnēs un spēlēs</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>Stūri nedara neko, kamēr priekšplānā esošā lietotne aizpilda ekrānu</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Aizkave</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Cik ilgi rādītājs atrodas stūrī, pirms tas darbojas</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10993,10 +10985,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Atiestatīt uz noklusējumu</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Uzdevumu skats augšā pa kreisi, paziņojumi augšā pa labi, apakšā nekas</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11061,6 +11049,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Logi aizpilda ekrānu jūsu izvēlētajā izkārtojumā, nepārklājoties</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Turēt</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, turamais taustiņš</translation>
         </message>
     </context>
     <context>
@@ -21318,6 +21350,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Jūsu darbvirsmas ir rindās, tāpēc, velkot augšup vai lejup, jūs pārejat uz darbvirsmu apakšā vai augšā.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

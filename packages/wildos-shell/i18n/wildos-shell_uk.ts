@@ -17,6 +17,17 @@
         </message>
     </context>
     <context>
+        <name>ExistingFiles</name>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Couldn't open %1</source>
+            <translation type="unfinished" />
+        </message>
+    </context>
+    <context>
         <name>HiveSaver</name>
         <message>
             <source>CPU</source>

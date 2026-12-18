@@ -2,9 +2,9 @@ import QtQuick
 import QtQuick.Window
 import WildOS.UI as UI
 
-// The short note a hot corner shows when it switches something on or off
-// ("Keep awake on"), in that corner of the screen, for about a second and a
-// half. It never takes the pointer or the keyboard.
+// The short note a hot corner or edge shows when it switches something on
+// or off ("Keep awake on"), in that corner or by that edge of the screen,
+// for about a second and a half. It never takes the pointer or the keyboard.
 Window {
     id: toast
 
@@ -19,12 +19,12 @@ Window {
     width: pill.width
     height: pill.height
 
-    function showAt(text, area, corner) {
+    // across and down: 0 for the left or top, 1 the middle, 2 the right
+    // or bottom.
+    function showAt(text, area, across, down) {
         label.text = text;
-        const right = corner === 1 || corner === 3;
-        const bottom = corner === 2 || corner === 3;
-        x = Math.round(right ? area.x + area.width - width - margin : area.x + margin);
-        y = Math.round(bottom ? area.y + area.height - height - margin : area.y + margin);
+        x = Math.round(across === 2 ? area.x + area.width - width - margin : across === 1 ? area.x + (area.width - width) / 2 : area.x + margin);
+        y = Math.round(down === 2 ? area.y + area.height - height - margin : down === 1 ? area.y + (area.height - height) / 2 : area.y + margin);
         fade.stop();
         pill.opacity = 1;
         visible = true;

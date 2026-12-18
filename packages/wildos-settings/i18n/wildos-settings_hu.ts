@@ -10951,16 +10951,8 @@
             <translation>Ne lépjen működésbe teljes képernyős alkalmazásokban és játékokban</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>A sarkok nem csinálnak semmit, amíg az előtérben lévő alkalmazás kitölti a képernyőt</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Késleltetés</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Mennyi ideig kell a mutatónak a sarokban maradnia, mielőtt működésbe lép</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10977,10 +10969,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Alapértékek visszaállítása</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Feladatnézet bal felül, értesítések jobb felül, alul semmi</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11045,6 +11033,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Az ablakok átfedés nélkül töltik ki a képernyőt a választott elrendezésben</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Nyomva tartás</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, nyomva tartandó billentyű</translation>
         </message>
     </context>
     <context>
@@ -21292,6 +21324,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Az asztalai sorokban vannak, ezért a fel vagy le pöccintés a lenti vagy fenti asztalra vált.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

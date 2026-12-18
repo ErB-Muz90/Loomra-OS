@@ -10,6 +10,7 @@
 #include <cursor.h>
 #include <globalshortcuts.h>
 #include <input.h>
+#include <input_event.h>
 #include <main.h>
 #include <pointer_input.h>
 #include <virtualdesktops.h>
@@ -32,6 +33,9 @@
 #include <QQuickWindow>
 #include <QStandardPaths>
 
+#include <chrono>
+#include <utility>
+
 namespace WildOS
 {
 
@@ -49,6 +53,11 @@ constexpr CornerName cornerNames[] = {
     {"BottomLeft", 5},
     {"BottomRight", 3},
 };
+// Every place Settings sets, in Place order.
+constexpr const char *placeNames[] = {
+    "TopLeft", "TopRight", "BottomLeft", "BottomRight", "TopEdge", "BottomEdge", "LeftEdge", "RightEdge",
+};
+
 // KWin's "no corner", which keeps a corner list empty: an empty list reads
 // back as KWin's default, which gives Overview the top left corner.
 constexpr int kwinNoCorner = 9;
@@ -59,16 +68,18 @@ constexpr qreal cornerReach = 2;
 // Moving this far from a corner that fired counts as leaving it. Any less,
 // and the small wobble of a hand resting on the mouse fires it again.
 constexpr qreal leaveDistance = 8;
+// The stretch at each end of an edge that is left to the corner: a tenth of
+// the edge, at most this much.
+constexpr qreal edgeEndMax = 100;
+// How far the pointer has to push on into an edge, in pixels it would have
+// moved had the screen gone on, before the edge acts. The movement that
+// brought it to the edge doesn't count, so a quick move down to the taskbar
+// stops there.
+constexpr qreal edgePush = 40;
 // Turning the screen off waits for the pointer to settle: any movement wakes
 // the screen, and the hand is usually still on the mouse.
 constexpr int screenOffSettle = 500;
 
-const QString defaultActions[] = {
-    QStringLiteral("none"),
-    QStringLiteral("none"),
-    QStringLiteral("none"),
-    QStringLiteral("none"),
-};
 
 Qt::KeyboardModifiers parseKey(const QString &key)
 {
@@ -86,6 +97,11 @@ Qt::KeyboardModifiers parseKey(const QString &key)
         }
     }
     return result;
+}
+
+qint64 nowMs()
+{
+    return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch()).count();
 }
 
 constexpr Qt::KeyboardModifiers keyMask = Qt::ControlModifier | Qt::AltModifier | Qt::ShiftModifier | Qt::MetaModifier;
@@ -162,7 +178,7 @@ HotCorners::HotCorners()
 
     m_dwell.setSingleShot(true);
     connect(&m_dwell, &QTimer::timeout, this, [this] {
-        if (m_current >= 0 && !m_fired && !blocked(m_spots[m_current]) && keyHeld(m_spots[m_current].corner)) {
+        if (m_current >= 0 && !m_fired && !blocked(m_spots[m_current]) && keyHeld(m_spots[m_current].place)) {
             fire();
         }
     });
@@ -174,10 +190,14 @@ HotCorners::HotCorners()
     connect(KWin::Cursors::self()->mouse(), &KWin::Cursor::posChanged, this, &HotCorners::pointerMoved);
     connect(KWin::input(), &KWin::InputRedirection::keyboardModifiersChanged, this, &HotCorners::evaluate);
     updateSpots();
+    // The pointer stops moving at the edge, but KWin still reports the
+    // movement into it, which is what an edge waits for.
+    KWin::input()->installInputEventSpy(this);
 }
 
 HotCorners::~HotCorners()
 {
+    KWin::input()->uninstallInputEventSpy(this);
     applyKeepAwake(false);
 }
 
@@ -186,9 +206,9 @@ void HotCorners::readConfig()
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
     config->reparseConfiguration();
     const KConfigGroup group = config->group(QStringLiteral("HotCorners"));
-    for (int i = 0; i < CornerCount; ++i) {
-        const QString name = QString::fromLatin1(cornerNames[i].name);
-        m_settings[i].action = group.readEntry(name, defaultActions[i]);
+    for (int i = 0; i < PlaceCount; ++i) {
+        const QString name = QString::fromLatin1(placeNames[i]);
+        m_settings[i].action = group.readEntry(name, QStringLiteral("none"));
         m_settings[i].key = parseKey(group.readEntry(name + QLatin1String("Key"), QString()));
     }
     m_delay = std::clamp(group.readEntry("Delay", 150), 0, 2000);
@@ -293,6 +313,8 @@ void HotCorners::keepKWinCornersOff()
 
 // A corner of a screen counts when no screen lies beyond it to the side,
 // above or below, or diagonally: the outer corners of the desktop as a whole.
+// An edge counts where no screen lies just beyond it, less the stretch at
+// each end that belongs to the corner.
 void HotCorners::updateSpots()
 {
     const QList<KWin::Output *> outputs = KWin::workspace()->outputs();
@@ -316,7 +338,7 @@ void HotCorners::updateSpots()
         const qreal right = g.x() + g.width() - 1;
         const qreal bottom = g.y() + g.height() - 1;
         const struct {
-            Corner corner;
+            Place place;
             QPointF point;
             qreal dx;
             qreal dy;
@@ -329,7 +351,44 @@ void HotCorners::updateSpots()
         for (const auto &c : candidates) {
             const QPointF p = c.point;
             if (!covered(p + QPointF(c.dx, 0)) && !covered(p + QPointF(0, c.dy)) && !covered(p + QPointF(c.dx, c.dy))) {
-                m_spots.append(Spot{c.corner, p, output});
+                m_spots.append(Spot{c.place, p, 0, 0, output});
+            }
+        }
+
+        // Each edge is walked a pixel at a time for the stretches with
+        // nothing beyond them; a screen is a few thousand pixels across and
+        // this runs only when the screens change.
+        const struct {
+            Place place;
+            bool horizontal;
+            qreal line;
+            qreal beyond;
+        } edges[] = {
+            {TopEdge, true, top, -1},
+            {BottomEdge, true, bottom, 1},
+            {LeftEdge, false, left, -1},
+            {RightEdge, false, right, 1},
+        };
+        for (const auto &e : edges) {
+            const qreal start = e.horizontal ? left : top;
+            const qreal end = e.horizontal ? right : bottom;
+            const qreal trim = std::min(edgeEndMax, (end - start + 1) / 10);
+            auto open = [&](qreal along) {
+                const QPointF p = e.horizontal ? QPointF(along, e.line + e.beyond) : QPointF(e.line + e.beyond, along);
+                return !covered(p);
+            };
+            qreal runStart = -1;
+            for (qreal along = start + trim; along <= end - trim + 1; ++along) {
+                const bool inside = along <= end - trim && open(along);
+                if (inside && runStart < 0) {
+                    runStart = along;
+                } else if (!inside && runStart >= 0) {
+                    const qreal runEnd = along - 1;
+                    const qreal middle = (runStart + runEnd) / 2;
+                    const QPointF point = e.horizontal ? QPointF(middle, e.line) : QPointF(e.line, middle);
+                    m_spots.append(Spot{e.place, point, runStart, runEnd, output});
+                    runStart = -1;
+                }
             }
         }
     }
@@ -338,33 +397,98 @@ void HotCorners::updateSpots()
     m_dwell.stop();
 }
 
+bool HotCorners::within(const Spot &spot, const QPointF &pos, qreal reach) const
+{
+    switch (spot.place) {
+    case TopEdge:
+    case BottomEdge:
+        return qAbs(pos.y() - spot.point.y()) <= reach && pos.x() >= spot.from - reach && pos.x() <= spot.to + reach;
+    case LeftEdge:
+    case RightEdge:
+        return qAbs(pos.x() - spot.point.x()) <= reach && pos.y() >= spot.from - reach && pos.y() <= spot.to + reach;
+    default:
+        return qAbs(pos.x() - spot.point.x()) <= reach && qAbs(pos.y() - spot.point.y()) <= reach;
+    }
+}
+
 void HotCorners::pointerMoved(const QPointF &pos)
 {
     m_pointer = pos;
     if (m_screenOff.isActive()) {
         m_screenOff.start();
     }
-    if (m_fired && (qAbs(pos.x() - m_firedAt.x()) > leaveDistance || qAbs(pos.y() - m_firedAt.y()) > leaveDistance)) {
+    // Sliding along an edge that fired is still being at it; only moving
+    // away from it lets it fire again.
+    if (m_fired && !within(m_firedSpot, pos, leaveDistance)) {
         m_fired = false;
     }
 
+    // Corners first, so the end of an edge never takes a corner's place.
     int found = -1;
-    for (int i = 0; i < m_spots.size(); ++i) {
-        const QPointF p = m_spots[i].point;
-        if (qAbs(pos.x() - p.x()) <= cornerReach && qAbs(pos.y() - p.y()) <= cornerReach) {
-            found = i;
-            break;
+    for (int pass = 0; pass < 2 && found < 0; ++pass) {
+        for (int i = 0; i < m_spots.size(); ++i) {
+            if (isEdge(m_spots[i].place) == (pass == 1) && within(m_spots[i], pos, cornerReach)) {
+                found = i;
+                break;
+            }
         }
     }
     if (found != m_current) {
         m_current = found;
         m_dwell.stop();
+        m_push = 0;
+        m_arriving = found >= 0 && isEdge(m_spots[found].place);
+        if (m_arriving) {
+            m_arrived = nowMs();
+        }
     }
     evaluate();
 }
 
-// Starts the wait once the pointer is in a corner with its key held, and
-// stops it if either stops being true.
+// An edge acts once the pointer has been at it for the delay and, since it
+// got there, pushed on into it far enough. Only movement does that, so a
+// pointer that stops at the edge never sets it off.
+void HotCorners::pointerMotion(KWin::PointerMotionEvent *event)
+{
+    if (event->warp) {
+        return;
+    }
+    pointerMoved(event->position);
+    // The cursor follows the pointer before this is called, so the move
+    // that reached the edge has already been seen arriving.
+    if (std::exchange(m_arriving, false) || m_current < 0 || m_fired) {
+        return;
+    }
+    const Spot &spot = m_spots[m_current];
+    if (!isEdge(spot.place)) {
+        return;
+    }
+    qreal into = 0;
+    switch (spot.place) {
+    case TopEdge:
+        into = -event->delta.y();
+        break;
+    case BottomEdge:
+        into = event->delta.y();
+        break;
+    case LeftEdge:
+        into = -event->delta.x();
+        break;
+    default:
+        into = event->delta.x();
+        break;
+    }
+    if (into <= 0) {
+        return;
+    }
+    m_push += into;
+    if (m_push >= edgePush && nowMs() - m_arrived >= m_delay && !blocked(spot) && keyHeld(spot.place)) {
+        fire();
+    }
+}
+
+// Starts a corner's wait once the pointer is in it with its key held, and
+// stops it if either stops being true. Edges wait on the pointer instead.
 void HotCorners::evaluate()
 {
     if (m_current < 0 || m_current >= m_spots.size() || m_fired) {
@@ -372,7 +496,7 @@ void HotCorners::evaluate()
         return;
     }
     const Spot &spot = m_spots[m_current];
-    if (blocked(spot) || !keyHeld(spot.corner)) {
+    if (isEdge(spot.place) || blocked(spot) || !keyHeld(spot.place)) {
         m_dwell.stop();
         return;
     }
@@ -388,7 +512,7 @@ void HotCorners::evaluate()
 
 bool HotCorners::blocked(const Spot &spot) const
 {
-    const QString &action = m_settings[spot.corner].action;
+    const QString &action = m_settings[spot.place].action;
     if (action.isEmpty() || action == QLatin1String("none")) {
         return true;
     }
@@ -403,7 +527,8 @@ bool HotCorners::blocked(const Spot &spot) const
     }
     if (m_skipFullScreen) {
         const KWin::Window *active = KWin::workspace()->activeWindow();
-        if (active && active->isFullScreen() && active->frameGeometry().contains(spot.point)) {
+        const QPointF at = isEdge(spot.place) ? m_pointer : spot.point;
+        if (active && active->isFullScreen() && active->frameGeometry().contains(at)) {
             return true;
         }
     }
@@ -412,9 +537,9 @@ bool HotCorners::blocked(const Spot &spot) const
 
 // A corner without a key fires whatever is held. One with a key fires only
 // while exactly that key, or pair of keys, is down.
-bool HotCorners::keyHeld(Corner corner) const
+bool HotCorners::keyHeld(Place place) const
 {
-    const Qt::KeyboardModifiers wanted = m_settings[corner].key;
+    const Qt::KeyboardModifiers wanted = m_settings[place].key;
     if (wanted == Qt::NoModifier) {
         return true;
     }
@@ -426,12 +551,12 @@ void HotCorners::fire()
     const Spot spot = m_spots[m_current];
     m_dwell.stop();
     m_fired = true;
-    m_firedAt = spot.point;
+    m_firedSpot = spot;
     const Qt::KeyboardModifiers held = KWin::input()->keyboardModifiers() & keyMask;
     if (held & Qt::MetaModifier) {
         forgetModifierOnlyPress();
     }
-    run(m_settings[spot.corner].action, spot);
+    run(m_settings[spot.place].action, spot);
 }
 
 void HotCorners::run(const QString &action, const Spot &spot)
@@ -626,10 +751,14 @@ void HotCorners::showToast(const char *text, const Spot &spot)
     }
     // Inside the taskbar, so the bottom corners' message sits above it.
     const QRectF area = KWin::workspace()->clientArea(KWin::MaximizeArea, spot.output, KWin::VirtualDesktopManager::self()->currentDesktop());
+    // Across: 0 left, 1 middle, 2 right; down the same, top to bottom.
+    static constexpr int across[] = {0, 2, 0, 2, 1, 1, 0, 2};
+    static constexpr int down[] = {0, 0, 2, 2, 0, 2, 1, 1};
     QMetaObject::invokeMethod(m_toast.get(), "showAt",
                               Q_ARG(QVariant, QCoreApplication::translate("HotCorners", text)),
                               Q_ARG(QVariant, area),
-                              Q_ARG(QVariant, int(spot.corner)));
+                              Q_ARG(QVariant, across[spot.place]),
+                              Q_ARG(QVariant, down[spot.place]));
 }
 
 }

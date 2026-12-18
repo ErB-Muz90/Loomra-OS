@@ -10959,16 +10959,8 @@
             <translation>పూర్తి స్క్రీన్ యాప్‌లు మరియు గేమ్‌లలో ప్రేరేపించవద్దు</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>ముందున్న యాప్ స్క్రీన్ నిండా ఉన్నప్పుడు మూలలు ఏమీ చేయవు</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>ఆలస్యం</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>పాయింటర్ పని చేయడానికి ముందు మూలలో ఎంతసేపు ఉంటుంది</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10985,10 +10977,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>డిఫాల్ట్‌లకు రీసెట్ చేయి</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>ఎగువ ఎడమ టాస్క్ వ్యూ, ఎగువ కుడి నోటిఫికేషన్‌లు, దిగువ ఏదీ లేదు</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11053,6 +11041,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>మీరు ఎంచుకున్న లేఅవుట్‌లో విండోలు ఒకదానిపై ఒకటి పడకుండా స్క్రీన్‌ను నింపుతాయి</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">నొక్కి ఉంచు</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, నొక్కి ఉంచాల్సిన కీ</translation>
         </message>
     </context>
     <context>
@@ -21305,6 +21337,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>మీ డెస్క్‌టాప్‌లు వరుసలలో ఉన్నాయి, కాబట్టి పైకి లేదా కిందికి స్వైప్ చేస్తే కింద లేదా పైన ఉన్న డెస్క్‌టాప్‌కు వెళ్తుంది.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

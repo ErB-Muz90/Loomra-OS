@@ -1316,17 +1316,25 @@ void System::setAltTabAllDesktops(bool on)
 namespace
 {
 // The defaults for new accounts, which /etc/skel/.config/wildosrc also
-// holds: every corner does nothing until chosen, as on Windows, since a
-// corner that fires on its own is easy to set off by accident.
+// holds: every corner and edge does nothing until chosen, as on Windows,
+// since one that fires on its own is easy to set off by accident.
 const QVariantMap hotCornerDefaults = {
     {QStringLiteral("TopLeft"), QStringLiteral("none")},
     {QStringLiteral("TopRight"), QStringLiteral("none")},
     {QStringLiteral("BottomLeft"), QStringLiteral("none")},
     {QStringLiteral("BottomRight"), QStringLiteral("none")},
+    {QStringLiteral("TopEdge"), QStringLiteral("none")},
+    {QStringLiteral("BottomEdge"), QStringLiteral("none")},
+    {QStringLiteral("LeftEdge"), QStringLiteral("none")},
+    {QStringLiteral("RightEdge"), QStringLiteral("none")},
     {QStringLiteral("TopLeftKey"), QStringLiteral("none")},
     {QStringLiteral("TopRightKey"), QStringLiteral("none")},
     {QStringLiteral("BottomLeftKey"), QStringLiteral("none")},
     {QStringLiteral("BottomRightKey"), QStringLiteral("none")},
+    {QStringLiteral("TopEdgeKey"), QStringLiteral("none")},
+    {QStringLiteral("BottomEdgeKey"), QStringLiteral("none")},
+    {QStringLiteral("LeftEdgeKey"), QStringLiteral("none")},
+    {QStringLiteral("RightEdgeKey"), QStringLiteral("none")},
     {QStringLiteral("Delay"), 150},
     {QStringLiteral("SkipFullScreen"), true},
 };

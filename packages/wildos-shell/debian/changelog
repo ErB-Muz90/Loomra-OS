@@ -6,6 +6,9 @@ wildos-shell (0.1.110) trixie; urgency=medium
     Three-finger taps are libinput's own, told from a real click by arriving
     after the fingers lift; four-finger taps are four-finger holds that end
     within 300 ms.
+  * Hot edges: the top, bottom, left and right edges of the screen can take
+    the same actions as the corners. An edge fires only while the pointer
+    keeps pushing against it, so it never fires while you click the taskbar.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:34:16 +0000
 

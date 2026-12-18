@@ -10951,16 +10951,8 @@
             <translation>Không kích hoạt trong ứng dụng và game toàn màn hình</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>Các góc không có tác dụng khi ứng dụng ở phía trước đang chiếm toàn màn hình</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>Độ trễ</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>Thời gian con trỏ nằm ở góc trước khi thực hiện</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10977,10 +10969,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>Đặt lại về mặc định</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>Chế độ xem tác vụ ở góc trên bên trái, thông báo ở góc trên bên phải, không có gì ở phía dưới</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11045,6 +11033,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>Các cửa sổ lấp đầy màn hình theo bố cục bạn chọn, không chồng lên nhau</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">Giữ</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, phím cần giữ</translation>
         </message>
     </context>
     <context>
@@ -21292,6 +21324,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>Màn hình nền của bạn được xếp thành hàng, nên vuốt lên hoặc xuống sẽ chuyển đến màn hình nền phía dưới hoặc phía trên.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

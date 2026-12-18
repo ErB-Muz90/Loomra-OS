@@ -10951,16 +10951,8 @@
             <translation>전체 화면 앱과 게임에서는 동작하지 않음</translation>
         </message>
         <message>
-            <source>Corners do nothing while the app in front fills the screen</source>
-            <translation>맨 앞의 앱이 화면을 채우는 동안에는 코너가 동작하지 않습니다</translation>
-        </message>
-        <message>
             <source>Delay</source>
             <translation>지연</translation>
-        </message>
-        <message>
-            <source>How long the pointer rests in a corner before it acts</source>
-            <translation>포인터가 코너에 머문 후 동작하기까지의 시간</translation>
         </message>
         <message>
             <source>Instant</source>
@@ -10977,10 +10969,6 @@
         <message>
             <source>Reset to defaults</source>
             <translation>기본값으로 재설정</translation>
-        </message>
-        <message>
-            <source>Task view top left, notifications top right, nothing at the bottom</source>
-            <translation>왼쪽 위는 작업 보기, 오른쪽 위는 알림, 아래쪽은 동작 없음</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -11045,6 +11033,50 @@
         <message>
             <source>Windows fill the screen in a layout you pick, without overlapping</source>
             <translation>선택한 레이아웃으로 창이 겹치지 않고 화면을 채움</translation>
+        </message>
+        <message>
+            <source>Corners and edges do nothing while the app in front fills the screen</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Every corner and edge does nothing until you choose</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hot edges</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Top edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Bottom edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Left edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Right edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Push the pointer against the middle of the edge</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Hold</source>
+            <translation type="unfinished">누른 채로</translation>
+        </message>
+        <message>
+            <source>%1, key to hold</source>
+            <translation type="unfinished">%1, 누르고 있을 키</translation>
         </message>
     </context>
     <context>
@@ -21292,6 +21324,26 @@
         <message>
             <source>Your desktops are in rows, so swiping up or down goes to the desktop below or above.</source>
             <translation>데스크톱이 여러 줄로 배치되어 있으므로 위나 아래로 살짝 밀면 아래 또는 위 데스크톱으로 이동합니다.</translation>
+        </message>
+        <message>
+            <source>Tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Opens notifications and the calendar</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Three-finger tap</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Four-finger tap</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
