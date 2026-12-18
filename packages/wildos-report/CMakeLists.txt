@@ -69,7 +69,7 @@ if(WILDOS_REPORT_TESTS)
 endif()
 
 install(TARGETS wildos-report RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
-install(FILES data/org.wildos.report.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+install(FILES data/org.wildos.report.desktop data/org.wildos.guide.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/org.wildos.report.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 install(FILES data/wildos-report.notifyrc DESTINATION ${CMAKE_INSTALL_DATADIR}/knotifications6)
 # Also in the WildOS icon theme (wildos-branding); here too so the app has
@@ -77,6 +77,7 @@ install(FILES data/wildos-report.notifyrc DESTINATION ${CMAKE_INSTALL_DATADIR}/k
 install(FILES data/wildos-report.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
 
 install(PROGRAMS data/report-logs data/report-crash-note DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(PROGRAMS data/wildos-help DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.report.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 install(FILES data/50-wildos-report.rules DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/rules.d)
 install(FILES data/995-wildos-crash-reports.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/sysctl.d)

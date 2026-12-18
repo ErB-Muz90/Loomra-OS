@@ -38,6 +38,7 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtquick-dialogs,
  qml6-module-qtqml-workerscript,
+ xdg-utils,
 Recommends:
  wildos-capture (>= 0.1.23),
 Description: Wild OS Report a problem
@@ -54,3 +55,6 @@ Description: Wild OS Report a problem
  After an app crashes, a notice offers to report it, at most once per app
  per day. systemd-coredump records which program crashed, never its
  memory.
+ .
+ Wild OS guide in Start opens the help centre's quick guide to Wild OS in
+ the person's language.

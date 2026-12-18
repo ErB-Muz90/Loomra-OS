@@ -1212,7 +1212,7 @@ class AnyFolder(unittest.TestCase):
 
 
 class Upkeep(unittest.TestCase):
-    def run_upkeep_with(self, state):
+    def run_upkeep_with(self, state, scripts=(("prompts", "1"), ("speed", "1"), ("opengl", "3"), ("tune", "2"))):
         from types import SimpleNamespace
         from unittest import mock
         from winmode import system
@@ -1221,7 +1221,7 @@ class Upkeep(unittest.TestCase):
                               run_upkeep=lambda name, script, version: ran.append((name, version)))
         with tempfile.TemporaryDirectory() as d:
             os.makedirs(os.path.join(d, "guest"))
-            for name, version in (("prompts", "1"), ("speed", "1"), ("opengl", "3"), ("tune", "2")):
+            for name, version in scripts:
                 with open(os.path.join(d, "guest", name + ".ps1"), "w", encoding="utf-8") as f:
                     f.write(f"param()\n$version = '{version}'\n")
             with mock.patch.object(system.config, "DATA", d):
@@ -1238,6 +1238,17 @@ class Upkeep(unittest.TestCase):
     def test_every_windows_gets_prompts_beside_the_app(self):
         self.assertEqual(self.run_upkeep_with({"opengl": "3"}), [("prompts", "1")])
         self.assertEqual(self.run_upkeep_with({}), [("prompts", "1")])
+
+    def test_the_guide_reaches_windows_set_up_by_wild_os_only(self):
+        scripts = (("prompts", "1"), ("speed", "1"), ("opengl", "3"), ("guide", "1"))
+        done = {"prompts": "1", "speed": "1", "opengl": "3"}
+        self.assertEqual(self.run_upkeep_with(dict(done), scripts), [("guide", "1")])
+        self.assertEqual(self.run_upkeep_with(dict(done, guide="1"), scripts), [])
+        self.assertEqual(self.run_upkeep_with(dict(done, existing=True), scripts), [])
+
+    def test_the_guide_script_has_a_version(self):
+        with open(os.path.join(os.path.dirname(__file__), "..", "guest", "guide.ps1"), encoding="utf-8") as f:
+            self.assertRegex(f.read(), r"(?m)^\$version = '\d+'$")
 
     def test_every_windows_gets_sixty_frames(self):
         self.assertEqual(self.run_upkeep_with({"prompts": "1", "opengl": "3"}), [("speed", "1")])

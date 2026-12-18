@@ -360,7 +360,7 @@ STATS_PERIOD = 10
 MEMORY_ANNOUNCE_KIB = 256 * 1024
 # Guest scripts brought up to date in an existing Windows when wild-guest
 # connects (guest_upkeep), in this order, each by the $version line inside it.
-UPKEEP_SCRIPTS = ("prompts", "speed", "gpu-driver", "opengl", "tune")
+UPKEEP_SCRIPTS = ("prompts", "speed", "gpu-driver", "opengl", "tune", "guide")
 TUNE_DIR = r"C:\Program Files\Wild OS"
 
 
@@ -1327,6 +1327,8 @@ class Service:
         Windows set up before it existed is left as it is, because the
         clean-up removes apps and features its owner may already be using.
 
+        guide.ps1 puts "Wild OS guide" on the Windows desktop (issue 290).
+
         A Windows set up before guest/opengl.ps1 existed (or whose setup
         could not download Mesa) gets it the first time wild-guest connects,
         in the background. Programs only see it from Windows' next sign-in:
@@ -1346,6 +1348,9 @@ class Service:
             # Mesa's OpenGL would replace the graphics card's own for every
             # program, on the PC's own hardware too.
             if name == "opengl" and self.state.get("existing"):
+                continue
+            # The owner's own desktop and Edge stay as they had them.
+            if name == "guide" and self.state.get("existing"):
                 continue
             devices = (self.state.get("gpu") or {}).get("devices")
             if name == "gpu-driver" and not devices:

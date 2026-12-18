@@ -1,0 +1,21 @@
+#!/bin/sh
+# Opens an article on help.wildos.io in the person's own language:
+#   wildos-help [article path, such as windows-mode/guide/]
+# The help centre keeps each language in a folder of its own and English at
+# the top level; a language it doesn't have yet gets English.
+article=${1:-getting-started/quick-guide/}
+folder=
+for tag in $(printf '%s' "${LANGUAGE:-}" | tr ':' ' ') "${LC_ALL:-}" "${LC_MESSAGES:-}" "${LANG:-}"; do
+    tag=${tag%%.*}
+    tag=${tag%%@*}
+    case $tag in
+        pt_BR*) folder=pt-br ;;
+        zh_TW*|zh_HK*|zh_MO*) folder=zh-tw ;;
+        zh*) folder=zh-cn ;;
+        de*|fr*|es*|it*|pt*|nl*|pl*|cs*|sv*|ro*|hu*|el*|uk*|ru*|tr*|ja*|ko*|id*|vi*|hi*|ar*) folder=${tag%%_*} ;;
+        en*) ;;
+        *) continue ;;
+    esac
+    break
+done
+exec xdg-open "https://help.wildos.io/${folder:+$folder/}$article"
