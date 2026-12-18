@@ -37,3 +37,9 @@ execute_after_dh_fixperms:
 		debian/wildos-desktop/usr/libexec/wildos/chromium-scale \
 		debian/wildos-desktop/usr/bin/brave-browser-stable 		debian/wildos-desktop/usr/libexec/wildos/brave-gpu 		debian/wildos-desktop/usr/libexec/wildos/brave-gpu-policy \
 		debian/wildos-desktop/usr/lib/systemd/user-environment-generators/60-wildos-kpipewire-encoder
+
+# Start finds apps by their Windows names (Notepad, Kladblok, Knipprogramma).
+execute_after_dh_auto_test:
+ifeq (,$(filter nocheck,$(DEB_BUILD_OPTIONS)))
+	sh tests/app-names-test.sh
+endif

@@ -1,3 +1,10 @@
+wildos-notes (0.1.14) trixie; urgency=medium
+
+  * Notes no longer answers a Start search for Notepad, which now finds
+    the Text editor (#277).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:56:23 +0000
+
 wildos-notes (0.1.13) trixie; urgency=medium
 
   * Text stays still as the cursor moves, typing in long notes is

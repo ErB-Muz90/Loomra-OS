@@ -9,6 +9,7 @@ files/fingerprint-turn usr/libexec/wildos/
 files/security-key-turn usr/libexec/wildos/
 files/wildos-app-names usr/libexec/wildos/
 files/wildos-strings usr/libexec/wildos/
+files/app-keywords usr/share/wildos/
 files/strings/en_GB/* usr/share/wildos/strings/en_GB/
 files/places/user-places.xbel usr/share/wildos/places/
 files/kxmlgui5/dolphin/dolphinui.rc usr/share/wildos/kxmlgui5/dolphin/

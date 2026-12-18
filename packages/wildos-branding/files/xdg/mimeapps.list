@@ -98,6 +98,17 @@ application/x-cpio=org.wildos.archive.desktop
 application/vnd.ms-cab-compressed=org.wildos.archive.desktop
 application/x-lha=org.wildos.archive.desktop
 
+# Text files open in the Text editor (KWrite), the Notepad of Wild OS, not
+# Kate, which is hidden and meant for code. Markdown is listed because Kate
+# claims it by name, which beats the plain text default; logs, readmes and
+# .nfo files are listed so no other editor can do the same.
+text/plain=org.kde.kwrite.desktop
+text/x-log=org.kde.kwrite.desktop
+text/markdown=org.kde.kwrite.desktop
+text/x-markdown=org.kde.kwrite.desktop
+text/x-nfo=org.kde.kwrite.desktop
+text/x-readme=org.kde.kwrite.desktop
+
 # Email links open in Wild OS Mail.
 x-scheme-handler/mailto=org.wildos.mail.desktop
 

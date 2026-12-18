@@ -11,14 +11,17 @@
 
 set -eu
 
-SRC=/usr/share/applications
-DST=/usr/share/wildos/applications
+SRC=${WILDOS_APPS_SRC:-/usr/share/applications}
+DST=${WILDOS_APPS_DST:-/usr/share/wildos/applications}
+KEYWORDS=${WILDOS_APP_KEYWORDS:-/usr/share/wildos/app-keywords}
 
 rename() {
     id=$1
     name=$2
     generic=$3
     [ -f "$SRC/$id.desktop" ] || return 0
+    # The project name ("KWrite") stays findable in Start as a keyword.
+    old=$(sed -n '/^\[Desktop Entry\]$/,/^\[/ s/^Name=//p' "$SRC/$id.desktop" | head -n 1)
     # Translated names are dropped so every language sees the same plain name
     # until Wild OS ships its own translations.
     # Only the [Desktop Entry] section: the actions further down (a
@@ -29,6 +32,39 @@ rename() {
         -e "s|^GenericName=.*|GenericName=$generic|" \
         -e '}' \
         "$SRC/$id.desktop" > "$DST/$id.desktop.new"
+    mv "$DST/$id.desktop.new" "$DST/$id.desktop"
+    if [ -n "$old" ] && [ "$old" != "$name" ]; then
+        keywords "$id" "$old;"
+    fi
+}
+
+# Adds search words to a launcher in every language. Start's search reads
+# the Keywords line of the display language only, so a Dutch Windows user
+# typing "Kladblok", or a German one typing "Notepad", needs the word on
+# each translated line as well as the untranslated one.
+keywords() {
+    id=$1
+    words=$2
+    if [ -f "$DST/$id.desktop" ]; then
+        from="$DST/$id.desktop"
+    elif [ -f "$SRC/$id.desktop" ]; then
+        from="$SRC/$id.desktop"
+    else
+        return 0
+    fi
+    # The file is read twice: first to see whether it has an untranslated
+    # Keywords line, which a launcher without one gets under its header.
+    awk -v words="$words" '
+        FNR == NR { if (/^Keywords=/) plain = 1; next }
+        /^\[/ { main = ($0 == "[Desktop Entry]") }
+        main && /^Keywords(\[[^]]*\])?=/ {
+            sub(/;*$/, "")
+            if ($0 !~ /=$/) $0 = $0 ";"
+            $0 = $0 words
+        }
+        { print }
+        $0 == "[Desktop Entry]" && !plain { print "Keywords=" words }
+    ' "$from" "$from" > "$DST/$id.desktop.new"
     mv "$DST/$id.desktop.new" "$DST/$id.desktop"
 }
 
@@ -132,7 +168,14 @@ done
 rename org.kde.gwenview "Pictures" "Picture viewer"
 rename org.keepassxc.KeePassXC "Password manager" "Password manager"
 rename org.kde.ark "Archives" "Archive manager"
-rename org.kde.spectacle "Screenshot" "Screenshot tool"
+# Wild OS Capture replaces Spectacle, which stays installed but out of
+# menus. Left in, it turned up in Start for a Dutch "knip" (snip) instead of
+# Capture.
+if [ -f "$SRC/org.wildos.screenshot.desktop" ]; then
+    hide org.kde.spectacle
+else
+    rename org.kde.spectacle "Screenshot" "Screenshot tool"
+fi
 # Wild OS Task Manager replaces KDE's System Monitor, which may still be
 # installed. Its launcher also asks for Ctrl+Shift+Esc, so that goes too.
 if [ -f "$SRC/org.wildos.taskmanager.desktop" ]; then
@@ -176,5 +219,15 @@ hide kvantummanager
 hide htop
 hide vim
 hide zutty
+
+# The names Windows gives its own tools, in the languages Wild OS speaks, so
+# someone typing "Kladblok" or "Knipprogramma" in Start finds the app that
+# does that job here. One line per app: its desktop file id, then the words.
+if [ -f "$KEYWORDS" ]; then
+    while read -r id words; do
+        case $id in ''|'#'*) continue ;; esac
+        keywords "$id" "$words"
+    done < "$KEYWORDS"
+fi
 
 update-desktop-database -q "$DST" 2>/dev/null || true

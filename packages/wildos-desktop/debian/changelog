@@ -1,3 +1,14 @@
+wildos-desktop (0.1.72) trixie; urgency=medium
+
+  * Start finds the Text editor as Notepad, Kladblok, Bloc-notes and the
+    other Windows names, Capture as Knipprogramma and the other Snipping
+    Tool names, and Files, Task Manager, Settings, Terminal, Pictures and
+    the players by their Windows names in every language. Spectacle is
+    out of Start, and renamed apps are found by their project names
+    (KWrite, KCalc) too (#277).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:56:23 +0000
+
 wildos-desktop (0.1.71) trixie; urgency=medium
 
   * The Chromium scale helper keeps watching after an update, as the game
