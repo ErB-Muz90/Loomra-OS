@@ -1,3 +1,14 @@
+wildos-winmode (0.3.62) trixie; urgency=medium
+
+  * Windows mode setup no longer sits on one of Windows' setup steps for
+    hours (#293). A step that stalls is skipped when Windows mode works
+    without it, and otherwise setup stops with the problem, the step it
+    stopped on and Report a problem's advice. What Windows wrote about the
+    step goes in the setup log Report a problem sends. Tuning Windows no
+    longer waits on services that never stop or on Windows' own servicing.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:20:55 +0000
+
 wildos-winmode (0.3.61) trixie; urgency=medium
 
   * Wild OS guide on the Windows desktop opens a short guide to Windows mode

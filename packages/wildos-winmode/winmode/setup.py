@@ -85,6 +85,36 @@ RERUN_TASK = "Wild OS setup again"
 # setup.ps1's steps, in order (guest/setup.ps1), for the "tune" stage.
 GUEST_STEPS = ["guest-tools", "shared-folder", "wild-guest", "remote-desktop", "account", "tuning", "updates",
                "known-folders", "office-policies", "startup-trim", "opengl", "theme", "ready-task"]
+# The steps Windows mode works without (setup.ps1 runs them with $critical
+# off), which setup skips when one stalls rather than waiting out TUNE_LIMIT.
+OPTIONAL_GUEST_STEPS = {"tuning", "updates", "office-policies", "startup-trim", "opengl", "theme"}
+# One of setup.ps1's steps that has run this long while Windows answers has
+# stalled: each takes seconds to a few minutes even on a hard disk. Issue
+# 293 sat on startup-trim (96%) with nothing to say why.
+GUEST_STEP_LIMIT = 30 * 60
+STEP_SKIPPED_NOTICE = "One of Windows' setup steps was taking far too long, so setup skipped it and carried on."
+STEP_STALLED = ("Windows stopped partway through getting ready. Try again, and if it happens again, "
+                "send it with Report a problem so we can put it right.")
+# Ends setup.ps1, and whatever it started, wherever it is running: the copy
+# FirstLogonCommands started or one an earlier try did. The host's own
+# PowerShell gets its script encoded, so never matches.
+STOP_GUEST_SETUP = r"""function Stop-Tree($id) {
+    Get-CimInstance Win32_Process -Filter "ParentProcessId=$id" -ErrorAction SilentlyContinue | ForEach-Object { Stop-Tree $_.ProcessId }
+    Stop-Process -Id $id -Force -ErrorAction SilentlyContinue
+}
+Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" -ErrorAction SilentlyContinue |
+    Where-Object { $_.CommandLine -match 'wildos\\setup\.ps1' } | ForEach-Object { Stop-Tree $_.ProcessId }
+"""
+# What Windows' own side of setup wrote, for setup.log when a step stalls.
+GUEST_LOGS = r"""foreach ($f in 'C:\ProgramData\WildOS\setup.log', 'C:\ProgramData\WildOS\tune.log') {
+    if (Test-Path $f) { "== $f"; Get-Content $f -Tail 40 }
+}
+$running = @(Get-CimInstance Win32_Process -Filter "Name='powershell.exe'" | Where-Object { $_.CommandLine -match 'wildos\\setup\.ps1' })
+"== setup.ps1 running: $($running.Count)"
+foreach ($p in $running) {
+    Get-CimInstance Win32_Process -Filter "ParentProcessId=$($p.ProcessId)" | ForEach-Object { "   child $($_.Name): $($_.CommandLine)" }
+}
+"""
 
 TOOL_AGENT = "wildos-winmode (+https://wildos.io)"
 VIRTIO_BASE = "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads"
@@ -2339,10 +2369,19 @@ class Setup:
         if not started:
             started = int(time.time())
             self.save(tune_started=started)
+        # The step setup.ps1 is on, and since when by this clock, which
+        # leaves out time paused or with the PC asleep.
+        seen, since, polled = None, time.monotonic(), time.monotonic()
         while True:
             self.check()
+            now = time.monotonic()
+            if now - polled > 120:
+                since += now - polled
+            polled = now
             if time.time() - started > TUNE_LIMIT:
-                raise Problem("failed", "Windows didn't finish getting ready. Try again.")
+                self.guest_logs(f"setup.ps1 still on {seen[0] if seen else 'no step'} after {TUNE_LIMIT // 60} minutes")
+                raise Problem("failed", "Windows didn't finish getting ready. Try again.",
+                              detail=f"Last step: {seen[0]}" if seen else "")
             if virsh.state(domain) in ("shut off", "saved"):
                 self.prepare_start(domain)
                 virsh.start(domain)
@@ -2357,16 +2396,56 @@ class Setup:
                     raise Problem("home", "This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.",
                                   retry=False)
                 break
-            stage = self._guest_json(r"C:\ProgramData\WildOS\stage.json") or {}
-            if stage.get("state") == "failed":
-                raise Problem("failed", "Windows couldn't finish getting ready. Try again.")
-            name = stage.get("name")
-            if name in GUEST_STEPS:
-                self.set_stage("tune", "active", 100 * GUEST_STEPS.index(name) // len(GUEST_STEPS))
+            stage = self._guest_json(r"C:\ProgramData\WildOS\stage.json")
+            if stage:
+                name = stage.get("name")
+                step = (name, stage.get("state"))
+                if step != seen:
+                    seen, since = step, time.monotonic()
+                    log(f"inside Windows: {name} {stage.get('state')} {stage.get('detail') or ''}".rstrip())
+                if stage.get("state") == "failed":
+                    self.guest_logs(f"setup.ps1 failed at {name}")
+                    raise Problem("failed", "Windows couldn't finish getting ready. Try again.",
+                                  detail=f"{name}: {stage.get('detail') or ''}"[:300])
+                if name in GUEST_STEPS:
+                    self.set_stage("tune", "active", 100 * GUEST_STEPS.index(name) // len(GUEST_STEPS))
+                if stage.get("state") == "running" and time.monotonic() - since > GUEST_STEP_LIMIT:
+                    self.step_stalled(domain, name)
+                    seen, since = None, time.monotonic()
             time.sleep(10)
         self.guest_cleanup(f"Unregister-ScheduledTask -TaskName '{RERUN_TASK}' -Confirm:$false -ErrorAction SilentlyContinue")
         self.set_stage("tune", "done", 100)
         self.stage_done("tune")
+
+    def step_stalled(self, domain, name):
+        """setup.ps1 has sat on one step for GUEST_STEP_LIMIT while Windows
+        answers. What Windows wrote goes in setup.log for a report. A step
+        Windows mode can do without is skipped and setup.ps1 carries on from
+        the next; any other is a failure, which the automatic tries run
+        again and then show with Report a problem's advice."""
+        self.guest_logs(f"setup.ps1 has been on {name} for over {GUEST_STEP_LIMIT // 60} minutes")
+        skipped = list(self.rec.get("skipped_steps") or [])
+        if name not in OPTIONAL_GUEST_STEPS or name in skipped or self.existing():
+            raise Problem("failed", STEP_STALLED, detail=f"Stalled at: {name}")
+        code, out, err = qga.powershell(domain, STOP_GUEST_SETUP + rf"""
+Set-Content -Encoding UTF8 -Path 'C:\ProgramData\WildOS\done-{name}' -Value 'skipped by Wild OS: it stalled'
+'skipped'
+""", 120)
+        if code != 0 or "skipped" not in out:
+            raise Problem("failed", STEP_STALLED, detail=f"Stalled at: {name}")
+        log(f"skipped {name} inside Windows; running setup.ps1 again from the next step")
+        self.save(skipped_steps=skipped + [name], notice={"text": STEP_SKIPPED_NOTICE, "stage": "tune"})
+        self.rerun_guest_setup(domain)
+
+    def guest_logs(self, why):
+        """The end of setup.ps1's and tune.ps1's own logs inside Windows, and
+        what setup.ps1 is running, copied into setup.log. Best effort."""
+        log(why)
+        try:
+            code, out, err = qga.powershell(self.cfg["domain"], GUEST_LOGS, 60)
+            log_file(out.strip() or err.strip() or f"(nothing, exit {code})")
+        except (virsh.VirshError, KeyError, TimeoutError) as e:
+            log("reading Windows' setup logs:", e)
 
     def rerun_guest_setup(self, domain):
         """setup.ps1 runs once, at Windows' first sign-in. To run it again
@@ -2377,7 +2456,7 @@ class Setup:
         that passed are skipped."""
         password = self.svc.new_guest_password()
         account = self.cfg["account"]
-        script = rf"""$ErrorActionPreference = 'Stop'
+        script = STOP_GUEST_SETUP + rf"""$ErrorActionPreference = 'Stop'
 $cd = Get-PSDrive -PSProvider FileSystem | Where-Object {{ Test-Path "$($_.Root)wildos\setup.ps1" }} | Select-Object -First 1
 if (-not $cd) {{ throw 'the setup disc is missing' }}
 Remove-Item 'C:\ProgramData\WildOS\stage.json', 'C:\ProgramData\WildOS\ready.json' -Force -ErrorAction SilentlyContinue

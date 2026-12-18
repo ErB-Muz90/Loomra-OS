@@ -17,7 +17,7 @@
 
 param([switch]$Install)
 
-$version = '4'
+$version = '5'
 # The capabilities and features list below, which takes a while to check.
 $featuresVersion = '2'
 $ErrorActionPreference = 'Continue'
@@ -55,7 +55,10 @@ function Set-Policy($path, $name, $value) {
 function Set-StartType($name, $type) {
     $s = Get-Service $name -ErrorAction SilentlyContinue
     if (-not $s -or $s.StartType -eq $type) { return }
-    if ($type -eq 'Disabled') { Stop-Service $name -Force -ErrorAction SilentlyContinue }
+    # sc.exe asks the service to stop and returns. Stop-Service waits for it,
+    # for ever if it never stops, and setup sat at 96% on this step with no
+    # way to tell why (issue 293). Disabled, it is gone from the next start.
+    if ($type -eq 'Disabled') { sc.exe stop $name 2>&1 | Out-Null }
     Set-Service $name -StartupType $type -ErrorAction SilentlyContinue
     $changes.Add("service $name $type")
 }
@@ -204,14 +207,16 @@ foreach ($pkg in $(if ($quick) { @() } else { Get-AppxPackage -AllUsers -ErrorAc
 if (-not $quick) { Lap 'apps' }
 
 # Windows holds about 7 GB back for updates; this disk has room to spare.
-if (((dism /Online /Get-ReservedStorageState) -join ' ') -notmatch 'Disabled') {
+# DISM waits for Windows' own servicing, which is busiest just after Setup,
+# so setup leaves this and restore points to the start-up run.
+if (-not $quick -and ((dism /Online /Get-ReservedStorageState) -join ' ') -notmatch 'Disabled') {
     dism /Online /Set-ReservedStorageState /State:Disabled /Quiet | Out-Null
     $changes.Add('reserved storage off')
 }
 # Restore points cannot be reached in Windows mode, which has no desktop;
 # Wild OS keeps Windows' disk itself.
 $restore = Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore' -ErrorAction SilentlyContinue
-if ($restore -and $restore.RPSessionInterval -ne 0) {
+if (-not $quick -and $restore -and $restore.RPSessionInterval -ne 0) {
     Disable-ComputerRestore -Drive 'C:\' -ErrorAction SilentlyContinue
     vssadmin delete shadows /for=C: /all /quiet | Out-Null
     $changes.Add('restore points off')

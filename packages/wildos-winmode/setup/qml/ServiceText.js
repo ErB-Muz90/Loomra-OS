@@ -39,6 +39,7 @@ const known = [
     // Setup putting a problem right by itself.
     QT_TRANSLATE_NOOP("WinmodeService", "Setup hit a problem and is trying that step again."),
     QT_TRANSLATE_NOOP("WinmodeService", "Setup hit the same problem twice, so it's going back a step and doing that again."),
+    QT_TRANSLATE_NOOP("WinmodeService", "One of Windows' setup steps was taking far too long, so setup skipped it and carried on."),
 
     // Problems setup stops on.
     QT_TRANSLATE_NOOP("WinmodeService", "Waiting for the internet. Setup carries on by itself as soon as you're back online."),
@@ -58,6 +59,7 @@ const known = [
     QT_TRANSLATE_NOOP("WinmodeService", "Windows didn't start. Try again, and if it happens twice, restart the PC first."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows didn't finish getting ready. Try again."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows couldn't finish getting ready. Try again."),
+    QT_TRANSLATE_NOOP("WinmodeService", "Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right."),
     QT_TRANSLATE_NOOP("WinmodeService", "Microsoft 365 couldn't be downloaded. Add it later from Settings."),
     QT_TRANSLATE_NOOP("WinmodeService", "Microsoft 365 didn't finish installing. Add it later from Settings."),
     QT_TRANSLATE_NOOP("WinmodeService", "Microsoft 365 didn't install. Add it later from Settings."),

@@ -26,9 +26,21 @@ $drive = $settings.drive
 $existing = [bool]$settings.existing
 Remove-Item "$state\ready.json" -ErrorAction SilentlyContinue
 
+# The host reads stage.json through the guest agent every few seconds, and
+# Defender scans it, so a write can meet the file in use. A write that
+# threw ended setup.ps1 with nothing to say why; it is tried again instead,
+# and a lost line only costs the host one progress update.
 function Stage($name, $status, $detail) {
     $line = @{ name = $name; state = $status; detail = $detail; time = (Get-Date).ToString('s') } | ConvertTo-Json -Compress
-    Set-Content -Encoding UTF8 -Path "$state\stage.json" -Value $line
+    for ($try = 1; $try -le 10; $try++) {
+        try {
+            Set-Content -Encoding UTF8 -Path "$state\stage.json" -Value $line -ErrorAction Stop
+            break
+        } catch {
+            if ($try -eq 10) { Write-Host "warning: stage.json not written: $($_.Exception.Message)" }
+            Start-Sleep -Milliseconds 500
+        }
+    }
     Write-Host "[$((Get-Date).ToString('HH:mm:ss'))] $name $status $detail"
 }
 

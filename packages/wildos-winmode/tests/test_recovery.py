@@ -434,5 +434,84 @@ class Files(unittest.TestCase):
         self.assertFalse(self.s.needs()[setup.VIRTIO])
 
 
+class StalledStep(unittest.TestCase):
+    """setup.ps1 sitting on one step inside Windows (issue 293, 96%): an
+    optional step is skipped and setup.ps1 runs on from the next, any other
+    stops with the problem rather than waiting out TUNE_LIMIT."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.saved = (setup.LOG, setup.qga.powershell, setup.virsh.state, setup.time.sleep, setup.time.monotonic)
+        setup.LOG = os.path.join(self.tmp, "setup.log")
+        self.clock = [1000.0]
+        setup.time.sleep = lambda n: self.clock.__setitem__(0, self.clock[0] + n)
+        setup.time.monotonic = lambda: self.clock[0]
+        setup.virsh.state = lambda d: "running"
+        self.scripts = []
+        self.guest = {"stage": {"name": "startup-trim", "state": "running"}, "ready": None}
+        setup.qga.powershell = self.powershell
+        self.s = setup.Setup(Svc())
+        self.s.ensure_running = lambda domain: None
+
+    def tearDown(self):
+        (setup.LOG, setup.qga.powershell, setup.virsh.state, setup.time.sleep, setup.time.monotonic) = self.saved
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def powershell(self, domain, script, timeout=60):
+        import json
+        if "ready.json" in script and "Get-Content -Raw" in script:
+            r = self.guest["ready"]
+            return (0, json.dumps(r), "") if r else (3, "", "")
+        if "stage.json" in script and "Get-Content -Raw" in script:
+            return 0, json.dumps(self.guest["stage"]), ""
+        self.scripts.append(script)
+        if "done-startup-trim" in script:
+            return 0, "skipped", ""
+        if "Register-ScheduledTask" in script:
+            self.guest["stage"] = {"name": "opengl", "state": "running"}
+            self.guest["ready"] = {"edition": "Professional"}
+            return 0, "started", ""
+        return 0, "", ""
+
+    def test_an_optional_step_is_skipped_and_setup_carries_on(self):
+        self.s.step_tune()
+        self.assertTrue(self.s.done("tune"))
+        self.assertEqual(self.s.rec["skipped_steps"], ["startup-trim"])
+        self.assertEqual(self.s.rec["notice"], None)
+        skip = next(sc for sc in self.scripts if "done-startup-trim" in sc)
+        self.assertIn("Stop-Tree", skip)
+        rerun = next(sc for sc in self.scripts if "Register-ScheduledTask" in sc)
+        # The stalled copy is ended before another starts.
+        self.assertLess(rerun.index("Stop-Tree"), rerun.index("Register-ScheduledTask"))
+        with open(setup.LOG) as f:
+            log = f.read()
+        self.assertIn("inside Windows: startup-trim running", log)
+        self.assertIn("has been on startup-trim for over 30 minutes", log)
+
+    def test_waits_while_the_step_is_still_within_its_time(self):
+        real = self.powershell
+
+        def powershell(domain, script, timeout=60):
+            if "stage.json" in script and self.clock[0] > 1000 + setup.GUEST_STEP_LIMIT - 60:
+                self.guest["ready"] = {"edition": "Professional"}
+            return real(domain, script, timeout)
+        setup.qga.powershell = powershell
+        self.s.step_tune()
+        self.assertNotIn("skipped_steps", self.s.rec)
+
+    def test_a_step_windows_mode_needs_stops_with_the_problem(self):
+        self.guest["stage"] = {"name": "remote-desktop", "state": "running"}
+        with self.assertRaises(setup.Problem) as e:
+            self.s.step_tune()
+        self.assertEqual(e.exception.text, setup.STEP_STALLED)
+        self.assertIn("remote-desktop", e.exception.detail)
+        self.assertFalse(any("Register-ScheduledTask" in sc for sc in self.scripts))
+
+    def test_a_step_already_skipped_once_is_not_skipped_again(self):
+        self.s.save(skipped_steps=["startup-trim"])
+        with self.assertRaises(setup.Problem):
+            self.s.step_tune()
+
+
 if __name__ == "__main__":
     unittest.main()
