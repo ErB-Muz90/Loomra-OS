@@ -1,3 +1,14 @@
+wildos-branding (0.1.246) trixie; urgency=medium
+
+  * Phones and mobile hotspots that share their internet over USB with
+    RNDIS, such as Netgear Nighthawk hotspots and many Android phones, work
+    once allowed. The hardened base rejected them outright and kept their
+    driver off, so they showed in Device Manager with no driver. They now
+    wait to be allowed like any other new USB device, and the driver loads
+    for them. A device that mixes RNDIS with anything else is still refused.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:22:26 +0000
+
 wildos-branding (0.1.245) trixie; urgency=medium
 
   * Start pins the Wild OS guide for new accounts, next to Report a

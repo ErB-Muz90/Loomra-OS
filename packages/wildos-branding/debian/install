@@ -14,6 +14,8 @@ files/dracut-modules/* usr/lib/dracut/modules.d/
 files/udev/* usr/lib/udev/rules.d/
 files/modules-load/* usr/lib/modules-load.d/
 files/usbguard/40-wildos-built-in.conf etc/usbguard/rules.d/
+files/usbguard/29-wildos-tethering.conf etc/usbguard/rules.d/
+files/modprobe/29-wildos-tethering.conf usr/lib/modprobe.d/
 files/systemd/* usr/lib/systemd/system/
 files/systemd-user/* usr/lib/systemd/user/
 files/sddm.conf.d/* etc/sddm.conf.d/
