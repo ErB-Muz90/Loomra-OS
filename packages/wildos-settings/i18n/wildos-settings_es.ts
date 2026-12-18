@@ -3743,6 +3743,14 @@
             <source>Cancel</source>
             <translation>Cancelar</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">Mostrar los segundos en el reloj</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

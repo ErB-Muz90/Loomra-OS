@@ -3755,6 +3755,14 @@
             <source>Cancel</source>
             <translation>إلغاء الأمر</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">إظهار الثواني في الساعة</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

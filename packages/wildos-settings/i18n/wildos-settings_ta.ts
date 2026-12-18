@@ -3743,6 +3743,14 @@
             <source>Cancel</source>
             <translation>ரத்துசெய்</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">கடிகாரத்தில் விநாடிகளைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

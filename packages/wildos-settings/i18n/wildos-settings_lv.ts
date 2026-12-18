@@ -3746,6 +3746,14 @@
             <source>Cancel</source>
             <translation>Atcelt</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">Rādīt sekundes pulkstenī</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

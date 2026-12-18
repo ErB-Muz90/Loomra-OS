@@ -3743,6 +3743,14 @@
             <source>Cancel</source>
             <translation>Άκυρο</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">Εμφάνιση δευτερολέπτων στο ρολόι</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

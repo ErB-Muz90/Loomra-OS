@@ -3746,6 +3746,14 @@
             <source>Cancel</source>
             <translation>Zrušit</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">Zobrazovat sekundy v hodinách</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

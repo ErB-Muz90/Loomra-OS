@@ -4,6 +4,8 @@ wildos-settings (0.1.247) trixie; urgency=medium
     only the restart waits for the hours to end, and Install updates
     automatically says updates install every few hours at any time of day
     (#272).
+  * Show seconds in the clock is also in Settings > Time and language >
+    Date and time, beside the 12 or 24-hour choice (#273).
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:41:25 +0000
 

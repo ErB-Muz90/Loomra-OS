@@ -3743,6 +3743,14 @@
             <source>Cancel</source>
             <translation>বাতিল</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">ঘড়িতে সেকেন্ড দেখান</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>

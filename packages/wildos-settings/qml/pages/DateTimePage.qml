@@ -248,6 +248,26 @@ PageScroll {
                     onActivated: index => System.setConfig("wildosrc", "Clock", "Hours", model[index].value)
                 }
             }
+
+            // The same switch as Settings > Taskbar's, where Windows 11 keeps
+            // it; people look for it with the clock too.
+            UI.SettingRow {
+                id: secondsRow
+                property bool on: String(System.config("wildosrc", "Taskbar", "ClockSeconds", false)) === "true"
+                title: qsTr("Show seconds in the clock")
+                description: qsTr("In the taskbar clock")
+                status: on ? qsTr("On") : qsTr("Off")
+
+                UI.Toggle {
+                    anchors.verticalCenter: parent.verticalCenter
+                    checked: secondsRow.on
+                    Accessible.name: qsTr("Show seconds in the clock")
+                    onToggled: {
+                        System.setConfig("wildosrc", "Taskbar", "ClockSeconds", checked);
+                        secondsRow.on = checked;
+                    }
+                }
+            }
         }
     }
 
