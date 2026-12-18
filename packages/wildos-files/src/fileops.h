@@ -226,6 +226,9 @@ private:
     void startExtract(const QString &archive, const QString &destination, bool here, bool show);
     void reportLaunch(KJob *job);
     void askToRun(const QUrl &url);
+    // Hands a program or script to App Bridge's "Do you want to run this
+    // file?"; false when App Bridge isn't installed.
+    bool runPrompt(const QUrl &url, bool safeBox);
     // A shortcut whose Exec line only GNOME reads (desktopexec.h).
     bool runLenientShortcut(const QUrl &url);
     void watchJob(KJob *job, const QString &verb);

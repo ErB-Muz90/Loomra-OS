@@ -1,3 +1,12 @@
+wildos-files (0.1.62) trixie; urgency=medium
+
+  * Double clicking a .sh or .run installer, such as a GOG game's, asks
+    "Do you want to run this file?" and runs it in Terminal, instead of
+    opening it as text. Linux programs ask the same question. Open with
+    still opens a script in a text editor.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:49:59 +0000
+
 wildos-files (0.1.61) trixie; urgency=medium
 
   * Extract to: a folder picked with Browse gets a folder named after the

@@ -65,6 +65,14 @@ QString applicationsFolder();
 bool isInstalledCopy(const QString &path);
 // Starts an AppImage, unpacking itself when FUSE can't mount it.
 void run(const QString &program);
+
+// The program itself when it may run; otherwise a copy in the cache folder
+// that may, for a drive formatted for Windows or a file the person can't
+// mark as a program. Empty when neither works.
+QString runnablePath(const QString &program);
+
+// "app.AppImage, from your Downloads folder", for a setup window.
+QString placeText(const QString &path);
 }
 
 // The AppImage installer window: a Windows style setup for an AppImage.

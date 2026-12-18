@@ -499,8 +499,13 @@ void FileOps::open(const QList<QUrl> &urls)
             askToRun(url);
             continue;
         }
-        // A script opens in its app rather than running; KIO's own question
-        // is a stock widget dialog.
+        // A script or installer (.sh, .run) asks too and then runs in
+        // Terminal, as a .bat does on Windows; the question offers to edit
+        // it instead, and Open with still does.
+        if (isScript(url, type) && runPrompt(url, false)) {
+            continue;
+        }
+        // KIO's own question for a shortcut is a stock widget dialog.
         if (runLenientShortcut(url)) {
             continue;
         }
@@ -584,6 +589,9 @@ void FileOps::askToRun(const QUrl &url)
         job->start();
         return;
     }
+    if (runPrompt(url, safeBoxPlan(url).value(QStringLiteral("ok")).toBool())) {
+        return;
+    }
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "Run %1?").arg(name);
@@ -622,6 +630,26 @@ void FileOps::askToRun(const QUrl &url)
         reportLaunch(job);
         job->start();
     });
+}
+
+bool FileOps::runPrompt(const QUrl &url, bool safeBox)
+{
+    // App Bridge asks "Do you want to run this file?" with where it came
+    // from, and knows how to run each kind. Without it, programs get the
+    // plain question below and scripts open in their editor as before.
+    if (!KService::serviceByDesktopName(QStringLiteral("org.wildos.runfile"))) {
+        return false;
+    }
+    QStringList arguments = {QStringLiteral("--run")};
+    if (safeBox) {
+        arguments << QStringLiteral("--safe-box");
+    }
+    arguments << url.toLocalFile();
+    auto job = new KIO::CommandLauncherJob(QStringLiteral("wildos-appbridge"), arguments);
+    job->setDesktopName(QStringLiteral("org.wildos.runfile"));
+    reportLaunch(job);
+    job->start();
+    return true;
 }
 
 QVariantList FileOps::appsFor(const QUrl &url) const

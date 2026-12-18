@@ -71,3 +71,8 @@ bool isLinuxProgram(const QUrl &url, const QMimeType &type)
     }
     return name == QLatin1String("application/x-sharedlib") && namesInterpreter(url.toLocalFile());
 }
+
+bool isScript(const QUrl &url, const QMimeType &type)
+{
+    return url.isLocalFile() && type.inherits(QStringLiteral("application/x-shellscript"));
+}

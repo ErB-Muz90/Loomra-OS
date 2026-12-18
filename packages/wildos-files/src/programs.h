@@ -23,5 +23,8 @@ constexpr quint16 hostMachine = 0;
 #endif
 
 // A Linux program or AppImage that a double click would run. Scripts are
-// left out: they open in their app, where people can read them.
+// told apart by isScript, since they run in Terminal.
 bool isLinuxProgram(const QUrl &url, const QMimeType &type);
+
+// A shell script or an installer made from one (.sh, .run).
+bool isScript(const QUrl &url, const QMimeType &type);

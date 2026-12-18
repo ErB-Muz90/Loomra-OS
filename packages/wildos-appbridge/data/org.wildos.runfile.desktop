@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Run
+Comment=Asks before a Linux program, script or installer runs
+Exec=wildos-appbridge --run %f
+Icon=application-x-executable
+NoDisplay=true
+Terminal=false
+StartupNotify=false

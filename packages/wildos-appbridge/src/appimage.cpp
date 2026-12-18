@@ -630,6 +630,47 @@ QString install(const AppImageInfo &info, const std::function<void(int)> &progre
     progress(100);
     return {};
 }
+
+QString runnablePath(const QString &program)
+{
+    if (::access(QFile::encodeName(program).constData(), X_OK) == 0) {
+        return program;
+    }
+    const QString folder = QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-appbridge/run");
+    QDir().mkpath(folder);
+    const auto old = QDir(folder).entryInfoList(QDir::Files);
+    for (const QFileInfo &file : old) {
+        if (file.lastModified().secsTo(QDateTime::currentDateTime()) > 24 * 3600) {
+            QFile::remove(file.absoluteFilePath());
+        }
+    }
+    const QString copy = folder + QLatin1Char('/') + QFileInfo(program).fileName();
+    QFile::remove(copy);
+    if (!QFile::copy(program, copy) || !QFile::setPermissions(copy, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner)
+        || ::access(QFile::encodeName(copy).constData(), X_OK) != 0) {
+        QFile::remove(copy);
+        return {};
+    }
+    return copy;
+}
+
+QString placeText(const QString &path)
+{
+    const QString name = QFileInfo(path).fileName();
+    const QString dir = QFileInfo(path).absolutePath();
+    const QList<std::pair<QStandardPaths::StandardLocation, QString>> places = {
+        {QStandardPaths::DownloadLocation, QCoreApplication::translate("Bridge", "Downloads")},
+        {QStandardPaths::DesktopLocation, QCoreApplication::translate("Bridge", "Desktop")},
+        {QStandardPaths::DocumentsLocation, QCoreApplication::translate("Bridge", "Documents")},
+        {QStandardPaths::HomeLocation, QCoreApplication::translate("Bridge", "Home")},
+    };
+    for (const auto &[location, place] : places) {
+        if (dir == QStandardPaths::writableLocation(location)) {
+            return QCoreApplication::translate("Bridge", "%1, from your %2 folder").arg(name, place);
+        }
+    }
+    return QCoreApplication::translate("Bridge", "%1, from %2").arg(name, QFileInfo(dir).fileName().isEmpty() ? dir : QFileInfo(dir).fileName());
+}
 }
 
 QString AppImageSetup::s_path;
@@ -680,20 +721,7 @@ QString AppImageSetup::iconUrl() const
 
 QString AppImageSetup::fromText() const
 {
-    const QString name = QFileInfo(m_path).fileName();
-    const QString dir = QFileInfo(m_path).absolutePath();
-    const QList<std::pair<QStandardPaths::StandardLocation, QString>> places = {
-        {QStandardPaths::DownloadLocation, QCoreApplication::translate("Bridge", "Downloads")},
-        {QStandardPaths::DesktopLocation, QCoreApplication::translate("Bridge", "Desktop")},
-        {QStandardPaths::DocumentsLocation, QCoreApplication::translate("Bridge", "Documents")},
-        {QStandardPaths::HomeLocation, QCoreApplication::translate("Bridge", "Home")},
-    };
-    for (const auto &[location, place] : places) {
-        if (dir == QStandardPaths::writableLocation(location)) {
-            return QCoreApplication::translate("Bridge", "%1, from your %2 folder").arg(name, place);
-        }
-    }
-    return QCoreApplication::translate("Bridge", "%1, from %2").arg(name, QFileInfo(dir).fileName().isEmpty() ? dir : QFileInfo(dir).fileName());
+    return AppImageFiles::placeText(m_path);
 }
 
 bool AppImageSetup::sameVersion() const
@@ -747,29 +775,14 @@ void AppImageSetup::install()
 
 void AppImageSetup::runOnce()
 {
-    QString program = m_path;
-    const QByteArray encoded = QFile::encodeName(program);
-    if (::access(encoded.constData(), X_OK) != 0) {
-        QFile::setPermissions(program, QFile::permissions(program) | QFileDevice::ExeOwner);
+    const QByteArray encoded = QFile::encodeName(m_path);
+    if (::access(encoded.constData(), X_OK) != 0 && QFileInfo(m_path).ownerId() == ::getuid()) {
+        QFile::setPermissions(m_path, QFile::permissions(m_path) | QFileDevice::ExeOwner);
     }
-    // A drive formatted for Windows, or one that may not run programs: a
-    // copy in the home folder's cache runs instead.
-    if (::access(encoded.constData(), X_OK) != 0) {
-        const QString folder = QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-appbridge/run");
-        QDir().mkpath(folder);
-        const auto old = QDir(folder).entryInfoList(QDir::Files);
-        for (const QFileInfo &file : old) {
-            if (file.lastModified().secsTo(QDateTime::currentDateTime()) > 24 * 3600) {
-                QFile::remove(file.absoluteFilePath());
-            }
-        }
-        const QString copy = folder + QLatin1Char('/') + QFileInfo(program).fileName();
-        QFile::remove(copy);
-        if (!QFile::copy(program, copy) || !QFile::setPermissions(copy, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner)) {
-            setState(QStringLiteral("cannot"), tr("%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.").arg(QFileInfo(program).fileName()));
-            return;
-        }
-        program = copy;
+    const QString program = AppImageFiles::runnablePath(m_path);
+    if (program.isEmpty()) {
+        setState(QStringLiteral("cannot"), tr("%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.").arg(QFileInfo(m_path).fileName()));
+        return;
     }
     AppImageFiles::run(program);
     close();

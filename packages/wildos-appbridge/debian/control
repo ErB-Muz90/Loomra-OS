@@ -12,6 +12,8 @@ Build-Depends:
  qt6-svg-dev,
  libkf6config-dev,
  libkf6windowsystem-dev,
+ libkf6kio-dev,
+ libkf6service-dev,
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 

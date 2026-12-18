@@ -130,7 +130,7 @@ constexpr quint16 hostMachine = 0;
 #endif
 
 // A Linux program or AppImage that a double click would run. Scripts are
-// left out: they open in their app, where people can read them.
+// told apart by isScript, since they run in Terminal.
 bool isLinuxProgram(const QUrl &url, const QMimeType &type)
 {
     if (!url.isLocalFile()) {
@@ -142,6 +142,12 @@ bool isLinuxProgram(const QUrl &url, const QMimeType &type)
         return true;
     }
     return name == QLatin1String("application/x-sharedlib") && namesInterpreter(url.toLocalFile());
+}
+
+// A shell script or an installer made from one (.sh, .run).
+bool isScript(const QUrl &url, const QMimeType &type)
+{
+    return url.isLocalFile() && type.inherits(QStringLiteral("application/x-shellscript"));
 }
 
 QVariantMap appEntry(const KService::Ptr &service)
@@ -536,8 +542,11 @@ void DeskOps::open(const QList<QUrl> &urls)
             askToRun(url);
             continue;
         }
-        // A script opens in its app rather than running, as in Files;
-        // shortcuts (.desktop files) still start what they point at.
+        // A script or installer asks too and then runs in Terminal, as in
+        // Files; shortcuts (.desktop files) still start what they point at.
+        if (isScript(url, type) && runPrompt(url)) {
+            continue;
+        }
         if (runLenientShortcut(url)) {
             continue;
         }
@@ -617,6 +626,9 @@ void DeskOps::askToRun(const QUrl &url)
         job->start();
         return;
     }
+    if (runPrompt(url)) {
+        return;
+    }
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("DeskOps", "Run %1?").arg(name);
@@ -646,6 +658,20 @@ void DeskOps::askToRun(const QUrl &url)
         reportLaunch(job);
         job->start();
     });
+}
+
+bool DeskOps::runPrompt(const QUrl &url)
+{
+    // App Bridge asks "Do you want to run this file?" as in Files; without
+    // it, programs get the plain question and scripts open in their editor.
+    if (!KService::serviceByDesktopName(QStringLiteral("org.wildos.runfile"))) {
+        return false;
+    }
+    auto job = new KIO::CommandLauncherJob(QStringLiteral("wildos-appbridge"), {QStringLiteral("--run"), url.toLocalFile()});
+    job->setDesktopName(QStringLiteral("org.wildos.runfile"));
+    reportLaunch(job);
+    job->start();
+    return true;
 }
 
 void DeskOps::openInFiles(const QList<QUrl> &urls)
