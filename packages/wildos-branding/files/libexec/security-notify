@@ -4,7 +4,8 @@
 # pressed, or nothing if the notification is closed or forgotten.
 #
 #   security-notify usb PORT        "Wild OS blocked a USB device".
-#                                   Prints allow or keep.
+#                                   Prints allow, keep, or default when the
+#                                   notification itself is clicked.
 #   security-notify updates COUNT   Security updates waiting over a day.
 #                                   Prints install or later.
 
@@ -47,8 +48,13 @@ case $1 in
             network) body="$name says it's a network adapter. Allow it only if you recognise it." ;;
             *) body="$name was plugged in. Allow it only if you recognise it." ;;
         esac
-        send --action=allow="Allow once" --action=keep="Keep blocked" \
-            "Wild OS blocked a USB device" "$body"
+        # Resident, so its buttons still work from the notification list
+        # once the pop-up has gone. Without it the pop-up's time running
+        # out closed the notification and took Allow once with it, and
+        # nothing said where else to allow the device.
+        send --action=default="Review" --action=allow="Allow once" --action=keep="Keep blocked" \
+            --hint=boolean:resident:true \
+            "Wild OS blocked a USB device" "$body You can also allow it from the shield on the taskbar."
         ;;
     updates)
         count=$2

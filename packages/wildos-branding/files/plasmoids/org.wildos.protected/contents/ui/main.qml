@@ -343,6 +343,8 @@ PlasmoidItem {
                 allowDevice(port);
             } else if (answer === "keep") {
                 keepBlocked(port);
+            } else if (answer === "default") {
+                showDevices();
             }
         } else if (command.indexOf("security-notify updates ") >= 0) {
             if (answer === "install") {
@@ -385,6 +387,24 @@ PlasmoidItem {
         busy = nextBusy;
         errors = onlyPorts(errors, p => p !== port);
         run(libexec + "usb-devices allow " + port);
+    }
+
+    // Clicking the notification opens the flyout on its blocked devices.
+    // The flyout is made the first time it opens, so it looks at
+    // devicesNext then rather than waiting for a signal.
+    property bool devicesNext: false
+    signal devicesRequested()
+
+    function showDevices(): void {
+        if (pendingDevices.length === 0) {
+            return;
+        }
+        if (expanded) {
+            devicesRequested();
+        } else {
+            devicesNext = true;
+            expanded = true;
+        }
     }
 
     function keepBlocked(port: string): void {

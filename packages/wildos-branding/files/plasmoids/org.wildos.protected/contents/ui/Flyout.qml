@@ -58,6 +58,17 @@ FocusScope {
         }
     }
 
+    function devicesIfAsked(): void {
+        if (security.devicesNext) {
+            security.devicesNext = false;
+            if (security.pendingDevices.length > 0) {
+                page = "usb";
+            }
+        }
+    }
+
+    Component.onCompleted: devicesIfAsked()
+
     function showSummary(): void {
         page = "";
     }
@@ -69,7 +80,11 @@ FocusScope {
                 flyout.page = "";
                 Nav.keyboard = false;
                 flyout.forceActiveFocus();
+                flyout.devicesIfAsked();
             }
+        }
+        function onDevicesRequested() {
+            flyout.page = "usb";
         }
         // Nothing left to review: back to the summary rather than an empty page.
         function onPendingDevicesChanged() {

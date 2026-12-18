@@ -1,3 +1,15 @@
+wildos-branding (0.1.243) trixie; urgency=medium
+
+  * "Wild OS blocked a USB device" keeps its Allow once and Keep blocked
+    buttons in the notification list (resident hint). When the pop-up's
+    time ran out the notification was closed as expired, which took the
+    buttons with it, so a device missed in the first six seconds could
+    only be allowed from the shield, which nothing pointed to. The text
+    now names the shield, and clicking the notification opens the shield's
+    list of blocked devices.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:30:00 +0000
+
 wildos-branding (0.1.242) trixie; urgency=medium
 
   * The taskbar's sound badge goes to the window that is really playing
