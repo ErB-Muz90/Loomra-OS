@@ -1,3 +1,11 @@
+wildos-videos (0.1.14) trixie; urgency=medium
+
+  * The resume note goes after 4 seconds, has an X, and Escape, Space or a
+    click on the picture sends it away. It sits clear of the controls and
+    only its buttons take clicks.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:55:00 +0000
+
 wildos-videos (0.1.13) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.

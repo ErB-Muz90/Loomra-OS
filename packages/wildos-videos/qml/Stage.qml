@@ -29,6 +29,9 @@ Item {
 
     readonly property bool chromeShown: !Player.playing || pointerRecently || menuOpen || controlsHovered.hovered || !Player.loaded
     property bool pointerRecently: true
+    // How far up from the foot the controls reach, so a note can sit clear
+    // of them.
+    readonly property real controlsReach: controls.height + controls.anchors.bottomMargin
 
     signal fullscreenRequested()
     signal pipRequested()
@@ -39,6 +42,7 @@ Item {
     signal panelRequested()
     signal menuRequested(real x, real y)
     signal volumeStepRequested(int steps)
+    signal pictureClicked()
 
     function wake() {
         pointerRecently = true;
@@ -158,6 +162,7 @@ Item {
             moved = false;
         }
         onClicked: event => {
+            stage.pictureClicked();
             if (event.button === Qt.RightButton) {
                 if (!stage.pip) {
                     stage.menuRequested(event.x, event.y);

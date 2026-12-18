@@ -139,9 +139,7 @@ UI.AppWindow {
             }
             Player.seek(0);
             window.startedOver = true;
-            // The toast fades itself once this returns, so the offer to go
-            // back is shown just after.
-            Qt.callLater(() => toast.show(qsTr("Playing from the start"), qsTr("Back to %1").arg(VideosStyle.time(window.resumedFrom))));
+            toast.show(qsTr("Playing from the start"), qsTr("Back to %1").arg(VideosStyle.time(window.resumedFrom)));
         }
     }
 
@@ -149,6 +147,7 @@ UI.AppWindow {
         sequence: "Space"
         enabled: window.watching
         onActivated: {
+            toast.hide();
             Player.playPause();
             stage.wake();
         }
@@ -202,7 +201,9 @@ UI.AppWindow {
         sequence: "Escape"
         enabled: window.watching
         onActivated: {
-            if (window.fullscreen) {
+            if (toast.shown) {
+                toast.hide();
+            } else if (window.fullscreen) {
                 window.leaveFullscreen();
             } else if (window.pip) {
                 window.togglePip();
@@ -372,6 +373,7 @@ UI.AppWindow {
                     onPipRequested: window.togglePip()
                     onPanelRequested: settings.panelOpen = true
                     onMoveRequested: window.startSystemMove()
+                    onPictureClicked: toast.hide()
                     onSpeedMenuRequested: button => pictureMenu.show(button, window.speedEntries())
                     onVolumeStepRequested: steps => {
                         Player.stepVolume(steps);
@@ -464,12 +466,12 @@ UI.AppWindow {
         itemMenu.popup(item, x, y);
     }
 
-    UI.Toast {
+    VideoToast {
         id: toast
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.horizontalCenterOffset: window.panelShown ? -165 : 0
         anchors.bottom: parent.bottom
-        anchors.bottomMargin: window.pip ? 60 : 110
+        anchors.bottomMargin: window.watching ? Math.max(stage.controlsReach + 12, window.pip ? 0 : 110) : 110
     }
 
     // The menus off the controls open above them, right-aligned to the
