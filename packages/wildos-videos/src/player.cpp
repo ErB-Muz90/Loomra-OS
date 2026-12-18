@@ -372,6 +372,7 @@ void Player::handleEvent(const mpv_event *event)
         }
         break;
     case MPV_EVENT_PLAYBACK_RESTART:
+        m_positionKnown = true;
         setPositionValue(m_position, true);
         Q_EMIT seeked(m_position);
         break;
@@ -567,6 +568,7 @@ void Player::open(const QString &pathOrUrl)
     mpv_set_property_string(m_mpv, "start", m_resumeAt > 0 ? QByteArray("+" + QByteArray::number(m_resumeAt, 'f', 3)).constData() : "none");
     m_path = path;
     m_loaded = false;
+    m_positionKnown = false;
     m_ended = false;
     m_position = 0;
     m_duration = 0;
@@ -673,6 +675,7 @@ void Player::close()
     command({QStringLiteral("stop")});
     m_path.clear();
     m_loaded = false;
+    m_positionKnown = false;
     m_ended = false;
     m_position = 0;
     m_duration = 0;
@@ -828,7 +831,9 @@ int Player::chapterIndexAt(double seconds) const
 
 void Player::rememberPosition()
 {
-    if (!m_path.isEmpty() && m_loaded && m_duration > 0) {
+    // Until the first frame plays the position still reads 0, and noting
+    // that would wipe the place a reopened video was picked up from.
+    if (!m_path.isEmpty() && m_loaded && m_positionKnown && m_duration > 0) {
         Positions::instance()->remember(m_path, m_ended ? m_duration : m_position, m_duration);
     }
 }

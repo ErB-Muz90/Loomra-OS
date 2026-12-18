@@ -195,6 +195,7 @@ private:
     QStringList m_queue;
     bool m_queued = false;
     double m_resumeAt = 0;
+    bool m_positionKnown = false;
     bool m_renderReady = false;
     QElapsedTimer m_positionClock;
     QTimer m_remember;

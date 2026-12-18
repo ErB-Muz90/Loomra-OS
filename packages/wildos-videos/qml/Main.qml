@@ -20,6 +20,10 @@ UI.AppWindow {
     property bool maximisedBefore: false
     property bool maximisedBeforePip: false
     property string errorText
+    // Where a reopened video was picked up from, kept so Start over can be
+    // taken back. -1 when the toast offers nothing.
+    property real resumedFrom: -1
+    property bool startedOver: false
     readonly property bool panelShown: watching && settings.panelOpen && !fullscreen && !pip
 
     rememberSize: !pip
@@ -77,6 +81,7 @@ UI.AppWindow {
     }
     function say(message) {
         if (message.length > 0) {
+            window.resumedFrom = -1;
             toast.show(message);
         }
     }
@@ -113,16 +118,30 @@ UI.AppWindow {
         }
         function onFileChanged() {
             window.errorText = "";
+            window.resumedFrom = -1;
         }
         function onResumed(position) {
-            toast.show(qsTr("Picked up at %1").arg(VideosStyle.time(position)), qsTr("Start over"));
+            window.resumedFrom = position;
+            window.startedOver = false;
+            toast.show(qsTr("Playing from %1, where you left off").arg(VideosStyle.time(position)), qsTr("Start over"));
         }
     }
     Connections {
         target: toast
         function onActionClicked() {
+            if (window.resumedFrom < 0) {
+                return;
+            }
+            if (window.startedOver) {
+                Player.seek(window.resumedFrom);
+                window.resumedFrom = -1;
+                return;
+            }
             Player.seek(0);
-            toast.hide();
+            window.startedOver = true;
+            // The toast fades itself once this returns, so the offer to go
+            // back is shown just after.
+            Qt.callLater(() => toast.show(qsTr("Playing from the start"), qsTr("Back to %1").arg(VideosStyle.time(window.resumedFrom))));
         }
     }
 

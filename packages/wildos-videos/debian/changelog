@@ -1,3 +1,12 @@
+wildos-videos (0.1.12) trixie; urgency=medium
+
+  * A reopened video says plainly that it is playing from where you left
+    off. Start over goes back to the beginning and then offers to go back
+    to your place, and the place is no longer lost if you pause or close
+    the video straight after opening it.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:24:27 +0000
+
 wildos-videos (0.1.11) trixie; urgency=medium
 
   * The watched mark and the progress bar under a video follow where you
