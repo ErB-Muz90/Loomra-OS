@@ -48,6 +48,7 @@ install(DIRECTORY kwin/org.wildos.windowkeys DESTINATION ${CMAKE_INSTALL_DATADIR
 install(DIRECTORY kwin/org.wildos.taskbarreveal DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/scripts)
 install(DIRECTORY kwin/org.wildos.peekfade DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/effects)
 install(DIRECTORY kwin/org.wildos.flyoutslide DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/effects)
+install(DIRECTORY kwin/org.wildos.unseendraw DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/effects)
 install(DIRECTORY kwin/org.wildos.snapglide DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/effects)
 install(DIRECTORY kwin/org.wildos.windowmotion DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/effects)
 # Overclock's Warp wallpaper with its live W. It lives here rather than in

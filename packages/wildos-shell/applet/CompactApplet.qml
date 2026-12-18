@@ -120,6 +120,9 @@ PlasmaCore.ToolTipArea {
     }
     function finishWarmUp() {
         warming = false;
+        // After the window has gone, or, opened for real during the draw,
+        // so that it shows (org.wildos.unseendraw).
+        dialog.title = dialog.shownTitle;
         warmLimit.stop();
         // Not at once: a slide hint reaching KWin with the closing could
         // still slide it out.
@@ -145,10 +148,13 @@ PlasmaCore.ToolTipArea {
                 root.fullRepresentation = root.plasmoidItem.fullRepresentationItem;
             }
             root.warmFrames = 0;
-            // KWin slides a pop-up out over 150 ms as it closes, and the
-            // splash starts fading the moment the draw is done, so Start
-            // was seen sliding away in its corner at every sign-in. The
-            // unseen draw shows and goes without the slide.
+            // The splash can already be clearing when this comes, so the
+            // window is never left to it alone to hide: with this title
+            // KWin keeps it fully transparent and lets it go at once
+            // (wildos-shell's org.wildos.unseendraw effect), and it opens
+            // and closes without KWin's slide (#267).
+            dialog.shownTitle = dialog.title;
+            dialog.title = "Wild OS unseen draw";
             dialog.slides = dialog.animated;
             dialog.animated = false;
             root.warming = true;
@@ -363,8 +369,10 @@ PlasmaCore.ToolTipArea {
         // Set while the unseen first draw is on screen, so its showing and
         // hiding don't count as the pop-up opening and closing.
         property bool warmShown: false
-        // Whether the pop-up slides when it opens for real.
+        // Whether the pop-up slides when it opens for real, and its title
+        // then.
         property bool slides: true
+        property string shownTitle
 
         onVisibleChanged: {
             if (visible && root.warming) {
