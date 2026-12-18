@@ -6,11 +6,11 @@
 # PC's programs, so there it is Debian's mangohud (system, as root through
 # pkexec, org.wildos.settings.game-overlay), 64-bit and 32-bit. Steam's
 # menu entry is then shadowed in ~/.local/share/applications by one that
-# starts Steam through steam-overlay, which sets MangoHud up the way its own
-# `mangohud` command does (MANGOHUD=1 for Vulkan, its OpenGL library
-# preloaded), so every game Steam starts inherits it: native or Proton,
-# Vulkan or OpenGL. Wild OS Proton's wildos-run also sets MANGOHUD=1, so
-# Windows games show it before Steam has been restarted.
+# starts Steam through steam-overlay, which sets MANGOHUD=1 so every Vulkan
+# game Steam starts inherits it, native or Proton. Nothing is preloaded (see
+# steam-overlay), so native OpenGL games don't show it. Wild OS Proton's
+# wildos-run also sets MANGOHUD=1, so Windows games show it before Steam has
+# been restarted.
 #
 # The overlay is MangoHud's Vulkan layer as a Flatpak extension, on the
 # branch of Steam's own runtime (a layer on another branch is never loaded).

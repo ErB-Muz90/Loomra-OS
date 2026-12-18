@@ -15,6 +15,10 @@ wildos-settings (0.1.254) trixie; urgency=medium
     new accounts and anyone who never picked a format start with, and
     while it is chosen a new display language brings its format with it;
     parts chosen on their own in More format options stay as they are.
+  * With the performance overlay on, Steam no longer starts with MangoHud's
+    shim preloaded. Steam's own overlay spun against it in Steam's launcher,
+    so no game started at all. The overlay still shows in every Proton and
+    Vulkan game; native OpenGL games go without it.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
