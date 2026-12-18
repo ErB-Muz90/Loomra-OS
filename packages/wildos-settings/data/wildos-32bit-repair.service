@@ -1,0 +1,19 @@
+[Unit]
+Description=Finish turning on Steam and 32-bit apps if the start-up menu was left behind
+Documentation=file:///usr/libexec/wildos/settings-32bit
+# Switched on in Settings, but this start-up still turned 32-bit apps off:
+# the start-up menu was never rebuilt (#263). Rebuilt here, and the person
+# is told at sign-in (sign-in-notices). Quick when there is nothing to do.
+ConditionPathExists=/etc/wildos/32bit
+ConditionPathExists=!/run/initramfs/live
+ConditionKernelCommandLine=!wildos.mode=recovery
+ConditionKernelCommandLine=!wildos.snapshot
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/settings-32bit repair
+TimeoutStartSec=5min
+
+[Install]
+WantedBy=multi-user.target

@@ -268,8 +268,11 @@ install(FILES data/save-memory-auto DESTINATION /etc/skel/.config/wildos)
 # driver when no desktop appears (graphics-driver-trial).
 install(FILES data/wildos-graphics-driver-trial.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 # What root did while nobody was signed in (the trial putting the open
-# driver back), told at the next sign-in.
+# driver back, the 32-bit repair below), told at the next sign-in.
 install(FILES data/org.wildos.sign-in-notices.desktop DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/autostart)
+# Steam and 32-bit apps switched on but the start-up menu never rebuilt:
+# rebuilt at the next start-up (settings-32bit repair).
+install(FILES data/wildos-32bit-repair.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 # NVIDIA's driver rebuilt for a new kernel if dkms left it out: after the
 # kernel installs, and at start-up before the sign-in screen.
 install(FILES data/wildos-nvidia-kernel-check.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)

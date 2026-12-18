@@ -48,6 +48,8 @@ ColumnLayout {
                     ? qsTr("Off at Strict and Maximum protection, which keep the 32-bit part of the system out.")
                     : Compat32.busy
                     ? (compatToggle.checked ? qsTr("Turning it on. This can take a minute or two…") : qsTr("Turning it off. This can take a minute or two…"))
+                    : compatCard.pending && Compat32.bootMenuFailed
+                    ? qsTr("Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.")
                     : compatCard.pending
                     ? (Compat32.enabled ? qsTr("Restart to finish turning it on.") : qsTr("Restart to finish turning it off."))
                     : Compat32.enabled
@@ -71,7 +73,7 @@ ColumnLayout {
             }
 
             UI.SettingRow {
-                visible: compatCard.pending && !Compat32.locked
+                visible: compatCard.pending && !Compat32.locked && !Compat32.bootMenuFailed
                 title: qsTr("Restart to apply")
                 description: qsTr("Open apps are asked to save first.")
 

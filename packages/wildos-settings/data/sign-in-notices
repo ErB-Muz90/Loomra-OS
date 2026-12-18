@@ -8,10 +8,13 @@
 # - graphics-driver-trial put the open driver back because NVIDIA's showed
 #   no desktop. Before this the only sign was a card in Settings > Graphics
 #   driver, which nobody opens while the PC seems to work (#264).
+# - settings-32bit repair found Steam and 32-bit apps switched on but the
+#   start-up menu still turning them off, and fixed it or could not (#263).
 
 set -u
 TOLD=${XDG_STATE_HOME:-$HOME/.local/state}/wildos/notices
 TRIAL_FAILED=/var/lib/wildos/graphics-driver/failed
+COMPAT_REPAIR=/var/lib/wildos/32bit-repair
 
 # Prints the file's time when it is newer than what this person was told.
 untold() {
@@ -50,6 +53,21 @@ if when=$(untold graphics-driver "$TRIAL_FAILED"); then
     notice graphics-driver "$when" video-display graphicsdriver \
         "NVIDIA's driver was taken out" \
         "${reason:+$reason }Wild OS put the open driver back so the screen keeps working, then restarted. You can try NVIDIA's driver again or pick another version in Settings > Graphics driver. What the PC was doing is saved in /var/log/wildos/graphics-driver." &
+fi
+
+if when=$(untold 32bit-repair "$COMPAT_REPAIR"); then
+    case $(head -n 1 "$COMPAT_REPAIR") in
+    fixed)
+        notice 32bit-repair "$when" system-reboot steamgames \
+            "Restart once more for 32-bit apps" \
+            "Steam and 32-bit apps were switched on, but the start-up menu was never updated, so they stayed off. Wild OS has updated it now. Restart once more and they will work." &
+        ;;
+    failed)
+        notice 32bit-repair "$when" dialog-warning steamgames \
+            "32-bit apps couldn't be turned on" \
+            "Steam and 32-bit apps are switched on, but Wild OS couldn't update the start-up menu, so they are still off and restarting won't change that. What went wrong is in /var/log/wildos/32bit.log." &
+        ;;
+    esac
 fi
 
 wait

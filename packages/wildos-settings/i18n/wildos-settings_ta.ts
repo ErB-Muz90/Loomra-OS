@@ -3569,6 +3569,10 @@
             <source>Install Steam first. The Store takes you to Valve's download.</source>
             <translation>முதலில் Steam ஐ நிறுவவும். Store உங்களை Valve இன் பதிவிறக்கத்துக்கு அழைத்துச் செல்லும்.</translation>
         </message>
+        <message>
+            <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>CustomColourSwatch</name>
@@ -7125,6 +7129,14 @@
         <message>
             <source>Your PC asks for a code at the next restart.</source>
             <translation>அடுத்த மறுதொடக்கத்தில் உங்கள் கணினி ஒரு குறியீட்டைக் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>The package manager stopped before changing anything. Show details has what it said.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The package manager stopped before changing anything. It said: %1</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -19908,6 +19920,10 @@
         <message>
             <source>Restart now</source>
             <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -523,6 +523,23 @@ bool Compat32::enabled() const
     return QFile::exists(choiceFile);
 }
 
+// Closing Settings while the switch is being turned on or off must not stop
+// the helper halfway (it ignores the closed pipe), so it is let go.
+Compat32::~Compat32()
+{
+    if (m_switching) {
+        m_switching->disconnect(this);
+        m_switching->setParent(nullptr);
+        m_switching = nullptr;
+    }
+}
+
+bool Compat32::bootMenuFailed() const
+{
+    QFile file(QStringLiteral("/var/lib/wildos/32bit-repair"));
+    return enabled() && file.open(QIODevice::ReadOnly) && file.readLine().trimmed() == "failed";
+}
+
 // The kernel takes the last ia32_emulation= it was started with; without
 // one, 32-bit programs run.
 bool Compat32::active() const
@@ -594,13 +611,18 @@ void Compat32::setEnabled(bool on)
     m_busy = true;
     Q_EMIT changed();
     auto process = new QProcess(this);
+    m_switching = process;
     connect(process, &QProcess::finished, this, [this, process](int code) {
         process->deleteLater();
+        m_switching = nullptr;
         m_busy = false;
         if (code == 126 || code == 127) {
             Q_EMIT failed(tr("Nothing was changed because the password was not given."));
         } else if (code == 3) {
             Q_EMIT failed(tr("Strict and Maximum protection keep 32-bit apps off."));
+        } else if (code == 4) {
+            // A restart can't finish what the start-up menu never got (#263).
+            Q_EMIT failed(tr("The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log."));
         } else if (code != 0) {
             Q_EMIT failed(tr("The setting could not be changed."));
         }

@@ -36,8 +36,18 @@
 #   on | off   save the choice and rebuild the boot menu
 #   devices    link or unlink the controller and GameMode rules to match the saved choice
 #   ptrace     write the ptrace file on PCs that turned this on before it existed
+#   repair     at start-up (wildos-32bit-repair.service): switched on, but
+#              this start-up still had ia32_emulation=0, so the boot menu
+#              was never rebuilt; rebuild it now
+#
+# Exit 4 when the boot menu could not be rebuilt. "on" then leaves 32-bit
+# apps off as they were, rather than a switch that says on and a restart
+# that can never finish it (#263). What update-grub said is in
+# /var/log/wildos/32bit.log.
 
 set -eu
+# Settings closing while this runs must not stop it halfway.
+trap '' HUP PIPE
 
 CHOICE=/etc/wildos/32bit
 DROPIN=/etc/default/grub.d/41_wildos_32bit.cfg
@@ -54,6 +64,56 @@ GAMEMODE_DST=/etc/polkit-1/rules.d/50-wildos-gamemode.rules
 # A later file cannot do it: that one sets 3, and the kernel never lets 3
 # be lowered again until the next start-up.
 PTRACE=/etc/sysctl.d/30_security-misc_ptrace-disable.conf
+LOG=/var/log/wildos/32bit.log
+# What repair did, for the sign-in notice (sign-in-notices) and Settings:
+# "fixed" or "failed".
+REPAIR=/var/lib/wildos/32bit-repair
+
+log() {
+    mkdir -p "${LOG%/*}"
+    echo "$(date '+%F %T') $*" >> "$LOG"
+}
+
+dropin() {
+    cat > "$DROPIN" <<'EOF'
+# Written by Wild OS Settings: Steam and 32-bit apps are on. Every other
+# kernel hardening option stays.
+GRUB_CMDLINE_LINUX="$(printf '%s' "$GRUB_CMDLINE_LINUX" | sed -e 's/ ia32_emulation=0//g' -e 's/ vdso32=0//g')"
+EOF
+}
+
+menu_turns_off() {
+    grep -qE '^[[:space:]]*linux[[:space:]].*[[:space:]]ia32_emulation=0([[:space:]]|$)' /boot/grub/grub.cfg 2>/dev/null
+}
+
+# Rebuilds the boot menu and, when turning on, checks it now starts Linux
+# with 32-bit apps. Its output used to go nowhere, and the choice was saved
+# before it ran, so a run that failed or never happened left the switch on
+# and Settings saying "Restart to finish" for ever (#263). The menu is
+# root's alone, so only this can look.
+boot_menu() {
+    mkdir -p "${LOG%/*}"
+    if command -v update-grub >/dev/null 2>&1; then
+        update-grub >> "$LOG" 2>&1 || { log "update-grub failed"; return 1; }
+    else
+        grub-mkconfig -o /boot/grub/grub.cfg >> "$LOG" 2>&1 || { log "grub-mkconfig failed"; return 1; }
+    fi
+    if [ "$1" = on ] && menu_turns_off; then
+        log "the boot menu still starts Linux with ia32_emulation=0"
+        return 1
+    fi
+    return 0
+}
+
+# The kernel takes the last ia32_emulation= it was started with.
+started_off() {
+    setting=
+    for word in $(cat /proc/cmdline); do
+        case $word in ia32_emulation=*) setting=${word#ia32_emulation=} ;; esac
+    done
+    case $setting in 0 | n | N | no | off | false) return 0 ;; esac
+    return 1
+}
 
 # Some games and launchers (Sober, which runs Roblox, is one) watch a program
 # they started themselves, and refuse to start when they can't. Kicksecure
@@ -148,14 +208,11 @@ on)
         ;;
     esac
     mkdir -p /etc/wildos
-    echo on > "$CHOICE"
+    rm -f "$PTRACE.wildos-old"
+    [ -e "$PTRACE" ] && cp -p "$PTRACE" "$PTRACE.wildos-old"
     # Sorts after 40_kernel_hardening.cfg, so it edits what that file added,
     # whatever an update of it changes around these two options.
-    cat > "$DROPIN" <<'EOF'
-# Written by Wild OS Settings: Steam and 32-bit apps are on. Every other
-# kernel hardening option stays.
-GRUB_CMDLINE_LINUX="$(printf '%s' "$GRUB_CMDLINE_LINUX" | sed -e 's/ ia32_emulation=0//g' -e 's/ vdso32=0//g')"
-EOF
+    dropin
     cat > "$SYSCTL" <<'EOF'
 # Written by Wild OS Settings: Steam and 32-bit apps are on, so they get the
 # 32-bit vDSO back.
@@ -166,14 +223,29 @@ abi.vsyscall32 = 1
 # The dash skips it on processors without split lock detection.
 -kernel.split_lock_mitigate = 0
 EOF
-    sysctl -q -w kernel.split_lock_mitigate=0 2>/dev/null || true
     ptrace_own
+    # The menu first, before the minutes the start-up images take, and the
+    # choice only once it is done: a Settings window closed or a restart in
+    # the middle leaves either a menu that starts 32-bit apps or the switch
+    # still off, never on with nothing behind it.
+    if ! boot_menu on; then
+        rm -f "$CHOICE" "$DROPIN" "$SYSCTL" "$PTRACE"
+        [ -e "$PTRACE.wildos-old" ] && mv -f "$PTRACE.wildos-old" "$PTRACE"
+        devices
+        echo "The start-up menu could not be updated, so 32-bit apps stay off. See $LOG." >&2
+        exit 4
+    fi
+    echo on > "$CHOICE"
+    rm -f "$REPAIR" "$PTRACE.wildos-old"
+    log "on"
+    sysctl -q -w kernel.split_lock_mitigate=0 2>/dev/null || true
     start_up_image
     devices
+    exit 0
     ;;
 off)
     [ -e "$CHOICE" ] || [ -e "$DROPIN" ] || [ -e "$SYSCTL" ] || exit 0
-    rm -f "$CHOICE" "$DROPIN" "$SYSCTL"
+    rm -f "$CHOICE" "$DROPIN" "$SYSCTL" "$REPAIR"
     sysctl -q -w abi.vsyscall32=0 2>/dev/null || true
     sysctl -q -w kernel.split_lock_mitigate=1 2>/dev/null || true
     # Settings > Gaming > Anti-cheat set ptrace up too (Easy Anti-Cheat
@@ -187,6 +259,12 @@ off)
         sysctl -q -w kernel.yama.ptrace_scope=3 2>/dev/null || true
     fi
     devices
+    if ! boot_menu off; then
+        echo "The start-up menu could not be updated, so 32-bit apps stay on until it is. See $LOG." >&2
+        exit 4
+    fi
+    log "off"
+    exit 0
     ;;
 devices)
     devices
@@ -199,14 +277,30 @@ ptrace)
     fi
     exit 0
     ;;
+repair)
+    if [ ! -e "$CHOICE" ] || ! started_off; then
+        rm -f "$REPAIR"
+        exit 0
+    fi
+    # Started from an older entry or a restore point with the menu itself
+    # right: nothing to do.
+    [ -r /boot/grub/grub.cfg ] && ! menu_turns_off && exit 0
+    case "$(cat "$LEVEL_FILE" 2>/dev/null || true)" in strict | maximum) exit 0 ;; esac
+    log "repair: switched on, but this start-up had ia32_emulation=0"
+    dropin
+    mkdir -p "${REPAIR%/*}"
+    if boot_menu on; then
+        log "repair: fixed, 32-bit apps start with the next start-up"
+        echo fixed > "$REPAIR"
+    else
+        log "repair: failed"
+        echo failed > "$REPAIR"
+    fi
+    chmod 644 "$REPAIR"
+    exit 0
+    ;;
 *)
-    echo "usage: $0 on|off|devices|ptrace" >&2
+    echo "usage: $0 on|off|devices|ptrace|repair" >&2
     exit 2
     ;;
 esac
-
-if command -v update-grub >/dev/null 2>&1; then
-    update-grub >/dev/null 2>&1
-else
-    grub-mkconfig -o /boot/grub/grub.cfg >/dev/null 2>&1
-fi

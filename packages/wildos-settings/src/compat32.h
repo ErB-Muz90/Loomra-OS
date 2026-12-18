@@ -5,6 +5,7 @@
 #include <QStringList>
 
 class QFileSystemWatcher;
+class QProcess;
 class QTimer;
 
 // "Steam and 32-bit apps", in Privacy and security. Wild OS starts with the
@@ -23,6 +24,9 @@ class Compat32 : public QObject
     Q_PROPERTY(bool enabled READ enabled NOTIFY changed)
     // What the running kernel does.
     Q_PROPERTY(bool active READ active CONSTANT)
+    // Switched on, but the start-up menu could not be rebuilt to match
+    // (settings-32bit repair), so a restart cannot finish it.
+    Q_PROPERTY(bool bootMenuFailed READ bootMenuFailed NOTIFY changed)
     // Strict or Maximum protection, which keep it off.
     Q_PROPERTY(bool locked READ locked NOTIFY changed)
     // A change is waiting for the password or being written.
@@ -53,9 +57,11 @@ class Compat32 : public QObject
 
 public:
     explicit Compat32(QObject *parent = nullptr);
+    ~Compat32() override;
 
     bool available() const;
     bool enabled() const;
+    bool bootMenuFailed() const;
     bool active() const;
     bool locked() const;
     bool busy() const { return m_busy; }
@@ -100,6 +106,7 @@ private:
     QFileSystemWatcher *m_watcher = nullptr;
     QTimer *m_settle = nullptr;
     bool m_busy = false;
+    QProcess *m_switching = nullptr;
     bool m_overlayBusy = false;
     bool m_gamescopeBusy = false;
     bool m_gamescopeTurningOn = false;
