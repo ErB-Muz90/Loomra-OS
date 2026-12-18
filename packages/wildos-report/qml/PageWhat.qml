@@ -5,8 +5,9 @@ import WildOS.Report
 import WildOS.UI as UI
 
 // Step 1, What happened (ReportDescribe.dc): which part, when, what went
-// wrong, whether it happens again, and screenshots: a new one taken with
-// Capture, pictures already on the PC, or ones pasted or dropped in.
+// wrong, whether it happens again, and screenshots and videos: new ones
+// taken or recorded with Capture, files already on the PC, or ones pasted
+// or dropped in.
 Item {
     id: page
 
@@ -222,7 +223,7 @@ Item {
                 spacing: 7
 
                 FieldLabel {
-                    text: qsTr("Screenshots")
+                    text: qsTr("Screenshots and videos")
                 }
                 Flow {
                     Layout.fillWidth: true
@@ -276,9 +277,95 @@ Item {
                         }
                     }
 
+                    Repeater {
+                        model: Report.videos
+
+                        delegate: Row {
+                            id: clip
+                            required property var modelData
+                            required property int index
+                            spacing: 10
+
+                            Rectangle {
+                                width: 92
+                                height: 58
+                                radius: 6
+                                color: UI.Style.tone(0.08)
+                                border.width: 1
+                                border.color: Look.fieldEdge
+                                clip: true
+
+                                Image {
+                                    anchors.fill: parent
+                                    anchors.margins: 1
+                                    source: clip.modelData.thumbnail
+                                    sourceSize.width: 184
+                                    fillMode: Image.PreserveAspectCrop
+                                    asynchronous: true
+                                }
+                                // Marks it as a video rather than a picture.
+                                Rectangle {
+                                    anchors.centerIn: parent
+                                    width: 26
+                                    height: 26
+                                    radius: 13
+                                    visible: clip.modelData.ready
+                                    color: Qt.rgba(0, 0, 0, 0.55)
+
+                                    ReportIcon {
+                                        anchors.centerIn: parent
+                                        name: "video"
+                                        size: 14
+                                        color: "white"
+                                    }
+                                }
+                                UI.Spinner {
+                                    anchors.centerIn: parent
+                                    visible: !clip.modelData.ready
+                                    size: 18
+                                }
+                            }
+                            Column {
+                                anchors.verticalCenter: parent.verticalCenter
+                                spacing: 2
+
+                                UI.Label {
+                                    text: clip.modelData.label
+                                    size: 12.5
+                                    width: Math.min(implicitWidth, 220)
+                                    elide: Text.ElideMiddle
+                                }
+                                UI.Label {
+                                    text: clip.modelData.tooBig ? qsTr("%1, over GitHub's 10 MB").arg(clip.modelData.detail) : clip.modelData.detail
+                                    size: 12
+                                    color: clip.modelData.tooBig ? UI.Style.danger : UI.Style.inkMuted
+                                }
+                                Row {
+                                    spacing: 12
+
+                                    UI.LinkButton {
+                                        visible: clip.modelData.tooBig
+                                        text: qsTr("Make smaller")
+                                        size: 12
+                                        onClicked: Report.shrinkVideo(clip.index)
+                                    }
+                                    UI.LinkButton {
+                                        text: qsTr("Remove")
+                                        size: 12
+                                        onClicked: Report.removeVideo(clip.index)
+                                    }
+                                }
+                            }
+                            Item {
+                                width: 10
+                                height: 1
+                            }
+                        }
+                    }
+
                     Item {
                         width: addButtons.width
-                        height: Report.screenshots.length > 0 ? 58 : addButtons.height
+                        height: Report.screenshots.length + Report.videos.length > 0 ? 58 : addButtons.height
 
                         Row {
                             id: addButtons
@@ -292,10 +379,22 @@ Item {
                                 onClicked: Report.takeScreenshot()
                             }
                             ActionButton {
+                                iconName: "video"
+                                text: Report.recordingVideo ? qsTr("Recording") : qsTr("Record a video")
+                                enabled: !Report.capturing
+                                onClicked: Report.recordVideo()
+                            }
+                            ActionButton {
                                 iconName: "folder"
                                 text: qsTr("Choose a picture")
                                 enabled: !Report.capturing
                                 onClicked: Report.chooseScreenshotFiles(page.Window.window)
+                            }
+                            ActionButton {
+                                iconName: "folder"
+                                text: qsTr("Choose a video")
+                                enabled: !Report.capturing
+                                onClicked: Report.chooseVideoFiles(page.Window.window)
                             }
                             ActionButton {
                                 iconName: "paste"
@@ -306,10 +405,19 @@ Item {
                         }
                     }
                 }
+                UI.Label {
+                    Layout.fillWidth: true
+                    visible: Report.videos.length === 0
+                    text: qsTr("Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.")
+                    size: 12
+                    color: UI.Style.inkMuted
+                    wrapMode: Text.WordWrap
+                    elide: Text.ElideNone
+                }
             }
 
-            // Picture files or picture data dragged here are added, as in
-            // Windows: the list lights up to say it takes them.
+            // Pictures and videos dragged here are added, as in Windows: the
+            // list lights up to say it takes them.
             DropArea {
                 id: dropArea
                 anchors.fill: parent
@@ -353,7 +461,7 @@ Item {
                         }
                         UI.Label {
                             anchors.verticalCenter: parent.verticalCenter
-                            text: qsTr("Drop pictures here")
+                            text: qsTr("Drop pictures or videos here")
                             size: 14
                             font.weight: UI.Style.weightSemiBold
                             color: UI.Style.ink

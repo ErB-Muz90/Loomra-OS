@@ -220,6 +220,7 @@ UI.AppWindow {
         id: handoffDialog
         stage: Report.handoff
         zipName: Report.handoffZip
+        videoNames: Report.handoffVideos
         issueNumber: Report.postedNumber
         watching: Report.watching
         onShowReport: Report.showSaved()

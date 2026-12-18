@@ -23,6 +23,7 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  wildos-ui (>= 0.1.54),
+ ffmpeg,
  systemd-coredump,
  pkexec,
  polkitd,
@@ -38,7 +39,7 @@ Depends:
  qml6-module-qtquick-dialogs,
  qml6-module-qtqml-workerscript,
 Recommends:
- wildos-capture (>= 0.1.3),
+ wildos-capture (>= 0.1.23),
 Description: Wild OS Report a problem
  Report a problem writes up what went wrong in Wild OS: what happened,
  when, whether it happens again and a screenshot, with the Wild OS

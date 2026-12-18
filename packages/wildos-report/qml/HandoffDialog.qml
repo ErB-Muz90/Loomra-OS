@@ -12,6 +12,7 @@ UI.Dialog {
 
     property string stage
     property string zipName
+    property var videoNames: []
     property int issueNumber
     property bool watching
 
@@ -56,9 +57,14 @@ UI.Dialog {
         Repeater {
             model: [
                 qsTr("Sign in to GitHub if it asks."),
-                qsTr("Drag %1 from your Downloads folder into the description box.").arg(dialog.zipName),
-                qsTr("Submit the issue.")
-            ]
+                qsTr("Drag %1 from your Downloads folder into the description box.").arg(dialog.zipName)
+            ].concat(dialog.videoNames.length === 0 ? [] : [
+                // The zip has the video too, but GitHub only plays one
+                // dragged in on its own.
+                dialog.videoNames.length === 1
+                    ? qsTr("To show the video on the issue, also drag %1 into the box.").arg(dialog.videoNames[0])
+                    : qsTr("To show the videos on the issue, also drag %1 into the box.").arg(dialog.videoNames.join(", "))
+            ]).concat([qsTr("Submit the issue.")])
 
             delegate: RowLayout {
                 id: stepRow

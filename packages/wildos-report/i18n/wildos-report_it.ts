@@ -98,6 +98,14 @@
             <source>Close window</source>
             <translation>Chiudi finestra</translation>
         </message>
+        <message>
+            <source>To show the video on the issue, also drag %1 into the box.</source>
+            <translation>Per mostrare il video nella segnalazione, trascina anche %1 nella casella.</translation>
+        </message>
+        <message>
+            <source>To show the videos on the issue, also drag %1 into the box.</source>
+            <translation>Per mostrare i video nella segnalazione, trascina anche %1 nella casella.</translation>
+        </message>
     </context>
     <context>
         <name>ItemRow</name>
@@ -338,10 +346,6 @@
             <translation>Solo una volta</translation>
         </message>
         <message>
-            <source>Screenshots</source>
-            <translation>Schermate</translation>
-        </message>
-        <message>
             <source>Remove</source>
             <translation>Rimuovi</translation>
         </message>
@@ -362,8 +366,36 @@
             <translation>Incolla</translation>
         </message>
         <message>
-            <source>Drop pictures here</source>
-            <translation>Rilascia qui le immagini</translation>
+            <source>Screenshots and videos</source>
+            <translation>Schermate e video</translation>
+        </message>
+        <message>
+            <source>%1, over GitHub's 10 MB</source>
+            <translation>%1, oltre i 10 MB di GitHub</translation>
+        </message>
+        <message>
+            <source>Make smaller</source>
+            <translation>Riduci</translation>
+        </message>
+        <message>
+            <source>Recording</source>
+            <translation>Registrazione in corso</translation>
+        </message>
+        <message>
+            <source>Record a video</source>
+            <translation>Registra un video</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Scegli un video</translation>
+        </message>
+        <message>
+            <source>Record a video to show the problem happening, for up to a minute. Pick what to record, then stop it from the bar at the top of the screen.</source>
+            <translation>Registra un video per mostrare il problema mentre succede, fino a un minuto. Scegli cosa registrare, poi fermalo dalla barra in alto sullo schermo.</translation>
+        </message>
+        <message>
+            <source>Drop pictures or videos here</source>
+            <translation>Rilascia qui immagini o video</translation>
         </message>
     </context>
     <context>
@@ -737,6 +769,66 @@
         <message>
             <source>The picture couldn't be added</source>
             <translation>Impossibile aggiungere l'immagine</translation>
+        </message>
+        <message>
+            <source>Video, %1</source>
+            <translation>Video, %1</translation>
+        </message>
+        <message>
+            <source>Getting it ready</source>
+            <translation>Preparazione in corso</translation>
+        </message>
+        <message>
+            <source>Making it smaller</source>
+            <translation>Riduzione in corso</translation>
+        </message>
+        <message>
+            <source>It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder.</source>
+            <translation>Supera ancora i 10 MB. Registra un video più breve, oppure allegalo alla segnalazione dalla tua cartella.</translation>
+        </message>
+        <message>
+            <source>%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.</source>
+            <translation>%1 supera i 10 MB che GitHub accetta per i video. Scegli Riduci sotto il video.</translation>
+        </message>
+        <message>
+            <source>Your description and video</source>
+            <translation>La tua descrizione e il video</translation>
+        </message>
+        <message>
+            <source>Your description and videos</source>
+            <translation>La tua descrizione e i video</translation>
+        </message>
+        <message>
+            <source>Your description, screenshots and videos</source>
+            <translation>La tua descrizione, schermate e video</translation>
+        </message>
+        <message>
+            <source>1 video, %1</source>
+            <translation>1 video, %1</translation>
+        </message>
+        <message>
+            <source>%1 videos, %2</source>
+            <translation>%1 video, %2</translation>
+        </message>
+        <message>
+            <source>Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.</source>
+            <translation>Dimensione del report %1, oltre i 25 MB di GitHub. Rimuovi un video o riducilo.</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Choose a video</source>
+            <translation>Scegli un video</translation>
+        </message>
+        <message>
+            <source>This file has no video in it</source>
+            <translation>Questo file non contiene un video</translation>
+        </message>
+        <message>
+            <source>The video couldn't be read</source>
+            <translation>Non è stato possibile leggere il video</translation>
         </message>
     </context>
     <context>

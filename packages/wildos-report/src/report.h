@@ -62,6 +62,12 @@ class Report : public QObject
     Q_PROPERTY(QString repeat READ repeat WRITE setRepeat NOTIFY repeatChanged)
     Q_PROPERTY(QVariantList screenshots READ screenshots NOTIFY screenshotsChanged)
     Q_PROPERTY(bool capturing READ capturing NOTIFY capturingChanged)
+    // Videos beside the screenshots: recorded with Capture, chosen, pasted
+    // or dropped in. Each has its thumbnail, length, size and whether it is
+    // too big for GitHub.
+    Q_PROPERTY(QVariantList videos READ videos NOTIFY videosChanged)
+    // Capture is recording a video rather than taking a screenshot.
+    Q_PROPERTY(bool recordingVideo READ recordingVideo NOTIFY capturingChanged)
     // The clipboard holds a picture, or picture files, that Paste would add.
     Q_PROPERTY(bool canPaste READ canPaste NOTIFY canPasteChanged)
     // Ctrl+V adds pictures only while the Screenshots list is on screen.
@@ -86,6 +92,9 @@ class Report : public QObject
     Q_PROPERTY(QString handoff READ handoff NOTIFY handoffChanged)
     Q_PROPERTY(bool watching READ watching NOTIFY handoffChanged)
     Q_PROPERTY(QString handoffZip READ handoffZip NOTIFY handoffChanged)
+    // The videos copied beside the zip in Downloads, to drag in one by one
+    // so they play on the issue.
+    Q_PROPERTY(QStringList handoffVideos READ handoffVideos NOTIFY handoffChanged)
     Q_PROPERTY(int postedNumber READ postedNumber NOTIFY handoffChanged)
 
 public:
@@ -117,6 +126,8 @@ public:
     void setRepeat(const QString &repeat);
     QVariantList screenshots() const;
     bool capturing() const { return m_capturing; }
+    QVariantList videos() const;
+    bool recordingVideo() const { return m_capturing && m_captureVideo; }
     bool canPaste() const { return m_canPaste; }
     bool pasteHere() const { return m_pasteHere; }
     void setPasteHere(bool on);
@@ -138,6 +149,7 @@ public:
     QString handoff() const { return m_handoff; }
     bool watching() const { return m_watching; }
     QString handoffZip() const { return m_handoffZip; }
+    QStringList handoffVideos() const { return m_handoffVideos; }
     int postedNumber() const { return m_postedNumber; }
 
     // Step 2 opens: gather for the chosen part and time, unless that is
@@ -149,6 +161,15 @@ public:
     Q_INVOKABLE void removeWord(const QString &word);
     Q_INVOKABLE void takeScreenshot();
     Q_INVOKABLE void removeScreenshot(int index);
+    // Feedback Hub's "Recreate my problem": Capture records the screen,
+    // with its recording bar to say so and Stop, for at most a minute.
+    Q_INVOKABLE void recordVideo();
+    Q_INVOKABLE void removeVideo(int index);
+    // Makes a video over GitHub's 10 MB smaller, at a lower quality.
+    Q_INVOKABLE void shrinkVideo(int index);
+    // Videos already on the PC, starting in Videos > Screen recordings.
+    Q_INVOKABLE void chooseVideoFiles(QWindow *window);
+    void addVideoFiles(const QList<QUrl> &files);
     // Pictures already on the PC: the Open dialog, starting in Pictures >
     // Screenshots, in front of `window`.
     Q_INVOKABLE void chooseScreenshotFiles(QWindow *window);
@@ -179,6 +200,7 @@ public:
 
 Q_SIGNALS:
     void partChanged();
+    void videosChanged();
     void whenChanged();
     void descriptionChanged();
     void repeatChanged();
@@ -208,7 +230,29 @@ private Q_SLOTS:
     void pickerFailed();
 
 private:
+    struct Video {
+        int id = 0;
+        QString path;
+        QString thumbnail;
+        QString name;
+        double seconds = 0;
+        qint64 bytes = 0;
+        // "ready", "preparing" while it is copied or converted, "shrinking".
+        QString state;
+    };
+
     QUrl screenshotsFolder() const;
+    QUrl videosFolder() const;
+    void choose(QWindow *window, bool videos);
+    // Pictures to the screenshots, videos to the videos.
+    void addFiles(const QList<QUrl> &files);
+    // Copies `source` into the report off the main thread: without its
+    // details, as MP4 or WebM, and smaller when `shrink`. `removeSource`
+    // for a recording that is only a step on the way.
+    void prepareVideo(const QString &source, const QString &name, bool shrink, bool removeSource, int replaces = 0);
+    int videoIndex(int id) const;
+    QStringList videoPaths() const;
+    void attachmentsChanged();
     // Saved as a clean PNG beside the other screenshots; false if it can't be.
     bool addPicture(QImage image, const QString &name);
     void updateCanPaste();
@@ -236,7 +280,7 @@ private:
     Section *section(const QString &id);
     const Section *section(const QString &id) const;
     // Static, so the size can be measured off the main thread from a copy.
-    static QByteArray zip(const QList<Section> &sections, const QStringList &shots, bool all);
+    static QByteArray zip(const QList<Section> &sections, const QStringList &shots, const QStringList &videos, bool all);
     QString writeZip(const QString &path, bool all);
     QString uniquePath(const QString &folder) const;
     QString issueBody(const QString &zipName, int budget) const;
@@ -262,6 +306,9 @@ private:
     bool m_canPaste = false;
     bool m_pasteHere = false;
     QString m_capturePath;
+    bool m_captureVideo = false;
+    QList<Video> m_videos;
+    int m_videoSerial = 0;
     QTimer m_capturePoll;
     QDateTime m_captureStarted;
     // The window the gathered report covers, fixed when it is gathered so
@@ -294,6 +341,7 @@ private:
     int m_handoffSerial = 0;
     QString m_handoffUrl;
     QString m_handoffZip;
+    QStringList m_handoffVideos;
     QDateTime m_handoffAt;
     QTimer m_watchTimer;
     bool m_watching = false;

@@ -2,6 +2,7 @@
 #include "issuewatch.h"
 #include "parts.h"
 #include "sysinfo.h"
+#include "videos.h"
 
 #include <KWaylandExtras>
 #include <KWindowSystem>
@@ -118,6 +119,41 @@ QList<QUrl> pictureFiles(const QList<QUrl> &urls)
         }
     }
     return files;
+}
+
+// The local files among `urls` that are videos, going by their type.
+QList<QUrl> videoFiles(const QList<QUrl> &urls)
+{
+    const QMimeDatabase types;
+    QList<QUrl> files;
+    for (const QUrl &url : urls) {
+        const QString path = url.toLocalFile();
+        if (url.isLocalFile() && QFileInfo(path).isFile() && types.mimeTypeForFile(path).name().startsWith(QLatin1String("video/"))) {
+            files << url;
+        }
+    }
+    return files;
+}
+
+QString duration(double seconds)
+{
+    const int whole = qMax(1, qRound(seconds));
+    return QStringLiteral("%1:%2").arg(whole / 60).arg(whole % 60, 2, 10, QLatin1Char('0'));
+}
+
+// The person's own words from the redacted description, without the
+// lines about screenshots and videos that follow them.
+QString ownWords(const QString &redacted)
+{
+    const qsizetype at = redacted.indexOf(QStringLiteral("## What went wrong\n\n"));
+    if (at < 0) {
+        return {};
+    }
+    QString words = redacted.mid(at + 20);
+    for (const QString &after : {QStringLiteral("\n\nScreenshots:"), QStringLiteral("\n\nVideos:")}) {
+        words = words.section(after, 0, 0);
+    }
+    return words;
 }
 
 // Picture data itself, as a screenshot tool or a browser's Copy image puts
@@ -271,6 +307,38 @@ Report::Report(QObject *parent)
     connect(&m_watchTimer, &QTimer::timeout, this, &Report::watchOnce);
     m_capturePoll.setInterval(250);
     connect(&m_capturePoll, &QTimer::timeout, this, [this]() {
+        if (m_captureVideo) {
+            const QString done = m_capturePath + QStringLiteral(".done");
+            const QString failed = m_capturePath + QStringLiteral(".failed");
+            const QString cancelled = m_capturePath + QStringLiteral(".cancelled");
+            const bool lost = m_captureStarted.secsTo(QDateTime::currentDateTime()) > 600;
+            if (!QFile::exists(done) && !QFile::exists(failed) && !QFile::exists(cancelled) && !lost) {
+                return;
+            }
+            m_capturePoll.stop();
+            auto read = [](const QString &path) {
+                QFile file(path);
+                return file.open(QIODevice::ReadOnly) ? QString::fromUtf8(file.readAll()).trimmed() : QString();
+            };
+            const QString name = read(done);
+            const QString reason = read(failed);
+            for (const QString &file : {done, failed, cancelled}) {
+                QFile::remove(file);
+            }
+            if (!name.isEmpty() && !name.contains(QLatin1Char('/'))) {
+                const QString recorded = QFileInfo(m_capturePath).absoluteDir().filePath(name);
+                // Ours already, so only made smaller when it has to be.
+                const bool big = QFileInfo(recorded).size() > Videos::limit;
+                prepareVideo(recorded, QString(), big, true);
+            } else if (!reason.isEmpty()) {
+                Q_EMIT message(reason);
+            }
+            m_capturing = false;
+            m_captureVideo = false;
+            Q_EMIT capturingChanged();
+            Q_EMIT captureDone();
+            return;
+        }
         const bool done = QFile::exists(m_capturePath);
         const bool cancelled = QFile::exists(m_capturePath + QStringLiteral(".cancelled"));
         // Capture can be closed without either, so give up after a while.
@@ -531,6 +599,7 @@ void Report::takeScreenshot()
         return;
     }
     m_capturePath = m_temp.filePath(QStringLiteral("screenshot-%1.png").arg(QDateTime::currentMSecsSinceEpoch()));
+    m_captureVideo = false;
     m_capturing = true;
     Q_EMIT capturingChanged();
     Q_EMIT hideForCapture();
@@ -561,6 +630,194 @@ void Report::removeScreenshot(int index)
     if (m_redactSerial > 0) {
         redactAll();
     }
+}
+
+void Report::recordVideo()
+{
+    if (m_capturing || !m_temp.isValid()) {
+        return;
+    }
+    m_capturePath = m_temp.filePath(QStringLiteral("recording-%1").arg(QDateTime::currentMSecsSinceEpoch()));
+    m_captureVideo = true;
+    m_capturing = true;
+    Q_EMIT capturingChanged();
+    Q_EMIT hideForCapture();
+    // Out of the way first, so the person can show the problem itself.
+    QTimer::singleShot(450, this, [this]() {
+        m_captureStarted = QDateTime::currentDateTime();
+        if (!QProcess::startDetached(QStringLiteral("wildos-capture"), {QStringLiteral("--record-to"), m_capturePath})) {
+            QFile cancelled(m_capturePath + QStringLiteral(".cancelled"));
+            if (cancelled.open(QIODevice::WriteOnly)) {
+                cancelled.close();
+            }
+            Q_EMIT message(tr("Capture couldn't be started"));
+        }
+        m_capturePoll.start();
+    });
+}
+
+QVariantList Report::videos() const
+{
+    QVariantList list;
+    for (const Video &v : m_videos) {
+        const bool ready = v.state == QLatin1String("ready");
+        QString label = v.name;
+        if (label.isEmpty()) {
+            label = tr("Video, %1").arg(QFileInfo(v.path).lastModified().toString(QStringLiteral("HH:mm")));
+        }
+        QString detail;
+        if (v.state == QLatin1String("preparing")) {
+            detail = tr("Getting it ready");
+        } else if (v.state == QLatin1String("shrinking")) {
+            detail = tr("Making it smaller");
+        } else {
+            detail = QStringLiteral("%1, %2").arg(duration(v.seconds), sizeName(v.bytes));
+        }
+        list.append(QVariantMap{
+            {QStringLiteral("thumbnail"), v.thumbnail.isEmpty() ? QUrl() : QUrl::fromLocalFile(v.thumbnail)},
+            {QStringLiteral("label"), label},
+            {QStringLiteral("detail"), detail},
+            {QStringLiteral("ready"), ready},
+            {QStringLiteral("tooBig"), ready && v.bytes > Videos::limit},
+        });
+    }
+    return list;
+}
+
+int Report::videoIndex(int id) const
+{
+    for (int i = 0; i < m_videos.size(); ++i) {
+        if (m_videos.at(i).id == id) {
+            return i;
+        }
+    }
+    return -1;
+}
+
+QStringList Report::videoPaths() const
+{
+    QStringList paths;
+    for (const Video &v : m_videos) {
+        if (v.state == QLatin1String("ready")) {
+            paths << v.path;
+        }
+    }
+    return paths;
+}
+
+void Report::attachmentsChanged()
+{
+    Q_EMIT videosChanged();
+    if (m_redactSerial > 0) {
+        redactAll();
+    }
+}
+
+void Report::removeVideo(int index)
+{
+    if (index < 0 || index >= m_videos.size()) {
+        return;
+    }
+    // One still being made is dropped when it is done.
+    const Video v = m_videos.takeAt(index);
+    QFile::remove(v.path);
+    QFile::remove(v.thumbnail);
+    attachmentsChanged();
+}
+
+void Report::shrinkVideo(int index)
+{
+    if (index < 0 || index >= m_videos.size() || m_videos.at(index).state != QLatin1String("ready")) {
+        return;
+    }
+    m_videos[index].state = QStringLiteral("shrinking");
+    attachmentsChanged();
+    const Video &v = m_videos.at(index);
+    prepareVideo(v.path, v.name, true, false, v.id);
+}
+
+void Report::prepareVideo(const QString &source, const QString &name, bool shrink, bool removeSource, int replaces)
+{
+    int id = replaces;
+    if (id == 0) {
+        Video v;
+        v.id = ++m_videoSerial;
+        v.name = name;
+        v.state = QStringLiteral("preparing");
+        m_videos << v;
+        id = v.id;
+        Q_EMIT videosChanged();
+    }
+    const QString stem = m_temp.filePath(QStringLiteral("video-%1-%2").arg(QDateTime::currentMSecsSinceEpoch()).arg(id));
+    auto *watcher = new QFutureWatcher<Videos::Result>(this);
+    connect(watcher, &QFutureWatcher<Videos::Result>::finished, this, [this, watcher, id, source, removeSource, replaces]() {
+        watcher->deleteLater();
+        const Videos::Result result = watcher->result();
+        if (removeSource) {
+            QFile::remove(source);
+        }
+        const int index = videoIndex(id);
+        if (index < 0) {
+            QFile::remove(result.path);
+            QFile::remove(result.thumbnail);
+            return;
+        }
+        Video &v = m_videos[index];
+        if (result.path.isEmpty()) {
+            Q_EMIT message(v.name.isEmpty() ? result.error : QStringLiteral("%1: %2").arg(v.name, result.error));
+            if (replaces) {
+                v.state = QStringLiteral("ready");
+            } else {
+                m_videos.removeAt(index);
+            }
+            attachmentsChanged();
+            return;
+        }
+        if (replaces) {
+            QFile::remove(v.path);
+            QFile::remove(v.thumbnail);
+        }
+        v.path = result.path;
+        v.thumbnail = result.thumbnail;
+        v.seconds = result.seconds;
+        v.bytes = result.bytes;
+        v.state = QStringLiteral("ready");
+        if (replaces && v.bytes > Videos::limit) {
+            Q_EMIT message(tr("It is still over 10 MB. Record a shorter video, or attach it to the issue from your own folder."));
+        }
+        attachmentsChanged();
+    });
+    watcher->setFuture(QtConcurrent::run([source, stem, shrink]() { return Videos::prepare(source, stem, shrink); }));
+}
+
+void Report::addVideoFiles(const QList<QUrl> &files)
+{
+    if (!m_temp.isValid()) {
+        return;
+    }
+    for (const QUrl &file : files) {
+        const QString source = file.toLocalFile();
+        const QFileInfo info(source);
+        if (info.size() > Videos::limit) {
+            Q_EMIT message(tr("%1 is over GitHub's 10 MB for videos. Choose Make smaller under it.").arg(info.fileName()));
+        }
+        prepareVideo(source, info.fileName(), false, false);
+    }
+}
+
+void Report::addFiles(const QList<QUrl> &files)
+{
+    const QList<QUrl> videos = videoFiles(files);
+    QList<QUrl> pictures;
+    for (const QUrl &file : files) {
+        if (!videos.contains(file)) {
+            pictures << file;
+        }
+    }
+    if (!pictures.isEmpty()) {
+        addScreenshotFiles(pictures);
+    }
+    addVideoFiles(videos);
 }
 
 Report::Section *Report::section(const QString &id)
@@ -607,6 +864,9 @@ QString Report::describe() const
     lines << QString() << QStringLiteral("## What went wrong") << QString() << m_description.trimmed();
     if (!m_shots.isEmpty()) {
         lines << QString() << QStringLiteral("Screenshots: %1, in the screenshots folder.").arg(m_shots.size());
+    }
+    if (!videoPaths().isEmpty()) {
+        lines << QString() << QStringLiteral("Videos: %1, in the videos folder.").arg(videoPaths().size());
     }
     return lines.join(QLatin1Char('\n'));
 }
@@ -709,10 +969,22 @@ QVariantList Report::items() const
     const QString shots = m_shots.isEmpty() ? tr("No screenshot")
         : m_shots.size() == 1                ? tr("1 screenshot, %1").arg(sizeName(shotBytes))
                                              : tr("%1 screenshots, %2").arg(m_shots.size()).arg(sizeName(shotBytes));
-    add(QStringLiteral("description"), m_shots.size() > 1 ? tr("Your description and screenshots")
-                                       : m_shots.size() == 1 ? tr("Your description and screenshot")
-                                                             : tr("Your description"),
-        shots, QStringLiteral("file-text"));
+    const QStringList videos = videoPaths();
+    QString title = m_shots.size() > 1 ? tr("Your description and screenshots")
+        : m_shots.size() == 1          ? tr("Your description and screenshot")
+                                       : tr("Your description");
+    QString subtitle = shots;
+    if (!videos.isEmpty()) {
+        qint64 videoBytes = 0;
+        for (const QString &path : videos) {
+            videoBytes += QFileInfo(path).size();
+        }
+        title = m_shots.isEmpty() ? (videos.size() == 1 ? tr("Your description and video") : tr("Your description and videos"))
+                                  : tr("Your description, screenshots and videos");
+        const QString clips = videos.size() == 1 ? tr("1 video, %1").arg(sizeName(videoBytes)) : tr("%1 videos, %2").arg(videos.size()).arg(sizeName(videoBytes));
+        subtitle = m_shots.isEmpty() ? clips : shots + QStringLiteral(" · ") + clips;
+    }
+    add(QStringLiteral("description"), title, subtitle, QStringLiteral("file-text"));
     if (!m_eventTitle.isEmpty()) {
         add(QStringLiteral("event"), tr("This event from History"), m_eventTitle, QStringLiteral("history"));
     }
@@ -808,6 +1080,11 @@ void Report::showPreview()
         for (int i = 0; i < m_shots.size(); ++i) {
             lines << QStringLiteral("screenshots/screenshot-%1.png, %2").arg(i + 1).arg(sizeName(QFileInfo(m_shots.at(i)).size()));
         }
+        const QStringList videos = videoPaths();
+        for (int i = 0; i < videos.size(); ++i) {
+            const QFileInfo info(videos.at(i));
+            lines << QStringLiteral("videos/video-%1.%2, %3").arg(i + 1).arg(info.suffix(), sizeName(info.size()));
+        }
     }
     if (lines.isEmpty()) {
         lines << (log ? tr("Nothing was logged in this time.") : tr("Nothing to show."));
@@ -878,15 +1155,23 @@ void Report::measure()
     });
     const QList<Section> sections = m_sections;
     const QStringList shots = m_shots;
-    watcher->setFuture(QtConcurrent::run([sections, shots]() { return qint64(zip(sections, shots, false).size()); }));
+    const QStringList videos = videoPaths();
+    watcher->setFuture(QtConcurrent::run([sections, shots, videos]() { return qint64(zip(sections, shots, videos, false).size()); }));
 }
 
 QString Report::sizeText() const
 {
-    return m_size < 0 || busy() ? QString() : tr("Report size %1").arg(sizeName(m_size));
+    if (m_size < 0 || busy()) {
+        return {};
+    }
+    // GitHub's own limit for a zip; videos are what take a report past it.
+    if (m_size > 25 * 1000 * 1000) {
+        return tr("Report size %1, over GitHub's 25 MB. Remove a video or make it smaller.").arg(sizeName(m_size));
+    }
+    return tr("Report size %1").arg(sizeName(m_size));
 }
 
-QByteArray Report::zip(const QList<Section> &sections, const QStringList &shots, bool all)
+QByteArray Report::zip(const QList<Section> &sections, const QStringList &shots, const QStringList &videos, bool all)
 {
     QByteArray bytes;
     QBuffer buffer(&bytes);
@@ -937,6 +1222,15 @@ QByteArray Report::zip(const QList<Section> &sections, const QStringList &shots,
                 archive.writeFile(QStringLiteral("screenshots/screenshot-%1.png").arg(i + 1), shot.readAll(), 0100644, QString(), QString(), now, now, now);
             }
         }
+        // Already compressed as tightly as they go, so stored as they are.
+        archive.setCompression(KZip::NoCompression);
+        for (int i = 0; i < videos.size(); ++i) {
+            QFile video(videos.at(i));
+            if (video.open(QIODevice::ReadOnly)) {
+                archive.writeFile(QStringLiteral("videos/video-%1.%2").arg(i + 1).arg(QFileInfo(videos.at(i)).suffix()), video.readAll(), 0100644, QString(),
+                                  QString(), now, now, now);
+            }
+        }
     }
     archive.close();
     return bytes;
@@ -951,11 +1245,21 @@ QString Report::suggestedName() const
 // folder to start in when saving, and Open should start in Screenshots.
 void Report::chooseScreenshotFiles(QWindow *window)
 {
+    choose(window, false);
+}
+
+void Report::chooseVideoFiles(QWindow *window)
+{
+    choose(window, true);
+}
+
+void Report::choose(QWindow *window, bool videos)
+{
     if (!m_pickerRequest.isEmpty()) {
         return;
     }
     m_pickerRequest = QStringLiteral("pending");
-    const auto ask = [this](const QString &parent) {
+    const auto ask = [this, videos](const QString &parent) {
         static const bool registered = [] {
             qDBusRegisterMetaType<PickerRule>();
             qDBusRegisterMetaType<QList<PickerRule>>();
@@ -973,11 +1277,15 @@ void Report::chooseScreenshotFiles(QWindow *window)
                                               QStringLiteral("org.freedesktop.portal.Request"), QStringLiteral("Response"), this,
                                               SLOT(pickerResponse(uint, QVariantMap)));
 
-        QList<PickerFilter> filters{{tr("Pictures"), {}}};
-        for (const char *glob : {"*.png", "*.jpg", "*.jpeg", "*.webp", "*.gif", "*.bmp"}) {
-            filters.first().rules.append({0, QString::fromLatin1(glob)});
+        QList<PickerFilter> filters{{videos ? tr("Videos") : tr("Pictures"), {}}};
+        if (videos) {
+            filters.first().rules.append({1, QStringLiteral("video/*")});
+        } else {
+            for (const char *glob : {"*.png", "*.jpg", "*.jpeg", "*.webp", "*.gif", "*.bmp"}) {
+                filters.first().rules.append({0, QString::fromLatin1(glob)});
+            }
         }
-        QByteArray folder = QFile::encodeName(screenshotsFolder().toLocalFile());
+        QByteArray folder = QFile::encodeName((videos ? videosFolder() : screenshotsFolder()).toLocalFile());
         folder.append('\0');
         const QVariantMap options{
             {QStringLiteral("handle_token"), token},
@@ -989,7 +1297,7 @@ void Report::chooseScreenshotFiles(QWindow *window)
         };
         QDBusMessage call = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.portal.Desktop"), QStringLiteral("/org/freedesktop/portal/desktop"),
                                                            QStringLiteral("org.freedesktop.portal.FileChooser"), QStringLiteral("OpenFile"));
-        call << parent << tr("Choose a picture") << options;
+        call << parent << (videos ? tr("Choose a video") : tr("Choose a picture")) << options;
         QDBusConnection::sessionBus().callWithCallback(call, this, SLOT(pickerOpened()), SLOT(pickerFailed()));
     };
     if (!window || !KWindowSystem::isPlatformWayland()) {
@@ -1032,7 +1340,7 @@ void Report::pickerResponse(uint response, const QVariantMap &results)
     for (const QString &uri : uris) {
         files << QUrl(uri);
     }
-    addScreenshotFiles(files);
+    addFiles(files);
 }
 
 void Report::pickerOpened()
@@ -1118,9 +1426,9 @@ bool Report::pasteScreenshots()
     if (!mime) {
         return false;
     }
-    const QList<QUrl> files = mime->hasUrls() ? pictureFiles(mime->urls()) : QList<QUrl>();
+    const QList<QUrl> files = mime->hasUrls() ? pictureFiles(mime->urls()) + videoFiles(mime->urls()) : QList<QUrl>();
     if (!files.isEmpty()) {
-        addScreenshotFiles(files);
+        addFiles(files);
         return true;
     }
     const QImage image = pictureData(mime);
@@ -1145,7 +1453,7 @@ bool Report::canDrop(const QStringList &formats, const QList<QUrl> &urls) const
     if (m_capturing) {
         return false;
     }
-    if (!pictureFiles(urls).isEmpty()) {
+    if (!pictureFiles(urls).isEmpty() || !videoFiles(urls).isEmpty()) {
         return true;
     }
     return std::any_of(formats.cbegin(), formats.cend(), [](const QString &format) {
@@ -1158,9 +1466,9 @@ void Report::dropScreenshots(const QList<QUrl> &urls, const QByteArray &data)
     if (m_capturing) {
         return;
     }
-    const QList<QUrl> files = pictureFiles(urls);
+    const QList<QUrl> files = pictureFiles(urls) + videoFiles(urls);
     if (!files.isEmpty()) {
-        addScreenshotFiles(files);
+        addFiles(files);
         return;
     }
     if (data.isEmpty()) {
@@ -1201,7 +1509,8 @@ void Report::watchClipboard()
 void Report::updateCanPaste()
 {
     const QMimeData *mime = QGuiApplication::clipboard()->mimeData();
-    const bool can = mime && ((mime->hasUrls() && !pictureFiles(mime->urls()).isEmpty()) || !pictureData(mime).isNull());
+    const bool can = mime
+        && ((mime->hasUrls() && (!pictureFiles(mime->urls()).isEmpty() || !videoFiles(mime->urls()).isEmpty())) || !pictureData(mime).isNull());
     if (m_canPaste != can) {
         m_canPaste = can;
         Q_EMIT canPasteChanged();
@@ -1224,7 +1533,7 @@ bool Report::eventFilter(QObject *watched, QEvent *event)
     if (!mime) {
         return false;
     }
-    const bool files = mime->hasUrls() && !pictureFiles(mime->urls()).isEmpty();
+    const bool files = mime->hasUrls() && (!pictureFiles(mime->urls()).isEmpty() || !videoFiles(mime->urls()).isEmpty());
     QObject *focus = QGuiApplication::focusObject();
     const bool textField = focus && (focus->inherits("QQuickTextInput") || focus->inherits("QQuickTextEdit")) && !focus->property("readOnly").toBool();
     // Copied picture files also come with their paths as text, which
@@ -1240,6 +1549,16 @@ QUrl Report::screenshotsFolder() const
     const QString pictures = QStandardPaths::writableLocation(QStandardPaths::PicturesLocation);
     const QString screenshots = pictures + QStringLiteral("/Screenshots");
     return QUrl::fromLocalFile(QFileInfo(screenshots).isDir() ? screenshots : pictures);
+}
+
+QUrl Report::videosFolder() const
+{
+    QString videos = QStandardPaths::writableLocation(QStandardPaths::MoviesLocation);
+    if (videos.isEmpty()) {
+        videos = QDir::homePath() + QStringLiteral("/Videos");
+    }
+    const QString recordings = videos + QStringLiteral("/Screen recordings");
+    return QUrl::fromLocalFile(QFileInfo(recordings).isDir() ? recordings : videos);
 }
 
 QUrl Report::downloadsFolder() const
@@ -1259,7 +1578,7 @@ QString Report::uniquePath(const QString &folder) const
 
 QString Report::writeZip(const QString &path, bool all)
 {
-    const QByteArray bytes = zip(m_sections, m_shots, all);
+    const QByteArray bytes = zip(m_sections, m_shots, videoPaths(), all);
     QFile file(path);
     if (bytes.isEmpty() || !file.open(QIODevice::WriteOnly | QIODevice::Truncate) || file.write(bytes) != bytes.size()) {
         return {};
@@ -1288,11 +1607,8 @@ void Report::suggestTitle()
     }
     const Section *s = section(QStringLiteral("description"));
     QString text = m_description.simplified();
-    if (s && !s->redacted.isEmpty()) {
-        const qsizetype at = s->redacted.indexOf(QStringLiteral("## What went wrong\n\n"));
-        if (at >= 0) {
-            text = s->redacted.mid(at + 20).section(QStringLiteral("\n\nScreenshots:"), 0, 0).simplified();
-        }
+    if (s && !s->redacted.isEmpty() && s->redacted.contains(QStringLiteral("## What went wrong\n\n"))) {
+        text = ownWords(s->redacted).simplified();
     }
     const auto sentence = QRegularExpression(QStringLiteral("^(.+?[.!?])(\\s|$)")).match(text);
     if (sentence.hasMatch()) {
@@ -1313,11 +1629,8 @@ QString Report::issueBody(const QString &zipName, int budget) const
 {
     const Section *s = section(QStringLiteral("description"));
     QString words = m_description.trimmed();
-    if (s && !s->redacted.isEmpty()) {
-        const qsizetype at = s->redacted.indexOf(QStringLiteral("## What went wrong\n\n"));
-        if (at >= 0) {
-            words = s->redacted.mid(at + 20).section(QStringLiteral("\n\nScreenshots:"), 0, 0).trimmed();
-        }
+    if (s && !s->redacted.isEmpty() && s->redacted.contains(QStringLiteral("## What went wrong\n\n"))) {
+        words = ownWords(s->redacted).trimmed();
     }
     if (budget >= 0 && words.size() > budget) {
         words = words.left(qMax(0, budget)).trimmed() + QStringLiteral("...\n\n(The rest is in the report.)");
@@ -1340,6 +1653,15 @@ QString Report::issueBody(const QString &zipName, int budget) const
     }
     if (!zipName.isEmpty()) {
         lines << QString() << QStringLiteral("**Logs and details:** drag `%1` from your Downloads folder into this box to attach it.").arg(zipName);
+    }
+    if (!m_handoffVideos.isEmpty()) {
+        QStringList names;
+        for (const QString &name : m_handoffVideos) {
+            names << QLatin1Char('`') + name + QLatin1Char('`');
+        }
+        lines << QString()
+              << QStringLiteral("**Video:** it is in the zip too; drag %1 from your Downloads folder into this box as well to play it here.")
+                     .arg(names.join(QStringLiteral(" and ")));
     }
     return lines.join(QLatin1Char('\n'));
 }
@@ -1373,6 +1695,19 @@ void Report::openGitHub()
             setHandoff({});
             Q_EMIT message(tr("The report couldn't be saved to Downloads"));
             return;
+        }
+        // Each video beside the zip as well: GitHub plays a video dragged in
+        // on its own, and one inside a zip has to be downloaded first.
+        m_handoffVideos.clear();
+        const QString base = QFileInfo(path).completeBaseName();
+        const QStringList videos = section(QStringLiteral("description"))->included ? videoPaths() : QStringList();
+        for (int i = 0; i < videos.size(); ++i) {
+            const QString name = QStringLiteral("%1-video-%2.%3").arg(base).arg(i + 1).arg(QFileInfo(videos.at(i)).suffix());
+            const QString copy = QDir(folder).filePath(name);
+            QFile::remove(copy);
+            if (QFile::copy(videos.at(i), copy)) {
+                m_handoffVideos << name;
+            }
         }
         const QString title = m_title.trimmed().isEmpty() ? QStringLiteral("Problem with %1").arg(partName()) : m_title.trimmed();
         const auto encode = [](const QString &value) { return QString::fromLatin1(QUrl::toPercentEncoding(value)); };

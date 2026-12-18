@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include(GNUInstallDirs)
 
-option(WILDOS_REPORT_TESTS "Build the redactor and issue watch tests" OFF)
+option(WILDOS_REPORT_TESTS "Build the redactor, issue watch and video tests" OFF)
 
 find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Concurrent Network Qml Quick QuickControls2)
 find_package(KF6DBusAddons REQUIRED)
@@ -38,6 +38,7 @@ qt_add_qml_module(wildos-report
         src/redactor.cpp src/redactor.h
         src/sysinfo.cpp src/sysinfo.h
         src/winmodelog.cpp src/winmodelog.h
+        src/videos.cpp src/videos.h
 )
 
 target_include_directories(wildos-report PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
@@ -61,6 +62,10 @@ if(WILDOS_REPORT_TESTS)
     target_include_directories(winmodelog-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(winmodelog-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME winmodelog COMMAND winmodelog-test)
+    qt_add_executable(videos-test tests/videos_test.cpp src/videos.cpp)
+    target_include_directories(videos-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(videos-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME videos COMMAND videos-test)
 endif()
 
 install(TARGETS wildos-report RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
