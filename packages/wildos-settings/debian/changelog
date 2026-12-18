@@ -6,8 +6,9 @@ wildos-settings (0.1.252) trixie; urgency=medium
     flicker, tearing and full-screen crashes. PCs on Debian's 550 keep it,
     are told once and get a one-click switch to NVIDIA's own build.
     Kepler cards and older get a short note that the open driver is the
-    one for them. The closed-module path for NVIDIA's 580 series (GTX 900,
-    GTX 10, Titan V) is in place but not offered yet.
+    one for them. GTX 750, GTX 900, GTX 10 and Titan V cards get NVIDIA's
+    580 series with its closed kernel module, from Wild OS's checked copy
+    of NVIDIA's packages (suite nvidia-580 on dl.wildos.io/nvidia).
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:24:27 +0000
 

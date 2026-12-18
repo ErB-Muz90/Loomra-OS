@@ -79,15 +79,17 @@ OWN_PREF=/etc/apt/preferences.d/wildos-nvidia-own.pref
 # The series offered, newest first: each one's newest release was built for
 # Wild OS's kernel before it was listed here, and Settings shows a card only
 # those that drive it.
-BRANCHES="620 615 610 595"
+BRANCHES="620 615 610 595 580"
 # Series for cards before Turing (GTX 900, GTX 10, Titan V), which NVIDIA's
-# open kernel module does not drive: the closed module, and NVIDIA's Debian
-# 12 repository, the only one of NVIDIA's that carries 580. Not in BRANCHES
-# yet: that repository is signed with a key bound by SHA-1, which apt on
-# Debian 13 has refused since 1 February 2026.
+# open kernel module does not drive: the closed module. Of NVIDIA's own
+# repositories only the Debian 12 one carries 580, signed with a key bound
+# by SHA-1, which apt on Debian 13 refuses. Wild OS passes those packages
+# on unchanged at dl.wildos.io/nvidia as suite nvidia-<series>, checked
+# against NVIDIA's signature and signed with Wild OS's update key
+# (tools/publish-nvidia.sh).
 CLOSED_BRANCHES="580"
-CLOSED_URL=https://developer.download.nvidia.com/compute/cuda/repos/debian12/x86_64/
-CLOSED_KEY=/usr/share/wildos/nvidia/nvidia-debian12.gpg
+CLOSED_URL=https://dl.wildos.io/nvidia
+CLOSED_KEY=/usr/share/keyrings/wildos-updates-keyring.asc
 # Which series drive which card, by PCI device ID (tools/drivers/make-tables.sh).
 SERIES_TABLE=/usr/share/wildos/nvidia-branches.tsv
 
@@ -456,28 +458,51 @@ store_apps_driver() {
 # Debian's. 1001 lets a change of series go down as well as up.
 own_repo() {
     branch=$1
-    url=$OWN_URL key=$OWN_KEY egl=
     if closed "$branch"; then
-        # Debian 13's egl-wayland is older than this series asks for.
-        url=$CLOSED_URL key=$CLOSED_KEY egl='src:egl-wayland src:egl-wayland:i386 '
+        own_repo_closed "$branch"
+        return
     fi
     printf '%s\n' '# Written by Wild OS Settings: NVIDIA'"'"'s own build of its driver.' \
         'Types: deb' \
-        "URIs: $url" \
+        "URIs: $OWN_URL" \
         'Suites: /' \
-        "Signed-By: $key" > "$OWN_SOURCES"
+        "Signed-By: $OWN_KEY" > "$OWN_SOURCES"
     printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
         'Package: src:nvidia-graphics-drivers src:nvidia-graphics-drivers:i386 src:nvidia-kmod-open src:nvidia-open src:nvidia-settings src:nvidia-xconfig src:nvidia-persistenced src:nvidia-modprobe' \
         "Pin: version $branch.*" \
         'Pin-Priority: 1001' \
         '' \
-        "Package: ${egl}src:egl-wayland2 src:egl-wayland2:i386 src:egl-x11 src:egl-x11:i386 src:nvidia-egl-gbm src:nvidia-egl-gbm:i386" \
+        'Package: src:egl-wayland2 src:egl-wayland2:i386 src:egl-x11 src:egl-x11:i386 src:nvidia-egl-gbm src:nvidia-egl-gbm:i386' \
         'Pin: origin developer.download.nvidia.com' \
         'Pin-Priority: 1001' \
         '' \
         'Package: *' \
         'Pin: origin developer.download.nvidia.com' \
         'Pin-Priority: -1' > "$OWN_PREF"
+}
+
+# A closed-module series comes from its suite on dl.wildos.io,
+# which holds that series and the EGL libraries it needs newer than Debian
+# 13's (egl-wayland), and nothing else. Above 1000, so they win over any
+# other version of the same packages, Debian's own builds of other series
+# included, and going down from a newer series works.
+own_repo_closed() {
+    branch=$1
+    printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series, from Wild OS's copy." \
+        'Types: deb' \
+        "URIs: $CLOSED_URL" \
+        "Suites: nvidia-$branch" \
+        'Components: main' \
+        'Architectures: amd64 i386' \
+        "Signed-By: $CLOSED_KEY" > "$OWN_SOURCES"
+    printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
+        'Package: src:nvidia-graphics-drivers src:nvidia-graphics-drivers:i386 src:nvidia-settings src:nvidia-xconfig src:nvidia-persistenced src:nvidia-modprobe' \
+        "Pin: release n=nvidia-$branch" \
+        'Pin-Priority: 1001' \
+        '' \
+        'Package: src:egl-wayland src:egl-wayland:i386 src:egl-x11 src:egl-x11:i386 src:nvidia-egl-gbm src:nvidia-egl-gbm:i386' \
+        "Pin: release n=nvidia-$branch" \
+        'Pin-Priority: 1001' > "$OWN_PREF"
 }
 
 # Steam and other 32-bit games draw with the 32-bit half of the driver,

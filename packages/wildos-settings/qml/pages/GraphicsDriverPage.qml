@@ -135,7 +135,7 @@ PageScroll {
             title: qsTr("NVIDIA's driver, built by NVIDIA")
             note: Graphics.canUseNvidiaBuild ? qsTr("Recommended") : ""
             description: Graphics.canUseNvidiaBuild
-                ? qsTr("NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.")
+                ? qsTr("NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.")
                 : qsTr("None of the versions Wild OS offers support this card, so it can't use it.")
             showIndicator: true
             checkable: false

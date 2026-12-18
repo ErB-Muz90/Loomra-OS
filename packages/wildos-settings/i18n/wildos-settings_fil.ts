@@ -7294,10 +7294,6 @@
             <translation type="unfinished" />
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
             <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
             <translation type="unfinished" />
         </message>
@@ -7311,6 +7307,10 @@
         </message>
         <message>
             <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
             <translation type="unfinished" />
         </message>
     </context>
