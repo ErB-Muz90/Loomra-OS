@@ -23836,6 +23836,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>Een probleem melden is niet geïnstalleerd op deze pc.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 van %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

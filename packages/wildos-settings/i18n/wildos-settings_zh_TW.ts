@@ -23820,6 +23820,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>這部電腦上未安裝「回報問題」。</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 / %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

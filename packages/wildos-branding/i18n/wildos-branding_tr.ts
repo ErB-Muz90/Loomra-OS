@@ -3086,6 +3086,46 @@
             <source>Sound settings</source>
             <translation>Ses ayarları</translation>
         </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation type="unfinished">Uçak modu açık</translation>
+        </message>
+        <message>
+            <source>Ethernet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, sign-in needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, no internet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation type="unfinished">%1, bağlı</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation type="unfinished">Oturum açma sayfasını aç</translation>
+        </message>
+        <message>
+            <source>Network and internet settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open volume mixer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Battery saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Power and battery settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TrayPopup</name>
@@ -4985,6 +5025,10 @@
         <message>
             <source>Scrolling strip</source>
             <translation>Kayan şerit</translation>
+        </message>
+        <message>
+            <source>Windows is using %1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

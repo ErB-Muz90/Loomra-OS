@@ -77,7 +77,12 @@ PageScroll {
                 },
                 {
                     label: qsTr("Memory"),
-                    value: page.status.memoryHeld > 0 ? qsTr("%1 held").arg(WindowsMode.size(page.status.memoryHeld)) : qsTr("None held"),
+                    // Running, what Windows itself uses out of its memory;
+                    // memoryHeld is what Windows mode takes from this PC,
+                    // which can be above memoryTotal, so never "of" it.
+                    value: page.vm === "running" && page.status.memoryUsed > 0 && page.status.memoryTotal > 0
+                        ? qsTr("%1 of %2").arg(WindowsMode.size(page.status.memoryUsed)).arg(WindowsMode.size(page.status.memoryTotal))
+                        : page.status.memoryHeld > 0 ? qsTr("%1 held").arg(WindowsMode.size(page.status.memoryHeld)) : qsTr("None held"),
                     detail: page.vm === "paused" ? qsTr("No CPU while paused") : page.vm === "running" ? qsTr("Handed back when unused") : qsTr("Nothing in use")
                 },
                 {

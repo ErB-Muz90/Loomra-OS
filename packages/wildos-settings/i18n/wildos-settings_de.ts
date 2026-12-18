@@ -23836,6 +23836,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>„Problem melden“ ist auf diesem PC nicht installiert.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 von %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

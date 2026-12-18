@@ -3086,6 +3086,46 @@
             <source>Sound settings</source>
             <translation>Hangbeállítások</translation>
         </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation type="unfinished">A repülő üzemmód be van kapcsolva</translation>
+        </message>
+        <message>
+            <source>Ethernet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, sign-in needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, no internet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation type="unfinished">%1, csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation type="unfinished">Bejelentkezési oldal megnyitása</translation>
+        </message>
+        <message>
+            <source>Network and internet settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open volume mixer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Battery saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Power and battery settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TrayPopup</name>
@@ -4985,6 +5025,10 @@
         <message>
             <source>Scrolling strip</source>
             <translation>Görgethető sáv</translation>
+        </message>
+        <message>
+            <source>Windows is using %1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

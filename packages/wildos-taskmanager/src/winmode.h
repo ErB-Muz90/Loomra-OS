@@ -28,7 +28,14 @@ struct Status {
     QString vm;
     qint64 pid = 0;
     double cpuSeconds = 0;
+    // What Windows mode takes from this PC: QEMU's resident memory, which
+    // holds Windows' memory plus its video memory and QEMU's own, so it can
+    // be above windowsTotal.
     qint64 memory = 0;
+    // What Windows itself uses out of the memory it was given, as its own
+    // Task Manager counts it; 0 when not known.
+    qint64 windowsUsed = 0;
+    qint64 windowsTotal = 0;
     // The programs (Windows paths) behind the windows open now.
     QStringList openPrograms;
     // keep, save or automatic, and the wait before it applies

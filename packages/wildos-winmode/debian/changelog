@@ -1,3 +1,17 @@
+wildos-winmode (0.3.59) trixie; urgency=medium
+
+  * Windows mode's memory now shows what Windows itself is using out of
+    the memory it was given, as Windows' own Task Manager counts it
+    (Status windows_memory, the agent's memoryUsed and memoryTotal), read
+    from the balloon driver at most every 5 s. It used to show QEMU's
+    resident memory against the limit, which holds video memory and QEMU's
+    own on top and stays at everything Windows ever touched, so an idle
+    Windows read as "4.1 GB of 4 GB" or "16 of 16 GB". The agent's
+    memoryHeld is now filled in too (Settings always said "None held"). A
+    virtual PC whose balloon driver isn't reporting is asked to, once.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:06:33 +0000
+
 wildos-winmode (0.3.58) trixie; urgency=medium
 
   * A Windows app whose connection to Windows ends while it is still

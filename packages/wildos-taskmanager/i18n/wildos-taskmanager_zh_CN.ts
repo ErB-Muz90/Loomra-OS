@@ -1490,6 +1490,14 @@
             <source>This card's driver doesn't say how busy it is</source>
             <translation>此显卡的驱动程序不报告其繁忙程度</translation>
         </message>
+        <message>
+            <source>Memory in Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taken from this PC</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TopList</name>

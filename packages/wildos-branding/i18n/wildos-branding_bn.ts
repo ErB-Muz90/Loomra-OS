@@ -3088,6 +3088,46 @@
             <source>Sound settings</source>
             <translation>শব্দ সেটিংস</translation>
         </message>
+        <message>
+            <source>Flight mode is on</source>
+            <translation type="unfinished">ফ্লাইট মোড চালু</translation>
+        </message>
+        <message>
+            <source>Ethernet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, sign-in needed</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, no internet</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>%1, connected</source>
+            <translation type="unfinished">%1, সংযুক্ত</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation type="unfinished">সাইন ইন পৃষ্ঠা খুলুন</translation>
+        </message>
+        <message>
+            <source>Network and internet settings</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open volume mixer</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Battery saver</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Power and battery settings</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TrayPopup</name>
@@ -4987,6 +5027,10 @@
         <message>
             <source>Scrolling strip</source>
             <translation>স্ক্রোলিং স্ট্রিপ</translation>
+        </message>
+        <message>
+            <source>Windows is using %1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -23868,6 +23868,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>Prijavi težavo ni nameščena v tem računalniku.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 od %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

@@ -141,6 +141,27 @@ def memory_stats(domain):
     return stats
 
 
+def windows_in_use(stats):
+    """What Windows itself is using, in KiB, as its own Task Manager's "In
+    use" counts it, or None until the balloon driver has reported. Windows
+    counts the pages the balloon holds as in use, and actual is what it has
+    left after them, so in use is actual (or the RAM Windows sees, a little
+    under it with no balloon) less what Windows could still hand out
+    (usable). Never QEMU's resident memory: that adds video memory and
+    QEMU's own, and stays at everything Windows ever touched."""
+    actual, available, usable = stats.get("actual"), stats.get("available"), stats.get("usable")
+    if not actual or usable is None:
+        return None
+    seen = min(actual, available) if available else actual
+    return max(0, seen - usable)
+
+
+def set_stats_period(domain, seconds):
+    """Asks the balloon driver to report Windows' memory figures every so
+    many seconds, live and for every later start."""
+    run("dommemstat", domain, "--period", str(int(seconds)), "--live", "--config", timeout=10)
+
+
 def set_memory(domain, kib):
     """Inflates or deflates the balloon, live: memory Windows gives up goes
     back to Wild OS."""

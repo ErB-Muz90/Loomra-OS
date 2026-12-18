@@ -23820,6 +23820,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>Laporkan masalah tidak dipasang pada PC ini.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 daripada %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

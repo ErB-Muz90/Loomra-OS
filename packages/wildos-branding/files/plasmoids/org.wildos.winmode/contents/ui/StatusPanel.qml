@@ -34,6 +34,10 @@ FocusScope {
 
     readonly property string level: winmode.baseLevel
     readonly property bool running: level === "running"
+    // Running, Windows' own use out of its memory; otherwise, or until
+    // Windows has reported, what Windows mode holds on this PC, never shown
+    // as "of" the limit, which it can be above.
+    readonly property bool showsUse: running && winmode.memoryUsed > 0 && winmode.memoryLimit > 0
     readonly property bool vmRunning: winmode.system !== null && winmode.system.vm === "running"
 
     readonly property int glassBorder: 1
@@ -245,21 +249,22 @@ FocusScope {
 
                 Caption {
                     Layout.fillWidth: true
-                    text: panel.running ? qsTr("Memory") : qsTr("Memory held")
+                    text: panel.showsUse ? qsTr("Memory") : qsTr("Memory held")
                 }
 
                 Figure {
-                    text: panel.running && panel.winmode.memoryLimit > 0
-                        ? qsTr("%1 of %2").arg(panel.winmode.bytesText(panel.winmode.memoryHeld)).arg(panel.winmode.bytesText(panel.winmode.memoryLimit))
+                    text: panel.showsUse
+                        ? qsTr("%1 of %2").arg(panel.winmode.bytesText(panel.winmode.memoryUsed)).arg(panel.winmode.bytesText(panel.winmode.memoryLimit))
                         : panel.winmode.bytesText(panel.winmode.memoryHeld)
                 }
             }
 
             Meter {
                 Layout.fillWidth: true
-                value: panel.winmode.memoryLimit > 0 ? panel.winmode.memoryHeld / panel.winmode.memoryLimit : 0
+                value: panel.winmode.memoryLimit <= 0 ? 0
+                    : Math.min(1, (panel.showsUse ? panel.winmode.memoryUsed : panel.winmode.memoryHeld) / panel.winmode.memoryLimit)
                 held: !panel.running
-                Accessible.name: panel.running ? qsTr("Memory") : qsTr("Memory held")
+                Accessible.name: panel.showsUse ? qsTr("Memory") : qsTr("Memory held")
             }
 
             Note {

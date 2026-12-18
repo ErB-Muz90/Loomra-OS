@@ -23900,6 +23900,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>الإبلاغ عن مشكلة غير مثبّت على هذا الكمبيوتر.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 من %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

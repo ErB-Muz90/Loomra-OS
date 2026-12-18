@@ -23836,6 +23836,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>இந்தக் கணினியில் சிக்கலைப் புகாரளி நிறுவப்படவில்லை.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%2 இல் %1</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

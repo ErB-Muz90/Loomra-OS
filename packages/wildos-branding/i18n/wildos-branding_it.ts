@@ -5028,6 +5028,10 @@
             <source>Scrolling strip</source>
             <translation>Striscia scorrevole</translation>
         </message>
+        <message>
+            <source>Windows is using %1 of %2</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>messages</name>

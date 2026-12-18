@@ -1,3 +1,11 @@
+wildos-branding (0.1.233) trixie; urgency=medium
+
+  * The taskbar's Windows mode panel shows what Windows is using out of its
+    memory while it runs, never what Windows mode takes from this PC as
+    "of" the limit, which it can be above.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:06:33 +0000
+
 wildos-branding (0.1.232) trixie; urgency=medium
 
   * The taskbar's network, sound and battery menus open in the same place

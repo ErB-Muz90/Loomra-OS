@@ -1490,6 +1490,14 @@
             <source>This card's driver doesn't say how busy it is</source>
             <translation>이 카드의 드라이버는 사용률을 알려주지 않습니다</translation>
         </message>
+        <message>
+            <source>Memory in Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taken from this PC</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TopList</name>

@@ -1490,6 +1490,14 @@
             <source>This card's driver doesn't say how busy it is</source>
             <translation>ఈ కార్డ్ డ్రైవర్ ఇది ఎంత బిజీగా ఉందో చెప్పదు</translation>
         </message>
+        <message>
+            <source>Memory in Windows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Taken from this PC</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>TopList</name>

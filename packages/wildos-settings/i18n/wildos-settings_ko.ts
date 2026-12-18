@@ -23820,6 +23820,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>문제 신고는 이 PC에 설치되어 있지 않습니다.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%2 중 %1</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

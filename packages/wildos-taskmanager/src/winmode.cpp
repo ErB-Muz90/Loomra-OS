@@ -38,6 +38,9 @@ Status status()
     s.pid = qemu.value(QStringLiteral("pid")).toInteger();
     s.cpuSeconds = qemu.value(QStringLiteral("cpu_seconds")).toDouble();
     s.memory = qemu.value(QStringLiteral("rss_bytes")).toInteger();
+    const QJsonObject windowsMemory = o.value(QStringLiteral("windows_memory")).toObject();
+    s.windowsUsed = windowsMemory.value(QStringLiteral("used_bytes")).toInteger();
+    s.windowsTotal = windowsMemory.value(QStringLiteral("total_bytes")).toInteger();
     for (const QJsonValue &w : o.value(QStringLiteral("windows")).toArray()) {
         const QString image = w.toObject().value(QStringLiteral("image")).toString();
         if (!image.isEmpty() && !s.openPrograms.contains(image)) {

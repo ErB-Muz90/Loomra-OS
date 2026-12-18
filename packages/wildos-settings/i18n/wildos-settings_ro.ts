@@ -23852,6 +23852,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>Raportați o problemă nu este instalat pe acest PC.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 din %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

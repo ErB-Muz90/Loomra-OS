@@ -84,8 +84,15 @@ PlasmoidItem {
     })
 
     readonly property var qemu: system && system.qemu ? system.qemu : null
+    // What Windows mode takes from this PC: Windows' memory plus its video
+    // memory and QEMU's own, so it can be above memoryLimit.
     readonly property real memoryHeld: qemu ? Number(qemu.rss_bytes) || 0 : 0
-    readonly property real memoryLimit: system ? Number(system.memory_bytes) || 0 : 0
+    // What Windows itself uses out of memoryLimit, as its own Task Manager
+    // counts it, or 0 until its balloon driver has reported.
+    readonly property var windowsMemory: system && system.windows_memory ? system.windows_memory : null
+    readonly property real memoryUsed: windowsMemory ? Number(windowsMemory.used_bytes) || 0 : 0
+    readonly property real memoryLimit: windowsMemory ? Number(windowsMemory.total_bytes) || 0
+        : system ? Number(system.memory_bytes) || 0 : 0
     readonly property int processors: qemu && qemu.vcpus > 0 ? qemu.vcpus : Math.max(1, hostCores)
     readonly property bool canSave: system !== null && system.save_to_disk === true
     readonly property bool busyAction: system !== null && !!system.action || pendingAction !== ""
@@ -553,6 +560,8 @@ PlasmoidItem {
         : level === "attention" ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus
     toolTipMainText: qsTr("Windows mode: %1").arg(stateText.charAt(0).toLowerCase() + stateText.slice(1))
     toolTipSubText: level === "attention" ? attentionText()
+        : level === "running" && memoryUsed > 0 && memoryLimit > 0
+            ? qsTr("Windows is using %1 of %2").arg(bytesText(memoryUsed)).arg(bytesText(memoryLimit))
         : memoryHeld > 0 ? qsTr("%1 of memory held").arg(bytesText(memoryHeld)) : qsTr("Holding no memory")
 
     preferredRepresentation: compactRepresentation

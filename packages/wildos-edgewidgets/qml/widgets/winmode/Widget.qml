@@ -59,7 +59,9 @@ EdgeWidget {
         if (phase !== "ready") {
             return qsTr("Set it up in Settings");
         }
-        const held = winmode.size(Number(info.memoryHeld) || 0);
+        // Running, what Windows itself uses; paused, what it holds on this PC.
+        const used = vm === "running" ? Number(info.memoryUsed) || 0 : 0;
+        const held = winmode.size(used || Number(info.memoryHeld) || 0);
         if (held.length > 0) {
             return qsTr("Using %1 of memory").arg(held);
         }

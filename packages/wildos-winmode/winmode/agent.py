@@ -2346,6 +2346,13 @@ class Agent:
             "lifecycle": h.get("state"),
             "diskBytes": h.get("disk_bytes") or 0,
             "memoryPending": bool(h.get("memory_pending")),
+            # What Windows itself uses out of the memory it was given, as its
+            # own Task Manager counts it (0 when not known), and what Windows
+            # mode takes from this PC, which includes QEMU's own and can be
+            # above memoryTotal.
+            "memoryUsed": (h.get("windows_memory") or {}).get("used_bytes") or 0,
+            "memoryTotal": (h.get("windows_memory") or {}).get("total_bytes") or h.get("memory_bytes") or 0,
+            "memoryHeld": (h.get("qemu") or {}).get("rss_bytes") or 0,
             # Graphics for Windows, from the system service (gpu_status).
             "gpu": h.get("gpu") or {},
             "vm": h.get("vm"),

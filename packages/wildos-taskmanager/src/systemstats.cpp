@@ -1134,7 +1134,12 @@ QVariantMap SystemStats::details(const QString &id) const
         out[QStringLiteral("colour")] = QStringLiteral("winmode");
         out[QStringLiteral("stats")] = QVariantList{
             pair(QCoreApplication::translate("SystemStats", "CPU"), percent(p->winModeCpu())),
-            pair(QCoreApplication::translate("SystemStats", "Memory"), bytes(p->winModeMemory())),
+            pair(QCoreApplication::translate("SystemStats", "Memory in Windows"),
+                 status.windowsUsed > 0 && status.windowsTotal > 0
+                     ? QCoreApplication::translate("SystemStats", "%1 of %2").arg(bytes(status.windowsUsed), bytes(status.windowsTotal))
+                     : status.vm == QLatin1String("running") || status.vm == QLatin1String("paused") ? QCoreApplication::translate("SystemStats", "Unknown")
+                                                                                                         : QCoreApplication::translate("SystemStats", "None")),
+            pair(QCoreApplication::translate("SystemStats", "Taken from this PC"), bytes(p->winModeMemory())),
             pair(QCoreApplication::translate("SystemStats", "State"), WinMode::stateText(status.vm)),
             pair(QCoreApplication::translate("SystemStats", "Apps open"), QString::number(open.size())),
             pair(QCoreApplication::translate("SystemStats", "Apps installed"), QString::number(m_winInstalled)),

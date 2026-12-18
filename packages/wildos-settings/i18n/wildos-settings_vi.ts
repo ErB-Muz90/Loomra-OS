@@ -23820,6 +23820,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>Báo cáo sự cố chưa được cài đặt trên PC này.</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%1 trên %2</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

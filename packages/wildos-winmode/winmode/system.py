@@ -349,6 +349,15 @@ TRIM_AFTER = 60
 # How long a pause or save waits for the balloon to reach its last trim:
 # the less Windows holds, the less a save writes and a restore reads.
 TRIM_SETTLE = 15
+# Windows' own memory figures for status (read_windows_memory): read at most
+# this often, as Task Manager and the taskbar panel ask every second and each
+# read starts a virsh. The balloon driver reports every STATS_PERIOD s, as
+# domain.xml.in asks.
+MEMORY_READ_EVERY = 5
+STATS_PERIOD = 10
+# A move in what Windows uses this big tells Settings, which only refreshes
+# when the service says something changed.
+MEMORY_ANNOUNCE_KIB = 256 * 1024
 # Guest scripts brought up to date in an existing Windows when wild-guest
 # connects (guest_upkeep), in this order, each by the $version line inside it.
 UPKEEP_SCRIPTS = ("prompts", "speed", "gpu-driver", "opengl", "tune")
@@ -390,6 +399,15 @@ class Service:
         self.cpu_weight_full = False
         self.trimming = False
         self.graphics_reading = False
+        # What Windows itself uses, in KiB (virsh.windows_in_use), for status.
+        self.windows_used = None
+        self.windows_used_announced = None
+        # The memory the running Windows started with, in bytes: a new limit
+        # from Settings only applies at its next start.
+        self.windows_total = None
+        self.memory_reading = False
+        self.memory_read_at = -MEMORY_READ_EVERY
+        self.stats_period_asked = False
         self.auth_cache = {}
         # Taken from the main loop (claim) and from wake's worker thread.
         self.bind_lock = threading.Lock()
@@ -774,6 +792,8 @@ class Service:
                 # A shutdown that timed out (Windows busy updating, say) is
                 # tried again, as nothing else would bring it round.
                 self.restart_for_memory()
+        if st in ("running", "paused"):
+            self.read_windows_memory(announce=True)
         if st == "running":
             self.trim_memory()
             self.resume_activation_cleanup()
@@ -838,6 +858,53 @@ class Service:
                 log("memory:", e)
                 return None
         return target
+
+    def read_windows_memory(self, announce=False):
+        """Reads what Windows itself uses, in a thread, at most every
+        MEMORY_READ_EVERY s; status shows the last reading. A Windows whose
+        balloon driver isn't reporting (a virtual PC defined without a stats
+        period) is asked to, once. With announce, a big enough move since
+        the last one announced emits Changed."""
+        if self.memory_reading or time.monotonic() - self.memory_read_at < MEMORY_READ_EVERY:
+            return
+        self.memory_reading = True
+        self.memory_read_at = time.monotonic()
+
+        def work():
+            if not self.windows_total:
+                self.windows_total = virsh.defined_memory(self.domain, inactive=False) or None
+            stats = virsh.memory_stats(self.domain)
+            used = virsh.windows_in_use(stats)
+            if used is None and stats.get("actual") and not self.stats_period_asked:
+                self.stats_period_asked = True
+                log("memory: Windows' balloon driver isn't reporting its figures, so it is asked to every",
+                    STATS_PERIOD, "s")
+                virsh.set_stats_period(self.domain, STATS_PERIOD)
+            return used
+
+        def finished(result):
+            self.memory_reading = False
+            if isinstance(result, Exception):
+                log("memory: couldn't read what Windows uses:", result)
+                return
+            self.windows_used = result
+            last = self.windows_used_announced
+            if announce and result is not None and (last is None or abs(result - last) >= MEMORY_ANNOUNCE_KIB):
+                self.windows_used_announced = result
+                self.changed()
+        dbusutil.in_thread(work, done=finished)
+
+    def windows_memory(self, st):
+        """{used_bytes, total_bytes}: what Windows uses out of the memory it
+        was given, as Windows' own Task Manager shows it, or None when it is
+        not running or its figures are not in yet."""
+        if st not in ("running", "paused"):
+            return None
+        self.read_windows_memory()
+        total = self.windows_total or self.memory
+        if self.windows_used is None or not total:
+            return None
+        return {"used_bytes": min(self.windows_used * 1024, total), "total_bytes": total}
 
     def settle_trim(self):
         """Before a pause or a save: one last trim, then a few seconds for
@@ -1112,6 +1179,9 @@ class Service:
         self.life.update(now, vm_state=st)
         if st != prev:
             self.note_since(prev, st)
+            if (st in ("running", "paused")) != (prev in ("running", "paused")):
+                # Started or stopped: the last start's figures no longer apply.
+                self.windows_used = self.windows_used_announced = self.windows_total = None
             if st in ("running", "paused") and prev not in ("running", "paused"):
                 try:
                     self.old_share = has_virtiofs(virsh.dumpxml(self.domain))
@@ -1960,7 +2030,11 @@ class Service:
             "memory_bytes": self.memory,
             "disk_bytes": paths.used_bytes(setup.DISK),
             "idle_seconds": self.cfg["idle_seconds"],
+            # QEMU's own figures: rss_bytes is what Windows mode takes from
+            # this PC (Windows' memory, its video memory and QEMU's own), so
+            # it can be above memory_bytes and is never shown as "of" it.
             "qemu": self.qemu_usage() if st in ("running", "paused") else None,
+            "windows_memory": self.windows_memory(st),
             "share_root": self.cfg["share_root"],
             "folders": self.cfg["folders"],
             "setup": self.setup.status(),

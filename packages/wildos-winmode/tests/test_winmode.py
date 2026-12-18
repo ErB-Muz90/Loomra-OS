@@ -1003,6 +1003,91 @@ class Trim(unittest.TestCase):
         self.assertEqual(self.target(40, 64, pressure=True), 2)
 
 
+class WindowsMemory(unittest.TestCase):
+    # The reporter's own 16 GB Windows, idle, read with virsh dommemstat:
+    # QEMU's resident memory was above the limit, Windows used about 5 GB.
+    REPORTED = {"actual": 16777216, "unused": 10994208, "available": 16757144, "usable": 11361758, "rss": 16848712}
+
+    def test_in_use_is_what_windows_counts(self):
+        from winmode import virsh
+        self.assertEqual(virsh.windows_in_use(self.REPORTED), 16757144 - 11361758)
+
+    def test_ballooned_pages_are_not_in_use(self):
+        from winmode import virsh
+        # Trimmed to 3 GB of 16: Windows still sees 16 GB, the balloon
+        # holds 13 of it.
+        stats = {"actual": 3 * 1048576, "available": 16757144, "usable": 1048576}
+        self.assertEqual(virsh.windows_in_use(stats), 2 * 1048576)
+
+    def test_unknown_until_the_balloon_driver_reports(self):
+        from winmode import virsh
+        self.assertIsNone(virsh.windows_in_use({"actual": 16777216, "rss": 16848712}))
+        self.assertIsNone(virsh.windows_in_use({}))
+
+    def service(self, stats):
+        from types import SimpleNamespace
+        from unittest import mock
+        from winmode import system
+        events = []
+        s = SimpleNamespace(domain="w", memory=16 * 2 ** 30, memory_reading=False, memory_read_at=-100.0,
+                            stats_period_asked=False, windows_used=None, windows_used_announced=None,
+                            windows_total=None, changed=lambda: events.append("changed"))
+        s.read_windows_memory = lambda announce=False: system.Service.read_windows_memory(s, announce)
+
+        def in_thread(fn, done=None):
+            try:
+                result = fn()
+            except Exception as e:
+                result = e
+            done(result)
+        patches = [mock.patch.object(system.dbusutil, "in_thread", in_thread),
+                   mock.patch.object(system.virsh, "memory_stats", lambda d: dict(stats)),
+                   mock.patch.object(system.virsh, "defined_memory", lambda d, inactive=True: 16 * 2 ** 30),
+                   mock.patch.object(system.virsh, "set_stats_period", lambda d, sec: events.append(("period", sec)))]
+        for p in patches:
+            p.start()
+            self.addCleanup(p.stop)
+        return s, events
+
+    def test_status_shows_use_within_the_limit(self):
+        from winmode import system
+        s, events = self.service(self.REPORTED)
+        system.Service.read_windows_memory(s, announce=True)
+        mem = system.Service.windows_memory(s, "running")
+        self.assertEqual(mem["total_bytes"], 16 * 2 ** 30)
+        self.assertEqual(mem["used_bytes"], (16757144 - 11361758) * 1024)
+        self.assertLess(mem["used_bytes"], mem["total_bytes"])
+        self.assertEqual(events, ["changed"])
+
+    def test_nothing_when_not_running(self):
+        from winmode import system
+        s, _ = self.service(self.REPORTED)
+        self.assertIsNone(system.Service.windows_memory(s, "saved"))
+        self.assertIsNone(system.Service.windows_memory(s, "shut off"))
+
+    def test_old_virtual_pc_is_asked_for_figures_once(self):
+        from winmode import system
+        s, events = self.service({"actual": 16777216, "rss": 16848712})
+        system.Service.read_windows_memory(s)
+        self.assertIsNone(system.Service.windows_memory(s, "running"))
+        s.memory_read_at = -100.0
+        system.Service.read_windows_memory(s)
+        self.assertEqual(events, [("period", system.STATS_PERIOD)])
+
+    def test_reads_are_spaced_out(self):
+        from unittest import mock
+        from winmode import system
+        s, _ = self.service(self.REPORTED)
+        calls = []
+        with mock.patch.object(system.virsh, "memory_stats", lambda d: calls.append(d) or dict(self.REPORTED)):
+            for _ in range(5):
+                system.Service.windows_memory(s, "running")
+        self.assertEqual(len(calls), 1)
+
+    def test_template_asks_for_balloon_figures(self):
+        self.assertIn("<stats period=", read(os.path.join(DATA, "templates", "domain.xml.in")))
+
+
 class OfficeLater(unittest.TestCase):
     def run_watch(self, state, answer, started_ago=60):
         from types import SimpleNamespace

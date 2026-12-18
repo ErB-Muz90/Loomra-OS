@@ -23836,6 +23836,10 @@
             <source>Report a problem isn't installed on this PC.</source>
             <translation>এই পিসিতে সমস্যা জানান ইনস্টল করা নেই।</translation>
         </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished">%2-এর মধ্যে %1</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>
