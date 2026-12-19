@@ -541,7 +541,7 @@
             <translation>برامج Windows الخاصة بك</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
+            <source>Welcome to AEONX NOVA</source>
             <translation>مرحبًا بك في Wild OS</translation>
         </message>
         <message>

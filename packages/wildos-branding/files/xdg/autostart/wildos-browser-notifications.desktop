@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS browser notifications
+Name=AEONX NOVA browser notifications
 Exec=/usr/libexec/wildos/browser-notifications
 OnlyShowIn=KDE;
 NoDisplay=true

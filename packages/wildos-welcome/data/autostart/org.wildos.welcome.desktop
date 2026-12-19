@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Welcome to Wild OS
+Name=Welcome to AEONX NOVA
 Exec=wildos-welcome --autostart
 Icon=wildos
 NoDisplay=true

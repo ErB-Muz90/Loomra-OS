@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS Brave defaults
+Name=AEONX NOVA Brave defaults
 Exec=/usr/libexec/wildos/brave-feature-defaults
 OnlyShowIn=KDE;
 NoDisplay=true

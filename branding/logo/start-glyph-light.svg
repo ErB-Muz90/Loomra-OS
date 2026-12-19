@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24"><defs><linearGradient id="startglyphlight" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="#4469dc"></stop><stop offset="0.55" stop-color="#3d5bc9"></stop><stop offset="1" stop-color="#d9707e"></stop></linearGradient></defs><circle cx="6" cy="6" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="6" cy="12" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="6" cy="18" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="12" cy="6" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="12" cy="12" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="12" cy="18" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="18" cy="6" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="18" cy="12" r="2.3" fill="url(#startglyphlight)"></circle><circle cx="18" cy="18" r="2.3" fill="url(#startglyphlight)"></circle></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="96" height="96" viewBox="0 0 128 128">
+    <defs>
+        <linearGradient id="nova" x1="10" y1="10"
+            x2="118" y2="118" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#45c2ff"/>
+            <stop offset="1" stop-color="#8960ff"/>
+        </linearGradient>
+    </defs>
+    <g fill="none" stroke="#243453" stroke-width="10"
+       stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="64" cy="64" r="51"/>
+        <path d="M43 88 L64 39 L85 88 M51 70 H77"/>
+    </g>
+</svg>

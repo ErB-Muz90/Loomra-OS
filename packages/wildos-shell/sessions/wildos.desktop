@@ -3,5 +3,5 @@ Type=Application
 Exec=/usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland
 TryExec=/usr/bin/startplasma-wayland
 DesktopNames=KDE
-Name=Wild OS
+Name=AEONX NOVA
 Comment=The Wild OS desktop

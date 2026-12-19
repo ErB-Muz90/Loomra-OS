@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS close window keys
+Name=AEONX NOVA close window keys
 Exec=/usr/libexec/wildos/close-window-keys
 OnlyShowIn=KDE;
 NoDisplay=true

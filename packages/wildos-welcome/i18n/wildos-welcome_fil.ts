@@ -541,7 +541,7 @@
             <translation>Ang mga Windows program mo</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
+            <source>Welcome to AEONX NOVA</source>
             <translation>Maligayang pagdating sa Wild OS</translation>
         </message>
         <message>

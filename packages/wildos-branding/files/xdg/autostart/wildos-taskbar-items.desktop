@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS taskbar items
+Name=AEONX NOVA taskbar items
 Exec=/usr/libexec/wildos/taskbar-items
 OnlyShowIn=KDE;
 NoDisplay=true

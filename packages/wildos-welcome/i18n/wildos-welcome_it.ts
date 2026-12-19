@@ -541,7 +541,7 @@
             <translation>I tuoi programmi di Windows</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
+            <source>Welcome to AEONX NOVA</source>
             <translation>Benvenuto in Wild OS</translation>
         </message>
         <message>

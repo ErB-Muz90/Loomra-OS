@@ -541,7 +541,7 @@
             <translation>Program Windows anda</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
+            <source>Welcome to AEONX NOVA</source>
             <translation>Selamat datang ke Wild OS</translation>
         </message>
         <message>

@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
 Version=1.0
-Name=Install Wild OS
+Name=Install AEONX NOVA
 GenericName=System Installer
-Comment=Install Wild OS to this computer
+Comment=Install AEONX NOVA to this computer
 Exec=install-wildos
 Icon=wildos
 Terminal=false

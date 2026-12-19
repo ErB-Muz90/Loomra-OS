@@ -541,7 +541,7 @@
             <translation>உங்கள் Windows நிரல்கள்</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
+            <source>Welcome to AEONX NOVA</source>
             <translation>Wild OS க்கு வரவேற்கிறோம்</translation>
         </message>
         <message>

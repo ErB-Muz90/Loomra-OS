@@ -541,7 +541,7 @@
             <translation>您的 Windows 程式</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
+            <source>Welcome to AEONX NOVA</source>
             <translation>歡迎使用 Wild OS</translation>
         </message>
         <message>

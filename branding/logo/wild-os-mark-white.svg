@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="18 -10.5 150 150"><path d="M37 17 L50.34 40 L64.75 64.84 L79.16 40 L92.5 17 L105.84 40 L134.26 89 L120.76 112.28 L92.5 63.55 L64.91 111.12 L23.66 40Z" fill="#ffffff"></path><path d="M148.5 17 L162 40 L148.5 63 L135 40Z" fill="#ffffff"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="512" height="512" viewBox="0 0 128 128">
+    <defs>
+        <linearGradient id="nova" x1="10" y1="10"
+            x2="118" y2="118" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#45c2ff"/>
+            <stop offset="1" stop-color="#8960ff"/>
+        </linearGradient>
+    </defs>
+    <g fill="none" stroke="#ffffff" stroke-width="10"
+       stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="64" cy="64" r="51"/>
+        <path d="M43 88 L64 39 L85 88 M51 70 H77"/>
+    </g>
+</svg>

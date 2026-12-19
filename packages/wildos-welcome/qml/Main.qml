@@ -40,7 +40,7 @@ Window {
     visibility: windowed ? Window.Windowed : Window.FullScreen
     flags: windowed ? Qt.Window : (Qt.Window | Qt.FramelessWindowHint)
     color: UI.Style.lakeNavy
-    title: qsTr("Welcome to Wild OS")
+    title: qsTr("Welcome to AEONX NOVA")
 
     // Nothing may close the setup session but finishing it: the session
     // ends with this window, and SDDM would only start it again.

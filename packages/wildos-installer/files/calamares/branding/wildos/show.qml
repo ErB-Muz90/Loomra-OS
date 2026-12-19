@@ -149,7 +149,7 @@ Item {
 
             Text {
                 Layout.fillWidth: true
-                text: qsTr("Installing Wild OS")
+                text: qsTr("Installing AEONX NOVA")
                 color: UI.Style.ink
                 font.family: UI.Style.fontFamily
                 font.pixelSize: 28

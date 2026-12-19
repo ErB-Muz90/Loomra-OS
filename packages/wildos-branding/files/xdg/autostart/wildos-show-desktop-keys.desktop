@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS show desktop keys
+Name=AEONX NOVA show desktop keys
 Exec=/usr/libexec/wildos/show-desktop-keys
 OnlyShowIn=KDE;
 NoDisplay=true

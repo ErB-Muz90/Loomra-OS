@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS helpers
+Name=AEONX NOVA helpers
 Comment=Clipboard history and widgets, in one process
 Icon=preferences-system
 Exec=/usr/bin/wildos-session

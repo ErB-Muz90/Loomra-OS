@@ -144,7 +144,7 @@
     <message>
         <source>Continue with Installation?</source>
         <comment>@title</comment>
-        <translation>Install Wild OS now?</translation>
+        <translation>Install AEONX NOVA now?</translation>
     </message>
     <message>
         <source>The %1 installer is about to make changes to your disk in order to install %2.&lt;br/&gt;&lt;strong&gt;You will not be able to undo these changes.&lt;/strong&gt;</source>

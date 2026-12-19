@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS notices
+Name=AEONX NOVA notices
 Comment=Tells you about changes Wild OS made while you were signed out
 Exec=/usr/libexec/wildos/sign-in-notices
 NoDisplay=true
