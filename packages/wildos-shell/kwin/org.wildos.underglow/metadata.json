@@ -4,7 +4,7 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
         "Description": "Draws the taskbar underglow chosen in Settings along the top edge of the docked taskbar",

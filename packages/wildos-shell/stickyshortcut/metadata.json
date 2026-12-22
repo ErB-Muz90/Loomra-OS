@@ -3,6 +3,6 @@
         "Description": "Pressing Shift five times asks to turn on sticky keys, or turns them off, as on Windows",
         "EnabledByDefault": true,
         "License": "GPL",
-        "Name": "Wild OS sticky keys shortcut"
+        "Name": "Loomra OS sticky keys shortcut"
     }
 }

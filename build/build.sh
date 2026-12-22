@@ -52,7 +52,7 @@ OUT=/out
 SUITE=trixie
 VOLID=WILDOS
 VERSION=$(sed -n '1s/.*(\(.*\)).*/\1/p' "$SRC/packages/wildos-base/debian/changelog")
-ISO_NAME="wildos-${VERSION}-amd64.iso"
+ISO_NAME="loomra-os-${VERSION}-amd64.iso"
 KICKSECURE_KEY=/usr/share/keyrings/kicksecure-derivative.asc
 
 log() { printf '\n==> [%s] %s\n' "$(date +%T)" "$*"; }

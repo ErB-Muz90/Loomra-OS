@@ -3,6 +3,6 @@
         "Description": "Turns the keyboard light off after a while without typing or the pointer moving, and back on at the next key press",
         "EnabledByDefault": true,
         "License": "GPL",
-        "Name": "Wild OS keyboard light"
+        "Name": "Loomra OS keyboard light"
     }
 }

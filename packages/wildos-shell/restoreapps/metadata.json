@@ -3,6 +3,6 @@
         "Description": "Keeps the apps to restart at sign-in to the ones open now, so apps already closed don't come back after a power cut",
         "EnabledByDefault": true,
         "License": "GPL",
-        "Name": "Wild OS restart apps"
+        "Name": "Loomra OS restart apps"
     }
 }

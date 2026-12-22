@@ -3,6 +3,6 @@
         "Description": "Double-clicking a window's top or bottom edge makes it full height, as on Windows",
         "EnabledByDefault": true,
         "License": "GPL",
-        "Name": "Wild OS edge double-click"
+        "Name": "Loomra OS edge double-click"
     }
 }
