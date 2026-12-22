@@ -51,6 +51,7 @@ execute_after_dh_install:
 	# bare W is the Start button's other look, chosen in Settings > Taskbar.
 	install -Dm644 $(LOGO)/wild-os-icon.svg \
 		debian/wildos-branding/usr/share/icons/hicolor/scalable/apps/wildos.svg
+	ln -sf wildos.svg debian/wildos-branding/usr/share/icons/hicolor/scalable/apps/loomra.svg
 	install -Dm644 $(LOGO)/start-glyph.svg \
 		debian/wildos-branding/usr/share/icons/hicolor/scalable/apps/wildos-start.svg
 	install -Dm644 $(LOGO)/start-glyph-light.svg \

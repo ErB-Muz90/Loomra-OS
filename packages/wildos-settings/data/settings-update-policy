@@ -41,6 +41,11 @@ write() {
 }
 
 case "${1:-} ${2:-}" in
+    "install auto"|"channel stable"|"channel beta")
+        echo "Unavailable under Loomra update policy" >&2
+        exit 1 ;;
+esac
+case "${1:-} ${2:-}" in
     "auto on")
         write "$AUTO" 'APT::Periodic::Update-Package-Lists "1";
 APT::Periodic::Unattended-Upgrade "1";

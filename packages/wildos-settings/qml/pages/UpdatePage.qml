@@ -472,6 +472,7 @@ PageScroll {
             }
 
             UI.SettingRow {
+                visible: false
                 title: qsTr("Install updates automatically")
                 description: page.policy.autoInstall === true ? qsTr("Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.")
                     : qsTr("Wild OS finds updates and waits for you to install them.")
@@ -597,6 +598,7 @@ PageScroll {
             // Beta gets each new build as soon as it is made, before it is
             // promoted to Stable.
             UI.SettingRow {
+                visible: false
                 title: qsTr("Update channel")
                 description: qsTr("Stable gets tested releases. Recommended for most people.")
 

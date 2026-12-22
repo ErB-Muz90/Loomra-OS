@@ -1,6 +1,7 @@
 # Wild OS apps that do not come with Wild OS (Ganger). Signed with the
 # same key as updates. Nothing here is installed unless you choose it in
 # the Store.
+Enabled: no
 Types: deb
 URIs: https://dl.wildos.io/apps
 Suites: stable

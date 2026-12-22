@@ -89,45 +89,7 @@ QString notesCache()
 // The notes come from the update site, so they go the way apt goes there:
 // through Tor when Wild OS's source is a tor+https one, through apt's proxy
 // when it has one, and straight there otherwise.
-QNetworkProxy aptProxy()
-{
-    QFile sources(QStringLiteral("/etc/apt/sources.list.d/wildos.sources"));
-    if (sources.open(QIODevice::ReadOnly) && sources.readAll().contains("tor+http")) {
-        // apt-transport-tor's own default.
-        return QNetworkProxy(QNetworkProxy::Socks5Proxy, QStringLiteral("127.0.0.1"), 9050);
-    }
-    QProcess config;
-    config.start(QStringLiteral("apt-config"), {QStringLiteral("dump")});
-    if (!config.waitForFinished(3000) || config.exitCode() != 0) {
-        return QNetworkProxy(QNetworkProxy::NoProxy);
-    }
-    // apt's settings by key: "https", "https::deb.wildos.io", "http", ...
-    QHash<QString, QString> proxies;
-    static const QRegularExpression line(QStringLiteral("^Acquire::(https?)::Proxy(::deb\\.wildos\\.io)? \"(.*)\";$"));
-    const auto lines = QString::fromUtf8(config.readAllStandardOutput()).split(QLatin1Char('\n'));
-    for (const QString &text : lines) {
-        const auto match = line.match(text);
-        if (match.hasMatch()) {
-            proxies.insert(match.captured(1) + match.captured(2), match.captured(3));
-        }
-    }
-    // A proxy for this one host wins over the one for every https site,
-    // which wins over the http one apt also uses for https.
-    QString chosen;
-    for (const char *key : {"https::deb.wildos.io", "https", "http::deb.wildos.io", "http"}) {
-        chosen = proxies.value(QString::fromLatin1(key));
-        if (!chosen.isEmpty()) {
-            break;
-        }
-    }
-    const QUrl url(chosen);
-    if (chosen.isEmpty() || chosen.compare(QLatin1String("DIRECT"), Qt::CaseInsensitive) == 0 || !url.isValid() || url.host().isEmpty()) {
-        return QNetworkProxy(QNetworkProxy::NoProxy);
-    }
-    const bool socks = url.scheme().startsWith(QLatin1String("socks"));
-    return QNetworkProxy(socks ? QNetworkProxy::Socks5Proxy : QNetworkProxy::HttpProxy, url.host(), quint16(url.port(socks ? 1080 : 8080)),
-                         url.userName(), url.password());
-}
+
 
 // Debian rarely says a restart is needed (no /run/reboot-required without
 // update-notifier, and PackageKit only for a few packages), so Wild OS
@@ -1469,28 +1431,7 @@ void Updates::readInstalledBuild()
 
 void Updates::fetchNotes()
 {
-    QNetworkRequest request{QUrl(QStringLiteral("https://deb.wildos.io/notes.json"))};
-    request.setTransferTimeout(20000);
-    request.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::AlwaysNetwork);
-    m_network->setProxy(aptProxy());
-    QNetworkReply *reply = m_network->get(request);
-    connect(reply, &QNetworkReply::finished, this, [this, reply] {
-        reply->deleteLater();
-        // A failure keeps the notes Settings already has, or none, and the
-        // page then reads as it did before there were notes.
-        if (reply->error() != QNetworkReply::NoError) {
-            return;
-        }
-        const QByteArray json = reply->readAll();
-        if (readNotes(json)) {
-            QDir().mkpath(QFileInfo(notesCache()).path());
-            QSaveFile cache(notesCache());
-            if (cache.open(QIODevice::WriteOnly)) {
-                cache.write(json);
-                cache.commit();
-            }
-        }
-    });
+    // Loomra does not fetch upstream release notes.
 }
 
 bool Updates::readNotes(const QByteArray &json)

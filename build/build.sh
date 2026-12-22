@@ -16,6 +16,7 @@
 # /out/debs, without making an image.
 
 set -euo pipefail
+python3 -I "$(dirname "$(realpath "${BASH_SOURCE[0]}")")/../security/LoomraGuard.py" check
 
 # bash reads scripts as it executes them, so editing the checkout during a
 # build changes the running build. Work from a snapshot instead.

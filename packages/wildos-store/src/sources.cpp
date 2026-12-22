@@ -119,19 +119,6 @@ QVariantList Sources::list() const
     }
     // Wild OS's own repositories, which Wild OS keeps and updates itself.
     out << QVariantMap{
-        {QStringLiteral("name"), QStringLiteral("@wildos")},
-        {QStringLiteral("title"), QStringLiteral("Wild OS")},
-        {QStringLiteral("address"), QStringLiteral("deb.wildos.io")},
-        {QStringLiteral("comment"), tr("Wild OS itself, the apps we make and their updates")},
-        {QStringLiteral("kind"), QStringLiteral("system")},
-        {QStringLiteral("enabled"), true},
-        {QStringLiteral("locked"), true},
-        {QStringLiteral("removable"), false},
-        {QStringLiteral("apps"), int(catalog->wildosApps().size())},
-        {QStringLiteral("only"), -1},
-        {QStringLiteral("installed"), -1},
-    };
-    out << QVariantMap{
         {QStringLiteral("name"), QStringLiteral("@debian")},
         {QStringLiteral("title"), QStringLiteral("Debian")},
         {QStringLiteral("address"), QStringLiteral("deb.debian.org")},
