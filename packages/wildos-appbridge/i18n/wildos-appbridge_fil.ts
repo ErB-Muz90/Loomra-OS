@@ -16,12 +16,12 @@
             <translation>Walang sapat na libreng espasyo. Kailangan nito ng %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Hindi makapagsulat ang Wild OS sa folder na Applications sa iyong Home folder.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Hindi makapagsulat ang Loomra OS sa folder na Applications sa iyong Home folder.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Hindi ito maidagdag ng Wild OS sa Start.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Hindi ito maidagdag ng Loomra OS sa Start.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Hindi Windows program ang file na ito, o sira ito. Tingnan kung saan ito galing at i-download itong muli.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>May Windows 11 Home ang PC na ito, na hindi pa makapagpatakbo ng mga Windows app sa Wild OS. Ginagamit ng upgrade ng Microsoft sa Windows 11 Pro ang lisensya ng PC na ito, o gamitin ang bersyon ng Wild OS o ang Office sa web.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>May Windows 11 Home ang PC na ito, na hindi pa makapagpatakbo ng mga Windows app sa Loomra OS. Ginagamit ng upgrade ng Microsoft sa Windows 11 Pro ang lisensya ng PC na ito, o gamitin ang bersyon ng Loomra OS o ang Office sa web.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Maaaring hindi tumakbo nang perpekto</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Hindi tatakbo sa Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Hindi tatakbo sa Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Hindi pa nasusubukan</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Sinubukan na ng Wild OS ang app na ito</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Sinubukan na ng Loomra OS ang app na ito</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Hindi ito tatakbo sa PC na ito</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Hindi pa nasusubukan ng Wild OS ang app na ito</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Hindi pa nasusubukan ng Loomra OS ang app na ito</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Mag-install lang ng mga app na pinagkakatiwalaan mo</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>Pinakamahusay ang %1 bilang Wild OS app. Native na gumagana ang mga tawag, pagbabahagi ng screen at mga notification, at agad itong nagsisimula nang walang Windows mode.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>Pinakamahusay ang %1 bilang Loomra OS app. Native na gumagana ang mga tawag, pagbabahagi ng screen at mga notification, at agad itong nagsisimula nang walang Windows mode.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>I-install ang %1 bilang Wild OS app (inirerekomenda)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>I-install ang %1 bilang Loomra OS app (inirerekomenda)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>Ginawa ang %1 para sa ibang uri ng processor, kaya hindi ito tatakbo sa PC na ito. I-download na lang ang bersyong may markang x86_64 o amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Naka-set up ang PC na ito para hindi makatakbo ang mga program mula sa iyong Home folder, bilang setting sa seguridad. Hindi ito iiwasan ng Wild OS. Mag-install ng mga app mula sa Store, o magtanong sa namamahala ng PC na ito.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Naka-set up ang PC na ito para hindi makatakbo ang mga program mula sa iyong Home folder, bilang setting sa seguridad. Hindi ito iiwasan ng Loomra OS. Mag-install ng mga app mula sa Store, o magtanong sa namamahala ng PC na ito.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

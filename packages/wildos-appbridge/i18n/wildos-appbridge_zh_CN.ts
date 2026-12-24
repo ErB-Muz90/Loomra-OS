@@ -16,12 +16,12 @@
             <translation>可用空间不足。需要 %1 MB。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS 无法写入主文件夹中的 Applications 文件夹。</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS 无法写入主文件夹中的 Applications 文件夹。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS 无法将其添加到“开始”。</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS 无法将其添加到“开始”。</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>此文件不是 Windows 程序，或已损坏。请检查文件来源并重新下载。</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>此电脑使用的是 Windows 11 家庭版，暂时无法在 Wild OS 上运行 Windows 应用。Microsoft 提供的升级到 Windows 11 专业版会使用这台电脑的许可证，你也可以使用 Wild OS 版本或 Office 网页版。</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>此电脑使用的是 Windows 11 家庭版，暂时无法在 Loomra OS 上运行 Windows 应用。Microsoft 提供的升级到 Windows 11 专业版会使用这台电脑的许可证，你也可以使用 Loomra OS 版本或 Office 网页版。</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>可能无法完美运行</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>无法在 Wild OS 上运行</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>无法在 Loomra OS 上运行</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>尚未测试</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS 已测试此应用</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS 已测试此应用</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>无法在此电脑上运行</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS 尚未测试此应用</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS 尚未测试此应用</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>请仅安装你信任的应用</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 作为 Wild OS 应用效果最佳。通话、屏幕共享和通知均可原生使用，并且无需 Windows 模式即可立即启动。</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 作为 Loomra OS 应用效果最佳。通话、屏幕共享和通知均可原生使用，并且无需 Windows 模式即可立即启动。</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>将 %1 安装为 Wild OS 应用（推荐）</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>将 %1 安装为 Loomra OS 应用（推荐）</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 是为其他类型的处理器制作的，因此无法在此电脑上运行。请改为下载标有 x86_64 或 amd64 的版本。</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>出于安全设置，这台电脑不允许从主文件夹运行程序。Wild OS 不会绕过此设置。请从 Store 安装应用，或询问这台电脑的管理员。</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>出于安全设置，这台电脑不允许从主文件夹运行程序。Loomra OS 不会绕过此设置。请从 Store 安装应用，或询问这台电脑的管理员。</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

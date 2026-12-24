@@ -16,12 +16,12 @@
             <translation>لا توجد مساحة خالية كافية. يحتاج إلى %1 ميغابايت.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>تعذر على Wild OS الكتابة في المجلد Applications في المجلد الرئيسي.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>تعذر على Loomra OS الكتابة في المجلد Applications في المجلد الرئيسي.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>تعذر على Wild OS إضافته إلى ابدأ.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>تعذر على Loomra OS إضافته إلى ابدأ.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>هذا الملف ليس برنامج Windows أو أنه تالف. تحقق من مصدره ونزّله مرة أخرى.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>يعمل على هذا الكمبيوتر Windows 11 Home، ولا يمكنه تشغيل تطبيقات Windows على Wild OS حتى الآن. تستخدم ترقية Microsoft إلى Windows 11 Pro ترخيص هذا الكمبيوتر، أو استخدم إصدار Wild OS أو Office على الويب.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>يعمل على هذا الكمبيوتر Windows 11 Home، ولا يمكنه تشغيل تطبيقات Windows على Loomra OS حتى الآن. تستخدم ترقية Microsoft إلى Windows 11 Pro ترخيص هذا الكمبيوتر، أو استخدم إصدار Loomra OS أو Office على الويب.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>قد لا يعمل بشكل مثالي</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>لن يعمل على Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>لن يعمل على Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>لم يُختبر بعد</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>اختبر Wild OS هذا التطبيق</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>اختبر Loomra OS هذا التطبيق</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>لا يمكنه العمل على هذا الكمبيوتر</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>لم يختبر Wild OS هذا التطبيق بعد</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>لم يختبر Loomra OS هذا التطبيق بعد</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>ثبّت التطبيقات التي تثق بها فقط</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>يعمل %1 بأفضل شكل كتطبيق Wild OS. تعمل المكالمات ومشاركة الشاشة والإشعارات بشكل أصلي، ويبدأ فورًا دون وضع Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>يعمل %1 بأفضل شكل كتطبيق Loomra OS. تعمل المكالمات ومشاركة الشاشة والإشعارات بشكل أصلي، ويبدأ فورًا دون وضع Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>تثبيت %1 كتطبيق Wild OS (موصى به)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>تثبيت %1 كتطبيق Loomra OS (موصى به)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 مصمم لنوع مختلف من المعالجات، لذلك لا يمكنه العمل على هذا الكمبيوتر. نزّل الإصدار الذي يحمل x86_64 أو amd64 بدلًا منه.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>تم إعداد هذا الكمبيوتر بحيث لا يمكن تشغيل البرامج من المجلد الرئيسي، كإعداد أمان. لن يتحايل Wild OS على ذلك. ثبّت التطبيقات من Store، أو اسأل من يدير هذا الكمبيوتر.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>تم إعداد هذا الكمبيوتر بحيث لا يمكن تشغيل البرامج من المجلد الرئيسي، كإعداد أمان. لن يتحايل Loomra OS على ذلك. ثبّت التطبيقات من Store، أو اسأل من يدير هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

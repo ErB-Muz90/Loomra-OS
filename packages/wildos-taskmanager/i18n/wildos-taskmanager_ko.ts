@@ -116,8 +116,8 @@
             <translation>이름을 확인한 후 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS에서 "%1"을(를) 찾을 수 없습니다. 이름을 확인한 후 다시 시도하세요.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS에서 "%1"을(를) 찾을 수 없습니다. 이름을 확인한 후 다시 시도하세요.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS 바탕 화면</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS 바탕 화면</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>백그라운드 프로세스</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS 프로세스</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS 프로세스</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>"%1"과(와) 일치하는 실행 중인 항목이 없습니다.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS가 실행되는 데 사용하는 항목입니다. 끝내면 다시 시작할 때까지 시스템 일부가 작동하지 않을 수 있습니다.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS가 실행되는 데 사용하는 항목입니다. 끝내면 다시 시작할 때까지 시스템 일부가 작동하지 않을 수 있습니다.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>새 작업 만들기</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>프로그램 이름을 입력하면 Wild OS에서 열어 줍니다.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>프로그램 이름을 입력하면 Loomra OS에서 열어 줍니다.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>시스템 모니터 서비스</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS 바탕 화면</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS 바탕 화면</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>시스템</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>이 서비스를 변경하려면 Wild OS에 관리자 권한이 필요합니다.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>이 서비스를 변경하려면 Loomra OS에 관리자 권한이 필요합니다.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>"%1"과(와) 일치하는 서비스가 없습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS에서 서비스 목록을 읽지 못했습니다.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS에서 서비스 목록을 읽지 못했습니다.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>숫자와 그래프가 바뀌는 빈도</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Wild OS 프로세스 표시</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Loomra OS 프로세스 표시</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>"%1"과(와) 일치하는 시작 앱이 없습니다.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>로그인할 때 시작되는 앱이 없습니다. Wild OS와 함께 시작하도록 설정한 앱이 여기에 표시됩니다.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>로그인할 때 시작되는 앱이 없습니다. Loomra OS와 함께 시작하도록 설정한 앱이 여기에 표시됩니다.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>디스크(Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>디스크(Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>아니요</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Wild OS에서 열기</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Loomra OS에서 열기</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>시스템</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS 자체의 코어와 드라이버</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS 자체의 코어와 드라이버</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

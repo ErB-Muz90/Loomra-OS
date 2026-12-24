@@ -225,8 +225,8 @@
             <translation>Unitat externa</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Això és un llapis d'instal·lació de Wild OS, per tant no pot contenir còpies de seguretat.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Això és un llapis d'instal·lació de Loomra OS, per tant no pot contenir còpies de seguretat.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>La teva contrasenya de còpia de seguretat</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Les teves còpies de seguretat estan xifrades amb aquesta contrasenya. Es desa al teu clauer, de manera que Còpia de seguretat no la demana mai. Però si perds el clauer, per exemple en canviar de PC o reinstal·lar, necessitaràs aquesta contrasenya per recuperar els teus fitxers. Ningú pot obrir les teves còpies de seguretat sense ella, ni tan sols Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Les teves còpies de seguretat estan xifrades amb aquesta contrasenya. Es desa al teu clauer, de manera que Còpia de seguretat no la demana mai. Però si perds el clauer, per exemple en canviar de PC o reinstal·lar, necessitaràs aquesta contrasenya per recuperar els teus fitxers. Ningú pot obrir les teves còpies de seguretat sense ella, ni tan sols Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>La còpia de seguretat s'ha aturat.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>No s'ha pogut iniciar l'eina de còpia de seguretat que ve amb Wild OS. Instal·lar les últimes actualitzacions pot solucionar-ho.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>No s'ha pogut iniciar l'eina de còpia de seguretat que ve amb Loomra OS. Instal·lar les últimes actualitzacions pot solucionar-ho.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>S'està demanant crear la carpeta de Còpia de seguretat a la unitat</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS no pot escriure en aquesta unitat. Fes servir una unitat formatada per a Windows o Mac (exFAT), o permet que Còpia de seguretat creï la seva carpeta.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS no pot escriure en aquesta unitat. Fes servir una unitat formatada per a Windows o Mac (exFAT), o permet que Còpia de seguretat creï la seva carpeta.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

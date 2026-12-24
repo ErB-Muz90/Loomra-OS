@@ -108,8 +108,8 @@
             <translation>Αποθήκευση</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Τι λειτουργεί στο Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Τι λειτουργεί στο Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Μη διαθέσιμο</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Το Cooler λειτουργεί με ψύκτρες NZXT Kraken που έχουν οθόνη.&lt;/b&gt; Άλλες μάρκες δεν υποστηρίζονται ακόμη. Αποτελεί μέρος του Wild OS, βασίζεται σε προγράμματα οδήγησης ανοιχτού κώδικα και δεν κατασκευάζεται ούτε εγκρίνεται από την NZXT. Το Kraken είναι εμπορικό σήμα της NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Το Cooler λειτουργεί με ψύκτρες NZXT Kraken που έχουν οθόνη.&lt;/b&gt; Άλλες μάρκες δεν υποστηρίζονται ακόμη. Αποτελεί μέρος του Loomra OS, βασίζεται σε προγράμματα οδήγησης ανοιχτού κώδικα και δεν κατασκευάζεται ούτε εγκρίνεται από την NZXT. Το Kraken είναι εμπορικό σήμα της NZXT.</translation>
         </message>
     </context>
     <context>
@@ -944,8 +944,8 @@
             <translation>Κάθε φως σε αυτόν τον υπολογιστή, όπως φαίνεται τώρα. Ένα εφέ εκτελείται σε όλα.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Ένα εξάρτημα που το Wild OS βλέπει αλλά δεν ελέγχει. Τα φώτα του μένουν όπως είναι.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Ένα εξάρτημα που το Loomra OS βλέπει αλλά δεν ελέγχει. Τα φώτα του μένουν όπως είναι.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -984,16 +984,16 @@
             <translation>Αυτό διαρκεί λίγα δευτερόλεπτα.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Το OpenRGB, μέσω του οποίου το Wild OS ρυθμίζει τα φώτα, δεν ξεκίνησε. Απενεργοποιήστε και ενεργοποιήστε ξανά τον φωτισμό στις Ρυθμίσεις.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Το OpenRGB, μέσω του οποίου το Loomra OS ρυθμίζει τα φώτα, δεν ξεκίνησε. Απενεργοποιήστε και ενεργοποιήστε ξανά τον φωτισμό στις Ρυθμίσεις.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Το Wild OS ρυθμίζει τα φώτα μέσω του OpenRGB, το οποίο δεν είναι εγκατεστημένο ή δεν εκτελείται σε αυτόν τον υπολογιστή. Το Cooler δεν αγγίζει κανένα φως χωρίς αυτό.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Το Loomra OS ρυθμίζει τα φώτα μέσω του OpenRGB, το οποίο δεν είναι εγκατεστημένο ή δεν εκτελείται σε αυτόν τον υπολογιστή. Το Cooler δεν αγγίζει κανένα φως χωρίς αυτό.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Κανένα εξάρτημα αυτού του υπολογιστή που μπορεί το Wild OS να ελέγξει με ασφάλεια δεν έχει φώτα. Τα φώτα στη μνήμη και στις περισσότερες κάρτες γραφικών αφήνονται σκόπιμα ως έχουν: προσπελαύνονται μέσω σύνδεσης μέσα στον υπολογιστή όπου ένα λάθος μήνυμα μπορεί να προκαλέσει βλάβη στο υλικό.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Κανένα εξάρτημα αυτού του υπολογιστή που μπορεί το Loomra OS να ελέγξει με ασφάλεια δεν έχει φώτα. Τα φώτα στη μνήμη και στις περισσότερες κάρτες γραφικών αφήνονται σκόπιμα ως έχουν: προσπελαύνονται μέσω σύνδεσης μέσα στον υπολογιστή όπου ένα λάθος μήνυμα μπορεί να προκαλέσει βλάβη στο υλικό.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1008,8 +1008,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Κάθε εξάρτημα λέει στο Wild OS ποιες ζώνες έχει και πόσα φώτα έχει καθεμία. Σχεδιάζονται εδώ ως λωρίδες, δακτύλιοι και μεμονωμένα φώτα, όχι ως χάρτης του πού βρίσκονται.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Κάθε εξάρτημα λέει στο Loomra OS ποιες ζώνες έχει και πόσα φώτα έχει καθεμία. Σχεδιάζονται εδώ ως λωρίδες, δακτύλιοι και μεμονωμένα φώτα, όχι ως χάρτης του πού βρίσκονται.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1188,12 +1188,12 @@
             <translation>Ορατό, χωρίς έλεγχο</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Το Wild OS βλέπει ότι αυτό το εξάρτημα υπάρχει, αλλά δεν ελέγχει τα φώτα του. Προσπελαύνονται μέσω σύνδεσης μέσα στον υπολογιστή όπου ένα λάθος μήνυμα μπορεί να προκαλέσει βλάβη στο υλικό, γι' αυτό το Cooler δεν τη χρησιμοποιεί ποτέ και αφήνει αυτά τα φώτα ακριβώς όπως είναι.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Το Loomra OS βλέπει ότι αυτό το εξάρτημα υπάρχει, αλλά δεν ελέγχει τα φώτα του. Προσπελαύνονται μέσω σύνδεσης μέσα στον υπολογιστή όπου ένα λάθος μήνυμα μπορεί να προκαλέσει βλάβη στο υλικό, γι' αυτό το Cooler δεν τη χρησιμοποιεί ποτέ και αφήνει αυτά τα φώτα ακριβώς όπως είναι.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Το Wild OS βλέπει ότι αυτό το εξάρτημα υπάρχει, αλλά δεν έχει ασφαλή τρόπο να ρυθμίσει τα φώτα του, γι' αυτό το Cooler τα αφήνει ακριβώς όπως είναι.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Το Loomra OS βλέπει ότι αυτό το εξάρτημα υπάρχει, αλλά δεν έχει ασφαλή τρόπο να ρυθμίσει τα φώτα του, γι' αυτό το Cooler τα αφήνει ακριβώς όπως είναι.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1340,8 +1340,8 @@
             <translation>Κάντε κλικ σε μία για να τη στείλετε στο ψυκτικό</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Εμφάνιση του λογοτύπου Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Εμφάνιση του λογοτύπου Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

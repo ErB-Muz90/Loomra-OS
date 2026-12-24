@@ -6,7 +6,7 @@ import "timer.js" as AutoTriggerTimer
 
 // A large glass choice on the power screen: line icon over a one-line label.
 // The action the screen was opened for is the primary one and carries the
-// accent, the way a chosen card does everywhere else in Wild OS.
+// accent, the way a chosen card does everywhere else in Loomra OS.
 T.AbstractButton {
     id: control
 

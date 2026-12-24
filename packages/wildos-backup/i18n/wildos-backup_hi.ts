@@ -225,8 +225,8 @@
             <translation>बाहरी ड्राइव</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>यह Wild OS इंस्टॉलर स्टिक है, इसलिए इसमें बैकअप नहीं रखे जा सकते।</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>यह Loomra OS इंस्टॉलर स्टिक है, इसलिए इसमें बैकअप नहीं रखे जा सकते।</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>आपका बैकअप पासवर्ड</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>आपके बैकअप इस पासवर्ड से एन्क्रिप्ट किए गए हैं। यह आपकी कीरिंग में सहेजा गया है, इसलिए बैकअप कभी इसे नहीं माँगता। लेकिन अगर आपकी कीरिंग खो जाए, जैसे नए PC पर जाने या दोबारा इंस्टॉल करने पर, तो अपनी फ़ाइलें वापस पाने के लिए आपको यह पासवर्ड चाहिए होगा। इसके बिना कोई भी आपके बैकअप नहीं खोल सकता, Wild OS भी नहीं।</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>आपके बैकअप इस पासवर्ड से एन्क्रिप्ट किए गए हैं। यह आपकी कीरिंग में सहेजा गया है, इसलिए बैकअप कभी इसे नहीं माँगता। लेकिन अगर आपकी कीरिंग खो जाए, जैसे नए PC पर जाने या दोबारा इंस्टॉल करने पर, तो अपनी फ़ाइलें वापस पाने के लिए आपको यह पासवर्ड चाहिए होगा। इसके बिना कोई भी आपके बैकअप नहीं खोल सकता, Loomra OS भी नहीं।</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>बैकअप रोक दिया गया था।</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OS के साथ आने वाला बैकअप टूल शुरू नहीं किया जा सका। नवीनतम अपडेट इंस्टॉल करने से यह ठीक हो सकता है।</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OS के साथ आने वाला बैकअप टूल शुरू नहीं किया जा सका। नवीनतम अपडेट इंस्टॉल करने से यह ठीक हो सकता है।</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>ड्राइव पर बैकअप का फ़ोल्डर बनाने की अनुमति माँगी जा रही है</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS इस ड्राइव पर नहीं लिख सकता। Windows या Mac के लिए फ़ॉर्मैट की गई ड्राइव (exFAT) का उपयोग करें, या बैकअप को अपना फ़ोल्डर बनाने दें।</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS इस ड्राइव पर नहीं लिख सकता। Windows या Mac के लिए फ़ॉर्मैट की गई ड्राइव (exFAT) का उपयोग करें, या बैकअप को अपना फ़ोल्डर बनाने दें।</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

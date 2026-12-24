@@ -7,13 +7,13 @@
   <summary>Type commands for your computer to run</summary>
   <description>
     <p>
-      Terminal is the Wild OS command line, laid out like Windows Terminal:
+      Terminal is the Loomra OS command line, laid out like Windows Terminal:
       tabs in the title bar with a menu of profiles beside them, split
-      panes, and settings that look and work like the rest of Wild OS.
+      panes, and settings that look and work like the rest of Loomra OS.
     </p>
     <p>
       It opens with the Homebrew colour scheme, green on black, in Cascadia
-      Mono, and also comes with the Wild OS, Campbell, One Half and
+      Mono, and also comes with the Loomra OS, Campbell, One Half and
       Solarized schemes.
     </p>
   </description>
@@ -27,9 +27,9 @@
     <binary>wildos-terminal</binary>
   </provides>
   <pkgname>wildos-terminal</pkgname>
-  <url type="homepage">https://wildos.io</url>
+  <url type="homepage">https://github.com/ErB-Muz90/Loomra-OS</url>
   <developer id="io.wildos">
-    <name>Wild OS</name>
+    <name>Loomra OS</name>
   </developer>
   <screenshots>
     <screenshot type="default">

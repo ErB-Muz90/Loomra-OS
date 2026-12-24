@@ -11,7 +11,7 @@ import WildOS.UI as UI
 // left, a live speed graph under the part already done, the speed and the
 // items left, the file being copied now, then Fewer details, Pause and
 // Cancel. Every KIO app reports its jobs here (Files, Dolphin, the desktop,
-// downloads in KDE apps), so this is the one copy window of Wild OS. In a
+// downloads in KDE apps), so this is the one copy window of Loomra OS. In a
 // pop-up it has a title bar; the notification's cross over it hides the
 // pop-up while the copy carries on in the notification list.
 ColumnLayout {
@@ -126,7 +126,7 @@ ColumnLayout {
         }
         const parts = path.startsWith(home + "/") ? [qsTr("Home")].concat(path.slice(home.length + 1).split("/"))
             : path.startsWith("//") ? path.split("/").filter(p => p.length > 0)
-            : ["Wild OS"].concat(path.split("/").filter(p => p.length > 0));
+            : ["Loomra OS"].concat(path.split("/").filter(p => p.length > 0));
         return parts.join(" › ");
     }
 
@@ -135,7 +135,7 @@ ColumnLayout {
             return qsTr("Home");
         }
         const name = path.substring(path.lastIndexOf("/") + 1);
-        return name.length > 0 ? name : "Wild OS";
+        return name.length > 0 ? name : "Loomra OS";
     }
 
     function size(bytes: real): string {

@@ -122,7 +122,7 @@ Page {
     }
 
     // Windows itself comes from Microsoft's page in the browser: there is
-    // no documented way for Wild OS to fetch it.
+    // no documented way for Loomra OS to fetch it.
     Banner {
         visible: page.waitingForWindows
         tone: page.problem.kind === "iso-refused" ? "warning" : "accent"
@@ -166,7 +166,7 @@ Page {
         visible: !page.waitingForWindows && !page.status.notice && !page.offline
         iconName: "monitor"
         title: qsTr("Carry on while it works")
-        text: qsTr("Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.")
+        text: qsTr("Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.")
     }
 
     FileDialog {

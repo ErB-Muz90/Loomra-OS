@@ -1,5 +1,5 @@
 /* A network monitor that always reports no network, for Work offline in
- * Wild OS Mail (src/workoffline.cpp). Nothing uses it unless asked for it
+ * Loomra OS Mail (src/workoffline.cpp). Nothing uses it unless asked for it
  * by name: Mail points evolution-data-server's network-monitor-gio-name
  * setting at it, and the calendars and address books EDS keeps then stay
  * offline, with changes saved on this PC until Mail goes back online. Its

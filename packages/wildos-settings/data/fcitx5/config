@@ -1,5 +1,5 @@
-# Fcitx 5 as Wild OS runs it: KWin owns the keyboard layouts and the keys
-# that switch them (Windows key + Space), and Wild OS turns the typing method
+# Fcitx 5 as Loomra OS runs it: KWin owns the keyboard layouts and the keys
+# that switch them (Windows key + Space), and Loomra OS turns the typing method
 # on and off with the layout. So Fcitx's own switching keys are all empty,
 # its pop-ups about the method in use stay hidden, and one state is shared by
 # every window, as a KWin layout is.

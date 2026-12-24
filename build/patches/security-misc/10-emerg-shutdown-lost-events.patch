@@ -5,7 +5,7 @@
    }
  
 +  /*
-+   * Wild OS: start-up replays an event for every device at once, and a
++   * Loomra OS: start-up replays an event for every device at once, and a
 +   * desktop signing in adds more. The default receive buffer overflowed in
 +   * those bursts and events were dropped; 16 MiB holds a start-up's worth.
 +   */
@@ -24,7 +24,7 @@
        len = recvmsg(ns, &msg, 0);
        if (len == -1) {
 +        /*
-+         * Wild OS: ENOBUFS only means events were dropped in a burst, not
++         * Loomra OS: ENOBUFS only means events were dropped in a burst, not
 +         * that a drive went away, and powering off for it cut the power on
 +         * laptops at start-up and sign-in. A dropped event could have been
 +         * the removal itself, so the watched devices are looked for

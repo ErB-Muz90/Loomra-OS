@@ -3,7 +3,7 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // One check on the Anti-cheat page (AcNeeds.dc): its mark, what it is, its
-// state in words, and Fix when Wild OS can help with it. A description with
+// state in words, and Fix when Loomra OS can help with it. A description with
 // bold words in it (the one-time code on AcWaiting.dc) goes in
 // richDescription instead, under the title.
 UI.SettingRow {

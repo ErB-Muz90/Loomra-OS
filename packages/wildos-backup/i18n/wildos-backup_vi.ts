@@ -225,8 +225,8 @@
             <translation>Ổ đĩa ngoài</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Đây là USB cài đặt Wild OS nên không thể chứa bản sao lưu.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Đây là USB cài đặt Loomra OS nên không thể chứa bản sao lưu.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Mật khẩu sao lưu của bạn</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Bản sao lưu của bạn được mã hóa bằng mật khẩu này. Mật khẩu được lưu trong chuỗi khóa nên Sao lưu không bao giờ hỏi. Nhưng nếu mất chuỗi khóa, ví dụ khi bạn chuyển sang PC mới hoặc cài đặt lại, bạn sẽ cần mật khẩu này để lấy lại tệp. Không ai có thể mở bản sao lưu của bạn nếu không có mật khẩu, kể cả Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Bản sao lưu của bạn được mã hóa bằng mật khẩu này. Mật khẩu được lưu trong chuỗi khóa nên Sao lưu không bao giờ hỏi. Nhưng nếu mất chuỗi khóa, ví dụ khi bạn chuyển sang PC mới hoặc cài đặt lại, bạn sẽ cần mật khẩu này để lấy lại tệp. Không ai có thể mở bản sao lưu của bạn nếu không có mật khẩu, kể cả Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Bản sao lưu đã bị dừng.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Không thể khởi động công cụ sao lưu đi kèm Wild OS. Cài đặt các bản cập nhật mới nhất có thể khắc phục.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Không thể khởi động công cụ sao lưu đi kèm Loomra OS. Cài đặt các bản cập nhật mới nhất có thể khắc phục.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Đang yêu cầu tạo thư mục của Sao lưu trên ổ đĩa</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS không thể ghi vào ổ đĩa này. Hãy dùng ổ đĩa được định dạng cho Windows hoặc Mac (exFAT), hoặc cho phép Sao lưu tạo thư mục của nó.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS không thể ghi vào ổ đĩa này. Hãy dùng ổ đĩa được định dạng cho Windows hoặc Mac (exFAT), hoặc cho phép Sao lưu tạo thư mục của nó.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

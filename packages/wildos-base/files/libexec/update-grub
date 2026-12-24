@@ -1,9 +1,9 @@
 #!/bin/sh
-# update-grub for Wild OS, in place of Debian's, which wildos-base diverts to
+# update-grub for Loomra OS, in place of Debian's, which wildos-base diverts to
 # /usr/sbin/update-grub.debian.
 #
 # Debian's grub-mkconfig writes grub.cfg.new and then copies it over
-# grub.cfg in place. Wild OS runs it from many places: each Wild OS package
+# grub.cfg in place. Loomra OS runs it from many places: each Loomra OS package
 # during an update, the restore point tidy after it, the driver check, the
 # reset copy, Settings. Two runs at once share grub.cfg.new, and the first
 # to finish copies the other's half-written file over grub.cfg: a menu with

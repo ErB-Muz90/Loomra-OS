@@ -89,7 +89,7 @@ entry=$(windows_entry)
 if [ -n "$entry" ]; then
     {
         echo '#!/bin/sh'
-        echo '# Written by the Wild OS installer: Windows on this computer.'
+        echo '# Written by the Loomra OS installer: Windows on this computer.'
         echo "cat <<'END'"
         echo "$entry"
         echo 'END'
@@ -99,7 +99,7 @@ fi
 
 # Another system on this PC (Windows, or another Linux with its own boot
 # loader) means the start-up manager shows at every start, with its
-# countdown to Wild OS, rather than only while Space is held: otherwise the
+# countdown to Loomra OS, rather than only while Space is held: otherwise the
 # other system seems to have gone. Settings > System > Start-up disk can put
 # it back to Space only.
 if [ -x "$root/usr/lib/wildos/startup-manager" ] && [ -d /sys/firmware/efi ]; then
@@ -113,17 +113,17 @@ if [ -x "$root/usr/lib/wildos/startup-manager" ] && [ -d /sys/firmware/efi ]; th
 fi
 
 # SDDM reads /etc/sddm.conf after sddm.conf.d, so anything there would
-# override first-boot setup's session (99-wildos-setup.conf). Wild OS sets
+# override first-boot setup's session (99-wildos-setup.conf). Loomra OS sets
 # SDDM up through sddm.conf.d only.
 rm -f "$root/etc/sddm.conf"
 
-# No account exists yet: the first start opens the Wild OS setup session,
+# No account exists yet: the first start opens the Loomra OS setup session,
 # which makes one. This marker turns it on.
 install -d "$root/var/lib/wildos"
 : > "$root/var/lib/wildos/first-boot-setup"
 
 # Calamares clears the system partition's crypttab options when /boot is not
-# encrypted, which is Wild OS's layout; put back TRIM and the faster
+# encrypted, which is Loomra OS's layout; put back TRIM and the faster
 # encryption settings (wildos-base's crypttab-speed) before the start-up image
 # copies crypttab.
 if [ -x "$root/usr/libexec/wildos/crypttab-speed" ]; then

@@ -53,7 +53,7 @@
  * out, in Settings, at most once per boot:
  *
  * - An account that signs in automatically with no key kept: it turned
- *   automatic sign-in on before Wild OS kept keys, and nobody would guess
+ *   automatic sign-in on before Loomra OS kept keys, and nobody would guess
  *   that turning it off and on again fixes it. The same for a PIN saved
  *   before the sign-in screen took PINs, and a finger set up before keys
  *   were kept for fingers, until the password is typed once.

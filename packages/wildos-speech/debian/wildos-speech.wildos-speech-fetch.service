@@ -1,5 +1,5 @@
 [Unit]
-Description=Download the Kokoro voices for Wild OS's speech
+Description=Download the Kokoro voices for Loomra OS's speech
 Documentation=file:///usr/libexec/wildos/speech-fetch
 ConditionKernelCommandLine=!rd.live.image
 ConditionKernelCommandLine=!wildos.mode=recovery

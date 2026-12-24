@@ -1,5 +1,5 @@
-Description: The Wild OS installer window: a glass sheet, steps without a page, progress for QML
- Three changes to the Calamares shell that the Wild OS installer design
+Description: The Loomra OS installer window: a glass sheet, steps without a page, progress for QML
+ Three changes to the Calamares shell that the Loomra OS installer design
  needs.
  .
  Sheet mode. With windowExpanding: fullscreen and a productWallpaper in
@@ -27,7 +27,7 @@ Description: The Wild OS installer window: a glass sheet, steps without a page, 
  answers for the jobs. ExecutionViewStep stores each install module's share
  of the overall progress (execModuleWeights), so the install page can show
  which stage is running without showing job names.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/src/calamares/CalamaresApplication.cpp

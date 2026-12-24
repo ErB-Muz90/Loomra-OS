@@ -424,7 +424,7 @@ CatalogData buildCatalog(const BuildInput &in)
             aliases.insert(r.flatpakId.toLower(), it.key());
         }
         // There are no download counts in either catalogue. An app packaged
-        // both by Wild OS and on Flathub is almost always a well known one,
+        // both by Loomra OS and on Flathub is almost always a well known one,
         // so that stands in for popularity.
         if (r.apt && r.flat) {
             r.quality += 4;
@@ -489,7 +489,7 @@ QString catalogLanguage()
     return languages.isEmpty() ? QLocale::system().name() : QString(languages.first()).replace(QLatin1Char('-'), QLatin1Char('_'));
 }
 
-// Every file the Wild OS catalogue is read from, by path, size and time.
+// Every file the Loomra OS catalogue is read from, by path, size and time.
 QString osInputs()
 {
     QCryptographicHash hash(QCryptographicHash::Sha1);
@@ -875,7 +875,7 @@ void Catalog::loadOsPool()
         // PackageKit's refresh often finds nothing new; reading the same
         // files again would only rebuild the same catalogue.
         if (m_osLoaded && inputs == m_osInputs) {
-            qCInfo(lcStore) << "timing: Wild OS catalogue unchanged, not read again (checked in" << storeClock() - began << "ms)";
+            qCInfo(lcStore) << "timing: Loomra OS catalogue unchanged, not read again (checked in" << storeClock() - began << "ms)";
             return;
         }
         auto pool = new AppStream::Pool;
@@ -883,7 +883,7 @@ void Catalog::loadOsPool()
         // Flathub is read separately so each app knows where it came from.
         pool->setFlags(AppStream::Pool::Flags(AppStream::Pool::FlagLoadOsCatalog | AppStream::Pool::FlagLoadOsMetainfo));
         connect(pool, &AppStream::Pool::loadFinished, this, [this, pool, began, inputs](bool) {
-            qCInfo(lcStore) << "timing: Wild OS catalogue loaded at" << storeClock() << "ms, took" << storeClock() - began << "ms" << pool->lastError();
+            qCInfo(lcStore) << "timing: Loomra OS catalogue loaded at" << storeClock() << "ms, took" << storeClock() - began << "ms" << pool->lastError();
             m_osPool = sharedPool(pool);
             m_osInputs = inputs;
             m_osLoaded = true;
@@ -2384,7 +2384,7 @@ QVariantMap Catalog::installedOutside(const QString &text) const
     });
     for (const KService::Ptr &service : services) {
         const QString id = service->desktopEntryName();
-        // Wild OS's own apps and Windows mode's are Settings' already, and
+        // Loomra OS's own apps and Windows mode's are Settings' already, and
         // Start sends those there itself.
         if (id.startsWith(QLatin1String("org.wildos.")) || id.startsWith(QLatin1String("wildos-"))
             || !service->property<QString>(QStringLiteral("X-Flatpak")).isEmpty() || !keyFor(id).isEmpty()) {
@@ -2457,7 +2457,7 @@ void Catalog::scheduleRun()
 
 void Catalog::runNext()
 {
-    // Wild OS packages and Flathub apps go through different systems, so one
+    // Loomra OS packages and Flathub apps go through different systems, so one
     // of each can run at once.
     for (const QString &src : {QStringLiteral("flatpak"), QStringLiteral("apt"), QStringLiteral("flatpak-system")}) {
         const bool running = std::any_of(m_jobs.cbegin(), m_jobs.cend(), [&src](const Job &j) {

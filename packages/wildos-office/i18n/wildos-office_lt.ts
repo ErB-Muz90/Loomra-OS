@@ -67,8 +67,8 @@
             <translation>Tuščias plačiaekranis skaidrės formatas, paruoštas pavadinimui.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Tuščias A4 puslapis su Wild OS stiliais.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Tuščias A4 puslapis su Loomra OS stiliais.</translation>
         </message>
         <message>
             <source>Home</source>

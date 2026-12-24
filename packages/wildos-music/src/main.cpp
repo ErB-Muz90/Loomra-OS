@@ -1,4 +1,4 @@
-// wildos-music: Music, the Wild OS music player. Plays the songs in the
+// wildos-music: Music, the Loomra OS music player. Plays the songs in the
 // Music folder; playlists are .m3u8 files beside them. Nothing goes online.
 //
 //   wildos-music              the Music window
@@ -79,7 +79,7 @@ QObject *makeSplash(QQmlEngine *engine)
 int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand dialogs to the Wild OS ones.
+    // platform theme hand dialogs to the Loomra OS ones.
     QApplication app(argc, argv);
     // KDBusService takes the D-Bus name org.wildos.music from this domain
     // and name, the name in the desktop file.
@@ -92,7 +92,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-music")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Music"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Music"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("files"), QStringLiteral("Songs or playlists to play."), QStringLiteral("[files...]"));

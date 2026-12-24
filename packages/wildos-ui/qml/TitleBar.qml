@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Window
 
-// The 42px title bar of a Wild OS app that draws its own (Files, Settings,
+// The 42px title bar of a Loomra OS app that draws its own (Files, Settings,
 // Store, Terminal), or the 44px one of the apps drawn with a taller bar
 // (`tall: true`, which sizes the window buttons to match): an optional
 // Back button (Settings.dc, 34 by 30, radius

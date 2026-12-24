@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS widgets along the screen edges
+Description=Loomra OS widgets along the screen edges
 # The widgets run inside wildos-session, which starts and stops them as the
 # setting changes. This unit is how Settings and D-Bus activation ask for
 # them by name.

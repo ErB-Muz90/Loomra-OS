@@ -1433,8 +1433,8 @@
             <translation>ชื่อ</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>แล็ปท็อป Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>แล็ปท็อป Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>บันทึกในพวงกุญแจของฉัน</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>พวงกุญแจของคุณล็อกด้วยรหัสผ่าน Wild OS ของคุณ รหัสผ่านที่บันทึกไว้จึงอ่านได้เฉพาะตอนที่คุณลงชื่อเข้าใช้ จะไม่มีการบันทึกใดๆ จนกว่า Windows จะยอมรับ</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>พวงกุญแจของคุณล็อกด้วยรหัสผ่าน Loomra OS ของคุณ รหัสผ่านที่บันทึกไว้จึงอ่านได้เฉพาะตอนที่คุณลงชื่อเข้าใช้ จะไม่มีการบันทึกใดๆ จนกว่า Windows จะยอมรับ</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>บันทึกในพวงกุญแจของฉัน</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>พวงกุญแจของคุณล็อกด้วยรหัสผ่าน Wild OS ของคุณ รหัสผ่านที่บันทึกไว้จึงอ่านได้เฉพาะตอนที่คุณลงชื่อเข้าใช้ จะไม่มีการบันทึกใดๆ จนกว่าเซิร์ฟเวอร์จะยอมรับ</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>พวงกุญแจของคุณล็อกด้วยรหัสผ่าน Loomra OS ของคุณ รหัสผ่านที่บันทึกไว้จึงอ่านได้เฉพาะตอนที่คุณลงชื่อเข้าใช้ จะไม่มีการบันทึกใดๆ จนกว่าเซิร์ฟเวอร์จะยอมรับ</translation>
         </message>
         <message>
             <source>Cancel</source>

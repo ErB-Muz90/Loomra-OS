@@ -5,7 +5,7 @@ wildos-proton (0.1.6) trixie; urgency=medium
     Windows shuts down, which asks about unsaved work in Windows apps first.
     A native Linux game can't wait, so Windows shuts down as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 23:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 23:30:00 +0000
 
 wildos-proton (0.1.5) trixie; urgency=medium
 
@@ -14,21 +14,21 @@ wildos-proton (0.1.5) trixie; urgency=medium
   * The PC no longer stays on Performance after a game when the power
     service is slow to answer.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-proton (0.1.4) trixie; urgency=medium
 
   * Games hold notifications back only while "When playing a game" is on
     in Settings > System > Notifications.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-proton (0.1.3) trixie; urgency=medium
 
   * Games show the performance overlay when it is on in Settings, with
     Valve's Steam package as well as Steam from Flathub.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 21:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 21:45:00 +0000
 
 wildos-proton (0.1.2) trixie; urgency=medium
 
@@ -36,14 +36,14 @@ wildos-proton (0.1.2) trixie; urgency=medium
     and the Sticky Keys prompt and the Caps Lock and Num Lock card stay
     away, so nothing takes the keyboard from the game.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:25:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:25:23 +0000
 
 wildos-proton (0.1.1) trixie; urgency=medium
 
   * The processor runs on Performance while a Steam game is open and goes
     back to Balanced when it closes, as Windows gives games full speed.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:16:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:16:01 +0000
 
 wildos-proton (0.1.0) trixie; urgency=medium
 
@@ -51,4 +51,4 @@ wildos-proton (0.1.0) trixie; urgency=medium
     works on an HDR screen, and games installed in Windows play without
     being copied.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 21:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 21:00:00 +0000

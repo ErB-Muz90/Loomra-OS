@@ -21,7 +21,7 @@ ColumnLayout {
         title: WifiDriver.busy ? WifiDriver.step : qsTr("Your Wi-Fi needs a driver")
         description: WifiDriver.busy ? qsTr("This takes a minute or two.")
             : WifiDriver.error.length > 0 ? WifiDriver.error
-            : qsTr("%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.").arg(WifiDriver.chipName)
+            : qsTr("%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.").arg(WifiDriver.chipName)
 
         UI.Button {
             visible: !WifiDriver.busy
@@ -51,7 +51,7 @@ ColumnLayout {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
+                text: qsTr("Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
                 wrapMode: Text.WordWrap
                 color: UI.Style.inkMuted
             }

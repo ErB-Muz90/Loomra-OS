@@ -104,8 +104,8 @@
             <translation>Gaidām, kad pierakstīsies</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google lapā minēts Evolution: tas ir pasta dzinējs, uz kura veidots Wild OS Pasts. Pasts pieprasa piekļuvi jūsu pastam un kalendāram, un šo piekļuvi varat atsaukt savā Google kontā.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google lapā minēts Evolution: tas ir pasta dzinējs, uz kura veidots Loomra OS Pasts. Pasts pieprasa piekļuvi jūsu pastam un kalendāram, un šo piekļuvi varat atsaukt savā Google kontā.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Mēs atvērām Microsoft pierakstīšanās lapu jūsu pārlūkprogrammā. Pierakstieties tur un atļaujiet piekļuvi, pēc tam atgriezieties šeit.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Pasts pieprasa piekļuvi jūsu pastam, kalendāriem, kontaktpersonām un uzdevumiem. Wild OS nekad neredz jūsu paroli, un Pasta piekļuvi varat atsaukt savā Microsoft kontā.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Pasts pieprasa piekļuvi jūsu pastam, kalendāriem, kontaktpersonām un uzdevumiem. Loomra OS nekad neredz jūsu paroli, un Pasta piekļuvi varat atsaukt savā Microsoft kontā.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>No %1 to nevarējām noteikt, tāpēc izvēlieties pats. Atpazītās adreses šo soli izlaiž un uzreiz pāriet uz pierakstīšanos.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Jūs pierakstāties pakalpojumu sniedzēja paša lapā drošā logā, tāpēc Wild OS nekad neredz jūsu paroli. Piekļuvi varat noņemt jebkurā laikā.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Jūs pierakstāties pakalpojumu sniedzēja paša lapā drošā logā, tāpēc Loomra OS nekad neredz jūsu paroli. Piekļuvi varat noņemt jebkurā laikā.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Mēs atvērām Google pierakstīšanās lapu jūsu pārlūkprogrammā. Pierakstieties tur un atļaujiet piekļuvi saviem kalendāriem un kontaktpersonām, pēc tam atgriezieties šeit.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Jūsu Google adrese. Pierakstīšanās notiek Google paša lapā, kas atveras jūsu pārlūkprogrammā; Wild OS nekad neredz jūsu paroli.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Jūsu Google adrese. Pierakstīšanās notiek Google paša lapā, kas atveras jūsu pārlūkprogrammā; Loomra OS nekad neredz jūsu paroli.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2420,8 +2420,8 @@
             <translation>Pasts nevarēja startēt šo kontu. Aizveriet Pastu un atveriet to vēlreiz.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS Pastam atkal vajadzīga jūsu parole.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS Pastam atkal vajadzīga jūsu parole.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3045,8 +3045,8 @@
             <translation>Saglabāts Izsūtnē. Tas tiks nosūtīts, kad atkal būsi tiešsaistē.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Atnes savu pastu uz Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Atnes savu pastu uz Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5529,8 +5529,8 @@ tika izlasīts %4.</translation>
             <translation>Paraksti katram kontam un tas, kā sākas jaunas ziņas</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Pārnesiet pastu, kontaktus un kalendārus uz Wild OS un no tās</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Pārnesiet pastu, kontaktus un kalendārus uz Loomra OS un no tās</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5661,12 +5661,12 @@ tika izlasīts %4.</translation>
             <translation>Motīvs</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Pasts var palikt gaišs vai tumšs neatkarīgi no Wild OS izvēlētā.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Pasts var palikt gaišs vai tumšs neatkarīgi no Loomra OS izvēlētā.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Atbilstoši Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Atbilstoši Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

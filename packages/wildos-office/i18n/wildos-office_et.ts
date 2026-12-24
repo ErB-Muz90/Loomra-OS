@@ -67,8 +67,8 @@
             <translation>Tühi laiekraanislaid, valmis pealkirja jaoks.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Tühi A4 leht Wild OS-i stiilidega.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Tühi A4 leht Loomra OS-i stiilidega.</translation>
         </message>
         <message>
             <source>Home</source>

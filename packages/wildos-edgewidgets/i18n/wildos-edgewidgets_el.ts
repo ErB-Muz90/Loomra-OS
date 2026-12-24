@@ -541,8 +541,8 @@
             <translation>πριν από %1 ημέρες</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Οι ενημερώσεις ξεκινούν μετά την εγκατάσταση του Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Οι ενημερώσεις ξεκινούν μετά την εγκατάσταση του Loomra OS</translation>
         </message>
         <message>
             <source>Updates not checked since %1</source>

@@ -5,7 +5,7 @@
 #
 # - discard: lets TRIM through the encryption, so the drive knows which
 #   blocks are free and its writes stay fast. Calamares clears the options
-#   of the system partition when /boot is not encrypted, which is Wild OS's
+#   of the system partition when /boot is not encrypted, which is Loomra OS's
 #   layout, so installs before this had none. TRIM shows an observer of the
 #   raw disk which blocks are unused, not what is in them.
 # - no-read-workqueue, no-write-workqueue: decrypt and encrypt straight

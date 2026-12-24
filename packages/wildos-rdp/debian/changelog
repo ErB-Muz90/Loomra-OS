@@ -2,14 +2,14 @@ wildos-rdp (0.1.45) trixie; urgency=medium
 
   * Windows apps have round corners, as on Windows 11 (#257). Remote
     Desktop never rounds a RemoteApp window, so each was a sharp rectangle
-    on the Wild OS desktop. A Windows app's window now tells the compositor
+    on the Loomra OS desktop. A Windows app's window now tells the compositor
     when it is a solid rectangle (its Wayland opaque region), and
-    wildos-shell's corner effect rounds those to the Wild OS radius. Menus,
+    wildos-shell's corner effect rounds those to the Loomra OS radius. Menus,
     tooltips, loading windows and windows drawn with see-through pixels
     (splash screens with their own shape) never say so and keep the shape
     Windows gave them.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
 
 wildos-rdp (0.1.44) trixie; urgency=medium
 
@@ -22,7 +22,7 @@ wildos-rdp (0.1.44) trixie; urgency=medium
     won't end it, the loading window says so and offers Try again.
   * The question and its answer go in the log with the launch's id.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:42:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:42:46 +0000
 
 wildos-rdp (0.1.43) trixie; urgency=medium
 
@@ -37,7 +37,7 @@ wildos-rdp (0.1.43) trixie; urgency=medium
   * A menu or panel that came before any window to belong to is shown once
     one is on screen, instead of waiting for Windows to send it again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:18:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:18:00 +0000
 
 wildos-rdp (0.1.42) trixie; urgency=medium
 
@@ -48,7 +48,7 @@ wildos-rdp (0.1.42) trixie; urgency=medium
     When a connection ends, the log says why for each app still opening:
     ended here, or the reason Windows gave.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:45:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:45:07 +0000
 
 wildos-rdp (0.1.41) trixie; urgency=medium
 
@@ -60,7 +60,7 @@ wildos-rdp (0.1.41) trixie; urgency=medium
     sharp while it sits on a screen at another scale than its monitor
     in Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:00:00 +0000
 
 wildos-rdp (0.1.40) trixie; urgency=medium
 
@@ -69,15 +69,15 @@ wildos-rdp (0.1.40) trixie; urgency=medium
     windows that are not popups (splash screens are) had their alpha
     thrown away.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:37:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:37:36 +0000
 
 wildos-rdp (0.1.39) trixie; urgency=medium
 
-  * A Windows app closed on Wild OS that Windows never closed comes back
+  * A Windows app closed on Loomra OS that Windows never closed comes back
     when you open the app again. It stayed open in Windows with nothing
     on screen, and opening it again only brought it forward in Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:00:00 +0000
 
 wildos-rdp (0.1.37) trixie; urgency=medium
 
@@ -86,7 +86,7 @@ wildos-rdp (0.1.37) trixie; urgency=medium
     the app joins the layout when it takes over. The app also keeps the
     size the layout gives it as it takes over.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:27:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:27:00 +0000
 
 wildos-rdp (0.1.36) trixie; urgency=medium
 
@@ -109,7 +109,7 @@ wildos-rdp (0.1.36) trixie; urgency=medium
     so and the connection is made again.
   * The loading window and its messages are translated.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:11:28 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:11:28 +0000
 
 wildos-rdp (0.1.35) trixie; urgency=medium
 
@@ -117,14 +117,14 @@ wildos-rdp (0.1.35) trixie; urgency=medium
     longer holds one size while the app starts, which could leave the app
     waiting behind it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:35:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:35:49 +0000
 
 wildos-rdp (0.1.34) trixie; urgency=medium
 
   * A Windows app's loading window opens in the middle of the screen again
     on arranged desktops; the app joins the layout once it has opened.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:10:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:10:39 +0000
 
 wildos-rdp (0.1.33) trixie; urgency=medium
 
@@ -132,7 +132,7 @@ wildos-rdp (0.1.33) trixie; urgency=medium
     window again: maximised, they had filled only part of the screen, and
     what changed in them showed up in the wrong place.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:08:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:08:15 +0000
 
 wildos-rdp (0.1.32) trixie; urgency=medium
 
@@ -140,7 +140,7 @@ wildos-rdp (0.1.32) trixie; urgency=medium
     it opened on fills the screen again, instead of stopping at the size
     it had there.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 14:41:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 14:41:01 +0000
 
 wildos-rdp (0.1.31) trixie; urgency=medium
 
@@ -149,11 +149,11 @@ wildos-rdp (0.1.31) trixie; urgency=medium
     and the desktop closed the app's window, so Word and Excel showed
     their loading window and then went away.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:40:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:40:24 +0000
 
 wildos-rdp (0.1.30) trixie; urgency=medium
 
-  * Resizing or moving a Windows app on Wild OS now gives it the size and
+  * Resizing or moving a Windows app on Loomra OS now gives it the size and
     place you chose. The invisible borders Windows keeps round each window
     were left out of what was sent, so apps came back smaller by them,
     landed a few pixels off, and apps that draw their own title bar (Signal,
@@ -163,7 +163,7 @@ wildos-rdp (0.1.30) trixie; urgency=medium
     an empty loading window beside it. The loading window closes and the
     open window comes forward.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
 
 wildos-rdp (0.1.29) trixie; urgency=medium
 
@@ -172,14 +172,14 @@ wildos-rdp (0.1.29) trixie; urgency=medium
     up. Once Windows has left the size alone for a moment, the window takes
     Windows' size and the app's picture fills it again.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:00:00 +0000
 
 wildos-rdp (0.1.28) trixie; urgency=medium
 
   * The Windows desktop window goes full screen and back with Ctrl+Alt+Break,
     or Ctrl+Alt+Enter. In full screen a bar at the top edge leaves it.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 17:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 17:05:00 +0000
 
 wildos-rdp (0.1.27) trixie; urgency=medium
 
@@ -189,14 +189,14 @@ wildos-rdp (0.1.27) trixie; urgency=medium
     pointer came back over it, and Windows' replies could pull the window
     back to a size it had already left.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:20:00 +0000
 
 wildos-rdp (0.1.26) trixie; urgency=medium
 
   * A Windows app whose windows come without an icon of their own shows
-    its Start entry icon on the taskbar, not the Wild OS logo.
+    its Start entry icon on the taskbar, not the Loomra OS logo.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 12:27:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 12:27:57 +0000
 
 wildos-rdp (0.1.25) trixie; urgency=medium
 
@@ -205,28 +205,28 @@ wildos-rdp (0.1.25) trixie; urgency=medium
     where Windows has it, and Windows hears where each is moved to, so the
     app saves the layout you see.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 09:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 09:00:00 +0000
 
 wildos-rdp (0.1.24) trixie; urgency=medium
 
   * Clicks reach Windows apps on every screen when a screen sits left of
     or above the main one.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 15:30:00 +0000
 
 wildos-rdp (0.1.23) trixie; urgency=medium
 
   * When Windows has a graphics device of its own, its apps arrive as
     full-colour video, which takes less than half the work to show.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 21:35:30 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 21:35:30 +0000
 
 wildos-rdp (0.1.22) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-rdp (0.1.21) trixie; urgency=medium
 
@@ -235,7 +235,7 @@ wildos-rdp (0.1.21) trixie; urgency=medium
     showing in a corner with white round it and staying above every other
     window until it was made smaller again (issue 92).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 20:00:00 +0000
 
 wildos-rdp (0.1.20) trixie; urgency=medium
 
@@ -244,7 +244,7 @@ wildos-rdp (0.1.20) trixie; urgency=medium
     longer cut off along the bottom, and the space follows the taskbar
     when it is moved or resized or a screen is plugged in (issue 92).
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:00:00 +0000
 
 wildos-rdp (0.1.19) trixie; urgency=medium
 
@@ -252,7 +252,7 @@ wildos-rdp (0.1.19) trixie; urgency=medium
     fills the window, as it does with its own maximise button, and can be
     minimised again afterwards (issue 92).
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 19:00:00 +0000
 
 wildos-rdp (0.1.18) trixie; urgency=medium
 
@@ -260,20 +260,20 @@ wildos-rdp (0.1.18) trixie; urgency=medium
     same in Windows mode, so an app's overlay no longer stops every other
     window taking clicks (issue 92).
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 15:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 15:50:00 +0000
 
 wildos-rdp (0.1.17) trixie; urgency=medium
 
   * Windows apps redraw a ticked box or changed button straight away, not
     only after switching to another app and back (issue 92).
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 14:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 14:45:00 +0000
 
 wildos-rdp (0.1.16) trixie; urgency=medium
 
   * Opens the whole Windows desktop too, so FreeRDP is no longer needed.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
 
 wildos-rdp (0.1.15) trixie; urgency=medium
 
@@ -282,7 +282,7 @@ wildos-rdp (0.1.15) trixie; urgency=medium
     longer drops the connection and the next app no longer waits for it
     to reconnect.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 11:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 11:15:00 +0000
 
 wildos-rdp (0.1.14) trixie; urgency=medium
 
@@ -313,21 +313,21 @@ wildos-rdp (0.1.14) trixie; urgency=medium
     it moves, so it is no longer left drawn for the screen that went, cut
     off at the edge.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:04:47 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:04:47 +0000
 
 wildos-rdp (0.1.13) trixie; urgency=medium
 
   * A two-finger pinch on the touchpad reaches Windows apps as Ctrl and the
     wheel, the way Windows' own touchpad driver passes it on.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
 
 wildos-rdp (0.1.12) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-rdp (0.1.11) trixie; urgency=medium
 
@@ -337,7 +337,7 @@ wildos-rdp (0.1.11) trixie; urgency=medium
   * App windows and desktops send the keyboard, mouse and wheel through
     the same code, so a fix to one reaches both.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 07:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 07:45:00 +0000
 
 wildos-rdp (0.1.10) trixie; urgency=medium
 
@@ -346,7 +346,7 @@ wildos-rdp (0.1.10) trixie; urgency=medium
     again and Close, instead of waiting as if it were still opening. The
     agent tells it, from what wild-guest sees in Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 23:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 23:30:00 +0000
 
 wildos-rdp (0.1.9) trixie; urgency=medium
 
@@ -357,7 +357,7 @@ wildos-rdp (0.1.9) trixie; urgency=medium
     channel ready, Windows' windows sent, app asked for and started, first
     window), for working out where a slow open spends its time.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 23:00:00 +0000
 
 wildos-rdp (0.1.8) trixie; urgency=medium
 
@@ -368,7 +368,7 @@ wildos-rdp (0.1.8) trixie; urgency=medium
   * A window Windows disables after its close has a modal question up: it
     stays, or comes back if it was already hidden.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 22:00:00 +0000
 
 wildos-rdp (0.1.7) trixie; urgency=medium
 
@@ -382,7 +382,7 @@ wildos-rdp (0.1.7) trixie; urgency=medium
     its program's app id when the loading window did not know its app,
     not the generic W.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 21:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 21:30:00 +0000
 
 wildos-rdp (0.1.6) trixie; urgency=medium
 
@@ -409,7 +409,7 @@ wildos-rdp (0.1.6) trixie; urgency=medium
     ends that loading window; it waited again and took the next launch's
     window.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 20:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 20:50:00 +0000
 
 wildos-rdp (0.1.5) trixie; urgency=medium
 
@@ -422,7 +422,7 @@ wildos-rdp (0.1.5) trixie; urgency=medium
     sent again on reconnecting); a window named too late to be taken makes
     the loading window give way.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 20:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 20:30:00 +0000
 
 wildos-rdp (0.1.4) trixie; urgency=medium
 
@@ -441,7 +441,7 @@ wildos-rdp (0.1.4) trixie; urgency=medium
     clock as well as by the compositor's frames, so a lost frame can no
     longer leave the app half faded in.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 19:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 19:30:00 +0000
 
 wildos-rdp (0.1.3) trixie; urgency=medium
 
@@ -454,7 +454,7 @@ wildos-rdp (0.1.3) trixie; urgency=medium
   * Popups Windows draws with transparency (rounded menus, key tips) keep
     it instead of showing black corners.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 18:30:00 +0000
 
 wildos-rdp (0.1.2) trixie; urgency=medium
 
@@ -473,7 +473,7 @@ wildos-rdp (0.1.2) trixie; urgency=medium
     only brought its window forward.
   * Leaving never waits for a FreeRDP call that does not return.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 18:00:00 +0000
 
 wildos-rdp (0.1.1) trixie; urgency=medium
 
@@ -488,12 +488,12 @@ wildos-rdp (0.1.1) trixie; urgency=medium
   * One log line for every decision about a window, for testing on real
     hardware.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 17:30:00 +0000
 
 wildos-rdp (0.1.0) trixie; urgency=medium
 
   * First version: RemoteApp windows as native Wayland windows, the
-    loading window with the Wild OS mark, and org.wildos.RemoteApp for the
+    loading window with the Loomra OS mark, and org.wildos.RemoteApp for the
     Windows mode agent.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 16:00:00 +0000

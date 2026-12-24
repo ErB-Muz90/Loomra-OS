@@ -530,8 +530,8 @@
             <translation>Plats</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS hittar inte ”%1”. Kontrollera stavningen och försök igen.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS hittar inte ”%1”. Kontrollera stavningen och försök igen.</translation>
         </message>
     </context>
     <context>

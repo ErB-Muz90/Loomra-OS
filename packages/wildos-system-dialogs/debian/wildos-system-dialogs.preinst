@@ -1,5 +1,5 @@
 #!/bin/sh
-# KWin runs its "not responding" helper by a fixed path. Wild OS's prompt
+# KWin runs its "not responding" helper by a fixed path. Loomra OS's prompt
 # takes that path; KWin's own helper is kept beside it, renamed.
 set -e
 

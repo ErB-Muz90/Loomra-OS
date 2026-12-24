@@ -9,7 +9,7 @@ find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Qml Quick QuickCo
 
 qt_standard_project_setup(REQUIRES 6.8)
 
-# One process for Wild OS's resident helpers. Each helper is a part, a
+# One process for Loomra OS's resident helpers. Each helper is a part, a
 # library in this folder that the host loads, so the Qt Quick engine,
 # graphics context, fonts and glyph caches are paid once rather than once
 # per helper.

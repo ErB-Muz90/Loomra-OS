@@ -530,8 +530,8 @@
             <translation>ตำแหน่งที่ตั้ง</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS ไม่พบ “%1” ตรวจสอบการสะกดแล้วลองอีกครั้ง</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS ไม่พบ “%1” ตรวจสอบการสะกดแล้วลองอีกครั้ง</translation>
         </message>
     </context>
     <context>

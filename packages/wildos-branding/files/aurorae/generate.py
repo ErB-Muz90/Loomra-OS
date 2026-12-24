@@ -24,11 +24,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Each variant's window colour and text colours come from its colour scheme
 # (WildOS.colors, WildOSLight.colors, [Colors:Window]). The edge is Windows
-# 11's 1px border, Style.windowEdge in Wild OS apps: faint white on dark, a
+# 11's 1px border, Style.windowEdge in Loomra OS apps: faint white on dark, a
 # grey hairline on light that still shows against a white window behind.
 VARIANTS = {
     "WildOS": {
-        "name": "Wild OS",
+        "name": "Loomra OS",
         "title": "#181a22",
         "ink": "#ffffff",
         "text": "255,255,255",
@@ -39,7 +39,7 @@ VARIANTS = {
         "shadow_alpha": 0.45,
     },
     "WildOSLight": {
-        "name": "Wild OS Light",
+        "name": "Loomra OS Light",
         "title": "#f3f3f3",
         "ink": "#1a1a1a",
         "text": "26,26,26",
@@ -307,7 +307,7 @@ def sheet(w, h, groups):
 METADATA = """[Desktop Entry]
 Name={name}
 Comment=42px glass title bar with Windows-order controls
-X-KDE-PluginInfo-Author=Wild OS
+X-KDE-PluginInfo-Author=Loomra OS
 X-KDE-PluginInfo-Name={id}
 X-KDE-PluginInfo-Version=1.0
 X-KDE-PluginInfo-License=GPL-2.0-or-later

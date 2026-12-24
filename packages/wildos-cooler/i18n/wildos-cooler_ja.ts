@@ -108,8 +108,8 @@
             <translation>保存</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Wild OS で動作するもの</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Loomra OS で動作するもの</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>利用できません</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler は、画面付きの NZXT Kraken クーラーで動作します。&lt;/b&gt;他社製品にはまだ対応していません。Wild OS の一部としてオープンソース ドライバーを基に作られており、NZXT が製造または承認したものではありません。Kraken は NZXT の商標です。</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler は、画面付きの NZXT Kraken クーラーで動作します。&lt;/b&gt;他社製品にはまだ対応していません。Loomra OS の一部としてオープンソース ドライバーを基に作られており、NZXT が製造または承認したものではありません。Kraken は NZXT の商標です。</translation>
         </message>
     </context>
     <context>
@@ -942,8 +942,8 @@
             <translation>この PC のすべてのライトを現在の状態で表示します。1 つのエフェクトがすべてに適用されます。</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Wild OS で認識できるものの、制御できないパーツです。ライトはそのままになります。</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Loomra OS で認識できるものの、制御できないパーツです。ライトはそのままになります。</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -982,16 +982,16 @@
             <translation>数秒かかります。</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Wild OS がライトの設定に使用する OpenRGB が起動しませんでした。設定でライティングをオフにしてから、もう一度オンにしてください。</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Loomra OS がライトの設定に使用する OpenRGB が起動しませんでした。設定でライティングをオフにしてから、もう一度オンにしてください。</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS は OpenRGB を通してライトを設定しますが、この PC にはインストールされていないか、実行されていません。これがないと、Cooler はどのライトにも触れません。</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS は OpenRGB を通してライトを設定しますが、この PC にはインストールされていないか、実行されていません。これがないと、Cooler はどのライトにも触れません。</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>この PC には、Wild OS が安全に制御できるライト付きのパーツがありません。メモリとほとんどのグラフィックス カードのライトは、意図的に操作しません。PC 内部の接続を通して制御するため、誤ったメッセージでハードウェアが損傷するおそれがあります。</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>この PC には、Loomra OS が安全に制御できるライト付きのパーツがありません。メモリとほとんどのグラフィックス カードのライトは、意図的に操作しません。PC 内部の接続を通して制御するため、誤ったメッセージでハードウェアが損傷するおそれがあります。</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1006,8 +1006,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>各パーツは、どのゾーンがあり、それぞれにいくつのライトがあるかを Wild OS に伝えます。ここでは、設置場所の地図ではなく、ストリップ、リング、単独のライトとして表示されます。</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>各パーツは、どのゾーンがあり、それぞれにいくつのライトがあるかを Loomra OS に伝えます。ここでは、設置場所の地図ではなく、ストリップ、リング、単独のライトとして表示されます。</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1186,12 +1186,12 @@
             <translation>認識のみ、制御なし</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS はこのパーツがあることを認識していますが、ライトは制御しません。PC 内部の接続を通して制御するため、誤ったメッセージでハードウェアが損傷するおそれがあります。そのため Cooler は使用せず、これらのライトをそのままにします。</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS はこのパーツがあることを認識していますが、ライトは制御しません。PC 内部の接続を通して制御するため、誤ったメッセージでハードウェアが損傷するおそれがあります。そのため Cooler は使用せず、これらのライトをそのままにします。</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS はこのパーツがあることを認識していますが、ライトを安全に設定する方法がないため、Cooler はそのままにします。</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS はこのパーツがあることを認識していますが、ライトを安全に設定する方法がないため、Cooler はそのままにします。</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1338,8 +1338,8 @@
             <translation>クリックしてクーラーに送信</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Wild OS のマークを表示</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Loomra OS のマークを表示</translation>
         </message>
         <message>
             <source>A small W on the face</source>

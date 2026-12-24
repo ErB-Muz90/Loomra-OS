@@ -116,8 +116,8 @@
             <translation>Adı denetleyip yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS “%1” öğesini bulamıyor. Adı denetleyip yeniden deneyin.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS “%1” öğesini bulamıyor. Adı denetleyip yeniden deneyin.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS masaüstü</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS masaüstü</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Arka plan işlemleri</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS işlemleri</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS işlemleri</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>“%1” ile eşleşen çalışan bir şey yok.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS bunu çalışmak için kullanır. Sonlandırmak, yeniden başlatana kadar sistemin bir bölümünün çalışmayı durdurmasına yol açabilir.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS bunu çalışmak için kullanır. Sonlandırmak, yeniden başlatana kadar sistemin bir bölümünün çalışmayı durdurmasına yol açabilir.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Yeni görev oluştur</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Bir programın adını yazın, Wild OS sizin için açsın.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Bir programın adını yazın, Loomra OS sizin için açsın.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Sistem izleyici hizmeti</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS masaüstü</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS masaüstü</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>Sistem</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS'un bu hizmeti değiştirmesi için bir yöneticinin izni gerekir.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS'un bu hizmeti değiştirmesi için bir yöneticinin izni gerekir.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>“%1” ile eşleşen hizmet yok.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS hizmet listesini okuyamadı.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS hizmet listesini okuyamadı.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Sayıların ve grafiklerin ne sıklıkla değiştiği</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Wild OS işlemlerini göster</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Loomra OS işlemlerini göster</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>“%1” ile eşleşen başlangıç uygulaması yok.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Oturum açtığınızda hiçbir uygulama başlamıyor. Wild OS ile başlamasını ayarladığınız uygulamalar burada görünür.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Oturum açtığınızda hiçbir uygulama başlamıyor. Loomra OS ile başlamasını ayarladığınız uygulamalar burada görünür.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Disk (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Disk (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Hayır</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Wild OS'ta aç</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Loomra OS'ta aç</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>Sistem</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS'in kendi çekirdeği ve sürücüleri</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS'in kendi çekirdeği ve sürücüleri</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

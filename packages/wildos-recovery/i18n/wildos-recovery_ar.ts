@@ -148,8 +148,8 @@
             <translation>لم ينجح ذلك. لم يتغير شيء.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>لم يبدأ Wild OS بشكل صحيح</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>لم يبدأ Loomra OS بشكل صحيح</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>توقف مرتين أثناء البدء، وهذا يعني عادةً أن آخر تحديث لا يتوافق مع هذا الكمبيوتر. ملفاتك آمنة.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>اختر كيفية بدء Wild OS. ملفاتك آمنة.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>اختر كيفية بدء Loomra OS. ملفاتك آمنة.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>خيارات أخرى</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>الوضع الآمن، إعادة تعيين Wild OS، أدوات الإصلاح، الإبلاغ عن مشكلة</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>الوضع الآمن، إعادة تعيين Loomra OS، أدوات الإصلاح، الإبلاغ عن مشكلة</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -250,8 +250,8 @@
             <translation>جارٍ البدء في الوضع الآمن</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>إعادة تعيين Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>إعادة تعيين Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -366,12 +366,12 @@
             <translation>ما سيُزال: كل شيء على هذا الكمبيوتر، أي ملفاتك وتطبيقاتك وحساباتك ووضع Windows. ستختار كلمة مرور جديدة للقرص وتحصل على مفتاح استرداد جديد.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>يستغرق نحو 15 دقيقة ويُعاد تشغيل الكمبيوتر مرة واحدة. يستخدم نسخة Wild OS المحفوظة على هذا الكمبيوتر، لذا يعمل دون إنترنت.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>يستغرق نحو 15 دقيقة ويُعاد تشغيل الكمبيوتر مرة واحدة. يستخدم نسخة Loomra OS المحفوظة على هذا الكمبيوتر، لذا يعمل دون إنترنت.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>سيتم حذف كل ملف على هذا الكمبيوتر نهائيًا. يُعاد تشغيل الكمبيوتر، ثم يُعاد إعداد Wild OS من النسخة المحفوظة عليه.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>سيتم حذف كل ملف على هذا الكمبيوتر نهائيًا. يُعاد تشغيل الكمبيوتر، ثم يُعاد إعداد Loomra OS من النسخة المحفوظة عليه.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -390,8 +390,8 @@
             <translation>يمسح القرص بالكامل ويعيد إعداد التشفير بمفتاح جديد. مناسب لبيع الكمبيوتر أو التخلي عنه.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>يتطلب ذاكرة بسعة 4 GB على الأقل، لأن Wild OS يعمل من الذاكرة أثناء مسح القرص.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>يتطلب ذاكرة بسعة 4 GB على الأقل، لأن Loomra OS يعمل من الذاكرة أثناء مسح القرص.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -402,12 +402,12 @@
             <translation>إعادة تعيين</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>لإعادة تعيين Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>لإعادة تعيين Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>جارٍ إعادة تعيين Wild OS. يستغرق هذا نحو 15 دقيقة.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>جارٍ إعادة تعيين Loomra OS. يستغرق هذا نحو 15 دقيقة.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -430,12 +430,12 @@
             <translation>العودة إلى خيارات بدء التشغيل</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>يعمل Wild OS من الذاكرة، لذا يمكن مسح القرص. يُفتح المثبّت بعد ذلك: اختر القرص وعيّن كلمة مرور جديدة للقرص ودوّن مفتاح الاسترداد الجديد. سيتم حذف كل ملف على هذا الكمبيوتر.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>يعمل Loomra OS من الذاكرة، لذا يمكن مسح القرص. يُفتح المثبّت بعد ذلك: اختر القرص وعيّن كلمة مرور جديدة للقرص ودوّن مفتاح الاسترداد الجديد. سيتم حذف كل ملف على هذا الكمبيوتر.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>مسح القرص وإعداد Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>مسح القرص وإعداد Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -454,8 +454,8 @@
             <translation>لا تُزل شيئًا</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>أعد التشغيل وابدأ Wild OS كما هو</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>أعد التشغيل وابدأ Loomra OS كما هو</translation>
         </message>
         <message>
             <source>English (UK)</source>

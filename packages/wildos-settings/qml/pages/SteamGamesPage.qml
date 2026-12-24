@@ -7,7 +7,7 @@ import WildOS.UI as UI
 // security), the performance overlay's own card, gamescope's, and GameMode, which comes
 // with it, can be switched off on its own, and needs one launch option per
 // game in Steam.
-// Then Windows games: Wild OS Proton and the Windows drives games are
+// Then Windows games: Loomra OS Proton and the Windows drives games are
 // played from.
 PageScroll {
     id: page

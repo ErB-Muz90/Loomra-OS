@@ -1,7 +1,7 @@
 Source: wildos-base
 Section: metapackages
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -20,7 +20,7 @@ Depends:
  systemd-oomd,
  systemd-timesyncd,
  wildos-zlib-ng,
-Description: Wild OS base system
- Identity and security layer of Wild OS. Pulls in the Kicksecure hardening
+Description: Loomra OS base system
+ Identity and security layer of Loomra OS. Pulls in the Kicksecure hardening
  packages (kernel and sysctl hardening, AppArmor profiles, secure time sync,
- USB device control, RAM wipe on shutdown) and marks the system as Wild OS.
+ USB device control, RAM wipe on shutdown) and marks the system as Loomra OS.

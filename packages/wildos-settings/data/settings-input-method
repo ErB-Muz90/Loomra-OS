@@ -3,14 +3,14 @@
 # and VNI for Vietnamese, Pinyin, Japanese, Korean, Bangla's Avro Phonetic
 # and others), fetched the first time someone adds one in Settings > Time
 # and language > Typing methods, as Windows fetches a language's keyboards.
-# Fcitx 5 does the typing; Wild OS's session service (wildos-access) hands it
+# Fcitx 5 does the typing; Loomra OS's session service (wildos-access) hands it
 # to KWin and turns it on and off as the layout changes. Runs as root through
 # pkexec (org.wildos.settings.input-method).
 #
 #   install ENGINE   install Fcitx 5 and the engine: lotus (Vietnamese;
-#                    bamboo, what Wild OS used before, still works),
+#                    bamboo, what Loomra OS used before, still works),
 #                    chinese (Pinyin), chewing (Zhuyin), mozc (Japanese),
-#                    hangul (Korean), openbangla (Bangla, Wild OS's own
+#                    hangul (Korean), openbangla (Bangla, Loomra OS's own
 #                    build) or m17n (Indian languages). Exit 6 when the
 #                    download failed.
 #   move             PCs where someone has Telex or VNI get Lotus (they

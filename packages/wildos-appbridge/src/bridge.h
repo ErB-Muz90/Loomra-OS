@@ -14,8 +14,8 @@
 
 // The "Opening a Windows .exe" dialog, the front door to Windows mode. wild-run
 // (package wildos-run) decides where the program runs, from what the file
-// says about itself and Wild OS's list of Windows programs; this shows that
-// decision, offers the Wild OS version first when there is one, and hands
+// says about itself and Loomra OS's list of Windows programs; this shows that
+// decision, offers the Loomra OS version first when there is one, and hands
 // the installer to Windows mode.
 class Bridge : public QObject
 {
@@ -29,7 +29,7 @@ class Bridge : public QObject
     Q_PROPERTY(QString fromText READ fromText CONSTANT)
     Q_PROPERTY(QString appName READ appName CONSTANT)
     Q_PROPERTY(QString iconUrl READ iconUrl CONSTANT)
-    // well (Wild OS knows it runs in Windows mode), no (it can't run here,
+    // well (Loomra OS knows it runs in Windows mode), no (it can't run here,
     // see compatReason) or unknown
     Q_PROPERTY(QString compat READ compat CONSTANT)
     Q_PROPERTY(QString compatReason READ compatReason CONSTANT)
@@ -51,7 +51,7 @@ class Bridge : public QObject
     Q_PROPERTY(QString message READ message NOTIFY stateChanged)
     Q_PROPERTY(QStringList launchers READ launchers NOTIFY stateChanged)
     Q_PROPERTY(bool alreadyInstalled READ alreadyInstalled CONSTANT)
-    // A calling app (Teams, Zoom): its Wild OS version is offered first and
+    // A calling app (Teams, Zoom): its Loomra OS version is offered first and
     // Windows mode second, as WinModeCalls.dc draws it.
     Q_PROPERTY(bool callApp READ callApp CONSTANT)
     Q_PROPERTY(bool hasNativeVersion READ hasNativeVersion CONSTANT)
@@ -102,7 +102,7 @@ public:
     Q_INVOKABLE void install();
     Q_INVOKABLE void stop();
     Q_INVOKABLE void openStore();
-    // The Wild OS version of a calling app: its Store page, or a window of
+    // The Loomra OS version of a calling app: its Store page, or a window of
     // its web app with a Start entry of its own.
     Q_INVOKABLE void installNative();
     // Hands the installer to Windows mode; returns a sentence when it can't

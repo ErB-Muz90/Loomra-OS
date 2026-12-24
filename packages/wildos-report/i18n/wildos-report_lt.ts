@@ -308,8 +308,8 @@
             <translation>Rekomenduojama</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Atidaro Wild OS problemų puslapį su jūsų pavadinimu ir aprašu. Ataskaita įrašoma į Atsisiuntimus, paruošta nuvilkti. Reikia nemokamos GitHub paskyros.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Atidaro Loomra OS problemų puslapį su jūsų pavadinimu ir aprašu. Ataskaita įrašoma į Atsisiuntimus, paruošta nuvilkti. Reikia nemokamos GitHub paskyros.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopijuoti tik aprašą</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Tik jūsų žodžiai ir Wild OS versija. Jokių žurnalų ar duomenų apie šį kompiuterį.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Tik jūsų žodžiai ir Loomra OS versija. Jokių žurnalų ar duomenų apie šį kompiuterį.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Kas nutiko?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Kuri Wild OS dalis?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Kuri Loomra OS dalis?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Apie šį kompiuterį</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS versija, kompiuterio modelis, grafika ir atmintis</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS versija, kompiuterio modelis, grafika ir atmintis</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, kompiuterio modelis, grafika ir atmintis</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, kompiuterio modelis, grafika ir atmintis</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

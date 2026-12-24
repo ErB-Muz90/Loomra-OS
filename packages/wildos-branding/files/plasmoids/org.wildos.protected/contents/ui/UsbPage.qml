@@ -78,7 +78,7 @@ FocusScope {
         UI.Label {
             Layout.fillWidth: true
             Layout.topMargin: -6
-            text: qsTr("Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.")
+            text: qsTr("Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.")
             color: UI.Style.inkMuted
             size: 12
             lineHeight: 1.3

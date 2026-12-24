@@ -1,7 +1,7 @@
 Source: wildos-capture
 Section: graphics
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -48,7 +48,7 @@ Depends:
  ffmpeg,
 Breaks: wildos-overlays (<< 0.1.1), wildos-pdf (<< 0.1.4)
 Replaces: wildos-overlays (<< 0.1.1)
-Description: Wild OS Capture: screenshots, screen recording and scanning
+Description: Loomra OS Capture: screenshots, screen recording and scanning
  Print Screen and Win+Shift+S bring up the Capture toolbar over a frozen
  screen: take a screenshot or record, of an area, a window, the full
  screen or a freeform shape, now or after a delay. Win+Shift+R starts it

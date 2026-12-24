@@ -2,7 +2,7 @@
 set -e
 
 # Plasma's shell package owns the lock screen entry point; keep its copy under
-# another name so the Wild OS shim can take its place and Plasma updates do
+# another name so the Loomra OS shim can take its place and Plasma updates do
 # not overwrite it.
 SHIM=/usr/share/plasma/shells/org.kde.plasma.desktop/contents/lockscreen/LockScreen.qml
 

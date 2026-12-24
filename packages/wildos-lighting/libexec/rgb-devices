@@ -28,7 +28,7 @@ if [ "${1:-}" = access ]; then
 else
     root=${1:-}
 fi
-# Installing OpenRGB puts its rules here: Wild OS moves them aside (see
+# Installing OpenRGB puts its rules here: Loomra OS moves them aside (see
 # wildos-lighting's preinst) and reads only its device table.
 stock=$root/usr/lib/udev/rules.d/60-openrgb.rules.stock
 

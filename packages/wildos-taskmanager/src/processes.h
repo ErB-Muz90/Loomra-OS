@@ -17,7 +17,7 @@ class ProcessController;
 // The Processes page as Windows Task Manager lays it out: "Apps" (programs
 // started from Start, the taskbar or a file), "Background processes" (the
 // rest of this account's processes, plus the system jobs a person cares
-// about such as security updates) and "Wild OS processes" (everything the
+// about such as security updates) and "Loomra OS processes" (everything the
 // system runs for itself). Each entry can be expanded into its processes.
 //
 // Processes and their numbers come from libksysguard's ProcessDataModel.
@@ -40,7 +40,7 @@ class Processes : public QAbstractListModel
     Q_PROPERTY(QString sortColumn READ sortColumn WRITE setSortColumn NOTIFY sortChanged)
     Q_PROPERTY(bool sortDescending READ sortDescending WRITE setSortDescending NOTIFY sortChanged)
     Q_PROPERTY(bool paused READ paused WRITE setPaused NOTIFY pausedChanged)
-    // "Wild OS processes", the system's own, can be left out of the list.
+    // "Loomra OS processes", the system's own, can be left out of the list.
     Q_PROPERTY(bool showSystem READ showSystem WRITE setShowSystem NOTIFY showSystemChanged)
     Q_PROPERTY(int processCount READ processCount NOTIFY updated)
     Q_PROPERTY(int threadCount READ threadCount NOTIFY updated)

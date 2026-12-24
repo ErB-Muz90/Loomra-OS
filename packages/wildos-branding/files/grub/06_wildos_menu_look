@@ -1,9 +1,9 @@
 #!/bin/sh
-# Draws the Wild OS start-up menu only when it is going to be seen.
+# Draws the Loomra OS start-up menu only when it is going to be seen.
 #
 # GRUB normally switches the screen to its graphics mode at every start, menu
 # hidden or not, and that mode change is a flash between the maker's logo
-# and the Wild OS screen. With GRUB_TERMINAL_OUTPUT=console
+# and the Loomra OS screen. With GRUB_TERMINAL_OUTPUT=console
 # (45_wildos_theme.cfg) GRUB leaves the firmware's screen alone, and this
 # switches to the themed menu only when Shift is held or the last start did
 # not finish (recordfail, when the menu shows by itself). Esc during the
@@ -66,12 +66,12 @@ if [ -n "$mode" ]; then
 fi
 
 # Linux keeps the firmware's screen mode (GRUB_GFXPAYLOAD_LINUX=keep), so
-# nothing flashes between the maker's logo and the Wild OS screen. Some
+# nothing flashes between the maker's logo and the Loomra OS screen. Some
 # firmware picks a mode of another shape (an RTX 3090 gives a 3840x1080
 # screen 1024x768), which the screen stretches, and the start-up manager and
 # the boot screen with it. The mode the firmware chose at this start is
 # still known (efi-framebuffer); when its shape is more than 2% off the
-# screen's, every Wild OS entry (10_wildos) asks for the screen's own mode,
+# screen's, every Loomra OS entry (10_wildos) asks for the screen's own mode,
 # keeping the firmware's when the firmware doesn't offer it. Once asked for,
 # that mode is what efi-framebuffer shows at the next start, so the menu
 # written last time decides too while the screen is the same one.

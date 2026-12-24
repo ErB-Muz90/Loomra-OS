@@ -148,8 +148,8 @@
             <translation>Nu a funcționat. Nu s-a modificat nimic.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS nu a pornit corect</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS nu a pornit corect</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>S-a oprit de două ori la pornire, ceea ce înseamnă de obicei că ultima actualizare nu s-a potrivit cu acest PC. Fișierele dvs. sunt în siguranță.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Alegeți cum pornește Wild OS. Fișierele dvs. sunt în siguranță.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Alegeți cum pornește Loomra OS. Fișierele dvs. sunt în siguranță.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Mai multe opțiuni</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Mod sigur, resetare Wild OS, instrumente de reparare, raportare problemă</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Mod sigur, resetare Loomra OS, instrumente de reparare, raportare problemă</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -244,8 +244,8 @@
             <translation>Se pornește în mod sigur</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Resetare Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Resetare Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -360,12 +360,12 @@
             <translation>Eliminate: tot ce se află pe acest PC, fișierele, aplicațiile, conturile și modul Windows. Alegeți o nouă parolă de disc și primiți o nouă cheie de recuperare.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Durează aproximativ 15 minute, iar PC-ul repornește o dată. Folosește copia Wild OS păstrată pe acest PC, deci funcționează fără internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Durează aproximativ 15 minute, iar PC-ul repornește o dată. Folosește copia Loomra OS păstrată pe acest PC, deci funcționează fără internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Toate fișierele de pe acest PC sunt șterse definitiv. PC-ul repornește, apoi Wild OS se configurează din nou din copia păstrată pe acest PC.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Toate fișierele de pe acest PC sunt șterse definitiv. PC-ul repornește, apoi Loomra OS se configurează din nou din copia păstrată pe acest PC.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -384,8 +384,8 @@
             <translation>Șterge tot discul și configurează din nou criptarea cu o cheie nouă. Pentru vânzarea sau cedarea PC-ului.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Necesită cel puțin 4 GB de memorie, deoarece Wild OS rulează din memorie cât timp discul este șters.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Necesită cel puțin 4 GB de memorie, deoarece Loomra OS rulează din memorie cât timp discul este șters.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,12 +396,12 @@
             <translation>Resetare</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>pentru a reseta Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>pentru a reseta Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Se resetează Wild OS. Durează aproximativ 15 minute.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Se resetează Loomra OS. Durează aproximativ 15 minute.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -424,12 +424,12 @@
             <translation>Înapoi la opțiunile de pornire</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS rulează din memorie, deci discul poate fi șters. Se deschide programul de instalare: alegeți discul, setați o nouă parolă de disc și notați noua cheie de recuperare. Toate fișierele de pe acest PC sunt șterse.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS rulează din memorie, deci discul poate fi șters. Se deschide programul de instalare: alegeți discul, setați o nouă parolă de disc și notați noua cheie de recuperare. Toate fișierele de pe acest PC sunt șterse.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Ștergere disc și configurare Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Ștergere disc și configurare Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -448,8 +448,8 @@
             <translation>Nu eliminați nimic</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Repornire și pornire Wild OS ca atare</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Repornire și pornire Loomra OS ca atare</translation>
         </message>
         <message>
             <source>English (UK)</source>

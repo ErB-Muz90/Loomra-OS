@@ -104,8 +104,8 @@
             <translation>로그인을 기다리는 중</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google 페이지에 Evolution이 표시됩니다. Wild OS 메일의 기반이 되는 메일 엔진입니다. 메일은 메일과 캘린더에 대한 권한을 요청하며, 접근 권한은 Google 계정에서 취소할 수 있습니다.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google 페이지에 Evolution이 표시됩니다. Loomra OS 메일의 기반이 되는 메일 엔진입니다. 메일은 메일과 캘린더에 대한 권한을 요청하며, 접근 권한은 Google 계정에서 취소할 수 있습니다.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>브라우저에서 Microsoft 로그인 페이지를 열었습니다. 거기서 로그인하고 접근을 허용한 다음 여기로 돌아오세요.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>메일은 메일, 캘린더, 연락처, 작업에 대한 권한을 요청합니다. Wild OS는 비밀번호를 절대 볼 수 없으며, 메일의 접근 권한은 Microsoft 계정에서 취소할 수 있습니다.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>메일은 메일, 캘린더, 연락처, 작업에 대한 권한을 요청합니다. Loomra OS는 비밀번호를 절대 볼 수 없으며, 메일의 접근 권한은 Microsoft 계정에서 취소할 수 있습니다.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>%1만으로는 알 수 없어 직접 선택해야 합니다. 인식할 수 있는 주소는 이 단계를 건너뛰고 바로 로그인으로 이동합니다.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>제공업체의 페이지에서 보안 창으로 로그인하므로 Wild OS는 암호를 볼 수 없습니다. 액세스 권한은 언제든지 해제할 수 있습니다.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>제공업체의 페이지에서 보안 창으로 로그인하므로 Loomra OS는 암호를 볼 수 없습니다. 액세스 권한은 언제든지 해제할 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>브라우저에서 Google 로그인 페이지를 열었습니다. 거기서 로그인하고 캘린더와 연락처 접근을 허용한 다음 여기로 돌아오세요.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Google 주소입니다. 로그인하려면 브라우저에서 Google 페이지가 열립니다. Wild OS는 암호를 볼 수 없습니다.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Google 주소입니다. 로그인하려면 브라우저에서 Google 페이지가 열립니다. Loomra OS는 암호를 볼 수 없습니다.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>메일에서 이 계정을 시작할 수 없었습니다. 메일을 닫았다가 다시 여세요.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS 메일에서 암호를 다시 입력해야 합니다.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS 메일에서 암호를 다시 입력해야 합니다.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>보낼 편지함에 저장되었습니다. 다시 온라인이 되면 전송됩니다.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>메일을 Wild OS로 가져오세요</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>메일을 Loomra OS로 가져오세요</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ was read on %4.</source>
             <translation>계정별 서명과 새 메시지의 시작 방식</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>메일, 연락처, 일정을 Wild OS로 가져오거나 내보내기</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>메일, 연락처, 일정을 Loomra OS로 가져오거나 내보내기</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ was read on %4.</source>
             <translation>테마</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>메일은 Wild OS 설정과 관계없이 밝게 또는 어둡게 유지할 수 있습니다.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>메일은 Loomra OS 설정과 관계없이 밝게 또는 어둡게 유지할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Wild OS 따르기</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Loomra OS 따르기</translation>
         </message>
         <message>
             <source>Light</source>

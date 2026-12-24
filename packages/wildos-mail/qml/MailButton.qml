@@ -1,7 +1,7 @@
 import QtQuick
 import WildOS.UI as UI
 
-// A Wild OS button that can carry one of Mail's own icons (MailIcons), such
+// A Loomra OS button that can carry one of Mail's own icons (MailIcons), such
 // as New contact's person with a plus or New event's calendar, which the
 // system set doesn't have.
 UI.Button {

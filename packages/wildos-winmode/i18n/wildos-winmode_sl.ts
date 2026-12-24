@@ -180,8 +180,8 @@
             <translation>Uporabi datoteko Windows 11, ki jo imate</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS teče v navideznem računalniku, zato bi Windows tekel v drugem in bil zelo počasen</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS teče v navideznem računalniku, zato bi Windows tekel v drugem in bil zelo počasen</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Windows v tem računalniku je Windows Home, ki tukaj ne more prikazati svojih aplikacij. Nova kopija lahko.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Vaše aplikacije, datoteke in nastavitve, takšne kot so. Ko Windows teče, njegov pogon pripada sistemu Windows, ko se zaustavi, pa se vrne v Wild OS.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Vaše aplikacije, datoteke in nastavitve, takšne kot so. Ko Windows teče, njegov pogon pripada sistemu Windows, ko se zaustavi, pa se vrne v Loomra OS.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows riše s procesorjem, kot brez grafične naprave.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Hitreje za 3D in oblikovalske aplikacije. Wild OS te grafične naprave ne more uporabljati, dokler jo ima Windows, Windows pa se namesto shranjevanja na disk zaustavi.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Hitreje za 3D in oblikovalske aplikacije. Loomra OS te grafične naprave ne more uporabljati, dokler jo ima Windows, Windows pa se namesto shranjevanja na disk zaustavi.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows dobi del vgrajene grafike za bolj tekoče aplikacije skoraj brez stroškov za Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows dobi del vgrajene grafike za bolj tekoče aplikacije skoraj brez stroškov za Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Ta računalnik se zažene z njo.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS jo potrebuje, ker ta računalnik nima druge grafike.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS jo potrebuje, ker ta računalnik nima druge grafike.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU je izklopljen v nastavitvah vdelane programske opreme tega računalnika.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Ta generacija grafike Intel ne more ohraniti dela ločenega od Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Ta generacija grafike Intel ne more ohraniti dela ločenega od Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Grafika Intel preklopi na novejši gonilnik.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS vključi vgrajeno grafiko v IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS vključi vgrajeno grafiko v IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Vseeno nastavi</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>V navideznem računalniku lahko nastavitev traja več ur, aplikacije za Windows pa so zelo počasne. Način Windows je namenjen sistemu Wild OS, nameščenemu na samem računalniku.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>V navideznem računalniku lahko nastavitev traja več ur, aplikacije za Windows pa so zelo počasne. Način Windows je namenjen sistemu Loomra OS, nameščenemu na samem računalniku.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Način Windows je namenjen sistemu Wild OS, nameščenemu na samem računalniku, ne v navideznem računalniku.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Način Windows je namenjen sistemu Loomra OS, nameščenemu na samem računalniku, ne v navideznem računalniku.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Nadaljujte, medtem ko deluje</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Zaprite to okno in Wild OS vam sporoči, ko bo pripravljeno. Nastavitev uporablja samo prosto zmogljivost.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Zaprite to okno in Loomra OS vam sporoči, ko bo pripravljeno. Nastavitev uporablja samo prosto zmogljivost.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Prenos gonilnikov se je vrnil kot nekaj drugega kot gonilniki. Poskusite znova čez nekaj časa.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS namešča posodobitve. Poskusite znova, ko se končajo.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS namešča posodobitve. Poskusite znova, ko se končajo.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Ključa izdelka ni bilo mogoče prebrati. Začnite znova in ga vpišite še enkrat.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Ta licenca je za Windows 11 Home, ki v sistemu Wild OS ne more prikazovati aplikacij za Windows.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Ta licenca je za Windows 11 Home, ki v sistemu Loomra OS ne more prikazovati aplikacij za Windows.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

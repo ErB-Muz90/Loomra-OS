@@ -68,8 +68,8 @@
             <translation>ข้อมูลจำเพาะของอุปกรณ์</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>ข้อมูลจำเพาะของ Wild OS</translation>
+            <source>Loomra OS specifications</source>
+            <translation>ข้อมูลจำเพาะของ Loomra OS</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>เวอร์ชัน %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS เป็นซอฟต์แวร์ฟรีและโอเพนซอร์ส คุณใช้ แชร์ และแก้ไขได้อย่างอิสระภายใต้ข้อกำหนดของสัญญาอนุญาต</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS เป็นซอฟต์แวร์ฟรีและโอเพนซอร์ส คุณใช้ แชร์ และแก้ไขได้อย่างอิสระภายใต้ข้อกำหนดของสัญญาอนุญาต</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>รับความช่วยเหลือ</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>คู่มือการใช้และแก้ปัญหา Wild OS ที่ help.wildos.io</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>คู่มือการใช้และแก้ปัญหา Loomra OS ที่ help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>บอกเราว่าเกิดอะไรขึ้นเพื่อให้แก้ไขได้</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>เว็บไซต์ Wild OS</translation>
+            <source>Loomra OS website</source>
+            <translation>เว็บไซต์ Loomra OS</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS บันทึกตัวชี้ไม่ได้ ตรวจสอบว่าดิสก์ยังมีที่ว่าง</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS บันทึกตัวชี้ไม่ได้ ตรวจสอบว่าดิสก์ยังมีที่ว่าง</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>ไฟล์นั้นไม่ใช่ตัวชี้ที่ Wild OS ใช้ได้</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>ไฟล์นั้นไม่ใช่ตัวชี้ที่ Loomra OS ใช้ได้</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>ข้อความเข้มขึ้นบนกระจก</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>พื้นหลังทึบและข้อความสว่างขึ้นบนแถบงาน เริ่ม เมนูย่อย และแอป Wild OS</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>พื้นหลังทึบและข้อความสว่างขึ้นบนแถบงาน เริ่ม เมนูย่อย และแอป Loomra OS</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>รีเซ็ตการป้องกันขั้นสูงหรือไม่</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>ทุกอย่างในหน้านี้จะกลับไปเป็นตามที่ Wild OS มาให้ และสิ่งที่คุณเปลี่ยนที่นี่จะถูกลืม การป้องกันระดับเข้มงวดและสูงสุดจะเปิดตัวเลือกของตนอีกครั้ง</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>ทุกอย่างในหน้านี้จะกลับไปเป็นตามที่ Loomra OS มาให้ และสิ่งที่คุณเปลี่ยนที่นี่จะถูกลืม การป้องกันระดับเข้มงวดและสูงสุดจะเปิดตัวเลือกของตนอีกครั้ง</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>พีซีไม่ได้รีสตาร์ต</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS ติดตั้งในโหมด BIOS แบบเก่า (legacy BIOS) ซึ่งไม่มี Secure Boot แต่ตัวพีซีรองรับ</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS ติดตั้งในโหมด BIOS แบบเก่า (legacy BIOS) ซึ่งไม่มี Secure Boot แต่ตัวพีซีรองรับ</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>โปรเซสเซอร์นี้ผลิตก่อนที่จะมี IOMMU มีเฉพาะในโปรเซสเซอร์รุ่นใหม่กว่า</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Wild OS ปิดไว้บนพีซีเครื่องนี้ เพราะรุ่นนี้ไม่ตื่นจากโหมดสลีปเมื่อเปิดไว้</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Loomra OS ปิดไว้บนพีซีเครื่องนี้ เพราะรุ่นนี้ไม่ตื่นจากโหมดสลีปเมื่อเปิดไว้</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1497,8 +1497,8 @@
             <translation>พีซีเครื่องนี้เล่นเกมที่ใช้ Easy Anti-Cheat ไม่ได้</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>ต้องติดตั้ง Wild OS ใหม่จึงจะเล่นเกมเหล่านี้ได้</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>ต้องติดตั้ง Loomra OS ใหม่จึงจะเล่นเกมเหล่านี้ได้</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1509,16 +1509,16 @@
             <translation>ผ่านการตรวจสอบครบทั้งห้าข้อ ไม่ต้องทำอะไรเพิ่ม</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>หน้าจอสีน้ำเงินจะปรากฏขึ้นตอนเริ่มเครื่อง เลือก Enroll MOK แล้วพิมพ์รหัสของคุณ จากนั้น Wild OS จะเริ่มตามปกติ</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>หน้าจอสีน้ำเงินจะปรากฏขึ้นตอนเริ่มเครื่อง เลือก Enroll MOK แล้วพิมพ์รหัสของคุณ จากนั้น Loomra OS จะเริ่มตามปกติ</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>พีซีขาดฮาร์ดแวร์ที่เกมเหล่านี้ต้องใช้ ไม่มีการตั้งค่าใดเปลี่ยนเรื่องนี้ได้</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>พีซีของคุณรองรับ แต่ Wild OS ติดตั้งด้วยวิธีแบบเก่าที่เรียกว่า legacy BIOS และวิธีนั้นไม่มี Secure Boot</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>พีซีของคุณรองรับ แต่ Loomra OS ติดตั้งด้วยวิธีแบบเก่าที่เรียกว่า legacy BIOS และวิธีนั้นไม่มี Secure Boot</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1561,20 +1561,20 @@
             <translation>ในการตั้งค่าเฟิร์มแวร์ของพีซี ตั้งโหมดบูตเป็น %1 และปิด %2 หรือ %3</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>ติดตั้ง Wild OS ใหม่จาก USB แล้วกลับมาที่หน้านี้</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>ติดตั้ง Loomra OS ใหม่จาก USB แล้วกลับมาที่หน้านี้</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>ส่วนอื่นของ Wild OS ไม่ต้องใช้สิ่งนี้ มีไว้สำหรับเกมเหล่านี้เท่านั้น</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>ส่วนอื่นของ Loomra OS ไม่ต้องใช้สิ่งนี้ มีไว้สำหรับเกมเหล่านี้เท่านั้น</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>เปิดการสำรองข้อมูล</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>นี่เป็นกฎของระบบป้องกันการโกง ไม่ใช่ของ Wild OS ทุกอย่างยังทำงานตามปกติ รวมถึงเกมที่ใช้ระบบป้องกันการโกงอื่นหรือไม่ได้ใช้เลย</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>นี่เป็นกฎของระบบป้องกันการโกง ไม่ใช่ของ Loomra OS ทุกอย่างยังทำงานตามปกติ รวมถึงเกมที่ใช้ระบบป้องกันการโกงอื่นหรือไม่ได้ใช้เลย</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1629,16 +1629,16 @@
             <translation>ตรวจสอบ</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS ตรวจสอบอีกครั้งและบอกคุณว่าเกมจะเริ่มได้</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS ตรวจสอบอีกครั้งและบอกคุณว่าเกมจะเริ่มได้</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Wild OS ทำตามลำดับที่ทำให้หน้าจอยังใช้งานได้ มีการรีสตาร์ตสองครั้ง และจะพาคุณกลับมาที่นี่หลังแต่ละครั้ง</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Loomra OS ทำตามลำดับที่ทำให้หน้าจอยังใช้งานได้ มีการรีสตาร์ตสองครั้ง และจะพาคุณกลับมาที่นี่หลังแต่ละครั้ง</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Wild OS ทำตามลำดับที่ทำให้หน้าจอยังใช้งานได้ มีการรีสตาร์ตหนึ่งครั้ง และจะพาคุณกลับมาที่นี่หลังจากนั้น</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Loomra OS ทำตามลำดับที่ทำให้หน้าจอยังใช้งานได้ มีการรีสตาร์ตหนึ่งครั้ง และจะพาคุณกลับมาที่นี่หลังจากนั้น</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1669,12 +1669,12 @@
             <translation>หน้าจอสีน้ำเงิน</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Secure Boot โหลดเฉพาะไดรเวอร์ที่เชื่อถือ Wild OS ลงนามไดรเวอร์ NVIDIA ด้วยกุญแจที่สร้างสำหรับพีซีเครื่องนี้ได้</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Secure Boot โหลดเฉพาะไดรเวอร์ที่เชื่อถือ Loomra OS ลงนามไดรเวอร์ NVIDIA ด้วยกุญแจที่สร้างสำหรับพีซีเครื่องนี้ได้</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Secure Boot โหลดเฉพาะไดรเวอร์ที่เชื่อถือ Wild OS ลงนามไดรเวอร์ที่สร้างบนพีซีเครื่องนี้ด้วยกุญแจที่สร้างสำหรับเครื่องนี้ได้</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Secure Boot โหลดเฉพาะไดรเวอร์ที่เชื่อถือ Loomra OS ลงนามไดรเวอร์ที่สร้างบนพีซีเครื่องนี้ด้วยกุญแจที่สร้างสำหรับเครื่องนี้ได้</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1717,8 +1717,8 @@
             <translation>จดไว้หรือถ่ายรูปไว้ คุณจะพิมพ์รหัสนี้บนหน้าจอสีน้ำเงิน ซึ่งจะไม่แสดงอะไรขณะพิมพ์</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>ใช้ได้ครั้งเดียว หลังรีสตาร์ต Wild OS จะลืมรหัสนี้</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>ใช้ได้ครั้งเดียว หลังรีสตาร์ต Loomra OS จะลืมรหัสนี้</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1753,32 +1753,32 @@
             <translation>พิมพ์รหัสของคุณ %1 แล้วกด Enter จะไม่มีอะไรแสดงขณะพิมพ์</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>เลือก %1 จากนั้น Wild OS จะเริ่มตามปกติ</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>เลือก %1 จากนั้น Loomra OS จะเริ่มตามปกติ</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>ใช้ปุ่มลูกศรและ Enter เมาส์ใช้ไม่ได้ที่นั่น ถ่ายรูปหน้านี้ไว้ก่อน</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>หากพลาดไป ก็ไม่มีอะไรเสียหาย Wild OS จะเริ่มตามปกติและคุณลองใหม่จากที่นี่ได้</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>หากพลาดไป ก็ไม่มีอะไรเสียหาย Loomra OS จะเริ่มตามปกติและคุณลองใหม่จากที่นี่ได้</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>รีสตาร์ตภายหลัง</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>พีซีเครื่องนี้มีชิป TPM 2.0 แต่ถูกปิดไว้ในเฟิร์มแวร์ ซึ่งเป็นหน้าจอการตั้งค่าที่มาก่อน Wild OS โดย Wild OS รีสตาร์ตเข้าไปที่นั่นได้โดยตรง</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>พีซีเครื่องนี้มีชิป TPM 2.0 แต่ถูกปิดไว้ในเฟิร์มแวร์ ซึ่งเป็นหน้าจอการตั้งค่าที่มาก่อน Loomra OS โดย Loomra OS รีสตาร์ตเข้าไปที่นั่นได้โดยตรง</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU เป็นสวิตช์ในเฟิร์มแวร์ของพีซี ซึ่งเป็นหน้าจอการตั้งค่าที่มาก่อน Wild OS โดย Wild OS รีสตาร์ตเข้าไปที่นั่นได้โดยตรง</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU เป็นสวิตช์ในเฟิร์มแวร์ของพีซี ซึ่งเป็นหน้าจอการตั้งค่าที่มาก่อน Loomra OS โดย Loomra OS รีสตาร์ตเข้าไปที่นั่นได้โดยตรง</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Secure Boot เป็นสวิตช์ในเฟิร์มแวร์ของพีซี ซึ่งเป็นหน้าจอการตั้งค่าที่มาก่อน Wild OS โดย Wild OS รีสตาร์ตเข้าไปที่นั่นได้โดยตรง</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Secure Boot เป็นสวิตช์ในเฟิร์มแวร์ของพีซี ซึ่งเป็นหน้าจอการตั้งค่าที่มาก่อน Loomra OS โดย Loomra OS รีสตาร์ตเข้าไปที่นั่นได้โดยตรง</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1909,8 +1909,8 @@
             <translation>รีสตาร์ตเข้าการตั้งค่าเฟิร์มแวร์</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>ไดรเวอร์เหล่านี้ไม่ได้ลงนาม และไม่ได้มาพร้อม Wild OS เกมที่ใช้ Easy Anti-Cheat จะไม่เริ่มขณะที่มีตัวใดตัวหนึ่งโหลดอยู่</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>ไดรเวอร์เหล่านี้ไม่ได้ลงนาม และไม่ได้มาพร้อม Loomra OS เกมที่ใช้ Easy Anti-Cheat จะไม่เริ่มขณะที่มีตัวใดตัวหนึ่งโหลดอยู่</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1941,8 +1941,8 @@
             <translation>วิธีลบ</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS ลงนามไดรเวอร์เหล่านี้ให้คุณไม่ได้ ลบตัวที่ไม่ต้องใช้ออก หรือขอเวอร์ชันที่ลงนามแล้วจากผู้ผลิต</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS ลงนามไดรเวอร์เหล่านี้ให้คุณไม่ได้ ลบตัวที่ไม่ต้องใช้ออก หรือขอเวอร์ชันที่ลงนามแล้วจากผู้ผลิต</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1969,8 +1969,8 @@
             <translation>ปิด</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>หากคุณเห็น %1 หรือ %2 ให้ตั้งเป็น %3 ด้วย Wild OS ต้องใช้เพื่อเริ่มทำงาน</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>หากคุณเห็น %1 หรือ %2 ให้ตั้งเป็น %3 ด้วย Loomra OS ต้องใช้เพื่อเริ่มทำงาน</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2005,8 +2005,8 @@
             <translation>ตั้งค่าแล้ว รีสตาร์ตพีซีเพื่อให้เสร็จ</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS ป้องกันไม่ให้โปรแกรมดูกันและกัน แต่ระบบป้องกันการโกงต้องดูเกม การตั้งค่านี้ให้โปรแกรมดูโปรแกรมที่ตัวเองเริ่มได้ เหมือนที่ Debian และ Ubuntu ทำ</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS ป้องกันไม่ให้โปรแกรมดูกันและกัน แต่ระบบป้องกันการโกงต้องดูเกม การตั้งค่านี้ให้โปรแกรมดูโปรแกรมที่ตัวเองเริ่มได้ เหมือนที่ Debian และ Ubuntu ทำ</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2017,12 +2017,12 @@
             <translation>ติดตั้งจาก Epic สำหรับทุกเกมที่ใช้</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>ติดตั้งแล้ว แต่บัญชีของคุณยังไม่ได้รับอนุญาตให้ใช้ Wild OS จัดการให้ได้</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>ติดตั้งแล้ว แต่บัญชีของคุณยังไม่ได้รับอนุญาตให้ใช้ Loomra OS จัดการให้ได้</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>เกมจะติดตั้งสิ่งนี้จาก Epic ในครั้งแรกที่เริ่ม หากไม่มีจะหยุดพร้อมข้อผิดพลาดที่ไม่คาดคิด Wild OS ติดตั้งให้ได้เลยตอนนี้</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>เกมจะติดตั้งสิ่งนี้จาก Epic ในครั้งแรกที่เริ่ม หากไม่มีจะหยุดพร้อมข้อผิดพลาดที่ไม่คาดคิด Loomra OS ติดตั้งให้ได้เลยตอนนี้</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2041,8 +2041,8 @@
             <translation>การตั้งค่าเริ่มต้นระบบ</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>Wild OS จะตั้งค่าเหล่านี้เมื่อทุกอย่างข้างบนเสร็จแล้ว</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>Loomra OS จะตั้งค่าเหล่านี้เมื่อทุกอย่างข้างบนเสร็จแล้ว</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2057,24 +2057,24 @@
             <translation>รีสตาร์ตพีซีเพื่อตั้งค่าให้เสร็จ</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS เปลี่ยนการตั้งค่านี้ให้คุณได้ ต้องรีสตาร์ตหนึ่งครั้ง</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS เปลี่ยนการตั้งค่านี้ให้คุณได้ ต้องรีสตาร์ตหนึ่งครั้ง</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>หนึ่งคือบริการของ Easy Anti-Cheat เอง ซึ่ง Wild OS ติดตั้งให้คุณได้ ที่เหลืออยู่ด้านล่าง</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>หนึ่งคือบริการของ Easy Anti-Cheat เอง ซึ่ง Loomra OS ติดตั้งให้คุณได้ ที่เหลืออยู่ด้านล่าง</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>ไม่มีบริการของ Easy Anti-Cheat เอง Wild OS ติดตั้งให้คุณจาก Epic ได้</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>ไม่มีบริการของ Easy Anti-Cheat เอง Loomra OS ติดตั้งให้คุณจาก Epic ได้</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>ตั้งค่าการเริ่มต้นระบบแล้ว รีสตาร์ตพีซีเพื่อให้เสร็จ</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS เปลี่ยนการตั้งค่าเริ่มต้นระบบให้คุณได้ ต้องรีสตาร์ตหนึ่งครั้ง</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS เปลี่ยนการตั้งค่าเริ่มต้นระบบให้คุณได้ ต้องรีสตาร์ตหนึ่งครั้ง</translation>
         </message>
     </context>
     <context>
@@ -2767,8 +2767,8 @@
             <translation>โหมด Windows ไม่ตอบสนอง เริ่มพีซีใหม่ แล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>เอาเวอร์ชันของ Wild OS ออกไม่ได้</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>เอาเวอร์ชันของ Loomra OS ออกไม่ได้</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3454,16 +3454,16 @@
             <translation>ไม่มีการเปลี่ยนแปลง ต้องใช้รหัสผ่านผู้ดูแลระบบสำหรับการดำเนินการนี้</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS เปลี่ยนแหล่งที่ใช้ตั้งนาฬิกาไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS เปลี่ยนแหล่งที่ใช้ตั้งนาฬิกาไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS เปลี่ยนนาฬิกาไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS เปลี่ยนนาฬิกาไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>นั่นไม่ใช่วันที่และเวลาที่ Wild OS ตั้งได้</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>นั่นไม่ใช่วันที่และเวลาที่ Loomra OS ตั้งได้</translation>
         </message>
     </context>
     <context>
@@ -3625,8 +3625,8 @@
             <translation>ตั้งเวลาโดยอัตโนมัติ</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Wild OS ทำให้นาฬิกาถูกต้องโดยสอบถามหลายไซต์ผ่าน Tor เพื่อไม่ให้ไซต์ใดเห็นที่อยู่ของคุณ</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Loomra OS ทำให้นาฬิกาถูกต้องโดยสอบถามหลายไซต์ผ่าน Tor เพื่อไม่ให้ไซต์ใดเห็นที่อยู่ของคุณ</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4085,8 +4085,8 @@
             <translation>อนุญาต</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Wild OS ยังไม่มีไดรเวอร์สำหรับตัวอ่านนี้</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Loomra OS ยังไม่มีไดรเวอร์สำหรับตัวอ่านนี้</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4453,8 +4453,8 @@
             <translation>เหตุผลที่ปิด</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS ปิดไดรเวอร์ %1 ของอุปกรณ์นี้ไว้ เพราะแทบไม่ต้องใช้และเคยถูกใช้โจมตีพีซี</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS ปิดไดรเวอร์ %1 ของอุปกรณ์นี้ไว้ เพราะแทบไม่ต้องใช้และเคยถูกใช้โจมตีพีซี</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4481,12 +4481,12 @@
             <translation>ไม่มีไดรเวอร์ใช้งานอุปกรณ์นี้</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS ไม่มีไดรเวอร์สำหรับอุปกรณ์นี้ หน้าจอจึงทำงานด้วยตัวแทนพื้นฐาน</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS ไม่มีไดรเวอร์สำหรับอุปกรณ์นี้ หน้าจอจึงทำงานด้วยตัวแทนพื้นฐาน</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS ยังไม่มีไดรเวอร์สำหรับอุปกรณ์นี้</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS ยังไม่มีไดรเวอร์สำหรับอุปกรณ์นี้</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4509,8 +4509,8 @@
             <translation>ติดตั้งไดรเวอร์แล้ว และจะเริ่มทำงานหลังรีสตาร์ต</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux ไม่มีไดรเวอร์สำหรับอุปกรณ์นี้ Wild OS ดาวน์โหลดไดรเวอร์ให้ได้ พร้อมซอฟต์แวร์ของกล้องจาก Apple เอง</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux ไม่มีไดรเวอร์สำหรับอุปกรณ์นี้ Loomra OS ดาวน์โหลดไดรเวอร์ให้ได้ พร้อมซอฟต์แวร์ของกล้องจาก Apple เอง</translation>
         </message>
     </context>
     <context>
@@ -4783,8 +4783,8 @@
             <translation>ไม่มีการตั้งค่าหน้าจอ</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS อ่านหน้าจอจากบริการจอแสดงผลไม่ได้</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS อ่านหน้าจอจากบริการจอแสดงผลไม่ได้</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4937,8 +4937,8 @@
             <translation>สไตล์</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>การ์ดจะวางบนแผ่นรองเหมือนส่วนอื่นของ Wild OS ส่วนวิดเจ็ตแบบเปลือยจะวางบนภาพพื้นหลังโดยตรง</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>การ์ดจะวางบนแผ่นรองเหมือนส่วนอื่นของ Loomra OS ส่วนวิดเจ็ตแบบเปลือยจะวางบนภาพพื้นหลังโดยตรง</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4965,8 +4965,8 @@
             <translation>หน้าต่างหยุดที่วิดเจ็ต</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>ค่าที่อ่านได้มาจากพีซีเครื่องนี้และแอปของ Wild OS เอง มีเพียงสภาพอากาศที่ออนไลน์ เพื่อดึงพยากรณ์ของสถานที่ที่คุณพิมพ์</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>ค่าที่อ่านได้มาจากพีซีเครื่องนี้และแอปของ Loomra OS เอง มีเพียงสภาพอากาศที่ออนไลน์ เพื่อดึงพยากรณ์ของสถานที่ที่คุณพิมพ์</translation>
         </message>
     </context>
     <context>
@@ -5015,8 +5015,8 @@
             <translation>อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot เปิดอยู่ Mac ของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์กล้อง เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Wild OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot เปิดอยู่ Mac ของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์กล้อง เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Loomra OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5108,12 +5108,12 @@
             <translation>มีสิ่งอื่นกำลังใช้ตัวอ่านลายนิ้วมืออยู่ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>Wild OS ต้องใช้รหัสผ่านของคุณเพื่อลบลายนิ้วมือ</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>Loomra OS ต้องใช้รหัสผ่านของคุณเพื่อลบลายนิ้วมือ</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>Wild OS ต้องใช้รหัสผ่านของคุณเพื่อเพิ่มลายนิ้วมือ</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>Loomra OS ต้องใช้รหัสผ่านของคุณเพื่อเพิ่มลายนิ้วมือ</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5136,8 +5136,8 @@
             <translation>รหัสผ่านไม่ถูกต้อง</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS ตรวจสอบรหัสผ่านของคุณไม่ได้ ลองอีกครั้ง</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS ตรวจสอบรหัสผ่านของคุณไม่ได้ ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5164,16 +5164,16 @@
             <translation>ต้องใช้รหัสผ่านของผู้ดูแลระบบเพื่อเปลี่ยนสิ่งนี้</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS เปลี่ยนแปลงไม่ได้</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS เปลี่ยนแปลงไม่ได้</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>ตัวอ่านนี้ยังมีคีย์จาก Windows Hello อยู่ Wild OS จึงใช้ไม่ได้ Wild OS จะไม่เปลี่ยนคีย์นั้น เพราะหากผิดพลาดตัวอ่านจะเสียถาวร หากพีซีเครื่องนี้ยังมี Windows อยู่ สามารถนำคีย์จาก Windows มาได้: ดู help.wildos.io/security/fingerprint-dell-xps/ ระหว่างนี้ให้ลงชื่อเข้าใช้ด้วยรหัสผ่านของคุณ</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>ตัวอ่านนี้ยังมีคีย์จาก Windows Hello อยู่ Loomra OS จึงใช้ไม่ได้ Loomra OS จะไม่เปลี่ยนคีย์นั้น เพราะหากผิดพลาดตัวอ่านจะเสียถาวร หากพีซีเครื่องนี้ยังมี Windows อยู่ สามารถนำคีย์จาก Windows มาได้: ดู help.wildos.io/security/fingerprint-dell-xps/ ระหว่างนี้ให้ลงชื่อเข้าใช้ด้วยรหัสผ่านของคุณ</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Wild OS ตรวจสอบไม่ได้ว่าตั้งค่านิ้วใดไว้แล้วบ้าง ลองอีกครั้ง</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Loomra OS ตรวจสอบไม่ได้ว่าตั้งค่านิ้วใดไว้แล้วบ้าง ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5859,8 +5859,8 @@
             <translation>โหมด Windows</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>สื่อสารกับพีซีเครื่องนี้เท่านั้นและไม่เคยสื่อสารกับเครือข่ายของคุณ จัดการโดย Wild OS</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>สื่อสารกับพีซีเครื่องนี้เท่านั้นและไม่เคยสื่อสารกับเครือข่ายของคุณ จัดการโดย Loomra OS</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5944,8 +5944,8 @@
             <translation>แบบอักษร</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>ค่าเริ่มต้นของ Wild OS</translation>
+            <source>Loomra OS default</source>
+            <translation>ค่าเริ่มต้นของ Loomra OS</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5964,8 +5964,8 @@
             <translation>ยกเลิก</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>เมนู หน้าต่าง และข้อความใน Wild OS และแอปอื่นของคุณจะใช้แบบอักษรนี้ ขนาดข้อความยังคงเดิม</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>เมนู หน้าต่าง และข้อความใน Loomra OS และแอปอื่นของคุณจะใช้แบบอักษรนี้ ขนาดข้อความยังคงเดิม</translation>
         </message>
     </context>
     <context>
@@ -6126,12 +6126,12 @@
             <translation>ทำให้ข้อความใหญ่ขึ้นในทุกแอป</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>รีเซ็ตเป็นค่าเริ่มต้นของ Wild OS</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>รีเซ็ตเป็นค่าเริ่มต้นของ Loomra OS</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>กลับไปใช้ %1 แบบอักษรที่ใช้ออกแบบ Wild OS</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>กลับไปใช้ %1 แบบอักษรที่ใช้ออกแบบ Loomra OS</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6575,8 +6575,8 @@
             <translation>เมื่อดิสก์ว่างน้อยกว่า 10% ให้ล้างรายการที่ทำเครื่องหมายไว้ คุณจะได้รับแจ้งว่าลบอะไรไป</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>Wild OS ไม่มีรีจิสทรีให้ล้างและไม่มีอะไรให้จัดเรียงข้อมูล หน้านี้มีไว้เพื่อเรียกคืนพื้นที่เท่านั้น</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>Loomra OS ไม่มีรีจิสทรีให้ล้างและไม่มีอะไรให้จัดเรียงข้อมูล หน้านี้มีไว้เพื่อเรียกคืนพื้นที่เท่านั้น</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7158,8 +7158,8 @@
             <translation>ไดรเวอร์ของ NVIDIA ไม่เริ่มทำงานในพีซีเครื่องนี้</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>เดสก์ท็อปไม่ปรากฏเมื่อใช้ไดรเวอร์นี้ Wild OS จึงเปลี่ยนกลับเป็นไดรเวอร์แบบเปิด สิ่งที่พีซีทำอยู่ในตอนนั้นถูกบันทึกไว้ใน /var/log/wildos/graphics-driver</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>เดสก์ท็อปไม่ปรากฏเมื่อใช้ไดรเวอร์นี้ Loomra OS จึงเปลี่ยนกลับเป็นไดรเวอร์แบบเปิด สิ่งที่พีซีทำอยู่ในตอนนั้นถูกบันทึกไว้ใน /var/log/wildos/graphics-driver</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7182,8 +7182,8 @@
             <translation>ไดรเวอร์แบบเปิด (ในตัว)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>มาพร้อมกับ Wild OS และใช้ได้กับการ์ด NVIDIA ทุกรุ่น เหมาะกับการใช้งานทั่วไป แต่ช้ากว่าในเกมและ 3D</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>มาพร้อมกับ Loomra OS และใช้ได้กับการ์ด NVIDIA ทุกรุ่น เหมาะกับการใช้งานทั่วไป แต่ช้ากว่าในเกมและ 3D</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7194,20 +7194,20 @@
             <translation>อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ของ NVIDIA เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Wild OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ของ NVIDIA เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Loomra OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>จะไม่มีอะไรปรากฏบนหน้าจอขณะที่คุณพิมพ์ หากหน้าจอสีน้ำเงินผ่านไป Wild OS จะเริ่มด้วยกราฟิกพื้นฐานจนกว่าจะลงทะเบียนคีย์ ติดตั้งอีกครั้งจากที่นี่เพื่อรับรหัสใหม่</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>จะไม่มีอะไรปรากฏบนหน้าจอขณะที่คุณพิมพ์ หากหน้าจอสีน้ำเงินผ่านไป Loomra OS จะเริ่มด้วยกราฟิกพื้นฐานจนกว่าจะลงทะเบียนคีย์ ติดตั้งอีกครั้งจากที่นี่เพื่อรับรหัสใหม่</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>รีสตาร์ตเพื่อให้เสร็จสิ้น</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>รีสตาร์ตทันที: แอปอาจเปิดไม่ได้จนกว่าคุณจะรีสตาร์ต หากเดสก์ท็อปไม่ปรากฏเมื่อใช้ไดรเวอร์ของ NVIDIA ให้เปิดพีซีทิ้งไว้ Wild OS จะเปลี่ยนกลับเป็นไดรเวอร์แบบเปิดและรีสตาร์ตเองภายในไม่กี่นาที</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>รีสตาร์ตทันที: แอปอาจเปิดไม่ได้จนกว่าคุณจะรีสตาร์ต หากเดสก์ท็อปไม่ปรากฏเมื่อใช้ไดรเวอร์ของ NVIDIA ให้เปิดพีซีทิ้งไว้ Loomra OS จะเปลี่ยนกลับเป็นไดรเวอร์แบบเปิดและรีสตาร์ตเองภายในไม่กี่นาที</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7286,16 +7286,16 @@
             <translation>แนะนำ</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>ติดตั้งอยู่ในขณะนี้ เวอร์ชัน 550 ตามที่ Debian จัดส่งให้ ซึ่ง Wild OS ไม่เสนอสำหรับการ์ดนี้อีกแล้ว เพราะมีข้อบกพร่องมากกว่า โดยเฉพาะกับ VSync เมื่อปิด VSync เกมอาจกะพริบและภาพฉีก และเกมที่ทำงานผ่าน Xwayland เช่น Minecraft Java Edition อาจแครชในโหมดเต็มหน้าจอ บิลด์ของ NVIDIA เองด้านบนแก้ปัญหานี้ได้</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>ติดตั้งอยู่ในขณะนี้ เวอร์ชัน 550 ตามที่ Debian จัดส่งให้ ซึ่ง Loomra OS ไม่เสนอสำหรับการ์ดนี้อีกแล้ว เพราะมีข้อบกพร่องมากกว่า โดยเฉพาะกับ VSync เมื่อปิด VSync เกมอาจกะพริบและภาพฉีก และเกมที่ทำงานผ่าน Xwayland เช่น Minecraft Java Edition อาจแครชในโหมดเต็มหน้าจอ บิลด์ของ NVIDIA เองด้านบนแก้ปัญหานี้ได้</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>เร็วกว่าไดรเวอร์โอเพนซอร์สในเกมและงาน 3D เวอร์ชัน 550 ตามที่ Debian จัดส่งให้ เป็นไดรเวอร์ NVIDIA เพียงตัวเดียวที่มีให้สำหรับการ์ดนี้ มีข้อบกพร่องมากกว่าบิลด์ของ NVIDIA เอง โดยเฉพาะกับ VSync เมื่อปิด VSync เกมอาจกะพริบและภาพฉีก และเกมที่ทำงานผ่าน Xwayland เช่น Minecraft Java Edition อาจแครชในโหมดเต็มหน้าจอ การเปิด VSync ในการตั้งค่าของเกมช่วยหลีกเลี่ยงปัญหาส่วนใหญ่ได้</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Wild OS ไม่มีเวอร์ชันใดที่รองรับการ์ดนี้ จึงใช้ไม่ได้</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Loomra OS ไม่มีเวอร์ชันใดที่รองรับการ์ดนี้ จึงใช้ไม่ได้</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7310,15 +7310,15 @@
             <translation>ติดตั้งไดรเวอร์ NVIDIA ของ Debian</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>ไดรเวอร์ของ NVIDIA ตรงจาก NVIDIA เลือกเวอร์ชันด้านล่าง โดยแสดงเฉพาะเวอร์ชันที่รองรับการ์ดนี้ การอัปเดตภายในเวอร์ชันนั้นมาพร้อมกับการอัปเดตของ Wild OS</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>ไดรเวอร์ของ NVIDIA ตรงจาก NVIDIA เลือกเวอร์ชันด้านล่าง โดยแสดงเฉพาะเวอร์ชันที่รองรับการ์ดนี้ การอัปเดตภายในเวอร์ชันนั้นมาพร้อมกับการอัปเดตของ Loomra OS</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>ส่วนของ Wild OS ที่เก็บประวัติไม่ได้ติดตั้งอยู่</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>ส่วนของ Loomra OS ที่เก็บประวัติไม่ได้ติดตั้งอยู่</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7337,8 +7337,8 @@
             <translation>อ่าน %1 ไม่ได้ในขณะนี้</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>ส่วนของ Wild OS ที่เก็บรายการนี้ไม่ตอบสนอง</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>ส่วนของ Loomra OS ที่เก็บรายการนี้ไม่ตอบสนอง</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7352,8 +7352,8 @@
             <translation>เกิดอะไรขึ้น</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>สิ่งที่ Wild OS ทำ</translation>
+            <source>What Loomra OS did</source>
+            <translation>สิ่งที่ Loomra OS ทำ</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7463,8 +7463,8 @@
             <translation>กล้องและไมโครโฟน</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>ประวัติ Wild OS: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>ประวัติ Loomra OS: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7714,8 +7714,8 @@
             <translation>ไม่ต้องทำอะไร เว้นแต่จะเกิดขึ้นซ้ำ หากเป็นเช่นนั้น ให้ส่งรายงานเพื่อให้แก้ไขได้</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>ส่วนหนึ่งของ Wild OS หยุดทำงานโดยไม่คาดคิด</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>ส่วนหนึ่งของ Loomra OS หยุดทำงานโดยไม่คาดคิด</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8154,12 +8154,12 @@
             <translation>บันทึกจุดคืนค่าแล้ว</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS ย้อนกลับไปที่จุดนี้ได้</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS ย้อนกลับไปที่จุดนี้ได้</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>บันทึกสำเนาไฟล์ของ Wild OS เองไว้เมื่อ %1 เพื่อให้พีซีเครื่องนี้ย้อนกลับไปเป็นเหมือนตอนนั้นได้</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>บันทึกสำเนาไฟล์ของ Loomra OS เองไว้เมื่อ %1 เพื่อให้พีซีเครื่องนี้ย้อนกลับไปเป็นเหมือนตอนนั้นได้</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8258,8 +8258,8 @@
             <translation>%1 จาก %2</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>ดิสก์ว่างน้อยกว่า 10% เมื่อ %1 Wild OS จึงล้างรายการที่ทำเครื่องหมายไว้ในเพิ่มพื้นที่ว่าง</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>ดิสก์ว่างน้อยกว่า 10% เมื่อ %1 Loomra OS จึงล้างรายการที่ทำเครื่องหมายไว้ในเพิ่มพื้นที่ว่าง</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8468,8 +8468,8 @@
             <translation>เริ่มทำงานแล้ว</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>ปลดล็อกดิสก์ด้วยรหัสผ่านของคุณและเริ่ม Wild OS</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>ปลดล็อกดิสก์ด้วยรหัสผ่านของคุณและเริ่ม Loomra OS</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8496,8 +8496,8 @@
             <translation>มีผู้ลงชื่อเข้าใช้</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>โดย Wild OS หรือผู้ดูแลระบบ</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>โดย Loomra OS หรือผู้ดูแลระบบ</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8560,16 +8560,16 @@
             <translation>ไฟดับหรือเครื่องไม่ตอบสนอง</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>สิ่งสุดท้ายที่ Wild OS บันทึกคือ %1 หลังจากนั้นเครื่องหยุดทำงานโดยไม่ได้ปิดเครื่อง ขณะอยู่ในโหมดสลีป: แบตเตอรี่หมด ไฟถูกตัด กดปุ่มเปิด/ปิดเครื่องค้างไว้ หรือเครื่องไม่ตอบสนอง</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>สิ่งสุดท้ายที่ Loomra OS บันทึกคือ %1 หลังจากนั้นเครื่องหยุดทำงานโดยไม่ได้ปิดเครื่อง ขณะอยู่ในโหมดสลีป: แบตเตอรี่หมด ไฟถูกตัด กดปุ่มเปิด/ปิดเครื่องค้างไว้ หรือเครื่องไม่ตอบสนอง</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>สิ่งสุดท้ายที่ Wild OS บันทึกคือ %1 หลังจากนั้นเครื่องหยุดทำงานโดยไม่ได้ปิดเครื่อง โดยปิดฝาไว้ตั้งแต่ %2: แบตเตอรี่หมด ไฟถูกตัด กดปุ่มเปิด/ปิดเครื่องค้างไว้ หรือเครื่องไม่ตอบสนอง</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>สิ่งสุดท้ายที่ Loomra OS บันทึกคือ %1 หลังจากนั้นเครื่องหยุดทำงานโดยไม่ได้ปิดเครื่อง โดยปิดฝาไว้ตั้งแต่ %2: แบตเตอรี่หมด ไฟถูกตัด กดปุ่มเปิด/ปิดเครื่องค้างไว้ หรือเครื่องไม่ตอบสนอง</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>สิ่งสุดท้ายที่ Wild OS บันทึกคือ %1 หลังจากนั้นเครื่องหยุดทำงานโดยไม่ได้ปิดเครื่อง: แบตเตอรี่หมด ไฟถูกตัด กดปุ่มเปิด/ปิดเครื่องค้างไว้ หรือเครื่องไม่ตอบสนอง</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>สิ่งสุดท้ายที่ Loomra OS บันทึกคือ %1 หลังจากนั้นเครื่องหยุดทำงานโดยไม่ได้ปิดเครื่อง: แบตเตอรี่หมด ไฟถูกตัด กดปุ่มเปิด/ปิดเครื่องค้างไว้ หรือเครื่องไม่ตอบสนอง</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8596,8 +8596,8 @@
             <translation>ผู้ใช้</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>เมื่อ Wild OS สั่ง</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>เมื่อ Loomra OS สั่ง</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8720,8 +8720,8 @@
             <translation>ไม่มีการบันทึกสาเหตุ</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1 ขอให้ Wild OS ไม่ทำเช่นนั้นขณะที่ทำงาน</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1 ขอให้ Loomra OS ไม่ทำเช่นนั้นขณะที่ทำงาน</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8740,8 +8740,8 @@
             <translation>เชื่อมต่อหน้าจออื่น และการปิดฝาถูกตั้งให้ไม่ทำอะไรในกรณีนั้น</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>การปิดฝาถูกตั้งให้ปิดเครื่อง และเริ่มทำแล้ว: Wild OS เริ่มออกจากระบบ แอปที่เปิดอยู่ทำให้ล่าช้า ซึ่งมักเป็นเพราะถามว่าจะบันทึกงานของคุณหรือไม่ และไม่มีใครตอบได้ขณะปิดฝา เมื่อแอปถามแล้ว การปิดเครื่องจะถูกยกเลิก พีซีจึงเปิดค้างไว้จนกว่าจะปิดเครื่องด้วยวิธีอื่น</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>การปิดฝาถูกตั้งให้ปิดเครื่อง และเริ่มทำแล้ว: Loomra OS เริ่มออกจากระบบ แอปที่เปิดอยู่ทำให้ล่าช้า ซึ่งมักเป็นเพราะถามว่าจะบันทึกงานของคุณหรือไม่ และไม่มีใครตอบได้ขณะปิดฝา เมื่อแอปถามแล้ว การปิดเครื่องจะถูกยกเลิก พีซีจึงเปิดค้างไว้จนกว่าจะปิดเครื่องด้วยวิธีอื่น</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9114,8 +9114,8 @@
             <translation>%1 เมื่อ %2</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>โดย Wild OS</translation>
+            <source>By Loomra OS.</source>
+            <translation>โดย Loomra OS</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9142,20 +9142,20 @@
             <translation>ตั้งการย้อนกลับไปที่จุดคืนค่า %1 เมื่อ %2 ให้เกิดขึ้นเมื่อเริ่มระบบครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>ไฟล์ของ Wild OS เองย้อนกลับไปที่จุดคืนค่า %1 (%2) เมื่อ %3 จากการกู้คืนการเริ่มต้นระบบ</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>ไฟล์ของ Loomra OS เองย้อนกลับไปที่จุดคืนค่า %1 (%2) เมื่อ %3 จากการกู้คืนการเริ่มต้นระบบ</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>ไฟล์ของ Wild OS เองย้อนกลับไปที่จุดคืนค่า %1 (%2) เมื่อ %3</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>ไฟล์ของ Loomra OS เองย้อนกลับไปที่จุดคืนค่า %1 (%2) เมื่อ %3</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>ไฟล์ของ Wild OS เองย้อนกลับไปที่จุดคืนค่า %1 เมื่อ %2 จากการกู้คืนการเริ่มต้นระบบ</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>ไฟล์ของ Loomra OS เองย้อนกลับไปที่จุดคืนค่า %1 เมื่อ %2 จากการกู้คืนการเริ่มต้นระบบ</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>ไฟล์ของ Wild OS เองย้อนกลับไปที่จุดคืนค่า %1 เมื่อ %2</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>ไฟล์ของ Loomra OS เองย้อนกลับไปที่จุดคืนค่า %1 เมื่อ %2</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9194,24 +9194,24 @@
             <translation>หากต้องการยกเลิก ให้ย้อนกลับไปที่ “ก่อนย้อนกลับไปเวอร์ชันก่อนหน้า” ในระบบ &gt; การกู้คืน</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>รีเซ็ต Wild OS แล้ว</translation>
+            <source>Loomra OS was reset</source>
+            <translation>รีเซ็ต Loomra OS แล้ว</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>เก็บไฟล์ของคุณไว้ บันทึกจุดคืนค่าไว้ก่อน</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>เริ่มรีเซ็ต Wild OS เมื่อ %1 จากการกู้คืนการเริ่มต้นระบบ โดยเก็บไฟล์ของคุณไว้</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>เริ่มรีเซ็ต Loomra OS เมื่อ %1 จากการกู้คืนการเริ่มต้นระบบ โดยเก็บไฟล์ของคุณไว้</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>บันทึกจุดคืนค่า แล้วนำไฟล์ของ Wild OS เองกลับไปเป็นสำเนาที่เก็บไว้ในพีซีเครื่องนี้ ไฟล์และบัญชีของคุณถูกเก็บไว้</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>บันทึกจุดคืนค่า แล้วนำไฟล์ของ Loomra OS เองกลับไปเป็นสำเนาที่เก็บไว้ในพีซีเครื่องนี้ ไฟล์และบัญชีของคุณถูกเก็บไว้</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>ติดตั้งแอปที่คุณต้องการกลับมาจาก Store หากมีสิ่งผิดปกติ ให้ย้อนกลับไปที่ “ก่อนรีเซ็ต Wild OS” ในระบบ &gt; การกู้คืน</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>ติดตั้งแอปที่คุณต้องการกลับมาจาก Store หากมีสิ่งผิดปกติ ให้ย้อนกลับไปที่ “ก่อนรีเซ็ต Loomra OS” ในระบบ &gt; การกู้คืน</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9234,8 +9234,8 @@
             <translation>เกิดอะไรขึ้น</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>สิ่งที่ Wild OS ทำ</translation>
+            <source>What Loomra OS did</source>
+            <translation>สิ่งที่ Loomra OS ทำ</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9686,8 +9686,8 @@
             <translation>ติดตั้งหรืออัปเดตล่าสุด</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1 เป็นส่วนหนึ่งของ Wild OS จึงถอนการติดตั้งไม่ได้</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1 เป็นส่วนหนึ่งของ Loomra OS จึงถอนการติดตั้งไม่ได้</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9750,8 +9750,8 @@
             <translation>แอปที่ติดตั้ง</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>ส่วนหนึ่งของ Wild OS</translation>
+            <source>Part of Loomra OS</source>
+            <translation>ส่วนหนึ่งของ Loomra OS</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9798,8 +9798,8 @@
             <translation>เวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับทุกคนในพีซีนี้</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>เวอร์ชันของ Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>เวอร์ชันของ Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9820,12 +9820,12 @@
             <translation>ไม่มีการตั้งค่านี้</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS เปิดไม่ได้ การรีสตาร์ตการตั้งค่าอาจช่วยได้</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS เปิดไม่ได้ การรีสตาร์ตการตั้งค่าอาจช่วยได้</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>ส่วนของ Wild OS ที่ให้บริการนี้ไม่ได้ติดตั้งในคอมพิวเตอร์เครื่องนี้</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>ส่วนของ Loomra OS ที่ให้บริการนี้ไม่ได้ติดตั้งในคอมพิวเตอร์เครื่องนี้</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10281,8 +10281,8 @@
             <translation>ใช้เวลาประมาณหนึ่งนาที</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS จะดาวน์โหลดวิธีการพิมพ์เพียงครั้งเดียว จากนั้นกดปุ่ม Windows + Space เพื่อสลับไปใช้</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS จะดาวน์โหลดวิธีการพิมพ์เพียงครั้งเดียว จากนั้นกดปุ่ม Windows + Space เพื่อสลับไปใช้</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10821,8 +10821,8 @@
             <translation>เชื่อมโยงพีซีอีกเครื่องก่อน</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>โฟลเดอร์มิเรอร์ทำงานระหว่างพีซีที่ใช้ Wild OS ซึ่งเชื่อมโยงกันในอุปกรณ์ที่เชื่อมโยง พีซีที่เชื่อมโยงจะแสดงที่นี่เมื่ออยู่ในเครือข่ายเดียวกัน</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>โฟลเดอร์มิเรอร์ทำงานระหว่างพีซีที่ใช้ Loomra OS ซึ่งเชื่อมโยงกันในอุปกรณ์ที่เชื่อมโยง พีซีที่เชื่อมโยงจะแสดงที่นี่เมื่ออยู่ในเครือข่ายเดียวกัน</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11838,8 +11838,8 @@
             <translation>ไม่ได้ป้อนรหัสผ่าน</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS เปลี่ยนแปลงไม่ได้ ลองอีกครั้ง</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS เปลี่ยนแปลงไม่ได้ ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11866,8 +11866,8 @@
             <translation>ไม่ได้เพิ่ม VPN</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS เขียนรายละเอียดไม่ได้ ลองอีกครั้ง</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS เขียนรายละเอียดไม่ได้ ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12331,8 +12331,8 @@
             <translation>ผู้ที่คุณเพิ่มจะปรากฏที่นี่และที่หน้าจอลงชื่อเข้าใช้</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>คุณเป็นผู้ใช้มาตรฐาน Wild OS จึงจะขอรหัสผ่านของผู้ดูแลระบบก่อนเปลี่ยนบัญชีอื่น</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>คุณเป็นผู้ใช้มาตรฐาน Loomra OS จึงจะขอรหัสผ่านของผู้ดูแลระบบก่อนเปลี่ยนบัญชีอื่น</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12426,8 +12426,8 @@
             <translation>เปิดหน้านี้ไม่ได้</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>สิ่งที่หน้านี้ต้องใช้หายไปหรือเสียหาย การอัปเดต Wild OS มักแก้ไขได้ หากไม่ได้ โปรดบอกเราว่าคุณกำลังทำอะไรอยู่</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>สิ่งที่หน้านี้ต้องใช้หายไปหรือเสียหาย การอัปเดต Loomra OS มักแก้ไขได้ หากไม่ได้ โปรดบอกเราว่าคุณกำลังทำอะไรอยู่</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12489,8 +12489,8 @@
             <translation>การแจ้งเตือน</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>การแจ้งเตือนจากแอปและ Wild OS ห้ามรบกวน</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>การแจ้งเตือนจากแอปและ Loomra OS ห้ามรบกวน</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12509,8 +12509,8 @@
             <translation>เพิ่มพื้นที่ว่าง</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>ล้างสิ่งที่ Wild OS และแอปของคุณไม่ต้องใช้อีกต่อไป</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>ล้างสิ่งที่ Loomra OS และแอปของคุณไม่ต้องใช้อีกต่อไป</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13216,8 +13216,8 @@
             <translation>พีซีใกล้เคียง</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>บนพีซี Wild OS อีกเครื่องในเครือข่ายนี้ เปิดการตั้งค่า &gt; อุปกรณ์ที่เชื่อมโยง แล้วเลือกเชื่อมโยงอุปกรณ์ พีซีนั้นจะแสดงที่นี่ พีซีทั้งสองเครื่องต้องตั้งเครือข่ายเป็นส่วนตัว</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>บนพีซี Loomra OS อีกเครื่องในเครือข่ายนี้ เปิดการตั้งค่า &gt; อุปกรณ์ที่เชื่อมโยง แล้วเลือกเชื่อมโยงอุปกรณ์ พีซีนั้นจะแสดงที่นี่ พีซีทั้งสองเครื่องต้องตั้งเครือข่ายเป็นส่วนตัว</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13553,8 +13553,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13673,12 +13673,12 @@
             <translation>เชื่อมโยงโทรศัพท์หรือพีซีอีกเครื่อง</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>ดูการแจ้งเตือน ข้อความ และการโทรของโทรศัพท์ได้ที่นี่ แชร์คลิปบอร์ดและไฟล์ และใช้เป็นฮอตสปอต เชื่อมโยงพีซี Wild OS อีกเครื่องเพื่อคัดลอกบนเครื่องหนึ่งแล้ววางบนอีกเครื่อง และส่งไฟล์ระหว่างกัน ทำงานตรงระหว่างสองเครื่องโดยไม่ต้องใช้บัญชี</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>ดูการแจ้งเตือน ข้อความ และการโทรของโทรศัพท์ได้ที่นี่ แชร์คลิปบอร์ดและไฟล์ และใช้เป็นฮอตสปอต เชื่อมโยงพีซี Loomra OS อีกเครื่องเพื่อคัดลอกบนเครื่องหนึ่งแล้ววางบนอีกเครื่อง และส่งไฟล์ระหว่างกัน ทำงานตรงระหว่างสองเครื่องโดยไม่ต้องใช้บัญชี</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>อุปกรณ์ที่เชื่อมโยงยังอยู่ในขั้นทดลอง โทรศัพท์ต้องใช้ Wild OS Mobile และพีซีต้องอยู่ในเครือข่ายที่ตั้งเป็นส่วนตัว</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>อุปกรณ์ที่เชื่อมโยงยังอยู่ในขั้นทดลอง โทรศัพท์ต้องใช้ Loomra OS Mobile และพีซีต้องอยู่ในเครือข่ายที่ตั้งเป็นส่วนตัว</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13693,8 +13693,8 @@
             <translation>แสดงด้านล่าง</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13767,12 +13767,12 @@
             <translation>รหัสผ่านนั้นไม่ถูกต้อง</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS บันทึก PIN ไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS บันทึก PIN ไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS ลบ PIN ไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS ลบ PIN ไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
     </context>
     <context>
@@ -13922,8 +13922,8 @@
             <translation>ระดับแบตเตอรี่วิกฤต</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>ต่ำกว่านี้ Wild OS จะดำเนินการก่อนที่แบตเตอรี่จะหมด</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>ต่ำกว่านี้ Loomra OS จะดำเนินการก่อนที่แบตเตอรี่จะหมด</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14432,12 +14432,12 @@
             <translation>ไม่ได้ติดตั้งไดรเวอร์</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS ดาวน์โหลดไม่สำเร็จ ตรวจสอบว่าคุณออนไลน์อยู่ แล้วลองอีกครั้ง</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS ดาวน์โหลดไม่สำเร็จ ตรวจสอบว่าคุณออนไลน์อยู่ แล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS ดาวน์โหลดไดรเวอร์ของเครื่องไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่ แล้วลองอีกครั้ง</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS ดาวน์โหลดไดรเวอร์ของเครื่องไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่ แล้วลองอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -14619,16 +14619,16 @@
             <translation>รับไดรเวอร์</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Wild OS ยังไม่มีไดรเวอร์ของเครื่องพิมพ์นี้ ไดรเวอร์จะดาวน์โหลดจากอินเทอร์เน็ต</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Loomra OS ยังไม่มีไดรเวอร์ของเครื่องพิมพ์นี้ ไดรเวอร์จะดาวน์โหลดจากอินเทอร์เน็ต</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>รับไดรเวอร์</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>Wild OS จะดาวน์โหลดไดรเวอร์นี้เมื่อคุณเพิ่มเครื่องพิมพ์</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>Loomra OS จะดาวน์โหลดไดรเวอร์นี้เมื่อคุณเพิ่มเครื่องพิมพ์</translation>
         </message>
     </context>
     <context>
@@ -15430,8 +15430,8 @@
             <translation>ตรวจสอบ</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>ไดรเวอร์ของ NVIDIA ต้องมีคีย์ของ Wild OS ในเฟิร์มแวร์ก่อนเปิด Secure Boot</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>ไดรเวอร์ของ NVIDIA ต้องมีคีย์ของ Loomra OS ในเฟิร์มแวร์ก่อนเปิด Secure Boot</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15702,8 +15702,8 @@
             <translation>การเข้ารหัสดิสก์</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>รากฐานที่ทุกอย่างสร้างต่อยอด ดิสก์ของคุณถูกเข้ารหัสเมื่อติดตั้ง Wild OS</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>รากฐานที่ทุกอย่างสร้างต่อยอด ดิสก์ของคุณถูกเข้ารหัสเมื่อติดตั้ง Loomra OS</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15726,16 +15726,16 @@
             <translation>ยังเข้ารหัสดิสก์ในที่เดิมไม่ได้</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านข้อมูลในนั้นได้ ขั้นตอนถัดไปยังช่วยได้ขณะที่เครื่องเปิดอยู่ และการติดตั้ง Wild OS ใหม่โดยเปิดการเข้ารหัสจะป้องกันได้เต็มที่</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>ใครก็ตามที่เอาพีซีเครื่องนี้ไปจะอ่านข้อมูลในนั้นได้ ขั้นตอนถัดไปยังช่วยได้ขณะที่เครื่องเปิดอยู่ และการติดตั้ง Loomra OS ใหม่โดยเปิดการเข้ารหัสจะป้องกันได้เต็มที่</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>สถานะ</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>เปิดสำหรับ Wild OS และทุกอย่างที่คุณบันทึก</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>เปิดสำหรับ Loomra OS และทุกอย่างที่คุณบันทึก</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15821,8 +15821,8 @@
             <translation>หน้าจอล็อก รหัสผ่าน และการลงชื่อเข้าใช้ด้วยลายนิ้วมือ</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>ปุ่มฉุกเฉิน ไฟร์วอลล์ และทุกอย่างใน Wild OS</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>ปุ่มฉุกเฉิน ไฟร์วอลล์ และทุกอย่างใน Loomra OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16363,8 +16363,8 @@
             <translation>ตรวจสอบว่าคุณยังมีคีย์การกู้คืน</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>ทางกลับเข้าหากทุกอย่างหายไป Wild OS สร้างคีย์นี้ตอนติดตั้งและแสดงเพียงครั้งเดียว คีย์ไม่ได้เก็บไว้ที่ใดในพีซีเครื่องนี้ จึงมีเพียงสำเนาของคุณที่ใช้ได้</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>ทางกลับเข้าหากทุกอย่างหายไป Loomra OS สร้างคีย์นี้ตอนติดตั้งและแสดงเพียงครั้งเดียว คีย์ไม่ได้เก็บไว้ที่ใดในพีซีเครื่องนี้ จึงมีเพียงสำเนาของคุณที่ใช้ได้</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16439,8 +16439,8 @@
             <translation>พิมพ์</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>คีย์การกู้คืน Wild OS</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>คีย์การกู้คืน Loomra OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16542,8 +16542,8 @@
             <translation>เปิด Secure Boot</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>ทำให้แน่ใจว่ามีเพียงไฟล์เริ่มต้นระบบของ Wild OS เท่านั้นที่ทำงานได้ จึงไม่มีใครแอบสลับไฟล์เหล่านั้นขณะที่คุณไม่อยู่</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>ทำให้แน่ใจว่ามีเพียงไฟล์เริ่มต้นระบบของ Loomra OS เท่านั้นที่ทำงานได้ จึงไม่มีใครแอบสลับไฟล์เหล่านั้นขณะที่คุณไม่อยู่</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16562,16 +16562,16 @@
             <translation>ทำให้คุณแล้ว</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>ไฟล์เริ่มต้นระบบของ Wild OS ลงนามแล้ว</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>ไฟล์เริ่มต้นระบบของ Loomra OS ลงนามแล้ว</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>เสร็จสิ้น</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>เพิ่มคีย์ของ Wild OS ในรายการเฟิร์มแวร์ของพีซีเครื่องนี้แล้ว</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>เพิ่มคีย์ของ Loomra OS ในรายการเฟิร์มแวร์ของพีซีเครื่องนี้แล้ว</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16626,8 +16626,8 @@
             <translation>คนที่เปลี่ยนไฟล์เริ่มต้นระบบขณะที่พีซีอยู่นอกสายตาคุณ ครั้งถัดไปที่คุณพิมพ์รหัสผ่าน เขาก็จะได้สำเนาไป</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>มัลแวร์ที่ซ่อนอยู่ใต้ Wild OS และโหลดก่อน Wild OS</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>มัลแวร์ที่ซ่อนอยู่ใต้ Loomra OS และโหลดก่อน Loomra OS</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17355,12 +17355,12 @@
             <translation>ดิสก์ถูกเข้ารหัสแล้ว หากไม่มีรหัสผ่านดิสก์ของคุณ จะไม่มีใครอ่านไฟล์ของคุณได้ แม้จะถอดไดรฟ์ออกจากคอมพิวเตอร์เครื่องนี้</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>คุณกำลังใช้ Wild OS จากสื่อติดตั้ง จึงยังไม่มีสิ่งใดถูกเก็บไว้บนคอมพิวเตอร์เครื่องนี้ ระบบจะมีตัวเลือกการเข้ารหัสให้เมื่อติดตั้ง</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>คุณกำลังใช้ Loomra OS จากสื่อติดตั้ง จึงยังไม่มีสิ่งใดถูกเก็บไว้บนคอมพิวเตอร์เครื่องนี้ ระบบจะมีตัวเลือกการเข้ารหัสให้เมื่อติดตั้ง</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>ไฟล์ของคุณไม่ได้ถูกเข้ารหัส ทุกคนที่มีไดรฟ์ของคอมพิวเตอร์เครื่องนี้จึงอ่านไฟล์ได้ ตั้งค่าการเข้ารหัสได้เฉพาะขณะติดตั้ง Wild OS เท่านั้น หากต้องการเปิด ให้สำรองไฟล์ของคุณ แล้วติดตั้ง Wild OS ใหม่โดยเลือก “Encrypt Wild OS”</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>ไฟล์ของคุณไม่ได้ถูกเข้ารหัส ทุกคนที่มีไดรฟ์ของคอมพิวเตอร์เครื่องนี้จึงอ่านไฟล์ได้ ตั้งค่าการเข้ารหัสได้เฉพาะขณะติดตั้ง Loomra OS เท่านั้น หากต้องการเปิด ให้สำรองไฟล์ของคุณ แล้วติดตั้ง Loomra OS ใหม่โดยเลือก “Encrypt Loomra OS”</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17375,16 +17375,16 @@
             <translation>การอัปเดตความปลอดภัย 1 รายการพร้อมติดตั้ง การอัปเดตนี้แก้ไขปัญหาที่อาจทำให้ผู้อื่นเข้าถึงคอมพิวเตอร์เครื่องนี้ได้</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS ยังไม่ได้ตรวจสอบการอัปเดต จึงไม่ทราบว่ามีการอัปเดตรออยู่หรือไม่</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS ยังไม่ได้ตรวจสอบการอัปเดต จึงไม่ทราบว่ามีการอัปเดตรออยู่หรือไม่</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS ตรวจสอบการอัปเดตไม่ได้มานานกว่าหนึ่งสัปดาห์ จึงไม่ทราบว่ามีการอัปเดตรออยู่หรือไม่</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS ตรวจสอบการอัปเดตไม่ได้มานานกว่าหนึ่งสัปดาห์ จึงไม่ทราบว่ามีการอัปเดตรออยู่หรือไม่</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>การอัปเดตจะติดตั้งเมื่อมี Wild OS บนคอมพิวเตอร์เครื่องนี้แล้ว</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>การอัปเดตจะติดตั้งเมื่อมี Loomra OS บนคอมพิวเตอร์เครื่องนี้แล้ว</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17411,16 +17411,16 @@
             <translation>ทุกอย่างที่เสียบกับพอร์ต USB ใช้งานได้ทันที รวมถึงอุปกรณ์ที่สร้างมาเพื่อโจมตีคอมพิวเตอร์ เปิดตัวเลือกนี้เพื่อระงับอุปกรณ์ใหม่ที่ไม่ใช่ไดรฟ์ แป้นพิมพ์ เมาส์ เว็บแคม หรืออุปกรณ์เสียงทั่วไป จนกว่าคุณจะอนุญาต</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>คอมพิวเตอร์จะตรวจสอบว่าไม่มีสิ่งใดดัดแปลง Wild OS ก่อนเริ่มระบบ</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>คอมพิวเตอร์จะตรวจสอบว่าไม่มีสิ่งใดดัดแปลง Loomra OS ก่อนเริ่มระบบ</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>เฟิร์มแวร์ของคอมพิวเตอร์เครื่องนี้ไม่มี Secure Boot จึงไม่มีสิ่งที่ต้องเปิด</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Secure Boot ตรวจสอบว่าไม่มีสิ่งใดดัดแปลง Wild OS ก่อนเริ่มระบบ เปิดได้ในการตั้งค่าเฟิร์มแวร์ของคอมพิวเตอร์ ไม่ใช่ใน Wild OS</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Secure Boot ตรวจสอบว่าไม่มีสิ่งใดดัดแปลง Loomra OS ก่อนเริ่มระบบ เปิดได้ในการตั้งค่าเฟิร์มแวร์ของคอมพิวเตอร์ ไม่ใช่ใน Loomra OS</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17435,24 +17435,24 @@
             <translation>ไม่มีสิ่งใดบนคอมพิวเตอร์เครื่องนี้ที่ยอมรับการเชื่อมต่อจากคอมพิวเตอร์เครื่องอื่น</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>มี %1 บริการที่ยอมรับการเชื่อมต่อจากคอมพิวเตอร์เครื่องอื่น Wild OS ไม่เปิดบริการเหล่านี้เอง จึงเป็นแอปที่คุณติดตั้งหรือฟีเจอร์การแชร์ที่คุณเปิดไว้ที่เริ่มบริการนี้ หากไม่ได้ใช้ ให้ถอนการติดตั้งหรือปิดแอปที่ต้องใช้บริการนี้</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>มี %1 บริการที่ยอมรับการเชื่อมต่อจากคอมพิวเตอร์เครื่องอื่น Loomra OS ไม่เปิดบริการเหล่านี้เอง จึงเป็นแอปที่คุณติดตั้งหรือฟีเจอร์การแชร์ที่คุณเปิดไว้ที่เริ่มบริการนี้ หากไม่ได้ใช้ ให้ถอนการติดตั้งหรือปิดแอปที่ต้องใช้บริการนี้</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>มี 1 บริการที่ยอมรับการเชื่อมต่อจากคอมพิวเตอร์เครื่องอื่น Wild OS ไม่เปิดบริการนี้เอง จึงเป็นแอปที่คุณติดตั้งหรือฟีเจอร์การแชร์ที่คุณเปิดไว้ที่เริ่มบริการนี้ หากไม่ได้ใช้ ให้ถอนการติดตั้งหรือปิดแอปที่ต้องใช้บริการนี้</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>มี 1 บริการที่ยอมรับการเชื่อมต่อจากคอมพิวเตอร์เครื่องอื่น Loomra OS ไม่เปิดบริการนี้เอง จึงเป็นแอปที่คุณติดตั้งหรือฟีเจอร์การแชร์ที่คุณเปิดไว้ที่เริ่มบริการนี้ หากไม่ได้ใช้ ให้ถอนการติดตั้งหรือปิดแอปที่ต้องใช้บริการนี้</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>เปิด Steam และแอป 32 บิตอยู่ ซึ่งทำให้โปรแกรม 32 บิต เช่น Steam และเกมรุ่นเก่า ทำงานได้ เพื่อให้ทำงานได้ ระบบจึงเก็บส่วนหนึ่งที่ปกติ Wild OS ไม่รวมไว้ และส่วนนั้นเคยมีช่องโหว่ด้านความปลอดภัยร้ายแรงมาตลอดหลายปี แอปที่คุณเรียกใช้ยังสร้างแป้นพิมพ์เสมือนหรือจอยเกมเสมือนได้ ซึ่ง Steam ต้องใช้กับจอยเกม ปิดตัวเลือกนี้เมื่อไม่ต้องการใช้อีก ต้องเริ่มระบบใหม่</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>เปิด Steam และแอป 32 บิตอยู่ ซึ่งทำให้โปรแกรม 32 บิต เช่น Steam และเกมรุ่นเก่า ทำงานได้ เพื่อให้ทำงานได้ ระบบจึงเก็บส่วนหนึ่งที่ปกติ Loomra OS ไม่รวมไว้ และส่วนนั้นเคยมีช่องโหว่ด้านความปลอดภัยร้ายแรงมาตลอดหลายปี แอปที่คุณเรียกใช้ยังสร้างแป้นพิมพ์เสมือนหรือจอยเกมเสมือนได้ ซึ่ง Steam ต้องใช้กับจอยเกม ปิดตัวเลือกนี้เมื่อไม่ต้องการใช้อีก ต้องเริ่มระบบใหม่</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 และ %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS ตรวจสอบการป้องกันของคุณไม่ได้</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS ตรวจสอบการป้องกันของคุณไม่ได้</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17487,16 +17487,16 @@
             <translation>ไม่ได้ติดตั้งการตรวจสอบการป้องกันบนคอมพิวเตอร์เครื่องนี้</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>เปิดแอป 32 บิตอยู่ ซึ่งทำให้ระบบเก็บส่วนหนึ่งที่เคยมีช่องโหว่ด้านความปลอดภัยร้ายแรงไว้ ส่วนอื่นทั้งหมดที่ Wild OS ตรวจสอบเป็นปกติ</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>เปิดแอป 32 บิตอยู่ ซึ่งทำให้ระบบเก็บส่วนหนึ่งที่เคยมีช่องโหว่ด้านความปลอดภัยร้ายแรงไว้ ส่วนอื่นทั้งหมดที่ Loomra OS ตรวจสอบเป็นปกติ</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1 เปิดอยู่ทั้งหมด</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>ทุกอย่างที่ Wild OS ตรวจสอบเป็นปกติ</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>ทุกอย่างที่ Loomra OS ตรวจสอบเป็นปกติ</translation>
         </message>
     </context>
     <context>
@@ -17672,8 +17672,8 @@
             <translation>หากมีบางอย่างผิดพลาด</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>รีเซ็ต Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>รีเซ็ต Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17692,8 +17692,8 @@
             <translation>เวอร์ชันก่อนหน้า เซฟโหมด และเครื่องมือซ่อมแซม หรือกด Shift ค้างไว้ขณะเครื่องเริ่มทำงาน</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>เวอร์ชันก่อนหน้า เซฟโหมด และเครื่องมือซ่อมแซม ใช้ได้เมื่อมีสำเนา Wild OS บนพีซีเครื่องนี้แล้ว</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>เวอร์ชันก่อนหน้า เซฟโหมด และเครื่องมือซ่อมแซม ใช้ได้เมื่อมีสำเนา Loomra OS บนพีซีเครื่องนี้แล้ว</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17755,8 +17755,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>รีเซ็ต Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>รีเซ็ต Loomra OS</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17779,8 +17779,8 @@
             <translation>ล้างดิสก์ทั้งหมดและตั้งค่าการเข้ารหัสใหม่ด้วยคีย์ใหม่ สำหรับขายหรือมอบพีซีให้ผู้อื่น</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>ต้องมีหน่วยความจำอย่างน้อย 4 GB เพราะ Wild OS ทำงานจากหน่วยความจำขณะล้างดิสก์</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>ต้องมีหน่วยความจำอย่างน้อย 4 GB เพราะ Loomra OS ทำงานจากหน่วยความจำขณะล้างดิสก์</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17847,24 +17847,24 @@
             <translation>ลบทุกอย่างหรือไม่</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>ใช้เวลาประมาณ 15 นาที และพีซีจะเริ่มระบบใหม่หนึ่งครั้ง ใช้สำเนา Wild OS ที่เก็บไว้บนพีซีเครื่องนี้ จึงทำงานได้โดยไม่ต้องใช้อินเทอร์เน็ต</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>ใช้เวลาประมาณ 15 นาที และพีซีจะเริ่มระบบใหม่หนึ่งครั้ง ใช้สำเนา Loomra OS ที่เก็บไว้บนพีซีเครื่องนี้ จึงทำงานได้โดยไม่ต้องใช้อินเทอร์เน็ต</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>ไฟล์ทุกไฟล์บนพีซีเครื่องนี้จะถูกลบถาวร จากนั้น Wild OS จะตั้งค่าใหม่จากสำเนาที่เก็บไว้บนพีซีเครื่องนี้ คุณจะเลือกรหัสผ่านดิสก์ใหม่และได้รับคีย์การกู้คืนใหม่</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>ไฟล์ทุกไฟล์บนพีซีเครื่องนี้จะถูกลบถาวร จากนั้น Loomra OS จะตั้งค่าใหม่จากสำเนาที่เก็บไว้บนพีซีเครื่องนี้ คุณจะเลือกรหัสผ่านดิสก์ใหม่และได้รับคีย์การกู้คืนใหม่</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>ฉันเข้าใจว่าไฟล์ของฉันจะถูกลบ</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>ยังไม่มีสำเนา Wild OS บนพีซีเครื่องนี้ จะมาพร้อมกับ Wild OS รุ่นถัดไป</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>ยังไม่มีสำเนา Loomra OS บนพีซีเครื่องนี้ จะมาพร้อมกับ Loomra OS รุ่นถัดไป</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>สำเนา Wild OS บนพีซีเครื่องนี้ไม่ผ่านการตรวจสอบ จึงใช้ไม่ได้ สำเนาใหม่จะมาพร้อมกับรุ่นถัดไป</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>สำเนา Loomra OS บนพีซีเครื่องนี้ไม่ผ่านการตรวจสอบ จึงใช้ไม่ได้ สำเนาใหม่จะมาพร้อมกับรุ่นถัดไป</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18024,8 +18024,8 @@
             <translation>ตามธีม</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18044,8 +18044,8 @@
             <translation>รูปภาพ</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>ภาพพื้นหลัง Wild OS ทั้งหมด</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>ภาพพื้นหลัง Loomra OS ทั้งหมด</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18421,8 +18421,8 @@
             <translation>ผลลัพธ์จะแสดงที่นี่ในอีกสักครู่</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS อ่านการป้องกันของคุณไม่ได้</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS อ่านการป้องกันของคุณไม่ได้</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18456,8 +18456,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS เปลี่ยนคีย์ความปลอดภัยของคุณไม่ได้</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS เปลี่ยนคีย์ความปลอดภัยของคุณไม่ได้</translation>
         </message>
     </context>
     <context>
@@ -18862,8 +18862,8 @@
             <translation>คืนแป้นพิมพ์ลัดทั้งหมดหรือไม่</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>แป้นพิมพ์ลัดของ Wild OS จะกลับไปใช้ปุ่มเดิมที่มาพร้อมระบบ แป้นพิมพ์ลัดของคุณเองจะยังอยู่</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>แป้นพิมพ์ลัดของ Loomra OS จะกลับไปใช้ปุ่มเดิมที่มาพร้อมระบบ แป้นพิมพ์ลัดของคุณเองจะยังอยู่</translation>
         </message>
     </context>
     <context>
@@ -18938,12 +18938,12 @@
             <translation>เปลี่ยนล่าสุดใน %1 %2</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>เครื่องอ่านลายนิ้วมือของพีซีเครื่องนี้ยังใช้กับ Wild OS ไม่ได้</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>เครื่องอ่านลายนิ้วมือของพีซีเครื่องนี้ยังใช้กับ Loomra OS ไม่ได้</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>เครื่องอ่านนี้ยังมีคีย์จาก Windows Hello อยู่ Wild OS จึงใช้ไม่ได้</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>เครื่องอ่านนี้ยังมีคีย์จาก Windows Hello อยู่ Loomra OS จึงใช้ไม่ได้</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19118,8 +19118,8 @@
             <translation>เปิดรหัสผ่านที่บันทึกไว้ของคุณ</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>รหัสผ่านที่บันทึกไว้ของคุณใช้รหัสผ่านที่ต่างจากบัญชีของคุณ พิมพ์ทั้งสองรหัส แล้ว Wild OS จะย้ายไปใช้รหัสผ่านของบัญชีคุณ เพื่อให้เปิดได้เมื่อคุณลงชื่อเข้าใช้</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>รหัสผ่านที่บันทึกไว้ของคุณใช้รหัสผ่านที่ต่างจากบัญชีของคุณ พิมพ์ทั้งสองรหัส แล้ว Loomra OS จะย้ายไปใช้รหัสผ่านของบัญชีคุณ เพื่อให้เปิดได้เมื่อคุณลงชื่อเข้าใช้</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19150,12 +19150,12 @@
             <translation>ลงชื่อเข้าใช้อัตโนมัติ</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>ใครก็ตามที่ผ่านรหัสผ่านดิสก์ตอนคอมพิวเตอร์เครื่องนี้เริ่มทำงานจะเข้าถึงไฟล์และรหัสผ่านที่บันทึกไว้ของคุณได้ โดยไม่ต้องใช้รหัสผ่านของบัญชี พิมพ์รหัสผ่านของคุณเพื่อให้ Wild OS เปิดรหัสผ่านที่บันทึกไว้ให้คุณ</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>ใครก็ตามที่ผ่านรหัสผ่านดิสก์ตอนคอมพิวเตอร์เครื่องนี้เริ่มทำงานจะเข้าถึงไฟล์และรหัสผ่านที่บันทึกไว้ของคุณได้ โดยไม่ต้องใช้รหัสผ่านของบัญชี พิมพ์รหัสผ่านของคุณเพื่อให้ Loomra OS เปิดรหัสผ่านที่บันทึกไว้ให้คุณ</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>ใครก็ตามที่เปิดคอมพิวเตอร์เครื่องนี้จะเข้าถึงไฟล์และรหัสผ่านที่บันทึกไว้ของคุณได้ โดยไม่ต้องใช้รหัสผ่าน พิมพ์รหัสผ่านของคุณเพื่อให้ Wild OS เปิดรหัสผ่านที่บันทึกไว้ให้คุณ</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>ใครก็ตามที่เปิดคอมพิวเตอร์เครื่องนี้จะเข้าถึงไฟล์และรหัสผ่านที่บันทึกไว้ของคุณได้ โดยไม่ต้องใช้รหัสผ่าน พิมพ์รหัสผ่านของคุณเพื่อให้ Loomra OS เปิดรหัสผ่านที่บันทึกไว้ให้คุณ</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19214,8 +19214,8 @@
             <translation>เปลี่ยนรหัสผ่านของคุณ</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>พิมพ์รหัสผ่านปัจจุบัน แล้วพิมพ์รหัสผ่านใหม่สองครั้ง ตัวดิสก์เองยังปลดล็อกด้วยรหัสผ่านที่ตั้งไว้ตอนติดตั้ง Wild OS</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>พิมพ์รหัสผ่านปัจจุบัน แล้วพิมพ์รหัสผ่านใหม่สองครั้ง ตัวดิสก์เองยังปลดล็อกด้วยรหัสผ่านที่ตั้งไว้ตอนติดตั้ง Loomra OS</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19520,8 +19520,8 @@
             <translation>ไม่มีเสียง</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>เล่นเสียงเมื่อ Wild OS เริ่มทำงาน</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>เล่นเสียงเมื่อ Loomra OS เริ่มทำงาน</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19536,12 +19536,12 @@
             <translation>ปิด</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>เล่นเสียงเมื่อ Wild OS ปิดเครื่อง</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>เล่นเสียงเมื่อ Loomra OS ปิดเครื่อง</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>เมื่อคุณออกจากระบบ เริ่มระบบใหม่ หรือปิดเครื่อง Wild OS จะรอให้เสียงเล่นจบ ซึ่งเพิ่มเวลาประมาณ 3 วินาที</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>เมื่อคุณออกจากระบบ เริ่มระบบใหม่ หรือปิดเครื่อง Loomra OS จะรอให้เสียงเล่นจบ ซึ่งเพิ่มเวลาประมาณ 3 วินาที</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19660,8 +19660,8 @@
             <translation>ไม่มีเสียงธรรมชาติในคอมพิวเตอร์เครื่องนี้</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>ไม่ได้ติดตั้งเสียงของ Wild OS จึงใช้เสียงแบบหุ่นยนต์อ่านออกเสียง</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>ไม่ได้ติดตั้งเสียงของ Loomra OS จึงใช้เสียงแบบหุ่นยนต์อ่านออกเสียง</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19721,7 +19721,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>เสียงมาตรฐาน</translation>
         </message>
     </context>
@@ -19847,8 +19847,8 @@
             <translation>เสนอจุดคืนค่าที่นั่น</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>ย้อนกลับไปยังวันก่อนหน้าได้โดยไม่ต้องเริ่ม Wild OS ก่อน</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>ย้อนกลับไปยังวันก่อนหน้าได้โดยไม่ต้องเริ่ม Loomra OS ก่อน</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19922,8 +19922,8 @@
             <translation>เอา %1 ออก</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>แอปที่เสนอให้เริ่มพร้อม Wild OS จะปรากฏที่นี่ พร้อมสวิตช์ของแต่ละแอป เพิ่มแอปเพื่อตั้งให้เริ่มเอง</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>แอปที่เสนอให้เริ่มพร้อม Loomra OS จะปรากฏที่นี่ พร้อมสวิตช์ของแต่ละแอป เพิ่มแอปเพื่อตั้งให้เริ่มเอง</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20106,8 +20106,8 @@
             <translation>ไม่สามารถดูสิ่งใดในที่นี้ได้</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>ไฟล์ที่ Wild OS ดูข้างในไม่ได้</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>ไฟล์ที่ Loomra OS ดูข้างในไม่ได้</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20122,8 +20122,8 @@
             <translation>มีเพียงเจ้าของเท่านั้นที่เปิดโฟลเดอร์นี้ได้ จึงไม่ได้นับ พื้นที่ของโฟลเดอร์นี้เป็นส่วนหนึ่งของอื่นๆ</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 แพ็กเกจ รวม Wild OS ด้วย</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 แพ็กเกจ รวม Loomra OS ด้วย</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20292,8 +20292,8 @@
             <translation>แอปและฟีเจอร์</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS และแอปที่ติดตั้งมาด้วย แอป Flatpak เกม และโหมด Windows</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS และแอปที่ติดตั้งมาด้วย แอป Flatpak เกม และโหมด Windows</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20364,8 +20364,8 @@
             <translation>ระบบและที่สงวนไว้</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>สิ่งที่ Wild OS ต้องใช้ในการทำงาน ได้แก่ การตั้งค่าและข้อมูล จุดคืนค่า ไฟล์สลับ และพื้นที่สงวน</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>สิ่งที่ Loomra OS ต้องใช้ในการทำงาน ได้แก่ การตั้งค่าและข้อมูล จุดคืนค่า ไฟล์สลับ และพื้นที่สงวน</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20376,8 +20376,8 @@
             <translation>ไฟล์และโฟลเดอร์ที่ไม่อยู่ในหมวดหมู่อื่น</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS และแอปจากแพ็กเกจ</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS และแอปจากแพ็กเกจ</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20408,8 +20408,8 @@
             <translation>ไฟล์ระบบ</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>การตั้งค่าและข้อมูลของ Wild OS นอกโฟลเดอร์หลักของคุณ</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>การตั้งค่าและข้อมูลของ Loomra OS นอกโฟลเดอร์หลักของคุณ</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20717,8 +20717,8 @@
             <translation>ตารางแอป</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>โลโก้ Wild OS</translation>
+            <source>Loomra OS logo</source>
+            <translation>โลโก้ Loomra OS</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21654,8 +21654,8 @@
             <translation>ใช้เวลาประมาณหนึ่งนาที</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS จะดาวน์โหลดครั้งเดียว จากนั้นกดปุ่ม Windows + Space เพื่อสลับไปใช้</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS จะดาวน์โหลดครั้งเดียว จากนั้นกดปุ่ม Windows + Space เพื่อสลับไปใช้</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21828,8 +21828,8 @@
             <translation>เครื่องมือของระบบ</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>การอัปเดต Wild OS</translation>
+            <source>Loomra OS update</source>
+            <translation>การอัปเดต Loomra OS</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21976,8 +21976,8 @@
             <translation>ไม่ได้ติดตั้งการอัปเดต</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS ตรวจสอบการอัปเดตไม่ได้</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS ตรวจสอบการอัปเดตไม่ได้</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -21992,8 +21992,8 @@
             <translation>นาฬิกาบนคอมพิวเตอร์เครื่องนี้ช้ากว่าอย่างน้อย %1</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS กำลังตั้งค่าผ่าน Tor ซึ่งอาจใช้เวลาไม่กี่นาทีหลังเริ่มระบบ และจะตรวจสอบอีกครั้งทันทีที่ตั้งค่าเสร็จ</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS กำลังตั้งค่าผ่าน Tor ซึ่งอาจใช้เวลาไม่กี่นาทีหลังเริ่มระบบ และจะตรวจสอบอีกครั้งทันทีที่ตั้งค่าเสร็จ</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22024,8 +22024,8 @@
             <translation>ติดตั้งตอนนี้เพื่อให้ได้รับการป้องกันต่อเนื่อง</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>Wild OS จะเริ่มระบบใหม่ %1 ตามที่คุณเลือก</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่ %1 ตามที่คุณเลือก</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22092,8 +22092,8 @@
             <translation>พร้อมติดตั้ง</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS บิลด์ %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS บิลด์ %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22132,8 +22132,8 @@
             <translation>เมื่อต้องเริ่มระบบใหม่</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Wild OS จะไม่เริ่มระบบใหม่ระหว่างที่คุณทำงานอยู่</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Loomra OS จะไม่เริ่มระบบใหม่ระหว่างที่คุณทำงานอยู่</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22168,8 +22168,8 @@
             <translation>มีอะไรใหม่</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>มีอะไรใหม่ใน Wild OS</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>มีอะไรใหม่ใน Loomra OS</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22246,8 +22246,8 @@
             <translation>ติดตั้งการอัปเดตโดยอัตโนมัติ</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS จะค้นหาการอัปเดตและรอให้คุณติดตั้ง</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS จะค้นหาการอัปเดตและรอให้คุณติดตั้ง</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22258,8 +22258,8 @@
             <translation>ตั้งตามช่วงเวลาที่คุณใช้พีซีเครื่องนี้</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>ค่าเหล่านี้จะเปลี่ยนเมื่อ Wild OS เรียนรู้ว่าคุณใช้พีซีเครื่องนี้เมื่อใด</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>ค่าเหล่านี้จะเปลี่ยนเมื่อ Loomra OS เรียนรู้ว่าคุณใช้พีซีเครื่องนี้เมื่อใด</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22294,12 +22294,12 @@
             <translation>เริ่มระบบใหม่เมื่อไม่มีใครใช้พีซี</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>การอัปเดตยังคงติดตั้ง แต่ Wild OS จะไม่รีสตาร์ตเพื่อการอัปเดตระหว่าง %1 ถึง %2</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>การอัปเดตยังคงติดตั้ง แต่ Loomra OS จะไม่รีสตาร์ตเพื่อการอัปเดตระหว่าง %1 ถึง %2</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS ตรวจหาการอัปเดตทุกๆ สองสามชั่วโมงและติดตั้งในพื้นหลังได้ทุกเวลาของวัน มีเพียงการรีสตาร์ตเท่านั้นที่รอคุณ</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS ตรวจหาการอัปเดตทุกๆ สองสามชั่วโมงและติดตั้งในพื้นหลังได้ทุกเวลาของวัน มีเพียงการรีสตาร์ตเท่านั้นที่รอคุณ</translation>
         </message>
         <message>
             <source>New</source>
@@ -22353,16 +22353,16 @@
             <translation>นาฬิกาบนคอมพิวเตอร์เครื่องนี้ช้ากว่าอย่างน้อย %1 การอัปเดตจึงดูเหมือนถูกลงนามในอนาคต</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Wild OS ตั้งนาฬิกาผ่าน Tor หลังเริ่มระบบ แต่ยังทำไม่สำเร็จ ตั้งวันที่และเวลาที่ การตั้งค่า &gt; วันที่และเวลา แล้วลองอีกครั้ง</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Loomra OS ตั้งนาฬิกาผ่าน Tor หลังเริ่มระบบ แต่ยังทำไม่สำเร็จ ตั้งวันที่และเวลาที่ การตั้งค่า &gt; วันที่และเวลา แล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>ตั้งวันที่และเวลาที่ การตั้งค่า &gt; วันที่และเวลา แล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>เข้าถึงเซิร์ฟเวอร์อัปเดตของ Wild OS ไม่ได้</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>เข้าถึงเซิร์ฟเวอร์อัปเดตของ Loomra OS ไม่ได้</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22389,8 +22389,8 @@
             <translation>เกิดข้อผิดพลาดขณะตรวจสอบ ลองอีกครั้งในอีกสองสามนาที</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS อ่านรายการการอัปเดตไม่ได้</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS อ่านรายการการอัปเดตไม่ได้</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22401,8 +22401,8 @@
             <translation>ติดตั้งการอัปเดตไม่ได้</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS เข้าถึงเซิร์ฟเวอร์อัปเดตไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS เข้าถึงเซิร์ฟเวอร์อัปเดตไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22468,28 +22468,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS เปลี่ยนรหัสผ่านไม่ได้</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS เปลี่ยนรหัสผ่านไม่ได้</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS ไม่ได้รับอนุญาตให้เปลี่ยน</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS ไม่ได้รับอนุญาตให้เปลี่ยน</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS บันทึกการเปลี่ยนแปลงไม่ได้</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS บันทึกการเปลี่ยนแปลงไม่ได้</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>ชื่อต้องไม่ว่างเปล่าและต้องไม่มีเครื่องหมายทวิภาคหรือจุลภาค</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>ไฟล์นั้นไม่ใช่รูปภาพที่ Wild OS เปิดได้</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>ไฟล์นั้นไม่ใช่รูปภาพที่ Loomra OS เปิดได้</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS บันทึกรูปภาพไม่ได้</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS บันทึกรูปภาพไม่ได้</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22504,8 +22504,8 @@
             <translation>รหัสผ่านไม่ถูกต้อง</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS ตรวจสอบรหัสผ่านของคุณไม่ได้</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS ตรวจสอบรหัสผ่านของคุณไม่ได้</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22516,8 +22516,8 @@
             <translation>นั่นไม่ใช่รหัสผ่านที่รหัสผ่านที่บันทึกไว้ของคุณใช้</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS เปิดรหัสผ่านที่บันทึกไว้ของคุณไม่ได้</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS เปิดรหัสผ่านที่บันทึกไว้ของคุณไม่ได้</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22532,8 +22532,8 @@
             <translation>ต้องใช้รหัสผ่านของผู้ดูแลระบบสำหรับการดำเนินการนี้</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS เปลี่ยนแปลงไม่ได้</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS เปลี่ยนแปลงไม่ได้</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22575,16 +22575,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Wild OS ของคุณคือบิลด์ %1 นี่คือสิ่งที่การอัปเดตล่าสุดเปลี่ยนแปลง เรียงจากใหม่สุด หากการอัปเดตเพิ่มการตั้งค่าไว้ ลิงก์ของการตั้งค่านั้นจะพาคุณไปที่นั่น</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Loomra OS ของคุณคือบิลด์ %1 นี่คือสิ่งที่การอัปเดตล่าสุดเปลี่ยนแปลง เรียงจากใหม่สุด หากการอัปเดตเพิ่มการตั้งค่าไว้ ลิงก์ของการตั้งค่านั้นจะพาคุณไปที่นั่น</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>ยังไม่มีอะไรให้แสดง</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>บันทึกย่อมาจากไซต์อัปเดตของ Wild OS และจะปรากฏเมื่อการตั้งค่าเชื่อมต่อไซต์ได้</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>บันทึกย่อมาจากไซต์อัปเดตของ Loomra OS และจะปรากฏเมื่อการตั้งค่าเชื่อมต่อไซต์ได้</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22637,8 +22637,8 @@
             <translation>ขั้นตอนนี้ใช้เวลาหนึ่งถึงสองนาที</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1 ต้องใช้ไดรเวอร์เฉพาะของ Broadcom ซึ่ง Wild OS ดาวน์โหลดให้คุณได้ ให้ออนไลน์ก่อนด้วยสายเครือข่ายหรืออินเทอร์เน็ต USB จากโทรศัพท์ของคุณ</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1 ต้องใช้ไดรเวอร์เฉพาะของ Broadcom ซึ่ง Loomra OS ดาวน์โหลดให้คุณได้ ให้ออนไลน์ก่อนด้วยสายเครือข่ายหรืออินเทอร์เน็ต USB จากโทรศัพท์ของคุณ</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22649,8 +22649,8 @@
             <translation>อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ Wi-Fi เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Wild OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ Wi-Fi เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Loomra OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22707,8 +22707,8 @@
             <translation>เรียกใช้แอป Windows ในแซนด์บ็อกซ์ ปิดเพื่อบล็อกแอป Windows ทั้งหมด</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>ยังไม่ได้ติดตั้งส่วนของ Wild OS ที่เรียกใช้แอป Windows บนคอมพิวเตอร์เครื่องนี้</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>ยังไม่ได้ติดตั้งส่วนของ Loomra OS ที่เรียกใช้แอป Windows บนคอมพิวเตอร์เครื่องนี้</translation>
         </message>
         <message>
             <source>On</source>
@@ -22759,8 +22759,8 @@
             <translation>ยังไม่มีแอป Windows</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>เปิดตัวติดตั้ง Windows ซึ่งเป็นไฟล์ .exe หรือ .msi แล้ว Wild OS จะเสนอให้ตั้งค่าที่นี่</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>เปิดตัวติดตั้ง Windows ซึ่งเป็นไฟล์ .exe หรือ .msi แล้ว Loomra OS จะเสนอให้ตั้งค่าที่นี่</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22822,12 +22822,12 @@
             <translation>ติดตั้ง Steam จาก Store และเปิดหนึ่งครั้งก่อน</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>ไฟล์ที่ดาวน์โหลดไม่ตรงกับที่ Wild OS คาดไว้ จึงไม่ได้ใช้ ลองอีกครั้งภายหลัง</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>ไฟล์ที่ดาวน์โหลดไม่ตรงกับที่ Loomra OS คาดไว้ จึงไม่ได้ใช้ ลองอีกครั้งภายหลัง</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>ดาวน์โหลด Wild OS Proton ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่แล้วลองอีกครั้ง</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>ดาวน์โหลด Loomra OS Proton ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่แล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22857,8 +22857,8 @@
             <translation>เกม Windows</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22897,8 +22897,8 @@
             <translation>Steam จะใช้การตั้งค่านี้เมื่อคุณปิด Steam</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>Steam จะเรียกใช้เกม Windows ทุกเกมด้วย Wild OS Proton เว้นแต่คุณเลือกตัวอื่นในคุณสมบัติของเกม</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>Steam จะเรียกใช้เกม Windows ทุกเกมด้วย Loomra OS Proton เว้นแต่คุณเลือกตัวอื่นในคุณสมบัติของเกม</translation>
         </message>
         <message>
             <source>On</source>
@@ -22909,8 +22909,8 @@
             <translation>ปิด</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>ใช้ Wild OS Proton กับเกม Windows ทุกเกม</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>ใช้ Loomra OS Proton กับเกม Windows ทุกเกม</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23209,12 +23209,12 @@
             <translation>หน่วยความจำที่โหมด Windows ใช้ได้</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Windows จะได้ %1 GB เมื่อเริ่มครั้งถัดไป Wild OS จะเริ่มใหม่ให้เองเมื่อไม่มีแอป Windows เปิดอยู่</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Windows จะได้ %1 GB เมื่อเริ่มครั้งถัดไป Loomra OS จะเริ่มใหม่ให้เองเมื่อไม่มีแอป Windows เปิดอยู่</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>หน่วยความจำที่ไม่ได้ใช้จะถูกคืนให้ Wild OS การเปลี่ยนแปลงจะมีผลเมื่อไม่มีแอป Windows เปิดอยู่ ตอน Windows เริ่มใหม่</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>หน่วยความจำที่ไม่ได้ใช้จะถูกคืนให้ Loomra OS การเปลี่ยนแปลงจะมีผลเมื่อไม่มีแอป Windows เปิดอยู่ ตอน Windows เริ่มใหม่</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23337,16 +23337,16 @@
             <translation>ถูกบล็อกโดยการป้องกัน USB อนุญาตได้จากไอคอนโล่บนแถบงาน</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>คุณพิมพ์ลงใน Wild OS ด้วยอุปกรณ์นี้ จึงอยู่ที่นี่ต่อไป</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>คุณพิมพ์ลงใน Loomra OS ด้วยอุปกรณ์นี้ จึงอยู่ที่นี่ต่อไป</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>คุณเลื่อนตัวชี้ใน Wild OS ด้วยอุปกรณ์นี้ จึงอยู่ที่นี่ต่อไป</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>คุณเลื่อนตัวชี้ใน Loomra OS ด้วยอุปกรณ์นี้ จึงอยู่ที่นี่ต่อไป</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS ทำงานจากไดรฟ์นี้ จึงอยู่ที่นี่ต่อไป</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS ทำงานจากไดรฟ์นี้ จึงอยู่ที่นี่ต่อไป</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23369,20 +23369,20 @@
             <translation>จะไปที่ Windows เมื่อแอป Windows เปิด</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Wild OS ใช้อยู่ ถอดออกในไฟล์ก่อนที่ Windows จะใช้ได้</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Loomra OS ใช้อยู่ ถอดออกในไฟล์ก่อนที่ Windows จะใช้ได้</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Wild OS ใช้อยู่</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Loomra OS ใช้อยู่</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>อุปกรณ์ USB</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>สำหรับอุปกรณ์ที่ใช้ได้กับ Windows เท่านั้น เช่น ดองเกิลสิทธิ์การใช้งาน เครื่องพิมพ์ฉลาก หรือเครื่องสแกน Wild OS จะได้อุปกรณ์คืนเมื่อคุณปิดหรือ Windows หยุดทำงาน</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>สำหรับอุปกรณ์ที่ใช้ได้กับ Windows เท่านั้น เช่น ดองเกิลสิทธิ์การใช้งาน เครื่องพิมพ์ฉลาก หรือเครื่องสแกน Loomra OS จะได้อุปกรณ์คืนเมื่อคุณปิดหรือ Windows หยุดทำงาน</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23673,8 +23673,8 @@
             <translation>Windows ได้ใช้กราฟิกในตัวร่วมกัน</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>Windows ได้ใช้ %1 ระหว่างนี้ Wild OS จะใช้ไม่ได้ และ Windows จะปิดเครื่องแทนการบันทึกลงดิสก์</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>Windows ได้ใช้ %1 ระหว่างนี้ Loomra OS จะใช้ไม่ได้ และ Windows จะปิดเครื่องแทนการบันทึกลงดิสก์</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23717,8 +23717,8 @@
             <translation>พีซีเครื่องนี้เริ่มระบบด้วยอุปกรณ์นี้</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS ต้องใช้อุปกรณ์นี้ เพราะพีซีเครื่องนี้ไม่มีกราฟิกอื่น</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS ต้องใช้อุปกรณ์นี้ เพราะพีซีเครื่องนี้ไม่มีกราฟิกอื่น</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23733,8 +23733,8 @@
             <translation>IOMMU ปิดอยู่ในการตั้งค่าเฟิร์มแวร์ของพีซีเครื่องนี้</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>กราฟิก Intel รุ่นนี้แยกส่วนที่แบ่งออกไปให้อยู่ห่างจาก Wild OS ไม่ได้</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>กราฟิก Intel รุ่นนี้แยกส่วนที่แบ่งออกไปให้อยู่ห่างจาก Loomra OS ไม่ได้</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23753,8 +23753,8 @@
             <translation>กราฟิก Intel จะเปลี่ยนไปใช้ไดรเวอร์ที่ใหม่กว่า</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS รวมกราฟิกในตัวไว้ใน IOMMU</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS รวมกราฟิกในตัวไว้ใน IOMMU</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23899,20 +23899,20 @@
             <translation>Windows เริ่มไม่ได้เพราะไม่มีการจำลองเสมือน</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>ส่วนของ Wild OS ที่เรียกใช้ Windows ไม่ตอบสนอง</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>ส่วนของ Loomra OS ที่เรียกใช้ Windows ไม่ตอบสนอง</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Windows เริ่มไม่ได้เพราะ Wild OS กำลังใช้ไดรฟ์ของมันอยู่</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Windows เริ่มไม่ได้เพราะ Loomra OS กำลังใช้ไดรฟ์ของมันอยู่</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows เริ่มแล้วแต่หยุดตอบสนอง</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows เริ่มแล้วแต่ไม่อนุญาตให้ Wild OS เชื่อมต่อ</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows เริ่มแล้วแต่ไม่อนุญาตให้ Loomra OS เชื่อมต่อ</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23935,12 +23935,12 @@
             <translation>Windows ไม่ยอมรับการลงชื่อเข้าใช้ของโหมด Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS เชื่อมต่อกับ Windows ไม่ได้</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS เชื่อมต่อกับ Windows ไม่ได้</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Wild OS เปิดหน้าต่างสำหรับ %1 ไม่ได้</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Loomra OS เปิดหน้าต่างสำหรับ %1 ไม่ได้</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24079,8 +24079,8 @@
             <translation>ขั้นตอนนี้ใช้เวลาหนึ่งถึงสองนาที</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS ดาวน์โหลดให้คุณได้ อะแดปเตอร์ยังต้องใช้ซอฟต์แวร์ของตัวเองซึ่งมาจาก Microsoft</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS ดาวน์โหลดให้คุณได้ อะแดปเตอร์ยังต้องใช้ซอฟต์แวร์ของตัวเองซึ่งมาจาก Microsoft</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24091,8 +24091,8 @@
             <translation>อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ของอะแดปเตอร์ เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Wild OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ของอะแดปเตอร์ เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Loomra OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24178,8 +24178,8 @@
             <translation>เรียกดูไฟล์</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>ใช้รูปภาพของ Wild OS</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>ใช้รูปภาพของ Loomra OS</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

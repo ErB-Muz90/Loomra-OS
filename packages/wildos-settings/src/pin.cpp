@@ -127,7 +127,7 @@ void Pin::save(const QString &password, const QString &pin)
         } else if (reply == QLatin1String("pin")) {
             Q_EMIT failed(tr("A PIN is 4 to 12 digits."));
         } else {
-            Q_EMIT failed(tr("Wild OS could not save the PIN. Try again in a moment."));
+            Q_EMIT failed(tr("Loomra OS could not save the PIN. Try again in a moment."));
         }
     });
 }
@@ -149,6 +149,6 @@ void Pin::remove()
             return;
         }
         Q_EMIT changed();
-        Q_EMIT failed(tr("Wild OS could not remove the PIN. Try again in a moment."));
+        Q_EMIT failed(tr("Loomra OS could not remove the PIN. Try again in a moment."));
     });
 }

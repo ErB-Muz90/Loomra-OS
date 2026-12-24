@@ -20,7 +20,7 @@ T.AbstractButton {
     // A curated line for when there is no status to give ("Opens PSD").
     property string note
     property color noteColor: Metrics.inkTertiary
-    // What Get says: "Reinstall" for one of Wild OS's own apps.
+    // What Get says: "Reinstall" for one of Loomra OS's own apps.
     property string getLabel: qsTr("Get")
 
     // Turned into Open (or Update, or Installed) from a ring: the app page

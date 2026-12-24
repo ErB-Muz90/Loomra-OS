@@ -211,7 +211,7 @@ Window {
                 Text {
                     Layout.alignment: Qt.AlignHCenter
                     Layout.topMargin: 6
-                    text: win.failed ? qsTr("Wild OS didn't start properly") : qsTr("Start-up options")
+                    text: win.failed ? qsTr("Loomra OS didn't start properly") : qsTr("Start-up options")
                     color: "#ffffff"
                     font.family: "Albert Sans"
                     font.pixelSize: 24 * win.textScale
@@ -224,7 +224,7 @@ Window {
                     Layout.bottomMargin: 14
                     horizontalAlignment: Text.AlignHCenter
                     text: win.failed ? qsTr("It stopped twice while starting, which usually means the last update didn't agree with this PC. Your files are safe.")
-                        : qsTr("Choose how Wild OS starts. Your files are safe.")
+                        : qsTr("Choose how Loomra OS starts. Your files are safe.")
                     color: Qt.rgba(1, 1, 1, 0.75)
                     font.family: "Albert Sans"
                     font.pixelSize: 14 * win.textScale
@@ -275,7 +275,7 @@ Window {
                         scale_: win.textScale
                         iconPath: win.icons.wrench
                         text: qsTr("More options")
-                        detail: qsTr("Safe mode, reset Wild OS, repair tools, report a problem")
+                        detail: qsTr("Safe mode, reset Loomra OS, repair tools, report a problem")
                         chevron: true
                         KeyNavigation.up: again
                         onActiveFocusChanged: if (activeFocus) win.counting = false
@@ -365,7 +365,7 @@ Window {
                     rowHeight: 64
                     scale_: win.textScale
                     iconPath: win.icons.reset
-                    text: qsTr("Reset Wild OS")
+                    text: qsTr("Reset Loomra OS")
                     detail: qsTr("Back to how it was when installed, with or without your files")
                     KeyNavigation.up: safe
                     KeyNavigation.down: repair
@@ -578,7 +578,7 @@ Window {
                 }
             }
 
-            // Reset Wild OS (RecoveryReset.dc), the same three steps as
+            // Reset Loomra OS (RecoveryReset.dc), the same three steps as
             // Settings.
             ColumnLayout {
                 spacing: 12
@@ -591,7 +591,7 @@ Window {
                 }
 
                 Heading {
-                    text: win.resetStep === 2 ? (win.resetHow === "keep" ? qsTr("Ready to reset") : qsTr("Remove everything?")) : qsTr("Reset Wild OS")
+                    text: win.resetStep === 2 ? (win.resetHow === "keep" ? qsTr("Ready to reset") : qsTr("Remove everything?")) : qsTr("Reset Loomra OS")
                 }
 
                 Hint {
@@ -601,8 +601,8 @@ Window {
                             ? qsTr("Removed: apps you installed (a list goes on your Desktop so you can get them back) and system settings, back to default. Kept: your home folder, Mail, Calendar and Notes, Windows mode and its apps, Wi-Fi and your password.")
                             : qsTr("Removed: everything on this PC, your files, apps, accounts and Windows mode. You choose a new disk password and get a new recovery key."))
                         : (win.resetHow === "keep"
-                            ? qsTr("Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.")
-                            : qsTr("Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC."))
+                            ? qsTr("Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.")
+                            : qsTr("Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC."))
                 }
 
                 OptionRow {
@@ -633,7 +633,7 @@ Window {
                     iconPath: win.icons.trash
                     text: qsTr("Remove everything")
                     detail: win.info.wipe_fits === true ? qsTr("Wipes the whole disk and sets up encryption again with a new key. For selling or giving the PC away.")
-                        : qsTr("Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.")
+                        : qsTr("Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.")
                     selected: activeFocus || win.resetHow === "everything"
                     KeyNavigation.up: keepChoice
                     onClicked: {
@@ -655,7 +655,7 @@ Window {
                         if (win.resetStep === 1) {
                             win.resetStep = 2;
                         } else if (win.resetHow === "keep") {
-                            win.withPassword(qsTr("to reset Wild OS"), () => win.start("reset-keep", ["reset-keep"], qsTr("Resetting Wild OS. This takes about 15 minutes.")));
+                            win.withPassword(qsTr("to reset Loomra OS"), () => win.start("reset-keep", ["reset-keep"], qsTr("Resetting Loomra OS. This takes about 15 minutes.")));
                         } else {
                             win.withPassword(qsTr("to remove everything"), () => win.start("reset-everything", ["reset-everything"], qsTr("Restarting to remove everything")));
                         }
@@ -748,7 +748,7 @@ Window {
 
                 Hint {
                     Layout.fillWidth: true
-                    text: qsTr("Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.")
+                    text: qsTr("Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.")
                 }
 
                 OptionRow {
@@ -757,7 +757,7 @@ Window {
                     rowHeight: 64
                     scale_: win.textScale
                     iconPath: win.icons.trash
-                    text: qsTr("Wipe the disk and set up Wild OS")
+                    text: qsTr("Wipe the disk and set up Loomra OS")
                     detail: qsTr("Asks for the disk password one last time")
                     KeyNavigation.down: wipeCancel
                     onClicked: win.withPassword(qsTr("to wipe the disk"), () => win.start("prepare-wipe", ["prepare-wipe"], qsTr("Getting the disk ready")))
@@ -770,7 +770,7 @@ Window {
                     scale_: win.textScale
                     iconPath: win.icons.again
                     text: qsTr("Don't remove anything")
-                    detail: qsTr("Restart and start Wild OS as it is")
+                    detail: qsTr("Restart and start Loomra OS as it is")
                     KeyNavigation.up: wipeGo
                     onClicked: {
                         win.working = qsTr("Restarting");

@@ -7,41 +7,41 @@ wildos-desktop (0.1.72) trixie; urgency=medium
     out of Start, and renamed apps are found by their project names
     (KWrite, KCalc) too (#277).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:56:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:56:23 +0000
 
 wildos-desktop (0.1.71) trixie; urgency=medium
 
   * The Chromium scale helper keeps watching after an update, as the game
     launcher offer does (#250).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
 
 wildos-desktop (0.1.70) trixie; urgency=medium
 
-  * Solitaire comes with Wild OS: KPatience, with Klondike, FreeCell,
+  * Solitaire comes with Loomra OS: KPatience, with Klondike, FreeCell,
     Spider and more.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:00:00 +0000
 
 wildos-desktop (0.1.69) trixie; urgency=medium
 
   * Store apps such as Maps get your location when Location services is on:
     the desktop portal turned them away first, going by a GNOME location
-    switch that was always off. Wild OS now keeps that switch the same as
+    switch that was always off. Loomra OS now keeps that switch the same as
     the one in Settings, for each user, from the next sign-in or update.
   * GeoClue is told to use beaconDB and to let the desktop portal in.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:31:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:31:39 +0000
 
 wildos-desktop (0.1.68) trixie; urgency=medium
 
   * Location services off now stops every app: GeoClue's demo agent, which
-    started with every session and could take over from Wild OS's own,
+    started with every session and could take over from Loomra OS's own,
     let apps have the location anyway. It no longer starts or registers.
   * The location agent writes down which apps were given the location and
     when, for the recent activity in Settings.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:34:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:34:12 +0000
 
 wildos-desktop (0.1.67) trixie; urgency=medium
 
@@ -49,14 +49,14 @@ wildos-desktop (0.1.67) trixie; urgency=medium
     window and take clicks in the right place when the display is set
     below 100%: while it is, they start at 100% and KWin scales them down.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:07:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:07:50 +0000
 
 wildos-desktop (0.1.66) trixie; urgency=medium
 
   * Virtual machines in GNOME Boxes and other per-user libvirt apps start:
-    libvirt no longer asks for core dumps Wild OS does not allow.
+    libvirt no longer asks for core dumps Loomra OS does not allow.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:37:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:37:24 +0000
 
 wildos-desktop (0.1.65) trixie; urgency=medium
 
@@ -64,7 +64,7 @@ wildos-desktop (0.1.65) trixie; urgency=medium
     is downloaded, and Install on flathub.org opens the Store without
     asking first.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:26:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:26:55 +0000
 
 wildos-desktop (0.1.64) trixie; urgency=medium
 
@@ -72,15 +72,15 @@ wildos-desktop (0.1.64) trixie; urgency=medium
     default instead of locked off, so you can switch them on in Brave's
     settings. Brave's usage reports and telemetry stay off for good.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:39:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:39:31 +0000
 
 wildos-desktop (0.1.63) trixie; urgency=medium
 
   * Apps can find where the computer is, once you allow them: the
-    location service comes with Wild OS, and the switches in Settings
+    location service comes with Loomra OS, and the switches in Settings
     decide which apps get it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:38 +0000
 
 wildos-desktop (0.1.62) trixie; urgency=medium
 
@@ -88,15 +88,15 @@ wildos-desktop (0.1.62) trixie; urgency=medium
     screen, the lock screen, sudo and administrator prompts: plug the key
     in, leave the password empty, press Enter and touch it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
 
 wildos-desktop (0.1.61) trixie; urgency=medium
 
-  * Wild OS's own apps, the taskbar and the edge widgets use less graphics
+  * Loomra OS's own apps, the taskbar and the edge widgets use less graphics
     memory, about 28 MB on a 4K screen and more with apps open, with no
     change to how anything looks.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 12:00:00 +0000
 
 wildos-desktop (0.1.60) trixie; urgency=medium
 
@@ -104,20 +104,20 @@ wildos-desktop (0.1.60) trixie; urgency=medium
     level like headphones do.
   * The Magic Trackpad clicks with the same haptic feel as on a Mac.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 18:30:00 +0000
 
 wildos-desktop (0.1.59) trixie; urgency=medium
 
   * KDE Connect can be installed from the Store again.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 12:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 12:30:00 +0000
 
 wildos-desktop (0.1.58) trixie; urgency=medium
 
   * Windows games that send 7.1 sound to stereo speakers or a TV no longer
     crackle in loud scenes, such as The Last of Us Part I.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 22:00:00 +0000
 
 wildos-desktop (0.1.57) trixie; urgency=medium
 
@@ -125,7 +125,7 @@ wildos-desktop (0.1.57) trixie; urgency=medium
     English voices, instead of staying silent.
   * Kokoro voices (wildos-speech) are part of every install.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 17:35:18 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 17:35:18 +0000
 
 wildos-desktop (0.1.56) trixie; urgency=medium
 
@@ -133,7 +133,7 @@ wildos-desktop (0.1.56) trixie; urgency=medium
     with a USB speaker always plugged in. Sound still moves to a USB or
     Bluetooth output plugged in or connected while the PC is in use.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 21:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 21:00:00 +0000
 
 wildos-desktop (0.1.55) trixie; urgency=medium
 
@@ -141,29 +141,29 @@ wildos-desktop (0.1.55) trixie; urgency=medium
     setup of their own (Intel SOF, such as the Galaxy Book3) play straight
     away, instead of only after a restart with them plugged in.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 20:00:00 +0000
 
 wildos-desktop (0.1.54) trixie; urgency=medium
 
-  * Brave uses its GTK theme, so its title buttons match Wild OS instead of
+  * Brave uses its GTK theme, so its title buttons match Loomra OS instead of
     Brave's round ones. New profiles start on it; existing profiles with no
-    theme chosen switch once, the next time Wild OS starts with Brave closed.
+    theme chosen switch once, the next time Loomra OS starts with Brave closed.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 15:00:00 +0000
 
 wildos-desktop (0.1.53) trixie; urgency=medium
 
   * Installs show their progress on the install card, whatever started
     them.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
 
 wildos-desktop (0.1.52) trixie; urgency=medium
 
   * Pressing the mouse wheel down in Brave scrolls the page as you move
     the mouse, as on Windows. Brave needs to be closed and opened again.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:34:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:34:51 +0000
 
 wildos-desktop (0.1.51) trixie; urgency=medium
 
@@ -171,35 +171,35 @@ wildos-desktop (0.1.51) trixie; urgency=medium
     microphone without silencing it: a WirePlumber script hides the
     microphones from that app and keeps its recordings unconnected.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:29:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:29:36 +0000
 
 wildos-desktop (0.1.50) trixie; urgency=medium
 
   * The fingerprint sign-in notes itself for the saved passwords (needs
     wildos-system-dialogs 0.1.34 and wildos-setup 0.1.11).
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 17:01:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 17:01:38 +0000
 
 wildos-desktop (0.1.49) trixie; urgency=medium
 
   * Recommends the on-screen keyboard and the screen reader, so PCs
     installed without them get them with this update.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
 
 wildos-desktop (0.1.48) trixie; urgency=medium
 
   * Laptops switch to the headphones when they are plugged in again, even
     after the speakers were picked in the sound list.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:19:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:19:45 +0000
 
 wildos-desktop (0.1.47) trixie; urgency=medium
 
   * Game sound no longer crackles: apps on the PulseAudio layer get a
     buffer of at least 1024 samples.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 20:21:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 20:21:12 +0000
 
 wildos-desktop (0.1.46) trixie; urgency=medium
 
@@ -208,66 +208,66 @@ wildos-desktop (0.1.46) trixie; urgency=medium
     in over HDMI: the setup is chosen by whether the speakers or the
     headphones are actually there, not by the monitor's HDMI output.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 19:00:00 +0000
 
 wildos-desktop (0.1.45) trixie; urgency=medium
 
-  * Every Wild OS PC gets the phone link (experimental): Settings > Phone
-    pairs a phone running Wild OS Mobile.
+  * Every Loomra OS PC gets the phone link (experimental): Settings > Phone
+    pairs a phone running Loomra OS Mobile.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:30:00 +0000
 
 wildos-desktop (0.1.44) trixie; urgency=medium
 
   * Groundwork for something new.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
 
 wildos-desktop (0.1.43) trixie; urgency=medium
 
   * Brings in widgets along the screen edges.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
 
 wildos-desktop (0.1.42) trixie; urgency=medium
 
   * After a Lockdown your fingerprint opens nothing until your password is typed.
   * Brings in Protect this PC.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
 
 wildos-desktop (0.1.41) trixie; urgency=medium
 
   * The fingerprint reader keeps working on the lock screen however long
     the PC has been locked; it gave up after 30 seconds.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 14:40:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 14:40:32 +0000
 
 wildos-desktop (0.1.40) trixie; urgency=medium
 
   * The sign-in screen uses the same display scale as the desktop, so it
     is no longer smaller than the lock screen on high-resolution screens.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 10:22:56 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 10:22:56 +0000
 
 wildos-desktop (0.1.39) trixie; urgency=medium
 
-  * fastfetch comes with Wild OS.
+  * fastfetch comes with Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:40:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:40:12 +0000
 
 wildos-desktop (0.1.38) trixie; urgency=medium
 
   * Sound moves to a Bluetooth or USB speaker or headset as soon as it
     connects, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 07:51:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 07:51:25 +0000
 
 wildos-desktop (0.1.37) trixie; urgency=medium
 
-  * PDFs opened in Brave open in Wild OS PDF, the default PDF app.
+  * PDFs opened in Brave open in Loomra OS PDF, the default PDF app.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 09:11:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 09:11:08 +0000
 
 wildos-desktop (0.1.36) trixie; urgency=medium
 
@@ -275,7 +275,7 @@ wildos-desktop (0.1.36) trixie; urgency=medium
     the standard driver; like Brave, they draw without graphics acceleration
     there.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 14:48:41 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 14:48:41 +0000
 
 wildos-desktop (0.1.35) trixie; urgency=medium
 
@@ -283,20 +283,20 @@ wildos-desktop (0.1.35) trixie; urgency=medium
     NVIDIA card using the open nouveau driver, also with the processor's
     own graphics switched on and however Brave is started.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 09:30:00 +0000
 
 wildos-desktop (0.1.34) trixie; urgency=medium
 
   * Brave types Vietnamese with Telex and VNI.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 08:47:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 08:47:37 +0000
 
 wildos-desktop (0.1.33) trixie; urgency=medium
 
   * Brave opens normally on NVIDIA cards using the standard driver, instead
     of a grey or flickering window.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 09:30:00 +0000
 
 wildos-desktop (0.1.32) trixie; urgency=medium
 
@@ -304,14 +304,14 @@ wildos-desktop (0.1.32) trixie; urgency=medium
     in Settings > Accessibility, not only after a touch, and appears on the
     sign-in screen when its button is pressed.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 21 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 21 Nov 2026 16:00:00 +0000
 
 wildos-desktop (0.1.31) trixie; urgency=medium
 
   * Games keep up to 4 GB of compiled shaders instead of 1 GB, so they
     stutter less after other games have run.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 12:00:00 +0000
 
 wildos-desktop (0.1.30) trixie; urgency=medium
 
@@ -320,22 +320,22 @@ wildos-desktop (0.1.30) trixie; urgency=medium
     encoded on the processor there, since recording on the other graphics
     chip crashed Capture and left an empty file.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 17:00:00 +0000
 
 wildos-desktop (0.1.29) trixie; urgency=medium
 
-  * Wild OS comes with the start-up manager, for PCs that also have
+  * Loomra OS comes with the start-up manager, for PCs that also have
     Windows or another system.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 16:00:00 +0000
 
 wildos-desktop (0.1.28) trixie; urgency=medium
 
   * A download in Brave shows in Brave only. The Plasma Integration
-    extension, which also reported every download to Wild OS as a copy,
+    extension, which also reported every download to Loomra OS as a copy,
     is no longer added to Brave or connected to it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 10:30:00 +0000
 
 wildos-desktop (0.1.27) trixie; urgency=medium
 
@@ -344,14 +344,14 @@ wildos-desktop (0.1.27) trixie; urgency=medium
   * In Brave, a click of the mouse wheel starts scrolling by moving the
     mouse, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
 
 wildos-desktop (0.1.26) trixie; urgency=medium
 
-  * Slides, the new presentation app, comes with Wild OS beside Write and
+  * Slides, the new presentation app, comes with Loomra OS beside Write and
     Tables, and shows in Start under its own name.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
 
 wildos-desktop (0.1.25) trixie; urgency=medium
 
@@ -359,14 +359,14 @@ wildos-desktop (0.1.25) trixie; urgency=medium
     terminal. Before, it was "command not found" until PATH was edited by
     hand.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 11:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 11:45:00 +0000
 
 wildos-desktop (0.1.24) trixie; urgency=medium
 
   * The sign-in screen takes the PIN from Settings > Accounts > Sign-in
     options in the password box.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
 
 wildos-desktop (0.1.23) trixie; urgency=medium
 
@@ -374,21 +374,21 @@ wildos-desktop (0.1.23) trixie; urgency=medium
     after signing in: Plasma's portal starts with the compositor instead
     of waiting for the desktop, which was waiting for it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
 
 wildos-desktop (0.1.22) trixie; urgency=medium
 
   * The lock screen takes the PIN from Settings > Accounts > Sign-in
     options in the password box.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 10:30:00 +0000
 
 wildos-desktop (0.1.21) trixie; urgency=medium
 
   * The fingerprint service stays running, so a finger already on the
     reader when a prompt opens is read straight away.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 22:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 22:15:00 +0000
 
 wildos-desktop (0.1.20) trixie; urgency=medium
 
@@ -396,14 +396,14 @@ wildos-desktop (0.1.20) trixie; urgency=medium
     their few windows without setting up 3D graphics, about 20 MB less
     each on a laptop.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:33:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:33:52 +0000
 
 wildos-desktop (0.1.19) trixie; urgency=medium
 
   * Signing in with your fingerprint in the terminal no longer asks for
     your password straight afterwards.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 17:11:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 17:11:38 +0000
 
 wildos-desktop (0.1.18) trixie; urgency=medium
 
@@ -411,7 +411,7 @@ wildos-desktop (0.1.18) trixie; urgency=medium
     password after a restart or every so many hours is off unless you
     switch it on in Advanced protection (Strict and Maximum switch it on).
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:00:00 +0000
 
 wildos-desktop (0.1.17) trixie; urgency=medium
 
@@ -420,69 +420,69 @@ wildos-desktop (0.1.17) trixie; urgency=medium
     only once the password has been typed since the last restart, and
     only for 48 hours after that, or the time chosen.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
 
 wildos-desktop (0.1.16) trixie; urgency=medium
 
   * sudo asks for a password or fingerprint in one go, with no empty
     password needed first.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 15:30:00 +0000
 
 wildos-desktop (0.1.15) trixie; urgency=medium
 
-  * Wild OS's own apps can be uninstalled one by one and put back from
+  * Loomra OS's own apps can be uninstalled one by one and put back from
     the Store. Write and Tables are separate apps.
   * LibreOffice's own Writer and Calc stay out of Start once Write or
     Tables is removed.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
 
 wildos-desktop (0.1.14) trixie; urgency=medium
 
   * Depend on wildos-recovery: restore points, start-up recovery and
-    Reset Wild OS.
+    Reset Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
 
 wildos-desktop (0.1.13) trixie; urgency=medium
 
   * Depend on wildos-backup, Backup, encrypted backups of your files to
     your own drive.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 02:19:30 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 02:19:30 +0000
 
 wildos-desktop (0.1.12) trixie; urgency=medium
 
   * Depend on wildos-voice, Voice, the new voice recorder.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:20:00 +0000
 
 wildos-desktop (0.1.11) trixie; urgency=medium
 
   * Depend on wildos-report, Report a problem.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:10:00 +0000
 
 wildos-desktop (0.1.10) trixie; urgency=medium
 
   * Depend on wildos-archive, Archive, the new archive manager, and no
     longer recommend Ark, which it takes over from.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:02:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:02:55 +0000
 
 wildos-desktop (0.1.9) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-desktop (0.1.8) trixie; urgency=medium
 
   * Depend on wildos-videos, Videos, the new video player.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:30:00 +0000
 
 wildos-desktop (0.1.7) trixie; urgency=medium
 
@@ -492,19 +492,19 @@ wildos-desktop (0.1.7) trixie; urgency=medium
     and administrator prompts. With a switch off, only the password works
     there; the password always works everywhere.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:00:00 +0000
 
 wildos-desktop (0.1.6) trixie; urgency=medium
 
   * Depend on wildos-music, Music, the new music player.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:00:00 +0000
 
 wildos-desktop (0.1.5) trixie; urgency=medium
 
   * Depend on wildos-notes, Notes, the new notes app.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000
 
 wildos-desktop (0.1.4) trixie; urgency=medium
 
@@ -518,20 +518,20 @@ wildos-desktop (0.1.4) trixie; urgency=medium
   * /etc/pam.d/kde-fingerprint without pam_kwallet5, which asked for a
     password nobody could type and held the unlock after a good touch.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
 
 wildos-desktop (0.1.3) trixie; urgency=medium
 
   * Depend on wildos-capture, Capture, which now takes screenshots and
     recordings on Print Screen in place of the tool in wildos-overlays.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000
 
 wildos-desktop (0.1.2) trixie; urgency=medium
 
   * Depend on wildos-pdf, PDF, which opens PDFs from now on.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:00:00 +0000
 
 wildos-desktop (0.1.1) trixie; urgency=medium
 
@@ -543,10 +543,10 @@ wildos-desktop (0.1.1) trixie; urgency=medium
     segfaulted about 6 seconds into the session and SDDM logged
     "sddm-helper exited with 11", leaving the sign-in screen.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:00:00 +0000
 
 wildos-desktop (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000

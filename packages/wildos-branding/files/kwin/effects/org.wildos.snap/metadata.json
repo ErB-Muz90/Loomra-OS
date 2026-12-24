@@ -4,7 +4,7 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
         "Category": "Window Management",
@@ -14,7 +14,7 @@
         "License": "GPL-3.0-or-later",
         "Name": "Snap layouts",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-KDE-Ordering": 60,
     "X-Plasma-API": "declarativescript"

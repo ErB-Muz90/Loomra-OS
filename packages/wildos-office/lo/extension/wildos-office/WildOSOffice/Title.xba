@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE script:module PUBLIC "-//OpenOffice.org//DTD OfficeDocument 1.0//EN" "module.dtd">
-<script:module xmlns:script="http://openoffice.org/2000/script" script:name="Title" script:language="StarBasic">REM Window titles read &quot;Spring newsletter.docx - Write&quot;, as Wild OS apps do,
+<script:module xmlns:script="http://openoffice.org/2000/script" script:name="Title" script:language="StarBasic">REM Window titles read &quot;Spring newsletter.docx - Write&quot;, as Loomra OS apps do,
 REM instead of LibreOffice&apos;s &quot;Spring newsletter.docx - LibreOffice Writer&quot;.
 REM LibreOffice builds its title from the product name, which also fills
 REM every dialog, so only the frame title is set, from the document events

@@ -8,8 +8,8 @@
             <translation>Konto erstellen</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Dieses Konto existiert nur auf diesem Computer. Wild OS verlangt nie, dass Sie sich online anmelden.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Dieses Konto existiert nur auf diesem Computer. Loomra OS verlangt nie, dass Sie sich online anmelden.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Dateien mitbringen</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Wir haben Windows auf diesem Computer gefunden. Wählen Sie, was nach Wild OS kopiert werden soll. Unter Windows wird nichts entfernt.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Wir haben Windows auf diesem Computer gefunden. Wählen Sie, was nach Loomra OS kopiert werden soll. Unter Windows wird nichts entfernt.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS konnte seinen Einrichtungsdienst nicht erreichen. Starten Sie den Computer neu, und versuchen Sie es erneut.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS konnte seinen Einrichtungsdienst nicht erreichen. Starten Sie den Computer neu, und versuchen Sie es erneut.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metrisch</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS konnte die Zeitzone nicht festlegen. Sie können sie später unter Einstellungen &gt; Zeit und Sprache festlegen.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS konnte die Zeitzone nicht festlegen. Sie können sie später unter Einstellungen &gt; Zeit und Sprache festlegen.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Ihre Dateien wurden nicht aus Windows kopiert</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS konnte das Windows-Laufwerk nicht erneut öffnen. Kopieren Sie sie stattdessen mit Dateien. Unter Windows wurde nichts geändert.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS konnte das Windows-Laufwerk nicht erneut öffnen. Kopieren Sie sie stattdessen mit Dateien. Unter Windows wurde nichts geändert.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS weiß nicht, wo es sie herbekommt.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS weiß nicht, wo es sie herbekommt.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Wie Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS konnte die Taskleiste nicht erreichen, daher lässt sich ihr Layout derzeit nicht ändern. Sie können es später unter Einstellungen &gt; Personalisierung &gt; Taskleiste ändern.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS konnte die Taskleiste nicht erreichen, daher lässt sich ihr Layout derzeit nicht ändern. Sie können es später unter Einstellungen &gt; Personalisierung &gt; Taskleiste ändern.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Ihre Windows-Programme</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Willkommen bei Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Willkommen bei Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS konnte die Einrichtung nicht abschließen. Starten Sie den Computer neu, und versuchen Sie es erneut.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS konnte die Einrichtung nicht abschließen. Starten Sie den Computer neu, und versuchen Sie es erneut.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Für diese Änderung ist das Administratorkennwort erforderlich, es wurde aber nicht eingegeben.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS konnte dies nicht ändern. Versuchen Sie es in den Einstellungen erneut.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS konnte dies nicht ändern. Versuchen Sie es in den Einstellungen erneut.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Mit WLAN verbinden</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS benötigt das Internet, um Sicherheitsupdates abzurufen und Windows-Programme einzurichten.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS benötigt das Internet, um Sicherheitsupdates abzurufen und Windows-Programme einzurichten.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Dieses Netzwerk ist nicht mehr in Reichweite.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS konnte keine Verbindung mit diesem Netzwerk herstellen.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS konnte keine Verbindung mit diesem Netzwerk herstellen.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Empfohlen</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Etwa %1. Richtet sich im Hintergrund in %2 selbst ein, und Sie können Wild OS sofort verwenden.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Etwa %1. Richtet sich im Hintergrund in %2 selbst ein, und Sie können Loomra OS sofort verwenden.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Lokaler Datenträger</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Windows auf diesem Computer ist mit BitLocker verschlüsselt, daher kann Wild OS Ihre Dateien daraus nicht lesen. Kopieren Sie sie stattdessen von Windows aus auf ein USB-Laufwerk.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Windows auf diesem Computer ist mit BitLocker verschlüsselt, daher kann Loomra OS Ihre Dateien daraus nicht lesen. Kopieren Sie sie stattdessen von Windows aus auf ein USB-Laufwerk.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Ihre Lesezeichen und Ihr Verlauf stehen gleich in Brave bereit.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>%1 werden kopiert, %2. Sie können Wild OS schon verwenden, während es läuft.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>%1 werden kopiert, %2. Sie können Loomra OS schon verwenden, während es läuft.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Ein frisches Installationsprogramm des Herstellers, eingerichtet mit der Unterstützung für Windows-Apps</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Die Wild OS-Version aus dem Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Die Loomra OS-Version aus dem Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Bereits unter Wild OS</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Bereits unter Loomra OS</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Öffnen Sie sein Windows-Installationsprogramm unter Wild OS, um es einzurichten</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Öffnen Sie sein Windows-Installationsprogramm unter Loomra OS, um es einzurichten</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS hat dieses noch nicht ausprobiert</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS hat dieses noch nicht ausprobiert</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS hat dieses noch nicht ausprobiert</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS hat dieses noch nicht ausprobiert</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 auf Ihrem Windows-Laufwerk hat einen Product Key, der auf %2 endet. Der Windows-Modus verwendet ihn und schließt die Einrichtung später im Hintergrund ab. Microsoft bestätigt die Lizenz, wenn der Windows-Modus zum ersten Mal startet.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Der Windows-Modus benötigt eine Windows-Lizenz, und Wild OS hat weder in diesem Computer noch auf seinem Windows-Laufwerk eine gefunden. Es wurde nichts eingerichtet.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Der Windows-Modus benötigt eine Windows-Lizenz, und Loomra OS hat weder in diesem Computer noch auf seinem Windows-Laufwerk eine gefunden. Es wurde nichts eingerichtet.</translation>
         </message>
     </context>
 </TS>

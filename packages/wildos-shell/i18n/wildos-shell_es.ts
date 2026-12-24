@@ -170,12 +170,12 @@
             <translation>Fondos de pantalla</translation>
         </message>
         <message>
-            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
-            <translation>Un paso lento por los fondos de pantalla que trae Wild OS, que se funden uno en otro.</translation>
+            <source>A slow drift across the wallpapers that come with Loomra OS, each one fading into the next.</source>
+            <translation>Un paso lento por los fondos de pantalla que trae Loomra OS, que se funden uno en otro.</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>

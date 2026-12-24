@@ -2,7 +2,7 @@
  *
  * When the firmware has an entry for the system being started, the manager
  * asks the firmware to start it at the next start (BootNext) and restarts.
- * Windows then starts exactly as it does without Wild OS on the PC, which
+ * Windows then starts exactly as it does without Loomra OS on the PC, which
  * is what BitLocker needs: started through another boot loader it asks for
  * its recovery key. Systems the firmware has no entry for go through GRUB.
  */

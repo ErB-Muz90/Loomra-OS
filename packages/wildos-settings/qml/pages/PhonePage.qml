@@ -108,14 +108,14 @@ PageScroll {
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.")
+                        text: qsTr("See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.")
                         color: UI.Style.inkMuted
                         wrapMode: Text.Wrap
                         elide: Text.ElideNone
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.")
+                        text: qsTr("Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.")
                         color: UI.Style.inkMuted
                         size: 12
                         wrapMode: Text.Wrap
@@ -256,7 +256,7 @@ PageScroll {
                     }
 
                     UI.Label {
-                        text: page.isPhone ? qsTr("Wild OS Mobile") : qsTr("Wild OS")
+                        text: page.isPhone ? qsTr("Loomra OS Mobile") : qsTr("Loomra OS")
                         color: UI.Style.inkMuted
                     }
                 }

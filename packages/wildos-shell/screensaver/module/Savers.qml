@@ -7,8 +7,8 @@ import QtQuick
 QtObject {
     readonly property var list: [
         { id: "wallpapers", name: qsTr("Wallpapers"), file: "WallpapersSaver.qml",
-          description: qsTr("A slow drift across the wallpapers that come with Wild OS, each one fading into the next.") },
-        { id: "wild", name: qsTr("Wild OS"), file: "WildSaver.qml",
+          description: qsTr("A slow drift across the wallpapers that come with Loomra OS, each one fading into the next.") },
+        { id: "wild", name: qsTr("Loomra OS"), file: "WildSaver.qml",
           description: qsTr("The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.") },
         { id: "aurora", name: qsTr("Aurora"), file: "AuroraSaver.qml",
           description: qsTr("Soft colour that moves like light through fog.") },

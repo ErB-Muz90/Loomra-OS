@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthesises the Wild OS sound theme from scratch.
+"""Synthesises the Loomra OS sound theme from scratch.
 
     python3 make-sounds.py OUT_DIR
 

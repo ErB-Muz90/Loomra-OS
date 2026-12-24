@@ -530,8 +530,8 @@
             <translation>الموقع</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>لا يستطيع Wild OS العثور على «%1». تحقق من الإملاء وحاول مرة أخرى.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>لا يستطيع Loomra OS العثور على «%1». تحقق من الإملاء وحاول مرة أخرى.</translation>
         </message>
     </context>
     <context>

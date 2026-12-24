@@ -101,16 +101,16 @@ names() {
 # KWin registers the script's shortcuts as it loads the script, so wait for
 # them.
 i=0
-until names kwin | grep -q '"Wild OS maximise"'; do
+until names kwin | grep -q '"Loomra OS maximise"'; do
     i=$((i + 1))
     [ "$i" -ge 120 ] && exit 0
     sleep 1
 done
 
 if [ ! -e "$marker" ]; then
-    move "$meta_up" kwin "Window Quick Tile Top" kwin "Wild OS maximise" || exit 0
-    move "$meta_down" kwin "Window Quick Tile Bottom" kwin "Wild OS restore or minimise" || exit 0
-    move "$meta_a" plasmashell "next activity" kwin "Wild OS quick settings" || exit 0
+    move "$meta_up" kwin "Window Quick Tile Top" kwin "Loomra OS maximise" || exit 0
+    move "$meta_down" kwin "Window Quick Tile Bottom" kwin "Loomra OS restore or minimise" || exit 0
+    move "$meta_a" plasmashell "next activity" kwin "Loomra OS quick settings" || exit 0
 
     if names org_wildos_screenshot_desktop | grep -q '"FullScreen"'; then
         move "$meta_print" org.kde.spectacle.desktop ActiveWindowScreenShot org.wildos.screenshot.desktop FullScreen || exit 0
@@ -125,7 +125,7 @@ fi
 
 # Round two needs the script's new shortcuts.
 i=0
-until names kwin | grep -q '"Wild OS notifications"'; do
+until names kwin | grep -q '"Loomra OS notifications"'; do
     i=$((i + 1))
     [ "$i" -ge 60 ] && exit 0
     sleep 1
@@ -133,7 +133,7 @@ done
 
 drop "$meta_n" org.wildos.notes.desktop QuickNote
 add "$meta_alt_n" org.wildos.notes.desktop QuickNote
-add "$meta_n" kwin "Wild OS notifications"
+add "$meta_n" kwin "Loomra OS notifications"
 
 drop "$meta_alt_up" kwin "Switch Window Up"
 drop "$meta_alt_down" kwin "Switch Window Down"

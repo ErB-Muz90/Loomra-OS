@@ -308,8 +308,8 @@
             <translation>Disyorkan</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Membuka halaman isu Wild OS dengan tajuk dan perihalan anda sudah diisi. Laporan disimpan ke Muat Turun, sedia untuk diseret masuk. Memerlukan akaun GitHub percuma.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Membuka halaman isu Loomra OS dengan tajuk dan perihalan anda sudah diisi. Laporan disimpan ke Muat Turun, sedia untuk diseret masuk. Memerlukan akaun GitHub percuma.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Salin perihalan sahaja</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Hanya kata-kata anda dan versi Wild OS. Tiada log atau butiran tentang PC ini.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Hanya kata-kata anda dan versi Loomra OS. Tiada log atau butiran tentang PC ini.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Apa yang berlaku?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Bahagian Wild OS yang mana?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Bahagian Loomra OS yang mana?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Perihal PC ini</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Versi Wild OS, model PC, grafik dan memori</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Versi Loomra OS, model PC, grafik dan memori</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, model PC, grafik dan memori</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, model PC, grafik dan memori</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

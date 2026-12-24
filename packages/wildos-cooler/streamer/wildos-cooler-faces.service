@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS Cooler: the faces on the cooler's screen
+Description=Loomra OS Cooler: the faces on the cooler's screen
 PartOf=graphical-session.target
 After=graphical-session.target
 # Only on a PC with a supported cooler (udev names its USB device, see

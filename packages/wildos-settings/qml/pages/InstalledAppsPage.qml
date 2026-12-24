@@ -21,7 +21,7 @@ PageScroll {
         { value: "date", text: qsTr("Recently installed or updated") }
     ]
 
-    // Start's Uninstall for an app it can't remove itself (Wild OS's own,
+    // Start's Uninstall for an app it can't remove itself (Loomra OS's own,
     // one in the home folder or in Windows mode) opens this page with
     // Navigator.request "uninstall:<launcher id>".
     function takeRequest() {
@@ -38,7 +38,7 @@ PageScroll {
             page.ask(id, name);
         } else {
             page.messageIsError = true;
-            page.message = qsTr("%1 is part of Wild OS, so it can't be uninstalled.").arg(name);
+            page.message = qsTr("%1 is part of Loomra OS, so it can't be uninstalled.").arg(name);
         }
     }
 
@@ -138,7 +138,7 @@ PageScroll {
                     themeIcon: appIcon.length > 0 ? appIcon : "application-x-executable"
                     status: apps.sort === "date" && Format.isValid(lastChanged) ? Format.dayTitle(lastChanged) : ""
                     title: name
-                    description: canUninstall && apps.copiesOf(appId).length > 1 ? qsTr("Installed more than once") : source === "store" ? qsTr("From the Store") : source === "home" ? qsTr("Installed in your home folder") : source === "windows" ? qsTr("Runs in Windows mode") : canUninstall ? qsTr("Installed app") : qsTr("Part of Wild OS")
+                    description: canUninstall && apps.copiesOf(appId).length > 1 ? qsTr("Installed more than once") : source === "store" ? qsTr("From the Store") : source === "home" ? qsTr("Installed in your home folder") : source === "windows" ? qsTr("Runs in Windows mode") : canUninstall ? qsTr("Installed app") : qsTr("Part of Loomra OS")
 
                     UI.Button {
                         anchors.verticalCenter: parent.verticalCenter
@@ -162,7 +162,7 @@ PageScroll {
         property bool withData: false
         property bool windows: false
         readonly property bool home: files.length > 0
-        // An app on this PC more than once, as the Wild OS version and a
+        // An app on this PC more than once, as the Loomra OS version and a
         // Flathub one sharing a launcher: which copies go. All are ticked
         // to begin with.
         property var copies: []
@@ -173,7 +173,7 @@ PageScroll {
             switch (copy) {
             case "flatpak": return qsTr("The Flathub version, installed for you");
             case "system": return qsTr("The Flathub version, installed for everyone on this PC");
-            default: return qsTr("The Wild OS version");
+            default: return qsTr("The Loomra OS version");
             }
         }
 

@@ -7,7 +7,7 @@ Description: A link to a directory is a directory again
  14145, merged 11 November 2026): the target decides whether it is a
  directory, and a link still carries FILE_ATTRIBUTE_REPARSE_POINT.
  Drop it once Debian ships a FreeRDP release with that change.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Origin: upstream, https://github.com/FreeRDP/FreeRDP/pull/14145
 Forwarded: not-needed
 

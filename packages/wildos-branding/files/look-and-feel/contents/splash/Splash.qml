@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS
+    SPDX-FileCopyrightText: 2026 Loomra OS
     SPDX-License-Identifier: GPL-3.0-or-later
 */
 
@@ -220,7 +220,7 @@ Item {
 
             // After the sign-in screen, "Welcome" under the Updates icon's
             // Orbit ring until the desktop is there, so the wait looks like
-            // the rest of Wild OS. Not after a boot, where the start-up
+            // the rest of Loomra OS. Not after a boot, where the start-up
             // animation is the wait. It fades with the photo.
             Column {
                 id: welcome

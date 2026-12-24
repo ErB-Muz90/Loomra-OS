@@ -4,7 +4,7 @@ Description: Corners keep their offset and an unstretched bar fits its readings
  unstretched horizontal bar estimated its width as the space left minus
  64 pixels a column, which put it off screen in the right-hand corners;
  it now takes the width the table measured.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 ---
 --- a/src/overlay.cpp
 +++ b/src/overlay.cpp

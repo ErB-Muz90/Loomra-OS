@@ -1,4 +1,4 @@
-// wildos-voice: Voice, the Wild OS voice recorder. Records to Opus files in
+// wildos-voice: Voice, the Loomra OS voice recorder. Records to Opus files in
 // the Recordings folder, with markers, and writes transcripts on this PC
 // with whisper.cpp once they are turned on. Nothing else goes online.
 //
@@ -81,7 +81,7 @@ QObject *makeSplash(QQmlEngine *engine)
 int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand dialogs to the Wild OS ones.
+    // platform theme hand dialogs to the Loomra OS ones.
     QApplication app(argc, argv);
     // KDBusService takes the D-Bus name org.wildos.voice from this domain
     // and name, the name in the desktop file.
@@ -94,7 +94,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-voice")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Voice"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Voice"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("file"), QStringLiteral("A recording to open."), QStringLiteral("[file]"));

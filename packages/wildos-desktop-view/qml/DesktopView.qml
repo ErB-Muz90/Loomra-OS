@@ -5,7 +5,7 @@ import QtQuick.Templates as T
 import QtQuick.Window
 import WildOS.UI as UI
 
-// The Wild OS desktop (DesktopIcons.dc): icons in a Windows-style column
+// The Loomra OS desktop (DesktopIcons.dc): icons in a Windows-style column
 // grid down the left, the desktop's right-click menu, and everything the
 // icons do (open, drag and drop, rename, delete to the Recycle Bin, undo the
 // last of those with Ctrl+Z, select with a rubber band, keyboard
@@ -337,7 +337,7 @@ FocusScope {
             { separator: true },
             { text: qsTr("Open in Terminal"), icon: "terminal", run: () => DeskOps.openTerminal(desktopModel.folder) }
         ];
-        // Wild OS's widgets along the screen edges, above Display settings.
+        // Loomra OS's widgets along the screen edges, above Display settings.
         if (DeskOps.edgeWidgets) {
             entries.splice(entries.length - 4, 0, { text: qsTr("Edit widgets"), icon: "pencil", run: () => DeskOps.editEdgeWidgets() });
         }

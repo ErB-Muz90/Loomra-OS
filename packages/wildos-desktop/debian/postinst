@@ -6,9 +6,9 @@ set -e
 # notice, a time-sync tray icon, and a display resize helper written for
 # wlroots desktops that fails and restarts every few seconds under KWin,
 # and a shared-folder bookmark for virtual machines that fails at every
-# sign-in on a real computer). GeoClue's demo agent goes too: Wild OS's
+# sign-in on a real computer). GeoClue's demo agent goes too: Loomra OS's
 # own location agent answers for each user (files/location).
-# Wild OS surfaces the same information in
+# Loomra OS surfaces the same information in
 # plain English through the security chip and the Store, so the helpers are
 # taken out of autostart. A diversion survives updates of the packages that
 # own these files. The services themselves keep running where they matter

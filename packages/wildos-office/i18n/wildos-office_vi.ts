@@ -67,8 +67,8 @@
             <translation>Trang chiếu màn hình rộng trống, sẵn sàng để thêm tiêu đề.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Trang A4 trống với bộ kiểu định dạng của Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Trang A4 trống với bộ kiểu định dạng của Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

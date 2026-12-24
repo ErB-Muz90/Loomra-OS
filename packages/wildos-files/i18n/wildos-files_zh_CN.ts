@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS 找不到“%1”。请检查拼写后重试。</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS 找不到“%1”。请检查拼写后重试。</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>该驱动器已不再连接。</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>“文件”只会格式化可移动驱动器，绝不会格式化 Wild OS 正在运行的驱动器。</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>“文件”只会格式化可移动驱动器，绝不会格式化 Loomra OS 正在运行的驱动器。</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>无法打开此光盘映像。请确认你有权读取它，然后重试。</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>无法打开此光盘映像。它可能已损坏，或者不是 Wild OS 可以读取的光盘映像类型。</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>无法打开此光盘映像。它可能已损坏，或者不是 Loomra OS 可以读取的光盘映像类型。</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 上没有名为 %2 的共享文件夹。请检查名称后重试。</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 只通过 SMB1 共享文件。SMB1 是一种已不再安全的旧方式，因此 Wild OS 不使用它。请在其设置中开启 SMB2 或 SMB3，然后重试。</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 只通过 SMB1 共享文件。SMB1 是一种已不再安全的旧方式，因此 Loomra OS 不使用它。请在其设置中开启 SMB2 或 SMB3，然后重试。</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>要运行 %1 吗？</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>此快捷方式会启动一个程序，该程序并非来自 Wild OS 或 Store。仅当你知道它的来源时才运行。</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>此快捷方式会启动一个程序，该程序并非来自 Loomra OS 或 Store。仅当你知道它的来源时才运行。</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>该项目已不在原处。它可能已被移动或删除。</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS 无法%1。</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS 无法%1。</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 是为另一种处理器制作的，因此无法在这台电脑上运行。请下载标有 x86_64 或 amd64 的版本。</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>这是一个并非来自 Wild OS 或 Store 的程序，且未经任何检查。它可以打开和更改你的任何文件。仅当你信任它的来源时才运行。</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>这是一个并非来自 Loomra OS 或 Store 的程序，且未经任何检查。它可以打开和更改你的任何文件。仅当你信任它的来源时才运行。</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>已删除的项目已不在回收站中，因此无法放回。</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS 无法打开此项。</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS 无法打开此项。</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>请输入快捷方式要指向的位置。</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS 找不到“%1”。请检查拼写后重试。</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS 找不到“%1”。请检查拼写后重试。</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS 不认识这个位置。请输入文件夹或文件，例如 ~/Documents，或输入网址。</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS 不认识这个位置。请输入文件夹或文件，例如 ~/Documents，或输入网址。</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>要在安全沙盒中打开吗？</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 与你的文件和网络隔离，没有声音和相机。它保存的任何内容在关闭后都会消失。这能阻止大多数危害，但专门攻击 Wild OS 本身的程序仍有可能突破。</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 与你的文件和网络隔离，没有声音和相机。它保存的任何内容在关闭后都会消失。这能阻止大多数危害，但专门攻击 Loomra OS 本身的程序仍有可能突破。</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>文件</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>“文件”只会格式化可移动驱动器，例如 USB 闪存盘和 SD 卡，绝不会格式化 Wild OS 正在运行的驱动器。</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>“文件”只会格式化可移动驱动器，例如 USB 闪存盘和 SD 卡，绝不会格式化 Loomra OS 正在运行的驱动器。</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>要格式化此%1吗？</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>此%1上没有 Wild OS 可以读取的内容，因此需要先格式化才能使用。格式化会清除其中的所有内容。</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>此%1上没有 Loomra OS 可以读取的内容，因此需要先格式化才能使用。格式化会清除其中的所有内容。</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>此文件夹位于可拔出的驱动器上。任何人把它插入另一台电脑，都可以打开这些文件。</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>这些文件夹属于 Wild OS。你可以浏览，但只有管理员才能更改。</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>这些文件夹属于 Loomra OS。你可以浏览，但只有管理员才能更改。</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>这是一个文件，不是文件夹。</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS 无法打开此文件夹。</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS 无法打开此文件夹。</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>管理员</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>你以管理员身份打开了此文件夹。在这里所做的任何更改都会改动 Wild OS 本身，请务必小心。</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>你以管理员身份打开了此文件夹。在这里所做的任何更改都会改动 Loomra OS 本身，请务必小心。</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>发送到附近的电脑</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>此网络上未与这台电脑关联的 Wild OS 电脑。对方电脑会在接收任何内容之前先询问。</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>此网络上未与这台电脑关联的 Loomra OS 电脑。对方电脑会在接收任何内容之前先询问。</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>正在查找附近的电脑。它们需要运行 Wild OS，并且双方都需将此网络标记为“家庭”。</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>正在查找附近的电脑。它们需要运行 Loomra OS，并且双方都需将此网络标记为“家庭”。</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>此数字签名正常。</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>此数字签名无效。文件可能在签名后被更改，或者签名人不是 Wild OS 信任的签名人。</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>此数字签名无效。文件可能在签名后被更改，或者签名人不是 Loomra OS 信任的签名人。</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>签名时间</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>已根据 Wild OS 信任的证书颁发机构进行检查，未联网，因此无法发现此后被吊销的证书。</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>已根据 Loomra OS 信任的证书颁发机构进行检查，未联网，因此无法发现此后被吊销的证书。</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>到</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS 无法在此处创建 %1。请检查是否有空间，以及你是否可以保存到此文件夹。</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS 无法在此处创建 %1。请检查是否有空间，以及你是否可以保存到此文件夹。</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

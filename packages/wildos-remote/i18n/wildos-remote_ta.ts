@@ -1433,8 +1433,8 @@
             <translation>பெயர்</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS மடிக்கணினி</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS மடிக்கணினி</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>என் சாவிக்கொத்தில் சேமி</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>உங்கள் சாவிக்கொத்து உங்கள் Wild OS கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, எனவே சேமித்த கடவுச்சொற்களை நீங்கள் உள்நுழைந்திருக்கும்போது மட்டுமே படிக்க முடியும். Windows ஏற்கும் வரை எதுவும் சேமிக்கப்படாது.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>உங்கள் சாவிக்கொத்து உங்கள் Loomra OS கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, எனவே சேமித்த கடவுச்சொற்களை நீங்கள் உள்நுழைந்திருக்கும்போது மட்டுமே படிக்க முடியும். Windows ஏற்கும் வரை எதுவும் சேமிக்கப்படாது.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>என் சாவிக்கொத்தில் சேமி</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>உங்கள் சாவிக்கொத்து உங்கள் Wild OS கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, எனவே சேமித்த கடவுச்சொற்களை நீங்கள் உள்நுழைந்திருக்கும்போது மட்டுமே படிக்க முடியும். சேவையகம் ஏற்கும் வரை எதுவும் சேமிக்கப்படாது.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>உங்கள் சாவிக்கொத்து உங்கள் Loomra OS கடவுச்சொல்லால் பூட்டப்பட்டுள்ளது, எனவே சேமித்த கடவுச்சொற்களை நீங்கள் உள்நுழைந்திருக்கும்போது மட்டுமே படிக்க முடியும். சேவையகம் ஏற்கும் வரை எதுவும் சேமிக்கப்படாது.</translation>
         </message>
         <message>
             <source>Cancel</source>

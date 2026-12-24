@@ -67,8 +67,8 @@
             <translation>Eine leere Breitbildfolie, bereit für einen Titel.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Eine leere A4-Seite mit den Wild OS-Formatvorlagen.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Eine leere A4-Seite mit den Loomra OS-Formatvorlagen.</translation>
         </message>
         <message>
             <source>Home</source>

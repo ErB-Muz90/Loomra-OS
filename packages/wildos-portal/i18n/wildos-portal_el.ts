@@ -530,8 +530,8 @@
             <translation>Θέση</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Το Wild OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Το Loomra OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
         </message>
     </context>
     <context>

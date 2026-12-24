@@ -6,7 +6,7 @@
 
 class QProcess;
 
-// Windows games on the Steam and games page: Wild OS Proton (wildos-proton,
+// Windows games on the Steam and games page: Loomra OS Proton (wildos-proton,
 // run as the user) and the Windows drives games are played from
 // (settings-windows-drives, through pkexec to add or remove one).
 class WindowsGames : public QObject

@@ -18,7 +18,7 @@
 
 "use strict";
 
-const titles = ["Wild OS clock calendar", "Wild OS clock notifications"];
+const titles = ["Loomra OS clock calendar", "Loomra OS clock notifications"];
 // A side slide covers far more ground than the pop-ups that rise from the
 // taskbar, so it takes longer to look like the same speed. Read again when
 // KDE's animation speed changes; 0 with reduced motion.
@@ -58,7 +58,7 @@ function offscreen(w) {
 }
 
 // Scripted effects take only Qt's named curves; OutQuint is the nearest to
-// Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1). The fade only covers
+// Loomra OS's one ease out, cubic-bezier(.22, 1, .3, 1). The fade only covers
 // the start, where a window off the screen's edge could show on the next
 // screen along.
 function slideIn(w) {

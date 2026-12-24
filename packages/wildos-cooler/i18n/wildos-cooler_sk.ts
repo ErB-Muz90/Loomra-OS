@@ -108,8 +108,8 @@
             <translation>Uložiť</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Čo funguje vo Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Čo funguje vo Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Nie je k dispozícii</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler funguje s chladičmi NZXT Kraken, ktoré majú obrazovku.&lt;/b&gt; Iné značky zatiaľ nie sú podporované. Je súčasťou Wild OS, je postavený na open source ovládačoch a nevyrába ho ani neschvaľuje NZXT. Kraken je ochranná známka spoločnosti NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler funguje s chladičmi NZXT Kraken, ktoré majú obrazovku.&lt;/b&gt; Iné značky zatiaľ nie sú podporované. Je súčasťou Loomra OS, je postavený na open source ovládačoch a nevyrába ho ani neschvaľuje NZXT. Kraken je ochranná známka spoločnosti NZXT.</translation>
         </message>
     </context>
     <context>
@@ -946,8 +946,8 @@
             <translation>Každé svetlo v tomto počítači tak, ako teraz vyzerá. Jeden efekt beží na všetkých.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Súčasť, ktorú Wild OS vidí, ale neovláda. Jej svetlá sa ponechajú tak, ako sú.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Súčasť, ktorú Loomra OS vidí, ale neovláda. Jej svetlá sa ponechajú tak, ako sú.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -986,16 +986,16 @@
             <translation>Potrvá to niekoľko sekúnd.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, cez ktoré Wild OS nastavuje svetlá, sa nespustilo. Vypnite a znova zapnite osvetlenie v Nastaveniach.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, cez ktoré Loomra OS nastavuje svetlá, sa nespustilo. Vypnite a znova zapnite osvetlenie v Nastaveniach.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS nastavuje svetlá cez OpenRGB, ktoré nie je v tomto počítači nainštalované alebo nebeží. Bez neho Cooler žiadne svetlo neovláda.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS nastavuje svetlá cez OpenRGB, ktoré nie je v tomto počítači nainštalované alebo nebeží. Bez neho Cooler žiadne svetlo neovláda.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Žiadna súčasť tohto počítača, ktorú Wild OS dokáže bezpečne ovládať, nemá svetlá. Svetlá na pamäti a na väčšine grafických kariet sa zámerne ponechávajú: dosiahnuť sa dajú cez spojenie vnútri počítača, kde chybná správa môže poškodiť hardvér.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Žiadna súčasť tohto počítača, ktorú Loomra OS dokáže bezpečne ovládať, nemá svetlá. Svetlá na pamäti a na väčšine grafických kariet sa zámerne ponechávajú: dosiahnuť sa dajú cez spojenie vnútri počítača, kde chybná správa môže poškodiť hardvér.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1010,8 +1010,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Každá súčasť oznámi Wild OS, aké zóny má a koľko svetiel je v každej. Zobrazujú sa tu ako pásiky, prstence a jednotlivé svetlá, nie ako mapa toho, kde sa nachádzajú.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Každá súčasť oznámi Loomra OS, aké zóny má a koľko svetiel je v každej. Zobrazujú sa tu ako pásiky, prstence a jednotlivé svetlá, nie ako mapa toho, kde sa nachádzajú.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1190,12 +1190,12 @@
             <translation>Vidieť, ale neovládané</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS vidí, že táto súčasť tu je, ale neovláda jej svetlá. Dosiahnuť sa dajú cez spojenie vnútri počítača, kde chybná správa môže poškodiť hardvér, preto ho Cooler nikdy nepoužíva a tieto svetlá ponecháva presne tak, ako sú.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS vidí, že táto súčasť tu je, ale neovláda jej svetlá. Dosiahnuť sa dajú cez spojenie vnútri počítača, kde chybná správa môže poškodiť hardvér, preto ho Cooler nikdy nepoužíva a tieto svetlá ponecháva presne tak, ako sú.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS vidí, že táto súčasť tu je, ale nemá bezpečný spôsob, ako nastaviť jej svetlá, preto ich Cooler ponecháva presne tak, ako sú.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS vidí, že táto súčasť tu je, ale nemá bezpečný spôsob, ako nastaviť jej svetlá, preto ich Cooler ponecháva presne tak, ako sú.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1342,8 +1342,8 @@
             <translation>Kliknutím ho odošlete do chladiča</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Zobraziť značku Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Zobraziť značku Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

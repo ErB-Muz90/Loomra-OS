@@ -3,14 +3,14 @@ wildos-launch (0.2.3) trixie; urgency=medium
   * An app's own splash screen counts as its first window, so the taskbar
     stops showing it as starting once the splash appears.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
 
 wildos-launch (0.2.2) trixie; urgency=medium
 
   * The app launcher service uses less memory: it never draws, so it no
     longer sets up 3D graphics, about 15 MB less on a laptop.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:33:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:33:52 +0000
 
 wildos-launch (0.2.1) trixie; urgency=medium
 
@@ -18,17 +18,17 @@ wildos-launch (0.2.1) trixie; urgency=medium
     when the window names itself differently from the app (LibreOffice
     Write and Tables did, so their starting line lasted 20 seconds).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:00:00 +0000
 
 wildos-launch (0.2.0) trixie; urgency=medium
 
   * No more placeholder windows: the daemon only follows each launch for
     the taskbar's starting line and keeps preloading the most used apps.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 08 Nov 2026 08:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 08 Nov 2026 08:00:00 +0000
 
 wildos-launch (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

@@ -23,7 +23,7 @@ TapHandler {
     readonly property bool opened: menu !== null && menu.visible
     signal focusLeft()
 
-    // A field with an enabled NoPaste in it (Wild OS's own password boxes).
+    // A field with an enabled NoPaste in it (Loomra OS's own password boxes).
     function pasteBlocked(f): bool {
         for (let i = 0; i < f.data.length; ++i) {
             if (f.data[i] instanceof NoPaste && f.data[i].enabled) {

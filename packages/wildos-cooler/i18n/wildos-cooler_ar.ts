@@ -108,8 +108,8 @@
             <translation>حفظ</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>ما يعمل على Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>ما يعمل على Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>غير متاحة</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;يعمل Cooler مع مبرّدات NZXT Kraken التي تحتوي على شاشة.&lt;/b&gt; الأنواع الأخرى غير مدعومة بعد. هو جزء من Wild OS، مبني على برامج تشغيل مفتوحة المصدر، ولا تصنعه NZXT ولا تؤيده. Kraken علامة تجارية لشركة NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;يعمل Cooler مع مبرّدات NZXT Kraken التي تحتوي على شاشة.&lt;/b&gt; الأنواع الأخرى غير مدعومة بعد. هو جزء من Loomra OS، مبني على برامج تشغيل مفتوحة المصدر، ولا تصنعه NZXT ولا تؤيده. Kraken علامة تجارية لشركة NZXT.</translation>
         </message>
     </context>
     <context>
@@ -952,8 +952,8 @@
             <translation>كل ضوء في هذا الكمبيوتر، كما يبدو الآن. يعمل تأثير واحد على كل ذلك.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>جزء يستطيع Wild OS رؤيته ولكنه لا يتحكم فيه. تُترك أضواؤه كما هي.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>جزء يستطيع Loomra OS رؤيته ولكنه لا يتحكم فيه. تُترك أضواؤه كما هي.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -992,16 +992,16 @@
             <translation>يستغرق هذا بضع ثوانٍ.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>لم يبدأ OpenRGB، الذي يضبط Wild OS الأضواء من خلاله. أوقف الإضاءة ثم شغّلها مرة أخرى في الإعدادات.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>لم يبدأ OpenRGB، الذي يضبط Loomra OS الأضواء من خلاله. أوقف الإضاءة ثم شغّلها مرة أخرى في الإعدادات.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>يضبط Wild OS الأضواء من خلال OpenRGB، وهو غير مثبت أو لا يعمل على هذا الكمبيوتر. لا يلمس Cooler أي ضوء بدونه.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>يضبط Loomra OS الأضواء من خلال OpenRGB، وهو غير مثبت أو لا يعمل على هذا الكمبيوتر. لا يلمس Cooler أي ضوء بدونه.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>لا يوجد جزء في هذا الكمبيوتر يمكن لـ Wild OS التحكم فيه بأمان وله أضواء. تُترك أضواء الذاكرة ومعظم بطاقات الرسومات عمدًا: فهي تُدار عبر اتصال داخل الكمبيوتر قد تتلف فيه الأجهزة بسبب رسالة خاطئة.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>لا يوجد جزء في هذا الكمبيوتر يمكن لـ Loomra OS التحكم فيه بأمان وله أضواء. تُترك أضواء الذاكرة ومعظم بطاقات الرسومات عمدًا: فهي تُدار عبر اتصال داخل الكمبيوتر قد تتلف فيه الأجهزة بسبب رسالة خاطئة.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1016,8 +1016,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>يخبر كل جزء Wild OS بالمناطق التي يملكها وعدد الأضواء في كل منها. تُرسم هنا على شكل أشرطة وحلقات وأضواء مفردة، وليس كخريطة لأماكنها.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>يخبر كل جزء Loomra OS بالمناطق التي يملكها وعدد الأضواء في كل منها. تُرسم هنا على شكل أشرطة وحلقات وأضواء مفردة، وليس كخريطة لأماكنها.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1196,12 +1196,12 @@
             <translation>مرئي، غير متحكم به</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>يستطيع Wild OS رؤية أن هذا الجزء موجود، لكنه لا يتحكم في أضوائه. فهي تُدار عبر اتصال داخل الكمبيوتر قد تتلف فيه الأجهزة بسبب رسالة خاطئة، لذلك لا يستخدمه Cooler أبدًا ويترك هذه الأضواء كما هي تمامًا.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>يستطيع Loomra OS رؤية أن هذا الجزء موجود، لكنه لا يتحكم في أضوائه. فهي تُدار عبر اتصال داخل الكمبيوتر قد تتلف فيه الأجهزة بسبب رسالة خاطئة، لذلك لا يستخدمه Cooler أبدًا ويترك هذه الأضواء كما هي تمامًا.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>يستطيع Wild OS رؤية أن هذا الجزء موجود، لكن لا توجد طريقة آمنة لضبط أضوائه، لذلك يتركها Cooler كما هي تمامًا.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>يستطيع Loomra OS رؤية أن هذا الجزء موجود، لكن لا توجد طريقة آمنة لضبط أضوائه، لذلك يتركها Cooler كما هي تمامًا.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1348,8 +1348,8 @@
             <translation>انقر على واحدة لإرسالها إلى المبرّد</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>إظهار علامة Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>إظهار علامة Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

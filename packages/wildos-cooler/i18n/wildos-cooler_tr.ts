@@ -108,8 +108,8 @@
             <translation>Kaydet</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Wild OS'ta neler çalışıyor</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Loomra OS'ta neler çalışıyor</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Kullanılamıyor</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler, ekranlı NZXT Kraken soğutucularla çalışır.&lt;/b&gt; Diğer markalar henüz desteklenmiyor. Wild OS'un bir parçasıdır, açık kaynaklı sürücüler üzerine kuruludur ve NZXT tarafından yapılmamıştır ya da onaylanmamıştır. Kraken, NZXT'nin ticari markasıdır.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler, ekranlı NZXT Kraken soğutucularla çalışır.&lt;/b&gt; Diğer markalar henüz desteklenmiyor. Loomra OS'un bir parçasıdır, açık kaynaklı sürücüler üzerine kuruludur ve NZXT tarafından yapılmamıştır ya da onaylanmamıştır. Kraken, NZXT'nin ticari markasıdır.</translation>
         </message>
     </context>
     <context>
@@ -942,8 +942,8 @@
             <translation>Bu bilgisayardaki her ışık, şu an göründüğü gibi. Tek bir efekt hepsinde çalışır.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Wild OS'un görebildiği ama denetlemediği bir parça. Işıkları olduğu gibi bırakılır.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Loomra OS'un görebildiği ama denetlemediği bir parça. Işıkları olduğu gibi bırakılır.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -982,16 +982,16 @@
             <translation>Bu birkaç saniye sürer.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Wild OS'un ışıkları ayarlamak için kullandığı OpenRGB başlamadı. Ayarlar'da aydınlatmayı kapatıp yeniden açın.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Loomra OS'un ışıkları ayarlamak için kullandığı OpenRGB başlamadı. Ayarlar'da aydınlatmayı kapatıp yeniden açın.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS ışıkları OpenRGB ile ayarlar ve bu bilgisayarda yüklü değil ya da çalışmıyor. Cooler, bu olmadan hiçbir ışığa dokunmaz.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS ışıkları OpenRGB ile ayarlar ve bu bilgisayarda yüklü değil ya da çalışmıyor. Cooler, bu olmadan hiçbir ışığa dokunmaz.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Bu bilgisayarda Wild OS'un güvenle denetleyebileceği ışıklı bir parça yok. Bellek ve çoğu grafik kartındaki ışıklar bilerek bırakılır: bunlara bilgisayarın içindeki bir bağlantı üzerinden ulaşılır ve yanlış bir ileti donanıma zarar verebilir.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Bu bilgisayarda Loomra OS'un güvenle denetleyebileceği ışıklı bir parça yok. Bellek ve çoğu grafik kartındaki ışıklar bilerek bırakılır: bunlara bilgisayarın içindeki bir bağlantı üzerinden ulaşılır ve yanlış bir ileti donanıma zarar verebilir.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1006,8 +1006,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Her parça Wild OS'a hangi bölgelere ve her birinde kaç ışığa sahip olduğunu bildirir. Burada şeritler, halkalar ve tek ışıklar olarak çizilirler, nerede durduklarının haritası olarak değil.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Her parça Loomra OS'a hangi bölgelere ve her birinde kaç ışığa sahip olduğunu bildirir. Burada şeritler, halkalar ve tek ışıklar olarak çizilirler, nerede durduklarının haritası olarak değil.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1186,12 +1186,12 @@
             <translation>Görüldü, denetlenmiyor</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS bu parçanın var olduğunu görebilir ama ışıklarını denetlemez. Işıklara bilgisayarın içindeki bir bağlantı üzerinden ulaşılır ve yanlış bir ileti donanıma zarar verebilir, bu yüzden Cooler bunu hiç kullanmaz ve bu ışıkları olduğu gibi bırakır.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS bu parçanın var olduğunu görebilir ama ışıklarını denetlemez. Işıklara bilgisayarın içindeki bir bağlantı üzerinden ulaşılır ve yanlış bir ileti donanıma zarar verebilir, bu yüzden Cooler bunu hiç kullanmaz ve bu ışıkları olduğu gibi bırakır.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS bu parçanın var olduğunu görebilir ama ışıklarını ayarlamanın güvenli bir yolu yok, bu yüzden Cooler onları olduğu gibi bırakır.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS bu parçanın var olduğunu görebilir ama ışıklarını ayarlamanın güvenli bir yolu yok, bu yüzden Cooler onları olduğu gibi bırakır.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1338,8 +1338,8 @@
             <translation>Soğutucuya göndermek için birine tıklayın</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Wild OS işaretini göster</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Loomra OS işaretini göster</translation>
         </message>
         <message>
             <source>A small W on the face</source>

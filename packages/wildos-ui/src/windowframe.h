@@ -9,7 +9,7 @@
 
 class KWindowShadow;
 
-// The parts of a window frame only the compositor can draw, for Wild OS
+// The parts of a window frame only the compositor can draw, for Loomra OS
 // apps that draw their own title bar: the soft drop shadow and the frosted
 // blur behind the rounded glass. Moving and resizing go through
 // QWindow::startSystemMove/startSystemResize, which QML calls directly.

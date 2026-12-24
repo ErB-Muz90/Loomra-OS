@@ -126,7 +126,7 @@ const QHash<QString, QString> &friendly()
         {QStringLiteral("pipewire-pulse"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Sound for older apps"))},
         {QStringLiteral("wireplumber"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Sound devices"))},
         {QStringLiteral("plasma-ksystemstats"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "System monitor service"))},
-        {QStringLiteral("plasma-plasmashell"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Wild OS desktop"))},
+        {QStringLiteral("plasma-plasmashell"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Loomra OS desktop"))},
         {QStringLiteral("plasma-kwin_wayland"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Window manager"))},
         {QStringLiteral("plasma-powerdevil"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Power management"))},
         {QStringLiteral("plasma-kglobalaccel"), QStringLiteral(QT_TRANSLATE_NOOP("Services", "Keyboard shortcuts"))},
@@ -366,7 +366,7 @@ void Services::act(const QString &unit, bool user, const QString &action)
         if (watcher->isError()) {
             const QString name = watcher->error().name();
             if (name == QLatin1String("org.freedesktop.DBus.Error.AccessDenied") || name.endsWith(QLatin1String("InteractiveAuthorizationRequired"))) {
-                Q_EMIT failed(QCoreApplication::translate("Services", "Wild OS needs an administrator's permission to change this service."));
+                Q_EMIT failed(QCoreApplication::translate("Services", "Loomra OS needs an administrator's permission to change this service."));
             } else {
                 Q_EMIT failed(QCoreApplication::translate("Services", "The service could not be changed. %1").arg(watcher->error().message()));
             }

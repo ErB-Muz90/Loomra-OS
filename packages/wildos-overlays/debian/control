@@ -1,7 +1,7 @@
 Source: wildos-overlays
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -46,7 +46,7 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtqml-workerscript,
  fonts-noto-color-emoji,
-Description: Wild OS pop-ups: clipboard history and emoji
+Description: Loomra OS pop-ups: clipboard history and emoji
  The overlays Windows people reach for by shortcut:
  .
   * Win+V and Win+full stop: one panel for clipboard history (Klipper's,

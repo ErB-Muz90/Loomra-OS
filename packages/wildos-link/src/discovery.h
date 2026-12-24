@@ -12,7 +12,7 @@ class QUdpSocket;
 class Store;
 struct DeviceRecord;
 
-// Finding Wild OS PCs on the local network, over UDP 1718. Nothing is ever
+// Finding Loomra OS PCs on the local network, over UDP 1718. Nothing is ever
 // announced unasked: a device sends a query to the broadcast address of
 // each network it is on, and answers queries that reach it. The firewall
 // lets 1718 in only on networks marked Home (settings-firewall), so a PC

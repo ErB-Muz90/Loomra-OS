@@ -1433,8 +1433,8 @@
             <translation>Názov</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Notebook s Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Notebook s Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Uložiť do zväzku kľúčov</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Váš zväzok kľúčov je uzamknutý heslom Wild OS, takže uložené heslá sú čitateľné, iba kým ste prihlásení. Nič sa neuloží, kým to Windows neprijme.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Váš zväzok kľúčov je uzamknutý heslom Loomra OS, takže uložené heslá sú čitateľné, iba kým ste prihlásení. Nič sa neuloží, kým to Windows neprijme.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Uložiť do zväzku kľúčov</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Váš zväzok kľúčov je uzamknutý heslom Wild OS, takže uložené heslá sú čitateľné, iba kým ste prihlásení. Nič sa neuloží, kým to server neprijme.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Váš zväzok kľúčov je uzamknutý heslom Loomra OS, takže uložené heslá sú čitateľné, iba kým ste prihlásení. Nič sa neuloží, kým to server neprijme.</translation>
         </message>
         <message>
             <source>Cancel</source>

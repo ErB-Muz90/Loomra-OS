@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds the Wild OS live ISO. Runs inside the builder container (see
+# Builds the Loomra OS live ISO. Runs inside the builder container (see
 # Dockerfile); use build.ps1 or build-iso.sh at the repo root to launch it.
 #
 #   /src    repo checkout, read-only
@@ -108,11 +108,11 @@ echo "${WILDOS_ONLY:-every package} from ${WILDOS_CHECKOUT:-a checkout}, since $
 # deleted worktrees can be found and removed.
 [ -n "${WILDOS_CHECKOUT:-}" ] && echo "$WILDOS_CHECKOUT" > "$WORK/.checkout"
 
-log "Wild OS $VERSION"
+log "Loomra OS $VERSION"
 rm -rf "$WORK/pkgsrc" "$WORK/repo" "$WORK/rootfs" "$WORK/iso"
 mkdir -p "$WORK/pkgsrc" "$WORK/repo" "$WORK/iso" "$CACHE" "$OUT"
 
-log "Building Wild OS packages"
+log "Building Loomra OS packages"
 cp -r "$SRC/packages/." "$WORK/pkgsrc/"
 # Artwork has one master copy at the repo root; packages that ship it build
 # their sizes and formats from it.
@@ -138,7 +138,7 @@ chmod 0755 "$WORK"/pkgsrc/*/debian/rules
 # file's mtime to that date, and Qt's QML disk cache (plasmashell keeps one in
 # ~/.cache/plasmashell/qmlcache) only recompiles a file whose mtime changed,
 # so with a fixed date an update kept running the old compiled taskbar.
-# The version suffix of a Debian package Wild OS rebuilds with its own patches
+# The version suffix of a Debian package Loomra OS rebuilds with its own patches
 # (build/patches/<name>): +wildosN, where N counts the commits that changed
 # those patches, so a rebuild with changed patches is always a newer version.
 # With one version for two different builds, apt keeps the build a computer
@@ -153,7 +153,7 @@ wildos_suffix() {
     echo "+wildos${n:-1}"
 }
 
-# A release image carries Wild OS's packages exactly as the update repository
+# A release image carries Loomra OS's packages exactly as the update repository
 # has them. Rebuilding them stamped every one with the release's own +rN,
 # higher than the published copies of unchanged packages, and a fresh install
 # was then offered dozens of "updates" to identical packages with lower
@@ -161,7 +161,7 @@ wildos_suffix() {
 # is published, every one of its packages, is taken from there and checked
 # against the repository's SHA-256 sums; anything not published is built.
 if [ -n "${WILDOS_PACKAGES_FROM:-}" ]; then
-    log "Taking published Wild OS packages from $WILDOS_PACKAGES_FROM"
+    log "Taking published Loomra OS packages from $WILDOS_PACKAGES_FROM"
     # As tools/fetch-rebuilds.sh does: the builder has Python, not curl.
     fetch() {
         python3 -I -c 'import sys, urllib.request, shutil
@@ -284,7 +284,7 @@ done
 # the console, and systemd systems no longer run that script. Republish
 # plymouth with only that line removed and a +wildos1 version so apt prefers
 # it. When Debian updates plymouth, this picks up the new version on the next
-# build, and installed systems get it from the Wild OS update repository.
+# build, and installed systems get it from the Loomra OS update repository.
 (
     cd "$WORK"
     # The builder image drops its package lists to stay small.
@@ -317,7 +317,7 @@ done
     dpkg-deb -b label-repack "$WORK/repo/" >/dev/null
     rm -rf label-repack "$deb"
 )
-# Calamares with Wild OS's patches from build/patches/calamares, versioned
+# Calamares with Loomra OS's patches from build/patches/calamares, versioned
 # +wildos1 so apt prefers it. Building Calamares takes several minutes, so
 # the result is kept in the cache and rebuilt only when Debian's version or
 # the patches change.
@@ -345,8 +345,8 @@ done
         done
         {
             printf 'calamares (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix calamares)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/calamares" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/calamares" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -387,8 +387,8 @@ done
         done
         {
             printf 'kvantum (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kvantum)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kvantum" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/kvantum" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -443,8 +443,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         {
             printf 'mangohud (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix mangohud)" "$SUITE"
             printf '  * Debian %s rebuilt for %s.\n' "$version" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/mangohud" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/mangohud" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -473,7 +473,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# QTermWidget, the terminal inside Wild OS Terminal, with the patches from
+# QTermWidget, the terminal inside Loomra OS Terminal, with the patches from
 # build/patches/qtermwidget (the cursor follows a word an input method such
 # as Vietnamese Telex is still composing). Cached like Calamares.
 (
@@ -500,8 +500,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'qtermwidget (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix qtermwidget)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/qtermwidget" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/qtermwidget" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -517,7 +517,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     cp "$cached"/*.deb "$WORK/repo/"
 )
 # KIO, the file library every KDE app copies and moves files with, with the
-# patches from build/patches/kio: a name clash asks in the Wild OS clash
+# patches from build/patches/kio: a name clash asks in the Loomra OS clash
 # dialog (wildos-portal) instead of KIO's own. All of KIO's packages are
 # republished +wildos1, since they require each other's exact version.
 # Cached like Calamares.
@@ -545,8 +545,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'kf6-kio (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kio)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kio" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/kio" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -589,8 +589,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'plasma-workspace (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix plasma-workspace)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/plasma-workspace" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/plasma-workspace" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -605,7 +605,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     cp "$cached"/*.deb "$WORK/repo/"
 )
 # LibreOffice, which Write, Tables and Slides are, with the patches from
-# build/patches/libreoffice: the Wild OS ribbon, style cards, Tables' formula
+# build/patches/libreoffice: the Loomra OS ribbon, style cards, Tables' formula
 # bar, sheet tabs and headings, the three apps' status bars, Slides' presenter
 # view, and no empty window while a document loads. The patched code is mostly in libmergedlo.so in libreoffice-core,
 # and every LibreOffice package built for the architecture requires that
@@ -665,13 +665,13 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'libreoffice (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix libreoffice)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/libreoffice" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/libreoffice" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
         # On amd64 Debian compiles everything twice, first without a GUI for
-        # the -nogui packages; Wild OS ships none of those. LibreOffice keeps
+        # the -nogui packages; Loomra OS ships none of those. LibreOffice keeps
         # a compiler cache of its own beside the shared one (its objects
         # alone would fill that and push out everything else's), so a patch
         # change recompiles only the files it touches rather than all of
@@ -699,7 +699,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
             fresh=$PWD
             comm -13 <(sort "$tree/source.md5") <(sort "$WORK/lo-src.md5") | sed 's/^[0-9a-f]*  //' > "$WORK/lo-changed"
             # The kept tree has every patch applied, so a patch that changed
-            # (Wild OS's or a new one of Debian's) would never be applied
+            # (Loomra OS's or a new one of Debian's) would never be applied
             # again: the patches from the first one that differs on are
             # taken off first, from quilt's own copies of the files, and put
             # back once the new ones are in.
@@ -817,15 +817,15 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         cat >> debian/copyright <<'COPYRIGHT'
 
-Added by Wild OS: libfprint/drivers/goodix53x5 and tests/test-goodix53x5-*,
+Added by Loomra OS: libfprint/drivers/goodix53x5 and tests/test-goodix53x5-*,
 from https://github.com/seaweeduk/goodix53x5-libfprint pull request 334.
 Copyright © 2024-2026 goodix-fp-linux-dev contributors, under the same
 licence as the rest of libfprint (LGPL 2.1 or any later version).
 COPYRIGHT
         {
             printf 'libfprint (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix libfprint)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/libfprint" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/libfprint" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -874,19 +874,19 @@ COPYRIGHT
         done
         cat >> debian/copyright <<'COPYRIGHT'
 
-Added by Wild OS: src/evdev-mt-touchpad-edge-motion.c, based on the edge
+Added by Loomra OS: src/evdev-mt-touchpad-edge-motion.c, based on the edge
 motion in https://github.com/qwertysd-cmd/my_libinput (branch edge-motion).
-Copyright © 2014-2015 QWERTYSD-CMD, © 2026 Wild OS Developers, under the
+Copyright © 2014-2015 QWERTYSD-CMD, © 2026 Loomra OS Developers, under the
 same MIT licence as the rest of libinput.
 COPYRIGHT
         {
             printf 'libinput (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix libinput)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/libinput" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/libinput" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
-        # noudeb: the installer's udeb is no use to Wild OS.
+        # noudeb: the installer's udeb is no use to Loomra OS.
         DEB_BUILD_PROFILES=noudeb DEB_BUILD_OPTIONS="nocheck parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
         fill="$cached.part.$BASHPID"
         rm -rf "$fill" && mkdir -p "$fill"
@@ -931,8 +931,8 @@ COPYRIGHT
         done
         {
             printf 'freerdp3 (%s%s) %s-backports; urgency=medium\n\n' "$version" "$(wildos_suffix freerdp3)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/freerdp3" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/freerdp3" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -974,8 +974,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq ./ >/dev/null
         {
             printf '%s (%s%s) %s; urgency=medium\n\n' "$package" "$version" "$(wildos_suffix fcitx5-lotus)" "$SUITE"
-            printf '  * Wild OS build of upstream %s, patches: %s\n\n' "$tag" "$(cd "$SRC/build/patches/fcitx5-lotus" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS build of upstream %s, patches: %s\n\n' "$tag" "$(cd "$SRC/build/patches/fcitx5-lotus" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1026,10 +1026,10 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
             printf '%s (%s%s) %s; urgency=medium
 
 ' "$package" "$version" "$(wildos_suffix fcitx5-openbangla)" "$SUITE"
-            printf '  * Wild OS build of OpenBangla Keyboard %s.
+            printf '  * Loomra OS build of OpenBangla Keyboard %s.
 
 ' "$version"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s
 
 ' "$(date -R)"
             cat debian/changelog
@@ -1072,8 +1072,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'kf6-kxmlgui (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kxmlgui)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kxmlgui" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/kxmlgui" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1117,8 +1117,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'kf6-kwallet (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kwallet)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kwallet" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/kwallet" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1164,11 +1164,11 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
             printf 'sddm (%s%s) %s; urgency=medium
 
 ' "$version" "$(wildos_suffix sddm)" "$SUITE"
-            printf '  * Wild OS patches: %s
+            printf '  * Loomra OS patches: %s
 
 ' "$(cd "$SRC/build/patches/sddm" && ls *.patch | tr '
 ' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s
 
 ' "$(date -R)"
             cat debian/changelog
@@ -1213,8 +1213,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'kactivitymanagerd (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kactivitymanagerd)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kactivitymanagerd" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/kactivitymanagerd" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1257,8 +1257,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'libksysguard (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix libksysguard)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/libksysguard" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/libksysguard" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1301,8 +1301,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'kpipewire (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix kpipewire)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/kpipewire" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/kpipewire" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1345,8 +1345,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'qt6-wayland (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix qt6-wayland)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/qt6-wayland" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/qt6-wayland" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1389,8 +1389,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'powerdevil (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix powerdevil)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/powerdevil" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/powerdevil" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1433,8 +1433,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'xdg-desktop-portal (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix xdg-desktop-portal)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/xdg-desktop-portal" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/xdg-desktop-portal" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1451,7 +1451,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
 )
 # Plasma's platform theme for Qt apps with the patch from
 # build/patches/plasma-integration: a Qt or KDE app's Open and Save dialog
-# (Wild OS's, through the desktop portal) is attached to the app's window on
+# (Loomra OS's, through the desktop portal) is attached to the app's window on
 # Wayland, with no taskbar button of its own. Republished +wildos1 like KIO.
 (
     cd "$WORK"
@@ -1477,8 +1477,8 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         done
         {
             printf 'plasma-integration (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix plasma-integration)" "$SUITE"
-            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/plasma-integration" && ls *.patch | tr '\n' ' ')"
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS patches: %s\n\n' "$(cd "$SRC/build/patches/plasma-integration" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1496,7 +1496,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
 # evolution-data-server with Camel's mail modules (IMAP, SMTP and the rest)
 # split into evolution-data-server-camel-providers, which needs only
 # libcamel, and its calendar and contacts services into
-# evolution-data-server-core. Wild OS Mail, Calendar and People use those
+# evolution-data-server-core. Loomra OS Mail, Calendar and People use those
 # without the rest of EDS, whose package brings WebKitGTK, GTK and
 # gnome-keyring (a second Secret Service beside KWallet).
 # evolution-data-server itself depends on both, so Evolution works as
@@ -1530,7 +1530,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
             > debian/evolution-data-server-camel-providers.install
         # The core: the source registry and the calendar and contacts
         # services with their backends, none of which link GTK or WebKit.
-        # Wild OS Calendar and People run on it, with KWallet's Secret
+        # Loomra OS Calendar and People run on it, with KWallet's Secret
         # Service holding their passwords.
         cat > debian/evolution-data-server-core.install <<'LIST'
 usr/libexec/evolution-addressbook-*
@@ -1609,8 +1609,8 @@ Description: Evolution Data Server's calendar and contacts services
 STANZA
         {
             printf 'evolution-data-server (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix eds)" "$SUITE"
-            printf '  * Wild OS: Camel providers in evolution-data-server-camel-providers,\n    the calendar and contacts services in evolution-data-server-core.\n\n'
-            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            printf '  * Loomra OS: Camel providers in evolution-data-server-camel-providers,\n    the calendar and contacts services in evolution-data-server-core.\n\n'
+            printf ' -- Loomra OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
             cat debian/changelog
         } > debian/changelog.new
         mv debian/changelog.new debian/changelog
@@ -1633,7 +1633,7 @@ STANZA
 #
 # The backend also asks Microsoft for Evolution's whole list of permissions
 # each time it renews its sign-in: mail through Graph, sending as the person,
-# other people's profiles and shared mailboxes, none of which Wild OS uses
+# other people's profiles and shared mailboxes, none of which Loomra OS uses
 # (mail goes over IMAP and SMTP). Microsoft refuses a renewal that asks for
 # more than the person allowed, so Mail's sign-in would have to ask for all
 # of it. The list is cut to calendars, contacts, task lists, mailbox
@@ -1669,7 +1669,7 @@ STANZA
 )
 # Six Kicksecure packages hard-depend on a compiler toolchain (gcc, make,
 # binutils, the C library headers, dkms, and equivs with debhelper), about
-# 260 MB of the image that nothing on a Wild OS computer uses. They are
+# 260 MB of the image that nothing on a Loomra OS computer uses. They are
 # republished without those dependencies, +wildos1 so apt prefers them, like
 # plymouth: Kicksecure's own updates to them reach computers when the next
 # update build picks them up, and its other packages keep coming from its
@@ -1773,7 +1773,7 @@ ks_repacks() {
     # but only when its program is missing.
     #
     # Its preinst also stops an install or upgrade when no account is in the sudo
-    # or console groups, to keep someone from locking themselves out. Wild OS makes
+    # or console groups, to keep someone from locking themselves out. Loomra OS makes
     # and manages the accounts (Settings keeps an administrator in sudo, and every
     # account that signs in is in console), so the check can only block updates,
     # as it did on a computer still at first-run setup.
@@ -1851,7 +1851,7 @@ ks_repacks() {
     # helper-scripts and dist-general-cli depend on equivs, which builds
     # placeholder packages and brings debhelper, autotools, libtool and gcc. Its
     # only user is helper-scripts' dummy-dependency command, which Kicksecure's
-    # release upgrade runs on Qubes alone; nothing on Wild OS runs it.
+    # release upgrade runs on Qubes alone; nothing on Loomra OS runs it.
     for name in helper-scripts dist-general-cli; do
         repack_open "$name" equivs
         ! grep -rlw 'equivs' "$REPACK/pkg" --exclude=control --exclude=md5sums --exclude-dir=doc \
@@ -1861,7 +1861,7 @@ ks_repacks() {
     # anon-apt-sources-list is where Debian's own packages come from, and
     # Kicksecure sends all of it through Tor: a few hundred kB a second, so a
     # large install (NVIDIA's driver, a Store app from Debian) took half an hour,
-    # looked like a hang and kept every update waiting behind it. Wild OS
+    # looked like a hang and kept every update waiting behind it. Loomra OS
     # fetches them straight from the same servers, checked against Debian's
     # signatures as before. The Tor and onion entries stay in the file, switched
     # off, for anyone who wants them: set Enabled on those and off on these.
@@ -1886,8 +1886,8 @@ ks_repacks() {
 rm -rf "$KS_APT"
 (cd "$WORK/repo" && apt-ftparchive packages . > Packages)
 ls -1 "$WORK/repo"/*.deb
-# What the update repository publishes: the Wild OS packages and the Debian
-# and Kicksecure packages rebuilt or repacked with Wild OS changes, without
+# What the update repository publishes: the Loomra OS packages and the Debian
+# and Kicksecure packages rebuilt or repacked with Loomra OS changes, without
 # debug symbols.
 rm -rf "$OUT/debs" && mkdir -p "$OUT/debs"
 find "$WORK/repo" -maxdepth 1 \( -name 'wildos-*.deb' -o -name '*+wildos[0-9]*.deb' \) ! -name '*-dbgsym_*' \
@@ -1918,7 +1918,7 @@ install -Dm644 "$SRC/build/keys/mullvad.asc" "$MULLVAD_KEY"
 
 DEBIAN_COMPONENTS="main contrib non-free non-free-firmware"
 PACKAGES=$(grep -vE '^\s*(#|$)' "$SRC/build/packages.list" | tr '\n' ',' | sed 's/,$//')
-# The image installs no Recommends, but those of Wild OS's own packages are
+# The image installs no Recommends, but those of Loomra OS's own packages are
 # the default apps and the helpers each package was written to use. Taken
 # from their control files so a new Recommends reaches the image without a
 # second list to keep in step. Windows mode's virtual PC is the exception:

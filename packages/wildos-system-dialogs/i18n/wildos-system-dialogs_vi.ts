@@ -96,16 +96,16 @@
             <translation>Chạm vào khóa bảo mật của bạn.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS không thể kiểm tra mật khẩu lúc này. Chọn Có để thử lại.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS không thể kiểm tra mật khẩu lúc này. Chọn Có để thử lại.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Yêu cầu này không thể được chấp thuận nữa, dù mật khẩu là gì. Chọn Không, rồi thử lại trong ứng dụng đã yêu cầu.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS không thể kiểm tra mật khẩu đó, nên mật khẩu không bị tính là sai. Hãy thử lại.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS không thể kiểm tra mật khẩu đó, nên mật khẩu không bị tính là sai. Hãy thử lại.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Đây là ứng dụng 32 bit, và mức bảo vệ Nghiêm ngặt và Tối đa luôn tắt ứng dụng 32 bit. Để dùng, hãy chọn mức bảo vệ Tiêu chuẩn trong Cài đặt &gt; Quyền riêng tư và bảo mật trước.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 là ứng dụng 32 bit, và Wild OS tắt chúng để bảo mật. Bật lên cho phép ứng dụng chạy, nhưng thêm một phần của hệ thống từng có lỗ hổng bảo mật nghiêm trọng. Cần khởi động lại.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 là ứng dụng 32 bit, và Loomra OS tắt chúng để bảo mật. Bật lên cho phép ứng dụng chạy, nhưng thêm một phần của hệ thống từng có lỗ hổng bảo mật nghiêm trọng. Cần khởi động lại.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Đây là ứng dụng 32 bit, và Wild OS tắt chúng để bảo mật. Bật lên cho phép ứng dụng chạy, nhưng thêm một phần của hệ thống từng có lỗ hổng bảo mật nghiêm trọng. Cần khởi động lại.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Đây là ứng dụng 32 bit, và Loomra OS tắt chúng để bảo mật. Bật lên cho phép ứng dụng chạy, nhưng thêm một phần của hệ thống từng có lỗ hổng bảo mật nghiêm trọng. Cần khởi động lại.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 có thể không hoạt động</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS không tìm thấy trình điều khiển cho thiết bị này.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS không tìm thấy trình điều khiển cho thiết bị này.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>Không thể thiết lập %1</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS không tải được trình điều khiển. Hãy kiểm tra kết nối mạng, sau đó rút máy in ra rồi cắm lại.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS không tải được trình điều khiển. Hãy kiểm tra kết nối mạng, sau đó rút máy in ra rồi cắm lại.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Các tính năng này sẽ hoạt động sau khi khởi động lại. Các ứng dụng đang mở sẽ được yêu cầu lưu trước.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Chúng tôi thấy bạn đã cài đặt %1. Nhiều trò chơi cần hai tính năng bên dưới, Wild OS tắt chúng để bảo mật. Bật chúng sẽ giảm mức bảo vệ của bạn một chút.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Chúng tôi thấy bạn đã cài đặt %1. Nhiều trò chơi cần hai tính năng bên dưới, Loomra OS tắt chúng để bảo mật. Bật chúng sẽ giảm mức bảo vệ của bạn một chút.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Nhiều trò chơi cần hai tính năng bên dưới, Wild OS tắt chúng để bảo mật. Bật chúng sẽ giảm mức bảo vệ của bạn một chút.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Nhiều trò chơi cần hai tính năng bên dưới, Loomra OS tắt chúng để bảo mật. Bật chúng sẽ giảm mức bảo vệ của bạn một chút.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Cho phép các trò chơi trực tuyến dùng Easy Anti-Cheat khởi động. Một số trò chơi còn cần thêm các bước trong chương trình cơ sở của PC, Cài đặt sẽ hướng dẫn bạn.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Bật các tính năng này cần khởi động lại. Wild OS sẽ hỏi trước khi khởi động lại, vì vậy bạn có thể hoàn tất việc đang làm trước.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Bật các tính năng này cần khởi động lại. Loomra OS sẽ hỏi trước khi khởi động lại, vì vậy bạn có thể hoàn tất việc đang làm trước.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Bật tính năng này cần khởi động lại. Wild OS sẽ hỏi trước khi khởi động lại, vì vậy bạn có thể hoàn tất việc đang làm trước.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Bật tính năng này cần khởi động lại. Loomra OS sẽ hỏi trước khi khởi động lại, vì vậy bạn có thể hoàn tất việc đang làm trước.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>Bạn có thể chờ ứng dụng phản hồi, hoặc đóng nó. Nếu đóng, công việc chưa lưu có thể bị mất.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>Ứng dụng đang chạy trên máy tính khác, nên Wild OS chỉ có thể chờ nó phản hồi.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>Ứng dụng đang chạy trên máy tính khác, nên Loomra OS chỉ có thể chờ nó phản hồi.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Bảo mật Wild OS</translation>
+            <source>Loomra OS security</source>
+            <translation>Bảo mật Loomra OS</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>Ứng dụng</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Đã xác minh: một phần của Wild OS</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Đã xác minh: một phần của Loomra OS</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>Không bật được tính năng nào. Hãy thử lại trong Cài đặt &gt; Trò chơi.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS sẽ khởi động lại lúc %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS sẽ khởi động lại lúc %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>Để hoàn tất cập nhật, vào thời điểm bạn đã chọn. Hãy lưu công việc trước lúc đó.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS sẽ khởi động lại sau %1 phút</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS sẽ khởi động lại sau %1 phút</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>Khởi động lại để hoàn tất cập nhật</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS sẽ khởi động lại sau 1 giây, vào thời điểm bạn đã chọn. Ứng dụng và cửa sổ của bạn sẽ mở lại như khi bạn rời đi.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS sẽ khởi động lại sau 1 giây, vào thời điểm bạn đã chọn. Ứng dụng và cửa sổ của bạn sẽ mở lại như khi bạn rời đi.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS sẽ khởi động lại sau %1 giây, vào thời điểm bạn đã chọn. Ứng dụng và cửa sổ của bạn sẽ mở lại như khi bạn rời đi.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS sẽ khởi động lại sau %1 giây, vào thời điểm bạn đã chọn. Ứng dụng và cửa sổ của bạn sẽ mở lại như khi bạn rời đi.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>Khởi động lại ngay</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS sẽ khởi động lại sau 1 giây, vì không ai đang dùng PC. Ứng dụng có công việc chưa lưu sẽ yêu cầu lưu trước.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS sẽ khởi động lại sau 1 giây, vì không ai đang dùng PC. Ứng dụng có công việc chưa lưu sẽ yêu cầu lưu trước.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS sẽ khởi động lại sau %1 giây, vì không ai đang dùng PC. Ứng dụng có công việc chưa lưu sẽ yêu cầu lưu trước.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS sẽ khởi động lại sau %1 giây, vì không ai đang dùng PC. Ứng dụng có công việc chưa lưu sẽ yêu cầu lưu trước.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>Yêu cầu này không thuộc Wild OS.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>Yêu cầu này không thuộc Loomra OS.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>Chương trình này không thuộc Wild OS.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>Chương trình này không thuộc Loomra OS.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>Ứng dụng này không thuộc Wild OS.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>Ứng dụng này không thuộc Loomra OS.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>Tập lệnh này không thuộc Wild OS.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>Tập lệnh này không thuộc Loomra OS.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>Tập lệnh đã bị thay đổi sau khi được cài đặt.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>Yêu cầu đến từ bên ngoài Wild OS.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>Yêu cầu đến từ bên ngoài Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>Chương trình đến từ bên ngoài Wild OS.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>Chương trình đến từ bên ngoài Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>Ứng dụng đến từ bên ngoài Wild OS.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>Ứng dụng đến từ bên ngoài Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>Tập lệnh đến từ bên ngoài Wild OS.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>Tập lệnh đến từ bên ngoài Loomra OS.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>Yêu cầu đến từ %1, không phải từ Wild OS.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>Yêu cầu đến từ %1, không phải từ Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>Chương trình đến từ %1, không phải từ Wild OS.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>Chương trình đến từ %1, không phải từ Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>Ứng dụng đến từ %1, không phải từ Wild OS.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>Ứng dụng đến từ %1, không phải từ Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>Tập lệnh đến từ %1, không phải từ Wild OS.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>Tập lệnh đến từ %1, không phải từ Loomra OS.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>Muốn hủy các bản cập nhật đang chờ khởi động lại.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>Muốn nâng cấp Wild OS vào lần khởi động lại máy tính tiếp theo.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>Muốn nâng cấp Loomra OS vào lần khởi động lại máy tính tiếp theo.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Muốn nâng cấp Wild OS lên phiên bản mới.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Muốn nâng cấp Loomra OS lên phiên bản mới.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>Ứng dụng Windows</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Muốn cho phép một thiết bị USB mà Wild OS đã chặn, cho đến khi bạn rút ra.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Muốn cho phép một thiết bị USB mà Loomra OS đã chặn, cho đến khi bạn rút ra.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>Muốn thay đổi cách máy tính này kiểm tra bản cập nhật.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Muốn thay đổi cách Wild OS cài đặt bản cập nhật.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Muốn thay đổi cách Loomra OS cài đặt bản cập nhật.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>%1 dù một ứng dụng đã yêu cầu hoãn lại.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS không nhận ra yêu cầu này.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS không nhận ra yêu cầu này.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>Ứng dụng được cài đặt từ một nguồn ứng dụng bên ngoài.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Yêu cầu cài đặt một gói từ tệp, từ bên ngoài Wild OS, và chưa có gì kiểm tra gói này.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Yêu cầu cài đặt một gói từ tệp, từ bên ngoài Loomra OS, và chưa có gì kiểm tra gói này.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>Đang chạy trong chế độ Windows</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Ứng dụng Windows dùng cùng camera, micrô và loa với phần còn lại của Wild OS. Đèn cạnh camera và biểu tượng khay hệ thống cho biết khi nào chúng đang được dùng.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Ứng dụng Windows dùng cùng camera, micrô và loa với phần còn lại của Loomra OS. Đèn cạnh camera và biểu tượng khay hệ thống cho biết khi nào chúng đang được dùng.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>Tắt Windows sẽ đóng chúng, và các thay đổi chưa lưu sẽ bị mất. Hãy lưu công việc trong đó trước, hoặc lưu chế độ Windows vào ổ đĩa thay thế, giữ mọi thứ nguyên trạng.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>Sẽ không mất gì. Wild OS có thể giữ chúng nguyên trạng, kể cả các thay đổi chưa lưu, và mở lại vào lần đăng nhập tới.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>Sẽ không mất gì. Loomra OS có thể giữ chúng nguyên trạng, kể cả các thay đổi chưa lưu, và mở lại vào lần đăng nhập tới.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>Sẽ không mất gì. Wild OS có thể giữ chúng nguyên trạng, kể cả các thay đổi chưa lưu, và mở lại vào lần bật máy tới.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>Sẽ không mất gì. Loomra OS có thể giữ chúng nguyên trạng, kể cả các thay đổi chưa lưu, và mở lại vào lần bật máy tới.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>Mở</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Nếu bạn không chọn, Wild OS sẽ giữ công việc của bạn sau 1 giây.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Nếu bạn không chọn, Loomra OS sẽ giữ công việc của bạn sau 1 giây.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Nếu bạn không chọn, Wild OS sẽ giữ công việc của bạn sau %1 giây.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Nếu bạn không chọn, Loomra OS sẽ giữ công việc của bạn sau %1 giây.</translation>
         </message>
         <message>
             <source>Go back</source>

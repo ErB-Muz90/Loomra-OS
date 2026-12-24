@@ -1,6 +1,6 @@
 #!/bin/sh
-# Moves GTK apps from KDE's Breeze theme to the Wild OS one, once, for
-# accounts made before Wild OS had its own. New accounts start on it (their
+# Moves GTK apps from KDE's Breeze theme to the Loomra OS one, once, for
+# accounts made before Loomra OS had its own. New accounts start on it (their
 # settings.ini and the GNOME default). The change goes through KDE's GTK
 # settings service, which writes settings.ini for GTK 3 and 4, the GNOME
 # setting and the settings running apps listen to, so they all agree and

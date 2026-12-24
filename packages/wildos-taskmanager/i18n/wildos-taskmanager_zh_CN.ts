@@ -116,8 +116,8 @@
             <translation>请检查名称后重试。</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS 找不到“%1”。请检查名称后重试。</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS 找不到“%1”。请检查名称后重试。</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS 桌面</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS 桌面</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>后台进程</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS 进程</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS 进程</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>没有正在运行且与“%1”匹配的内容。</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS 需要它才能运行。结束它可能会导致部分系统停止工作，直到你重启。</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS 需要它才能运行。结束它可能会导致部分系统停止工作，直到你重启。</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>新建任务</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>输入程序的名称，Wild OS 会为你打开它。</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>输入程序的名称，Loomra OS 会为你打开它。</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>系统监视服务</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS 桌面</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS 桌面</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>系统</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS 需要管理员的权限才能更改此服务。</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS 需要管理员的权限才能更改此服务。</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>没有与“%1”匹配的服务。</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS 无法读取服务列表。</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS 无法读取服务列表。</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>数字和图表的更改频率</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>显示 Wild OS 进程</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>显示 Loomra OS 进程</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>没有与“%1”匹配的启动应用。</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>登录时没有应用启动。你设置为随 Wild OS 启动的应用会显示在此处。</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>登录时没有应用启动。你设置为随 Loomra OS 启动的应用会显示在此处。</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>磁盘 (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>磁盘 (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>否</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>在 Wild OS 中打开</translation>
+            <source>Open in Loomra OS</source>
+            <translation>在 Loomra OS 中打开</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>系统</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS 自身的核心和驱动程序</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS 自身的核心和驱动程序</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

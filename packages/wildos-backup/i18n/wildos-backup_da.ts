@@ -225,8 +225,8 @@
             <translation>Eksternt drev</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Dette er en Wild OS-installationsnøgle, så den kan ikke rumme sikkerhedskopier.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Dette er en Loomra OS-installationsnøgle, så den kan ikke rumme sikkerhedskopier.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Din adgangskode til sikkerhedskopiering</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Dine sikkerhedskopier er krypteret med denne adgangskode. Den er gemt i din nøglering, så Sikkerhedskopi spørger aldrig efter den. Men hvis din nøglering går tabt, for eksempel når du skifter til en ny pc eller geninstallerer, skal du bruge denne adgangskode for at få dine filer tilbage. Ingen kan åbne dine sikkerhedskopier uden den, heller ikke Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Dine sikkerhedskopier er krypteret med denne adgangskode. Den er gemt i din nøglering, så Sikkerhedskopi spørger aldrig efter den. Men hvis din nøglering går tabt, for eksempel når du skifter til en ny pc eller geninstallerer, skal du bruge denne adgangskode for at få dine filer tilbage. Ingen kan åbne dine sikkerhedskopier uden den, heller ikke Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Sikkerhedskopieringen blev stoppet.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Det værktøj til sikkerhedskopiering, der følger med Wild OS, kunne ikke startes. Installation af de seneste opdateringer kan rette det.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Det værktøj til sikkerhedskopiering, der følger med Loomra OS, kunne ikke startes. Installation af de seneste opdateringer kan rette det.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Beder om at oprette mappen til Sikkerhedskopi på drevet</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS kan ikke skrive til dette drev. Brug et drev formateret til Windows eller Mac (exFAT), eller tillad Sikkerhedskopi at oprette sin mappe.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS kan ikke skrive til dette drev. Brug et drev formateret til Windows eller Mac (exFAT), eller tillad Sikkerhedskopi at oprette sin mappe.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

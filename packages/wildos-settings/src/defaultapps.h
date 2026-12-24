@@ -6,7 +6,7 @@
 
 // Which app opens what: web links, email, pictures, music, video, PDFs,
 // text and folders. The choice is written to mimeapps.list, the standard
-// every Linux app reads, so it holds outside Wild OS's own apps too.
+// every Linux app reads, so it holds outside Loomra OS's own apps too.
 class DefaultApps : public QObject
 {
     Q_OBJECT

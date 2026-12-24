@@ -1433,8 +1433,8 @@
             <translation>Pavadinimas</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS nešiojamasis kompiuteris</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS nešiojamasis kompiuteris</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Įrašyti į mano raktinę</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Jūsų raktinė užrakinta jūsų Wild OS slaptažodžiu, todėl įrašytus slaptažodžius galima perskaityti tik jums prisijungus. Niekas neįrašoma, kol „Windows“ jo nepriima.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Jūsų raktinė užrakinta jūsų Loomra OS slaptažodžiu, todėl įrašytus slaptažodžius galima perskaityti tik jums prisijungus. Niekas neįrašoma, kol „Windows“ jo nepriima.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Įrašyti į mano raktinę</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Jūsų raktinė užrakinta jūsų Wild OS slaptažodžiu, todėl įrašytus slaptažodžius galima perskaityti tik jums prisijungus. Niekas neįrašoma, kol serveris jo nepriima.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Jūsų raktinė užrakinta jūsų Loomra OS slaptažodžiu, todėl įrašytus slaptažodžius galima perskaityti tik jums prisijungus. Niekas neįrašoma, kol serveris jo nepriima.</translation>
         </message>
         <message>
             <source>Cancel</source>

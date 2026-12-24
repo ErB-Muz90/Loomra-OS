@@ -141,7 +141,7 @@ UI.AppWindow {
             width: parent.width - x
             height: parent.height
             clip: true
-            // Each page rises a little as it fades in, as the other Wild OS
+            // Each page rises a little as it fades in, as the other Loomra OS
             // apps with a page list do.
             transform: UI.Reveal {
                 item: content

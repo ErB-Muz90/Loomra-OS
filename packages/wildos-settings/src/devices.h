@@ -4,7 +4,7 @@
 #include <QQmlEngine>
 #include <QVariantList>
 
-// Settings > System > Devices, Wild OS's Device Manager. Every device a
+// Settings > System > Devices, Loomra OS's Device Manager. Every device a
 // person would recognise (graphics, Wi-Fi, sound, camera, drives, keyboard
 // and so on), each with a plain name, what it is really called, the driver
 // running it and where it is connected, read from sysfs, udev's hardware

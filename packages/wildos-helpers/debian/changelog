@@ -2,21 +2,21 @@ wildos-helpers (0.1.3) trixie; urgency=medium
 
   * The game launcher offer keeps watching after an update (#250).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
 
 wildos-helpers (0.1.2) trixie; urgency=medium
 
   * The USB lock lets security keys added in Settings through while the
     screen is locked, so they can unlock it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
 
 wildos-helpers (0.1.1) trixie; urgency=medium
 
-  * Notices when Steam, Heroic or Lutris is installed, so Wild OS can offer
+  * Notices when Steam, Heroic or Lutris is installed, so Loomra OS can offer
     to get the PC ready for games. Nothing stays running to do it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
 
 wildos-helpers (0.1.0) trixie; urgency=medium
 
@@ -25,4 +25,4 @@ wildos-helpers (0.1.0) trixie; urgency=medium
   * The camera and microphone lights show apps that record through
     PulseAudio, such as browsers.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:49:02 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:49:02 +0000

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Moves Win+D from KWin's Show Desktop, which slides the windows off the
-# screen, to the Wild OS one, which minimises them into the taskbar
+# screen, to the Loomra OS one, which minimises them into the taskbar
 # (the wildos_gestures KWin effect). New accounts get this from their shortcut file;
 # accounts made before it are changed once, from the session's autostart.
 # The shortcut service holds its settings in memory and writes them back, so
@@ -26,7 +26,7 @@ keys() {
 # KWin registers the script's shortcut as it loads the script, so wait for it.
 i=0
 until busctl --user call org.kde.kglobalaccel /component/kwin org.kde.kglobalaccel.Component shortcutNames 2>/dev/null |
-        grep -q '"Wild OS show desktop"'; do
+        grep -q '"Loomra OS show desktop"'; do
     i=$((i + 1))
     [ "$i" -ge 120 ] && exit 0
     sleep 1
@@ -37,8 +37,8 @@ done
 if keys "Show Desktop" | grep -q " $meta_d "; then
     accel setForeignShortcutKeys 'asa(ai)' 4 kwin "Show Desktop" KWin "Show Desktop" 0 || exit 0
 fi
-if ! keys "Wild OS show desktop" | grep -q " $meta_d "; then
-    accel setForeignShortcutKeys 'asa(ai)' 4 kwin "Wild OS show desktop" KWin "Wild OS show desktop" \
+if ! keys "Loomra OS show desktop" | grep -q " $meta_d "; then
+    accel setForeignShortcutKeys 'asa(ai)' 4 kwin "Loomra OS show desktop" KWin "Loomra OS show desktop" \
         1 4 "$meta_d" 0 0 0 || exit 0
 fi
 

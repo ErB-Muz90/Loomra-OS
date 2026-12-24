@@ -10,7 +10,7 @@
 // middle of the bottom of its screen.
 //
 // Scripted effects take only Qt's named curves; OutQuint is the nearest to
-// Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1), as in snapglide.
+// Loomra OS's one ease out, cubic-bezier(.22, 1, .3, 1), as in snapglide.
 // With animations off (reduced motion) KWin's animationTime gives 0 and
 // nothing is drawn.
 

@@ -8,8 +8,8 @@
             <translation>สร้างบัญชีของคุณ</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>บัญชีนี้อยู่บนคอมพิวเตอร์เครื่องนี้เท่านั้น Wild OS ไม่เคยขอให้คุณลงชื่อเข้าใช้ทางออนไลน์</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>บัญชีนี้อยู่บนคอมพิวเตอร์เครื่องนี้เท่านั้น Loomra OS ไม่เคยขอให้คุณลงชื่อเข้าใช้ทางออนไลน์</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>นำไฟล์ของคุณมาด้วย</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>เราพบ Windows บนคอมพิวเตอร์เครื่องนี้ เลือกสิ่งที่จะคัดลอกไปยัง Wild OS ไม่มีสิ่งใดถูกลบออกจาก Windows</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>เราพบ Windows บนคอมพิวเตอร์เครื่องนี้ เลือกสิ่งที่จะคัดลอกไปยัง Loomra OS ไม่มีสิ่งใดถูกลบออกจาก Windows</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS เข้าถึงบริการตั้งค่าไม่ได้ เริ่มคอมพิวเตอร์ใหม่เพื่อลองอีกครั้ง</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS เข้าถึงบริการตั้งค่าไม่ได้ เริ่มคอมพิวเตอร์ใหม่เพื่อลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>เมตริก</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS ตั้งเขตเวลาไม่ได้ คุณตั้งภายหลังได้ใน การตั้งค่า &gt; เวลาและภาษา</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS ตั้งเขตเวลาไม่ได้ คุณตั้งภายหลังได้ใน การตั้งค่า &gt; เวลาและภาษา</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>ไม่ได้คัดลอกไฟล์ของคุณจาก Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS เปิดไดรฟ์ Windows อีกครั้งไม่ได้ ให้คัดลอกด้วยไฟล์แทน ไม่มีสิ่งใดเปลี่ยนแปลงบน Windows</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS เปิดไดรฟ์ Windows อีกครั้งไม่ได้ ให้คัดลอกด้วยไฟล์แทน ไม่มีสิ่งใดเปลี่ยนแปลงบน Windows</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS ไม่ทราบว่าจะรับได้จากที่ใด</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS ไม่ทราบว่าจะรับได้จากที่ใด</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>เหมือน Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS เข้าถึงแถบงานไม่ได้ จึงเปลี่ยนเค้าโครงไม่ได้ในขณะนี้ คุณเปลี่ยนภายหลังได้ใน การตั้งค่า &gt; การปรับแต่งในแบบของคุณ &gt; แถบงาน</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS เข้าถึงแถบงานไม่ได้ จึงเปลี่ยนเค้าโครงไม่ได้ในขณะนี้ คุณเปลี่ยนภายหลังได้ใน การตั้งค่า &gt; การปรับแต่งในแบบของคุณ &gt; แถบงาน</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>โปรแกรม Windows ของคุณ</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>ยินดีต้อนรับสู่ Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>ยินดีต้อนรับสู่ Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS ตั้งค่าไม่เสร็จ เริ่มคอมพิวเตอร์ใหม่เพื่อลองอีกครั้ง</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS ตั้งค่าไม่เสร็จ เริ่มคอมพิวเตอร์ใหม่เพื่อลองอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>การเปลี่ยนสิ่งนี้ต้องใช้รหัสผ่านของผู้ดูแลระบบ แต่ไม่ได้ใส่</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS เปลี่ยนสิ่งนี้ไม่ได้ ลองอีกครั้งในการตั้งค่า</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS เปลี่ยนสิ่งนี้ไม่ได้ ลองอีกครั้งในการตั้งค่า</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>เชื่อมต่อ Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS ต้องใช้อินเทอร์เน็ตเพื่อรับการอัปเดตความปลอดภัยและตั้งค่าโปรแกรม Windows</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS ต้องใช้อินเทอร์เน็ตเพื่อรับการอัปเดตความปลอดภัยและตั้งค่าโปรแกรม Windows</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>เครือข่ายนี้อยู่นอกระยะแล้ว</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS เชื่อมต่อเครือข่ายนี้ไม่ได้</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS เชื่อมต่อเครือข่ายนี้ไม่ได้</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>แนะนำ</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>ประมาณ %1 ตั้งค่าเองในเบื้องหลังใน %2 และคุณใช้ Wild OS ได้ทันที</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>ประมาณ %1 ตั้งค่าเองในเบื้องหลังใน %2 และคุณใช้ Loomra OS ได้ทันที</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>ดิสก์ในเครื่อง</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Windows บนคอมพิวเตอร์เครื่องนี้เข้ารหัสด้วย BitLocker Wild OS จึงอ่านไฟล์ของคุณจากที่นั่นไม่ได้ ให้คัดลอกไปยังไดรฟ์ USB จาก Windows แทน</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Windows บนคอมพิวเตอร์เครื่องนี้เข้ารหัสด้วย BitLocker Loomra OS จึงอ่านไฟล์ของคุณจากที่นั่นไม่ได้ ให้คัดลอกไปยังไดรฟ์ USB จาก Windows แทน</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>บุ๊กมาร์กและประวัติของคุณจะพร้อมใน Brave ในอีกสักครู่</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>กำลังคัดลอก %1, %2 คุณเริ่มใช้ Wild OS ได้ระหว่างที่ทำงาน</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>กำลังคัดลอก %1, %2 คุณเริ่มใช้ Loomra OS ได้ระหว่างที่ทำงาน</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>ตัวติดตั้งใหม่จากผู้สร้าง ตั้งค่าด้วยการรองรับแอป Windows</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>เวอร์ชัน Wild OS จาก Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>เวอร์ชัน Loomra OS จาก Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>มีใน Wild OS แล้ว</translation>
+            <source>Already on Loomra OS</source>
+            <translation>มีใน Loomra OS แล้ว</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>เปิดตัวติดตั้ง Windows ของแอปนี้ใน Wild OS เพื่อตั้งค่า</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>เปิดตัวติดตั้ง Windows ของแอปนี้ใน Loomra OS เพื่อตั้งค่า</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS ยังไม่ได้ลองแอปนี้</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS ยังไม่ได้ลองแอปนี้</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS ยังไม่ได้ลองแอปนี้</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS ยังไม่ได้ลองแอปนี้</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 บนไดรฟ์ Windows ของคุณมีผลิตภัณฑ์คีย์ที่ลงท้ายด้วย %2 โหมด Windows จะใช้และตั้งค่าให้เสร็จภายหลังในเบื้องหลัง Microsoft ยืนยันสิทธิ์การใช้งานเมื่อโหมด Windows เริ่มครั้งแรก</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>โหมด Windows ต้องมีสิทธิ์การใช้งาน Windows และ Wild OS ไม่พบในคอมพิวเตอร์เครื่องนี้หรือบนไดรฟ์ Windows จึงไม่ได้ตั้งค่าสิ่งใด</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>โหมด Windows ต้องมีสิทธิ์การใช้งาน Windows และ Loomra OS ไม่พบในคอมพิวเตอร์เครื่องนี้หรือบนไดรฟ์ Windows จึงไม่ได้ตั้งค่าสิ่งใด</translation>
         </message>
     </context>
 </TS>

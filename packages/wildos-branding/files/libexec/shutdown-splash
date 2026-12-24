@@ -44,7 +44,7 @@ show() {
 }
 
 # logind writes "The system will reboot now!" across every console as the
-# shutdown starts, which is what showed before the shutdown screen. Wild OS
+# shutdown starts, which is what showed before the shutdown screen. Loomra OS
 # says it with the shutdown screen instead. logind forgets this when it
 # restarts, so it is set again each time this starts.
 busctl call org.freedesktop.login1 /org/freedesktop/login1 org.freedesktop.login1.Manager \

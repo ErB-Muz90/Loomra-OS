@@ -21,8 +21,8 @@ import struct
 import sys
 
 THEMES = {
-    "WildOS-Yellow": ("Wild OS Yellow", (0xF2, 0xD3, 0x4A)),
-    "WildOS-SeaGlass": ("Wild OS Sea Glass", (0x7F, 0xD6, 0xC8)),
+    "WildOS-Yellow": ("Loomra OS Yellow", (0xF2, 0xD3, 0x4A)),
+    "WildOS-SeaGlass": ("Loomra OS Sea Glass", (0x7F, 0xD6, 0xC8)),
 }
 
 XCURSOR_IMAGE = 0xFFFD0002

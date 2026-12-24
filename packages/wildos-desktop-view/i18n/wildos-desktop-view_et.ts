@@ -115,8 +115,8 @@
             <translation>Kas käivitada %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>See otsetee käivitab programmi, mis ei tulnud Wild OS-iga ega Store'ist. Käivita see ainult siis, kui tead, kust see pärit on.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>See otsetee käivitab programmi, mis ei tulnud Loomra OS-iga ega Store'ist. Käivita see ainult siis, kui tead, kust see pärit on.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 on tehtud teist tüüpi protsessorile, seega ei saa see sellel arvutil töötada. Laadi hoopis alla versioon, mis on märgitud x86_64 või amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>See on programm, mis ei tulnud Wild OS-iga ega Store'ist ja mida pole keegi kontrollinud. See saab avada ja muuta kõiki sinu faile. Käivita see ainult siis, kui usaldad selle päritolu.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>See on programm, mis ei tulnud Loomra OS-iga ega Store'ist ja mida pole keegi kontrollinud. See saab avada ja muuta kõiki sinu faile. Käivita see ainult siis, kui usaldad selle päritolu.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>kausta luua</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ei saanud seda avada.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ei saanud seda avada.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Sisesta, kuhu otsetee peaks viima.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ei leia „%1“. Kontrolli õigekirja ja proovi uuesti.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ei leia „%1“. Kontrolli õigekirja ja proovi uuesti.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>See ei ole koht, mida Wild OS tunneb. Sisesta kaust või fail, näiteks ~/Documents, või veebiaadress.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>See ei ole koht, mida Loomra OS tunneb. Sisesta kaust või fail, näiteks ~/Documents, või veebiaadress.</translation>
         </message>
         <message>
             <source>make a file</source>

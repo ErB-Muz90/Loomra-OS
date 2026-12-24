@@ -329,7 +329,7 @@ QList<Drive> Drives::scan() const
     QList<Drive> drives;
 
     Drive system;
-    system.name = QStringLiteral("Wild OS");
+    system.name = QStringLiteral("Loomra OS");
     system.chip = rootEncrypted() || qEnvironmentVariableIsSet("WILDOS_FILES_RIG_ENCRYPTED") ? QCoreApplication::translate("Drives", "Encrypted") : QString();
     system.themeIcon = QStringLiteral("drive-harddisk");
     system.lineIcon = QStringLiteral("drive");
@@ -961,7 +961,7 @@ void Drives::shareDone(const QUrl &url, int code, const QString &folder, bool ty
         message = QCoreApplication::translate("Drives", "%1 has no shared folder called %2. Check the name and try again.").arg(url.host(), sharePath(url).section(QLatin1Char('/'), 0, 0));
         break;
     case 13:
-        message = QCoreApplication::translate("Drives", "%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.").arg(url.host());
+        message = QCoreApplication::translate("Drives", "%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.").arg(url.host());
         break;
     case 14:
         message = QCoreApplication::translate("Drives", "This PC can't connect network drives right now. Restart it and try again.");
@@ -1102,7 +1102,7 @@ void Drives::mountImage(const QString &path)
         const QDBusPendingReply<QDBusObjectPath> reply = *watcher;
         if (!reply.isValid()) {
             if (reply.error().name() != QLatin1String("org.freedesktop.UDisks2.Error.NotAuthorizedDismissed")) {
-                Q_EMIT failed(QCoreApplication::translate("Drives", "This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read."));
+                Q_EMIT failed(QCoreApplication::translate("Drives", "This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read."));
             }
             return;
         }
@@ -1148,7 +1148,7 @@ void Drives::mountImageBlock(const QString &path, const QString &block, int trie
             QDBusMessage remove = QDBusMessage::createMethodCall(udisks, block, loopIface, QStringLiteral("Delete"));
             remove << QVariantMap();
             QDBusConnection::systemBus().asyncCall(remove);
-            Q_EMIT failed(QCoreApplication::translate("Drives", "This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read."));
+            Q_EMIT failed(QCoreApplication::translate("Drives", "This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read."));
         }
         return;
     }
@@ -1167,7 +1167,7 @@ void Drives::mountImageBlock(const QString &path, const QString &block, int trie
             QDBusConnection::systemBus().asyncCall(clear);
         }
         if (!reply.isValid()) {
-            Q_EMIT failed(QCoreApplication::translate("Drives", "This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read."));
+            Q_EMIT failed(QCoreApplication::translate("Drives", "This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read."));
             return;
         }
         m_dirty = true;

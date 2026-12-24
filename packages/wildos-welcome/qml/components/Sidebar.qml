@@ -12,7 +12,7 @@ Item {
     // The first boot setup session has no later: there is no account yet.
     property bool canLeave: true
 
-    // Wild OS asks once, but never traps anyone: this closes the welcome
+    // Loomra OS asks once, but never traps anyone: this closes the welcome
     // without marking it done, so it comes back at the next sign-in.
     signal later()
     property var steps: [qsTr("Welcome"), qsTr("Make it feel like home"), qsTr("Bring your files across"), qsTr("Your privacy"), qsTr("Apps to get started")]
@@ -58,7 +58,7 @@ Item {
 
             UI.Label {
                 anchors.verticalCenter: parent.verticalCenter
-                text: "Wild OS"
+                text: "Loomra OS"
                 size: 17
                 font.weight: UI.Style.weightSemiBold
             }

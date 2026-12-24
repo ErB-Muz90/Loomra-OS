@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ne najde „%1“. Preverite črkovanje in poskusite znova.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ne najde „%1“. Preverite črkovanje in poskusite znova.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Pogon ni več priključen.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Datoteke formatirajo samo odstranljive pogone, nikoli pogona, s katerega se izvaja Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Datoteke formatirajo samo odstranljive pogone, nikoli pogona, s katerega se izvaja Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Te slike diska ni bilo mogoče odpreti. Preverite, ali jo lahko berete, in poskusite znova.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Te slike diska ni bilo mogoče odpreti. Morda je poškodovana ali pa je Wild OS ne zna prebrati.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Te slike diska ni bilo mogoče odpreti. Morda je poškodovana ali pa je Loomra OS ne zna prebrati.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>Naprava %1 nima mape v skupni rabi z imenom %2. Preverite ime in poskusite znova.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>Naprava %1 daje datoteke v skupno rabo samo prek SMB1, starega načina, ki ni več varen, zato ga Wild OS ne uporablja. V njenih nastavitvah vklopite SMB2 ali SMB3 in poskusite znova.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Naprava %1 daje datoteke v skupno rabo samo prek SMB1, starega načina, ki ni več varen, zato ga Loomra OS ne uporablja. V njenih nastavitvah vklopite SMB2 ali SMB3 in poskusite znova.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Želite zagnati %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ta bližnjica zažene program, ki ni prišel s sistemom Wild OS ali iz aplikacije Store. Zaženite jo samo, če veste, od kod izvira.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ta bližnjica zažene program, ki ni prišel s sistemom Loomra OS ali iz aplikacije Store. Zaženite jo samo, če veste, od kod izvira.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Elementa ni več tam. Morda je bil premaknjen ali izbrisan.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS ni mogel opraviti dejanja (%1).</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS ni mogel opraviti dejanja (%1).</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 je narejen za drugo vrsto procesorja, zato ne more delovati v tem računalniku. Namesto tega prenesite različico, označeno z x86_64 ali amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>To je program, ki ni prišel s sistemom Wild OS ali iz aplikacije Store, in nihče ga ni preveril. Lahko odpre in spremeni katero koli vašo datoteko. Zaženite ga samo, če zaupate viru, od koder izvira.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>To je program, ki ni prišel s sistemom Loomra OS ali iz aplikacije Store, in nihče ga ni preveril. Lahko odpre in spremeni katero koli vašo datoteko. Zaženite ga samo, če zaupate viru, od koder izvira.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Izbrisanih elementov ni več v Košu, zato jih ni mogoče vrniti.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS tega ni mogel odpreti.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS tega ni mogel odpreti.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Vnesite, kam naj kaže bližnjica.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ne najde „%1“. Preverite črkovanje in poskusite znova.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ne najde „%1“. Preverite črkovanje in poskusite znova.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>To ni mesto, ki ga Wild OS pozna. Vnesite mapo ali datoteko, na primer ~/Documents, ali spletni naslov.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>To ni mesto, ki ga Loomra OS pozna. Vnesite mapo ali datoteko, na primer ~/Documents, ali spletni naslov.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Želite odpreti v varni škatli?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 ločeno od vaših datotek in omrežja, brez zvoka in kamere. Vse, kar shrani, izgine, ko se zapre. To prepreči večino škode, vendar bi se program, narejen za napad na sam Wild OS, še vedno lahko prebil ven.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 ločeno od vaših datotek in omrežja, brez zvoka in kamere. Vse, kar shrani, izgine, ko se zapre. To prepreči večino škode, vendar bi se program, narejen za napad na sam Loomra OS, še vedno lahko prebil ven.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1179,8 +1179,8 @@
             <translation>Datoteke</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Datoteke formatirajo samo odstranljive pogone, kot so ključki USB in kartice SD, nikoli pogona, s katerega se izvaja Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Datoteke formatirajo samo odstranljive pogone, kot so ključki USB in kartice SD, nikoli pogona, s katerega se izvaja Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1471,8 +1471,8 @@
             <translation>Želite formatirati: %1?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Na mediju (%1) ni ničesar, kar bi Wild OS lahko prebral, zato ga je treba formatirati, preden ga je mogoče uporabljati. Formatiranje izbriše vse na njem.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Na mediju (%1) ni ničesar, kar bi Loomra OS lahko prebral, zato ga je treba formatirati, preden ga je mogoče uporabljati. Formatiranje izbriše vse na njem.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1949,8 +1949,8 @@
             <translation>Ta mapa je na pogonu, ki ga lahko odklopite. Kdor ga priključi v drug računalnik, lahko odpre te datoteke.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Te mape pripadajo sistemu Wild OS. Lahko si jih ogledate, spreminja pa jih lahko samo skrbnik.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Te mape pripadajo sistemu Loomra OS. Lahko si jih ogledate, spreminja pa jih lahko samo skrbnik.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2037,16 +2037,16 @@
             <translation>To je datoteka, ne mapa.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS te mape ni mogel odpreti.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS te mape ni mogel odpreti.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Skrbnik</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>To mapo ste odprli kot skrbnik. Vse, kar tu spremenite, spremeni sam Wild OS, zato bodite previdni.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>To mapo ste odprli kot skrbnik. Vse, kar tu spremenite, spremeni sam Loomra OS, zato bodite previdni.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2712,12 +2712,12 @@
             <translation>Pošlji v računalnik v bližini</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Računalniki z Wild OS v tem omrežju, ki niso povezani s tem. Drugi računalnik vpraša, preden karkoli prispe.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Računalniki z Loomra OS v tem omrežju, ki niso povezani s tem. Drugi računalnik vpraša, preden karkoli prispe.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Iskanje računalnikov v bližini. Potrebujejo Wild OS, to omrežje pa mora biti na obeh označeno kot Domače.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Iskanje računalnikov v bližini. Potrebujejo Loomra OS, to omrežje pa mora biti na obeh označeno kot Domače.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3591,8 +3591,8 @@
             <translation>Ta digitalni podpis je v redu.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Ta digitalni podpis ni veljaven. Datoteka je bila morda spremenjena po podpisu ali pa podpisnik ni med tistimi, ki jim Wild OS zaupa.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Ta digitalni podpis ni veljaven. Datoteka je bila morda spremenjena po podpisu ali pa podpisnik ni med tistimi, ki jim Loomra OS zaupa.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3607,8 +3607,8 @@
             <translation>Čas podpisa</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Preverjeno glede na overitelje potrdil, ki jim Wild OS zaupa, brez povezave v splet, zato potrdilo, preklicano medtem, ni zaznano.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Preverjeno glede na overitelje potrdil, ki jim Loomra OS zaupa, brez povezave v splet, zato potrdilo, preklicano medtem, ni zaznano.</translation>
         </message>
     </context>
     <context>
@@ -3775,8 +3775,8 @@
             <translation>V</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS tukaj ni mogel ustvariti %1. Preverite, ali je dovolj prostora in ali lahko shranjujete v to mapo.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS tukaj ni mogel ustvariti %1. Preverite, ali je dovolj prostora in ali lahko shranjujete v to mapo.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

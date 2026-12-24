@@ -120,7 +120,7 @@ QString changeOwnPassword(const QByteArray &current, const QByteArray &next)
     if (reply.errorName().startsWith(QLatin1String("org.wildos.WalletKeys1.Error.")) && !reply.errorMessage().isEmpty()) {
         return reply.errorMessage();
     }
-    return QCoreApplication::translate("Users", "Wild OS could not change the password.");
+    return QCoreApplication::translate("Users", "Loomra OS could not change the password.");
 }
 
 // pam_kwallet's key: PBKDF2 SHA-512, 50000 rounds, 56 bytes (kwallet-pam's
@@ -132,7 +132,7 @@ QByteArray walletKey(const QByteArray &password, const QByteArray &salt)
 
 // After a password change, moves the wallet from the key made from the old
 // password to the one made from the new password, through kwalletd's
-// pamChangeHash (a Wild OS patch, build/patches/kwallet). kwalletd refuses
+// pamChangeHash (a Loomra OS patch, build/patches/kwallet). kwalletd refuses
 // when the old key does not open the wallet, which happens when someone
 // gave it a password of its own. Returns false only for a wallet that
 // exists and could not be moved.
@@ -330,8 +330,8 @@ void Users::callUser(const QString &method, const QVariant &argument, const QStr
         QDBusPendingReply<> reply = *watcher;
         reload();
         if (reply.isError()) {
-            Q_EMIT failed(what, reply.error().type() == QDBusError::AccessDenied ? tr("Wild OS was not allowed to change it.")
-                                                                                 : tr("Wild OS could not save the change."));
+            Q_EMIT failed(what, reply.error().type() == QDBusError::AccessDenied ? tr("Loomra OS was not allowed to change it.")
+                                                                                 : tr("Loomra OS could not save the change."));
         } else {
             Q_EMIT done(what, QString());
         }
@@ -367,7 +367,7 @@ void Users::setPicture(const QString &file, qreal x, qreal y, qreal size)
     reader.setAutoTransform(true);
     const QImage image = reader.read();
     if (image.isNull()) {
-        Q_EMIT failed(QStringLiteral("picture"), tr("That file isn't a picture Wild OS can open."));
+        Q_EMIT failed(QStringLiteral("picture"), tr("That file isn't a picture Loomra OS can open."));
         return;
     }
     const QRect square = QRectF(x, y, size, size).toRect().intersected(image.rect());
@@ -379,7 +379,7 @@ void Users::setPicture(const QString &file, qreal x, qreal y, qreal size)
     QDir().mkpath(dir);
     const QString staged = dir + QStringLiteral("/account-picture.png");
     if (!face.save(staged, "PNG")) {
-        Q_EMIT failed(QStringLiteral("picture"), tr("Wild OS could not save the picture."));
+        Q_EMIT failed(QStringLiteral("picture"), tr("Loomra OS could not save the picture."));
         return;
     }
     // ~/.face.icon is what KDE parts and the sign-in screen read for the
@@ -477,7 +477,7 @@ void Users::openWallet(const QString &password, const QString &walletPassword)
         QString error;
         if (checked.type() != QDBusMessage::ReplyMessage) {
             error = checked.errorName().endsWith(QLatin1String("WrongPassword")) ? tr("That password isn't right.")
-                                                                                  : tr("Wild OS could not check your password.");
+                                                                                  : tr("Loomra OS could not check your password.");
         } else {
             const int code = walletPassword.isEmpty() ? rekeyWalletOrEmpty(password, password, true) : rekeyWallet(walletPassword, password, true);
             if (wrongWalletKey(code)) {
@@ -486,7 +486,7 @@ void Users::openWallet(const QString &password, const QString &walletPassword)
                     ? tr("Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.")
                     : tr("That isn't the password your saved passwords use.");
             } else if (code != 0 && code != 1) {
-                error = tr("Wild OS could not open your saved passwords.");
+                error = tr("Loomra OS could not open your saved passwords.");
             }
         }
         QMetaObject::invokeMethod(qApp, [self, what, error, automatic] {
@@ -521,7 +521,7 @@ void Users::helper(const QString &what, const QStringList &arguments, const QByt
         } else if (code == 126 || code == 127) {
             Q_EMIT failed(what, tr("An administrator's password is needed for this."));
         } else {
-            Q_EMIT failed(what, error.isEmpty() ? tr("Wild OS could not make the change.") : error);
+            Q_EMIT failed(what, error.isEmpty() ? tr("Loomra OS could not make the change.") : error);
         }
     });
     process->start(QStringLiteral("pkexec"), QStringList{usersHelper} + arguments);

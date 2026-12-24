@@ -31,7 +31,7 @@ bool isUserFile(const QString &path)
 const QStringList fontSuffixes = {QStringLiteral("ttf"), QStringLiteral("otf"), QStringLiteral("ttc"), QStringLiteral("otc")};
 
 // fontconfig's names for the languages a text face should cover: English,
-// which every Wild OS screen has some of, and the language Wild OS is in
+// which every Loomra OS screen has some of, and the language Loomra OS is in
 // ("pt-br" and "pt"), so a Japanese desktop can pick a Japanese font.
 QStringList wantedLanguages()
 {

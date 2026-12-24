@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Shapes
 
-// The Wild OS mark as the board draws it: two shapes in a 150 unit box.
+// The Loomra OS mark as the board draws it: two shapes in a 150 unit box.
 Item {
     id: mark
 

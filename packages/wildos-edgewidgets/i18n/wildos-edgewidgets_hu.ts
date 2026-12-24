@@ -541,8 +541,8 @@
             <translation>%1 napja</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>A frissítések a Wild OS telepítése után indulnak</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>A frissítések a Loomra OS telepítése után indulnak</translation>
         </message>
         <message>
             <source>Updates not checked since %1</source>

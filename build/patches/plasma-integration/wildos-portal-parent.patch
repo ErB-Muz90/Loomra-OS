@@ -6,7 +6,7 @@ Description: Open and Save dialogs attach to their app's window on Wayland
  own, and could fall behind its app. It now asks Qt's platform services
  for the name, as Qt's own portal code does: "wayland:" and an xdg-foreign
  handle on Wayland, "x11:" and the id on X11.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/qt6/src/platformtheme/qxdgdesktopportalfiledialog.cpp
@@ -38,7 +38,7 @@ Forwarded: not-needed
                                                            QStringLiteral("org.freedesktop.portal.FileChooser"),
                                                            d->saveFile ? QStringLiteral("SaveFile") : QStringLiteral("OpenFile"));
 -    QString parentWindowId = QStringLiteral("x11:") + QString::number(d->winId, 16);
-+    // Wild OS: on Wayland an X11 id names no window, so the dialog came up
++    // Loomra OS: on Wayland an X11 id names no window, so the dialog came up
 +    // as a window of its own, with its own taskbar button, instead of
 +    // attached to the app's. Qt's platform services name the parent the way
 +    // the session needs: "wayland:" and an xdg-foreign handle, or "x11:".

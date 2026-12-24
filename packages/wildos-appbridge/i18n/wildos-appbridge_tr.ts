@@ -16,12 +16,12 @@
             <translation>Yeterli boş alan yok. %1 MB gerekiyor.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS, Kişisel klasörünüzdeki Applications klasörüne yazamadı.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS, Kişisel klasörünüzdeki Applications klasörüne yazamadı.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS bunu Başlat'a ekleyemedi.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS bunu Başlat'a ekleyemedi.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Bu dosya bir Windows programı değil ya da hasarlı. Nereden geldiğini denetleyip yeniden indirin.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Bu bilgisayarda Windows 11 Home var ve Windows uygulamaları henüz Wild OS üzerinde çalıştırılamıyor. Microsoft'un Windows 11 Pro'ya yükseltmesi bu bilgisayarın lisansını kullanır. Ya da Wild OS sürümünü ya da web üzerinde Office'i kullanın.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Bu bilgisayarda Windows 11 Home var ve Windows uygulamaları henüz Loomra OS üzerinde çalıştırılamıyor. Microsoft'un Windows 11 Pro'ya yükseltmesi bu bilgisayarın lisansını kullanır. Ya da Loomra OS sürümünü ya da web üzerinde Office'i kullanın.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Tam çalışmayabilir</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OS'ta çalışmaz</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OS'ta çalışmaz</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Henüz test edilmedi</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS bu uygulamayı test etti</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS bu uygulamayı test etti</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Bu bilgisayarda çalışamaz</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS bu uygulamayı henüz test etmedi</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS bu uygulamayı henüz test etmedi</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Yalnızca güvendiğiniz uygulamaları yükleyin</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 en iyi Wild OS uygulaması olarak çalışır. Aramalar, ekran paylaşımı ve bildirimler yerel olarak çalışır ve Windows modu olmadan anında başlar.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 en iyi Loomra OS uygulaması olarak çalışır. Aramalar, ekran paylaşımı ve bildirimler yerel olarak çalışır ve Windows modu olmadan anında başlar.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1 uygulamasını Wild OS uygulaması olarak yükle (önerilir)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1 uygulamasını Loomra OS uygulaması olarak yükle (önerilir)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 farklı türde bir işlemci için yapılmış, bu yüzden bu bilgisayarda çalışamaz. Bunun yerine x86_64 veya amd64 olarak işaretlenen sürümü indirin.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Bu bilgisayar, bir güvenlik ayarı olarak programların Kişisel klasörünüzden çalışamayacağı şekilde ayarlanmış. Wild OS bunu atlatmaz. Uygulamaları Store'dan yükleyin veya bu bilgisayarı yöneten kişiye sorun.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Bu bilgisayar, bir güvenlik ayarı olarak programların Kişisel klasörünüzden çalışamayacağı şekilde ayarlanmış. Loomra OS bunu atlatmaz. Uygulamaları Store'dan yükleyin veya bu bilgisayarı yöneten kişiye sorun.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

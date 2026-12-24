@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -67,7 +67,7 @@ static constexpr Strength s_strengths[] = {
 static const QString s_configGroup = QStringLiteral("Effect-wildos_blurinactive");
 
 // KWin's fade between the old and new look of every window when the colours
-// or the accent change. Wild OS turns it off for its own (crossfade), which
+// or the accent change. Loomra OS turns it off for its own (crossfade), which
 // sits before this effect; this keeps the blur right if KWin's is turned
 // back on. KWin's sits after this effect, so for its length a window drawn
 // through the rest of the chain comes back as its snapshot from before,

@@ -7,7 +7,7 @@ by wild-guest. Its first program is wild-guest's "--start", which starts
 the app and ends, because FreeRDP's /app option splits on commas and
 cannot carry a file name that has one.
 
-The client is Wild OS's own, wildos-rdp: native Wayland windows at the
+The client is Loomra OS's own, wildos-rdp: native Wayland windows at the
 screen's own scale, and the app's window on screen with the loading W the
 moment the app is opened (boards 9.11 to 9.13). The whole Windows desktop
 opens in it too (--desktop). It takes FreeRDP's arguments, one per line on
@@ -26,7 +26,7 @@ from . import config
 
 NATIVE_CLIENT = "/usr/libexec/wildos/wildos-rdp"
 REMOTE_APP_BUS = ("org.wildos.RemoteApp", "/org/wildos/RemoteApp", "org.wildos.RemoteApp")
-GUEST_EXE = r"C:\Program Files\Wild OS\wild-guest.exe"
+GUEST_EXE = r"C:\Program Files\Loomra OS\wild-guest.exe"
 # connection.log and this many before it (.1 is the newest): a failed launch
 # is often explained by the client before the one that ended.
 OLD_LOGS = 5
@@ -45,7 +45,7 @@ DEVICES = {"printers": True, "microphone": True, "camera": True}
 
 def device_arguments():
     """This PC's printers, microphone and camera for Windows apps, through
-    Remote Desktop's own channels: Wild OS keeps the device, and a Windows
+    Remote Desktop's own channels: Loomra OS keeps the device, and a Windows
     app only reaches it while it is using it."""
     out = []
     if DEVICES.get("printers"):

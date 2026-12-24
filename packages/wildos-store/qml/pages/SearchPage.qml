@@ -100,7 +100,7 @@ AppGrid {
 
                 UI.Label {
                     width: parent.width
-                    text: qsTr("These free apps do the same job on Wild OS.")
+                    text: qsTr("These free apps do the same job on Loomra OS.")
                     size: 13.5
                     lineHeight: 1.45
                     color: Metrics.inkSecondary

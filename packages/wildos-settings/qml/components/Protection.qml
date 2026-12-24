@@ -52,7 +52,7 @@ QtObject {
         { key: "compat32", title: qsTr("32-bit apps"), icon: "chip", sentence: qsTr("32-bit apps") }
     ]
 
-    // 32-bit apps get a row only while they are on: off is how Wild OS
+    // 32-bit apps get a row only while they are on: off is how Loomra OS
     // ships, and not a protection anyone needs to see listed.
     readonly property bool compat32: status.compat32 === "on"
     readonly property var items: known.filter(item => status[item.key] !== undefined && (item.key !== "compat32" || compat32))
@@ -237,9 +237,9 @@ QtObject {
                 return { text: qsTr("The disk is encrypted. Without your disk password, nobody can read your files, even with the drive taken out of this computer."), action: "" };
             }
             if (v === "na") {
-                return { text: qsTr("You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install."), action: "" };
+                return { text: qsTr("You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install."), action: "" };
             }
-            return { text: qsTr("Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with \"Encrypt Wild OS\" ticked."), action: "" };
+            return { text: qsTr("Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with \"Encrypt Loomra OS\" ticked."), action: "" };
         case "updates":
             if (v === "current") {
                 return { text: qsTr("Every security update available for this computer is installed."), action: "" };
@@ -250,10 +250,10 @@ QtObject {
             }
             if (v === "unknown") {
                 return { text: updatesNeverChecked
-                    ? qsTr("Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.")
-                    : qsTr("Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting."), action: "check" };
+                    ? qsTr("Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.")
+                    : qsTr("Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting."), action: "check" };
             }
-            return { text: qsTr("Updates are installed once Wild OS is on this computer."), action: "" };
+            return { text: qsTr("Updates are installed once Loomra OS is on this computer."), action: "" };
         case "apps":
             if (v === "on") {
                 return { text: qsTr("Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system."), action: "" };
@@ -269,12 +269,12 @@ QtObject {
             return { text: qsTr("Anything plugged into a USB port works straight away, including devices made to attack a computer. Turn this on to hold back new devices that are not ordinary drives, keyboards, mice, webcams or audio devices until you allow them."), action: "usb" };
         case "secureboot":
             if (v === "on") {
-                return { text: qsTr("The computer checks that nothing has tampered with Wild OS before it starts."), action: "" };
+                return { text: qsTr("The computer checks that nothing has tampered with Loomra OS before it starts."), action: "" };
             }
             if (v === "unsupported") {
                 return { text: qsTr("This computer's firmware does not offer Secure Boot, so there is nothing to turn on."), action: "" };
             }
-            return { text: qsTr("Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS."), action: "firmware" };
+            return { text: qsTr("Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS."), action: "firmware" };
         case "firewall":
             if (v === "on") {
                 return { text: qsTr("The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet."), action: "" };
@@ -284,10 +284,10 @@ QtObject {
             if (v === "on") {
                 return { text: qsTr("Nothing on this computer accepts connections from other computers."), action: "" };
             }
-            return { text: count("network_services") > 1 ? qsTr("%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.").arg(count("network_services"))
-                : qsTr("1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it."), action: "" };
+            return { text: count("network_services") > 1 ? qsTr("%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.").arg(count("network_services"))
+                : qsTr("1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it."), action: "" };
         case "compat32":
-            return { text: qsTr("Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart."), action: "compat32" };
+            return { text: qsTr("Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart."), action: "compat32" };
         default:
             return { text: "", action: "" };
         }
@@ -304,7 +304,7 @@ QtObject {
         return text.length > 0 ? text.charAt(0).toUpperCase() + text.slice(1) : text;
     }
 
-    readonly property string headline: !checked ? qsTr("Wild OS could not check your protection")
+    readonly property string headline: !checked ? qsTr("Loomra OS could not check your protection")
         : allOn && compat32 ? qsTr("Protected, with 32-bit apps on")
         : allOn ? qsTr("Your computer is protected")
         : attention.length === 1 && attention[0].key === "updates" && updatesWaiting ? qsTr("Security updates are waiting")
@@ -318,14 +318,14 @@ QtObject {
             return qsTr("The protection check is not installed on this computer.");
         }
         if (allOn && compat32) {
-            return qsTr("32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.") + suffix;
+            return qsTr("32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.") + suffix;
         }
         if (allOn) {
             const onNames = tiles.filter(item => status[item.key] === "on" || status[item.key] === "current")
                 .slice(0, 3).map(item => item.sentence);
             return onNames.length > 1
                 ? qsTr("%1 are all on.").arg(sentenceCase(list(onNames))) + suffix
-                : qsTr("Everything Wild OS checks is in order.") + suffix;
+                : qsTr("Everything Loomra OS checks is in order.") + suffix;
         }
         return sentenceCase(list(attention.map(problem))) + "." + suffix;
     }

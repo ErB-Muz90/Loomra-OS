@@ -115,8 +115,8 @@
             <translation>Suoritetaanko %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Tämä pikakuvake käynnistää ohjelman, joka ei tullut Wild OS:n tai Storen mukana. Suorita se vain, jos tiedät, mistä se on peräisin.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Tämä pikakuvake käynnistää ohjelman, joka ei tullut Loomra OS:n tai Storen mukana. Suorita se vain, jos tiedät, mistä se on peräisin.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 on tehty toisenlaiselle suorittimelle, joten se ei toimi tässä tietokoneessa. Lataa sen sijaan x86_64- tai amd64-merkitty versio.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Tämä on ohjelma, joka ei tullut Wild OS:n tai Storen mukana, eikä sitä ole tarkistettu. Se voi avata ja muuttaa mitä tahansa tiedostojasi. Suorita se vain, jos luotat sen alkuperään.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Tämä on ohjelma, joka ei tullut Loomra OS:n tai Storen mukana, eikä sitä ole tarkistettu. Se voi avata ja muuttaa mitä tahansa tiedostojasi. Suorita se vain, jos luotat sen alkuperään.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>luoda kansion</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ei voinut avata tätä.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ei voinut avata tätä.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Kirjoita, mihin pikakuvakkeen pitäisi osoittaa.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ei löydä kohdetta ”%1”. Tarkista oikeinkirjoitus ja yritä uudelleen.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ei löydä kohdetta ”%1”. Tarkista oikeinkirjoitus ja yritä uudelleen.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS ei tunne tätä sijaintia. Kirjoita kansio tai tiedosto, esimerkiksi ~/Documents, tai verkko-osoite.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS ei tunne tätä sijaintia. Kirjoita kansio tai tiedosto, esimerkiksi ~/Documents, tai verkko-osoite.</translation>
         </message>
         <message>
             <source>make a file</source>

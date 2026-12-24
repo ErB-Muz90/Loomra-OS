@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -17,7 +17,7 @@ namespace WildOS
 
 namespace
 {
-// The band outside the window, matching the Wild OS decoration's 7 px
+// The band outside the window, matching the Loomra OS decoration's 7 px
 // resize-only border plus its 1 px frame, which is Windows' 8 px at 100%.
 // KWin's pixels already follow the display's scaling, as Windows' do.
 constexpr qreal band = 8;

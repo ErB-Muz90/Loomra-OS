@@ -12,4 +12,4 @@ function panic() {
              "StartUnit", "wildos-panic.service", "replace");
 }
 
-registerShortcut("Wild OS panic key", "Lock the screen, clear the clipboard and cut the network", "Ctrl+Alt+End", panic);
+registerShortcut("Loomra OS panic key", "Lock the screen, clear the clipboard and cut the network", "Ctrl+Alt+End", panic);

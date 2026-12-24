@@ -12,7 +12,7 @@ FaceBase {
     readonly property real liquidTemp: number("liquidTemp", 34)
 
     // The board asks for the system's monospace font and was drawn with
-    // Consolas. On Wild OS that font is JetBrains Mono, which the Terminal
+    // Consolas. On Loomra OS that font is JetBrains Mono, which the Terminal
     // already brings. Its glyphs are wider and taller for the same size
     // (0.6 em against 0.55), so every size here is the board's times 0.917
     // and the text takes up the room the board gives it.

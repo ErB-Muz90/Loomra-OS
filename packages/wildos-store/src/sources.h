@@ -10,8 +10,8 @@ class QNetworkAccessManager;
 
 // Where the Store gets apps from, for its Settings page: Flathub and any
 // other Flatpak source someone added, which can be switched off or removed,
-// and Wild OS's own package repositories, which are listed but never
-// changed here (a third-party apt repository can break Wild OS updates).
+// and Loomra OS's own package repositories, which are listed but never
+// changed here (a third-party apt repository can break Loomra OS updates).
 //
 // Adding a source starts from a .flatpakrepo, by its https address or as a
 // file. look() reads it and says what it is; add() adds it once the person

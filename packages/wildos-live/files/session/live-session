@@ -4,7 +4,7 @@
 # The USB start-up menu passes wildos.mode=install or wildos.mode=try. In
 # install mode the installer comes up straight away, alone in KWin, with no
 # desktop behind it (it draws the wallpaper itself). When it closes, the
-# normal live desktop starts, with the "Install Wild OS" launcher on it. Try
+# normal live desktop starts, with the "Install Loomra OS" launcher on it. Try
 # mode, or no mode at all, is the live desktop as before.
 #
 # The installer opens this way once per start, so signing out and back in

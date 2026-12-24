@@ -36,7 +36,7 @@ fail() {
 [ -n "${PKEXEC_UID:-}" ] || fail "Settings must ask for this." 2
 user=$(getent passwd "$PKEXEC_UID" | cut -d: -f1)
 case "$user" in
-    ''|.|..|*/*|*:*) fail "Wild OS couldn't tell which account this is for." ;;
+    ''|.|..|*/*|*:*) fail "Loomra OS couldn't tell which account this is for." ;;
 esac
 
 mkdir -p "$DIR"
@@ -86,11 +86,11 @@ add)
     cred=${cred#:}
     case "$cred" in
         ''|*'
-'*) fail "The key gave an answer Wild OS couldn't use." ;;
+'*) fail "The key gave an answer Loomra OS couldn't use." ;;
     esac
     id=$(printf '%s' "${cred%%,*}" | sha256sum | cut -c1-16)
 
-    tmp=$(mktemp "$DIR/.u2f_keys.XXXXXX") || fail "Wild OS could not save the key."
+    tmp=$(mktemp "$DIR/.u2f_keys.XXXXXX") || fail "Loomra OS could not save the key."
     if grep -q "^$user:" "$KEYS"; then
         awk -v u="$user" -v c="$cred" -F: 'BEGIN{OFS=":"} $1==u {print $0 ":" c; next} {print}' "$KEYS" > "$tmp"
     else
@@ -147,7 +147,7 @@ remove)
     id=$2
     case "$id" in ''|*[!0-9a-f]*) fail "usage: settings-security-keys remove ID" 2 ;; esac
 
-    tmp=$(mktemp "$DIR/.u2f_keys.XXXXXX") || fail "Wild OS could not remove the key."
+    tmp=$(mktemp "$DIR/.u2f_keys.XXXXXX") || fail "Loomra OS could not remove the key."
     # Drop the credential whose key handle hashes to ID from this account's
     # line, and the line itself once it has none left.
     while IFS= read -r line || [ -n "$line" ]; do

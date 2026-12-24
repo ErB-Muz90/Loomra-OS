@@ -16,12 +16,12 @@
             <translation>No hay espacio libre suficiente. Necesita %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS no pudo escribir en la carpeta Applications de tu carpeta personal.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS no pudo escribir en la carpeta Applications de tu carpeta personal.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS no pudo añadirla a Inicio.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS no pudo añadirla a Inicio.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Este archivo no es un programa de Windows o está dañado. Comprueba de dónde viene y vuelve a descargarlo.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Este equipo tiene Windows 11 Home, que todavía no puede ejecutar aplicaciones de Windows en Wild OS. La actualización de Microsoft a Windows 11 Pro usa la licencia de este equipo. También puedes usar la versión de Wild OS u Office en la web.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Este equipo tiene Windows 11 Home, que todavía no puede ejecutar aplicaciones de Windows en Loomra OS. La actualización de Microsoft a Windows 11 Pro usa la licencia de este equipo. También puedes usar la versión de Loomra OS u Office en la web.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Puede que no funcione a la perfección</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>No funcionará en Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>No funcionará en Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Aún sin probar</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS ha probado esta aplicación</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS ha probado esta aplicación</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>No se puede ejecutar en este equipo</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS aún no ha probado esta aplicación</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS aún no ha probado esta aplicación</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Instala solo aplicaciones de confianza</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 funciona mejor como aplicación de Wild OS. Las llamadas, compartir pantalla y las notificaciones funcionan de forma nativa, y se inicia al instante sin el modo Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 funciona mejor como aplicación de Loomra OS. Las llamadas, compartir pantalla y las notificaciones funcionan de forma nativa, y se inicia al instante sin el modo Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Instalar %1 como aplicación de Wild OS (recomendado)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Instalar %1 como aplicación de Loomra OS (recomendado)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 está hecho para otro tipo de procesador, así que no puede ejecutarse en este equipo. Descarga la versión marcada como x86_64 o amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Por seguridad, este equipo está configurado para que no se puedan ejecutar programas desde tu carpeta personal. Wild OS no se salta esa configuración. Instala aplicaciones desde la Store, o pregunta a quien administre este equipo.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Por seguridad, este equipo está configurado para que no se puedan ejecutar programas desde tu carpeta personal. Loomra OS no se salta esa configuración. Instala aplicaciones desde la Store, o pregunta a quien administre este equipo.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

@@ -1,5 +1,5 @@
 #!/bin/sh
-# Gives the shipped apps the plain names the Wild OS design uses ("Files", not
+# Gives the shipped apps the plain names the Loomra OS design uses ("Files", not
 # "Dolphin") everywhere launchers are read: Start, the taskbar, search and the
 # app list. Each launcher is copied into /usr/share/wildos/applications, which
 # sits ahead of /usr/share in XDG_DATA_DIRS (see environment.d), with only its
@@ -23,7 +23,7 @@ rename() {
     # The project name ("KWrite") stays findable in Start as a keyword.
     old=$(sed -n '/^\[Desktop Entry\]$/,/^\[/ s/^Name=//p' "$SRC/$id.desktop" | head -n 1)
     # Translated names are dropped so every language sees the same plain name
-    # until Wild OS ships its own translations.
+    # until Loomra OS ships its own translations.
     # Only the [Desktop Entry] section: the actions further down (a
     # browser's "New window") keep their own names.
     sed -e '/^\[Desktop Entry\]$/,/^\[/ {' \
@@ -76,7 +76,7 @@ hide() {
     mv "$DST/$id.desktop.new" "$DST/$id.desktop"
 }
 
-# A launcher that opens a Wild OS replacement instead, kept out of menus.
+# A launcher that opens a Loomra OS replacement instead, kept out of menus.
 redirect() {
     id=$1
     exec=$2
@@ -92,7 +92,7 @@ redirect() {
 mkdir -p "$DST"
 rm -f "$DST"/*.desktop
 
-# Wild OS Files and the Wild OS Store replace Dolphin and Discover. Both stay
+# Loomra OS Files and the Loomra OS Store replace Dolphin and Discover. Both stay
 # installed (Dolphin for its file dialogs and services, Discover only until
 # nothing depends on it) but out of menus, so only one of each shows.
 if [ -f "$SRC/org.wildos.files.desktop" ]; then
@@ -105,22 +105,22 @@ if [ -f "$SRC/org.wildos.store.desktop" ]; then
 else
     rename org.kde.discover "Store" "Software store"
 fi
-# With Wild OS Settings installed, KDE's System Settings stays for the modules
+# With Loomra OS Settings installed, KDE's System Settings stays for the modules
 # Settings shows inside it, but only one "Settings" appears anywhere, and
-# "Display settings" on the desktop menu opens the Wild OS page.
+# "Display settings" on the desktop menu opens the Loomra OS page.
 if [ -f "$SRC/org.wildos.settings.desktop" ]; then
     hide systemsettings
     redirect kcm_kscreen "wildos-settings --page display"
 else
     rename systemsettings "Settings" "System settings"
 fi
-# Wild OS Terminal replaces Konsole, which KDE's recommends can still pull in.
+# Loomra OS Terminal replaces Konsole, which KDE's recommends can still pull in.
 if [ -f "$SRC/org.wildos.terminal.desktop" ]; then
     hide org.kde.konsole
 else
     rename org.kde.konsole "Terminal" "Terminal"
 fi
-# Launchers that Wild OS packages ship whole, under the stock app's id so its
+# Launchers that Loomra OS packages ship whole, under the stock app's id so its
 # windows and file types still find them: Write, Tables and Slides for
 # LibreOffice.
 for f in /usr/share/wildos/launchers/*.desktop; do
@@ -168,7 +168,7 @@ done
 rename org.kde.gwenview "Pictures" "Picture viewer"
 rename org.keepassxc.KeePassXC "Password manager" "Password manager"
 rename org.kde.ark "Archives" "Archive manager"
-# Wild OS Capture replaces Spectacle, which stays installed but out of
+# Loomra OS Capture replaces Spectacle, which stays installed but out of
 # menus. Left in, it turned up in Start for a Dutch "knip" (snip) instead of
 # Capture.
 if [ -f "$SRC/org.wildos.screenshot.desktop" ]; then
@@ -176,7 +176,7 @@ if [ -f "$SRC/org.wildos.screenshot.desktop" ]; then
 else
     rename org.kde.spectacle "Screenshot" "Screenshot tool"
 fi
-# Wild OS Task Manager replaces KDE's System Monitor, which may still be
+# Loomra OS Task Manager replaces KDE's System Monitor, which may still be
 # installed. Its launcher also asks for Ctrl+Shift+Esc, so that goes too.
 if [ -f "$SRC/org.wildos.taskmanager.desktop" ]; then
     hide org.kde.plasma-systemmonitor
@@ -206,7 +206,7 @@ hide org.kde.plasma.emojier
 hide org.kde.kmenuedit
 hide xdg-desktop-portal-kde
 
-# Tools that duplicate something Wild OS already shows in plain form (search
+# Tools that duplicate something Loomra OS already shows in plain form (search
 # in Files and Start, the installer icon, the security chip, Settings), or
 # that only make sense in a terminal.
 hide org.kde.kfind
@@ -220,7 +220,7 @@ hide htop
 hide vim
 hide zutty
 
-# The names Windows gives its own tools, in the languages Wild OS speaks, so
+# The names Windows gives its own tools, in the languages Loomra OS speaks, so
 # someone typing "Kladblok" or "Knipprogramma" in Start finds the app that
 # does that job here. One line per app: its desktop file id, then the words.
 if [ -f "$KEYWORDS" ]; then

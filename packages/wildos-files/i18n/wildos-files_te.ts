@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS “%1”ను కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS “%1”ను కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>డ్రైవ్ ఇకపై ప్లగ్ ఇన్ చేసి లేదు.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>ఫైళ్లు తొలగించగల డ్రైవ్‌లను మాత్రమే ఫార్మాట్ చేస్తుంది, Wild OS నడిచే డ్రైవ్‌ను ఎప్పుడూ కాదు.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>ఫైళ్లు తొలగించగల డ్రైవ్‌లను మాత్రమే ఫార్మాట్ చేస్తుంది, Loomra OS నడిచే డ్రైవ్‌ను ఎప్పుడూ కాదు.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>ఈ డిస్క్ ఇమేజ్‌ను తెరవడం సాధ్యం కాలేదు. మీరు దాన్ని చదవగలరో లేదో తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>ఈ డిస్క్ ఇమేజ్‌ను తెరవడం సాధ్యం కాలేదు. ఇది పాడై ఉండవచ్చు, లేదా Wild OS చదవగలిగే రకం డిస్క్ ఇమేజ్ కాకపోవచ్చు.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>ఈ డిస్క్ ఇమేజ్‌ను తెరవడం సాధ్యం కాలేదు. ఇది పాడై ఉండవచ్చు, లేదా Loomra OS చదవగలిగే రకం డిస్క్ ఇమేజ్ కాకపోవచ్చు.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1లో %2 అనే భాగస్వామ్య ఫోల్డర్ లేదు. పేరును తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 ఫైల్‌లను SMB1 ద్వారా మాత్రమే షేర్ చేస్తుంది, ఇది ఇకపై సురక్షితం కాని పాత పద్ధతి, అందుకే Wild OS దీన్ని ఉపయోగించదు. దాని సెట్టింగ్‌లలో SMB2 లేదా SMB3ని ఆన్ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 ఫైల్‌లను SMB1 ద్వారా మాత్రమే షేర్ చేస్తుంది, ఇది ఇకపై సురక్షితం కాని పాత పద్ధతి, అందుకే Loomra OS దీన్ని ఉపయోగించదు. దాని సెట్టింగ్‌లలో SMB2 లేదా SMB3ని ఆన్ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>%1ను రన్ చేయాలా?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>ఈ షార్ట్‌కట్ ఒక ప్రోగ్రామ్‌ను ప్రారంభిస్తుంది మరియు ఇది Wild OSతో లేదా Store నుండి రాలేదు. అది ఎక్కడినుండి వచ్చిందో మీకు తెలిస్తేనే రన్ చేయండి.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>ఈ షార్ట్‌కట్ ఒక ప్రోగ్రామ్‌ను ప్రారంభిస్తుంది మరియు ఇది Loomra OSతో లేదా Store నుండి రాలేదు. అది ఎక్కడినుండి వచ్చిందో మీకు తెలిస్తేనే రన్ చేయండి.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>ఆ అంశం ఇకపై అక్కడ లేదు. అది తరలించబడి లేదా తొలగించబడి ఉండవచ్చు.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>%1 Wild OSకు సాధ్యం కాలేదు.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>%1 Loomra OSకు సాధ్యం కాలేదు.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 వేరే రకం ప్రాసెసర్ కోసం తయారు చేయబడింది, కాబట్టి ఇది ఈ PCలో నడవదు. బదులుగా x86‌64 లేదా amd64 అని గుర్తించిన వెర్షన్‌ను డౌన్‌లోడ్ చేయండి.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>ఇది Wild OSతో లేదా Store నుండి రాని ప్రోగ్రామ్, మరియు దీన్ని ఎవరూ తనిఖీ చేయలేదు. ఇది మీ ఫైళ్లలో దేన్నైనా తెరవగలదు మరియు మార్చగలదు. అది ఎక్కడినుండి వచ్చిందో మీరు విశ్వసిస్తేనే రన్ చేయండి.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>ఇది Loomra OSతో లేదా Store నుండి రాని ప్రోగ్రామ్, మరియు దీన్ని ఎవరూ తనిఖీ చేయలేదు. ఇది మీ ఫైళ్లలో దేన్నైనా తెరవగలదు మరియు మార్చగలదు. అది ఎక్కడినుండి వచ్చిందో మీరు విశ్వసిస్తేనే రన్ చేయండి.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>తొలగించిన అంశాలు ఇకపై రీసైకిల్ బిన్‌లో లేవు, కాబట్టి వాటిని తిరిగి ఉంచలేము.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS దీన్ని తెరవలేకపోయింది.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS దీన్ని తెరవలేకపోయింది.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>షార్ట్‌కట్ ఎక్కడికి వెళ్లాలో టైప్ చేయండి.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS “%1”ను కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS “%1”ను కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>అది Wild OSకి తెలిసిన స్థలం కాదు. ~/Documents వంటి ఫోల్డర్ లేదా ఫైల్‌ను, లేదా వెబ్ చిరునామాను టైప్ చేయండి.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>అది Loomra OSకి తెలిసిన స్థలం కాదు. ~/Documents వంటి ఫోల్డర్ లేదా ఫైల్‌ను, లేదా వెబ్ చిరునామాను టైప్ చేయండి.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>సేఫ్ బాక్స్‌లో తెరవాలా?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 మీ ఫైళ్లు మరియు నెట్‌వర్క్ నుండి వేరు చేయబడి, ధ్వని లేదా కెమెరా లేకుండా ఉంటుంది. అది సేవ్ చేసేది ఏదైనా అది మూసివేసినప్పుడు పోతుంది. ఇది చాలా హానిని ఆపుతుంది, కానీ Wild OSపైనే దాడి చేయడానికి తయారు చేసిన ప్రోగ్రామ్ ఇంకా బయటపడవచ్చు.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 మీ ఫైళ్లు మరియు నెట్‌వర్క్ నుండి వేరు చేయబడి, ధ్వని లేదా కెమెరా లేకుండా ఉంటుంది. అది సేవ్ చేసేది ఏదైనా అది మూసివేసినప్పుడు పోతుంది. ఇది చాలా హానిని ఆపుతుంది, కానీ Loomra OSపైనే దాడి చేయడానికి తయారు చేసిన ప్రోగ్రామ్ ఇంకా బయటపడవచ్చు.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>ఫైళ్లు</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>ఫైళ్లు USB స్టిక్‌లు మరియు SD కార్డ్‌ల వంటి తొలగించగల డ్రైవ్‌లను మాత్రమే ఫార్మాట్ చేస్తుంది, Wild OS నడిచే డ్రైవ్‌ను ఎప్పుడూ కాదు.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>ఫైళ్లు USB స్టిక్‌లు మరియు SD కార్డ్‌ల వంటి తొలగించగల డ్రైవ్‌లను మాత్రమే ఫార్మాట్ చేస్తుంది, Loomra OS నడిచే డ్రైవ్‌ను ఎప్పుడూ కాదు.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>ఈ %1ను ఫార్మాట్ చేయాలా?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>ఈ %1లో Wild OS చదవగలిగినది ఏదీ లేదు, కాబట్టి దీన్ని ఉపయోగించే ముందు ఫార్మాట్ చేయాలి. ఫార్మాట్ చేస్తే దానిపై ఉన్నదంతా తొలగించబడుతుంది.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>ఈ %1లో Loomra OS చదవగలిగినది ఏదీ లేదు, కాబట్టి దీన్ని ఉపయోగించే ముందు ఫార్మాట్ చేయాలి. ఫార్మాట్ చేస్తే దానిపై ఉన్నదంతా తొలగించబడుతుంది.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>ఈ ఫోల్డర్ మీరు తీసివేయగల డ్రైవ్‌లో ఉంది. దాన్ని మరొక కంప్యూటర్‌కు ప్లగ్ ఇన్ చేసే ఎవరైనా ఈ ఫైళ్లను తెరవగలరు.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>ఈ ఫోల్డర్‌లు Wild OSకి చెందినవి. మీరు చూడవచ్చు, కానీ అడ్మినిస్ట్రేటర్ మాత్రమే వాటిని మార్చగలరు.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>ఈ ఫోల్డర్‌లు Loomra OSకి చెందినవి. మీరు చూడవచ్చు, కానీ అడ్మినిస్ట్రేటర్ మాత్రమే వాటిని మార్చగలరు.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>ఇది ఫైల్, ఫోల్డర్ కాదు.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS ఈ ఫోల్డర్‌ను తెరవలేకపోయింది.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS ఈ ఫోల్డర్‌ను తెరవలేకపోయింది.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>అడ్మినిస్ట్రేటర్</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>మీరు ఈ ఫోల్డర్‌ను అడ్మినిస్ట్రేటర్‌గా తెరిచారు. ఇక్కడ మీరు మార్చేది ఏదైనా Wild OSనే మారుస్తుంది, కాబట్టి జాగ్రత్తగా ఉండండి.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>మీరు ఈ ఫోల్డర్‌ను అడ్మినిస్ట్రేటర్‌గా తెరిచారు. ఇక్కడ మీరు మార్చేది ఏదైనా Loomra OSనే మారుస్తుంది, కాబట్టి జాగ్రత్తగా ఉండండి.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>సమీపంలోని PCకి పంపు</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>ఈ PCకి లింక్ కాని, ఈ నెట్‌వర్క్‌లోని Wild OS PCలు. ఏదైనా రాకముందు అవతలి PC అడుగుతుంది.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>ఈ PCకి లింక్ కాని, ఈ నెట్‌వర్క్‌లోని Loomra OS PCలు. ఏదైనా రాకముందు అవతలి PC అడుగుతుంది.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>సమీపంలోని PCల కోసం వెతుకుతోంది. వాటికి Wild OS ఉండాలి, మరియు రెండింటిలోనూ ఈ నెట్‌వర్క్ హోమ్‌గా గుర్తించబడి ఉండాలి.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>సమీపంలోని PCల కోసం వెతుకుతోంది. వాటికి Loomra OS ఉండాలి, మరియు రెండింటిలోనూ ఈ నెట్‌వర్క్ హోమ్‌గా గుర్తించబడి ఉండాలి.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>ఈ డిజిటల్ సంతకం సరిగ్గా ఉంది.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>ఈ డిజిటల్ సంతకం చెల్లదు. సంతకం చేసిన తర్వాత ఫైల్ మార్చబడి ఉండవచ్చు, లేదా సంతకం చేసినవారు Wild OS విశ్వసించేవారు కాకపోవచ్చు.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>ఈ డిజిటల్ సంతకం చెల్లదు. సంతకం చేసిన తర్వాత ఫైల్ మార్చబడి ఉండవచ్చు, లేదా సంతకం చేసినవారు Loomra OS విశ్వసించేవారు కాకపోవచ్చు.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>సంతకం చేసిన సమయం</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>ఆన్‌లైన్‌కు వెళ్లకుండా, Wild OS విశ్వసించే సర్టిఫికెట్ అధికార సంస్థలతో తనిఖీ చేయబడింది, కాబట్టి తర్వాత ఉపసంహరించిన సర్టిఫికెట్ గుర్తించబడదు.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>ఆన్‌లైన్‌కు వెళ్లకుండా, Loomra OS విశ్వసించే సర్టిఫికెట్ అధికార సంస్థలతో తనిఖీ చేయబడింది, కాబట్టి తర్వాత ఉపసంహరించిన సర్టిఫికెట్ గుర్తించబడదు.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>గమ్యం</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS ఇక్కడ %1ను సృష్టించలేకపోయింది. చోటు ఉందో లేదో మరియు మీరు ఈ ఫోల్డర్‌లో సేవ్ చేయగలరో లేదో తనిఖీ చేయండి.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS ఇక్కడ %1ను సృష్టించలేకపోయింది. చోటు ఉందో లేదో మరియు మీరు ఈ ఫోల్డర్‌లో సేవ్ చేయగలరో లేదో తనిఖీ చేయండి.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

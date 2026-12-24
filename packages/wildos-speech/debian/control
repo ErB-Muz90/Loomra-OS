@@ -1,7 +1,7 @@
 Source: wildos-speech
 Section: sound
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -20,7 +20,7 @@ Depends:
  speech-dispatcher-espeak-ng,
  pipewire-bin,
  ca-certificates,
-Description: Natural voices for Wild OS's speech
+Description: Natural voices for Loomra OS's speech
  Natural-sounding voices (Kokoro) for English (British and American),
  Italian, Spanish, French, Hindi and Brazilian Portuguese, for everything
  that speaks through Speech Dispatcher: Brave's web speech, screen readers

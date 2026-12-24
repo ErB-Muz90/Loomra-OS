@@ -21,7 +21,7 @@ class Fonts : public QObject
     // [{ family, styles, removable }], sorted by name.
     Q_PROPERTY(QVariantList families READ families NOTIFY changed)
     // The families that can be the system font: text faces that cover
-    // English or the language Wild OS is in, so not fixed-width, emoji,
+    // English or the language Loomra OS is in, so not fixed-width, emoji,
     // symbol or script-only fonts. Names only, sorted. Fonts installed
     // later appear at the next reload, which the picker asks for.
     Q_PROPERTY(QStringList uiFamilies READ uiFamilies NOTIFY changed)

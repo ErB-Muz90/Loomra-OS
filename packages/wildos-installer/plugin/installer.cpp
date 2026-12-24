@@ -199,11 +199,11 @@ QString Installer::saveKey(const QString &device)
             return tr("That drive could not be opened. Try another one.");
         target = mountPoint;
     }
-    QFile file(target + QStringLiteral("/Wild OS recovery key.txt"));
+    QFile file(target + QStringLiteral("/Loomra OS recovery key.txt"));
     QString problem;
     if (file.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
-        const QString text = tr("Wild OS recovery key\r\n\r\n%1\r\n\r\n"
-                                "This unlocks the disk of the computer you installed Wild OS on if its disk "
+        const QString text = tr("Loomra OS recovery key\r\n\r\n%1\r\n\r\n"
+                                "This unlocks the disk of the computer you installed Loomra OS on if its disk "
                                 "password is ever forgotten. Keep it somewhere other than that computer.\r\n")
                                  .arg(m_recoveryKey);
         if (file.write(text.toUtf8()) < 0)

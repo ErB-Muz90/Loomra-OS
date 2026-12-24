@@ -115,8 +115,8 @@
             <translation>Vil du køre %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Denne genvej starter et program og fulgte ikke med Wild OS eller Store. Kør den kun, hvis du ved, hvor den kommer fra.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Denne genvej starter et program og fulgte ikke med Loomra OS eller Store. Kør den kun, hvis du ved, hvor den kommer fra.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 er lavet til en anden type processor, så den kan ikke køre på denne pc. Hent i stedet den version, der er mærket x86_64 eller amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Dette er et program, der ikke fulgte med Wild OS eller Store, og intet har kontrolleret det. Det kan åbne og ændre alle dine filer. Kør det kun, hvis du har tillid til, hvor det kommer fra.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Dette er et program, der ikke fulgte med Loomra OS eller Store, og intet har kontrolleret det. Det kan åbne og ændre alle dine filer. Kør det kun, hvis du har tillid til, hvor det kommer fra.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>oprette en mappe</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS kunne ikke åbne dette.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS kunne ikke åbne dette.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Skriv, hvor genvejen skal pege hen.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS kan ikke finde »%1«. Tjek stavningen, og prøv igen.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS kan ikke finde »%1«. Tjek stavningen, og prøv igen.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Det er ikke et sted, Wild OS kender. Skriv en mappe eller fil som ~/Documents eller en webadresse.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Det er ikke et sted, Loomra OS kender. Skriv en mappe eller fil som ~/Documents eller en webadresse.</translation>
         </message>
         <message>
             <source>make a file</source>

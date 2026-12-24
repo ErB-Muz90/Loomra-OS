@@ -2,11 +2,11 @@
 # Stands in for KDE's systemsettings and kcmshell6. KDE apps and Plasma open
 # those to show a settings module (a notification's Configure button,
 # Spectacle's shortcut settings), which would put KDE's own pages in front
-# of people. Settings knows every KDE module name and opens the Wild OS page
+# of people. Settings knows every KDE module name and opens the Loomra OS page
 # for it, so the module named here goes there instead.
 page=
 # Window rules (KWin's window menu, More actions > Configure special window
-# or application settings) have no Wild OS page: Settings opened on nothing.
+# or application settings) have no Loomra OS page: Settings opened on nothing.
 # KDE's own module edits them, so that one goes to the real kcmshell6.
 case " $* " in
     *" kcm_kwinrules "*)

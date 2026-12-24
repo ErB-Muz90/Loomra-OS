@@ -1275,8 +1275,8 @@
             <translation>স্ক্রোলিং স্ট্রিপ</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Wild OS-এ স্বাগতম। এই কপিটি তৈরির পরে আপডেট বেরিয়েছে, তাই এখনই সেগুলো ইনস্টল করে নেওয়া ভালো। চাইলে পরে এই আইকন থেকেও করতে পারেন।</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Loomra OS-এ স্বাগতম। এই কপিটি তৈরির পরে আপডেট বেরিয়েছে, তাই এখনই সেগুলো ইনস্টল করে নেওয়া ভালো। চাইলে পরে এই আইকন থেকেও করতে পারেন।</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%2-এর মধ্যে %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>অব্যবহৃত মেমরি Wild OS-এ ফিরে যায়</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>অব্যবহৃত মেমরি Loomra OS-এ ফিরে যায়</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Windows প্রস্তুত করা হচ্ছে। প্রস্তুত হলেই আপনার অ্যাপ খুলবে।</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS-এর পরীক্ষা করা Windows ও Office আপডেট ইনস্টল হচ্ছে। শেষ হলে আপনার অ্যাপ স্বাভাবিকভাবে খুলবে।</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS-এর পরীক্ষা করা Windows ও Office আপডেট ইনস্টল হচ্ছে। শেষ হলে আপনার অ্যাপ স্বাভাবিকভাবে খুলবে।</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>ব্লক করা USB ডিভাইস</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>আপনি ঠিক আছে না বলা পর্যন্ত Wild OS নতুন USB ডিভাইস আটকে রাখে। শুধু চেনা ডিভাইসকে অনুমতি দিন।</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>আপনি ঠিক আছে না বলা পর্যন্ত Loomra OS নতুন USB ডিভাইস আটকে রাখে। শুধু চেনা ডিভাইসকে অনুমতি দিন।</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>আপনি হালনাগাদ আছেন</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Wild OS ইনস্টল হলে আপডেট শুরু হবে</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Loomra OS ইনস্টল হলে আপডেট শুরু হবে</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4581,8 +4581,8 @@
             <translation>আপডেট শেষ করতে রিস্টার্ট করুন</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS হালনাগাদ আছে</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS হালনাগাদ আছে</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4593,8 +4593,8 @@
             <translation>এখনও আপডেট পরীক্ষা করা হয়নি</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>আপনার কম্পিউটারে থাকলে Wild OS নিজেকে হালনাগাদ রাখে।</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>আপনার কম্পিউটারে থাকলে Loomra OS নিজেকে হালনাগাদ রাখে।</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>আপডেট বিরতিতে আছে</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS আপডেট নিজে থেকেই ইনস্টল হয়। আপনি কাজ চালিয়ে যেতে পারেন।</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS আপডেট নিজে থেকেই ইনস্টল হয়। আপনি কাজ চালিয়ে যেতে পারেন।</translation>
         </message>
         <message>
             <source>Main and side</source>

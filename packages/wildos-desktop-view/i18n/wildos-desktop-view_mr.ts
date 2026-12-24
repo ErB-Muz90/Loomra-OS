@@ -115,8 +115,8 @@
             <translation>%1 चालवायचे?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>हा शॉर्टकट एक प्रोग्राम सुरू करतो आणि तो Wild OS किंवा Store सोबत आलेला नाही. तो कुठून आला हे माहीत असेल तरच चालवा.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>हा शॉर्टकट एक प्रोग्राम सुरू करतो आणि तो Loomra OS किंवा Store सोबत आलेला नाही. तो कुठून आला हे माहीत असेल तरच चालवा.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 वेगळ्या प्रकारच्या प्रोसेसरसाठी बनवलेले आहे, म्हणून ते या PC वर चालू शकत नाही. त्याऐवजी x86_64 किंवा amd64 असे चिन्हांकित केलेली आवृत्ती डाउनलोड करा.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>हा प्रोग्राम Wild OS किंवा Store सोबत आलेला नाही, आणि त्याची कोणीही तपासणी केलेली नाही. तो तुमच्या कोणत्याही फाइल्स उघडू आणि बदलू शकतो. तो कुठून आला यावर विश्वास असेल तरच चालवा.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>हा प्रोग्राम Loomra OS किंवा Store सोबत आलेला नाही, आणि त्याची कोणीही तपासणी केलेली नाही. तो तुमच्या कोणत्याही फाइल्स उघडू आणि बदलू शकतो. तो कुठून आला यावर विश्वास असेल तरच चालवा.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>फोल्डर तयार करण्यासाठी</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS हे उघडू शकले नाही.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS हे उघडू शकले नाही.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>शॉर्टकट कुठे जावा ते टाइप करा.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ला “%1” सापडत नाही. स्पेलिंग तपासा आणि पुन्हा प्रयत्न करा.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ला “%1” सापडत नाही. स्पेलिंग तपासा आणि पुन्हा प्रयत्न करा.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>ते Wild OS ला माहीत असलेले ठिकाण नाही. ~/Documents सारखा फोल्डर किंवा फाइल, किंवा वेब पत्ता टाइप करा.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>ते Loomra OS ला माहीत असलेले ठिकाण नाही. ~/Documents सारखा फोल्डर किंवा फाइल, किंवा वेब पत्ता टाइप करा.</translation>
         </message>
         <message>
             <source>make a file</source>

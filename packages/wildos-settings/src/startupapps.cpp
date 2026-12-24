@@ -78,7 +78,7 @@ void StartupApps::reload()
     for (auto it = files.cbegin(); it != files.cend(); ++it) {
         KDesktopFile desktop(it.value());
         const KConfigGroup entry = desktop.desktopGroup();
-        // Added from this page: listed even when it is one of Wild OS's own
+        // Added from this page: listed even when it is one of Loomra OS's own
         // apps, which the desktop-part check would otherwise hide.
         const bool added = entry.readEntry(addedKey, false);
         if ((!added && isDesktopPart(it.key(), entry)) || entry.readEntry("Exec").isEmpty() || desktop.readName().isEmpty()) {

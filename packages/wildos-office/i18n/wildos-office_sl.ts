@@ -67,8 +67,8 @@
             <translation>Prazen diapozitiv širokega zaslona, pripravljen za naslov.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Prazna stran A4 s slogi Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Prazna stran A4 s slogi Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

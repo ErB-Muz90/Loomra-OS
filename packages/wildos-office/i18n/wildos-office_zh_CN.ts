@@ -67,8 +67,8 @@
             <translation>一张空的宽屏幻灯片，随时可输入标题。</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>一张采用 Wild OS 样式的空白 A4 页面。</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>一张采用 Loomra OS 样式的空白 A4 页面。</translation>
         </message>
         <message>
             <source>Home</source>

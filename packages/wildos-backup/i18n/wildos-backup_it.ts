@@ -225,8 +225,8 @@
             <translation>Unità esterna</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Questa è una chiavetta di installazione di Wild OS, quindi non può contenere backup.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Questa è una chiavetta di installazione di Loomra OS, quindi non può contenere backup.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>La tua password del backup</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>I tuoi backup sono crittografati con questa password. È salvata nel tuo portachiavi, quindi Backup non te la chiede mai. Ma se perdi il portachiavi, per esempio quando passi a un nuovo PC o reinstalli, ti servirà questa password per riavere i tuoi file. Nessuno può aprire i tuoi backup senza di essa, nemmeno Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>I tuoi backup sono crittografati con questa password. È salvata nel tuo portachiavi, quindi Backup non te la chiede mai. Ma se perdi il portachiavi, per esempio quando passi a un nuovo PC o reinstalli, ti servirà questa password per riavere i tuoi file. Nessuno può aprire i tuoi backup senza di essa, nemmeno Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Il backup è stato interrotto.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Impossibile avviare lo strumento di backup incluso in Wild OS. Installare gli ultimi aggiornamenti potrebbe risolvere il problema.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Impossibile avviare lo strumento di backup incluso in Loomra OS. Installare gli ultimi aggiornamenti potrebbe risolvere il problema.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Richiesta di creare la cartella di Backup sull'unità</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS non può scrivere su questa unità. Usa un'unità formattata per Windows o Mac (exFAT) oppure consenti a Backup di creare la sua cartella.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS non può scrivere su questa unità. Usa un'unità formattata per Windows o Mac (exFAT) oppure consenti a Backup di creare la sua cartella.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

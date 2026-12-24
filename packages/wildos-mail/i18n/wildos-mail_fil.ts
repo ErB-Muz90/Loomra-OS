@@ -104,8 +104,8 @@
             <translation>Naghihintay na mag-sign in ka</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Binabanggit ng page ng Google ang Evolution: iyon ang mail engine kung saan binuo ang Wild OS Mail. Humihingi ang Mail ng access sa mail at calendar mo, at maaari mong bawiin ang access nito sa Google account mo.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Binabanggit ng page ng Google ang Evolution: iyon ang mail engine kung saan binuo ang Loomra OS Mail. Humihingi ang Mail ng access sa mail at calendar mo, at maaari mong bawiin ang access nito sa Google account mo.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Binuksan namin ang sign-in page ng Microsoft sa browser mo. Mag-sign in doon at payagan ang access, pagkatapos ay bumalik dito.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Humihingi ang Mail ng access sa mail, mga calendar, mga contact at mga gawain mo. Hindi kailanman nakikita ng Wild OS ang password mo, at maaari mong bawiin ang access ng Mail sa Microsoft account mo.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Humihingi ang Mail ng access sa mail, mga calendar, mga contact at mga gawain mo. Hindi kailanman nakikita ng Loomra OS ang password mo, at maaari mong bawiin ang access ng Mail sa Microsoft account mo.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Hindi namin matukoy mula sa %1, kaya pumili ng isa. Nilalaktawan ng mga address na kilala namin ang hakbang na ito at dumidiretso sa pag-sign in.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Magsa-sign in ka sa sariling page ng provider mo sa isang secure na window, kaya hindi kailanman nakikita ng Wild OS ang password mo. Maaari mong alisin ang access anumang oras.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Magsa-sign in ka sa sariling page ng provider mo sa isang secure na window, kaya hindi kailanman nakikita ng Loomra OS ang password mo. Maaari mong alisin ang access anumang oras.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Binuksan namin ang sign-in page ng Google sa browser mo. Mag-sign in doon at payagan ang access sa mga calendar at contact mo, pagkatapos ay bumalik dito.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Ang Google address mo. Bubukas sa browser mo ang sariling page ng Google para mag-sign in; hindi kailanman nakikita ng Wild OS ang password mo.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Ang Google address mo. Bubukas sa browser mo ang sariling page ng Google para mag-sign in; hindi kailanman nakikita ng Loomra OS ang password mo.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>Hindi masimulan ng Mail ang account na ito. Isara ang Mail at buksan itong muli.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Kailangan ulit ng Wild OS Mail ang password mo.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Kailangan ulit ng Loomra OS Mail ang password mo.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>Na-save sa Outbox. Ipapadala ito kapag online ka ulit.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Dalhin ang mail mo sa Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Dalhin ang mail mo sa Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ ay nabasa noong %4.</translation>
             <translation>Mga lagda para sa bawat account, at kung paano nagsisimula ang mga bagong mensahe</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Ilipat ang mail, mga contact at kalendaryo papasok at palabas ng Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Ilipat ang mail, mga contact at kalendaryo papasok at palabas ng Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ ay nabasa noong %4.</translation>
             <translation>Theme</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Maaaring manatiling maliwanag o madilim ang Mail, anuman ang gamit ng Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Maaaring manatiling maliwanag o madilim ang Mail, anuman ang gamit ng Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Sundin ang Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Sundin ang Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

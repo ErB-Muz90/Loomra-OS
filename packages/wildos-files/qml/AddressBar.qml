@@ -41,7 +41,7 @@ FocusScope {
             finish();
             view.focusContent();
         } else {
-            view.showMessage(qsTr("Wild OS cannot find “%1”. Check the spelling and try again.").arg(text));
+            view.showMessage(qsTr("Loomra OS cannot find “%1”. Check the spelling and try again.").arg(text));
         }
     }
 

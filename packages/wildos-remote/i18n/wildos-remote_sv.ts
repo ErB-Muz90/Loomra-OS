@@ -1433,8 +1433,8 @@
             <translation>Namn</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS-laptop</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS-laptop</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Spara i min nyckelring</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Din nyckelring är låst med ditt Wild OS-lösenord, så sparade lösenord kan bara läsas medan du är inloggad. Inget sparas förrän Windows godtar det.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Din nyckelring är låst med ditt Loomra OS-lösenord, så sparade lösenord kan bara läsas medan du är inloggad. Inget sparas förrän Windows godtar det.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Spara i min nyckelring</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Din nyckelring är låst med ditt Wild OS-lösenord, så sparade lösenord kan bara läsas medan du är inloggad. Inget sparas förrän servern godtar det.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Din nyckelring är låst med ditt Loomra OS-lösenord, så sparade lösenord kan bara läsas medan du är inloggad. Inget sparas förrän servern godtar det.</translation>
         </message>
         <message>
             <source>Cancel</source>

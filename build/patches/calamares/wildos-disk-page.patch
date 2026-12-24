@@ -1,4 +1,4 @@
-Description: The "Where should Wild OS go?" page and the disk editor of the Wild OS design
+Description: The "Where should Loomra OS go?" page and the disk editor of the Loomra OS design
  The partition module's pages are widgets, so the design is built here
  rather than in QML.
  .
@@ -14,7 +14,7 @@ Description: The "Where should Wild OS go?" page and the disk editor of the Wild
     X GB of its space" and the disk's name and size under it. "Replace a
     partition" is not offered. Alongside is the first choice when possible.
     The wording names the system found ("Install alongside Windows",
-    "Replace Windows with Wild OS"). An earlier Wild OS install, which
+    "Replace Windows with Loomra OS"). An earlier Loomra OS install, which
     os-prober cannot see (encrypted, or in a Btrfs subvolume), is found by
     its partition names and named on the page too.
   * alongsideBlocked in global storage (from the installer's own checks:
@@ -39,7 +39,7 @@ Description: The "Where should Wild OS go?" page and the disk editor of the Wild
  .
  BIOS computers: no boot loader menu on the cards (GRUB goes on the disk
  being installed to). Installing alongside on an MBR disk whose primary
- partitions would run out puts Wild OS in a new extended partition. The
+ partitions would run out puts Loomra OS in a new extended partition. The
  disk editor adds a 1 MiB bios_grub partition with the system partition on
  a GPT disk, and refuses a /boot it cannot fit on a full MBR disk.
  .
@@ -47,17 +47,17 @@ Description: The "Where should Wild OS go?" page and the disk editor of the Wild
  PartitionPage for "Something else":
   * A colour-coded map of the disk and a list of its partitions with plain
     names ("Windows (C:)", "Your files (Home)", "Swap") tagged Keep as is or
-    New; a side panel with role buttons (Wild OS system, Your files, Swap,
+    New; a side panel with role buttons (Loomra OS system, Your files, Swap,
     Shared with Windows, Don't use), a size slider and field for new
     partitions, Encrypt and Erase and format switches, and the device path
     in small monospace; a live "Will erase / will create" summary; "Undo all
     changes"; Add partition and Delete. The system role adds its 1 GB
     unencrypted start-up partition (/boot) itself, and on a UEFI computer an
     EFI system partition when the disk has none. A disk with no partition
-    table gets GPT, so a brand new disk has free space to add partitions in. Continue needs a Wild OS
+    table gets GPT, so a brand new disk has free space to add partitions in. Continue needs a Loomra OS
     system partition and a role for every new partition. Kept partitions
     only get a mount point; anything erased is made again from scratch.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/src/libcalamaresui/widgets/PrettyRadioButton.cpp
@@ -214,7 +214,7 @@ Forwarded: no
              if ( !m_manualPartitionPage )
              {
 -                m_manualPartitionPage = new PartitionPage( m_core, *m_config );
-+                // Wild OS: the plain-language editor instead of PartitionPage.
++                // Loomra OS: the plain-language editor instead of PartitionPage.
 +                m_manualPartitionPage = new DiskEditorPage( m_core, *m_config );
 +                connect( m_manualPartitionPage,
 +                         &DiskEditorPage::nextStatusChanged,
@@ -414,7 +414,7 @@ Forwarded: no
 +            {
 +                return { Calamares::job_ptr( new StopJob(
 +                    tr( "None of the new partitions can be encrypted. Go back and turn off encryption, "
-+                        "or make a new Wild OS system partition.",
++                        "or make a new Loomra OS system partition.",
 +                        "@info" ) ) ) };
 +            }
 +            cDebug() << "Encrypting" << count << "new partitions the disk editor left unencrypted";
@@ -508,7 +508,7 @@ Forwarded: no
      m_messageLabel->setWordWrap( true );
 -    m_messageLabel->hide();
 +
-+    // The page follows the Wild OS design: a title, a line about what is on
++    // The page follows the Loomra OS design: a title, a line about what is on
 +    // the disk, the choices as cards and the encryption card. The before and
 +    // after previews stay alive out of sight, because the "before" bars carry
 +    // the selection that Alongside shrinks; the splitter moves into the
@@ -692,7 +692,7 @@ Forwarded: no
              m_core->resizePartition( dev, candidate, firstSector, newLastSector );
 +
 +            // An MBR disk holds four primary partitions. BIOS Windows often
-+            // uses three already, and Wild OS needs two (/boot and /), so
++            // uses three already, and Loomra OS needs two (/boot and /), so
 +            // there they go inside a new extended partition instead.
 +            PartitionNode* parent = candidate->parent();
 +            PartitionRole role = candidate->roles();
@@ -767,7 +767,7 @@ Forwarded: no
 -        {
 -            layout->addWidget( createBootloaderPanel() );
 -        }
-+        // No boot loader menu: on BIOS computers GRUB goes on the disk Wild OS
++        // No boot loader menu: on BIOS computers GRUB goes on the disk Loomra OS
 +        // is installed to (see onLeave()).
  
 -        connect( m_afterPartitionSplitterWidget,
@@ -806,7 +806,7 @@ Forwarded: no
 -        {
 -            layout->addWidget( createBootloaderPanel() );
 -        }
-+        // No boot loader menu: on BIOS computers GRUB goes on the disk Wild OS
++        // No boot loader menu: on BIOS computers GRUB goes on the disk Loomra OS
 +        // is installed to (see onLeave()).
  
          m_previewAfterFrame->show();
@@ -824,7 +824,7 @@ Forwarded: no
 -        cDebug() << "No partitions available for replace-action.";
 -        force_uncheck( m_grp, m_replaceButton );
 -    }
-+    // Wild OS offers three choices; replacing one partition is done with
++    // Loomra OS offers three choices; replacing one partition is done with
 +    // "Something else".
 +    Q_UNUSED( atLeastOneCanBeReplaced )
 +    force_uncheck( m_grp, m_replaceButton );
@@ -1040,7 +1040,7 @@ Forwarded: no
  
 -void
 -ChoicePage::updateActionDescriptionsTr()
-+/** @brief Whether @p device holds an earlier Wild OS install
++/** @brief Whether @p device holds an earlier Loomra OS install
 + *
 + * os-prober never reports one: its root is encrypted, and even without
 + * encryption the system sits in a Btrfs subvolume os-prober does not look
@@ -1250,7 +1250,7 @@ Forwarded: no
 @@ -0,0 +1,1381 @@
 +/* === This file is part of Calamares - <https://calamares.io> ===
 + *
-+ *   SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
++ *   SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 + *   SPDX-License-Identifier: GPL-3.0-or-later
 + *
 + *   Calamares is Free Software: see the License-Identifier above.
@@ -1687,7 +1687,7 @@ Forwarded: no
 +    roleLayout->addWidget( useFor );
 +    auto* chips = new QGridLayout;
 +    chips->setSpacing( 6 );
-+    const QStringList roleNames { tr( "Wild OS system" ), tr( "Your files" ), tr( "Swap" ),
++    const QStringList roleNames { tr( "Loomra OS system" ), tr( "Your files" ), tr( "Swap" ),
 +                                  tr( "Shared with Windows" ), tr( "Don't use" ) };
 +    for ( int i = 0; i < pickableRoles.count(); ++i )
 +    {
@@ -1894,11 +1894,11 @@ Forwarded: no
 +    const bool small = p->capacity() < 3 * GB;
 +    if ( role == "system" )
 +    {
-+        return tr( "Wild OS system" );
++        return tr( "Loomra OS system" );
 +    }
 +    if ( role == "boot" )
 +    {
-+        return tr( "Wild OS start-up files" );
++        return tr( "Loomra OS start-up files" );
 +    }
 +    if ( role == "biosboot" )
 +    {
@@ -1918,8 +1918,8 @@ Forwarded: no
 +    }
 +    if ( role == "esp" )
 +    {
-+        // One made here is for Wild OS alone; the one already on the disk
-+        // is usually Windows', and Wild OS starts from it too.
++        // One made here is for Loomra OS alone; the one already on the disk
++        // is usually Windows', and Loomra OS starts from it too.
 +        return isPartitionNew( p ) || m_windowsPath.isEmpty() ? tr( "EFI start-up files" )
 +                                                               : tr( "Windows start-up files" );
 +    }
@@ -2058,7 +2058,7 @@ Forwarded: no
 +            }
 +            else if ( fs->type() == FileSystem::Unknown || fs->type() == FileSystem::Unformatted )
 +            {
-+                fsName = tr( "no file system Wild OS knows" );
++                fsName = tr( "no file system Loomra OS knows" );
 +            }
 +            e.detail = encrypted ? tr( "%1, encrypted" ).arg( fsName ) : fsName;
 +        }
@@ -2082,7 +2082,7 @@ Forwarded: no
 +        }
 +    }
 +
-+    // The existing EFI system partition is where Wild OS starts from too.
++    // The existing EFI system partition is where Loomra OS starts from too.
 +    if ( PartUtils::isEfiSystem() )
 +    {
 +        const QString espMount
@@ -2176,17 +2176,17 @@ Forwarded: no
 +    m_panelNote->setVisible( fixed || sel->role.isEmpty() );
 +    if ( sel->role == "esp" )
 +    {
-+        m_panelNote->setText( tr( "Windows and Wild OS both start from here. Wild OS adds its own start-up "
++        m_panelNote->setText( tr( "Windows and Loomra OS both start from here. Loomra OS adds its own start-up "
 +                                  "entry and changes nothing else." ) );
 +    }
 +    else if ( sel->role == "biosboot" )
 +    {
-+        m_panelNote->setText( tr( "Made with the Wild OS system partition on this BIOS computer. The start-up "
++        m_panelNote->setText( tr( "Made with the Loomra OS system partition on this BIOS computer. The start-up "
 +                                  "program keeps a part of itself here." ) );
 +    }
 +    else if ( sel->role == "boot" )
 +    {
-+        m_panelNote->setText( tr( "Made with the Wild OS system partition. It holds what the computer needs "
++        m_panelNote->setText( tr( "Made with the Loomra OS system partition. It holds what the computer needs "
 +                                  "before the disk password is typed, so it is never encrypted." ) );
 +    }
 +    else if ( sel->role == "windows" )
@@ -2634,7 +2634,7 @@ Forwarded: no
 @@ -0,0 +1,116 @@
 +/* === This file is part of Calamares - <https://calamares.io> ===
 + *
-+ *   SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
++ *   SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 + *   SPDX-License-Identifier: GPL-3.0-or-later
 + *
 + *   Calamares is Free Software: see the License-Identifier above.
@@ -2663,12 +2663,12 @@ Forwarded: no
 +/** @brief The "Something else" page in plain language
 + *
 + * A colour-coded map of the disk and a list of its partitions, each with
-+ * a role people understand (Wild OS system, Your files, Swap, Shared with
++ * a role people understand (Loomra OS system, Your files, Swap, Shared with
 + * Windows, Don't use) instead of mount points and file systems. The panel
 + * at the side changes the selected partition: its role, its size (new
 + * partitions), encryption and whether it is erased. Encrypted partitions get
 + * the disk password from the Encryption page (see EncryptWidget). A summary
-+ * says what will be erased and created. Continue needs a Wild OS system
++ * says what will be erased and created. Continue needs a Loomra OS system
 + * partition and a role for every new partition.
 + *
 + * It replaces PartitionPage for the manual choice, with the same calls.
@@ -2683,7 +2683,7 @@ Forwarded: no
 +    int selectedDeviceIndex();
 +    void selectDeviceByIndex( int index );
 +
-+    /// Every partition has a role and there is a Wild OS system partition
++    /// Every partition has a role and there is a Loomra OS system partition
 +    bool isComplete() const;
 +    /// Sets the boot loader target and stores the plan for the summary page
 +    void onLeave();

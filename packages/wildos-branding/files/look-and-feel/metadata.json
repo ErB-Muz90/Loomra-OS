@@ -4,16 +4,16 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
         "Category": "",
         "Description": "Dark glass, Albert Sans and a floating taskbar",
         "Id": "org.wildos.desktop",
         "License": "GPL-3.0-or-later",
-        "Name": "Wild OS",
+        "Name": "Loomra OS",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-APIVersion": "2"
 }

@@ -2,5 +2,5 @@
 # and a home in /run, so it starts clean on every boot. console because
 # Kicksecure's console lockdown lets nobody else sign in, SDDM autologin
 # included.
-u wildos-setup - "Wild OS setup" /run/wildos-setup /usr/sbin/nologin
+u wildos-setup - "Loomra OS setup" /run/wildos-setup /usr/sbin/nologin
 m wildos-setup console

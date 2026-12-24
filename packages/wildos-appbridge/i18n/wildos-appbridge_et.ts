@@ -16,12 +16,12 @@
             <translation>Vaba ruumi pole piisavalt. Vaja on %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS ei saanud kirjutada sinu kodukausta kausta Applications.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS ei saanud kirjutada sinu kodukausta kausta Applications.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS ei saanud seda Starti lisada.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS ei saanud seda Starti lisada.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>See fail pole Windowsi programm või on rikutud. Kontrolli, kust see pärit on, ja laadi uuesti alla.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Sellel arvutil on Windows 11 Home, mis ei saa Wild OS-is veel Windowsi rakendusi käitada. Microsofti uuendus Windows 11 Pro peale kasutab selle arvuti litsentsi, või kasuta Wild OS-i versiooni või Office'i veebis.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Sellel arvutil on Windows 11 Home, mis ei saa Loomra OS-is veel Windowsi rakendusi käitada. Microsofti uuendus Windows 11 Pro peale kasutab selle arvuti litsentsi, või kasuta Loomra OS-i versiooni või Office'i veebis.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Ei pruugi päris laitmatult töötada</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Ei tööta Wild OS-is</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Ei tööta Loomra OS-is</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Pole veel testitud</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS on seda rakendust testinud</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS on seda rakendust testinud</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>See ei saa sellel arvutil töötada</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS pole seda rakendust veel testinud</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS pole seda rakendust veel testinud</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Installi ainult usaldusväärseid rakendusi</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 töötab kõige paremini Wild OS-i rakendusena. Kõned, ekraani jagamine ja teatised töötavad natiivselt ning see käivitub kohe, ilma Windowsi režiimita.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 töötab kõige paremini Loomra OS-i rakendusena. Kõned, ekraani jagamine ja teatised töötavad natiivselt ning see käivitub kohe, ilma Windowsi režiimita.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Installi %1 Wild OS-i rakendusena (soovitatav)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Installi %1 Loomra OS-i rakendusena (soovitatav)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 on tehtud teist tüüpi protsessorile, seega ei saa see sellel arvutil töötada. Laadi selle asemel alla versioon, millel on märge x86_64 või amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>See arvuti on turvasättena seadistatud nii, et programmid ei saa sinu kodukaustast käivituda. Wild OS ei lähe sellest mööda. Installi rakendused Store'ist või küsi selle arvuti haldajalt.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>See arvuti on turvasättena seadistatud nii, et programmid ei saa sinu kodukaustast käivituda. Loomra OS ei lähe sellest mööda. Installi rakendused Store'ist või küsi selle arvuti haldajalt.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

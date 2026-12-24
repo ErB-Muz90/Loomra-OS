@@ -26,7 +26,7 @@ class TermLinkLines;
 //   whole of it is underlined under the pointer, and it copies whole.
 //
 //   A link a program marked (OSC 8), whose text need not be an address.
-//   The emulator Wild OS ships draws and opens those itself and says where
+//   The emulator Loomra OS ships draws and opens those itself and says where
 //   one goes through hyperlinkAt(); with an emulator that cannot, they
 //   stay plain text.
 //

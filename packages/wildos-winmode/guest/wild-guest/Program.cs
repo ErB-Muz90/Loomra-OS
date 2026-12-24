@@ -2,8 +2,8 @@ using System;
 using System.ServiceProcess;
 using System.Threading;
 
-[assembly: System.Reflection.AssemblyTitle("Wild OS guest helper")]
-[assembly: System.Reflection.AssemblyProduct("Wild OS")]
+[assembly: System.Reflection.AssemblyTitle("Loomra OS guest helper")]
+[assembly: System.Reflection.AssemblyProduct("Loomra OS")]
 [assembly: System.Reflection.AssemblyVersion("1.0.0.0")]
 
 namespace WildOS.Guest

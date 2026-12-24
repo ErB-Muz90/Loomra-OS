@@ -1,7 +1,7 @@
 #!/usr/bin/make -f
 export DH_VERBOSE = 0
 # Debian's Rust is older than some of the crates' newest releases need;
-# the Cargo.lock files Wild OS keeps beside this pin versions it can build.
+# the Cargo.lock files Loomra OS keeps beside this pin versions it can build.
 export CARGO_HOME = $(CURDIR)/debian/cargo-home
 
 %:
@@ -11,7 +11,7 @@ override_dh_auto_configure:
 	dh_auto_configure -- -DENABLE_FCITX=ON -DENABLE_IBUS=OFF
 
 # Only the engine, its data and its icon. The Qt 5 settings window is
-# built (the project builds it unconditionally) but not shipped: Wild OS
+# built (the project builds it unconditionally) but not shipped: Loomra OS
 # offers Avro Phonetic, OpenBangla's default layout.
 override_dh_auto_install:
 	dh_auto_install

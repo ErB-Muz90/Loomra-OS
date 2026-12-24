@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nerado „%1“. Patikrinkite rašybą ir bandykite dar kartą.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nerado „%1“. Patikrinkite rašybą ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Disko nebėra prijungto.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Failai formatuoja tik išimamuosius diskus, niekada to, iš kurio veikia Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Failai formatuoja tik išimamuosius diskus, niekada to, iš kurio veikia Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Šio disko vaizdo nepavyko atidaryti. Patikrinkite, ar galite jį skaityti, ir bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Šio disko vaizdo nepavyko atidaryti. Jis gali būti sugadintas arba tokio disko vaizdo Wild OS perskaityti negali.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Šio disko vaizdo nepavyko atidaryti. Jis gali būti sugadintas arba tokio disko vaizdo Loomra OS perskaityti negali.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 neturi bendrinamo aplanko pavadinimu %2. Patikrinkite pavadinimą ir bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 bendrina failus tik per SMB1, seną ir nebesaugų būdą, todėl Wild OS jo nenaudoja. Įjunkite SMB2 arba SMB3 įrenginio nustatymuose ir bandykite dar kartą.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 bendrina failus tik per SMB1, seną ir nebesaugų būdą, todėl Loomra OS jo nenaudoja. Įjunkite SMB2 arba SMB3 įrenginio nustatymuose ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Vykdyti %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ši nuoroda paleidžia programą, kuri nebuvo pateikta su Wild OS ar Store. Vykdykite tik jei žinote, iš kur ji.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ši nuoroda paleidžia programą, kuri nebuvo pateikta su Loomra OS ar Store. Vykdykite tik jei žinote, iš kur ji.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Elemento nebėra. Jis galėjo būti perkeltas arba ištrintas.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS nepavyko: %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS nepavyko: %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 sukurta kitokio tipo procesoriui, todėl šiame kompiuteryje negali veikti. Vietoj to atsisiųskite versiją, pažymėtą x86_64 arba amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Tai programa, kuri nebuvo pateikta su Wild OS ar Store ir kurios niekas netikrino. Ji gali atidaryti ir keisti bet kuriuos jūsų failus. Vykdykite tik jei pasitikite jos kilme.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Tai programa, kuri nebuvo pateikta su Loomra OS ar Store ir kurios niekas netikrino. Ji gali atidaryti ir keisti bet kuriuos jūsų failus. Vykdykite tik jei pasitikite jos kilme.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Ištrintų elementų šiukšlinėje nebėra, todėl jų grąžinti negalima.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS šio atidaryti nepavyko.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS šio atidaryti nepavyko.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Įveskite, kur turėtų vesti nuoroda.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nerado „%1“. Patikrinkite rašybą ir bandykite dar kartą.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nerado „%1“. Patikrinkite rašybą ir bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS tokios vietos nežino. Įveskite aplanką ar failą, pavyzdžiui, ~/Documents, arba žiniatinklio adresą.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS tokios vietos nežino. Įveskite aplanką ar failą, pavyzdžiui, ~/Documents, arba žiniatinklio adresą.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Atidaryti saugioje dėžėje?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 atskirai nuo jūsų failų ir tinklo, be garso ir kameros. Viskas, ką jis įrašo, dingsta jį uždarius. Tai sustabdo daugumą žalos, bet programa, sukurta pulti pačią Wild OS, vis tiek galėtų ištrūkti.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 atskirai nuo jūsų failų ir tinklo, be garso ir kameros. Viskas, ką jis įrašo, dingsta jį uždarius. Tai sustabdo daugumą žalos, bet programa, sukurta pulti pačią Loomra OS, vis tiek galėtų ištrūkti.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1177,8 +1177,8 @@
             <translation>Failai</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Failai formatuoja tik išimamuosius diskus, pavyzdžiui, USB laikmenas ir SD korteles, niekada to, iš kurio veikia Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Failai formatuoja tik išimamuosius diskus, pavyzdžiui, USB laikmenas ir SD korteles, niekada to, iš kurio veikia Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1469,8 +1469,8 @@
             <translation>Formatuoti šį diską (%1)?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Šiame diske (%1) nėra nieko, ką Wild OS galėtų perskaityti, todėl prieš naudojant jį reikia formatuoti. Formatuojant ištrinama viskas, kas jame yra.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Šiame diske (%1) nėra nieko, ką Loomra OS galėtų perskaityti, todėl prieš naudojant jį reikia formatuoti. Formatuojant ištrinama viskas, kas jame yra.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1947,8 +1947,8 @@
             <translation>Šis aplankas yra diske, kurį galima atjungti. Bet kas, prijungęs jį prie kito kompiuterio, gali atidaryti šiuos failus.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Šie aplankai priklauso Wild OS. Galite apsidairyti, bet pakeisti juos gali tik administratorius.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Šie aplankai priklauso Loomra OS. Galite apsidairyti, bet pakeisti juos gali tik administratorius.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2035,16 +2035,16 @@
             <translation>Tai failas, o ne aplankas.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS šio aplanko atidaryti nepavyko.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS šio aplanko atidaryti nepavyko.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Administratorius</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Atidarėte šį aplanką kaip administratorius. Viskas, ką čia pakeisite, keičia pačią Wild OS, todėl būkite atsargūs.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Atidarėte šį aplanką kaip administratorius. Viskas, ką čia pakeisite, keičia pačią Loomra OS, todėl būkite atsargūs.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2706,12 +2706,12 @@
             <translation>Siųsti į netoliese esantį kompiuterį</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Šiame tinkle esantys Wild OS kompiuteriai, nesusieti su šiuo. Kitas kompiuteris paklausia, prieš ką nors priimdamas.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Šiame tinkle esantys Loomra OS kompiuteriai, nesusieti su šiuo. Kitas kompiuteris paklausia, prieš ką nors priimdamas.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Ieškoma netoliese esančių kompiuterių. Juose turi būti Wild OS, o šis tinklas abiejuose pažymėtas kaip Privatusis.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Ieškoma netoliese esančių kompiuterių. Juose turi būti Loomra OS, o šis tinklas abiejuose pažymėtas kaip Privatusis.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3579,8 +3579,8 @@
             <translation>Šis skaitmeninis parašas tinkamas.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Šis skaitmeninis parašas negalioja. Failas galėjo būti pakeistas po pasirašymo arba Wild OS nepasitiki pasirašiusiuoju.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Šis skaitmeninis parašas negalioja. Failas galėjo būti pakeistas po pasirašymo arba Loomra OS nepasitiki pasirašiusiuoju.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3595,8 +3595,8 @@
             <translation>Pasirašymo laikas</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Patikrinta pagal sertifikavimo institucijas, kuriomis pasitiki Wild OS, neprisijungus prie interneto, todėl vėliau atšauktas sertifikatas neaptinkamas.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Patikrinta pagal sertifikavimo institucijas, kuriomis pasitiki Loomra OS, neprisijungus prie interneto, todėl vėliau atšauktas sertifikatas neaptinkamas.</translation>
         </message>
     </context>
     <context>
@@ -3761,8 +3761,8 @@
             <translation>Į</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS čia nepavyko sukurti %1. Patikrinkite, ar yra vietos ir ar galite įrašyti į šį aplanką.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS čia nepavyko sukurti %1. Patikrinkite, ar yra vietos ir ar galite įrašyti į šį aplanką.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

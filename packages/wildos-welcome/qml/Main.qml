@@ -40,7 +40,7 @@ Window {
     visibility: windowed ? Window.Windowed : Window.FullScreen
     flags: windowed ? Qt.Window : (Qt.Window | Qt.FramelessWindowHint)
     color: UI.Style.lakeNavy
-    title: qsTr("Welcome to Wild OS")
+    title: qsTr("Welcome to Loomra OS")
 
     // Nothing may close the setup session but finishing it: the session
     // ends with this window, and SDDM would only start it again.
@@ -79,7 +79,7 @@ Window {
                 });
             } catch (error) {
                 console.warn("Finishing setup failed:", error);
-                FirstBoot.fail(qsTr("Wild OS could not finish setting up. Restart the computer to try again."));
+                FirstBoot.fail(qsTr("Loomra OS could not finish setting up. Restart the computer to try again."));
             }
         } else {
             if (windows.length > 0) {

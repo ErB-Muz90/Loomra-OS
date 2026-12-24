@@ -21,7 +21,7 @@ class FrozenImages;
 class Grabber;
 class KNotification;
 
-// Wild OS Capture (AppCapture.dc), on Print Screen and Win+Shift+S: the
+// Loomra OS Capture (AppCapture.dc), on Print Screen and Win+Shift+S: the
 // screen freezes under a dimmed layer with the Capture toolbar (Screenshot
 // or Record; area, window, full screen or freeform; a delay). A screenshot
 // goes to the clipboard and to Pictures/Screenshots, then a notification

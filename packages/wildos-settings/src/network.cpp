@@ -387,7 +387,7 @@ QVariantMap NetworkSettings::readCurrent()
 
     const QStringList dnsEntries = NetShared::profileDns(p, QStringLiteral("ipv4")) + NetShared::profileDns(p, QStringLiteral("ipv6"));
     const QString dns = NetShared::dnsChoice(NetShared::profileDnsAddresses(p), ipv4.value(QStringLiteral("ignore-auto-dns")).toBool());
-    // connection.dns-over-tls: 2 is "yes"; 1, opportunistic (Wild OS's
+    // connection.dns-over-tls: 2 is "yes"; 1, opportunistic (Loomra OS's
     // default), encrypts wherever the network allows it.
     const bool tls = c.value(QStringLiteral("dns-over-tls"), -1).toInt() >= 1;
     current.insert(QStringLiteral("dns"), dns);
@@ -584,7 +584,7 @@ void NetworkSettings::setAddress(bool automatic, const QString &address, const Q
         settings << QStringLiteral("ipv4.method") << QStringLiteral("manual") << QStringLiteral("ipv4.addresses")
                  << address.trimmed() + QLatin1Char('/') + QString::number(prefixFromMask(mask)) << QStringLiteral("ipv4.gateway") << gateway.trimmed();
         // A manual address gets no DNS servers from the network, so a
-        // network that was taking them uses Wild OS's default instead.
+        // network that was taking them uses Loomra OS's default instead.
         if (m_current.value(QStringLiteral("dns")).toString() == QLatin1String("automatic")) {
             settings << NetShared::dnsModifyArgs(QStringLiteral("quad9"), {}, true, false, true);
         }
@@ -674,7 +674,7 @@ void NetworkSettings::setKillSwitch(bool on)
         if (code == 126 || code == 127) {
             Q_EMIT failed(tr("The kill switch was not changed"), tr("The password was not given."));
         } else if (code != 0) {
-            Q_EMIT failed(tr("The kill switch was not changed"), tr("Wild OS could not change it. Try again."));
+            Q_EMIT failed(tr("The kill switch was not changed"), tr("Loomra OS could not change it. Try again."));
         }
         // Whatever happened, the switch shows the file again.
         Q_EMIT killSwitchChanged();
@@ -741,7 +741,7 @@ void NetworkSettings::addWireGuard(const QVariantMap &details)
     QTemporaryDir dir;
     QFile file(dir.filePath(QStringLiteral("typed.conf")));
     if (!dir.isValid() || !file.open(QIODevice::WriteOnly)) {
-        Q_EMIT failed(tr("The VPN was not added"), tr("Wild OS could not write its details down. Try again."));
+        Q_EMIT failed(tr("The VPN was not added"), tr("Loomra OS could not write its details down. Try again."));
         return;
     }
     file.setPermissions(QFileDevice::ReadOwner | QFileDevice::WriteOwner);

@@ -195,7 +195,7 @@ void Setup::makeFolderAsAdmin(const QString &mountPoint)
         // pkexec's own codes: 126 when the person said no, 127 when polkit
         // wouldn't ask.
         if (code == 126 || code == 127) {
-            failed(tr("Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder."));
+            failed(tr("Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder."));
             return;
         }
         QString reason = why.section(QLatin1Char('\n'), -1).remove(QStringLiteral("make-folder: "));
@@ -206,7 +206,7 @@ void Setup::makeFolderAsAdmin(const QString &mountPoint)
         if (error == QProcess::FailedToStart) {
             process->deleteLater();
             m_shown.clear();
-            failed(tr("Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder."));
+            failed(tr("Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder."));
         }
     });
     process->start(QStringLiteral("pkexec"), {Paths::folderHelper(), mountPoint});

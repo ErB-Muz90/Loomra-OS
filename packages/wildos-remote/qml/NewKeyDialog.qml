@@ -34,7 +34,7 @@ UI.Dialog {
     UI.TextField {
         id: label
         Layout.fillWidth: true
-        placeholderText: qsTr("Wild OS laptop")
+        placeholderText: qsTr("Loomra OS laptop")
     }
     UI.Label {
         Layout.topMargin: 6

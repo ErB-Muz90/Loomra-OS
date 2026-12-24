@@ -46,7 +46,7 @@ bool hasStyle(const QString &name)
 }
 
 // Light or dark goes by the window colour of the scheme applied, the rule
-// the Wild OS apps and the Kvantum theme use: the scheme's name is only a
+// the Loomra OS apps and the Kvantum theme use: the scheme's name is only a
 // label, and can be missing while its colours are there.
 bool schemeIsLight(const KSharedConfigPtr &globals)
 {
@@ -102,7 +102,7 @@ public:
     }
 
     // Applying a colour scheme copies its colours into the user's own
-    // kdeglobals, so an update that changes a Wild OS scheme (design v3 took
+    // kdeglobals, so an update that changes a Loomra OS scheme (design v3 took
     // them from navy to neutral grey) never reaches anyone who applied it
     // before. plasma-apply-colorscheme will not reapply the scheme already
     // set, so when the user's window colour no longer matches the installed
@@ -243,7 +243,7 @@ public:
     }
 
     // Fluent draws its small action and panel glyphs in one colour per
-    // variant, so the Wild OS icons come as a light and a dark theme on the
+    // variant, so the Loomra OS icons come as a light and a dark theme on the
     // matching Fluent one and swap with the scheme. High contrast is dark.
     // Icons someone picked themselves are left alone. A folder colour from
     // Settings > Colours is a small theme named after the light or dark one
@@ -318,7 +318,7 @@ public:
 private:
     // As Settings does it: the tool resets the accent key, so the accent
     // goes back on afterwards with the tool's own accent option, and then
-    // the key Wild OS widgets read.
+    // the key Loomra OS widgets read.
     void apply(const QString &scheme, const QString &accent)
     {
         m_applying = true;

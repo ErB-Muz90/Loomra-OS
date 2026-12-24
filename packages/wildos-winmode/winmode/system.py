@@ -131,7 +131,7 @@ XML = """
 """
 
 LAUNCH_HOLD = "launch"
-# An installer Wild OS started is still at work in Windows, perhaps with no
+# An installer Loomra OS started is still at work in Windows, perhaps with no
 # window on screen (an online installer fetching the rest, the moment
 # between its stages): Windows is not paused, saved or shut down under it.
 # The agent renews it while the installer runs; a hold it stops renewing
@@ -153,7 +153,7 @@ WINDOW_LIST_HOLD = "window list"
 # A wild-guest that never reports must not keep Windows awake for good.
 WINDOW_LIST_WAIT = 600
 # Resume, Start, Restart and Shut down from the taskbar's panel, and keep
-# (saved to disk as Wild OS shuts down, signs out or restarts, board 9.9).
+# (saved to disk as Loomra OS shuts down, signs out or restarts, board 9.9).
 POWER_HOLD = "power"
 POWER_ACTIONS = ("resume", "start", "restart", "shutdown", "keep")
 # How long a clean Windows shutdown may take before Windows is switched
@@ -218,7 +218,7 @@ def app_problems_script(since_ms):
     """PowerShell listing the Windows programs that stopped responding (event
     1002) or crashed (1000) since `since_ms` (Unix ms), one per line:
     ms|id|program|module, oldest first. Windows keeps the why there, and a
-    problem report only sees Wild OS's own log."""
+    problem report only sees Loomra OS's own log."""
     since_ms = max(0, int(since_ms))
     return ("$since = [DateTimeOffset]::FromUnixTimeMilliseconds(%d).UtcDateTime.ToLocalTime(); "
             "Get-WinEvent -FilterHashtable @{LogName='Application'; Id=1000,1002; StartTime=$since} "
@@ -267,7 +267,7 @@ def has_virtiofs(xml):
 def drop_virtiofs(xml):
     """The definition without its virtiofs shared folders, and without the
     shared memory backing that only virtiofs needed (it kept Windows'
-    memory from going back to Wild OS)."""
+    memory from going back to Loomra OS)."""
     xml = re.sub(r"\s*<filesystem\b(?:(?!</filesystem>).)*<driver\b[^>]*type=['\"]virtiofs['\"](?:(?!</filesystem>).)*</filesystem>",
                  "", xml, flags=re.S)
     return re.sub(r"\s*<memoryBacking>(?:(?!</memoryBacking>).)*<access mode=['\"]shared['\"]/>(?:(?!</memoryBacking>).)*</memoryBacking>",
@@ -313,7 +313,7 @@ ACTIVATED_CHECK_EVERY = 6 * 3600
 # Windows mode's own addition to the start-up line (prepare_graphics), sorting
 # after Standard's 40_wildos.cfg.
 GPU_BOOT_FILE = "/etc/default/grub.d/91_wildos_winmode_graphics.cfg"
-GPU_BOOT_TEXT = """# Written by Wild OS Windows mode: the IOMMU covers the built-in graphics,
+GPU_BOOT_TEXT = """# Written by Loomra OS Windows mode: the IOMMU covers the built-in graphics,
 # so Windows can have a share of them. Setting Windows mode's graphics to
 # off ("wildos-winmode graphics off") takes this away again.
 GRUB_CMDLINE_LINUX="$(printf '%s\\n' "$GRUB_CMDLINE_LINUX" | sed 's/intel_iommu=on,igfx_off/intel_iommu=on/g')"
@@ -321,7 +321,7 @@ GRUB_CMDLINE_LINUX="$(printf '%s\\n' "$GRUB_CMDLINE_LINUX" | sed 's/intel_iommu=
 # And its driver choice: Intel graphics that can only make slices on xe,
 # where i915 runs it by default (driver_for).
 GPU_DRIVER_FILE = "/etc/modprobe.d/91-wildos-winmode-xe.conf"
-GPU_DRIVER_HEAD = """# Written by Wild OS Windows mode: this Intel graphics runs on the xe
+GPU_DRIVER_HEAD = """# Written by Loomra OS Windows mode: this Intel graphics runs on the xe
 # driver, which can share a slice of it with Windows. Setting Windows mode's
 # graphics to anything else takes this away again.
 """
@@ -336,7 +336,7 @@ BACKGROUND_CORES = 2
 # Windows' share of memory follows what it uses (trim_memory), in KiB. An
 # idle Windows uses 1.2 to 1.5 GB; measured on Debian 13's libvirt, it barely
 # pages at what it uses plus 512 MB, and every MB the balloon takes comes
-# back to Wild OS. The old 1.5 GB headroom and 3 GB floor held about 1 GB
+# back to Loomra OS. The old 1.5 GB headroom and 3 GB floor held about 1 GB
 # more than that for nothing.
 TRIM_HEADROOM_KIB = 512 * 1024
 # But "uses" leaves out Windows' file cache, which is where the programs it
@@ -361,7 +361,7 @@ MEMORY_ANNOUNCE_KIB = 256 * 1024
 # Guest scripts brought up to date in an existing Windows when wild-guest
 # connects (guest_upkeep), in this order, each by the $version line inside it.
 UPKEEP_SCRIPTS = ("prompts", "speed", "gpu-driver", "opengl", "tune", "guide")
-TUNE_DIR = r"C:\Program Files\Wild OS"
+TUNE_DIR = r"C:\Program Files\Loomra OS"
 
 
 class Service:
@@ -483,7 +483,7 @@ class Service:
     def hold_shutdown(self, on):
         """logind's delay lock while Windows runs: the PC's shutdown waits
         for Windows to be saved or shut down (up to InhibitDelayMaxSec, 60 s
-        with Wild OS's logind drop-in) instead of libvirt-guests switching
+        with Loomra OS's logind drop-in) instead of libvirt-guests switching
         it off part way through a save."""
         if on and self.inhibitor is None and not self.pc_shutting_down:
             try:
@@ -514,7 +514,7 @@ class Service:
         and carries on after the restart."""
         if self.state.get("existing"):
             # The person's own Windows is never saved (save_ok): its
-            # partition may be changed by Wild OS or by that Windows started
+            # partition may be changed by Loomra OS or by that Windows started
             # on its own before the save came back. Shut down, setup or not;
             # setup carries on from Windows' next start.
             log("the PC is shutting down: shutting Windows down")
@@ -550,7 +550,7 @@ class Service:
 
     def stop_windows(self, wait=SHUTDOWN_WAIT):
         """Shuts Windows down cleanly, as its own Shut down would: through the
-        guest agent, which closes apps without asking (Wild OS asked first),
+        guest agent, which closes apps without asking (Loomra OS asked first),
         or the power button when the agent can't be reached. A saved
         Windows is loaded back first, so it shuts down properly rather than
         losing the save as a power cut would. Switched off if it hasn't
@@ -692,7 +692,7 @@ class Service:
 
     def following_wanted(self, st):
         """Whether libvirt needs watching. While Windows is shut off or saved
-        to disk, and not being set up, only Wild OS starts it again, through
+        to disk, and not being set up, only Loomra OS starts it again, through
         virsh.start (which says so), so the event stream's virsh process and
         the two virsh runs every 30 s are left out until then."""
         if st not in ("shut off", "saved"):
@@ -753,7 +753,7 @@ class Service:
                                              hostinfo.under_pressure(), paused_for, existing=bool(self.state.get("existing")))
         if (action == lifecycle.SHUTDOWN and not self.busy_action and not self.life.busy_reasons
                 and time.monotonic() - self.memory_tried > MEMORY_RETRY):
-            log("your own Windows is paused, and Wild OS is on battery or needs the memory: shutting it down")
+            log("your own Windows is paused, and Loomra OS is on battery or needs the memory: shutting it down")
             self.restart_for_memory("to give its memory back")
         # A wake or anything else holding Windows awake comes first.
         if action == lifecycle.SAVE and self.save_ok() and not self.busy_action and not self.life.busy_reasons:
@@ -1015,9 +1015,9 @@ class Service:
     def prepare_graphics(self):
         """At every cold start: which graphics route Windows gets (gpu.choose
         from the person's setting, Automatic by default), the device made
-        ready for it (a slice made, or the spare card taken from Wild OS's
+        ready for it (a slice made, or the spare card taken from Loomra OS's
         driver) and the definition carrying exactly that device. A device
-        it held before and doesn't now goes back to Wild OS."""
+        it held before and doesn't now goes back to Loomra OS."""
         found = gpu.adapters()
         blocked = set(self.state.get("gpu_blocked") or {})
         route = gpu.choose(found, self.state.get("graphics"), hostinfo.meminfo()[1], gpu.iommu_on(),
@@ -1046,7 +1046,7 @@ class Service:
                 else:
                     gpu.release(dev)
             except OSError as e:
-                log(f"giving {dev} back to Wild OS:", e)
+                log(f"giving {dev} back to Loomra OS:", e)
         try:
             xml = virsh.dumpxml(self.domain, inactive=True)
             changed = gpu.with_devices(xml, hand)
@@ -1331,7 +1331,7 @@ class Service:
         Windows set up before it existed is left as it is, because the
         clean-up removes apps and features its owner may already be using.
 
-        guide.ps1 puts "Wild OS guide" on the Windows desktop (issue 290).
+        guide.ps1 puts "Loomra OS guide" on the Windows desktop (issue 290).
 
         A Windows set up before guest/opengl.ps1 existed (or whose setup
         could not download Mesa) gets it the first time wild-guest connects,
@@ -1674,7 +1674,7 @@ class Service:
             # Automatic never hands over a whole device or switches drivers,
             # so where it gives nothing it names the choice that would work.
             # Bringing a built-in graphics that shows no screen under the
-            # IOMMU costs Wild OS nothing.
+            # IOMMU costs Loomra OS nothing.
             if auto["route"] == "none":
                 ok = [o for o in out["options"] if o["status"] != "unavailable"]
                 out["auto"]["suggest"] = (ok[0]["route"] + ":" + ok[0]["address"]) if ok else None
@@ -1842,7 +1842,7 @@ class Service:
             where[0] = "preparing_start"
             firewall.apply(self.cfg, self.state.get("file_sharing", False))
             if self.state.get("existing"):
-                # Wild OS lets go of Windows' partition first; Busy says what
+                # Loomra OS lets go of Windows' partition first; Busy says what
                 # is still using it.
                 existing.attach(self.state["existing"])
             if st == "shut off":
@@ -1949,7 +1949,7 @@ class Service:
         screen, nobody sees it, and the account can have only one session:
         the first app's RemoteApp connection then can't sign in (Windows
         asks whether to bump the other session, and nobody can answer). So
-        the session is signed out as soon as it appears, inside Wild OS
+        the session is signed out as soon as it appears, inside Loomra OS
         only, before any app connects. Started natively, Windows still signs
         in by itself as before."""
         try:
@@ -2019,7 +2019,7 @@ class Service:
             "since": self.state.get("since"),
             # {start, restore}: seconds the last of each took (note_timing).
             "timings": self.state.get("timings") or {},
-            # Saved as Wild OS shut down with apps open, for the next sign-in
+            # Saved as Loomra OS shut down with apps open, for the next sign-in
             # to reopen.
             "kept": bool(self.state.get("kept")) and st == "saved",
             "action": self.busy_action,
@@ -2209,7 +2209,7 @@ class Service:
 
     def m_power(self, sender, action, defer):
         """The panel's Resume, Start, Restart and Shut down, and keep: saved
-        to disk because Wild OS is shutting down or signing out with
+        to disk because Loomra OS is shutting down or signing out with
         Windows apps open, which the next sign-in reopens. Answers
         {ok, from, seconds, forced (switched off after SHUTDOWN_WAIT)} or
         {ok: false, error, message}. The agent asks about unsaved work
@@ -2679,7 +2679,7 @@ class Service:
         dbusutil.in_thread(work, done=finished)
 
     def resume_activation_cleanup(self):
-        """An activation this run of the service didn't start (Wild OS or
+        """An activation this run of the service didn't start (Loomra OS or
         Windows mode restarted part way), or one past its hour: the account
         goes and the policy comes back as soon as Windows runs."""
         if self.activation.needs_cleanup() and not self.busy_action:
@@ -2796,7 +2796,7 @@ class Service:
             shutil.rmtree(folder, ignore_errors=True)
         if rec:
             # Windows itself stays on its partition, as it was, with the
-            # partition given back to Wild OS.
+            # partition given back to Loomra OS.
             existing.forget(rec)
         self.usb.remembered = {}
         self.usb.save()
@@ -2858,7 +2858,7 @@ class Service:
         def work():
             with open(self.cfg["guest_exe"], "rb") as f:
                 data = f.read()
-            target = r"C:\Program Files\Wild OS\wild-guest.exe"
+            target = r"C:\Program Files\Loomra OS\wild-guest.exe"
             qga.write_file(self.domain, target + ".new", data)
             code, out, err = qga.powershell(self.domain, INSTALL_GUEST_PS, 90)
             return code, (out + err).strip()[-300:]
@@ -2889,8 +2889,8 @@ class Service:
                 data = f.read()
             if virsh.state(self.domain) != "running":
                 self.wake()
-            target = r"C:\Program Files\Wild OS\wild-guest.exe"
-            qga.powershell(self.domain, "New-Item -ItemType Directory -Force 'C:\\Program Files\\Wild OS' | Out-Null", 60)
+            target = r"C:\Program Files\Loomra OS\wild-guest.exe"
+            qga.powershell(self.domain, "New-Item -ItemType Directory -Force 'C:\\Program Files\\Loomra OS' | Out-Null", 60)
             qga.write_file(self.domain, target + ".new", data)
             code, out, err = qga.powershell(self.domain, INSTALL_GUEST_PS, 90)
             if code == 0:
@@ -2910,14 +2910,14 @@ class Service:
 # The same registration setup.ps1 does, for a guest that already exists.
 INSTALL_GUEST_PS = r"""
 $ErrorActionPreference = 'Stop'
-$dir = 'C:\Program Files\Wild OS'
+$dir = 'C:\Program Files\Loomra OS'
 # A running program can be renamed but not replaced, and the service
 # restarts itself if stopped, so the old copy is moved aside instead.
 Get-ChildItem "$dir\wild-guest.*.old" -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue
 if (Test-Path "$dir\wild-guest.exe") { Rename-Item -Force "$dir\wild-guest.exe" ("wild-guest.{0}.old" -f (Get-Date -Format yyyyMMddHHmmss)) }
 Rename-Item -Force "$dir\wild-guest.exe.new" 'wild-guest.exe'
 if (-not (Get-Service WildGuest -ErrorAction SilentlyContinue)) {
-    New-Service -Name WildGuest -DisplayName 'Wild OS guest helper' -BinaryPathName "`"$dir\wild-guest.exe`" --service" -StartupType Automatic | Out-Null
+    New-Service -Name WildGuest -DisplayName 'Loomra OS guest helper' -BinaryPathName "`"$dir\wild-guest.exe`" --service" -StartupType Automatic | Out-Null
     sc.exe failure WildGuest reset= 60 actions= restart/2000/restart/5000/restart/30000 | Out-Null
 }
 Get-Process wild-guest -ErrorAction SilentlyContinue | Stop-Process -Force

@@ -198,7 +198,7 @@ QString ClashService::AskClash(const QVariantMap &info, bool &all, QString &newN
     QQuickWindow *window = Windows::instance()->open(QStringLiteral("ClashDialog"), {{QStringLiteral("clash"), QVariant::fromValue(clash)}},
                                                      info.value(QStringLiteral("parentWindow")).toString());
     if (!window) {
-        QDBusConnection::sessionBus().send(call.createErrorReply(QDBusError::Failed, QStringLiteral("The Wild OS clash dialog could not open")));
+        QDBusConnection::sessionBus().send(call.createErrorReply(QDBusError::Failed, QStringLiteral("The Loomra OS clash dialog could not open")));
         clash->deleteLater();
         return QString();
     }

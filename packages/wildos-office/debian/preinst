@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
-# LibreOffice's Print dialog layout and the right-click menus Wild OS trims
-# move aside for the Wild OS ones, which this package installs in their
+# LibreOffice's Print dialog layout and the right-click menus Loomra OS trims
+# move aside for the Loomra OS ones, which this package installs in their
 # place (see CMakeLists.txt). Keep the list in step with debian/postrm.
 CFG=/usr/lib/libreoffice/share/config/soffice.cfg
 DIVERTED="vcl/ui/printdialog.ui

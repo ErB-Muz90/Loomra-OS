@@ -170,12 +170,12 @@
             <translation>الخلفيات</translation>
         </message>
         <message>
-            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
-            <translation>انجراف بطيء عبر الخلفيات المرفقة مع Wild OS، تتلاشى كل واحدة منها في التالية.</translation>
+            <source>A slow drift across the wallpapers that come with Loomra OS, each one fading into the next.</source>
+            <translation>انجراف بطيء عبر الخلفيات المرفقة مع Loomra OS، تتلاشى كل واحدة منها في التالية.</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>

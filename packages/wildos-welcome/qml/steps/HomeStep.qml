@@ -74,7 +74,7 @@ StepPage {
         UI.Label {
             Layout.fillWidth: true
             visible: !Setup.taskbarLayoutKnown
-            text: qsTr("Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings > Personalisation > Taskbar.")
+            text: qsTr("Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings > Personalisation > Taskbar.")
             size: 12
             color: UI.Style.inkMuted
             wrapMode: Text.WordWrap

@@ -530,8 +530,8 @@
             <translation>Locatie</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS kan "%1" niet vinden. Controleer de spelling en probeer het opnieuw.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS kan "%1" niet vinden. Controleer de spelling en probeer het opnieuw.</translation>
         </message>
     </context>
     <context>

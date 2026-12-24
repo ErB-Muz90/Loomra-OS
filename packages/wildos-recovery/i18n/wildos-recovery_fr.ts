@@ -148,8 +148,8 @@
             <translation>Cela n'a pas fonctionné. Rien n'a été modifié.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS n'a pas démarré correctement</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS n'a pas démarré correctement</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Il s'est arrêté deux fois pendant le démarrage, ce qui signifie souvent que la dernière mise à jour ne convient pas à ce PC. Vos fichiers ne risquent rien.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Choisissez comment Wild OS démarre. Vos fichiers ne risquent rien.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Choisissez comment Loomra OS démarre. Vos fichiers ne risquent rien.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Plus d'options</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Mode sans échec, réinitialiser Wild OS, outils de réparation, signaler un problème</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Mode sans échec, réinitialiser Loomra OS, outils de réparation, signaler un problème</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -242,8 +242,8 @@
             <translation>Démarrage en mode sans échec</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Réinitialiser Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Réinitialiser Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -358,12 +358,12 @@
             <translation>Supprimé : tout ce qui se trouve sur ce PC, vos fichiers, applications, comptes et le mode Windows. Vous choisissez un nouveau mot de passe de disque et recevez une nouvelle clé de récupération.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Prend environ 15 minutes et le PC redémarre une fois. La copie de Wild OS conservée sur ce PC est utilisée, cela fonctionne donc sans Internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Prend environ 15 minutes et le PC redémarre une fois. La copie de Loomra OS conservée sur ce PC est utilisée, cela fonctionne donc sans Internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Tous les fichiers de ce PC sont supprimés définitivement. Le PC redémarre, puis Wild OS se réinstalle à partir de la copie conservée sur ce PC.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Tous les fichiers de ce PC sont supprimés définitivement. Le PC redémarre, puis Loomra OS se réinstalle à partir de la copie conservée sur ce PC.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -382,8 +382,8 @@
             <translation>Efface tout le disque et remet en place le chiffrement avec une nouvelle clé. Pour vendre ou donner le PC.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Nécessite au moins 4 Go de mémoire, car Wild OS s'exécute depuis la mémoire pendant l'effacement du disque.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Nécessite au moins 4 Go de mémoire, car Loomra OS s'exécute depuis la mémoire pendant l'effacement du disque.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -394,12 +394,12 @@
             <translation>Réinitialiser</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>pour réinitialiser Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>pour réinitialiser Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Réinitialisation de Wild OS. Cela prend environ 15 minutes.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Réinitialisation de Loomra OS. Cela prend environ 15 minutes.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -422,12 +422,12 @@
             <translation>Retour aux options de démarrage</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS s'exécute depuis la mémoire, le disque peut donc être effacé. Le programme d'installation s'ouvre ensuite : choisissez le disque, définissez un nouveau mot de passe de disque et notez la nouvelle clé de récupération. Tous les fichiers de ce PC sont supprimés.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS s'exécute depuis la mémoire, le disque peut donc être effacé. Le programme d'installation s'ouvre ensuite : choisissez le disque, définissez un nouveau mot de passe de disque et notez la nouvelle clé de récupération. Tous les fichiers de ce PC sont supprimés.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Effacer le disque et installer Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Effacer le disque et installer Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -446,8 +446,8 @@
             <translation>Ne rien supprimer</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Redémarrer et lancer Wild OS tel quel</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Redémarrer et lancer Loomra OS tel quel</translation>
         </message>
         <message>
             <source>English (UK)</source>

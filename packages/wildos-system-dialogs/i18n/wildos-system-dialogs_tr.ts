@@ -96,16 +96,16 @@
             <translation>Güvenlik anahtarınıza dokunun.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS şu anda parolaları denetleyemedi. Yeniden denemek için Evet'i seçin.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS şu anda parolaları denetleyemedi. Yeniden denemek için Evet'i seçin.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Bu istek, parola ne olursa olsun artık onaylanamaz. Hayır'ı seçin, ardından isteyen uygulamada yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS bu parolayı denetleyemedi, bu yüzden yanlış sayılmadı. Yeniden deneyin.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS bu parolayı denetleyemedi, bu yüzden yanlış sayılmadı. Yeniden deneyin.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Bu bir 32 bit uygulama ve Sıkı ve Maksimum koruma 32 bit uygulamaları kapalı tutar. Kullanmak için önce Ayarlar &gt; Gizlilik ve güvenlik bölümünden Standart korumayı seçin.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 bir 32 bit uygulama ve Wild OS bunları güvenlik için kapalı tutar. Açmak çalışmasını sağlar ancak sisteme ciddi güvenlik açıkları görülmüş bir bölüm ekler. Yeniden başlatma gerekir.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 bir 32 bit uygulama ve Loomra OS bunları güvenlik için kapalı tutar. Açmak çalışmasını sağlar ancak sisteme ciddi güvenlik açıkları görülmüş bir bölüm ekler. Yeniden başlatma gerekir.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Bu bir 32 bit uygulama ve Wild OS bunları güvenlik için kapalı tutar. Açmak çalışmasını sağlar ancak sisteme ciddi güvenlik açıkları görülmüş bir bölüm ekler. Yeniden başlatma gerekir.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Bu bir 32 bit uygulama ve Loomra OS bunları güvenlik için kapalı tutar. Açmak çalışmasını sağlar ancak sisteme ciddi güvenlik açıkları görülmüş bir bölüm ekler. Yeniden başlatma gerekir.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 çalışmayabilir</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS bunun için bir sürücü bulamadı.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS bunun için bir sürücü bulamadı.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>%1 ayarlanamadı</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS sürücüsünü indiremedi. Çevrimiçi olduğunuzu kontrol edin, ardından yazıcıyı çıkarıp yeniden takın.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS sürücüsünü indiremedi. Çevrimiçi olduğunuzu kontrol edin, ardından yazıcıyı çıkarıp yeniden takın.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Yeniden başlatmanın ardından çalışmaya başlarlar. Açık uygulamalardan önce kaydetmeleri istenir.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>%1 yüklediğinizi fark ettik. Birçok oyun aşağıdaki iki özelliğe ihtiyaç duyar, Wild OS bunları güvenlik için kapalı tutar. Bunları açmak korumanızı biraz azaltır.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>%1 yüklediğinizi fark ettik. Birçok oyun aşağıdaki iki özelliğe ihtiyaç duyar, Loomra OS bunları güvenlik için kapalı tutar. Bunları açmak korumanızı biraz azaltır.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Birçok oyun aşağıdaki iki özelliğe ihtiyaç duyar, Wild OS bunları güvenlik için kapalı tutar. Bunları açmak korumanızı biraz azaltır.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Birçok oyun aşağıdaki iki özelliğe ihtiyaç duyar, Loomra OS bunları güvenlik için kapalı tutar. Bunları açmak korumanızı biraz azaltır.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Easy Anti-Cheat kullanan çevrimiçi oyunların başlamasını sağlar. Bazıları bilgisayarınızın üretici yazılımında da adımlar gerektirir, Ayarlar bunları size gösterir.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Bunları açmak için yeniden başlatma gerekir. Wild OS yeniden başlatmadan önce sorar, böylece önce yaptığınız işi bitirebilirsiniz.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Bunları açmak için yeniden başlatma gerekir. Loomra OS yeniden başlatmadan önce sorar, böylece önce yaptığınız işi bitirebilirsiniz.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Bunu açmak için yeniden başlatma gerekir. Wild OS yeniden başlatmadan önce sorar, böylece önce yaptığınız işi bitirebilirsiniz.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Bunu açmak için yeniden başlatma gerekir. Loomra OS yeniden başlatmadan önce sorar, böylece önce yaptığınız işi bitirebilirsiniz.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>Yanıt vermesini bekleyebilir veya kapatabilirsiniz. Kapatırsanız kaydedilmemiş çalışma kaybolabilir.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>Başka bir bilgisayarda çalışıyor, bu yüzden Wild OS yalnızca yanıt vermesini bekleyebilir.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>Başka bir bilgisayarda çalışıyor, bu yüzden Loomra OS yalnızca yanıt vermesini bekleyebilir.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Wild OS güvenliği</translation>
+            <source>Loomra OS security</source>
+            <translation>Loomra OS güvenliği</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>Bir uygulama</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Doğrulandı: Wild OS'un bir parçası</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Doğrulandı: Loomra OS'un bir parçası</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>Hiçbir şey açılamadı. Ayarlar &gt; Oyun bölümünden yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS %1 saatinde yeniden başlayacak</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS %1 saatinde yeniden başlayacak</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>Güncelleştirmeyi bitirmek için, seçtiğiniz saatte. Çalışmanızı o zamana kadar kaydedin.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS %1 dakika içinde yeniden başlayacak</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS %1 dakika içinde yeniden başlayacak</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>Güncelleştirmeyi bitirmek için yeniden başlatın</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS, seçtiğiniz saatte 1 saniye içinde yeniden başlayacak. Uygulamalarınız ve pencereleriniz bıraktığınız yerde yeniden açılacak.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS, seçtiğiniz saatte 1 saniye içinde yeniden başlayacak. Uygulamalarınız ve pencereleriniz bıraktığınız yerde yeniden açılacak.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS, seçtiğiniz saatte %1 saniye içinde yeniden başlayacak. Uygulamalarınız ve pencereleriniz bıraktığınız yerde yeniden açılacak.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS, seçtiğiniz saatte %1 saniye içinde yeniden başlayacak. Uygulamalarınız ve pencereleriniz bıraktığınız yerde yeniden açılacak.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>Şimdi yeniden başlat</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS, bilgisayarı kimse kullanmadığı için 1 saniye içinde yeniden başlayacak. Kaydedilmemiş işi olan uygulamalar önce kaydetmenizi isteyecek.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS, bilgisayarı kimse kullanmadığı için 1 saniye içinde yeniden başlayacak. Kaydedilmemiş işi olan uygulamalar önce kaydetmenizi isteyecek.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS, bilgisayarı kimse kullanmadığı için %1 saniye içinde yeniden başlayacak. Kaydedilmemiş işi olan uygulamalar önce kaydetmenizi isteyecek.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS, bilgisayarı kimse kullanmadığı için %1 saniye içinde yeniden başlayacak. Kaydedilmemiş işi olan uygulamalar önce kaydetmenizi isteyecek.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>İstek Wild OS'un bir parçası değil.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>İstek Loomra OS'un bir parçası değil.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>Program Wild OS'un bir parçası değil.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>Program Loomra OS'un bir parçası değil.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>Uygulama Wild OS'un bir parçası değil.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>Uygulama Loomra OS'un bir parçası değil.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>Komut dosyası Wild OS'un bir parçası değil.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>Komut dosyası Loomra OS'un bir parçası değil.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>Komut dosyası yüklendikten sonra değiştirildi.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>İstek Wild OS dışından geliyor.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>İstek Loomra OS dışından geliyor.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>Program Wild OS dışından geliyor.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>Program Loomra OS dışından geliyor.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>Uygulama Wild OS dışından geliyor.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>Uygulama Loomra OS dışından geliyor.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>Komut dosyası Wild OS dışından geliyor.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>Komut dosyası Loomra OS dışından geliyor.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>İstek Wild OS'tan değil, %1 kaynağından geliyor.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>İstek Loomra OS'tan değil, %1 kaynağından geliyor.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>Program Wild OS'tan değil, %1 kaynağından geliyor.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>Program Loomra OS'tan değil, %1 kaynağından geliyor.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>Uygulama Wild OS'tan değil, %1 kaynağından geliyor.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>Uygulama Loomra OS'tan değil, %1 kaynağından geliyor.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>Komut dosyası Wild OS'tan değil, %1 kaynağından geliyor.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>Komut dosyası Loomra OS'tan değil, %1 kaynağından geliyor.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>Yeniden başlatmayı bekleyen güncelleştirmeleri iptal etmek istiyor.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>Bilgisayar bir sonraki yeniden başladığında Wild OS'u yükseltmek istiyor.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>Bilgisayar bir sonraki yeniden başladığında Loomra OS'u yükseltmek istiyor.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Wild OS'u yeni bir sürüme yükseltmek istiyor.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Loomra OS'u yeni bir sürüme yükseltmek istiyor.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>Windows uygulamaları</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Wild OS'un engellediği bir USB cihazına, siz çıkarana kadar izin vermek istiyor.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Loomra OS'un engellediği bir USB cihazına, siz çıkarana kadar izin vermek istiyor.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>Bu bilgisayarın güncelleştirmeleri nasıl denetlediğini değiştirmek istiyor.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Wild OS'un güncelleştirmeleri nasıl yüklediğini değiştirmek istiyor.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Loomra OS'un güncelleştirmeleri nasıl yüklediğini değiştirmek istiyor.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>%1, bir uygulama bunu ertelemeyi istese bile.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS bu isteği tanımıyor.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS bu isteği tanımıyor.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>Uygulama, dışarıdaki bir uygulama kaynağından yüklendi.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Wild OS dışından bir dosyadan paket yükler ve hiçbir şey onu denetlemedi.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Loomra OS dışından bir dosyadan paket yükler ve hiçbir şey onu denetlemedi.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>Windows modunda çalışıyor</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Windows uygulamaları, Wild OS'un geri kalanıyla aynı kamera, mikrofon ve hoparlörleri kullanır. Kameranızın yanındaki ışık ve tepsi simgesi, ne zaman kullanıldıklarını gösterir.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Windows uygulamaları, Loomra OS'un geri kalanıyla aynı kamera, mikrofon ve hoparlörleri kullanır. Kameranızın yanındaki ışık ve tepsi simgesi, ne zaman kullanıldıklarını gösterir.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>Windows'u kapatmak bunları kapatır ve kaydedilmemiş değişiklikler kaybolur. Önce içlerindeki çalışmanızı kaydedin veya her şeyi olduğu gibi koruyan Windows modunu bunun yerine diske kaydedin.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>Hiçbir şey kaybolmayacak. Wild OS bunları kaydedilmemiş değişiklikler dahil tam olduğu gibi tutabilir ve bir sonraki oturum açışınızda yeniden açabilir.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>Hiçbir şey kaybolmayacak. Loomra OS bunları kaydedilmemiş değişiklikler dahil tam olduğu gibi tutabilir ve bir sonraki oturum açışınızda yeniden açabilir.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>Hiçbir şey kaybolmayacak. Wild OS bunları kaydedilmemiş değişiklikler dahil tam olduğu gibi tutabilir ve bir sonraki açışınızda yeniden açabilir.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>Hiçbir şey kaybolmayacak. Loomra OS bunları kaydedilmemiş değişiklikler dahil tam olduğu gibi tutabilir ve bir sonraki açışınızda yeniden açabilir.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>Açık</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Seçmezseniz Wild OS çalışmanızı 1 saniye içinde korur.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Seçmezseniz Loomra OS çalışmanızı 1 saniye içinde korur.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Seçmezseniz Wild OS çalışmanızı %1 saniye içinde korur.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Seçmezseniz Loomra OS çalışmanızı %1 saniye içinde korur.</translation>
         </message>
         <message>
             <source>Go back</source>

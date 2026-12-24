@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -32,7 +32,7 @@ namespace WildOS
 // Hot corners and edges from Settings > Multitasking. KWin's own screen corners
 // cannot ask for a key to be held, wait for the pointer to rest without
 // pushing it back, or wait for the pointer to leave before firing again, so
-// Wild OS watches the corners itself and keeps KWin's corner actions off.
+// Loomra OS watches the corners itself and keeps KWin's corner actions off.
 //
 // Settings writes wildosrc [HotCorners]: TopLeft, TopRight, BottomLeft,
 // BottomRight, TopEdge, BottomEdge, LeftEdge and RightEdge hold an action,

@@ -27,20 +27,20 @@ if [ -e "$marker" ]; then
     kb=$(awk '/^MemTotal:/ {print $2}' /proc/meminfo)
     if [ "$kb" -le 4718592 ]; then
         systemctl --user enable --now wildos-save-memory.timer
-        notify-send --app-name="Wild OS" --icon=preferences-system "Save memory is on" \
-            "This PC has 4 GB of memory or less, so Wild OS compresses memory that hasn't been used for a while. You can turn it off in Settings > Power."
+        notify-send --app-name="Loomra OS" --icon=preferences-system "Save memory is on" \
+            "This PC has 4 GB of memory or less, so Loomra OS compresses memory that hasn't been used for a while. You can turn it off in Settings > Power."
     else
-        notify-send --app-name="Wild OS" --icon=preferences-system "Save memory is off" \
+        notify-send --app-name="Loomra OS" --icon=preferences-system "Save memory is off" \
             "This PC has enough memory for apps to open as fast as they can. You can turn on Save memory in Settings > Power at any time."
     fi
     exit 0
 fi
 
 systemctl --user is-enabled --quiet wildos-save-memory.timer && exit 0
-choice=$(notify-send --app-name="Wild OS" --icon=preferences-system \
+choice=$(notify-send --app-name="Loomra OS" --icon=preferences-system \
     --action=on="Turn on" --action=keep="Keep it as it is" \
     "Use less memory?" \
-    "Save memory compresses memory that hasn't been used for a while, so Wild OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings > Power.")
+    "Save memory compresses memory that hasn't been used for a while, so Loomra OS uses less. Apps can open a little slower after the PC has been idle. You can change this any time in Settings > Power.")
 if [ "$choice" = "on" ]; then
     systemctl --user enable --now wildos-save-memory.timer
 fi

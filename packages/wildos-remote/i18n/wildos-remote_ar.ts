@@ -1433,8 +1433,8 @@
             <translation>الاسم</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS laptop</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS laptop</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>حفظ في سلسلة المفاتيح لديّ</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>سلسلة المفاتيح مقفلة بكلمة مرور Wild OS لديك، لذا لا يمكن قراءة كلمات المرور المحفوظة إلا أثناء تسجيل دخولك. لا يُحفظ شيء إلى أن يقبله Windows.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>سلسلة المفاتيح مقفلة بكلمة مرور Loomra OS لديك، لذا لا يمكن قراءة كلمات المرور المحفوظة إلا أثناء تسجيل دخولك. لا يُحفظ شيء إلى أن يقبله Windows.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>حفظ في سلسلة المفاتيح لديّ</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>سلسلة المفاتيح مقفلة بكلمة مرور Wild OS لديك، لذا لا يمكن قراءة كلمات المرور المحفوظة إلا أثناء تسجيل دخولك. لا يُحفظ شيء إلى أن يقبله الخادم.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>سلسلة المفاتيح مقفلة بكلمة مرور Loomra OS لديك، لذا لا يمكن قراءة كلمات المرور المحفوظة إلا أثناء تسجيل دخولك. لا يُحفظ شيء إلى أن يقبله الخادم.</translation>
         </message>
         <message>
             <source>Cancel</source>

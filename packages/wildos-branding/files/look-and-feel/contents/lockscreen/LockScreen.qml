@@ -1,6 +1,6 @@
 import QtQuick
 
-// Root of the Wild OS lock screen. kscreenlocker_greet reads and connects the
+// Root of the Loomra OS lock screen. kscreenlocker_greet reads and connects the
 // properties and signals below by name, so they must stay on the root item.
 Item {
     id: root

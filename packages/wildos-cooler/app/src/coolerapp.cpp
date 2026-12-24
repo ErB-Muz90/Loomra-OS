@@ -774,7 +774,7 @@ QString CoolerApp::reportText() const
 {
     QString text;
     QTextStream out(&text);
-    out << "Wild OS Cooler report\n";
+    out << "Loomra OS Cooler report\n";
     out << "Saved: " << QDateTime::currentDateTime().toString(Qt::ISODate) << "\n";
     out << "Cooler version: " << QCoreApplication::applicationVersion() << "\n\n";
     if (!present()) {
@@ -797,7 +797,7 @@ QString CoolerApp::reportText() const
     out << "\nFace: " << m_face << "\n";
     out << "Brightness: " << m_brightness << "\n";
     out << "Rotation: " << m_rotation << "\n";
-    out << "Wild OS mark: " << (m_showMark ? "on" : "off") << "\n";
+    out << "Loomra OS mark: " << (m_showMark ? "on" : "off") << "\n";
     out << "Theme colours: " << (m_themeColours ? "on" : "off") << "\n";
     out << "Dim when idle: " << (m_dimWhenIdle ? "on" : "off") << "\n";
     out << "Warning: liquid above " << m_warnLiquidAbove << " C, CPU at its limit for " << m_warnCpuLimitSeconds << " s\n";

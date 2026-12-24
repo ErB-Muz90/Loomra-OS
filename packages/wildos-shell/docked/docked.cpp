@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -258,7 +258,7 @@ DockedEffect::DockedEffect()
     });
 
     m_toggleAction = std::make_unique<QAction>();
-    m_toggleAction->setObjectName(QStringLiteral("Wild OS dock or float window"));
+    m_toggleAction->setObjectName(QStringLiteral("Loomra OS dock or float window"));
     m_toggleAction->setText(QCoreApplication::translate("DockedWindows", "Dock or float the window"));
     KGlobalAccel::self()->setDefaultShortcut(m_toggleAction.get(), {Qt::META | Qt::SHIFT | Qt::Key_D});
     KGlobalAccel::self()->setShortcut(m_toggleAction.get(), {Qt::META | Qt::SHIFT | Qt::Key_D});

@@ -318,15 +318,15 @@ PlasmoidItem {
         return "'" + text.replace(/'/g, "'\\''") + "'";
     }
 
-    // Wild OS Settings takes KDE module names as page names too, so
+    // Loomra OS Settings takes KDE module names as page names too, so
     // "kcm_bluetooth" lands on Bluetooth. Only plain ids (letters, digits,
     // underscores and hyphens) are passed, so nothing reaches the shell.
     function openSettings(module: string): void {
         const page = /^[A-Za-z0-9_-]+$/.test(module) ? " --page " + module : "";
-        // Settings ships with Wild OS, but if it has gone the click still
+        // Settings ships with Loomra OS, but if it has gone the click still
         // says something rather than doing nothing.
         run("if command -v wildos-settings >/dev/null; then setsid -f wildos-settings" + page + " >/dev/null 2>&1; "
-            + "else notify-send -a 'Wild OS' -i preferences-system " + shellQuote(qsTr("Settings is missing")) + " "
+            + "else notify-send -a 'Loomra OS' -i preferences-system " + shellQuote(qsTr("Settings is missing")) + " "
             + shellQuote(qsTr("Reinstall it from the Store to change this.")) + "; fi");
         quick.expanded = false;
     }

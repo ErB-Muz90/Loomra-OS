@@ -176,7 +176,7 @@ QList<QByteArray> RemoteDesktop::arguments(const QString &password) const
         }
         // The folder's own name is what Windows shows it as.
         QString shown = QFileInfo(path).fileName().remove(QLatin1Char(','));
-        out << arg(QStringLiteral("/drive:%1,%2").arg(shown.isEmpty() ? QStringLiteral("Wild OS") : shown, path));
+        out << arg(QStringLiteral("/drive:%1,%2").arg(shown.isEmpty() ? QStringLiteral("Loomra OS") : shown, path));
     }
     const QString gateway = d.value(QStringLiteral("gateway")).toString();
     if (!gateway.isEmpty()) {

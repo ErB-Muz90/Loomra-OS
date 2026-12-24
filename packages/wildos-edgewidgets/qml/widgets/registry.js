@@ -23,7 +23,7 @@ var system = {
     "topapps": "topapps/Widget.qml"
 };
 
-// Wild OS apps and services (src/apps/).
+// Loomra OS apps and services (src/apps/).
 var apps = {
     "clock": "clock/Widget.qml",
     "weather": "weather/Widget.qml",

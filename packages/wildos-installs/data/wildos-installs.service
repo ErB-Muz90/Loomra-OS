@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS install progress
+Description=Loomra OS install progress
 Documentation=https://help.wildos.io
 # A download writes many files in apt's partial folder, and each change
 # starts this again; without this, systemd's default limit (5

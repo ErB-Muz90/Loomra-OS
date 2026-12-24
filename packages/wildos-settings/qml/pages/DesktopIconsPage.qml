@@ -4,7 +4,7 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Personalisation > Desktop icons, Windows' Desktop icon settings: which of
-// the icons Wild OS puts on the desktop are shown. Files and shortcuts in
+// the icons Loomra OS puts on the desktop are shown. Files and shortcuts in
 // the Desktop folder are not affected; Show icons on the desktop's View
 // menu hides those too.
 PageScroll {

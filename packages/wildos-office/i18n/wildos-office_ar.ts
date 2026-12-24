@@ -67,8 +67,8 @@
             <translation>شريحة فارغة بعرض الشاشة العريضة، جاهزة لعنوان.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>صفحة A4 فارغة بأنماط Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>صفحة A4 فارغة بأنماط Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

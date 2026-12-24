@@ -1,4 +1,4 @@
-# Wild OS Windows mode: first sign-in setup (brief 5.4, steps 1, 2, 3, 5, 6,
+# Loomra OS Windows mode: first sign-in setup (brief 5.4, steps 1, 2, 3, 5, 6,
 # 7, 8 and 9). Windows Setup runs it once from the setup payload CD through
 # FirstLogonCommands, as the local account, elevated. Each step writes
 # C:\ProgramData\WildOS\stage.json, which the host reads through the QEMU
@@ -103,7 +103,7 @@ Step 'guest-tools' $true {
     Start-Service QEMU-GA
 }
 
-# 2. The shared folders on Wild OS become drive Z:, through the RemoteApp
+# 2. The shared folders on Loomra OS become drive Z:, through the RemoteApp
 # connection itself (settings.json transport "rdp"). Testing on real
 # hardware ruled virtiofs out. Samba stays as the fallback transport.
 Step 'shared-folder' $true {
@@ -127,11 +127,11 @@ Step 'shared-folder' $true {
 # wild-guest, the helper that lists windows and starts apps inside the
 # one RemoteApp session (brief 5.11), as a service that restarts itself.
 Step 'wild-guest' $true {
-    $dir = 'C:\Program Files\Wild OS'
+    $dir = 'C:\Program Files\Loomra OS'
     New-Item -ItemType Directory -Force $dir | Out-Null
     Copy-Item -Force "$here\wild-guest.exe" "$dir\wild-guest.exe"
     if (-not (Get-Service WildGuest -ErrorAction SilentlyContinue)) {
-        New-Service -Name WildGuest -DisplayName 'Wild OS guest helper' -BinaryPathName "`"$dir\wild-guest.exe`" --service" -StartupType Automatic | Out-Null
+        New-Service -Name WildGuest -DisplayName 'Loomra OS guest helper' -BinaryPathName "`"$dir\wild-guest.exe`" --service" -StartupType Automatic | Out-Null
         sc.exe failure WildGuest reset= 60 actions= restart/2000/restart/5000/restart/30000 | Out-Null
     }
     Copy-Item "$here\settings.json" "$state\settings.json" -Force
@@ -155,7 +155,7 @@ Step 'existing-disk' $true {
 }
 
 # 3. Remote Desktop for RemoteApp: unlisted programs allowed, Network Level
-# Authentication required, and reachable only from the Wild OS host.
+# Authentication required, and reachable only from the Loomra OS host.
 Step 'remote-desktop' $true {
     $ts = 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server'
     Set-Value $ts 'fDenyTSConnections' 0
@@ -182,7 +182,7 @@ Step 'remote-desktop' $true {
     Get-NetFirewallRule -Group '@FirewallAPI.dll,-28752' -ErrorAction SilentlyContinue | Disable-NetFirewallRule
     foreach ($proto in 'TCP', 'UDP') {
         Remove-NetFirewallRule -Name "WildOS-RDP-$proto" -ErrorAction SilentlyContinue
-        New-NetFirewallRule -Name "WildOS-RDP-$proto" -DisplayName "Wild OS: Remote Desktop from this PC ($proto)" `
+        New-NetFirewallRule -Name "WildOS-RDP-$proto" -DisplayName "Loomra OS: Remote Desktop from this PC ($proto)" `
             -Direction Inbound -Protocol $proto -LocalPort 3389 -RemoteAddress $settings.host -Action Allow -Profile Any | Out-Null
     }
     Restart-Service TermService -Force -ErrorAction SilentlyContinue
@@ -220,7 +220,7 @@ Step 'tuning' $false {
     # Visual effects: best performance. Nobody sees the Windows desktop.
     Set-Value 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects' 'VisualFXSetting' 2
 
-    # Wild OS decides when Windows pauses or is saved; Windows must never
+    # Loomra OS decides when Windows pauses or is saved; Windows must never
     # sleep or hibernate on its own.
     powercfg /hibernate off
     $high = '8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c'
@@ -230,7 +230,7 @@ Step 'tuning' $false {
 }
 
 # 5. Windows Update: no automatic restarts, monthly updates a week late,
-# feature updates held at the release Setup installed, so Wild OS can test
+# feature updates held at the release Setup installed, so Loomra OS can test
 # one before it arrives.
 Step 'updates' $false {
     if ($existing) { return }
@@ -246,7 +246,7 @@ Step 'updates' $false {
 }
 
 # 6. Known folders point at the shared folders, so Save in any Windows app
-# lands on Wild OS. These are the values Explorer's own Location tab writes,
+# lands on Loomra OS. These are the values Explorer's own Location tab writes,
 # by the folders' share name rather than the drive letter: a program run as
 # administrator (an installer) doesn't see the letter. The share only exists
 # while a RemoteApp connection is open, and none is open during setup, so
@@ -335,7 +335,7 @@ Step 'opengl' $false {
     & "$here\opengl.ps1"
 }
 
-# 8. Wild OS's light or dark look and accent colour (brief 5.4 step 8):
+# 8. Loomra OS's light or dark look and accent colour (brief 5.4 step 8):
 # wild-guest applies theme.json in each session and keeps it up to date.
 Step 'theme' $false {
     if ($existing) { return }
@@ -378,7 +378,7 @@ $cv = Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion'
     $trigger = New-ScheduledTaskTrigger -AtStartup
     $principal = New-ScheduledTaskPrincipal -UserId 'SYSTEM' -LogonType ServiceAccount -RunLevel Highest
     $taskSettings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
-    Register-ScheduledTask -TaskName 'Wild OS ready' -Action $action -Trigger $trigger -Principal $principal -Settings $taskSettings -Force | Out-Null
+    Register-ScheduledTask -TaskName 'Loomra OS ready' -Action $action -Trigger $trigger -Principal $principal -Settings $taskSettings -Force | Out-Null
 }
 
 if ($existing) {
@@ -388,4 +388,4 @@ if ($existing) {
 
 Stage 'reboot' 'running' 'restarting to finish'
 Stop-Transcript | Out-Null
-shutdown.exe /r /t 5 /c "Wild OS is finishing Windows setup"
+shutdown.exe /r /t 5 /c "Loomra OS is finishing Windows setup"

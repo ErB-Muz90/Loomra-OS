@@ -96,16 +96,16 @@
             <translation>Toca la clau de seguretat.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS no ha pogut comprovar les contrasenyes ara mateix. Selecciona Sí per tornar-ho a provar.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS no ha pogut comprovar les contrasenyes ara mateix. Selecciona Sí per tornar-ho a provar.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Aquesta sol·licitud ja no es pot aprovar, sigui quina sigui la contrasenya. Selecciona No i torna-ho a provar a l'aplicació que ho ha demanat.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS no ha pogut comprovar aquesta contrasenya, així que no s'ha comptat com a incorrecta. Torna-ho a provar.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS no ha pogut comprovar aquesta contrasenya, així que no s'ha comptat com a incorrecta. Torna-ho a provar.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Aquesta és una aplicació de 32 bits, i la protecció Estricta i Màxima mantenen desactivades les aplicacions de 32 bits. Per utilitzar-la, tria primer la protecció Estàndard a Configuració &gt; Privadesa i seguretat.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 és una aplicació de 32 bits, i Wild OS les manté desactivades per seguretat. Activar-les la deixa executar, però afegeix una part del sistema que ha tingut greus errors de seguretat. Cal reiniciar.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 és una aplicació de 32 bits, i Loomra OS les manté desactivades per seguretat. Activar-les la deixa executar, però afegeix una part del sistema que ha tingut greus errors de seguretat. Cal reiniciar.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Aquesta és una aplicació de 32 bits, i Wild OS les manté desactivades per seguretat. Activar-les la deixa executar, però afegeix una part del sistema que ha tingut greus errors de seguretat. Cal reiniciar.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Aquesta és una aplicació de 32 bits, i Loomra OS les manté desactivades per seguretat. Activar-les la deixa executar, però afegeix una part del sistema que ha tingut greus errors de seguretat. Cal reiniciar.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>Pot ser que %1 no funcioni</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS no ha trobat cap controlador per a aquest dispositiu.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS no ha trobat cap controlador per a aquest dispositiu.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>No s'ha pogut configurar %1</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS no ha pogut baixar el controlador. Comprova que estiguis connectat a Internet i, després, desconnecta la impressora i torna-la a connectar.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS no ha pogut baixar el controlador. Comprova que estiguis connectat a Internet i, després, desconnecta la impressora i torna-la a connectar.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Començaran a funcionar després de reiniciar. Abans es demanarà a les aplicacions obertes que desin els canvis.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Hem vist que has instal·lat %1. Molts jocs necessiten les dues opcions de sota, que Wild OS manté desactivades per seguretat. Activar-les redueix una mica la teva protecció.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Hem vist que has instal·lat %1. Molts jocs necessiten les dues opcions de sota, que Loomra OS manté desactivades per seguretat. Activar-les redueix una mica la teva protecció.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Molts jocs necessiten les dues opcions de sota, que Wild OS manté desactivades per seguretat. Activar-les redueix una mica la teva protecció.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Molts jocs necessiten les dues opcions de sota, que Loomra OS manté desactivades per seguretat. Activar-les redueix una mica la teva protecció.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Permet iniciar els jocs en línia que utilitzen Easy Anti-Cheat. Alguns també necessiten passos al microprogramari del PC, que Configuració et mostra.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Per activar-les cal reiniciar. Wild OS t'ho pregunta abans de reiniciar, perquè puguis acabar primer el que estàs fent.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Per activar-les cal reiniciar. Loomra OS t'ho pregunta abans de reiniciar, perquè puguis acabar primer el que estàs fent.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Per activar-la cal reiniciar. Wild OS t'ho pregunta abans de reiniciar, perquè puguis acabar primer el que estàs fent.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Per activar-la cal reiniciar. Loomra OS t'ho pregunta abans de reiniciar, perquè puguis acabar primer el que estàs fent.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -636,8 +636,8 @@
             <translation>Pots esperar que respongui o tancar-la. Si la tanques, es pot perdre la feina no desada.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>S'executa en un altre ordinador, de manera que Wild OS només pot esperar que respongui.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>S'executa en un altre ordinador, de manera que Loomra OS només pot esperar que respongui.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -651,8 +651,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Seguretat de Wild OS</translation>
+            <source>Loomra OS security</source>
+            <translation>Seguretat de Loomra OS</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -667,8 +667,8 @@
             <translation>Una aplicació</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Verificat: part de Wild OS</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Verificat: part de Loomra OS</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -837,16 +837,16 @@
             <translation>No s'ha pogut activar res. Torna-ho a provar a Configuració &gt; Jocs.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS es reiniciarà a les %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS es reiniciarà a les %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>Per acabar d'actualitzar, a l'hora que vas triar. Desa el teu treball abans.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS es reiniciarà d'aquí a %1 minuts</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS es reiniciarà d'aquí a %1 minuts</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -872,12 +872,12 @@
             <translation>Reinicia per acabar d'actualitzar</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS es reiniciarà d'aquí a 1 segon, a l'hora que vas triar. Les aplicacions i finestres es tornaran a obrir on les vas deixar.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS es reiniciarà d'aquí a 1 segon, a l'hora que vas triar. Les aplicacions i finestres es tornaran a obrir on les vas deixar.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS es reiniciarà d'aquí a %1 segons, a l'hora que vas triar. Les aplicacions i finestres es tornaran a obrir on les vas deixar.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS es reiniciarà d'aquí a %1 segons, a l'hora que vas triar. Les aplicacions i finestres es tornaran a obrir on les vas deixar.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -924,12 +924,12 @@
             <translation>Reinicia ara</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS es reiniciarà d'aquí a 1 segon, perquè ningú no fa servir el PC. Les aplicacions amb feina sense desar demanaran desar-la abans.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS es reiniciarà d'aquí a 1 segon, perquè ningú no fa servir el PC. Les aplicacions amb feina sense desar demanaran desar-la abans.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS es reiniciarà d'aquí a %1 segons, perquè ningú no fa servir el PC. Les aplicacions amb feina sense desar demanaran desar-la abans.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS es reiniciarà d'aquí a %1 segons, perquè ningú no fa servir el PC. Les aplicacions amb feina sense desar demanaran desar-la abans.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1079,20 +1079,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>La sol·licitud no forma part de Wild OS.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>La sol·licitud no forma part de Loomra OS.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>El programa no forma part de Wild OS.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>El programa no forma part de Loomra OS.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>L'aplicació no forma part de Wild OS.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>L'aplicació no forma part de Loomra OS.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>L'script no forma part de Wild OS.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>L'script no forma part de Loomra OS.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1111,36 +1111,36 @@
             <translation>L'script s'ha canviat després d'instal·lar-se.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>La sol·licitud ve de fora de Wild OS.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>La sol·licitud ve de fora de Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>El programa ve de fora de Wild OS.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>El programa ve de fora de Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>L'aplicació ve de fora de Wild OS.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>L'aplicació ve de fora de Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>L'script ve de fora de Wild OS.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>L'script ve de fora de Loomra OS.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>La sol·licitud ve de %1, no de Wild OS.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>La sol·licitud ve de %1, no de Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>El programa ve de %1, no de Wild OS.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>El programa ve de %1, no de Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>L'aplicació ve de %1, no de Wild OS.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>L'aplicació ve de %1, no de Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>L'script ve de %1, no de Wild OS.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>L'script ve de %1, no de Loomra OS.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1159,12 +1159,12 @@
             <translation>Vol cancel·lar les actualitzacions que esperen un reinici.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>Vol actualitzar Wild OS la propera vegada que es reiniciï l'ordinador.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>Vol actualitzar Loomra OS la propera vegada que es reiniciï l'ordinador.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Vol actualitzar Wild OS a una versió nova.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Vol actualitzar Loomra OS a una versió nova.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1575,8 +1575,8 @@
             <translation>Aplicacions del Windows</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Vol permetre un dispositiu USB que Wild OS ha bloquejat, fins que el desconnectis.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Vol permetre un dispositiu USB que Loomra OS ha bloquejat, fins que el desconnectis.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1599,8 +1599,8 @@
             <translation>Vol canviar com aquest ordinador cerca actualitzacions.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Vol canviar com Wild OS instal·la les actualitzacions.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Vol canviar com Loomra OS instal·la les actualitzacions.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1639,16 +1639,16 @@
             <translation>%1 tot i que una aplicació ha demanat ajornar-ho.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS no coneix aquesta sol·licitud.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS no coneix aquesta sol·licitud.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>L'aplicació s'ha instal·lat des d'una font d'aplicacions externa.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Instal·la un paquet d'un fitxer, de fora de Wild OS, i res no l'ha comprovat.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Instal·la un paquet d'un fitxer, de fora de Loomra OS, i res no l'ha comprovat.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1674,8 +1674,8 @@
             <translation>S'executa al mode Windows</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Les aplicacions del Windows utilitzen la mateixa càmera, micròfon i altaveus que la resta de Wild OS. El llum de la càmera i la icona de la safata mostren quan s'utilitzen.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Les aplicacions del Windows utilitzen la mateixa càmera, micròfon i altaveus que la resta de Loomra OS. El llum de la càmera i la icona de la safata mostren quan s'utilitzen.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1768,12 +1768,12 @@
             <translation>Apagar el Windows les tanca, i els canvis no desats es perden. Desa-hi primer la feina, o desa el mode Windows al disc, cosa que ho conserva tot tal com és.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>No es perdrà res. Wild OS les pot conservar exactament com estan, amb els canvis no desats inclosos, i tornar-les a obrir la propera vegada que iniciïs la sessió.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>No es perdrà res. Loomra OS les pot conservar exactament com estan, amb els canvis no desats inclosos, i tornar-les a obrir la propera vegada que iniciïs la sessió.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>No es perdrà res. Wild OS les pot conservar exactament com estan, amb els canvis no desats inclosos, i tornar-les a obrir la propera vegada que l'encenguis.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>No es perdrà res. Loomra OS les pot conservar exactament com estan, amb els canvis no desats inclosos, i tornar-les a obrir la propera vegada que l'encenguis.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1792,12 +1792,12 @@
             <translation>Oberta</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Si no tries, Wild OS conserva la feina d'aquí a 1 segon.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Si no tries, Loomra OS conserva la feina d'aquí a 1 segon.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Si no tries, Wild OS conserva la feina d'aquí a %1 segons.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Si no tries, Loomra OS conserva la feina d'aquí a %1 segons.</translation>
         </message>
         <message>
             <source>Go back</source>

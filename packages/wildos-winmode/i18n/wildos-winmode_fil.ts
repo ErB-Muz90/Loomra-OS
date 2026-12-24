@@ -180,8 +180,8 @@
             <translation>Gamitin ang Windows 11 file na mayroon ka</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Nasa virtual machine ang Wild OS, kaya tatakbo ang Windows sa loob ng isa pa at magiging napakabagal</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Nasa virtual machine ang Loomra OS, kaya tatakbo ang Windows sa loob ng isa pa at magiging napakabagal</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Windows Home ang Windows sa PC na ito, at hindi nito maipapakita rito ang mga app nito. Kaya ito ng bagong kopya.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Ang mga app, file at setting mo, gaya ng dati. Sa Windows lang ang drive nito habang tumatakbo ang Windows, at bumabalik ito sa Wild OS kapag nag-shut down ito.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Ang mga app, file at setting mo, gaya ng dati. Sa Windows lang ang drive nito habang tumatakbo ang Windows, at bumabalik ito sa Loomra OS kapag nag-shut down ito.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Ginagamit ng Windows ang processor para mag-drawing, gaya ng walang graphics device.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Mas mabilis para sa 3D at mga design app. Hindi magagamit ng Wild OS ang graphics device na iyon habang nasa Windows ito, at nagsa-shut down ang Windows sa halip na mag-save sa disk.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Mas mabilis para sa 3D at mga design app. Hindi magagamit ng Loomra OS ang graphics device na iyon habang nasa Windows ito, at nagsa-shut down ang Windows sa halip na mag-save sa disk.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Makakakuha ang Windows ng bahagi ng built-in graphics, para mas maayos ang mga app nang halos walang bawas sa Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Makakakuha ang Windows ng bahagi ng built-in graphics, para mas maayos ang mga app nang halos walang bawas sa Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Dito nagsisimula ang PC na ito.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Kailangan ito ng Wild OS, dahil walang ibang graphics ang PC na ito.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Kailangan ito ng Loomra OS, dahil walang ibang graphics ang PC na ito.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>Naka-off ang IOMMU sa mga setting ng firmware ng PC na ito.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Hindi kayang ihiwalay ng henerasyong ito ng Intel graphics ang isang bahagi mula sa Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Hindi kayang ihiwalay ng henerasyong ito ng Intel graphics ang isang bahagi mula sa Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Lilipat ang Intel graphics sa mas bagong driver nito.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Isinasama ng Wild OS ang built-in graphics sa IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Isinasama ng Loomra OS ang built-in graphics sa IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>I-set up pa rin</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Sa virtual machine, puwedeng umabot nang ilang oras ang setup at napakabagal ng mga Windows app. Ginawa ang Windows mode para sa Wild OS na naka-install sa mismong PC.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Sa virtual machine, puwedeng umabot nang ilang oras ang setup at napakabagal ng mga Windows app. Ginawa ang Windows mode para sa Loomra OS na naka-install sa mismong PC.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Ginawa ang Windows mode para sa Wild OS na naka-install sa mismong PC, hindi sa virtual machine.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Ginawa ang Windows mode para sa Loomra OS na naka-install sa mismong PC, hindi sa virtual machine.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Magpatuloy habang gumagana ito</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Isara ang window na ito at sasabihan ka ng Wild OS kapag handa na ito. Ang sobrang kapasidad lang ang ginagamit ng setup.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Isara ang window na ito at sasabihan ka ng Loomra OS kapag handa na ito. Ang sobrang kapasidad lang ang ginagamit ng setup.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Iba sa mga driver ang dumating na download ng mga driver. Subukan ulit pagkalipas ng ilang sandali.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Nag-i-install ng mga update ang Wild OS. Subukan ulit kapag tapos na ang mga ito.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Nag-i-install ng mga update ang Loomra OS. Subukan ulit kapag tapos na ang mga ito.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Hindi nabasa ang product key. Magsimula ulit at i-type ito ulit.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Ang lisensyang ito ay para sa Windows 11 Home, na hindi makakapagpakita ng mga Windows app sa Wild OS.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Ang lisensyang ito ay para sa Windows 11 Home, na hindi makakapagpakita ng mga Windows app sa Loomra OS.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

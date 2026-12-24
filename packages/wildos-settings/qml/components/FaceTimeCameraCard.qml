@@ -5,7 +5,7 @@ import WildOS.Settings
 
 // A Mac's FaceTime HD camera, at the top of Devices while it is being set
 // up or needs a restart, and with Remove driver once it is installed. Linux
-// has no driver for it and it needs Apple's own firmware, so Wild OS
+// has no driver for it and it needs Apple's own firmware, so Loomra OS
 // fetches both when asked; the camera's row in the list asks.
 ColumnLayout {
     id: card
@@ -51,7 +51,7 @@ ColumnLayout {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
+                text: qsTr("Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
                 wrapMode: Text.WordWrap
                 color: UI.Style.inkMuted
             }

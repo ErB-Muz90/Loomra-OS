@@ -67,8 +67,8 @@
             <translation>Una diapositiva panoràmica buida, a punt per a un títol.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Una pàgina A4 buida amb els estils de Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Una pàgina A4 buida amb els estils de Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

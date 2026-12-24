@@ -67,8 +67,8 @@
             <translation>Slide layar lebar kosong, siap untuk judul.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Halaman A4 kosong dengan gaya Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Halaman A4 kosong dengan gaya Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

@@ -3,7 +3,7 @@ pragma Singleton
 import QtQuick
 import WildOS.UI
 
-// Every Wild OS design token, for both colour schemes. Dark values come from
+// Every Loomra OS design token, for both colour schemes. Dark values come from
 // tokens.json and the dark artboards; light values from the light artboards
 // (MainLight, SettingsLight, FlyoutsLight, StartLight, TaskbarLight) and the
 // "Light mode" rules in the design system README: glass becomes
@@ -58,7 +58,7 @@ QtObject {
     readonly property bool albertSans: fontFamily === "Albert Sans"
     // Albert Sans at a given weight looks heavier than the General Sans the
     // design is drawn in, so every weight above Regular sits one notch
-    // lighter. The in-between values need the variable font, which Wild OS
+    // lighter. The in-between values need the variable font, which Loomra OS
     // ships; use these rather than Qt's Font enums. Another font gets the
     // standard weights, since 480 and 550 fall between a static font's
     // Regular and Bold and Qt could round them either way.
@@ -214,7 +214,7 @@ QtObject {
     }
     // On dark Mica text on the accent is a deep navy, so an accent of your
     // own that is too dark for it is lightened until that text reads (the
-    // six Wild OS accents are all well clear of it).
+    // six Loomra OS accents are all well clear of it).
     function lift(c, contrast) {
         const ink = luminance(Qt.color("#0f1530")) + 0.05;
         let l = c.hslLightness;
@@ -438,7 +438,7 @@ QtObject {
     readonly property int windowButtonWidth: 46
     readonly property int windowRadius: 14
 
-    // KDE's animation speed (0.75 on Wild OS) paces KWin's window effects.
+    // KDE's animation speed (0.75 on Loomra OS) paces KWin's window effects.
     // Apps keep Fluent's own timings whatever it is set to; only 0, which is
     // Settings > Accessibility > Reduce motion, changes them.
     readonly property real animationFactor: Theme.animationFactor
@@ -462,7 +462,7 @@ QtObject {
     readonly property int motionFast: reducedMotion ? 0 : 167
     readonly property int motionNormal: reducedMotion ? 0 : 250
     readonly property int motionSlow: reducedMotion ? 0 : 333
-    // The ease out most of Wild OS was built on, CSS cubic-bezier(.22, 1,
+    // The ease out most of Loomra OS was built on, CSS cubic-bezier(.22, 1,
     // .3, 1): quick to start, gentle to land, never past its target. Set it
     // whole with `easing: Style.easeOut`; places that cannot reach this
     // module write out easeOutCurve.

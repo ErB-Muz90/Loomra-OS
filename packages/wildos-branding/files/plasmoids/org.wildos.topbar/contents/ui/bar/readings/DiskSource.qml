@@ -3,7 +3,7 @@ import org.wildos.shell as WildOS
 
 // Disk activity (bytes read and written a second) and the system drive's
 // space, from WildOS.DiskStats: ksystemstats' "all disks" figures are empty
-// on an encrypted system drive, which is how Wild OS installs.
+// on an encrypted system drive, which is how Loomra OS installs.
 Item {
     id: source
 

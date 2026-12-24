@@ -78,7 +78,7 @@ inline QString dnsChoice(const QStringList &servers, bool ignoreAuto)
 // alone, since NetworkManager refuses the profile otherwise. Custom servers
 // are encrypted only when every one of them names its TLS server.
 //
-// asDefault is Wild OS's own default for a network nobody has chosen DNS
+// asDefault is Loomra OS's own default for a network nobody has chosen DNS
 // for: the provider first and encrypted wherever the network allows, with
 // the network's own servers kept behind it. Hotel and café Wi-Fi that hides
 // its sign-in page behind its own DNS then still works. A provider someone

@@ -1,5 +1,5 @@
 [Unit]
-Description=OpenRGB server for Wild OS keyboard and mouse lighting
+Description=OpenRGB server for Loomra OS keyboard and mouse lighting
 Documentation=man:openrgb(1)
 # Started and stopped by wildos-lighting only, while Settings has the
 # lighting on and this account's session is in front; it goes when that does.

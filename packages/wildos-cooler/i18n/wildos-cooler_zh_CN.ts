@@ -108,8 +108,8 @@
             <translation>保存</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>在 Wild OS 上可用的功能</translation>
+            <source>What works on Loomra OS</source>
+            <translation>在 Loomra OS 上可用的功能</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>不可用</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler 适用于带屏幕的 NZXT Kraken 散热器。&lt;/b&gt;暂不支持其他品牌。它是 Wild OS 的一部分，基于开源驱动程序构建，并非由 NZXT 制造或认可。Kraken 是 NZXT 的商标。</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler 适用于带屏幕的 NZXT Kraken 散热器。&lt;/b&gt;暂不支持其他品牌。它是 Loomra OS 的一部分，基于开源驱动程序构建，并非由 NZXT 制造或认可。Kraken 是 NZXT 的商标。</translation>
         </message>
     </context>
     <context>
@@ -942,8 +942,8 @@
             <translation>这台电脑中的所有灯光，显示当前的样子。一种效果会应用于所有灯光。</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Wild OS 能看到但不控制的部件。它的灯光保持原样。</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Loomra OS 能看到但不控制的部件。它的灯光保持原样。</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -982,16 +982,16 @@
             <translation>这需要几秒钟。</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Wild OS 用来设置灯光的 OpenRGB 未能启动。请在“设置”中关闭灯光后再打开。</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Loomra OS 用来设置灯光的 OpenRGB 未能启动。请在“设置”中关闭灯光后再打开。</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS 通过 OpenRGB 设置灯光，但这台电脑上未安装或未运行 OpenRGB。没有它，Cooler 不会控制任何灯光。</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS 通过 OpenRGB 设置灯光，但这台电脑上未安装或未运行 OpenRGB。没有它，Cooler 不会控制任何灯光。</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>这台电脑中没有 Wild OS 能够安全控制的带灯部件。内存和大多数显卡上的灯光被有意保持不动：它们通过电脑内部的连接进行控制，错误的消息可能损坏硬件。</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>这台电脑中没有 Loomra OS 能够安全控制的带灯部件。内存和大多数显卡上的灯光被有意保持不动：它们通过电脑内部的连接进行控制，错误的消息可能损坏硬件。</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1006,8 +1006,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>每个部件会告诉 Wild OS 它有哪些区域，以及每个区域有多少个灯。这里将它们绘制为灯带、灯环和单灯，而不是它们所在位置的示意图。</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>每个部件会告诉 Loomra OS 它有哪些区域，以及每个区域有多少个灯。这里将它们绘制为灯带、灯环和单灯，而不是它们所在位置的示意图。</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1186,12 +1186,12 @@
             <translation>可见，未控制</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS 能看到此部件，但不控制其灯光。它们通过电脑内部的连接进行控制，错误的消息可能损坏硬件，因此 Cooler 从不使用它，并让这些灯光保持原样。</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS 能看到此部件，但不控制其灯光。它们通过电脑内部的连接进行控制，错误的消息可能损坏硬件，因此 Cooler 从不使用它，并让这些灯光保持原样。</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS 能看到此部件，但没有安全的方式设置其灯光，因此 Cooler 让它们保持原样。</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS 能看到此部件，但没有安全的方式设置其灯光，因此 Cooler 让它们保持原样。</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1338,8 +1338,8 @@
             <translation>单击一个即可发送到散热器</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>显示 Wild OS 标志</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>显示 Loomra OS 标志</translation>
         </message>
         <message>
             <source>A small W on the face</source>

@@ -5,7 +5,7 @@
 // the regional format. Settings writes it to wildosrc [Clock] Hours as 12,
 // 24, or 0 for the regional format.
 //
-// WildOS.UI's TimeFormat singleton uses this for every QML clock. Wild OS's
+// WildOS.UI's TimeFormat singleton uses this for every QML clock. Loomra OS's
 // C++ apps cannot link a QML plugin, so each one that writes times carries
 // a copy of this file. packages/wildos-ui/src/clockformat.h is the one to
 // edit; tools/check-deps.sh fails if a copy differs from it.

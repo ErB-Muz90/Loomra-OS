@@ -2,7 +2,7 @@
 # the top CMakeLists.txt). The sources themselves are in the core's glob of
 # src/apps.
 
-# Calendar's events, read from evolution-data-server as Wild OS Mail reads
+# Calendar's events, read from evolution-data-server as Loomra OS Mail reads
 # them.
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(EDGE_ECAL REQUIRED IMPORTED_TARGET libecal-2.0)

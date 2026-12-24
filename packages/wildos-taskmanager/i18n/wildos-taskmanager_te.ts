@@ -116,8 +116,8 @@
             <translation>పేరును తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS “%1”ను కనుగొనలేకపోయింది. పేరును తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS “%1”ను కనుగొనలేకపోయింది. పేరును తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS డెస్క్‌టాప్</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS డెస్క్‌టాప్</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>నేపథ్య ప్రక్రియలు</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS ప్రక్రియలు</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS ప్రక్రియలు</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>“%1”కు సరిపోలేది ఏదీ నడవడం లేదు.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS నడవడానికి దీన్ని ఉపయోగిస్తుంది. దీన్ని ముగిస్తే మీరు పునఃప్రారంభించే వరకు సిస్టమ్‌లోని భాగం పని చేయడం ఆగిపోవచ్చు.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS నడవడానికి దీన్ని ఉపయోగిస్తుంది. దీన్ని ముగిస్తే మీరు పునఃప్రారంభించే వరకు సిస్టమ్‌లోని భాగం పని చేయడం ఆగిపోవచ్చు.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>కొత్త టాస్క్‌ను సృష్టించు</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>ప్రోగ్రామ్ పేరును టైప్ చేయండి, Wild OS మీ కోసం దాన్ని తెరుస్తుంది.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>ప్రోగ్రామ్ పేరును టైప్ చేయండి, Loomra OS మీ కోసం దాన్ని తెరుస్తుంది.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>సిస్టమ్ మానిటర్ సేవ</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS డెస్క్‌టాప్</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS డెస్క్‌టాప్</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>సిస్టమ్</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>ఈ సేవను మార్చడానికి Wild OSకు అడ్మినిస్ట్రేటర్ అనుమతి అవసరం.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>ఈ సేవను మార్చడానికి Loomra OSకు అడ్మినిస్ట్రేటర్ అనుమతి అవసరం.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>“%1”కు సరిపోలే సేవ ఏదీ లేదు.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS సేవల జాబితాను చదవలేకపోయింది.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS సేవల జాబితాను చదవలేకపోయింది.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>సంఖ్యలు మరియు గ్రాఫ్‌లు ఎంత తరచుగా మారతాయి</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Wild OS ప్రక్రియలను చూపించు</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Loomra OS ప్రక్రియలను చూపించు</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>“%1”కు సరిపోలే స్టార్టప్ యాప్ ఏదీ లేదు.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>మీరు సైన్ ఇన్ చేసినప్పుడు ఏ యాప్‌లూ ప్రారంభం కావు. Wild OSతో ప్రారంభం కావడానికి మీరు సెట్ చేసిన యాప్‌లు ఇక్కడ కనిపిస్తాయి.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>మీరు సైన్ ఇన్ చేసినప్పుడు ఏ యాప్‌లూ ప్రారంభం కావు. Loomra OSతో ప్రారంభం కావడానికి మీరు సెట్ చేసిన యాప్‌లు ఇక్కడ కనిపిస్తాయి.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>డిస్క్ (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>డిస్క్ (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>కాదు</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Wild OSలో తెరువు</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Loomra OSలో తెరువు</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>సిస్టమ్</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS సొంత కోర్ మరియు డ్రైవర్‌లు</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS సొంత కోర్ మరియు డ్రైవర్‌లు</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

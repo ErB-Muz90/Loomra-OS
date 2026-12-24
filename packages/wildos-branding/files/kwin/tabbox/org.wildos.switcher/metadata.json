@@ -4,16 +4,16 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
-        "Description": "Live window previews on dark glass, as drawn in the Wild OS Design System",
+        "Description": "Live window previews on dark glass, as drawn in the Loomra OS Design System",
         "Icon": "preferences-system-windows-switcher-thumbnail-grid",
         "Id": "org.wildos.switcher",
         "License": "GPL-3.0-or-later",
-        "Name": "Wild OS",
+        "Name": "Loomra OS",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API": "declarativeappletscript"
 }

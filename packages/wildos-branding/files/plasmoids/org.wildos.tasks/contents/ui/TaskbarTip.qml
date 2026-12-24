@@ -6,7 +6,7 @@ import org.kde.plasma.plasmoid
 // The hover label of a taskbar item: one plain line of 12 px text, as
 // Windows shows. It has to leave the taskbar's window, which is only as
 // tall as the bar, and only Plasma's tooltip can do that, so it carries a
-// Wild OS label. Fills the item it is declared in.
+// Loomra OS label. Fills the item it is declared in.
 PlasmaCore.ToolTipArea {
     id: tip
 

@@ -225,8 +225,8 @@
             <translation>Drive eksternal</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Ini adalah flash disk penginstal Wild OS, sehingga tidak dapat menyimpan cadangan.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Ini adalah flash disk penginstal Loomra OS, sehingga tidak dapat menyimpan cadangan.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Kata sandi pencadangan Anda</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Cadangan Anda dienkripsi dengan kata sandi ini. Kata sandi disimpan di gantungan kunci Anda, sehingga Pencadangan tidak pernah memintanya. Namun jika gantungan kunci Anda hilang, misalnya saat pindah ke PC baru atau menginstal ulang, Anda memerlukan kata sandi ini untuk mendapatkan berkas Anda kembali. Tidak ada yang dapat membuka cadangan Anda tanpanya, bahkan Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Cadangan Anda dienkripsi dengan kata sandi ini. Kata sandi disimpan di gantungan kunci Anda, sehingga Pencadangan tidak pernah memintanya. Namun jika gantungan kunci Anda hilang, misalnya saat pindah ke PC baru atau menginstal ulang, Anda memerlukan kata sandi ini untuk mendapatkan berkas Anda kembali. Tidak ada yang dapat membuka cadangan Anda tanpanya, bahkan Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Pencadangan dihentikan.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Alat pencadangan bawaan Wild OS tidak dapat dijalankan. Menginstal pembaruan terbaru mungkin memperbaikinya.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Alat pencadangan bawaan Loomra OS tidak dapat dijalankan. Menginstal pembaruan terbaru mungkin memperbaikinya.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Meminta pembuatan folder Pencadangan di drive</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS tidak dapat menulis ke drive ini. Gunakan drive yang diformat untuk Windows atau Mac (exFAT), atau izinkan Pencadangan membuat foldernya.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS tidak dapat menulis ke drive ini. Gunakan drive yang diformat untuk Windows atau Mac (exFAT), atau izinkan Pencadangan membuat foldernya.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

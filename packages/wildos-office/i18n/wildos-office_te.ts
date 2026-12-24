@@ -67,8 +67,8 @@
             <translation>శీర్షికకు సిద్ధంగా ఉన్న ఖాళీ వైడ్‌స్క్రీన్ స్లైడ్.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS శైలులతో ఖాళీ A4 పేజీ.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS శైలులతో ఖాళీ A4 పేజీ.</translation>
         </message>
         <message>
             <source>Home</source>

@@ -9,7 +9,7 @@ import WildOS.UI as UI
 // what the program is and where it runs, as wild-run decided, and hands it
 // to Windows mode. The window is the dialog plus a clear margin
 // for its shadow; clicks in the margin pass through to the desktop. It is
-// the large Wild OS dialog (UI.Dialog size "large") drawn as a window of
+// the large Loomra OS dialog (UI.Dialog size "large") drawn as a window of
 // its own, since nothing sits behind it to host a popup.
 Window {
     id: root
@@ -17,8 +17,8 @@ Window {
     property string backdrop
     readonly property bool preview: backdrop.length > 0
     readonly property int margin: 100
-    // A calling app with a Wild OS version gets the choice of WinModeCalls.dc
-    // instead: 560 wide, the Wild OS version first.
+    // A calling app with a Loomra OS version gets the choice of WinModeCalls.dc
+    // instead: 560 wide, the Loomra OS version first.
     readonly property bool callsRoute: Bridge.callApp && Bridge.hasNativeVersion && Bridge.state === "ask"
     readonly property int dialogWidth: callsRoute ? 560 : 640
     property string routeError
@@ -245,7 +245,7 @@ Window {
                 columnSpacing: 10
                 rowSpacing: 10
 
-                // How it runs comes from Wild OS's own list of Windows
+                // How it runs comes from Loomra OS's own list of Windows
                 // programs (wild-run's), so the wording says that, rather
                 // than claiming reports from other people.
                 StatusCard {
@@ -256,12 +256,12 @@ Window {
                     tone: Bridge.compat === "well" ? "good" : Bridge.compat === "unknown" ? "neutral" : Bridge.compat === "no" ? "danger" : "warning"
                     title: Bridge.compat === "well" ? qsTr("Should run well")
                          : Bridge.compat === "some" ? qsTr("May not run perfectly")
-                         : Bridge.compat === "no" ? qsTr("Won't run on Wild OS")
+                         : Bridge.compat === "no" ? qsTr("Won't run on Loomra OS")
                          : qsTr("Not tested yet")
-                    description: Bridge.compat === "well" ? qsTr("Wild OS has tested this app")
+                    description: Bridge.compat === "well" ? qsTr("Loomra OS has tested this app")
                                : Bridge.compat === "some" ? qsTr("Some parts of it may not work")
                                : Bridge.compat === "no" ? qsTr("It can't run on this PC")
-                               : qsTr("Wild OS hasn't tested this app yet")
+                               : qsTr("Loomra OS hasn't tested this app yet")
                 }
 
                 StatusCard {
@@ -283,7 +283,7 @@ Window {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    text: qsTr("%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.").arg(Bridge.appName)
+                    text: qsTr("%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.").arg(Bridge.appName)
                     size: 13
                     color: UI.Style.inkAlpha(0.82, 0.76)
                     wrapMode: Text.WordWrap
@@ -296,7 +296,7 @@ Window {
                     Layout.fillWidth: true
                     showIndicator: true
                     checked: true
-                    title: qsTr("Install %1 as a Wild OS app (recommended)").arg(Bridge.appName.replace("Microsoft ", ""))
+                    title: qsTr("Install %1 as a Loomra OS app (recommended)").arg(Bridge.appName.replace("Microsoft ", ""))
                     description: qsTr("The full %1, with video calls, sharing your whole screen and your normal camera and microphone.").arg(Bridge.appName.replace("Microsoft ", ""))
                 }
 

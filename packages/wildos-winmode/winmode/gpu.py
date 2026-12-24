@@ -6,17 +6,17 @@ software on the processors it shares with its apps. Two routes give it real
 hardware:
 
 - spare: a whole graphics card (or the processor's built-in graphics) that
-  Wild OS isn't showing anything on, handed to Windows. The fastest, and a
-  real trade: Wild OS can't use that device meanwhile, and Windows can't be
+  Loomra OS isn't showing anything on, handed to Windows. The fastest, and a
+  real trade: Loomra OS can't use that device meanwhile, and Windows can't be
   saved to disk while it holds it. So it is only ever the person's choice.
-- slice: a share of Intel's built-in graphics (SR-IOV), Wild OS keeping the
-  rest. Costs Wild OS almost nothing, so Automatic turns it on wherever it
-  is known to be safe: the driver Wild OS already runs (xe) can make
+- slice: a share of Intel's built-in graphics (SR-IOV), Loomra OS keeping the
+  rest. Costs Loomra OS almost nothing, so Automatic turns it on wherever it
+  is known to be safe: the driver Loomra OS already runs (xe) can make
   slices, without switching drivers, and the chip isn't one that leaks.
 
 Tiger Lake and its siblings leak: measured on an XPS 13 (i7-1185G7) on 5 Dec
 2026, the graphics engine wrote for the slice under the main device's
-identity, the IOMMU blocked it, and every block reset Wild OS's own drawing
+identity, the IOMMU blocked it, and every block reset Loomra OS's own drawing
 until the desktop froze. Watch (in system.py) looks for exactly that in the
 first minutes of each new route and turns it off for good on that device.
 """
@@ -27,7 +27,7 @@ import subprocess
 
 PCI = "/sys/bus/pci/devices"
 
-# Intel graphics whose slices aren't kept apart from Wild OS's own work:
+# Intel graphics whose slices aren't kept apart from Loomra OS's own work:
 # every chip with the Xe-LP graphics of Tiger Lake. Rocket Lake, Alder Lake
 # (S, P and N), Raptor Lake and DG1 have the same graphics and, in the
 # kernel's xe driver (xe_pci.c, 7.3), the same code path as the Tiger Lake
@@ -74,7 +74,7 @@ def iommu_on(root="/sys/kernel/iommu_groups"):
 
 
 def igfx_translated(cmdline_path="/proc/cmdline"):
-    """Whether the IOMMU covers Intel's built-in graphics too: Wild OS's
+    """Whether the IOMMU covers Intel's built-in graphics too: Loomra OS's
     Standard mode leaves it out (intel_iommu=on,igfx_off) for speed, and
     without it the built-in graphics can't be handed over or sliced."""
     return "igfx_off" not in _read(cmdline_path)
@@ -187,7 +187,7 @@ def slice_option(adapter, iommu=True, igfx=True, blocked=()):
 def spare_option(adapter, found, memory_bytes, iommu=True, igfx=True, blocked=()):
     """A whole device for Windows: no screen on it, not the one the PC
     started on, alone in its IOMMU group apart from its own other
-    functions, with another display device left for Wild OS."""
+    functions, with another display device left for Loomra OS."""
     if len(found) < 2:
         return _option(adapter, "spare", "only-one")
     if adapter["screens"]:
@@ -223,7 +223,7 @@ def options(found, memory_bytes, iommu=True, igfx=True, blocked=()):
 
 
 def spare_candidates(found, memory_bytes, igfx=True):
-    """Devices Wild OS could give away, now or after a restart."""
+    """Devices Loomra OS could give away, now or after a restart."""
     return [a for a in found if spare_option(a, found, memory_bytes, True, igfx)["status"] != "unavailable"]
 
 
@@ -267,7 +267,7 @@ def choose(found, setting, memory_bytes, iommu=True, igfx=True, blocked=()):
         return dict(base, route="slice", device=cand["address"], restart=later, needs=["iommu"] if later else [],
                     why="a slice of the built-in graphics")
     if any(a["id"] in SLICE_BLOCKED for a in found):
-        return dict(base, why="this generation of Intel graphics can't keep a slice apart from Wild OS")
+        return dict(base, why="this generation of Intel graphics can't keep a slice apart from Loomra OS")
     return dict(base, why="no graphics device on this PC can be shared with Windows")
 
 
@@ -284,7 +284,7 @@ def slice_address(parent, root=PCI):
 
 
 def make_slice(parent, root=PCI):
-    """One slice of the built-in graphics, held back from Wild OS's own
+    """One slice of the built-in graphics, held back from Loomra OS's own
     driver (which would otherwise try to run it, and fail) and given to
     vfio-pci. Returns its address."""
     dev = os.path.join(root, parent)
@@ -319,7 +319,7 @@ def bind_vfio(addr, root=PCI):
 
 
 def release(addr, root=PCI):
-    """Gives a spare device back to Wild OS's own driver."""
+    """Gives a spare device back to Loomra OS's own driver."""
     dev = os.path.join(root, addr)
     if _link(os.path.join(dev, "driver")) != "vfio-pci":
         return

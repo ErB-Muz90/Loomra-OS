@@ -104,8 +104,8 @@
             <translation>กำลังรอให้คุณลงชื่อเข้าใช้</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>หน้าของ Google ระบุชื่อ Evolution ซึ่งเป็นกลไกจดหมายที่จดหมายของ Wild OS สร้างขึ้นบนนั้น จดหมายขอสิทธิ์เข้าถึงจดหมายและปฏิทินของคุณ และคุณเพิกถอนสิทธิ์ได้ในบัญชี Google ของคุณ</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>หน้าของ Google ระบุชื่อ Evolution ซึ่งเป็นกลไกจดหมายที่จดหมายของ Loomra OS สร้างขึ้นบนนั้น จดหมายขอสิทธิ์เข้าถึงจดหมายและปฏิทินของคุณ และคุณเพิกถอนสิทธิ์ได้ในบัญชี Google ของคุณ</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>เราเปิดหน้าลงชื่อเข้าใช้ของ Microsoft ในเบราว์เซอร์ของคุณแล้ว ลงชื่อเข้าใช้ที่นั่นและอนุญาตการเข้าถึง แล้วกลับมาที่นี่</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>จดหมายขอสิทธิ์เข้าถึงจดหมาย ปฏิทิน รายชื่อติดต่อ และงานของคุณ Wild OS ไม่เคยเห็นรหัสผ่านของคุณ และคุณเพิกถอนสิทธิ์ของจดหมายได้ในบัญชี Microsoft ของคุณ</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>จดหมายขอสิทธิ์เข้าถึงจดหมาย ปฏิทิน รายชื่อติดต่อ และงานของคุณ Loomra OS ไม่เคยเห็นรหัสผ่านของคุณ และคุณเพิกถอนสิทธิ์ของจดหมายได้ในบัญชี Microsoft ของคุณ</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>เราระบุจาก %1 ไม่ได้ โปรดเลือกเอง ที่อยู่ที่เรารู้จักจะข้ามขั้นตอนนี้และไปยังการลงชื่อเข้าใช้ทันที</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>คุณลงชื่อเข้าใช้ในหน้าของผู้ให้บริการเองผ่านหน้าต่างที่ปลอดภัย Wild OS จึงไม่เห็นรหัสผ่านของคุณ คุณยกเลิกสิทธิ์เข้าถึงได้ทุกเมื่อ</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>คุณลงชื่อเข้าใช้ในหน้าของผู้ให้บริการเองผ่านหน้าต่างที่ปลอดภัย Loomra OS จึงไม่เห็นรหัสผ่านของคุณ คุณยกเลิกสิทธิ์เข้าถึงได้ทุกเมื่อ</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>เราเปิดหน้าลงชื่อเข้าใช้ของ Google ในเบราว์เซอร์ของคุณแล้ว ลงชื่อเข้าใช้ที่นั่นและอนุญาตการเข้าถึงปฏิทินและรายชื่อติดต่อของคุณ แล้วกลับมาที่นี่</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>ที่อยู่ Google ของคุณ หน้าของ Google เองจะเปิดในเบราว์เซอร์ของคุณเพื่อลงชื่อเข้าใช้ Wild OS ไม่เห็นรหัสผ่านของคุณเลย</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>ที่อยู่ Google ของคุณ หน้าของ Google เองจะเปิดในเบราว์เซอร์ของคุณเพื่อลงชื่อเข้าใช้ Loomra OS ไม่เห็นรหัสผ่านของคุณเลย</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>จดหมายเริ่มบัญชีนี้ไม่ได้ ปิดจดหมายแล้วเปิดใหม่</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>จดหมายของ Wild OS ต้องใช้รหัสผ่านของคุณอีกครั้ง</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>จดหมายของ Loomra OS ต้องใช้รหัสผ่านของคุณอีกครั้ง</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>บันทึกไว้ในกล่องจดหมายออกแล้ว จะส่งเมื่อคุณกลับมาออนไลน์</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>นำจดหมายของคุณมาที่ Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>นำจดหมายของคุณมาที่ Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ was read on %4.</source>
             <translation>ลายเซ็นสำหรับแต่ละบัญชี และวิธีเริ่มต้นข้อความใหม่</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>ย้ายจดหมาย รายชื่อติดต่อ และปฏิทินเข้าและออกจาก Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>ย้ายจดหมาย รายชื่อติดต่อ และปฏิทินเข้าและออกจาก Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ was read on %4.</source>
             <translation>ธีม</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>จดหมายจะเป็นสว่างหรือมืดก็ได้ ไม่ว่า Wild OS จะใช้แบบใด</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>จดหมายจะเป็นสว่างหรือมืดก็ได้ ไม่ว่า Loomra OS จะใช้แบบใด</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>ตาม Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>ตาม Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

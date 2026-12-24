@@ -42,7 +42,7 @@ private:
         Own, // a job of its own: state, progress and text
         Relay, // inside a terminal's job: state and progress, the terminal sends the text
         PackageKit, // inside a PackageKit job: steps and text, PackageKit gives state and progress
-        Helper, // inside a Wild OS helper's job: text only
+        Helper, // inside a Loomra OS helper's job: text only
         Ignore, // updates and removals
     };
     struct Run {

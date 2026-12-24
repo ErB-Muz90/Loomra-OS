@@ -14,7 +14,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
-// Changed for Wild OS: the key reads the language it types in (EN, AR), as
+// Changed for Loomra OS: the key reads the language it types in (EN, AR), as
 // the Windows touch keyboard's does, instead of a globe or a smiley. A tap
 // moves to the next language, or opens the language menu (with Emoji and
 // Settings, where languages are chosen) when there is only one. Holding it

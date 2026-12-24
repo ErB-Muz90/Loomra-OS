@@ -24,7 +24,7 @@ function fade(w, opacity) {
     }
     opacity.type = Effect.Opacity;
     // Scripted effects take only Qt's named curves; OutQuint is the nearest to
-    // Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1).
+    // Loomra OS's one ease out, cubic-bezier(.22, 1, .3, 1).
     opacity.curve = QEasingCurve.OutQuint;
     w.wildosPeekFade = animate({ window: w, duration: duration, animations: [opacity] });
 }

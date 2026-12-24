@@ -1433,8 +1433,8 @@
             <translation>Tên</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Laptop Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Laptop Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Lưu vào chuỗi khóa của tôi</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Chuỗi khóa của bạn được khóa bằng mật khẩu Wild OS, nên mật khẩu đã lưu chỉ đọc được khi bạn đã đăng nhập. Không có gì được lưu cho đến khi Windows chấp nhận.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Chuỗi khóa của bạn được khóa bằng mật khẩu Loomra OS, nên mật khẩu đã lưu chỉ đọc được khi bạn đã đăng nhập. Không có gì được lưu cho đến khi Windows chấp nhận.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Lưu vào chuỗi khóa của tôi</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Chuỗi khóa của bạn được khóa bằng mật khẩu Wild OS, nên mật khẩu đã lưu chỉ đọc được khi bạn đã đăng nhập. Không có gì được lưu cho đến khi máy chủ chấp nhận.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Chuỗi khóa của bạn được khóa bằng mật khẩu Loomra OS, nên mật khẩu đã lưu chỉ đọc được khi bạn đã đăng nhập. Không có gì được lưu cho đến khi máy chủ chấp nhận.</translation>
         </message>
         <message>
             <source>Cancel</source>

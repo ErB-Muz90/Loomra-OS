@@ -1433,8 +1433,8 @@
             <translation>이름</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS 노트북</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS 노트북</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>키링에 저장</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>키링은 Wild OS 암호로 잠겨 있으므로 저장된 암호는 로그인한 동안에만 읽을 수 있습니다. Windows에서 수락하기 전에는 아무것도 저장되지 않습니다.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>키링은 Loomra OS 암호로 잠겨 있으므로 저장된 암호는 로그인한 동안에만 읽을 수 있습니다. Windows에서 수락하기 전에는 아무것도 저장되지 않습니다.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>키링에 저장</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>키링은 Wild OS 암호로 잠겨 있으므로 저장된 암호는 로그인한 동안에만 읽을 수 있습니다. 서버에서 수락하기 전에는 아무것도 저장되지 않습니다.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>키링은 Loomra OS 암호로 잠겨 있으므로 저장된 암호는 로그인한 동안에만 읽을 수 있습니다. 서버에서 수락하기 전에는 아무것도 저장되지 않습니다.</translation>
         </message>
         <message>
             <source>Cancel</source>

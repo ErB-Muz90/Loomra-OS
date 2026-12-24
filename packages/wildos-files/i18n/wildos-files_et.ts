@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ei leia „%1“. Kontrolli õigekirja ja proovi uuesti.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ei leia „%1“. Kontrolli õigekirja ja proovi uuesti.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Draiv ei ole enam ühendatud.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Failid vormindavad ainult eemaldatavaid draive, mitte kunagi seda, millelt Wild OS töötab.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Failid vormindavad ainult eemaldatavaid draive, mitte kunagi seda, millelt Loomra OS töötab.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Seda plaadikujutist ei saanud avada. Kontrolli, et saad seda lugeda, ja proovi uuesti.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Seda plaadikujutist ei saanud avada. See võib olla kahjustatud või pole selline plaadikujutis, mida Wild OS lugeda oskab.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Seda plaadikujutist ei saanud avada. See võib olla kahjustatud või pole selline plaadikujutis, mida Loomra OS lugeda oskab.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>Seadmes %1 pole ühiskausta nimega %2. Kontrollige nime ja proovige uuesti.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 jagab faile ainult SMB1 kaudu, mis on vana ega ole enam turvaline, seega Wild OS seda ei kasuta. Lülitage seadme sätetes sisse SMB2 või SMB3 ja proovige uuesti.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 jagab faile ainult SMB1 kaudu, mis on vana ega ole enam turvaline, seega Loomra OS seda ei kasuta. Lülitage seadme sätetes sisse SMB2 või SMB3 ja proovige uuesti.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Kas käivitada %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>See otsetee käivitab programmi, mis ei tulnud Wild OS-iga ega Store'ist. Käivita see ainult siis, kui tead, kust see pärit on.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>See otsetee käivitab programmi, mis ei tulnud Loomra OS-iga ega Store'ist. Käivita see ainult siis, kui tead, kust see pärit on.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Üksust pole enam seal. See võidi teisaldada või kustutada.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS ei saanud %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS ei saanud %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 on tehtud teist tüüpi protsessorile, seega ei saa see sellel arvutil töötada. Laadi hoopis alla versioon, mis on märgitud x86_64 või amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>See on programm, mis ei tulnud Wild OS-iga ega Store'ist ja mida pole keegi kontrollinud. See saab avada ja muuta kõiki sinu faile. Käivita see ainult siis, kui usaldad selle päritolu.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>See on programm, mis ei tulnud Loomra OS-iga ega Store'ist ja mida pole keegi kontrollinud. See saab avada ja muuta kõiki sinu faile. Käivita see ainult siis, kui usaldad selle päritolu.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Kustutatud üksusi pole enam prügikastis, seega neid ei saa tagasi panna.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ei saanud seda avada.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ei saanud seda avada.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Sisesta, kuhu otsetee peaks viima.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ei leia „%1“. Kontrolli õigekirja ja proovi uuesti.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ei leia „%1“. Kontrolli õigekirja ja proovi uuesti.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>See ei ole koht, mida Wild OS tunneb. Sisesta kaust või fail, näiteks ~/Documents, või veebiaadress.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>See ei ole koht, mida Loomra OS tunneb. Sisesta kaust või fail, näiteks ~/Documents, või veebiaadress.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Kas avada turvakastis?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 eraldatuna sinu failidest ja võrgust, ilma heli ja kaamerata. Kõik, mille see salvestab, kaob selle sulgemisel. See peatab suurema osa kahjust, kuid Wild OS-i enda ründamiseks tehtud programm võib siiski välja pääseda.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 eraldatuna sinu failidest ja võrgust, ilma heli ja kaamerata. Kõik, mille see salvestab, kaob selle sulgemisel. See peatab suurema osa kahjust, kuid Loomra OS-i enda ründamiseks tehtud programm võib siiski välja pääseda.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>Failid</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Failid vormindavad ainult eemaldatavaid draive, näiteks USB-pulgad ja SD-kaardid, mitte kunagi draivi, millelt Wild OS töötab.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Failid vormindavad ainult eemaldatavaid draive, näiteks USB-pulgad ja SD-kaardid, mitte kunagi draivi, millelt Loomra OS töötab.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>Kas vormindada see %1?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Sellel %1 pole midagi, mida Wild OS lugeda saab, seega tuleb see enne kasutamist vormindada. Vormindamine kustutab sellelt kõik.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Sellel %1 pole midagi, mida Loomra OS lugeda saab, seega tuleb see enne kasutamist vormindada. Vormindamine kustutab sellelt kõik.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>See kaust on draivil, mille saab eemaldada. Igaüks, kes selle teise arvutisse ühendab, saab neid faile avada.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Need kaustad kuuluvad Wild OS-ile. Võid ringi vaadata, kuid muuta saab neid ainult administraator.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Need kaustad kuuluvad Loomra OS-ile. Võid ringi vaadata, kuid muuta saab neid ainult administraator.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>See on fail, mitte kaust.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS ei saanud seda kausta avada.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS ei saanud seda kausta avada.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Administraator</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Avasid selle kausta administraatorina. Kõik, mida siin muudad, muudab Wild OS-i ennast, nii et ole ettevaatlik.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Avasid selle kausta administraatorina. Kõik, mida siin muudad, muudab Loomra OS-i ennast, nii et ole ettevaatlik.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>Saada lähedalasuvasse arvutisse</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Selle võrgu Wild OS-iga arvutid, mis pole selle arvutiga lingitud. Teine arvuti küsib enne, kui midagi saabub.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Selle võrgu Loomra OS-iga arvutid, mis pole selle arvutiga lingitud. Teine arvuti küsib enne, kui midagi saabub.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Otsin lähedalasuvaid arvuteid. Need vajavad Wild OS-i ja see võrk peab olema mõlemas märgitud Koduks.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Otsin lähedalasuvaid arvuteid. Need vajavad Loomra OS-i ja see võrk peab olema mõlemas märgitud Koduks.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>See digiallkiri on korras.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>See digiallkiri pole kehtiv. Faili võidi pärast allkirjastamist muuta või ei usalda Wild OS allkirjastajat.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>See digiallkiri pole kehtiv. Faili võidi pärast allkirjastamist muuta või ei usalda Loomra OS allkirjastajat.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>Allkirjastamise aeg</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Kontrollitud Wild OS-i usaldatavate sertifitseerimisasutuste järgi ilma võrguühenduseta, seega hiljem tühistatud sertifikaati ei tuvastata.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Kontrollitud Loomra OS-i usaldatavate sertifitseerimisasutuste järgi ilma võrguühenduseta, seega hiljem tühistatud sertifikaati ei tuvastata.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>Kausta</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS ei saanud siin faili %1 luua. Kontrolli, et ruumi on ja sellesse kausta saab salvestada.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS ei saanud siin faili %1 luua. Kontrolli, et ruumi on ja sellesse kausta saab salvestada.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

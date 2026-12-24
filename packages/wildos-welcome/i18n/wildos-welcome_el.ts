@@ -8,8 +8,8 @@
             <translation>Δημιουργία του λογαριασμού σας</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Αυτός ο λογαριασμός υπάρχει μόνο σε αυτόν τον υπολογιστή. Το Wild OS δεν σας ζητά ποτέ να συνδεθείτε στο Διαδίκτυο.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Αυτός ο λογαριασμός υπάρχει μόνο σε αυτόν τον υπολογιστή. Το Loomra OS δεν σας ζητά ποτέ να συνδεθείτε στο Διαδίκτυο.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Μεταφέρετε τα αρχεία σας</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Βρήκαμε Windows σε αυτόν τον υπολογιστή. Επιλέξτε τι θα αντιγραφεί στο Wild OS. Δεν αφαιρείται τίποτα από τα Windows.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Βρήκαμε Windows σε αυτόν τον υπολογιστή. Επιλέξτε τι θα αντιγραφεί στο Loomra OS. Δεν αφαιρείται τίποτα από τα Windows.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να συνδεθεί με την υπηρεσία ρύθμισής του. Κάντε επανεκκίνηση του υπολογιστή για να δοκιμάσετε ξανά.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να συνδεθεί με την υπηρεσία ρύθμισής του. Κάντε επανεκκίνηση του υπολογιστή για να δοκιμάσετε ξανά.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Μετρικό</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ορίσει τη ζώνη ώρας. Μπορείτε να την ορίσετε αργότερα στις Ρυθμίσεις &gt; Ώρα και γλώσσα.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ορίσει τη ζώνη ώρας. Μπορείτε να την ορίσετε αργότερα στις Ρυθμίσεις &gt; Ώρα και γλώσσα.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Τα αρχεία σας δεν αντιγράφηκαν από τα Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ανοίξει ξανά τη μονάδα των Windows. Αντιγράψτε τα με τα Αρχεία. Δεν άλλαξε τίποτα στα Windows.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ανοίξει ξανά τη μονάδα των Windows. Αντιγράψτε τα με τα Αρχεία. Δεν άλλαξε τίποτα στα Windows.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Το Wild OS δεν γνωρίζει από πού να το πάρει.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Το Loomra OS δεν γνωρίζει από πού να το πάρει.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Όπως στα Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Το Wild OS δεν μπόρεσε να φτάσει στη γραμμή εργασιών, επομένως η διάταξή της δεν μπορεί να αλλάξει αυτή τη στιγμή. Μπορείτε να την αλλάξετε αργότερα στις Ρυθμίσεις &gt; Εξατομίκευση &gt; Γραμμή εργασιών.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να φτάσει στη γραμμή εργασιών, επομένως η διάταξή της δεν μπορεί να αλλάξει αυτή τη στιγμή. Μπορείτε να την αλλάξετε αργότερα στις Ρυθμίσεις &gt; Εξατομίκευση &gt; Γραμμή εργασιών.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Τα προγράμματα Windows σας</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Καλώς ορίσατε στο Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Καλώς ορίσατε στο Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ολοκληρώσει τη ρύθμιση. Κάντε επανεκκίνηση του υπολογιστή για να δοκιμάσετε ξανά.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ολοκληρώσει τη ρύθμιση. Κάντε επανεκκίνηση του υπολογιστή για να δοκιμάσετε ξανά.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Η αλλαγή αυτού απαιτεί τον κωδικό πρόσβασης διαχειριστή, ο οποίος δεν δόθηκε.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Το Wild OS δεν μπόρεσε να το αλλάξει. Δοκιμάστε ξανά στις Ρυθμίσεις.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να το αλλάξει. Δοκιμάστε ξανά στις Ρυθμίσεις.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Σύνδεση σε Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Το Wild OS χρειάζεται το Διαδίκτυο για να λάβει ενημερώσεις ασφαλείας και να ρυθμίσει προγράμματα Windows.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Το Loomra OS χρειάζεται το Διαδίκτυο για να λάβει ενημερώσεις ασφαλείας και να ρυθμίσει προγράμματα Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Αυτό το δίκτυο είναι πλέον εκτός εμβέλειας.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Το Wild OS δεν μπόρεσε να συνδεθεί σε αυτό το δίκτυο.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να συνδεθεί σε αυτό το δίκτυο.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Προτεινόμενα</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Περίπου %1. Ρυθμίζεται μόνο του στο παρασκήνιο σε %2 και μπορείτε να χρησιμοποιείτε το Wild OS αμέσως.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Περίπου %1. Ρυθμίζεται μόνο του στο παρασκήνιο σε %2 και μπορείτε να χρησιμοποιείτε το Loomra OS αμέσως.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Τοπικός δίσκος</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Τα Windows σε αυτόν τον υπολογιστή είναι κρυπτογραφημένα με BitLocker, επομένως το Wild OS δεν μπορεί να διαβάσει τα αρχεία σας από αυτά. Αντιγράψτε τα σε μονάδα USB από τα Windows.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Τα Windows σε αυτόν τον υπολογιστή είναι κρυπτογραφημένα με BitLocker, επομένως το Loomra OS δεν μπορεί να διαβάσει τα αρχεία σας από αυτά. Αντιγράψτε τα σε μονάδα USB από τα Windows.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Οι σελιδοδείκτες και το ιστορικό σας θα είναι έτοιμα στο Brave σε λίγο.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Αντιγραφή %1, %2. Μπορείτε να αρχίσετε να χρησιμοποιείτε το Wild OS όσο εκτελείται.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Αντιγραφή %1, %2. Μπορείτε να αρχίσετε να χρησιμοποιείτε το Loomra OS όσο εκτελείται.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Ένα νέο πρόγραμμα εγκατάστασης από τους δημιουργούς του, ρυθμισμένο με υποστήριξη εφαρμογών Windows</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Η έκδοσή του για Wild OS, από το Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Η έκδοσή του για Loomra OS, από το Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Ήδη στο Wild OS</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Ήδη στο Loomra OS</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Ανοίξτε το πρόγραμμα εγκατάστασης Windows στο Wild OS για να το ρυθμίσετε</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Ανοίξτε το πρόγραμμα εγκατάστασης Windows στο Loomra OS για να το ρυθμίσετε</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Το Wild OS δεν το έχει δοκιμάσει ακόμη</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Το Loomra OS δεν το έχει δοκιμάσει ακόμη</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Το Wild OS δεν το έχει δοκιμάσει ακόμη</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Το Loomra OS δεν το έχει δοκιμάσει ακόμη</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>Το %1 στη μονάδα των Windows έχει κλειδί προϊόντος που τελειώνει σε %2. Η λειτουργία Windows θα το χρησιμοποιήσει και θα ολοκληρώσει τη ρύθμιση αργότερα, στο παρασκήνιο. Η Microsoft επιβεβαιώνει την άδεια χρήσης όταν ξεκινήσει για πρώτη φορά η λειτουργία Windows.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Η λειτουργία Windows χρειάζεται άδεια χρήσης Windows και το Wild OS δεν βρήκε καμία σε αυτόν τον υπολογιστή ή στη μονάδα των Windows. Δεν ρυθμίστηκε τίποτα.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Η λειτουργία Windows χρειάζεται άδεια χρήσης Windows και το Loomra OS δεν βρήκε καμία σε αυτόν τον υπολογιστή ή στη μονάδα των Windows. Δεν ρυθμίστηκε τίποτα.</translation>
         </message>
     </context>
 </TS>

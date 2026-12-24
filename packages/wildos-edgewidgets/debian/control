@@ -1,7 +1,7 @@
 Source: wildos-edgewidgets
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -41,14 +41,14 @@ Depends:
  plasma-widgets-addons,
  qml6-module-org-kde-plasma-plasma5support,
  evolution-data-server-core,
-Description: Wild OS widgets along the screen edges
+Description: Loomra OS widgets along the screen edges
  Widgets in stacks along any of the four edges of each display, in any
  mix: down the sides as cards, along the top or bottom as strips. A stack
  on the taskbar's edge sits against the taskbar. Right-click the desktop
  or a widget and choose Edit widgets to drag them between edges, add more
  or take them away.
  .
- Readings come from this PC and Wild OS's own apps; only Weather goes
+ Readings come from this PC and Loomra OS's own apps; only Weather goes
  online. The widgets follow the theme's accent and light or dark mode,
  with or without a backing plate, and stop moving when motion is reduced,
  the screen is locked or a window covers them. Turn them on in Settings,

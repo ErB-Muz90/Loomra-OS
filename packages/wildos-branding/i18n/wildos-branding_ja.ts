@@ -1275,8 +1275,8 @@
             <translation>スクロール ストリップ</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Wild OS へようこそ。このコピーの作成後に更新プログラムが公開されたため、今すぐインストールすることをおすすめします。後でこのアイコンからインストールすることもできます。</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Loomra OS へようこそ。このコピーの作成後に更新プログラムが公開されたため、今すぐインストールすることをおすすめします。後でこのアイコンからインストールすることもできます。</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%2 中 %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>使用されていないメモリは Wild OS に返されます</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>使用されていないメモリは Loomra OS に返されます</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>Windows を準備しています。準備ができ次第、アプリが開きます。</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS でテスト済みの Windows と Office の更新プログラムをインストールしています。完了すると、アプリは通常どおり開きます。</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS でテスト済みの Windows と Office の更新プログラムをインストールしています。完了すると、アプリは通常どおり開きます。</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>ブロックされた USB デバイス</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS は、新しい USB デバイスを許可するまで保留にします。見覚えのあるデバイスだけを許可してください。</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS は、新しい USB デバイスを許可するまで保留にします。見覚えのあるデバイスだけを許可してください。</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>最新の状態です</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>更新は Wild OS のインストール後に開始されます</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>更新は Loomra OS のインストール後に開始されます</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4575,8 +4575,8 @@
             <translation>更新を完了するために再起動</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS は最新の状態です</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS は最新の状態です</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4587,8 +4587,8 @@
             <translation>更新プログラムはまだ確認されていません</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS は PC にインストールされると、自動的に最新の状態に保たれます。</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS は PC にインストールされると、自動的に最新の状態に保たれます。</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>更新は一時停止中です</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS の更新は自動でインストールされます。作業を続けられます。</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS の更新は自動でインストールされます。作業を続けられます。</translation>
         </message>
         <message>
             <source>Main and side</source>

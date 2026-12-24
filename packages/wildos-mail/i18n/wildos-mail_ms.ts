@@ -104,8 +104,8 @@
             <translation>Menunggu anda mendaftar masuk</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Halaman Google menyebut Evolution: itu enjin mel yang menjadi asas Mel Wild OS. Mel meminta mel dan kalendar anda, dan anda boleh menarik balik aksesnya dalam akaun Google anda.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Halaman Google menyebut Evolution: itu enjin mel yang menjadi asas Mel Loomra OS. Mel meminta mel dan kalendar anda, dan anda boleh menarik balik aksesnya dalam akaun Google anda.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Kami telah membuka halaman daftar masuk Microsoft dalam pelayar anda. Daftar masuk di sana dan benarkan akses, kemudian kembali ke sini.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Mel meminta mel, kalendar, kenalan dan tugasan anda. Wild OS tidak pernah melihat kata laluan anda, dan anda boleh menarik balik akses Mel dalam akaun Microsoft anda.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Mel meminta mel, kalendar, kenalan dan tugasan anda. Loomra OS tidak pernah melihat kata laluan anda, dan anda boleh menarik balik akses Mel dalam akaun Microsoft anda.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Kami tidak dapat mengenal pasti daripada %1, jadi pilih satu. Alamat yang kami kenali melangkau langkah ini dan terus ke daftar masuk.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Anda mendaftar masuk di halaman pembekal anda sendiri dalam tetingkap selamat, jadi Wild OS tidak pernah melihat kata laluan anda. Anda boleh membuang akses pada bila-bila masa.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Anda mendaftar masuk di halaman pembekal anda sendiri dalam tetingkap selamat, jadi Loomra OS tidak pernah melihat kata laluan anda. Anda boleh membuang akses pada bila-bila masa.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Kami telah membuka halaman daftar masuk Google dalam pelayar anda. Daftar masuk di sana dan benarkan akses kepada kalendar dan kenalan anda, kemudian kembali ke sini.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Alamat Google anda. Halaman Google sendiri dibuka dalam pelayar anda untuk mendaftar masuk; Wild OS tidak pernah melihat kata laluan anda.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Alamat Google anda. Halaman Google sendiri dibuka dalam pelayar anda untuk mendaftar masuk; Loomra OS tidak pernah melihat kata laluan anda.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>Mel tidak dapat memulakan akaun ini. Tutup Mel dan buka semula.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Mel Wild OS memerlukan kata laluan anda semula.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Mel Loomra OS memerlukan kata laluan anda semula.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>Disimpan dalam Peti Keluar. Ia dihantar apabila anda kembali dalam talian.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Bawa mel anda ke Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Bawa mel anda ke Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ telah dibaca pada %4.</translation>
             <translation>Tandatangan untuk setiap akaun, dan cara mesej baharu bermula</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Bawa mel, kenalan dan kalendar masuk ke dan keluar dari Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Bawa mel, kenalan dan kalendar masuk ke dan keluar dari Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ telah dibaca pada %4.</translation>
             <translation>Tema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Mail boleh kekal cerah atau gelap walau apa pun yang digunakan Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Mail boleh kekal cerah atau gelap walau apa pun yang digunakan Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Ikut Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Ikut Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

@@ -6,7 +6,7 @@ Description: egis0575 driver (EgisTec EH575 1c7a:0575)
  fixes for enrolment stitching earlier swipes into later images, reopening
  the sensor right after a session, and status polls that never gave up. It
  drives the EgisTec EH575 swipe reader that libfprint lists as unsupported,
- found in Acer Swift 3 laptops. Wild OS changes: the meson
+ found in Acer Swift 3 laptops. Loomra OS changes: the meson
  registration is moved to 1.94.9's layout and the udev hwdb is regenerated.
  A swipe is read until the finger leaves the sensor (6 to 60 frames, 10 ms
  apart) instead of 10 frames 50 ms apart, which cut ordinary swipes short

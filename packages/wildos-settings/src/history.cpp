@@ -193,7 +193,7 @@ void History::load()
     const bool collectorMissing = !QFileInfo::exists(dir) && !QFileInfo::exists(socketPath);
     if (collectorMissing || (!systemReadable && QFileInfo::exists(dir + QStringLiteral("/system.jsonl")))) {
         problem = QStringLiteral("unreadable");
-        detail = collectorMissing ? tr("The part of Wild OS that keeps the history isn't installed.") : tr("The history files can't be opened.");
+        detail = collectorMissing ? tr("The part of Loomra OS that keeps the history isn't installed.") : tr("The history files can't be opened.");
     } else if (!ownReadable) {
         // What everyone on this PC sees is still there; this account's own
         // sign-ins and app crashes are not.
@@ -213,7 +213,7 @@ void History::load()
         detail = list.isEmpty() ? QString() : tr("%1 couldn't be read just now.").arg(list);
     } else if (m_reply.startsWith(QLatin1String("error"))) {
         problem = QStringLiteral("stale");
-        detail = tr("The part of Wild OS that keeps this list didn't answer.");
+        detail = tr("The part of Loomra OS that keeps this list didn't answer.");
     }
 
     m_events = list;

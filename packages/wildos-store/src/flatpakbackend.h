@@ -13,7 +13,7 @@
 // installation: no password is needed, and the Flathub remote is added there
 // the first time the Store runs. Other sources someone adds in the Store's
 // Settings go into the same installation, so they reach that person's
-// account alone and never what Wild OS itself installs. Apps someone put in
+// account alone and never what Loomra OS itself installs. Apps someone put in
 // the installation everyone shares (Discover and the flatpak command do by
 // default) are only updated there, never installed.
 //

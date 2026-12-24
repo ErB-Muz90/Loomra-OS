@@ -225,8 +225,8 @@
             <translation>Külső meghajtó</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Ez egy Wild OS telepítő pendrive, ezért nem tárolhat biztonsági mentéseket.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Ez egy Loomra OS telepítő pendrive, ezért nem tárolhat biztonsági mentéseket.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>A biztonsági mentés jelszava</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>A biztonsági mentések ezzel a jelszóval vannak titkosítva. A jelszó a kulcstartóban van mentve, így a Biztonsági mentés sosem kéri el. De ha a kulcstartó elvész, például új számítógépre költözéskor vagy újratelepítéskor, erre a jelszóra lesz szükség a fájlok visszaszerzéséhez. Nélküle senki sem nyithatja meg a biztonsági mentéseket, a Wild OS sem.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>A biztonsági mentések ezzel a jelszóval vannak titkosítva. A jelszó a kulcstartóban van mentve, így a Biztonsági mentés sosem kéri el. De ha a kulcstartó elvész, például új számítógépre költözéskor vagy újratelepítéskor, erre a jelszóra lesz szükség a fájlok visszaszerzéséhez. Nélküle senki sem nyithatja meg a biztonsági mentéseket, a Loomra OS sem.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>A biztonsági mentés le lett állítva.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>A Wild OS-szel érkező biztonsági mentési eszközt nem sikerült elindítani. A legújabb frissítések telepítése megoldhatja.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>A Loomra OS-szel érkező biztonsági mentési eszközt nem sikerült elindítani. A legújabb frissítések telepítése megoldhatja.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>A Biztonsági mentés mappájának létrehozása a meghajtón engedélyre vár</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>A Wild OS nem tud írni erre a meghajtóra. Használjon Windowshoz vagy Machez formázott (exFAT) meghajtót, vagy engedélyezze a Biztonsági mentésnek a mappája létrehozását.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>A Loomra OS nem tud írni erre a meghajtóra. Használjon Windowshoz vagy Machez formázott (exFAT) meghajtót, vagy engedélyezze a Biztonsági mentésnek a mappája létrehozását.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

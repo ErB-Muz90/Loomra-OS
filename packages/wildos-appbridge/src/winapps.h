@@ -5,7 +5,7 @@
 #include <QString>
 
 // Windows apps installed by earlier versions of App Bridge, which ran them
-// with Wine in a sandbox of their own. Wild OS no longer has Wine: every
+// with Wine in a sandbox of their own. Loomra OS no longer has Wine: every
 // Windows program runs in Windows mode. What is
 // left here lets Settings list those apps' folders and remove them, and
 // takes their Start entries away, since nothing can start them now. Their

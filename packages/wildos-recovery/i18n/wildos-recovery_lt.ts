@@ -148,8 +148,8 @@
             <translation>Nepavyko. Niekas nepakeista.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS tinkamai nepasileido</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS tinkamai nepasileido</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Paleidimas dukart nutrūko, o tai paprastai reiškia, kad paskutinis naujinimas netiko šiam kompiuteriui. Jūsų failai saugūs.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Pasirinkite, kaip paleisti Wild OS. Jūsų failai saugūs.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Pasirinkite, kaip paleisti Loomra OS. Jūsų failai saugūs.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Daugiau parinkčių</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Saugusis režimas, Wild OS atstatymas, taisymo įrankiai, pranešimas apie problemą</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Saugusis režimas, Loomra OS atstatymas, taisymo įrankiai, pranešimas apie problemą</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -244,8 +244,8 @@
             <translation>Paleidžiama saugiuoju režimu</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Atstatyti Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Atstatyti Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -360,12 +360,12 @@
             <translation>Pašalinama: viskas šiame kompiuteryje, jūsų failai, programos, paskyros ir „Windows“ režimas. Pasirinksite naują disko slaptažodį ir gausite naują atkūrimo raktą.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Užtrunka apie 15 minučių, o kompiuteris paleidžiamas iš naujo vieną kartą. Naudojama šiame kompiuteryje laikoma Wild OS kopija, todėl veikia be interneto.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Užtrunka apie 15 minučių, o kompiuteris paleidžiamas iš naujo vieną kartą. Naudojama šiame kompiuteryje laikoma Loomra OS kopija, todėl veikia be interneto.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Kiekvienas šio kompiuterio failas bus ištrintas visam laikui. Kompiuteris paleidžiamas iš naujo, tada Wild OS nustatoma iš naujo iš šiame kompiuteryje laikomos kopijos.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Kiekvienas šio kompiuterio failas bus ištrintas visam laikui. Kompiuteris paleidžiamas iš naujo, tada Loomra OS nustatoma iš naujo iš šiame kompiuteryje laikomos kopijos.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -384,8 +384,8 @@
             <translation>Ištrina visą diską ir iš naujo nustato šifravimą su nauju raktu. Parduodant ar atiduodant kompiuterį.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Reikia bent 4 GB atminties, nes Wild OS veikia iš atminties, kol diskas ištrinamas.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Reikia bent 4 GB atminties, nes Loomra OS veikia iš atminties, kol diskas ištrinamas.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,12 +396,12 @@
             <translation>Atstatyti</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>kad atstatytumėte Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>kad atstatytumėte Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Atstatomas Wild OS. Tai užtrunka apie 15 minučių.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Atstatomas Loomra OS. Tai užtrunka apie 15 minučių.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -424,12 +424,12 @@
             <translation>Atgal į paleisties parinktis</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS veikia iš atminties, todėl diską galima ištrinti. Toliau atsidarys diegimo programa: pasirinkite diską, nustatykite naują disko slaptažodį ir užsirašykite naują atkūrimo raktą. Kiekvienas šio kompiuterio failas bus ištrintas.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS veikia iš atminties, todėl diską galima ištrinti. Toliau atsidarys diegimo programa: pasirinkite diską, nustatykite naują disko slaptažodį ir užsirašykite naują atkūrimo raktą. Kiekvienas šio kompiuterio failas bus ištrintas.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Ištrinti diską ir nustatyti Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Ištrinti diską ir nustatyti Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -448,8 +448,8 @@
             <translation>Nieko nešalinti</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Paleisti iš naujo ir paleisti Wild OS tokį, koks yra</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Paleisti iš naujo ir paleisti Loomra OS tokį, koks yra</translation>
         </message>
         <message>
             <source>English (UK)</source>

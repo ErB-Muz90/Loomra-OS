@@ -530,8 +530,8 @@
             <translation>స్థానం</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS "%1"ని కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS "%1"ని కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>

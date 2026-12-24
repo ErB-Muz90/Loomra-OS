@@ -115,8 +115,8 @@
             <translation>هل تريد تشغيل %1؟</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>يبدأ هذا الاختصار برنامجًا لم يأتِ مع Wild OS أو Store. شغّله فقط إذا كنت تعرف مصدره.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>يبدأ هذا الاختصار برنامجًا لم يأتِ مع Loomra OS أو Store. شغّله فقط إذا كنت تعرف مصدره.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 مصمم لنوع مختلف من المعالجات، لذلك لا يمكنه العمل على هذا الكمبيوتر. نزّل الإصدار الذي يحمل x86_64 أو amd64 بدلًا من ذلك.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>هذا برنامج لم يأتِ مع Wild OS أو Store، ولم يفحصه أحد. يمكنه فتح أي من ملفاتك وتغييره. شغّله فقط إذا كنت تثق بمصدره.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>هذا برنامج لم يأتِ مع Loomra OS أو Store، ولم يفحصه أحد. يمكنه فتح أي من ملفاتك وتغييره. شغّله فقط إذا كنت تثق بمصدره.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>إنشاء مجلد</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>تعذر على Wild OS فتح هذا.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>تعذر على Loomra OS فتح هذا.</translation>
         </message>
     </context>
     <context>
@@ -634,12 +634,12 @@
             <translation>اكتب المكان الذي يجب أن يشير إليه الاختصار.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>لا يستطيع Wild OS العثور على «%1». تحقق من الإملاء وحاول مرة أخرى.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>لا يستطيع Loomra OS العثور على «%1». تحقق من الإملاء وحاول مرة أخرى.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>هذا ليس مكانًا يعرفه Wild OS. اكتب مجلدًا أو ملفًا مثل ~/Documents، أو عنوان ويب.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>هذا ليس مكانًا يعرفه Loomra OS. اكتب مجلدًا أو ملفًا مثل ~/Documents، أو عنوان ويب.</translation>
         </message>
         <message>
             <source>make a file</source>

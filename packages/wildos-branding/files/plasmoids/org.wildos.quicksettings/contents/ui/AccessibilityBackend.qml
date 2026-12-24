@@ -2,7 +2,7 @@ import QtQuick
 import org.kde.plasma.plasma5support as P5Support
 
 // The accessibility switches Windows puts behind its quick settings tile,
-// as far as Wild OS has them, all KWin effects:
+// as far as Loomra OS has them, all KWin effects:
 //   Magnifier       the zoom effect, magnifying through its own shortcuts
 //   Invert colours  the invert effect, through its own shortcut
 //   Colour filters  colour blindness correction, on while it is loaded

@@ -53,12 +53,12 @@ struct Curated {
     // adviceLink instead of installing, as the Flathub version breaks
     // anti-cheat games. A copy already installed is left alone.
     bool vendorOnly = false;
-    // Installed by a Wild OS helper instead of PackageKit ("steam": Valve's
+    // Installed by a Loomra OS helper instead of PackageKit ("steam": Valve's
     // Steam with what it needs to start, see SteamInstaller). Its packages
     // are the ones that count as installed, whichever is there.
     QString installer;
     QString chip;
-    // One of ours that does not come with Wild OS: offered, never put on
+    // One of ours that does not come with Loomra OS: offered, never put on
     // a PC by Reinstall all.
     bool optional = false;
     QString swapTitle;
@@ -69,7 +69,7 @@ struct Curated {
     QString category;
 };
 
-// One app as the Store shows it, joined from the Wild OS (apt) catalogue,
+// One app as the Store shows it, joined from the Loomra OS (apt) catalogue,
 // Flathub and the curated file. The name, summary and icon are worked out
 // when the catalogue is built, off the window's thread, and saved with it,
 // so lists never touch AppStream and the next start can draw them from disk
@@ -210,7 +210,7 @@ public:
     static void setCataloguesOnly(bool on);
     // Both catalogues read in full, with screenshots.
     bool isComplete() const;
-    // Every app the home page, essentials, featured lists, Wild OS apps and
+    // Every app the home page, essentials, featured lists, Loomra OS apps and
     // curated pages show: what someone looking round the Store opens first.
     QStringList showcaseApps() const;
     int catalogRevision() const { return m_catalogRevision; }
@@ -259,12 +259,12 @@ public:
     // device pixels without being much larger.
     Q_INVOKABLE QString pickImage(const QVariantList &images, int width, int height) const;
     Q_INVOKABLE void installEssentials();
-    // The Wild OS section: the apps we make, in the curated file's order,
+    // The Loomra OS section: the apps we make, in the curated file's order,
     // and putting back every one that was removed.
     Q_INVOKABLE QStringList wildosApps() const;
     Q_INVOKABLE bool isOptional(const QString &key) const;
     Q_INVOKABLE void reinstallWildOS();
-    // What a Wild OS package's app takes up, installed, or would take up
+    // What a Loomra OS package's app takes up, installed, or would take up
     // once put back; -1 until dpkg and apt have said.
     Q_INVOKABLE qint64 appSize(const QString &key) const;
     Q_INVOKABLE void updateAll();
@@ -315,7 +315,7 @@ public:
     void remove(const QString &key);
     // Removes the copies named: "flatpak" (the person's own Flathub copy),
     // "system" (a Flathub copy installed for everyone, by Discover or the
-    // flatpak command) and "apt" (the Wild OS version).
+    // flatpak command) and "apt" (the Loomra OS version).
     void remove(const QString &key, const QStringList &copies);
     // Which of those copies are on this PC, in that order.
     QStringList installedCopies(const QString &key) const;

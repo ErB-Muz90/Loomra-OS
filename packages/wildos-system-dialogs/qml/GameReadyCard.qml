@@ -73,8 +73,8 @@ PromptCard {
             }
         } else {
             line = launcherName.length > 0
-                ? qsTr("We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.").arg(launcherName)
-                : qsTr("Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.");
+                ? qsTr("We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.").arg(launcherName)
+                : qsTr("Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.");
         }
         return card.error.length > 0 ? card.error + (line.length > 0 ? " " + line : "") : line;
     }
@@ -168,8 +168,8 @@ PromptCard {
                 Layout.fillWidth: true
                 visible: (card.wantCompat || (card.wantAntiCheat && card.antiCheatRestart)) && !card.working
                 text: card.wantCompat && card.wantAntiCheat
-                    ? qsTr("Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.")
-                    : qsTr("Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.")
+                    ? qsTr("Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.")
+                    : qsTr("Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.")
                 size: 12
                 font.weight: UI.Style.weightSemiBold
                 wrapMode: Text.Wrap

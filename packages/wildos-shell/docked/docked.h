@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -47,7 +47,7 @@ class DockedBus;
 // its windows live at reduced size, and stepping in zooms that picture until
 // it fills the screen. The rest (the tree, placing the real windows, input
 // on the gaps, the keys) needs KWin's own window API, which the effect has
-// through libkwin like the other Wild OS effects. Tab rows are internal QML
+// through libkwin like the other Loomra OS effects. Tab rows are internal QML
 // windows so they draw with WildOS.UI and take the pointer the usual way.
 class DockedEffect : public KWin::Effect, public KWin::InputEventFilter
 {

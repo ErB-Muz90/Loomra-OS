@@ -1,5 +1,5 @@
 // Puts Windows mode's status on a taskbar made before it existed (boards
-// 4.13 and 4.14), at the left end of the bar in either style. New accounts get it from the Wild OS layout, and a
+// 4.13 and 4.14), at the left end of the bar in either style. New accounts get it from the Loomra OS layout, and a
 // taskbar that has it already is left alone. taskbar-items runs this once
 // per account, on a running shell: from a Plasma update script, which runs
 // while the shell is starting, unlocking the bar left it undrawn until the

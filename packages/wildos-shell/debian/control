@@ -1,7 +1,7 @@
 Source: wildos-shell
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qt6-declarative-dev,
  extra-cmake-modules, kwin-dev (>= 4:6.3), kwin-dev (<< 4:6.4), libkf6config-dev,
  libkf6screen-dev, libkf6windowsystem-dev, libkf6kio-dev, libkf6globalaccel-dev, libinput-dev (>= 1.27), pkgconf,
@@ -27,8 +27,8 @@ Depends:
  wildos-ui (>= 0.1.71),
 # The sticky keys shortcut shows its prompt (StickyKeysShortcut on D-Bus).
  wildos-system-dialogs (>= 0.1.28),
-Description: Wild OS changes to Plasma and KWin
- Patched copies of a few Plasma and KWin files, where the Wild OS design
+Description: Loomra OS changes to Plasma and KWin
+ Patched copies of a few Plasma and KWin files, where the Loomra OS design
  cannot be reached by configuration:
  .
   * the panel view, so one panel draws the taskbar as the design's two
@@ -39,7 +39,7 @@ Description: Wild OS changes to Plasma and KWin
   * the right-click menu of the taskbar's empty space (Task Manager,
     taskbar settings, show the desktop) in place of Plasma's widget menu;
   * a KWin plugin that draws the window menu (title bar right click and
-    Alt+Space) with the Wild OS menu in place of KWin's own;
+    Alt+Space) with the Loomra OS menu in place of KWin's own;
   * a KWin effect that rounds the bottom corners of decorated windows to
     the title bar's 14 px radius, with the edge and shadow carried round,
     and squares the corners of maximised, full screen and snapped windows;
@@ -62,7 +62,7 @@ Description: Wild OS changes to Plasma and KWin
     windows side by side in tab rows, groups shown live at reduced size
     and stepped into with a zoom, and the trail out of a group on the
     taskbar;
-  * a "Wild OS" sign-in session in place of Plasma's own entries.
+  * a "Loomra OS" sign-in session in place of Plasma's own entries.
  .
  The patched files are taken from the Plasma and KWin versions named in the
  dependencies; an upgrade past them needs the patches rebased first.

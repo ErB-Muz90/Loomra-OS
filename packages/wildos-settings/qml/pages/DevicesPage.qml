@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// System > Devices (SettingsDevices.dc), Wild OS's Device Manager. What
+// System > Devices (SettingsDevices.dc), Loomra OS's Device Manager. What
 // needs you comes first, each with the one button that fixes it, then
 // everything that works. Devices finds the hardware; printers come from
 // Printers (the queues, and those on the network not set up yet) and the

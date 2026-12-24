@@ -115,8 +115,8 @@
             <translation>Vai palaist %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Šī saīsne startē programmu, kas nav nākusi kopā ar Wild OS vai Store. Palaidiet to tikai tad, ja zināt, no kurienes tā ir.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Šī saīsne startē programmu, kas nav nākusi kopā ar Loomra OS vai Store. Palaidiet to tikai tad, ja zināt, no kurienes tā ir.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 ir veidots cita veida procesoram, tāpēc tas nevar darboties šajā datorā. Tā vietā lejupielādējiet versiju ar atzīmi x86_64 vai amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Šī ir programma, kas nav nākusi kopā ar Wild OS vai Store, un neviens to nav pārbaudījis. Tā var atvērt un mainīt jebkuru jūsu failu. Palaidiet to tikai tad, ja uzticaties tās izcelsmei.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Šī ir programma, kas nav nākusi kopā ar Loomra OS vai Store, un neviens to nav pārbaudījis. Tā var atvērt un mainīt jebkuru jūsu failu. Palaidiet to tikai tad, ja uzticaties tās izcelsmei.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>izveidot mapi</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS to nevarēja atvērt.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS to nevarēja atvērt.</translation>
         </message>
     </context>
     <context>
@@ -625,12 +625,12 @@
             <translation>Ieraksti, kur saīsnei jāved.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nevar atrast „%1“. Pārbaudiet pareizrakstību un mēģiniet vēlreiz.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nevar atrast „%1“. Pārbaudiet pareizrakstību un mēģiniet vēlreiz.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS šādu vietu nepazīst. Ierakstiet mapi vai failu, piemēram, ~/Documents, vai tīmekļa adresi.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS šādu vietu nepazīst. Ierakstiet mapi vai failu, piemēram, ~/Documents, vai tīmekļa adresi.</translation>
         </message>
         <message>
             <source>make a file</source>

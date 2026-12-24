@@ -1433,8 +1433,8 @@
             <translation>Име</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Лаптоп с Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Лаптоп с Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Запазване в моя ключодържател</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Вашият ключодържател е заключен с паролата ви за Wild OS, така че запазените пароли се четат само докато сте влезли. Нищо не се запазва, докато Windows не го приеме.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Вашият ключодържател е заключен с паролата ви за Loomra OS, така че запазените пароли се четат само докато сте влезли. Нищо не се запазва, докато Windows не го приеме.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Запазване в моя ключодържател</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Вашият ключодържател е заключен с паролата ви за Wild OS, така че запазените пароли се четат само докато сте влезли. Нищо не се запазва, докато сървърът не го приеме.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Вашият ключодържател е заключен с паролата ви за Loomra OS, така че запазените пароли се четат само докато сте влезли. Нищо не се запазва, докато сървърът не го приеме.</translation>
         </message>
         <message>
             <source>Cancel</source>

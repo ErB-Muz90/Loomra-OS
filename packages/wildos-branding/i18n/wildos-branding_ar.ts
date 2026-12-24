@@ -1275,8 +1275,8 @@
             <translation>شريط متمرر</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>مرحبًا بك في Wild OS. صدرت تحديثات بعد إنشاء هذه النسخة، لذا يُستحسن تثبيتها الآن. ويمكنك أيضًا فعل ذلك لاحقًا من هذه الأيقونة.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>مرحبًا بك في Loomra OS. صدرت تحديثات بعد إنشاء هذه النسخة، لذا يُستحسن تثبيتها الآن. ويمكنك أيضًا فعل ذلك لاحقًا من هذه الأيقونة.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2919,8 +2919,8 @@
             <translation>%1 من %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>تعود الذاكرة غير المستخدمة إلى Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>تعود الذاكرة غير المستخدمة إلى Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2931,8 +2931,8 @@
             <translation>جارٍ تجهيز Windows. سيفتح تطبيقك فور اكتمال ذلك.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>جارٍ تثبيت تحديثات Windows وOffice التي اختبرها Wild OS. ستفتح تطبيقاتك كالمعتاد بعد الانتهاء.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>جارٍ تثبيت تحديثات Windows وOffice التي اختبرها Loomra OS. ستفتح تطبيقاتك كالمعتاد بعد الانتهاء.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3265,8 +3265,8 @@
             <translation>أجهزة USB المحظورة</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>يحجب Wild OS أجهزة USB الجديدة حتى توافق عليها. اسمح فقط بالأجهزة التي تعرفها.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>يحجب Loomra OS أجهزة USB الجديدة حتى توافق عليها. اسمح فقط بالأجهزة التي تعرفها.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4220,8 +4220,8 @@
             <translation>كل شيء محدّث</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>تبدأ التحديثات بعد تثبيت Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>تبدأ التحديثات بعد تثبيت Loomra OS</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4585,8 +4585,8 @@
             <translation>أعد التشغيل لإنهاء التحديث</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS محدّث</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS محدّث</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4597,8 +4597,8 @@
             <translation>لم يتم التحقق من وجود تحديثات بعد</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>يُبقي Wild OS نفسه محدّثًا بمجرد أن يكون على كمبيوترك.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>يُبقي Loomra OS نفسه محدّثًا بمجرد أن يكون على كمبيوترك.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5013,8 +5013,8 @@
             <translation>التحديثات متوقفة مؤقتًا</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>تُثبَّت تحديثات Wild OS تلقائيًا. يمكنك مواصلة العمل.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>تُثبَّت تحديثات Loomra OS تلقائيًا. يمكنك مواصلة العمل.</translation>
         </message>
         <message>
             <source>Main and side</source>

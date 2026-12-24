@@ -1,9 +1,9 @@
 # Right-click menus of the desktop (0) and the taskbar (1), read by Plasma
 # when it lays out a new account's desktop (the bar and wallpaper come from
-# the Wild OS look-and-feel layout script, which runs because this file holds
+# the Loomra OS look-and-feel layout script, which runs because this file holds
 # no desktop yet). Plasma only reads these from the account's own file.
 #
-# Desktop: only a fallback now. The Wild OS desktop (org.wildos.desktop)
+# Desktop: only a fallback now. The Loomra OS desktop (org.wildos.desktop)
 # draws its own right-click menu and never lets a click through to Plasma's.
 # Taskbar: nothing of Plasma's own; app buttons bring their own menus.
 [ActionPlugins][0]

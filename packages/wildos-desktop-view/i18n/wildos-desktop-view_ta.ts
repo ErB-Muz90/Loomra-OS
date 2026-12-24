@@ -115,8 +115,8 @@
             <translation>%1 ஐ இயக்கவா?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>இந்தச் சுருக்குவழி ஒரு நிரலைத் தொடங்குகிறது, அது Wild OS உடனோ Store உடனோ வரவில்லை. அது எங்கிருந்து வந்தது என்று தெரிந்தால் மட்டுமே இயக்கவும்.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>இந்தச் சுருக்குவழி ஒரு நிரலைத் தொடங்குகிறது, அது Loomra OS உடனோ Store உடனோ வரவில்லை. அது எங்கிருந்து வந்தது என்று தெரிந்தால் மட்டுமே இயக்கவும்.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 வேறு வகைச் செயலிக்காக உருவாக்கப்பட்டது, அதனால் இந்தக் கணினியில் இயங்காது. அதற்குப் பதிலாக x86_64 அல்லது amd64 எனக் குறிக்கப்பட்ட பதிப்பைப் பதிவிறக்கவும்.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>இது Wild OS உடனோ Store உடனோ வராத ஒரு நிரல், அதை யாரும் சரிபார்க்கவில்லை. இது உங்கள் எந்தக் கோப்பையும் திறந்து மாற்றலாம். அது எங்கிருந்து வந்தது என்று நம்பினால் மட்டுமே இயக்கவும்.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>இது Loomra OS உடனோ Store உடனோ வராத ஒரு நிரல், அதை யாரும் சரிபார்க்கவில்லை. இது உங்கள் எந்தக் கோப்பையும் திறந்து மாற்றலாம். அது எங்கிருந்து வந்தது என்று நம்பினால் மட்டுமே இயக்கவும்.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>கோப்புறையை உருவாக்க</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ஆல் இதைத் திறக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ஆல் இதைத் திறக்க முடியவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>சுருக்குவழி எங்கே செல்ல வேண்டும் என்பதைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>அது Wild OS க்குத் தெரிந்த இடம் அல்ல. ~/Documents போன்ற ஒரு கோப்புறை அல்லது கோப்பை, அல்லது ஒரு இணைய முகவரியைத் தட்டச்சு செய்யவும்.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>அது Loomra OS க்குத் தெரிந்த இடம் அல்ல. ~/Documents போன்ற ஒரு கோப்புறை அல்லது கோப்பை, அல்லது ஒரு இணைய முகவரியைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
             <source>make a file</source>

@@ -241,7 +241,7 @@ FocusScope {
                 description: net.vpnActive ? qsTr("VPN, connected to %1").arg(net.activeVpnName) : qsTr("VPN, %1").arg(status.toLowerCase())
             };
         }
-        // Wild OS has no wireless display (Miracast) support yet, so Cast
+        // Loomra OS has no wireless display (Miracast) support yet, so Cast
         // opens the display settings, where a second screen plugged in by
         // cable is set up, rather than pretending to search.
         case "cast":

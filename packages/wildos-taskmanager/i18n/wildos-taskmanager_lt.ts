@@ -116,8 +116,8 @@
             <translation>Patikrinkite pavadinimą ir bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS nepavyksta rasti „%1“. Patikrinkite pavadinimą ir bandykite dar kartą.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS nepavyksta rasti „%1“. Patikrinkite pavadinimą ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS darbalaukis</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS darbalaukis</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Foniniai procesai</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS procesai</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS procesai</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Niekas veikiantis neatitinka „%1“.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS tai naudoja veikti. Baigus tai dalis sistemos gali nustoti veikti, kol paleisite iš naujo.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS tai naudoja veikti. Baigus tai dalis sistemos gali nustoti veikti, kol paleisite iš naujo.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Kurti naują užduotį</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Įveskite programos pavadinimą, ir Wild OS ją atidarys už jus.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Įveskite programos pavadinimą, ir Loomra OS ją atidarys už jus.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Sistemos stebėjimo paslauga</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS darbalaukis</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS darbalaukis</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>Sistema</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS reikia administratoriaus leidimo, kad pakeistų šią paslaugą.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS reikia administratoriaus leidimo, kad pakeistų šią paslaugą.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Nė viena paslauga neatitinka „%1“.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS nepavyko nuskaityti paslaugų sąrašo.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS nepavyko nuskaityti paslaugų sąrašo.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Kaip dažnai keičiasi skaičiai ir diagramos</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Rodyti Wild OS procesus</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Rodyti Loomra OS procesus</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Jokia paleisties programa neatitinka „%1“.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Jums prisijungus nepasileidžia jokia programa. Čia rodomos programos, kurias nustatėte paleisti kartu su Wild OS.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Jums prisijungus nepasileidžia jokia programa. Čia rodomos programos, kurias nustatėte paleisti kartu su Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Diskas (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Diskas (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Ne</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Atidaryti Wild OS</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Atidaryti Loomra OS</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>Sistema</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Pačios Wild OS branduolys ir tvarkyklės</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Pačios Loomra OS branduolys ir tvarkyklės</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

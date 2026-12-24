@@ -308,8 +308,8 @@
             <translation>Suositellut</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Avaa Wild OS:n ilmoitussivun, jossa otsikko ja kuvaus on täytetty valmiiksi. Raportti tallennetaan Lataukset-kansioon valmiiksi vedettäväksi. Vaatii ilmaisen GitHub-tilin.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Avaa Loomra OS:n ilmoitussivun, jossa otsikko ja kuvaus on täytetty valmiiksi. Raportti tallennetaan Lataukset-kansioon valmiiksi vedettäväksi. Vaatii ilmaisen GitHub-tilin.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopioi vain kuvaus</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Vain sanasi ja Wild OS:n versio. Ei lokeja eikä tietoja tästä tietokoneesta.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Vain sanasi ja Loomra OS:n versio. Ei lokeja eikä tietoja tästä tietokoneesta.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Mitä tapahtui?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Mikä Wild OS:n osa?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Mikä Loomra OS:n osa?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Tietoja tästä tietokoneesta</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS:n versio, tietokoneen malli, grafiikka ja muisti</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS:n versio, tietokoneen malli, grafiikka ja muisti</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, tietokoneen malli, grafiikka ja muisti</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, tietokoneen malli, grafiikka ja muisti</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

@@ -116,8 +116,8 @@
             <translation>Ελέγξτε το όνομα και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Το Wild OS δεν βρίσκει το «%1». Ελέγξτε το όνομα και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Το Loomra OS δεν βρίσκει το «%1». Ελέγξτε το όνομα και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Επιφάνεια εργασίας του Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Επιφάνεια εργασίας του Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Διεργασίες παρασκηνίου</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Διεργασίες του Wild OS</translation>
+            <source>Loomra OS processes</source>
+            <translation>Διεργασίες του Loomra OS</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Καμία διεργασία που εκτελείται δεν ταιριάζει με «%1».</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Το Wild OS το χρησιμοποιεί για να λειτουργεί. Ο τερματισμός του μπορεί να κάνει ένα τμήμα του συστήματος να σταματήσει να λειτουργεί μέχρι να κάνετε επανεκκίνηση.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Το Loomra OS το χρησιμοποιεί για να λειτουργεί. Ο τερματισμός του μπορεί να κάνει ένα τμήμα του συστήματος να σταματήσει να λειτουργεί μέχρι να κάνετε επανεκκίνηση.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Δημιουργία νέας εργασίας</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Πληκτρολογήστε το όνομα ενός προγράμματος και το Wild OS θα το ανοίξει για εσάς.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Πληκτρολογήστε το όνομα ενός προγράμματος και το Loomra OS θα το ανοίξει για εσάς.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Υπηρεσία παρακολούθησης συστήματος</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Επιφάνεια εργασίας του Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Επιφάνεια εργασίας του Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>Σύστημα</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Το Wild OS χρειάζεται την άδεια ενός διαχειριστή για να αλλάξει αυτή την υπηρεσία.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Το Loomra OS χρειάζεται την άδεια ενός διαχειριστή για να αλλάξει αυτή την υπηρεσία.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Καμία υπηρεσία δεν ταιριάζει με «%1».</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Το Wild OS δεν μπόρεσε να διαβάσει τη λίστα υπηρεσιών.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να διαβάσει τη λίστα υπηρεσιών.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Πόσο συχνά αλλάζουν οι αριθμοί και τα γραφήματα</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Εμφάνιση διεργασιών του Wild OS</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Εμφάνιση διεργασιών του Loomra OS</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Καμία εφαρμογή εκκίνησης δεν ταιριάζει με «%1».</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Καμία εφαρμογή δεν ξεκινά όταν συνδέεστε. Οι εφαρμογές που ορίζετε να ξεκινούν με το Wild OS εμφανίζονται εδώ.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Καμία εφαρμογή δεν ξεκινά όταν συνδέεστε. Οι εφαρμογές που ορίζετε να ξεκινούν με το Loomra OS εμφανίζονται εδώ.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Δίσκος (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Δίσκος (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Όχι</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Άνοιγμα στο Wild OS</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Άνοιγμα στο Loomra OS</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>Σύστημα</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Ο πυρήνας και τα προγράμματα οδήγησης του Wild OS</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Ο πυρήνας και τα προγράμματα οδήγησης του Loomra OS</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

@@ -1275,8 +1275,8 @@
             <translation>Keritav riba</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Tere tulemast Wild OS-i. Pärast selle koopia tegemist on ilmunud värskendusi, seega tasub need kohe installida. Saad seda teha ka hiljem selle ikooni kaudu.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Tere tulemast Loomra OS-i. Pärast selle koopia tegemist on ilmunud värskendusi, seega tasub need kohe installida. Saad seda teha ka hiljem selle ikooni kaudu.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%1 / %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Kasutamata mälu läheb tagasi Wild OS-ile</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Kasutamata mälu läheb tagasi Loomra OS-ile</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Windowsi ettevalmistamine. Sinu rakendus avaneb niipea, kui see on valmis.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS-i testitud Windowsi ja Office'i värskenduste installimine. Sinu rakendused avanevad tavapäraselt, kui see on tehtud.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS-i testitud Windowsi ja Office'i värskenduste installimine. Sinu rakendused avanevad tavapäraselt, kui see on tehtud.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>Blokeeritud USB-seadmed</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS hoiab uusi USB-seadmeid tagasi, kuni ütled, et need on korras. Luba ainult seadmeid, mida tunned.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS hoiab uusi USB-seadmeid tagasi, kuni ütled, et need on korras. Luba ainult seadmeid, mida tunned.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>Kõik on ajakohane</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Värskendused algavad, kui Wild OS on installitud</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Värskendused algavad, kui Loomra OS on installitud</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4581,8 +4581,8 @@
             <translation>Värskendamise lõpetamiseks taaskäivita</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS on ajakohane</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS on ajakohane</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4593,8 +4593,8 @@
             <translation>Värskendusi pole veel kontrollitud</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS hoiab end ajakohasena, kui see on sinu arvutis.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS hoiab end ajakohasena, kui see on sinu arvutis.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>Värskendused on peatatud</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS-i värskendused installivad end ise. Võid edasi töötada.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS-i värskendused installivad end ise. Võid edasi töötada.</translation>
         </message>
         <message>
             <source>Main and side</source>

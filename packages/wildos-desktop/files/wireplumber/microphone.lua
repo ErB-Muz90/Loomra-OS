@@ -1,4 +1,4 @@
--- Wild OS: the Microphone switch in Settings > Privacy and security.
+-- Loomra OS: the Microphone switch in Settings > Privacy and security.
 --
 -- Flatpak gives an app sound and the microphone through one socket, so
 -- taking the socket away to stop an app listening also silenced it. Settings

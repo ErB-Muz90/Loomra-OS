@@ -225,8 +225,8 @@
             <translation>Išorinis diskas</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Tai Wild OS diegimo laikmena, todėl atsarginių kopijų joje laikyti negalima.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Tai Loomra OS diegimo laikmena, todėl atsarginių kopijų joje laikyti negalima.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Jūsų atsarginių kopijų slaptažodis</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Jūsų atsarginės kopijos užšifruotos šiuo slaptažodžiu. Jis įrašytas jūsų raktinėje, todėl jo niekada nereikia įvesti. Bet jei raktinė dings, pavyzdžiui, persikėlus į naują kompiuterį ar įdiegus sistemą iš naujo, šio slaptažodžio prireiks failams atgauti. Be jo niekas negali atidaryti jūsų atsarginių kopijų, net ir Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Jūsų atsarginės kopijos užšifruotos šiuo slaptažodžiu. Jis įrašytas jūsų raktinėje, todėl jo niekada nereikia įvesti. Bet jei raktinė dings, pavyzdžiui, persikėlus į naują kompiuterį ar įdiegus sistemą iš naujo, šio slaptažodžio prireiks failams atgauti. Be jo niekas negali atidaryti jūsų atsarginių kopijų, net ir Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Atsarginis kopijavimas sustabdytas.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Nepavyko paleisti su Wild OS einančio atsarginio kopijavimo įrankio. Gali padėti naujausių naujinimų įdiegimas.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Nepavyko paleisti su Loomra OS einančio atsarginio kopijavimo įrankio. Gali padėti naujausių naujinimų įdiegimas.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Prašoma sukurti atsarginių kopijų aplanką diske</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS negali rašyti į šį diską. Naudokite „Windows“ ar Mac formatu (exFAT) suformatuotą diską arba leiskite Atsarginei kopijai sukurti savo aplanką.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS negali rašyti į šį diską. Naudokite „Windows“ ar Mac formatu (exFAT) suformatuotą diską arba leiskite Atsarginei kopijai sukurti savo aplanką.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

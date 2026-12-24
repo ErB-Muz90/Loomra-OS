@@ -2,13 +2,13 @@ wildos-voice (0.1.11) trixie; urgency=medium
 
   * Opens straight into its window.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-voice (0.1.10) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-voice (0.1.9) trixie; urgency=medium
 
@@ -18,27 +18,27 @@ wildos-voice (0.1.9) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-voice (0.1.8) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-voice (0.1.7) trixie; urgency=medium
 
   * No longer crashes when closed while a dialog is still open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
 
 wildos-voice (0.1.6) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-voice (0.1.5) trixie; urgency=medium
 
@@ -46,7 +46,7 @@ wildos-voice (0.1.5) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-voice (0.1.4) trixie; urgency=medium
 
@@ -54,7 +54,7 @@ wildos-voice (0.1.4) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-voice (0.1.3) trixie; urgency=medium
 
@@ -62,24 +62,24 @@ wildos-voice (0.1.3) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-voice (0.1.2) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-voice (0.1.1) trixie; urgency=medium
 
   * The empty search box stays open while its right-click menu is up,
     so you can paste into it.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-voice (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:49:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:49:32 +0000

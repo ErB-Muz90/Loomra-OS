@@ -8,7 +8,7 @@
 # menu entry is then shadowed in ~/.local/share/applications by one that
 # starts Steam through steam-overlay, which sets MANGOHUD=1 so every Vulkan
 # game Steam starts inherits it, native or Proton. Nothing is preloaded (see
-# steam-overlay), so native OpenGL games don't show it. Wild OS Proton's
+# steam-overlay), so native OpenGL games don't show it. Loomra OS Proton's
 # wildos-run also sets MANGOHUD=1, so Windows games show it before Steam has
 # been restarted.
 #
@@ -73,7 +73,7 @@ case "${1:-} ${2:-}" in
 "system on")
     packages=mangohud
     # 32-bit games need the 32-bit layer and library, which has to be the
-    # same version as the 64-bit one. Wild OS ships a newer 64-bit MangoHud
+    # same version as the 64-bit one. Loomra OS ships a newer 64-bit MangoHud
     # than Debian, so the 32-bit one goes in only where it matches.
     if dpkg --print-foreign-architectures | grep -qx i386; then
         main=$(apt-cache policy mangohud:amd64 | sed -n 's/^  Candidate: //p')

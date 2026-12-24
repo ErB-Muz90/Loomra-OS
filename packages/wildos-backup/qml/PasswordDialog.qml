@@ -16,7 +16,7 @@ UI.Dialog {
     signal done()
 
     title: mode === "new" ? qsTr("Write down your backup password") : qsTr("Your backup password")
-    text: qsTr("Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.")
+    text: qsTr("Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.")
     closePolicy: mode === "new" ? T.Popup.NoAutoClose : T.Popup.CloseOnEscape
     onClosed: {
         Setup.hidePassword();

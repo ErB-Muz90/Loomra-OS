@@ -57,7 +57,7 @@ PageScroll {
                 visible: StartupApps.apps.length === 0
                 iconName: "startup"
                 title: qsTr("No apps start when you sign in")
-                description: qsTr("Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.")
+                description: qsTr("Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.")
             }
         }
     }

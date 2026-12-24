@@ -324,7 +324,7 @@ def timeline(which="last", path=None, redacted=False):
     path = path or os.path.join(config.user_data_dir(), "launches.jsonl")
     rec = find_launch(which, launchlog.read(path))
     if not rec:
-        print("No launch like that is recorded. Launches have ids from Wild OS 16 Dec 2026 on.")
+        print("No launch like that is recorded. Launches have ids from Loomra OS 16 Dec 2026 on.")
         return 1
     lid = rec["launch"]
     tag = f"launch={lid}"

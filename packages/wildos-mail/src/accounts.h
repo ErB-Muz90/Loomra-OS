@@ -99,7 +99,7 @@ public:
 
     // KWallet when the account has a wallet. Asking KWallet when it has
     // none makes it ask the person to create one (the Blowfish or GPG
-    // dialog), which is what happens after Wild OS's automatic first
+    // dialog), which is what happens after Loomra OS's automatic first
     // sign-in; then the password goes in a file only this account can read.
     static bool walletExists();
 

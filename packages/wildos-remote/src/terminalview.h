@@ -8,7 +8,7 @@
 
 class TermLinks;
 
-// One terminal: QTermWidget, the emulator Wild OS Terminal is built on,
+// One terminal: QTermWidget, the emulator Loomra OS Terminal is built on,
 // running ssh (or the person's shell for a local tab), with suggestions
 // layered on top (RemoteTerminal.dc). Its colours, font, cursor and copy
 // and paste habits are the ones saved in Terminal's settings

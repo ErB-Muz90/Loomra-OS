@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Backup
 import WildOS.UI as UI
 
-// Wild OS Backup (AppBackup.dc): the title bar, the side column with the
+// Loomra OS Backup (AppBackup.dc): the title bar, the side column with the
 // five pages, and the page it picks.
 UI.AppWindow {
     id: window

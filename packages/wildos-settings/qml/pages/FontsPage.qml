@@ -5,7 +5,7 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Fonts, after Windows 11's Personalisation > Fonts: the font Wild OS and
+// Fonts, after Windows 11's Personalisation > Fonts: the font Loomra OS and
 // every app use, and the text size beside it; install a font file for your
 // account, search the fonts on this computer with a line of each, and
 // remove the ones you installed.
@@ -61,8 +61,8 @@ PageScroll {
 
             UI.SettingRow {
                 visible: System.fontFamily !== System.defaultFontFamily
-                title: qsTr("Reset to Wild OS default")
-                description: qsTr("Go back to %1, the font Wild OS is designed in").arg(System.defaultFontFamily)
+                title: qsTr("Reset to Loomra OS default")
+                description: qsTr("Go back to %1, the font Loomra OS is designed in").arg(System.defaultFontFamily)
 
                 UI.Button {
                     anchors.verticalCenter: parent.verticalCenter

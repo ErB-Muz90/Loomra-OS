@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не може да намери „%1“. Проверете правописа и опитайте отново.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не може да намери „%1“. Проверете правописа и опитайте отново.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Устройството вече не е включено.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Файлове форматира само сменяеми устройства, никога това, от което работи Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Файлове форматира само сменяеми устройства, никога това, от което работи Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Този образ на диск не можа да се отвори. Проверете дали имате достъп за четене и опитайте отново.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Този образ на диск не можа да се отвори. Може да е повреден или да не е вид образ, който Wild OS може да чете.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Този образ на диск не можа да се отвори. Може да е повреден или да не е вид образ, който Loomra OS може да чете.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 няма споделена папка с име %2. Проверете името и опитайте отново.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 споделя файлове само чрез SMB1, стар начин, който вече не е безопасен, затова Wild OS не го използва. Включете SMB2 или SMB3 в настройките му и опитайте отново.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 споделя файлове само чрез SMB1, стар начин, който вече не е безопасен, затова Loomra OS не го използва. Включете SMB2 или SMB3 в настройките му и опитайте отново.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Да се стартира ли %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Този пряк път стартира програма, която не е дошла с Wild OS или Store. Стартирайте я само ако знаете откъде е.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Този пряк път стартира програма, която не е дошла с Loomra OS или Store. Стартирайте я само ако знаете откъде е.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Елементът вече не е там. Може да е преместен или изтрит.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS не можа да извърши: %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS не можа да извърши: %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 е направено за друг тип процесор, затова не може да работи на този компютър. Изтеглете версията, отбелязана с x86_64 или amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Това е програма, която не е дошла с Wild OS или Store и никой не я е проверил. Тя може да отваря и променя всичките ви файлове. Стартирайте я само ако се доверявате на източника ѝ.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Това е програма, която не е дошла с Loomra OS или Store и никой не я е проверил. Тя може да отваря и променя всичките ви файлове. Стартирайте я само ако се доверявате на източника ѝ.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Изтритите елементи вече не са в кошчето, затова не могат да бъдат върнати.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS не можа да отвори това.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS не можа да отвори това.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Въведете къде да води прякият път.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не може да намери „%1“. Проверете правописа и опитайте отново.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не може да намери „%1“. Проверете правописа и опитайте отново.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Това не е място, което Wild OS познава. Въведете папка или файл, например ~/Documents, или уеб адрес.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Това не е място, което Loomra OS познава. Въведете папка или файл, например ~/Documents, или уеб адрес.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Да се отвори ли в защитена кутия?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 се изолира от файловете ви и от мрежата, без звук и камера. Всичко, което запише, изчезва при затварянето му. Това спира повечето вреди, но програма, създадена да атакува самата Wild OS, пак може да излезе навън.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 се изолира от файловете ви и от мрежата, без звук и камера. Всичко, което запише, изчезва при затварянето му. Това спира повечето вреди, но програма, създадена да атакува самата Loomra OS, пак може да излезе навън.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>Файлове</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Файлове форматира само сменяеми устройства, като USB флашки и SD карти, и никога устройството, от което работи Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Файлове форматира само сменяеми устройства, като USB флашки и SD карти, и никога устройството, от което работи Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>Да се форматира ли това устройство (%1)?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Това устройство (%1) не съдържа нищо, което Wild OS може да прочете, затова трябва да се форматира, преди да може да се използва. Форматирането изтрива всичко на него.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Това устройство (%1) не съдържа нищо, което Loomra OS може да прочете, затова трябва да се форматира, преди да може да се използва. Форматирането изтрива всичко на него.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>Тази папка е на устройство, което можете да извадите. Всеки, който го включи в друг компютър, може да отваря тези файлове.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Тези папки принадлежат на Wild OS. Можете да ги разглеждате, но само администратор може да ги променя.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Тези папки принадлежат на Loomra OS. Можете да ги разглеждате, но само администратор може да ги променя.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>Това е файл, а не папка.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS не можа да отвори тази папка.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS не можа да отвори тази папка.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Администратор</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Отворихте тази папка като администратор. Всичко, което променяте тук, променя самата Wild OS, затова внимавайте.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Отворихте тази папка като администратор. Всичко, което променяте тук, променя самата Loomra OS, затова внимавайте.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>Изпращане до компютър наблизо</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Компютри с Wild OS в тази мрежа, които не са свързани с този. Другият компютър пита, преди да пристигне нещо.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Компютри с Loomra OS в тази мрежа, които не са свързани с този. Другият компютър пита, преди да пристигне нещо.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Търсене на компютри наблизо. На тях трябва да има Wild OS и тази мрежа да е отбелязана като Частна и на двата.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Търсене на компютри наблизо. На тях трябва да има Loomra OS и тази мрежа да е отбелязана като Частна и на двата.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>Този цифров подпис е валиден.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Този цифров подпис не е валиден. Възможно е файлът да е променен след подписването или подписващият да не е от тези, на които Wild OS има доверие.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Този цифров подпис не е валиден. Възможно е файлът да е променен след подписването или подписващият да не е от тези, на които Loomra OS има доверие.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>Час на подписване</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Проверено спрямо сертифициращите органи, на които Wild OS има доверие, без връзка с интернет, затова сертификат, отменен междувременно, не се открива.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Проверено спрямо сертифициращите органи, на които Loomra OS има доверие, без връзка с интернет, затова сертификат, отменен междувременно, не се открива.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>В</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS не можа да създаде %1 тук. Проверете дали има място и дали можете да запазвате в тази папка.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS не можа да създаде %1 тук. Проверете дали има място и дали можете да запазвате в тази папка.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

@@ -1,4 +1,4 @@
-# Wild OS Windows mode: a graphics device for Windows gets its driver, and
+# Loomra OS Windows mode: a graphics device for Windows gets its driver, and
 # Remote Desktop draws app windows with it.
 #
 # Windows starts the device on its basic display driver, which can't run it

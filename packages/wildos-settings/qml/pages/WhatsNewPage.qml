@@ -34,7 +34,7 @@ PageScroll {
     UI.Label {
         Layout.fillWidth: true
         visible: Updates.installedBuild > 0
-        text: qsTr("You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.").arg(Updates.installedBuild)
+        text: qsTr("You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.").arg(Updates.installedBuild)
         color: UI.Style.inkMuted
         wrapMode: Text.WordWrap
         elide: Text.ElideNone
@@ -48,7 +48,7 @@ PageScroll {
             width: parent.width
             iconName: "info"
             title: qsTr("Nothing to show yet")
-            description: qsTr("The notes come from the Wild OS update site, and appear once Settings has reached it.")
+            description: qsTr("The notes come from the Loomra OS update site, and appear once Settings has reached it.")
         }
     }
 

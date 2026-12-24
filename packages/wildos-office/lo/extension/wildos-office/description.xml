@@ -2,6 +2,6 @@
 <description xmlns="http://openoffice.org/extensions/description/2006" xmlns:xlink="http://www.w3.org/1999/xlink">
   <identifier value="io.wildos.office"/>
   <version value="0.1.0"/>
-  <display-name><name lang="en">Wild OS Write and Tables</name></display-name>
-  <publisher><name lang="en" xlink:href="https://wildos.io">Wild OS</name></publisher>
+  <display-name><name lang="en">Loomra OS Write and Tables</name></display-name>
+  <publisher><name lang="en" xlink:href="https://github.com/ErB-Muz90/Loomra-OS">Loomra OS</name></publisher>
 </description>

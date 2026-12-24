@@ -1,4 +1,4 @@
-// wildos-archive: Archive, the Wild OS archive manager. Opens ZIP, 7z,
+// wildos-archive: Archive, the Loomra OS archive manager. Opens ZIP, 7z,
 // RAR and TAR archives and GZ, XZ, BZ2 and ZST files, and makes ZIP and 7z
 // archives, on libarchive. Nothing goes online.
 //
@@ -87,7 +87,7 @@ QObject *makeSplash(QQmlEngine *engine, const QString &fileName)
 int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand open and save dialogs to the Wild OS file dialog.
+    // platform theme hand open and save dialogs to the Loomra OS file dialog.
     QApplication app(argc, argv);
     // libarchive converts names with the C library's character set; names
     // in archives are UTF-8 nearly always, and new ZIPs mark them so.
@@ -108,7 +108,7 @@ int main(int argc, char *argv[])
     app.setQuitOnLastWindowClosed(false);
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Archive"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Archive"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addOption({QStringLiteral("extract-here"), QStringLiteral("Extract each archive beside it.")});

@@ -1,4 +1,4 @@
 # GTK apps on Wayland and GNOME-based apps read their theme here; new
-# accounts start on the Wild OS one, as their settings.ini does.
+# accounts start on the Loomra OS one, as their settings.ini does.
 [org.gnome.desktop.interface]
 gtk-theme='WildOS'

@@ -1,5 +1,5 @@
 [Unit]
-Description=Mono audio for Wild OS accessibility
+Description=Mono audio for Loomra OS accessibility
 After=pipewire.service wireplumber.service
 BindsTo=pipewire.service
 

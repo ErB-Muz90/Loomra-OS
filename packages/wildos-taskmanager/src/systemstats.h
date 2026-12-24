@@ -17,7 +17,7 @@ class Sensor;
 }
 
 // The Performance page's numbers: one resource per sidebar tile (the
-// processor, memory, the Wild OS disk and the Windows C: disk, the network
+// processor, memory, the Loomra OS disk and the Windows C: disk, the network
 // connection, graphics and Windows mode), each with a 60 second history
 // and the live stats and specs its page shows.
 //

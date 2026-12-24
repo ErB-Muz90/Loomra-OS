@@ -3,7 +3,7 @@ import WildOS.Cooler
 import WildOS.UI as UI
 
 // What the Lighting page says when there are no lights to show: the
-// lighting is off, still starting, or there is nothing Wild OS can safely
+// lighting is off, still starting, or there is nothing Loomra OS can safely
 // control. One card with an icon, a line, a paragraph and at most one
 // button.
 UI.Card {

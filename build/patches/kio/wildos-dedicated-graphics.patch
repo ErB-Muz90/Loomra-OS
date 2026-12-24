@@ -1,5 +1,5 @@
 Description: Start apps and programs chosen for the dedicated graphics card on it
- On a PC with two graphics cards, Wild OS's right-click menus offer "Use
+ On a PC with two graphics cards, Loomra OS's right-click menus offer "Use
  the dedicated graphics card" for an app or a program such as an AppImage.
  The choice is a list in wildosrc rather than PrefersNonDefaultGPU in a
  copy of the app's .desktop file: a copy in the account's applications
@@ -7,7 +7,7 @@ Description: Start apps and programs chosen for the dedicated graphics card on i
  reach its menu entry, and Plasma's favourites lose track of an app whose
  file moves. KIO starts what is on the list with the same environment it
  gives an app that asks for the card itself.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/src/gui/kprocessrunner.cpp
@@ -27,7 +27,7 @@ Forwarded: not-needed
      process.setProcessEnvironment(env);
 +}
 +
-+// Wild OS: "Use the dedicated graphics card" on an app's or a program's
++// Loomra OS: "Use the dedicated graphics card" on an app's or a program's
 +// right-click menu keeps the choice in wildosrc (WildOS.UI's System writes
 +// it), as an app's .desktop file name or a program's path. Asking for the
 +// card in a copy of the app's .desktop file, as PrefersNonDefaultGPU wants,
@@ -58,7 +58,7 @@ Forwarded: not-needed
      instance->m_process->setProgram(actualExec, args);
      instance->initFromDesktopName(desktopName, executable, asn, workingDirectory, environment);
 +#ifndef Q_OS_ANDROID
-+    // Wild OS: a program, such as an AppImage, chosen to use the dedicated
++    // Loomra OS: a program, such as an AppImage, chosen to use the dedicated
 +    // graphics card. After the line above, which sets the environment.
 +    if (wildosDedicatedGraphics(actualExec)) {
 +        modifyEnv(*instance->m_process, KIO::discreteGpuEnvironment());

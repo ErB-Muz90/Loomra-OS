@@ -377,7 +377,7 @@ Item {
                     UI.Label {
                         Layout.fillWidth: true
                         visible: dialog.addressComplete && ["gmail", "outlook"].indexOf(dialog.recognised ? autoConfig.providerOf(email.text.trim()) : dialog.picked) >= 0
-                        text: qsTr("You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.")
+                        text: qsTr("You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.")
                         size: 12
                         color: UI.Style.inkMuted
                         wrapMode: Text.WordWrap
@@ -438,7 +438,7 @@ Item {
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.")
+                        text: qsTr("Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.")
                         size: 12
                         color: UI.Style.inkMuted
                         wrapMode: Text.WordWrap
@@ -510,7 +510,7 @@ Item {
                     }
                     UI.Label {
                         Layout.fillWidth: true
-                        text: qsTr("Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.")
+                        text: qsTr("Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.")
                         size: 12
                         color: UI.Style.inkMuted
                         wrapMode: Text.WordWrap

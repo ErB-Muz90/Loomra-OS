@@ -4,7 +4,7 @@ import QtQuick.Window
 import WildOS.Files
 import WildOS.UI as UI
 
-// Development only (WILDOS_FILES_PREVIEW=1): Files drawn over the Wild OS
+// Development only (WILDOS_FILES_PREVIEW=1): Files drawn over the Loomra OS
 // wallpaper at the artboard's size and place, with the blur and shadow the
 // compositor adds on a real desktop, so screenshots compare one to one
 // with Main.dc.html and FilesDetails.dc.html.

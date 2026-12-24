@@ -2,7 +2,7 @@
 set -e
 #DEBHELPER#
 # LibreOffice's own Print dialog layout and right-click menus come back
-# when Wild OS's go. The same list as debian/preinst.
+# when Loomra OS's go. The same list as debian/preinst.
 CFG=/usr/lib/libreoffice/share/config/soffice.cfg
 DIVERTED="vcl/ui/printdialog.ui
 modules/swriter/popupmenu/text.xml

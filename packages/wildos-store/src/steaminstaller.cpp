@@ -94,7 +94,7 @@ void SteamInstaller::install(int job)
         return;
     }
     if (!isAvailable()) {
-        failSoon(tr("Installing Steam needs a newer Wild OS. Update in Settings > Updates, then try again."));
+        failSoon(tr("Installing Steam needs a newer Loomra OS. Update in Settings > Updates, then try again."));
         return;
     }
     m_job = job;

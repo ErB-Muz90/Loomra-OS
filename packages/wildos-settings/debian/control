@@ -1,7 +1,7 @@
 Source: wildos-settings
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -137,12 +137,12 @@ Recommends:
  xdg-desktop-portal,
  baloo6,
  kactivitymanagerd,
-Description: Wild OS Settings
- The Settings app of Wild OS, laid out and worded the way Windows 11
+Description: Loomra OS Settings
+ The Settings app of Loomra OS, laid out and worded the way Windows 11
  Settings is: system, devices, network, personalisation, apps, Windows apps,
- accounts, time and language, privacy and security, and updates. Wild OS's
+ accounts, time and language, privacy and security, and updates. Loomra OS's
  own pages drive the system through the same services the desktop uses;
- KDE's settings modules are shown inside it where Wild OS has no page of its
+ KDE's settings modules are shown inside it where Loomra OS has no page of its
  own yet.
  .
  Its keyboard, printer, account, language and app permission pages work

@@ -1275,8 +1275,8 @@
             <translation>捲動長條</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>歡迎使用 Wild OS。此副本製作後又發布了更新，建議現在就安裝。您也可以稍後透過此圖示安裝。</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>歡迎使用 Loomra OS。此副本製作後又發布了更新，建議現在就安裝。您也可以稍後透過此圖示安裝。</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%2 中的 %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>未使用的記憶體會還給 Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>未使用的記憶體會還給 Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>正在準備 Windows。準備好後會立即開啟您的應用程式。</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>正在安裝 Wild OS 已測試過的 Windows 和 Office 更新。完成後，您的應用程式會正常開啟。</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>正在安裝 Loomra OS 已測試過的 Windows 和 Office 更新。完成後，您的應用程式會正常開啟。</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>已封鎖的 USB 裝置</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS 會先擋下新的 USB 裝置，直到您確認可以使用。請只允許您認得的裝置。</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS 會先擋下新的 USB 裝置，直到您確認可以使用。請只允許您認得的裝置。</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>已是最新狀態</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>安裝 Wild OS 後會開始更新</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>安裝 Loomra OS 後會開始更新</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4575,8 +4575,8 @@
             <translation>重新啟動以完成更新</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS 已是最新狀態</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS 已是最新狀態</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4587,8 +4587,8 @@
             <translation>尚未檢查更新</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS 安裝到您的電腦後會自行保持最新。</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS 安裝到您的電腦後會自行保持最新。</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>更新已暫停</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS 更新會自動安裝。您可以繼續工作。</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS 更新會自動安裝。您可以繼續工作。</translation>
         </message>
         <message>
             <source>Main and side</source>

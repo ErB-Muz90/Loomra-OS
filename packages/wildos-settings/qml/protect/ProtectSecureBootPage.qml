@@ -5,7 +5,7 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// P04 Turn on Secure Boot. Wild OS starts from Debian's signed start-up
+// P04 Turn on Secure Boot. Loomra OS starts from Debian's signed start-up
 // files, so the only part left is the switch in the firmware, which PC
 // makers keep in the firmware's own screen. Restart into firmware goes
 // straight there; the level chosen is remembered so Your plan is waiting
@@ -34,7 +34,7 @@ ProtectPage {
     readonly property var place: places.find(p => p.key === vendorKey) || null
 
     heading: qsTr("Turn on Secure Boot")
-    intro: qsTr("Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.")
+    intro: qsTr("Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.")
     skipStep: on ? "" : "secure-boot"
     primaryText: on || !uefi ? qsTr("Continue") : qsTr("I've switched it on")
     primaryBusy: checking.running
@@ -123,17 +123,17 @@ ProtectPage {
 
                     ProtectCheckLine {
                         Layout.fillWidth: true
-                        text: qsTr("Wild OS start-up files are signed")
+                        text: qsTr("Loomra OS start-up files are signed")
                         kind: "ready"
                         statusText: qsTr("Done")
                     }
 
                     // NVIDIA's own driver is built on this PC, so Secure Boot
-                    // only loads it once Wild OS's key is in the firmware.
+                    // only loads it once Loomra OS's key is in the firmware.
                     ProtectCheckLine {
                         visible: page.nvidia
                         Layout.fillWidth: true
-                        text: qsTr("Wild OS key added to this PC's firmware list")
+                        text: qsTr("Loomra OS key added to this PC's firmware list")
                         kind: "todo"
                         statusText: qsTr("To do")
                     }
@@ -258,7 +258,7 @@ ProtectPage {
             Layout.alignment: Qt.AlignTop
             protects: [
                 qsTr("Someone changing the start-up files while the PC is out of your sight, so the next time you type your password, they get a copy of it"),
-                qsTr("Malware that hides below Wild OS and loads before it")
+                qsTr("Malware that hides below Loomra OS and loads before it")
             ]
             how: qsTr("When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.")
             limit: qsTr("Rare and targeted, but it's the one attack that beats a strong password. Without Secure Boot, the TPM step later is not offered.")

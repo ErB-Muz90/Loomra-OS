@@ -1,4 +1,4 @@
--- Wild OS: the sound setup a laptop uses, judged by what is plugged in.
+-- Loomra OS: the sound setup a laptop uses, judged by what is plugged in.
 --
 -- Many laptop sound chips keep the speakers and the headphone socket in
 -- separate profiles ("HiFi (HDMI1, HDMI2, HDMI3, Headphones, ...)" and
@@ -102,7 +102,7 @@ SimpleEventHook {
       end
     end
     if best then
-      log:info (device, string.format ("Wild OS: profile '%s', whose own outputs are there", best.name))
+      log:info (device, string.format ("Loomra OS: profile '%s', whose own outputs are there", best.name))
       event:set_data ("selected-profile", best)
     end
   end
@@ -143,7 +143,7 @@ SimpleEventHook {
     local before = sockets [id]
     sockets [id] = state
     if before ~= nil and before ~= state then
-      log:info (device, "Wild OS: a socket changed, choosing the profile again")
+      log:info (device, "Loomra OS: a socket changed, choosing the profile again")
       event:get_source ():call ("push-event", "select-profile", device, nil)
     end
   end

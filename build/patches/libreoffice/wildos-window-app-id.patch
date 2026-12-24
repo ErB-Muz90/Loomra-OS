@@ -9,7 +9,7 @@ Description: Each window keeps its app's taskbar button on Wayland
  sat on a taskbar button of its own instead of on Write's or Tables'. The
  frame now remembers the app_id SetIcon chose and Show gives it to the
  window when it first appears.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/vcl/inc/qt5/QtFrame.hxx
@@ -18,7 +18,7 @@ Forwarded: not-needed
      bool m_bFullScreenSpanAll;
      sal_uInt32 m_nRestoreScreen;
      QRect m_aRestoreGeometry;
-+    // Wild OS: the Wayland app_id SetIcon chose, for Show to give a window
++    // Loomra OS: the Wayland app_id SetIcon chose, for Show to give a window
 +    // that was not on screen yet.
 +    QString m_sAppId;
  
@@ -30,7 +30,7 @@ Forwarded: not-needed
          aIcon = loadQPixmapIcon(IconHelper::GetInternalAppIconName(nIcon));
      m_pQWidget->window()->setWindowIcon(aIcon);
  
-+    // Wild OS: a document's window is shown only once the document is in it,
++    // Loomra OS: a document's window is shown only once the document is in it,
 +    // after its icon is set here, so Show gives it this app_id. Without it the
 +    // window came up as libreoffice-startcenter and sat apart from its
 +    // app's taskbar button.
@@ -43,7 +43,7 @@ Forwarded: not-needed
      SetDefaultSize();
  
      QWidget* const pChild = asChild();
-+    // Wild OS: Qt takes a Wayland window's app_id from the application's
++    // Loomra OS: Qt takes a Wayland window's app_id from the application's
 +    // desktop file name when the window first shows, so lend it this frame's.
 +    const bool bAppId = !m_sAppId.isEmpty() && pChild == m_pQWidget->window()
 +                        && QGuiApplication::platformName() == "wayland";

@@ -21,7 +21,7 @@ Description: Write and Tables closer to the design boards
  Calibri or Cambria, which are drawn with Carlito and Caladea.
  Left and Right light up for a paragraph aligned to its start or end, as
  26.8 imports most documents, since the ribbon has no Start and End.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 --- a/sd/source/ui/view/drtxtob.cxx
 +++ b/sd/source/ui/view/drtxtob.cxx
@@ -29,7 +29,7 @@ Forwarded: not-needed
              default:
              break;
          }
-+        // Wild OS: the ribbon has Left and Right only, so a paragraph aligned
++        // Loomra OS: the ribbon has Left and Right only, so a paragraph aligned
 +        // to its start or end lights the side that is.
 +        if (eAdj == SvxAdjust::ParaStart || eAdj == SvxAdjust::ParaEnd)
 +        {
@@ -55,7 +55,7 @@ Forwarded: not-needed
  
                  SvxAdjust eAdj = aAttrs.Get( EE_PARA_JUST ).GetAdjust();
 -                if ( eAdj == SvxAdjust::Left)
-+                // Wild OS: a paragraph aligned to its start lights Left (or
++                // Loomra OS: a paragraph aligned to its start lights Left (or
 +                // Right in right-to-left text), the ribbon having no Start.
 +                const bool bRTL = aAttrs.Get( EE_PARA_WRITINGDIR ).GetValue() == SvxFrameDirection::Horizontal_RL_TB;
 +                if ( eAdj == SvxAdjust::Left || eAdj == (bRTL ? SvxAdjust::ParaEnd : SvxAdjust::ParaStart))
@@ -78,7 +78,7 @@ Forwarded: not-needed
      // transferred to its final home (where the old parent is a GtkWindow to
      // support loading the accelerators in the menu for Gtk3)
      mxMenuButton = mxAuxBuilder->weld_menu_button(u"menubutton"_ustr);
-+    // Wild OS: the decks' strip holds only the decks, as on the boards.
++    // Loomra OS: the decks' strip holds only the decks, as on the boards.
 +    mxMenuButton->hide();
      mxMainMenu = mxAuxBuilder->weld_menu(u"mainmenu"_ustr);
      mxSubMenu = mxAuxBuilder->weld_menu(u"submenu"_ustr);
@@ -93,7 +93,7 @@ Forwarded: not-needed
 -            sRet += " ";
 -        assert(m_eUnit != FieldUnit::PERCENT);
 -        sRet += weld::MetricSpinButton::MetricToString(m_eUnit);
-+        // Wild OS: font sizes read as plain points ("11"), as on the boards
++        // Loomra OS: font sizes read as plain points ("11"), as on the boards
 +        // and in Word; a typed "11 pt" is still understood.
 +        if (m_eUnit != FieldUnit::POINT)
 +        {
@@ -113,7 +113,7 @@ Forwarded: not-needed
  class VirtualDevice;
 +class ToolBox;
 +
-+// Wild OS: defined in vcl's toolbox2.cxx.
++// Loomra OS: defined in vcl's toolbox2.cxx.
 +namespace vcl::wildos { VCL_DLLPUBLIC bool ToolBoxHasNoArrows(const ToolBox& rToolBox); }
  
  namespace weld
@@ -122,7 +122,7 @@ Forwarded: not-needed
      virtual bool RecordVirtualDevice() const = 0;
      virtual vcl::ImageType GetImageSize() const = 0;
      virtual Size GetItemSize(const Size& rImageSize) const = 0;
-+    // Wild OS: the icon alone, without the current colour's bar.
++    // Loomra OS: the icon alone, without the current colour's bar.
 +    virtual bool IsPlainIcon() const { return false; }
  };
  
@@ -142,7 +142,7 @@ Forwarded: not-needed
              font.SetItalic( ITALIC_NORMAL );
              m_xWidget->set_entry_font(font);
 -            m_xWidget->set_entry_message_type(weld::EntryMessageType::Warning);
-+            // Wild OS: a missing font reads in italics, with its tooltip, but
++            // Loomra OS: a missing font reads in italics, with its tooltip, but
 +            // without the warning colour, which would mark nearly every Word
 +            // file: Calibri and Cambria are drawn with their twins Carlito
 +            // and Caladea.
@@ -188,7 +188,7 @@ Forwarded: not-needed
                  }
                  else
 -                    bFlag = SvxAdjust::Left == eAdjust;
-+                    // Wild OS: the ribbon has Left and Right only, so a paragraph
++                    // Loomra OS: the ribbon has Left and Right only, so a paragraph
 +                    // aligned to its start or end lights the side that is.
 +                    bFlag = SvxAdjust::Left == eAdjust
 +                            || eAdjust == (rSh.IsInRightToLeftText() ? SvxAdjust::ParaEnd : SvxAdjust::ParaStart);
@@ -303,7 +303,7 @@ Forwarded: not-needed
      return bRet;
  }
  
-+// Wild OS: whether the .ui set wildos-no-arrows on this toolbox (declared
++// Loomra OS: whether the .ui set wildos-no-arrows on this toolbox (declared
 +// in svx's tbxcolorupdate.hxx, its only user).
 +namespace vcl::wildos
 +{

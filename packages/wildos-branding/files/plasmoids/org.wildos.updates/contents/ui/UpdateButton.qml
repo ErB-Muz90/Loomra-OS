@@ -6,7 +6,7 @@ import org.wildos.shell as WildOS
 
 // The taskbar button, there unless hidden in Settings, drawn as the Updates page draws its
 // banner: the Orbit ring while checking, downloading or installing (still
-// while the install waits its turn), the closed ring and tick when Wild OS
+// while the install waits its turn), the closed ring and tick when Loomra OS
 // is up to date, and the two-arrow refresh icon while updates wait or the
 // last check failed, in white, a little smaller than the shield beside it because it
 // fills more of its square, so the two look the same size. A 32 px cell with a 30 by 40 hover, the same as

@@ -1,7 +1,7 @@
 Source: wildos-office
 Section: editors
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -43,9 +43,9 @@ Depends:
 # were all in this package, so an older Write or Tables beside this one would
 # be without its default format. apt then updates all of them together.
 Breaks: wildos-write (<< 0.1.6~), wildos-tables (<< 0.1.6~)
-Description: Wild OS Write, Tables and Slides, the parts all three share
- Documents, spreadsheets and presentations for Wild OS. Write, Tables and
- Slides are LibreOffice Writer, Calc and Impress with Wild OS start screens,
+Description: Loomra OS Write, Tables and Slides, the parts all three share
+ Documents, spreadsheets and presentations for Loomra OS. Write, Tables and
+ Slides are LibreOffice Writer, Calc and Impress with Loomra OS start screens,
  ribbons and defaults: Word, Excel and PowerPoint files open with them and
  save back as .docx, .xlsx and .pptx unless asked otherwise. This package
  holds what they share; wildos-write, wildos-tables and wildos-slides are
@@ -59,8 +59,8 @@ Depends:
  libreoffice-writer,
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Description: Wild OS Write
- Documents for Wild OS: LibreOffice Writer with the Wild OS start screen,
+Description: Loomra OS Write
+ Documents for Loomra OS: LibreOffice Writer with the Loomra OS start screen,
  ribbon and defaults. Word files open with it and save back as .docx.
 
 Package: wildos-tables
@@ -71,8 +71,8 @@ Depends:
  libreoffice-calc,
 Breaks: wildos-office (<< 0.1.4~)
 Replaces: wildos-office (<< 0.1.4~)
-Description: Wild OS Tables
- Spreadsheets for Wild OS: LibreOffice Calc with the Wild OS start screen,
+Description: Loomra OS Tables
+ Spreadsheets for Loomra OS: LibreOffice Calc with the Loomra OS start screen,
  ribbon and defaults. Excel files open with it and save back as .xlsx.
 
 Package: wildos-slides
@@ -81,7 +81,7 @@ Depends:
  ${misc:Depends},
  wildos-office (>= 0.1.6),
  libreoffice-impress,
-Description: Wild OS Slides
- Presentations for Wild OS: LibreOffice Impress with the Wild OS start
+Description: Loomra OS Slides
+ Presentations for Loomra OS: LibreOffice Impress with the Loomra OS start
  screen, ribbon and defaults. PowerPoint files open with it and save back
  as .pptx.

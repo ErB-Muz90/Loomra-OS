@@ -1,4 +1,4 @@
-# Packages installed into the image. Wild OS meta-packages carry most of the
+# Packages installed into the image. Loomra OS meta-packages carry most of the
 # dependency tree so that adding a dependency later reaches existing installs
 # through apt. Only things that are image-specific belong here directly.
 
@@ -44,7 +44,7 @@ wildos-live
 
 # The image is built without Recommends (most of them are documentation,
 # translations, X11 leftovers and tools nobody here asked for). The Recommends
-# of Wild OS's own packages are added by build.sh; these are the ones from
+# of Loomra OS's own packages are added by build.sh; these are the ones from
 # Debian and Kicksecure that the hardware or the desktop needs.
 
 # Firmware the full set pulls in through Recommends. All of it stays.

@@ -10,7 +10,7 @@ import org.kde.ksvg 1.0 as KSvg
 Decoration {
     id: root
     property bool animate: false
-    // Wild OS: as in Windows, a dialog that cannot be resized to fill the
+    // Loomra OS: as in Windows, a dialog that cannot be resized to fill the
     // screen (a message box, a modal prompt) shows only its close button.
     // Other windows keep minimise and maximise, a disabled one greyed out.
     function shownButtons(buttons) {
@@ -38,7 +38,7 @@ Decoration {
         maximizedBorders.right  = Qt.binding(function() { return Math.max(0, auroraeTheme.borderRightMaximized);});
         maximizedBorders.bottom = Qt.binding(function() { return Math.max(0, auroraeTheme.borderBottomMaximized);});
         maximizedBorders.top    = Qt.binding(function() { return Math.max(0, auroraeTheme.borderTopMaximized);});
-        // Wild OS: the frame is one pixel, too thin to catch with the
+        // Loomra OS: the frame is one pixel, too thin to catch with the
         // pointer. As on Windows, 7 px just outside every edge resizes the
         // window and draws nothing, so with the frame the edge is 8 px wide
         // (Windows' figure at 100%; KWin's pixels already follow the
@@ -61,10 +61,10 @@ Decoration {
         root.animate = true;
         root.addMaximizedCloseFills();
     }
-    // Wild OS: a maximised window has square corners, so as on Windows 11 its
+    // Loomra OS: a maximised window has square corners, so as on Windows 11 its
     // close button's hover fills the corner. Aurorae buttons have no
     // maximised state, so when the theme has a close-maximized.svg beside
-    // close.svg with square "hover" and "pressed" fills (Wild OS's does),
+    // close.svg with square "hover" and "pressed" fills (Loomra OS's does),
     // they go under the close button of a maximised window and show through
     // outside its rounded hover. Other themes are left as they are.
     KSvg.FrameSvg {
@@ -268,7 +268,7 @@ Decoration {
     }
     Text {
         id: caption
-        // Wild OS: Qt and KDE apps join "document" and "app" with a spaced
+        // Loomra OS: Qt and KDE apps join "document" and "app" with a spaced
         // em dash. Windows uses a hyphen ("Documents - File Explorer"), so the
         // title bar shows that instead.
         text: decoration.client.caption.replace(/ [–—] /g, " - ")

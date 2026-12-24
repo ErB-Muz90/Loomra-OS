@@ -16,7 +16,7 @@
 // The lights of the whole PC, for Cooler's Lighting page.
 //
 // It talks to the OpenRGB server through Sdk::Client and is the only
-// thing in Wild OS that sets a light: Cooler's window asks for everything
+// thing in Loomra OS that sets a light: Cooler's window asks for everything
 // through the session bus (io.wildos.Lighting, /io/wildos/Lighting,
 // interface io.wildos.Lighting1) and writes nothing itself, so the effect
 // carries on with the window closed and comes back after a restart.

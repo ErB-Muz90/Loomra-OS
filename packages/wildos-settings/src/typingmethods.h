@@ -16,7 +16,7 @@ inline const char *configKey()
     return "WildOSInputMethods";
 }
 
-// Every typing method Wild OS offers, in the order Settings lists them.
+// Every typing method Loomra OS offers, in the order Settings lists them.
 // The keys are US English for all of them: Fcitx turns what is typed into
 // the language's own script.
 //   id        what kxkbrc keeps (WildOSInputMethods)
@@ -108,7 +108,7 @@ inline QString language(const QString &method)
     return m ? QString::fromLatin1(m->language) : QString();
 }
 
-// The engine a method runs on here: Lotus, or Bamboo (what Wild OS used
+// The engine a method runs on here: Lotus, or Bamboo (what Loomra OS used
 // before Lotus) on a PC that has not downloaded Lotus yet, so typing keeps
 // working until it has.
 inline QString engineInUse(const QString &method)
@@ -123,7 +123,7 @@ inline QString engineInUse(const QString &method)
     return {};
 }
 
-// Engines Wild OS sets up itself. Fcitx running any other one was set up by
+// Engines Loomra OS sets up itself. Fcitx running any other one was set up by
 // the person using it, and is left alone.
 inline bool ours(const QString &engine)
 {

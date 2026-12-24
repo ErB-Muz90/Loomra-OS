@@ -1433,8 +1433,8 @@
             <translation>Nosaukums</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS klēpjdators</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS klēpjdators</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Saglabāt manā atslēgu piekariņā</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Jūsu atslēgu piekariņš ir bloķēts ar jūsu Wild OS paroli, tāpēc saglabātās paroles ir lasāmas tikai tad, kamēr esat pierakstījies. Nekas netiek saglabāts, kamēr Windows to nepieņem.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Jūsu atslēgu piekariņš ir bloķēts ar jūsu Loomra OS paroli, tāpēc saglabātās paroles ir lasāmas tikai tad, kamēr esat pierakstījies. Nekas netiek saglabāts, kamēr Windows to nepieņem.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Saglabāt manā atslēgu piekariņā</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Jūsu atslēgu piekariņš ir bloķēts ar jūsu Wild OS paroli, tāpēc saglabātās paroles ir lasāmas tikai tad, kamēr esat pierakstījies. Nekas netiek saglabāts, kamēr serveris to nepieņem.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Jūsu atslēgu piekariņš ir bloķēts ar jūsu Loomra OS paroli, tāpēc saglabātās paroles ir lasāmas tikai tad, kamēr esat pierakstījies. Nekas netiek saglabāts, kamēr serveris to nepieņem.</translation>
         </message>
         <message>
             <source>Cancel</source>

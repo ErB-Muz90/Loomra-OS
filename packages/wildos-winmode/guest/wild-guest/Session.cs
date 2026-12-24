@@ -14,8 +14,8 @@ namespace WildOS.Guest
     // The session helper: "wild-guest.exe --session", started by the
     // service in each session of the Windows mode account. It lists that
     // session's windows, starts programs inside it, so every app after the
-    // first joins the one RemoteApp connection Wild OS holds, and applies
-    // Wild OS's colours. It has no window of its own, so RemoteApp never
+    // first joins the one RemoteApp connection Loomra OS holds, and applies
+    // Loomra OS's colours. It has no window of its own, so RemoteApp never
     // shows it and Windows still ends the session's apps as it normally
     // would.
     static class SessionHelper
@@ -79,7 +79,7 @@ namespace WildOS.Guest
 
         const string Conhost = "{B23D10C0-E52E-411E-9D5B-C09FDF709C7D}";
 
-        // In the Windows Wild OS installed, a console a program opens itself
+        // In the Windows Loomra OS installed, a console a program opens itself
         // (an installer's script, a launcher's command line) shows in
         // Windows' own console window, as on Windows 10, rather than being
         // handed to Windows Terminal, which RemoteApp can lose. Only while
@@ -120,7 +120,7 @@ namespace WildOS.Guest
         }
 
         // Once a second is plenty for noticing that the last app closed and
-        // costs nothing measurable; Wild OS asks about a new window directly
+        // costs nothing measurable; Loomra OS asks about a new window directly
         // the moment it sees one, so taskbar grouping does not wait for it.
         static void Watch()
         {
@@ -161,7 +161,7 @@ namespace WildOS.Guest
         // Windows still thinks is open), and once more a moment later for
         // apps that paint late. Mapping the drive can take up to a minute,
         // so all of it runs beside the window list, which must keep going:
-        // Wild OS reads from it whether an app is still open.
+        // Loomra OS reads from it whether an app is still open.
         static void OnConnect(bool redraw)
         {
             var t = new Thread(delegate ()
@@ -180,10 +180,10 @@ namespace WildOS.Guest
             t.Start();
         }
 
-        // Z: is the folders Wild OS shares through the RemoteApp connection
+        // Z: is the folders Loomra OS shares through the RemoteApp connection
         // (FreeRDP's /drive:wildos), which exists only while it is connected,
         // so it is mapped again on every connect. \\tsclient appears a moment
-        // after the connection does, and on a slow PC (Wild OS itself in a
+        // after the connection does, and on a slow PC (Loomra OS itself in a
         // virtual machine) that moment can be most of a minute.
         static string SharedDrive()
         {
@@ -386,7 +386,7 @@ namespace WildOS.Guest
         }
 
         // The drive can take up to a minute to appear after a connection,
-        // and the window list Wild OS asks for meanwhile mustn't queue
+        // and the window list Loomra OS asks for meanwhile mustn't queue
         // behind it. Store apps start through COM, so the thread is STA like
         // the one it stands in for.
         static void LaunchAfterDrive(object id, Dictionary<string, object> m)
@@ -412,7 +412,7 @@ namespace WildOS.Guest
         }
 
         // Ending a stuck copy waits a few seconds for it to go; the window
-        // list Wild OS asks for meanwhile mustn't wait behind it.
+        // list Loomra OS asks for meanwhile mustn't wait behind it.
         static void EndCopies(object id, Dictionary<string, object> m)
         {
             var t = new Thread(delegate ()
@@ -523,7 +523,7 @@ namespace WildOS.Guest
 
         // Whether this start ("once", from the agent) hasn't been seen: the
         // last few are kept beside the session's log. A start without one
-        // (an older Wild OS) always runs.
+        // (an older Loomra OS) always runs.
         static bool FirstTime(string once)
         {
             if (string.IsNullOrEmpty(once)) return true;
@@ -647,7 +647,7 @@ namespace WildOS.Guest
         // and creation time, the first being the start's own (time 0). A
         // program that hands over to another and ends (an installer's first
         // stage relaunching itself as administrator from Temp, a setup.exe
-        // starting Update.exe) is still running as far as Wild OS is
+        // starting Update.exe) is still running as far as Loomra OS is
         // concerned, or it said the app closed before it opened while the
         // installer was still coming. Kept between asks, since a middle
         // stage can be gone by the time its child is seen.
@@ -771,7 +771,7 @@ namespace WildOS.Guest
         }
 
         // A window of the app being opened that Windows has on screen but
-        // that never reached Wild OS (#253: Affinity, listed 38 s in, never
+        // that never reached Loomra OS (#253: Affinity, listed 38 s in, never
         // shown): asked for by Windows mode a few seconds after it was
         // listed. Whatever could keep RemoteApp from showing it is undone:
         // cloaked, hidden, minimised, or off every monitor (a position kept

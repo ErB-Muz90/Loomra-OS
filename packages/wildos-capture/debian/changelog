@@ -2,7 +2,7 @@ wildos-capture (0.1.26) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
 
 wildos-capture (0.1.25) trixie; urgency=medium
 
@@ -14,14 +14,14 @@ wildos-capture (0.1.25) trixie; urgency=medium
     After a screenshot, or Settings > Keyboard, can open the editor
     straight away instead.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:30:00 +0000
 
 wildos-capture (0.1.24) trixie; urgency=medium
 
   * Scans default to the paper size chosen in Settings > Language and
     region instead of guessing from the country.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-capture (0.1.23) trixie; urgency=medium
 
@@ -30,7 +30,7 @@ wildos-capture (0.1.23) trixie; urgency=medium
     second with the time left on the recording bar, and the file goes to
     the app that asked instead of Videos (#282).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:53:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:53:44 +0000
 
 wildos-capture (0.1.22) trixie; urgency=medium
 
@@ -38,14 +38,14 @@ wildos-capture (0.1.22) trixie; urgency=medium
     the screen you are using instead of the first screen in the hardware
     list.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:22 +0000
 
 wildos-capture (0.1.21) trixie; urgency=medium
 
   * Selected text in a text box you add to a screenshot stays readable
     with the clearer dark mode selection.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
 
 wildos-capture (0.1.20) trixie; urgency=medium
 
@@ -53,14 +53,14 @@ wildos-capture (0.1.20) trixie; urgency=medium
     shadow directly instead of keeping blurred copies in graphics memory.
     They look the same.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-capture (0.1.19) trixie; urgency=medium
 
   * Alt+Print Screen copies the window in use to the clipboard, as on
     Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
 
 wildos-capture (0.1.18) trixie; urgency=medium
 
@@ -68,14 +68,14 @@ wildos-capture (0.1.18) trixie; urgency=medium
     the sound from the PC and the microphone are switched on and off
     right there, as in Snipping Tool.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 13:31:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 13:31:05 +0000
 
 wildos-capture (0.1.17) trixie; urgency=medium
 
   * Screen recordings have sound: what the PC plays, and the microphone
     when chosen. Both are in the toolbar's Options menu.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 12:21:47 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 12:21:47 +0000
 
 wildos-capture (0.1.16) trixie; urgency=medium
 
@@ -83,20 +83,20 @@ wildos-capture (0.1.16) trixie; urgency=medium
     Pictures > Screenshots and copies it, with a brief dim of the screen
     and no editor, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-capture (0.1.15) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-capture (0.1.14) trixie; urgency=medium
 
   * Save opens a Save as box to pick the folder and name, as Snipping
     Tool does. The shot is still in Pictures > Screenshots straight away.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 19:56:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 19:56:51 +0000
 
 wildos-capture (0.1.13) trixie; urgency=medium
 
@@ -106,21 +106,21 @@ wildos-capture (0.1.13) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-capture (0.1.12) trixie; urgency=medium
 
   * The toolbar steps aside while you drag out an area, and moves to the
     bottom when the area reaches under it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 08:49:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 08:49:35 +0000
 
 wildos-capture (0.1.11) trixie; urgency=medium
 
   * In light mode a hover highlight fades out cleanly instead of leaving
     a grey shadow behind as it goes.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:02:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:02:08 +0000
 
 wildos-capture (0.1.10) trixie; urgency=medium
 
@@ -128,7 +128,7 @@ wildos-capture (0.1.10) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-capture (0.1.9) trixie; urgency=medium
 
@@ -136,7 +136,7 @@ wildos-capture (0.1.9) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-capture (0.1.8) trixie; urgency=medium
 
@@ -144,28 +144,28 @@ wildos-capture (0.1.8) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-capture (0.1.7) trixie; urgency=medium
 
   * With more than one screen, the screenshot overlay appears on every
     screen instead of all of them on the first.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 16:42:30 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 16:42:30 +0000
 
 wildos-capture (0.1.6) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-capture (0.1.5) trixie; urgency=medium
 
   * Text you type onto a screenshot has the right-click menu with Cut,
     Copy, Paste and Select all.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-capture (0.1.4) trixie; urgency=medium
 
@@ -175,7 +175,7 @@ wildos-capture (0.1.4) trixie; urgency=medium
     PDF or as pictures or opens them in PDF to sign.
   * wildos-capture --scan opens straight on the Scan tab.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:20:00 +0000
 
 wildos-capture (0.1.3) trixie; urgency=medium
 
@@ -185,13 +185,13 @@ wildos-capture (0.1.3) trixie; urgency=medium
     only, for Report a problem's "Add a screenshot"; cancelling leaves
     FILE.cancelled instead.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:52:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:52:01 +0000
 
 wildos-capture (0.1.2) trixie; urgency=medium
 
   * Capture's own icon has its soft shadow.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:43:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:43:52 +0000
 
 wildos-capture (0.1.1) trixie; urgency=medium
 
@@ -199,12 +199,12 @@ wildos-capture (0.1.1) trixie; urgency=medium
     the recording went.
   * A screenshot of an area is exactly the size shown under it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:00:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:00:33 +0000
 
 wildos-capture (0.1.0) trixie; urgency=medium
 
-  * Initial release: Capture, the Wild OS screenshot and screen recording
+  * Initial release: Capture, the Loomra OS screenshot and screen recording
     app, moved out of wildos-overlays with a new toolbar and an editor that
     opens after every capture.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000

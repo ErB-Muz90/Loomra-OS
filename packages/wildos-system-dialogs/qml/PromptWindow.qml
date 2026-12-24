@@ -17,7 +17,7 @@ Window {
     color: "transparent"
     width: (loader.item ? loader.item.width : 440) + margin * 2
     height: (loader.item ? loader.item.implicitHeight : 200) + margin * 2
-    title: loader.item ? loader.item.title : "Wild OS"
+    title: loader.item ? loader.item.title : "Loomra OS"
 
     Surface {
         id: surface

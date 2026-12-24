@@ -81,7 +81,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("org.wildos.taskmanager")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Task Manager"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Task Manager"));
     parser.addHelpOption();
     parser.addVersionOption();
     QCommandLineOption pageOption(QStringLiteral("page"),

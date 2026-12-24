@@ -6,11 +6,11 @@ wildos-lighting (0.2.0) trixie; urgency=medium
   * Until something is chosen in Cooler, the lighting follows the taskbar
     underglow exactly as before.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 12:00:00 +0000
 
 wildos-lighting (0.1.0) trixie; urgency=medium
 
   * Keyboard and mouse lighting that follows the taskbar underglow, through
     an OpenRGB server on the loopback that runs only while it is turned on.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 12:00:00 +0000

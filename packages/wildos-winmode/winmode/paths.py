@@ -158,7 +158,7 @@ REDIRECTED = ("Desktop", "Documents", "Downloads", "Pictures")
 
 
 def recycle_bin_to_trash(folder, name, home=None):
-    """Moves what Windows' recycle bin in a shared folder held to Wild OS's
+    """Moves what Windows' recycle bin in a shared folder held to Loomra OS's
     Trash, each file under its own name and with where it was deleted from,
     so Restore puts it back. Windows called that bin corrupted at every
     sign-in (issue 233) and no longer keeps one there; one left from before

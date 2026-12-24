@@ -45,7 +45,7 @@ MEMORY_PLENTY_MARGIN = 3 * 1024 * 1024 * 1024
 # How long Automatic keeps a paused guest in memory before saving it to
 # disk, unless the host has memory aplenty. Measured: a trimmed Windows saves in under 3 s and is back to Remote
 # Desktop answering in about 5 s, against under 1 s from paused, while
-# paused it holds about 2 GB of Wild OS's memory.
+# paused it holds about 2 GB of Loomra OS's memory.
 SAVE_AFTER_PAUSED = 15 * 60
 
 
@@ -87,7 +87,7 @@ def existing_idle_action(policy, on_battery, mem_available, mem_total, mem_press
     saved to disk: its partitions could change while the save waited. It
     stays paused in memory (about 2 GB once trimmed, back in well under a
     second) instead of the cold start of a minute that a shutdown costs,
-    unless Settings says shut down, or Wild OS needs the memory or is on
+    unless Settings says shut down, or Loomra OS needs the memory or is on
     battery, when it shuts down and gives everything back."""
     if policy == "shutdown":
         return SHUTDOWN
@@ -160,7 +160,7 @@ class Lifecycle:
         """A paused guest under Automatic is saved to disk when the host goes
         on battery or runs short of memory, or once it has been paused for
         SAVE_AFTER_PAUSED: a short break comes back instantly from memory,
-        a long one gives all of Windows' memory back to Wild OS.
+        a long one gives all of Windows' memory back to Loomra OS.
 
         The person's own Windows is shut down instead, and only for battery
         or memory: it has no save to disk to fall back on, and a pause of

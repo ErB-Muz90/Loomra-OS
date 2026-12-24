@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Shapes
 import WildOS.UI as UI
 
-// The Wild OS mark, filled, as the Wild OS section's sidebar item and its
+// The Loomra OS mark, filled, as the Loomra OS section's sidebar item and its
 // summary bar draw it.
 Item {
     id: mark

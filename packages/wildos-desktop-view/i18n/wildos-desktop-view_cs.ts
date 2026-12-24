@@ -115,8 +115,8 @@
             <translation>Spustit %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Tento zástupce spouští program, který nepochází z Wild OS ani ze Store. Spusťte ho, jen pokud víte, odkud pochází.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Tento zástupce spouští program, který nepochází z Loomra OS ani ze Store. Spusťte ho, jen pokud víte, odkud pochází.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 je určen pro jiný typ procesoru, takže na tomto počítači nepoběží. Stáhněte si místo toho verzi označenou x86_64 nebo amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Toto je program, který nepochází z Wild OS ani ze Store a nic ho neověřilo. Může otevřít a změnit kterékoli z vašich souborů. Spusťte ho, jen pokud důvěřujete tomu, odkud pochází.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Toto je program, který nepochází z Loomra OS ani ze Store a nic ho neověřilo. Může otevřít a změnit kterékoli z vašich souborů. Spusťte ho, jen pokud důvěřujete tomu, odkud pochází.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>vytvořit složku</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS toto nedokázal otevřít.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS toto nedokázal otevřít.</translation>
         </message>
     </context>
     <context>
@@ -625,12 +625,12 @@
             <translation>Zadejte, kam má zástupce vést.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nemůže najít „%1“. Zkontrolujte pravopis a zkuste to znovu.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nemůže najít „%1“. Zkontrolujte pravopis a zkuste to znovu.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Toto není místo, které Wild OS zná. Zadejte složku nebo soubor, například ~/Documents, nebo webovou adresu.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Toto není místo, které Loomra OS zná. Zadejte složku nebo soubor, například ~/Documents, nebo webovou adresu.</translation>
         </message>
         <message>
             <source>make a file</source>

@@ -6,7 +6,7 @@ import QtQuick.Window
 import WildOS.Videos
 import WildOS.UI as UI
 
-// Wild OS Videos (AppVideos.dc): the title bar with the file's name, the
+// Loomra OS Videos (AppVideos.dc): the title bar with the file's name, the
 // picture with its controls, and the other videos in the folder down the
 // right. Opened without a video it shows the library of the Videos folder.
 // Full screen leaves only the picture; picture in picture shrinks the

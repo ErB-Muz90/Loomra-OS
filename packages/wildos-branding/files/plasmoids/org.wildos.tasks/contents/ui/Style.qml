@@ -5,13 +5,13 @@ import org.kde.kirigami as Kirigami
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
-// Values from the Wild OS design tokens and the Taskbar artboard, kept in one
+// Values from the Loomra OS design tokens and the Taskbar artboard, kept in one
 // place so the taskbar cannot drift from Start and the flyouts.
 QtObject {
     // The system font chosen in Settings, as Start and the flyouts use it.
     readonly property string fontFamily: UI.Style.fontFamily
     // Settings > Personalisation > Text size sets the system font; 10 pt is
-    // the Wild OS default, so 10 pt draws text at the design's sizes.
+    // the Loomra OS default, so 10 pt draws text at the design's sizes.
     readonly property real textScale: Math.max(0.75, Kirigami.Theme.defaultFont.pointSize / 10)
 
     function px(size: real): int {

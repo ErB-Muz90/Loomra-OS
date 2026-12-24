@@ -16,7 +16,7 @@ Window {
 
     flags: Qt.ToolTip | Qt.FramelessWindowHint | Qt.BypassWindowManagerHint | Qt.WindowDoesNotAcceptFocus | Qt.WindowTransparentForInput
     color: "transparent"
-    title: "Wild OS docked overlay"
+    title: "Loomra OS docked overlay"
 
     Rectangle {
         id: preview

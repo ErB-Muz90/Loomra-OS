@@ -1,7 +1,7 @@
 Source: wildos-rdp
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -28,8 +28,8 @@ Depends:
  libfreerdp3-3 (>= 3.32),
  libfreerdp-client3-3 (>= 3.32),
  qt6-wayland,
-Description: Wild OS window client for Windows mode
+Description: Loomra OS window client for Windows mode
  Shows each Windows app from Windows mode as a window of its own on the
- Wild OS desktop, drawn at the screen's own scale, with copy and paste,
+ Loomra OS desktop, drawn at the screen's own scale, with copy and paste,
  sound and the shared folders. While Windows wakes, the window is already
- there with the Wild OS mark in it.
+ there with the Loomra OS mark in it.

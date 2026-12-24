@@ -13,7 +13,7 @@ Description: Install on legacy BIOS computers
  Logical partitions: the partition layout starts each logical partition
  1 MiB on, leaving room for its extended boot record, and counts its
  entries (PartitionLayout::count()) for the MBR check on the choice page.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/src/modules/partition/core/BootLoaderModel.cpp

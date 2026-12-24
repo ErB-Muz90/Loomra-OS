@@ -59,8 +59,8 @@ class Updates : public QObject
     Q_PROPERTY(QString skippedSources READ skippedSources NOTIFY stateChanged)
     Q_PROPERTY(bool restartNeeded READ restartNeeded NOTIFY restartNeededChanged)
     Q_PROPERTY(bool available READ available CONSTANT)
-    // Wild OS builds: the one installed and the one waiting, 0 when unknown
-    // or nothing from Wild OS is waiting. A build is the +rN every Wild OS
+    // Loomra OS builds: the one installed and the one waiting, 0 when unknown
+    // or nothing from Loomra OS is waiting. A build is the +rN every Loomra OS
     // package's version carries.
     Q_PROPERTY(int installedBuild READ installedBuild NOTIFY installedBuildChanged)
     Q_PROPERTY(int pendingBuild READ pendingBuild NOTIFY updatesChanged)

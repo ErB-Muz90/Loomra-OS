@@ -1,4 +1,4 @@
-// wildos-remote: Remote, Wild OS's app for other computers. Remote Desktop
+// wildos-remote: Remote, Loomra OS's app for other computers. Remote Desktop
 // to Windows PCs and servers on the Windows mode engine, and SSH to
 // servers with a terminal, files and a keychain.
 //
@@ -112,7 +112,7 @@ int main(int argc, char *argv[])
     }
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Remote"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Remote"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("address"), QStringLiteral("An ssh:// or rdp:// link, or user@host, to connect to."));

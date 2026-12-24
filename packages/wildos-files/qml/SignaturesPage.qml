@@ -93,7 +93,7 @@ ColumnLayout {
         UI.Label {
             Layout.fillWidth: true
             text: page.current && page.current.ok ? qsTr("This digital signature is OK.")
-                : qsTr("This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.")
+                : qsTr("This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.")
             wrapMode: Text.Wrap
             elide: Text.ElideNone
         }
@@ -120,7 +120,7 @@ ColumnLayout {
 
     UI.Label {
         Layout.fillWidth: true
-        text: qsTr("Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.")
+        text: qsTr("Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.")
         size: 12
         color: UI.Style.inkMuted
         wrapMode: Text.Wrap

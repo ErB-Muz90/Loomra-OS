@@ -4,16 +4,16 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
-        "Description": "Tells Wild OS when an app's window has opened, so the taskbar knows the app has finished starting",
+        "Description": "Tells Loomra OS when an app's window has opened, so the taskbar knows the app has finished starting",
         "EnabledByDefault": true,
         "Id": "org.wildos.launch",
         "License": "GPL-3.0-or-later",
         "Name": "App start tracking",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API": "declarativescript",
     "X-Plasma-MainScript": "ui/main.qml"

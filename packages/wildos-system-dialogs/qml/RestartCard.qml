@@ -30,11 +30,11 @@ PromptCard {
     width: 400
     title: countdown ? qsTr("Restarting to finish updating") : qsTr("Restart to finish updating")
     text: countdown && automatic
-        ? (seconds === 1 ? qsTr("Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.")
-                         : qsTr("Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.").arg(seconds))
+        ? (seconds === 1 ? qsTr("Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.")
+                         : qsTr("Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.").arg(seconds))
         : countdown
-        ? (seconds === 1 ? qsTr("Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.")
-                         : qsTr("Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.").arg(seconds))
+        ? (seconds === 1 ? qsTr("Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.")
+                         : qsTr("Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.").arg(seconds))
         : (security ? (summary.length > 0 ? qsTr("A security update is ready, with %1.").arg(summary) : qsTr("A security update is ready."))
                     : (summary.length > 0 ? qsTr("An update is ready, with %1.").arg(summary) : qsTr("An update is ready.")))
             + " " + qsTr("Your apps and windows will reopen where you left them.")

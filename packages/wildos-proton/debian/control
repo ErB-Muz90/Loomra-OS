@@ -1,7 +1,7 @@
 Source: wildos-proton
 Section: games
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cargo,
@@ -23,7 +23,7 @@ Depends:
  ntfs-3g,
  util-linux,
  policykit-1 | polkitd,
-Description: Wild OS Proton: Windows games in Steam, set up the way they run on Windows
+Description: Loomra OS Proton: Windows games in Steam, set up the way they run on Windows
  A Steam compatibility tool built on GE-Proton, downloaded at a pinned and
  checked version when it is first turned on in Settings > Gaming. Before
  each Windows game starts it loads the game's mod loaders first, puts a

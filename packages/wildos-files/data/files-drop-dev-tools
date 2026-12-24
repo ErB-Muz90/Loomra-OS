@@ -1,6 +1,6 @@
 #!/bin/sh
 # Files 0.1.11 to 0.1.16 listed two Qt build tools as needed to run it, so
-# updates brought Qt's developer packages onto every PC. Nothing in Wild OS
+# updates brought Qt's developer packages onto every PC. Nothing in Loomra OS
 # takes unneeded packages away again, so this does, once, a few minutes
 # after a start-up.
 #

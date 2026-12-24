@@ -4,7 +4,7 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
         "Description": "Opens each Windows app where it was last time",
@@ -13,7 +13,7 @@
         "License": "GPL-3.0-or-later",
         "Name": "Windows app places",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API": "declarativescript",
     "X-Plasma-MainScript": "ui/main.qml"

@@ -1,7 +1,7 @@
 Source: wildos-installs
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -21,11 +21,11 @@ Depends:
  dbus-daemon | dbus,
  systemd,
  coreutils,
-Description: Install progress for Wild OS
+Description: Install progress for Loomra OS
  A small root service that sees every install on the PC and tells the
  desktop how far it has got: PackageKit (the Store and Settings), apt and
  dpkg run anywhere (a terminal, a script, Steam's setup), the terminal an
- installer opens to ask a question, and Wild OS's own driver and codec
+ installer opens to ask a question, and Loomra OS's own driver and codec
  installs. The install card and its tray icon show what it reports.
  .
  It starts when an install starts and exits a minute after the last one.

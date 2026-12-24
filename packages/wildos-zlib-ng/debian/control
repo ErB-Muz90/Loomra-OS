@@ -1,7 +1,7 @@
 Source: wildos-zlib-ng
 Section: libs
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -9,7 +9,7 @@ Rules-Requires-Root: no
 Package: wildos-zlib-ng
 Architecture: amd64
 Depends: ${shlibs:Depends}, ${misc:Depends}, zlib1g
-Description: Faster zlib for Wild OS (zlib-ng in zlib-compatible mode)
+Description: Faster zlib for Loomra OS (zlib-ng in zlib-compatible mode)
  zlib-ng 2.3.3 built as a drop-in libz.so.1, about twice as fast as zlib at
  packing and unpacking. It lives in a directory of its own, ahead of the
  system's zlib in the loader's search order, and never replaces a file of

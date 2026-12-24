@@ -8,8 +8,8 @@
             <translation>Vytvorte si účet</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Tento účet existuje iba v tomto počítači. Wild OS vás nikdy nežiada o prihlásenie online.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Tento účet existuje iba v tomto počítači. Loomra OS vás nikdy nežiada o prihlásenie online.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Preneste svoje súbory</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>V tomto počítači sme našli Windows. Vyberte, čo sa má skopírovať do Wild OS. Z Windows sa nič neodstráni.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>V tomto počítači sme našli Windows. Vyberte, čo sa má skopírovať do Loomra OS. Z Windows sa nič neodstráni.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS nemohol dosiahnuť svoju službu nastavenia. Reštartujte počítač a skúste to znova.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS nemohol dosiahnuť svoju službu nastavenia. Reštartujte počítač a skúste to znova.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metrické</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS nemohol nastaviť časové pásmo. Môžete ho nastaviť neskôr v časti Nastavenia &gt; Čas a jazyk.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS nemohol nastaviť časové pásmo. Môžete ho nastaviť neskôr v časti Nastavenia &gt; Čas a jazyk.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Vaše súbory sa z Windows neskopírovali</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nemohol znova otvoriť disk Windows. Skopírujte ich pomocou aplikácie Súbory. Vo Windows sa nič nezmenilo.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS nemohol znova otvoriť disk Windows. Skopírujte ich pomocou aplikácie Súbory. Vo Windows sa nič nezmenilo.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS nevie, odkiaľ ho získať.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS nevie, odkiaľ ho získať.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Ako Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nemohol dosiahnuť panel úloh, takže jeho rozloženie sa momentálne nedá zmeniť. Môžete ho zmeniť neskôr v časti Nastavenia &gt; Prispôsobenie &gt; Panel úloh.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS nemohol dosiahnuť panel úloh, takže jeho rozloženie sa momentálne nedá zmeniť. Môžete ho zmeniť neskôr v časti Nastavenia &gt; Prispôsobenie &gt; Panel úloh.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Vaše programy pre Windows</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Vitajte vo Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Vitajte vo Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS nemohol dokončiť nastavenie. Reštartujte počítač a skúste to znova.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS nemohol dokončiť nastavenie. Reštartujte počítač a skúste to znova.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Zmena vyžaduje heslo správcu a nebolo zadané.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS to nemohol zmeniť. Skúste to znova v Nastaveniach.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS to nemohol zmeniť. Skúste to znova v Nastaveniach.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Pripojiť k sieti Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS potrebuje internet na získavanie aktualizácií zabezpečenia a nastavenie programov pre Windows.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS potrebuje internet na získavanie aktualizácií zabezpečenia a nastavenie programov pre Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Táto sieť je teraz mimo dosahu.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS sa nemohol pripojiť k tejto sieti.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS sa nemohol pripojiť k tejto sieti.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Odporúčané</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Približne %1. Nastaví sa samo na pozadí za %2 a Wild OS môžete používať okamžite.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Približne %1. Nastaví sa samo na pozadí za %2 a Loomra OS môžete používať okamžite.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Lokálny disk</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Windows v tomto počítači je šifrovaný pomocou BitLocker, takže Wild OS z neho nemôže čítať vaše súbory. Skopírujte ich na jednotku USB z Windows.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Windows v tomto počítači je šifrovaný pomocou BitLocker, takže Loomra OS z neho nemôže čítať vaše súbory. Skopírujte ich na jednotku USB z Windows.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Vaše záložky a história budú o chvíľu pripravené v prehliadači Brave.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Kopíruje sa %1, %2. Počas kopírovania môžete začať používať Wild OS.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Kopíruje sa %1, %2. Počas kopírovania môžete začať používať Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Nový inštalátor od jeho tvorcov, nastavený s podporou aplikácií pre Windows</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Jeho verzia pre Wild OS zo Storu</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Jeho verzia pre Loomra OS zo Storu</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Už je vo Wild OS</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Už je vo Loomra OS</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Otvorte jeho inštalátor pre Windows vo Wild OS a nastavte ho</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Otvorte jeho inštalátor pre Windows vo Loomra OS a nastavte ho</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS to ešte nevyskúšal</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS to ešte nevyskúšal</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS to ešte nevyskúšal</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS to ešte nevyskúšal</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 na vašom disku Windows má produktový kľúč končiaci na %2. Režim Windows ho použije a nastavenie dokončí neskôr na pozadí. Microsoft licenciu potvrdí pri prvom spustení režimu Windows.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Režim Windows potrebuje licenciu Windows a Wild OS ju nenašiel v tomto počítači ani na jeho disku Windows. Nič sa nenastavilo.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Režim Windows potrebuje licenciu Windows a Loomra OS ju nenašiel v tomto počítači ani na jeho disku Windows. Nič sa nenastavilo.</translation>
         </message>
     </context>
 </TS>

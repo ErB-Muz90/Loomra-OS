@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -45,12 +45,12 @@ static const QString s_interface = QStringLiteral("org.kde.KWin.BlendChanges");
 
 ColourFadeEffect::ColourFadeEffect()
 {
-    // Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1).
+    // Loomra OS's one ease out, cubic-bezier(.22, 1, .3, 1).
     QEasingCurve curve(QEasingCurve::BezierSpline);
     curve.addCubicBezierSegment(QPointF(0.22, 1.0), QPointF(0.3, 1.0), QPointF(1.0, 1.0));
     m_timeline.setEasingCurve(curve);
 
-    // KWin's own Blend Changes holds the path while it is loaded; Wild OS
+    // KWin's own Blend Changes holds the path while it is loaded; Loomra OS
     // turns it off in /etc/xdg/kwinrc. If someone turns it back on, theirs
     // answers and this effect stays idle.
     m_registered = QDBusConnection::sessionBus().registerObject(s_path, s_interface, this, QDBusConnection::ExportAllSlots);

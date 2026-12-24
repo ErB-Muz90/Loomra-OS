@@ -104,8 +104,8 @@
             <translation>Várakozás a bejelentkezésre</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>A Google oldala az Evolution nevet említi: ez az a levelezőmotor, amelyre a Wild OS Levelezés épül. A Levelezés a leveleihez és a naptárához kér hozzáférést, amelyet a Google-fiókjában visszavonhat.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>A Google oldala az Evolution nevet említi: ez az a levelezőmotor, amelyre a Loomra OS Levelezés épül. A Levelezés a leveleihez és a naptárához kér hozzáférést, amelyet a Google-fiókjában visszavonhat.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Megnyitottuk a Microsoft bejelentkezési oldalát a böngészőben. Jelentkezzen be ott, engedélyezze a hozzáférést, majd térjen vissza ide.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>A Levelezés a leveleihez, naptáraihoz, névjegyeihez és feladataihoz kér hozzáférést. A Wild OS soha nem látja a jelszavát, és a Levelezés hozzáférését a Microsoft-fiókjában visszavonhatja.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>A Levelezés a leveleihez, naptáraihoz, névjegyeihez és feladataihoz kér hozzáférést. A Loomra OS soha nem látja a jelszavát, és a Levelezés hozzáférését a Microsoft-fiókjában visszavonhatja.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>A(z) %1 alapján nem tudtuk megállapítani, ezért válasszon. Az általunk felismert címek kihagyják ezt a lépést, és egyenesen a bejelentkezéshez visznek.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>A szolgáltatója saját oldalán jelentkezik be, egy biztonságos ablakban, így a Wild OS soha nem látja a jelszavát. A hozzáférést bármikor visszavonhatja.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>A szolgáltatója saját oldalán jelentkezik be, egy biztonságos ablakban, így a Loomra OS soha nem látja a jelszavát. A hozzáférést bármikor visszavonhatja.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Megnyitottuk a Google bejelentkezési oldalát a böngészőben. Jelentkezzen be ott, engedélyezze a hozzáférést a naptáraihoz és a névjegyeihez, majd térjen vissza ide.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>A Google-címe. A Google saját oldala nyílik meg a böngészőben a bejelentkezéshez; a Wild OS soha nem látja a jelszavát.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>A Google-címe. A Google saját oldala nyílik meg a böngészőben a bejelentkezéshez; a Loomra OS soha nem látja a jelszavát.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>A Levelezés nem tudta elindítani ezt a fiókot. Zárja be a Levelezést, és nyissa meg újra.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>A Wild OS Levelezésnek újra szüksége van a jelszavára.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>A Loomra OS Levelezésnek újra szüksége van a jelszavára.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>Mentve a Kimenő levelek közé. Újra online állapotban elmegy.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Hozza át a leveleit a Wild OS-be</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Hozza át a leveleit a Loomra OS-be</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ elolvasva: %4.</translation>
             <translation>Aláírások fiókonként, és hogyan kezdődnek az új üzenetek</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Levelek, névjegyek és naptárak áthozása a Wild OS rendszerbe és kivitele onnan</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Levelek, névjegyek és naptárak áthozása a Loomra OS rendszerbe és kivitele onnan</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ elolvasva: %4.</translation>
             <translation>Téma</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>A Levelezés a Wild OS beállításától függetlenül lehet világos vagy sötét.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>A Levelezés a Loomra OS beállításától függetlenül lehet világos vagy sötét.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>A Wild OS követése</translation>
+            <source>Follow Loomra OS</source>
+            <translation>A Loomra OS követése</translation>
         </message>
         <message>
             <source>Light</source>

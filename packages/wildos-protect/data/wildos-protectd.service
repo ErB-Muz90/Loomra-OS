@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS Protect this PC
+Description=Loomra OS Protect this PC
 # Started by the bus when Settings asks, it leaves again when nobody has
 # asked anything for a few minutes. A step cut short last time is undone
 # when it starts.

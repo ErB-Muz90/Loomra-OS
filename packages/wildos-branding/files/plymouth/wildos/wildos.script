@@ -1,9 +1,9 @@
-# Wild OS start-up animation, from design/BootPace.dc.html (the keyframes are
+# Loomra OS start-up animation, from design/BootPace.dc.html (the keyframes are
 # BootPaceTarget.dc.html's), with the disk unlock prompt from Boot.dc.html and
 # the glide out of it from AfterUnlockD.dc.html.
 #
 # Open, always 0.9 s: the spark flashes, and the W draws and fills while
-# "Wild OS" settles. Wait, as long as the system needs: the W dims to glass
+# "Loomra OS" settles. Wait, as long as the system needs: the W dims to glass
 # and a point of light laps its outline once every 1.2 s, with "Starting
 # securely" under the name. The wait can stop at any moment.
 #
@@ -306,7 +306,7 @@ fun draw_intro(t, alpha) {
     else
         fill.SetOpacity((1 - 0.86 * segment(t, 0.9, 1.2)) * alpha);
 
-    # "Wild OS" settles in from wide spacing, and stays.
+    # "Loomra OS" settles in from wide spacing, and stays.
     global.word_k = show_frame(word, "word", progress_frame(segment(t, 0.45, 0.88), WORD_FRAMES), global.word_k);
     if (t < 0.45)
         word.SetOpacity(0);

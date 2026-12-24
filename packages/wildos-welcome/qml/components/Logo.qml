@@ -1,6 +1,6 @@
 import QtQuick
 
-// The Wild OS logo tile from branding/logo, at the 30 px the welcome
+// The Loomra OS logo tile from branding/logo, at the 30 px the welcome
 // artboards give it. Image owns its implicit size, so the size is set on
 // the item itself.
 Image {

@@ -1,7 +1,7 @@
 Source: wildos-report
 Section: utils
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -41,9 +41,9 @@ Depends:
  xdg-utils,
 Recommends:
  wildos-capture (>= 0.1.23),
-Description: Wild OS Report a problem
- Report a problem writes up what went wrong in Wild OS: what happened,
- when, whether it happens again and a screenshot, with the Wild OS
+Description: Loomra OS Report a problem
+ Report a problem writes up what went wrong in Loomra OS: what happened,
+ when, whether it happens again and a screenshot, with the Loomra OS
  version and the PC's model, the crash record, the log for that time and
  the recent updates. Names, the PC's name, Wi-Fi names, addresses, serial
  numbers, email addresses and file names are replaced with placeholders
@@ -56,5 +56,5 @@ Description: Wild OS Report a problem
  per day. systemd-coredump records which program crashed, never its
  memory.
  .
- Wild OS guide in Start opens the help centre's quick guide to Wild OS in
+ Loomra OS guide in Start opens the help centre's quick guide to Loomra OS in
  the person's language.

@@ -8,8 +8,8 @@
             <translation>アカウントの作成</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>このアカウントは、この PC のみに存在します。Wild OS がオンラインでのサインインを求めることはありません。</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>このアカウントは、この PC のみに存在します。Loomra OS がオンラインでのサインインを求めることはありません。</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>ファイルを移行する</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>この PC で Windows が見つかりました。Wild OS にコピーするものを選んでください。Windows からは何も削除されません。</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>この PC で Windows が見つかりました。Loomra OS にコピーするものを選んでください。Windows からは何も削除されません。</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS でセットアップ サービスに接続できませんでした。PC を再起動して、もう一度お試しください。</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS でセットアップ サービスに接続できませんでした。PC を再起動して、もう一度お試しください。</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>メートル法</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS でタイム ゾーンを設定できませんでした。後で [設定] &gt; [時刻と言語] で設定できます。</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS でタイム ゾーンを設定できませんでした。後で [設定] &gt; [時刻と言語] で設定できます。</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Windows からファイルがコピーされませんでした</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS で Windows のドライブをもう一度開けませんでした。代わりにファイルでコピーしてください。Windows 側では何も変更されていません。</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS で Windows のドライブをもう一度開けませんでした。代わりにファイルでコピーしてください。Windows 側では何も変更されていません。</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS は入手先がわかりません。</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS は入手先がわかりません。</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Windows 10 風</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS でタスクバーに接続できなかったため、現在はレイアウトを変更できません。後で [設定] &gt; [個人用設定] &gt; [タスクバー] で変更できます。</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS でタスクバーに接続できなかったため、現在はレイアウトを変更できません。後で [設定] &gt; [個人用設定] &gt; [タスクバー] で変更できます。</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Windows プログラム</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS へようこそ</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Loomra OS へようこそ</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS でセットアップを完了できませんでした。PC を再起動して、もう一度お試しください。</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS でセットアップを完了できませんでした。PC を再起動して、もう一度お試しください。</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>これを変更するには管理者のパスワードが必要ですが、入力されませんでした。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS でこれを変更できませんでした。[設定] でもう一度お試しください。</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS でこれを変更できませんでした。[設定] でもう一度お試しください。</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Wi-Fi に接続</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS がセキュリティ更新プログラムを取得し、Windows プログラムをセットアップするには、インターネットが必要です。</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS がセキュリティ更新プログラムを取得し、Windows プログラムをセットアップするには、インターネットが必要です。</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>このネットワークは圏外になりました。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS でこのネットワークに接続できませんでした。</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS でこのネットワークに接続できませんでした。</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>おすすめ</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>約 %1 かかります。バックグラウンドで %2 にセットアップされ、Wild OS はすぐに使えます。</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>約 %1 かかります。バックグラウンドで %2 にセットアップされ、Loomra OS はすぐに使えます。</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>ローカル ディスク</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>この PC の Windows は BitLocker で暗号化されているため、Wild OS ではファイルを読み取れません。代わりに、Windows から USB ドライブにコピーしてください。</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>この PC の Windows は BitLocker で暗号化されているため、Loomra OS ではファイルを読み取れません。代わりに、Windows から USB ドライブにコピーしてください。</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>ブックマークと履歴は、まもなく Brave で使えるようになります。</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>%1、%2 をコピーしています。実行中も Wild OS を使い始められます。</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>%1、%2 をコピーしています。実行中も Loomra OS を使い始められます。</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>開発元の最新のインストーラーを、Windows アプリのサポートでセットアップします</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Store の Wild OS 版</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Store の Loomra OS 版</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Wild OS に既にあります</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Loomra OS に既にあります</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Windows インストーラーを Wild OS で開いてセットアップします</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Windows インストーラーを Loomra OS で開いてセットアップします</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS ではまだ試していません</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS ではまだ試していません</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS ではまだ試していません</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS ではまだ試していません</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>Windows ドライブの %1 に、末尾が %2 のプロダクト キーがあります。Windows モードがそれを使い、セットアップはバックグラウンドで後から完了します。ライセンスは、Windows モードの初回起動時に Microsoft が確認します。</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows モードには Windows ライセンスが必要ですが、Wild OS はこの PC にも Windows ドライブにも見つけられませんでした。何もセットアップされていません。</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows モードには Windows ライセンスが必要ですが、Loomra OS はこの PC にも Windows ドライブにも見つけられませんでした。何もセットアップされていません。</translation>
         </message>
     </context>
 </TS>

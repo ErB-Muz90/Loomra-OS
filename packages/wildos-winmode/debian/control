@@ -1,7 +1,7 @@
 Source: wildos-winmode
 Section: misc
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -50,9 +50,9 @@ Recommends:
  kdialog,
  libnotify-bin,
  wildos-winmode-runtime,
-Description: Wild OS Windows mode
+Description: Loomra OS Windows mode
  Runs a real copy of Windows in the background, and shows each Windows
- app as an ordinary window on the Wild OS desktop and in Start. Windows
+ app as an ordinary window on the Loomra OS desktop and in Start. Windows
  only runs while one of its apps is open; otherwise it is paused or saved
  to disk.
  .
@@ -75,9 +75,9 @@ Depends:
  wildos-rdp (>= 0.1.44),
  python3-virt-firmware,
  xorriso,
-Description: Wild OS Windows mode, the virtual PC it runs on
+Description: Loomra OS Windows mode, the virtual PC it runs on
  QEMU, libvirt and wildos-rdp, which Windows mode needs only once it is set
- up. Setting up Windows mode installs this package, so the Wild OS image
+ up. Setting up Windows mode installs this package, so the Loomra OS image
  and PCs that never use Windows mode do without it.
 
 Package: wildos-run
@@ -90,7 +90,7 @@ Depends:
 Recommends:
  osslsigncode,
  ca-certificates,
-Description: Wild OS handler for Windows programs
- Decides where a Windows program or installer runs: as its Wild OS
+Description: Loomra OS handler for Windows programs
+ Decides where a Windows program or installer runs: as its Loomra OS
  version, in Windows mode, or not at all with the reason why, using Wild
  OS's list of known Windows programs.

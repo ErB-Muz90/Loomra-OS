@@ -16,12 +16,12 @@
             <translation>Недостатньо вільного місця. Потрібно %1 МБ.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS не вдалося записати в папку Applications у домашній папці.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS не вдалося записати в папку Applications у домашній папці.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS не вдалося додати її до меню «Пуск».</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS не вдалося додати її до меню «Пуск».</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Цей файл не є програмою Windows або пошкоджений. Перевірте, звідки він, і завантажте його ще раз.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>На цьому ПК встановлено Windows 11 Home, яка поки не може запускати програми Windows у Wild OS. Оновлення Microsoft до Windows 11 Pro використовує ліцензію цього ПК. Також можна скористатися версією для Wild OS або Office в інтернеті.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>На цьому ПК встановлено Windows 11 Home, яка поки не може запускати програми Windows у Loomra OS. Оновлення Microsoft до Windows 11 Pro використовує ліцензію цього ПК. Також можна скористатися версією для Loomra OS або Office в інтернеті.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Може працювати не ідеально</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Не працюватиме у Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Не працюватиме у Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Ще не перевірено</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS перевірила цю програму</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS перевірила цю програму</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Вона не може працювати на цьому ПК</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS ще не перевіряла цю програму</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS ще не перевіряла цю програму</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Установлюйте лише програми, яким довіряєте</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 найкраще працює як програма Wild OS. Виклики, спільний доступ до екрана та сповіщення працюють у рідному режимі, а запуск миттєвий, без режиму Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 найкраще працює як програма Loomra OS. Виклики, спільний доступ до екрана та сповіщення працюють у рідному режимі, а запуск миттєвий, без режиму Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Установити %1 як програму Wild OS (рекомендовано)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Установити %1 як програму Loomra OS (рекомендовано)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 створено для процесора іншого типу, тому він не може працювати на цьому ПК. Натомість завантажте версію з позначкою x86_64 або amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>З міркувань безпеки цей ПК налаштовано так, що програми не можуть запускатися з домашньої папки. Wild OS не обходитиме це. Установлюйте програми з Store або зверніться до того, хто керує цим ПК.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>З міркувань безпеки цей ПК налаштовано так, що програми не можуть запускатися з домашньої папки. Loomra OS не обходитиме це. Установлюйте програми з Store або зверніться до того, хто керує цим ПК.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

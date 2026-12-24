@@ -148,8 +148,8 @@
             <translation>Bu işe yaramadı. Hiçbir şey değiştirilmedi.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS düzgün başlamadı</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS düzgün başlamadı</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Başlatılırken iki kez durdu. Bu genellikle son güncelleştirmenin bu bilgisayarla uyumlu olmadığı anlamına gelir. Dosyalarınız güvende.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Wild OS'un nasıl başlayacağını seçin. Dosyalarınız güvende.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Loomra OS'un nasıl başlayacağını seçin. Dosyalarınız güvende.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Diğer seçenekler</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Güvenli mod, Wild OS'u sıfırla, onarım araçları, sorun bildir</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Güvenli mod, Loomra OS'u sıfırla, onarım araçları, sorun bildir</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>Güvenli modda başlatılıyor</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS'u sıfırla</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS'u sıfırla</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>Kaldırılanlar: bu bilgisayardaki her şey, dosyalarınız, uygulamalarınız, hesaplarınız ve Windows modu. Yeni bir disk parolası seçersiniz ve yeni bir kurtarma anahtarı alırsınız.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Yaklaşık 15 dakika sürer ve bilgisayar bir kez yeniden başlar. Bu bilgisayarda tutulan Wild OS kopyasını kullanır, bu yüzden internet olmadan çalışır.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Yaklaşık 15 dakika sürer ve bilgisayar bir kez yeniden başlar. Bu bilgisayarda tutulan Loomra OS kopyasını kullanır, bu yüzden internet olmadan çalışır.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Bu bilgisayardaki tüm dosyalar kalıcı olarak silinir. Bilgisayar yeniden başlar, ardından Wild OS bu bilgisayarda tutulan kopyadan yeniden kurulur.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Bu bilgisayardaki tüm dosyalar kalıcı olarak silinir. Bilgisayar yeniden başlar, ardından Loomra OS bu bilgisayarda tutulan kopyadan yeniden kurulur.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>Tüm diski siler ve şifrelemeyi yeni bir anahtarla yeniden kurar. Bilgisayarı satarken veya başkasına verirken kullanın.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>En az 4 GB bellek gerekir, çünkü disk silinirken Wild OS bellekten çalışır.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>En az 4 GB bellek gerekir, çünkü disk silinirken Loomra OS bellekten çalışır.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>Sıfırla</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>Wild OS'u sıfırlamak için</translation>
+            <source>to reset Loomra OS</source>
+            <translation>Loomra OS'u sıfırlamak için</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Wild OS sıfırlanıyor. Bu yaklaşık 15 dakika sürer.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Loomra OS sıfırlanıyor. Bu yaklaşık 15 dakika sürer.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>Başlangıç seçeneklerine dön</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS bellekten çalışıyor, bu yüzden disk silinebilir. Yükleyici sonra açılır: diski seçin, yeni bir disk parolası belirleyin ve yeni kurtarma anahtarını not edin. Bu bilgisayardaki tüm dosyalar silinir.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS bellekten çalışıyor, bu yüzden disk silinebilir. Yükleyici sonra açılır: diski seçin, yeni bir disk parolası belirleyin ve yeni kurtarma anahtarını not edin. Bu bilgisayardaki tüm dosyalar silinir.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Diski sil ve Wild OS'u kur</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Diski sil ve Loomra OS'u kur</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>Hiçbir şeyi kaldırma</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Yeniden başlat ve Wild OS'u olduğu gibi başlat</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Yeniden başlat ve Loomra OS'u olduğu gibi başlat</translation>
         </message>
         <message>
             <source>English (UK)</source>

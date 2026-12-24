@@ -1433,8 +1433,8 @@
             <translation>नाम</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS लैपटॉप</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS लैपटॉप</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>मेरी कीरिंग में सहेजें</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>आपकी कीरिंग आपके Wild OS पासवर्ड से लॉक है, इसलिए सहेजे गए पासवर्ड केवल तब पढ़े जा सकते हैं जब आप साइन इन हों। Windows के स्वीकार करने तक कुछ भी सहेजा नहीं जाता।</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>आपकी कीरिंग आपके Loomra OS पासवर्ड से लॉक है, इसलिए सहेजे गए पासवर्ड केवल तब पढ़े जा सकते हैं जब आप साइन इन हों। Windows के स्वीकार करने तक कुछ भी सहेजा नहीं जाता।</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>मेरी कीरिंग में सहेजें</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>आपकी कीरिंग आपके Wild OS पासवर्ड से लॉक है, इसलिए सहेजे गए पासवर्ड केवल तब पढ़े जा सकते हैं जब आप साइन इन हों। सर्वर के स्वीकार करने तक कुछ भी सहेजा नहीं जाता।</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>आपकी कीरिंग आपके Loomra OS पासवर्ड से लॉक है, इसलिए सहेजे गए पासवर्ड केवल तब पढ़े जा सकते हैं जब आप साइन इन हों। सर्वर के स्वीकार करने तक कुछ भी सहेजा नहीं जाता।</translation>
         </message>
         <message>
             <source>Cancel</source>

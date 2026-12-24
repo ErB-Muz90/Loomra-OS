@@ -4,20 +4,20 @@ wildos-shell (0.1.115) trixie; urgency=medium
     PhoneIcon and ArrangeIcon, so the taskbar's own corner icons can be
     hidden from Settings (#281).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:20:00 +0000
 
 wildos-shell (0.1.114) trixie; urgency=medium
 
   * The screen saver's clock follows the date format and the 12 or
     24-hour clock chosen in Settings (#279).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:38:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:38:01 +0000
 
 wildos-shell (0.1.113) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
 
 wildos-shell (0.1.112) trixie; urgency=medium
 
@@ -27,18 +27,18 @@ wildos-shell (0.1.112) trixie; urgency=medium
     it show for longer. KWin now keeps that window fully transparent for
     as long as it is drawn and lets it go at once (org.wildos.unseendraw).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:21:13 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:21:13 +0000
 
 wildos-shell (0.1.111) trixie; urgency=medium
 
   * Windows apps in Windows mode get the same round corners as every other
-    window (#257): all four corners at the Wild OS radius, with no edge or
+    window (#257): all four corners at the Loomra OS radius, with no edge or
     shadow since they have no decoration, and square again when maximised,
     snapped or full screen. Only windows wildos-rdp marks as solid are
     rounded, so menus, tooltips, splash screens and the loading window are
     left as they are.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
 
 wildos-shell (0.1.110) trixie; urgency=medium
 
@@ -52,14 +52,14 @@ wildos-shell (0.1.110) trixie; urgency=medium
     the same actions as the corners. An edge fires only while the pointer
     keeps pushing against it, so it never fires while you click the taskbar.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:34:16 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:34:16 +0000
 
 wildos-shell (0.1.109) trixie; urgency=medium
 
   * Start's hidden first draw at sign-in slides out again as before: drawing
     it without the slide made it easier to see (#267). The real fix follows.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:45:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:45:23 +0000
 
 wildos-shell (0.1.108) trixie; urgency=medium
 
@@ -68,7 +68,7 @@ wildos-shell (0.1.108) trixie; urgency=medium
     slid out over 150 ms as it closed while the splash was already fading.
     That unseen draw now shows and goes without the slide.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:07 +0000
 
 wildos-shell (0.1.107) trixie; urgency=medium
 
@@ -77,7 +77,7 @@ wildos-shell (0.1.107) trixie; urgency=medium
     graphics driver trial no longer takes a working NVIDIA desktop for a
     black screen (#264).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
 
 wildos-shell (0.1.106) trixie; urgency=medium
 
@@ -87,7 +87,7 @@ wildos-shell (0.1.106) trixie; urgency=medium
     ones open now, so after any kind of shutdown only the apps that were
     open at the end come back.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:20:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:20:44 +0000
 
 wildos-shell (0.1.105) trixie; urgency=medium
 
@@ -98,7 +98,7 @@ wildos-shell (0.1.105) trixie; urgency=medium
     until it was closed; a file that cannot be opened says why in a
     notification.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:29:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:29:31 +0000
 
 wildos-shell (0.1.104) trixie; urgency=medium
 
@@ -107,7 +107,7 @@ wildos-shell (0.1.104) trixie; urgency=medium
     the screen's edge have no resize band, which would lie on the next
     screen or on the taskbar.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:02:28 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:02:28 +0000
 
 wildos-shell (0.1.103) trixie; urgency=medium
 
@@ -124,7 +124,7 @@ wildos-shell (0.1.103) trixie; urgency=medium
     there unseen, and the first key just stopped it. The same kept the
     screen saver's wait from bringing it on while the PC was locked.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:30:00 +0000
 
 wildos-shell (0.1.102) trixie; urgency=medium
 
@@ -132,14 +132,14 @@ wildos-shell (0.1.102) trixie; urgency=medium
     middle of the screen while the app opens, instead of taking a place
     in the layout. The app's window joins the layout once it is ready.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:27:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:27:00 +0000
 
 wildos-shell (0.1.101) trixie; urgency=medium
 
   * Arranged desktops take in a window as soon as it can be resized, such
     as a Windows app that has finished loading.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:10:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:10:39 +0000
 
 wildos-shell (0.1.100) trixie; urgency=medium
 
@@ -148,7 +148,7 @@ wildos-shell (0.1.100) trixie; urgency=medium
     twice Standard, and it keeps the size it is let go at. Before, the
     grip only showed on the very edge pixel and a press lost it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:11:29 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:11:29 +0000
 
 wildos-shell (0.1.99) trixie; urgency=medium
 
@@ -156,20 +156,20 @@ wildos-shell (0.1.99) trixie; urgency=medium
     the screen saver comes on as soon as the screen locks, over the lock
     screen, which still asks for the password.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:08:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:08:39 +0000
 
 wildos-shell (0.1.98) trixie; urgency=medium
 
   * Clicking the corner left of Start closes Start again when no window
     is open, instead of opening it a second time.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 14:34:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 14:34:49 +0000
 
 wildos-shell (0.1.97) trixie; urgency=medium
 
   * Windows mode apps join arranged desktops like any other app.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 10:22:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 10:22:01 +0000
 
 wildos-shell (0.1.96) trixie; urgency=medium
 
@@ -181,21 +181,21 @@ wildos-shell (0.1.96) trixie; urgency=medium
   * The scrolling strip runs sideways again, up and down only on a screen
     turned upright.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:20:00 +0000
 
 wildos-shell (0.1.95) trixie; urgency=medium
 
   * On a scrolling strip that runs up and down, three fingers up and down
     go along it; four fingers still open Task view and show the desktop.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:20:00 +0000
 
 wildos-shell (0.1.94) trixie; urgency=medium
 
   * Three fingers sideways on a touchpad go along a scrolling strip, one
     column for each step, instead of switching apps there.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:00:00 +0000
 
 wildos-shell (0.1.93) trixie; urgency=medium
 
@@ -204,7 +204,7 @@ wildos-shell (0.1.93) trixie; urgency=medium
   * On an arranged desktop, dragging a window to the left or right edge of
     the screen puts it at that end of the layout instead of snapping it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
 
 wildos-shell (0.1.92) trixie; urgency=medium
 
@@ -215,22 +215,22 @@ wildos-shell (0.1.92) trixie; urgency=medium
     whole screen. Dropping a window on the top or bottom of another stacks
     the two in one column.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
 
 wildos-shell (0.1.91) trixie; urgency=medium
 
   * Windows key + Shift + Space shows the layout's picture and the desktop
-    in the Wild OS message. The taskbar and Quick Settings can follow and
+    in the Loomra OS message. The taskbar and Quick Settings can follow and
     change each desktop's layout, and the snap layouts flyout can arrange
     the whole desktop.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
 
 wildos-shell (0.1.90) trixie; urgency=medium
 
   * Better Finnish, French and Arabic wording for arranged windows.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:40:00 +0000
 
 wildos-shell (0.1.89) trixie; urgency=medium
 
@@ -238,40 +238,40 @@ wildos-shell (0.1.89) trixie; urgency=medium
     Space steps each desktop through Main and side, Columns, Centre focus,
     Stacked, One at a time and Grid, then back to arranging by hand.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:00:00 +0000
 
 wildos-shell (0.1.88) trixie; urgency=medium
 
   * The taskbar follows two new switches in Settings > Personalisation >
     Taskbar: Show Task view and Show the line before your apps.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
 
 wildos-shell (0.1.87) trixie; urgency=medium
 
   * With Start at the left end of the taskbar, clicking the gap between it
     and the screen edge opens Start, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:40:00 +0000
 
 wildos-shell (0.1.86) trixie; urgency=medium
 
   * Translations for the new wording in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
 
 wildos-shell (0.1.85) trixie; urgency=medium
 
   * The link starts at sign-in when only PCs are linked.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
 
 wildos-shell (0.1.84) trixie; urgency=medium
 
   * The wallpaper still shows if it is changed after an update and before
     signing out again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:00:00 +0000
 
 wildos-shell (0.1.83) trixie; urgency=medium
 
@@ -280,14 +280,14 @@ wildos-shell (0.1.83) trixie; urgency=medium
     the screen, held once in memory and once on the graphics card: 73 MB of
     each at 225% on a 4K screen, now 37.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 21:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 21:00:00 +0000
 
 wildos-shell (0.1.82) trixie; urgency=medium
 
   * The taskbar knows whether Save memory is on, so Start and quick
     settings can wait for their first click under it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 19:00:00 +0000
 
 wildos-shell (0.1.81) trixie; urgency=medium
 
@@ -298,21 +298,21 @@ wildos-shell (0.1.81) trixie; urgency=medium
     Win+Shift+Down undoes it, Win+Ctrl+D adds a desktop and Win+Ctrl+F4
     closes the one in use, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
 
 wildos-shell (0.1.80) trixie; urgency=medium
 
   * The keyboard and typing method list behind the taskbar's input
     indicator, with each one's short language and country.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
 
 wildos-shell (0.1.78) trixie; urgency=medium
 
   * A display plugged in gets its own taskbar when the taskbar is shown on
     all displays.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:05:00 +0000
 
 wildos-shell (0.1.77) trixie; urgency=medium
 
@@ -320,59 +320,59 @@ wildos-shell (0.1.77) trixie; urgency=medium
     button, so a middle click opens a link in a new tab or closes a tab
     instead of starting autoscroll.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:00:00 +0000
 
 wildos-shell (0.1.76) trixie; urgency=medium
 
   * The screen saver also comes on while the PC is locked, after the same
     wait, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 17:30:00 +0000
 
 wildos-shell (0.1.75) trixie; urgency=medium
 
   * Screen savers drawn with shaders (Aurora, Mist, Hive, Warp, Matrix,
-    Wild OS) show on NVIDIA instead of a blank screen: their shaders are
+    Loomra OS) show on NVIDIA instead of a blank screen: their shaders are
     built for GLSL 1.30 and 1.40 as well.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 14:31:09 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 14:31:09 +0000
 
 wildos-shell (0.1.74) trixie; urgency=medium
 
-  * Screen savers: Wallpapers, Wild OS, Aurora, Mist, Matrix, Hive, Warp,
+  * Screen savers: Wallpapers, Loomra OS, Aurora, Mist, Matrix, Hive, Warp,
     your own pictures and a blank screen. KWin draws them on every
     screen after the time chosen in Settings, never over a video or a
     game, and can ask for the password when you come back.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 12:00:00 +0000
 
 wildos-shell (0.1.73) trixie; urgency=medium
 
   * The keyboard light turns off by itself while a video or music plays in
     the browser too: it goes by typing and the pointer alone, in KWin.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 21:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 21:30:00 +0000
 
 wildos-shell (0.1.72) trixie; urgency=medium
 
   * The keyboard light turns off after the wait set in Settings. It never did:
     its timer ran where key presses could not be seen.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 20:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 20:15:00 +0000
 
 wildos-shell (0.1.71) trixie; urgency=medium
 
   * The keyboard pop-up names the new typing methods (Chinese, Japanese,
     Korean, Bangla, Hindi and others).
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 18:30:00 +0000
 
 wildos-shell (0.1.70) trixie; urgency=medium
 
   * The taskbar learns how long each app usually takes to open, from its
     last five starts, so it can tell when a start is slower than usual.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
 
 wildos-shell (0.1.69) trixie; urgency=medium
 
@@ -394,7 +394,7 @@ wildos-shell (0.1.69) trixie; urgency=medium
     Win+Alt+D the calendar.
   * The calendar and notifications slide in from the side again, and a maximised window no longer keeps forcing blur behind it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-shell (0.1.68) trixie; urgency=medium
 
@@ -402,7 +402,7 @@ wildos-shell (0.1.68) trixie; urgency=medium
     instead of waiting off screen, and nothing shows at the screen's edge
     while they wait.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:20:00 +0000
 
 wildos-shell (0.1.67) trixie; urgency=medium
 
@@ -410,14 +410,14 @@ wildos-shell (0.1.67) trixie; urgency=medium
     apps keep the middle mouse button for panning; pressing the wheel down
     autoscrolls only in apps that do not use it themselves.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:00:00 +0000
 
 wildos-shell (0.1.65) trixie; urgency=medium
 
   * Tapping Shift five times in a game no longer brings up the Sticky Keys
     prompt and takes the keyboard away from it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:25:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:25:23 +0000
 
 wildos-shell (0.1.64) trixie; urgency=medium
 
@@ -426,7 +426,7 @@ wildos-shell (0.1.64) trixie; urgency=medium
     or hold the wheel and let go to stop. Browsers, LibreOffice, terminals
     and games keep the middle button for themselves.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:38:09 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:38:09 +0000
 
 wildos-shell (0.1.63) trixie; urgency=medium
 
@@ -441,7 +441,7 @@ wildos-shell (0.1.63) trixie; urgency=medium
     window; Super+Shift+D docks or floats the window in use. Dragging a
     gap resizes just the two windows beside it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:25:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:25:39 +0000
 
 wildos-shell (0.1.62) trixie; urgency=medium
 
@@ -453,27 +453,27 @@ wildos-shell (0.1.62) trixie; urgency=medium
     grows it back out, keeping its shape, and maximising and restoring
     down glide quickly, as on Windows 11.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:23:41 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:23:41 +0000
 
 wildos-shell (0.1.60) trixie; urgency=medium
 
   * The calendar and notifications slide in together as one panel.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:05:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:05:32 +0000
 
 wildos-shell (0.1.59) trixie; urgency=medium
 
   * A taskbar on the left or right no longer freezes with plasmashell at
     full CPU when Windows mode's chip is on it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:19:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:19:45 +0000
 
 wildos-shell (0.1.58) trixie; urgency=medium
 
   * The clock's calendar and notifications slide in from the side of the
     screen together, as on Windows 11.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 20:16:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 20:16:05 +0000
 
 wildos-shell (0.1.57) trixie; urgency=medium
 
@@ -481,7 +481,7 @@ wildos-shell (0.1.57) trixie; urgency=medium
     back half a minute after they close, about 100 MB on a 4K screen. Line
     icons are drawn again when a popup next opens.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:02:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:02:49 +0000
 
 wildos-shell (0.1.56) trixie; urgency=medium
 
@@ -491,47 +491,47 @@ wildos-shell (0.1.56) trixie; urgency=medium
     a group the way back out shows at the left of the taskbar. The layout
     follows the room left by the taskbar and edge widgets as they change.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:15:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:15:35 +0000
 
 wildos-shell (0.1.55) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-shell (0.1.54) trixie; urgency=medium
 
   * Groundwork for something new.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
 
 wildos-shell (0.1.53) trixie; urgency=medium
 
   * With the taskbar on the left or right, Windows mode's chip sits under
     Task view, so Start is first on the bar.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:34:02 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:34:02 +0000
 
 wildos-shell (0.1.52) trixie; urgency=medium
 
   * On the left or right the taskbar keeps a gap at its top and bottom in
     proportion to its size, as the bottom bar does at its ends.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:00:00 +0000
 
 wildos-shell (0.1.51) trixie; urgency=medium
 
   * KWin tells plasmashell when an auto-hiding taskbar slides in or out
     (org.wildos.taskbarreveal), so notification banners can move with it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 11:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 11:45:00 +0000
 
 wildos-shell (0.1.50) trixie; urgency=medium
 
   * The taskbar menu's Where it sits in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:20:00 +0000
 
 wildos-shell (0.1.49) trixie; urgency=medium
 
@@ -542,7 +542,7 @@ wildos-shell (0.1.49) trixie; urgency=medium
     at its foot, and pop-ups open beside it, 14 px off the bar and the
     screen edges. The clock's flyout slides in from the bar's side.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:00:00 +0000
 
 wildos-shell (0.1.48) trixie; urgency=medium
 
@@ -553,7 +553,7 @@ wildos-shell (0.1.48) trixie; urgency=medium
     windows take up or give back the room, on every display, docked or
     floating. It can also drop a size while open apps don't fit.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 22:00:00 +0000
 
 wildos-shell (0.1.47) trixie; urgency=medium
 
@@ -567,7 +567,7 @@ wildos-shell (0.1.47) trixie; urgency=medium
     quarter, or move to another screen, instead of jumping (a KWin effect,
     snapglide).
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
 
 wildos-shell (0.1.46) trixie; urgency=medium
 
@@ -577,7 +577,7 @@ wildos-shell (0.1.46) trixie; urgency=medium
   * The resize band outside a window's sides and bottom is 12 px, up from 8,
     so the edge is easier to catch.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 19:57:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 19:57:26 +0000
 
 wildos-shell (0.1.45) trixie; urgency=medium
 
@@ -585,48 +585,48 @@ wildos-shell (0.1.45) trixie; urgency=medium
     off when they are on, as on Windows (a KWin plugin that only watches
     the keys).
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 13:44:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 13:44:40 +0000
 
 wildos-shell (0.1.44) trixie; urgency=medium
 
   * KeyboardName: the name of the keyboard Win+Space chose, Vietnamese
     (Telex) or (VNI) where Lotus sits on a US layout.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 12:24:30 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 12:24:30 +0000
 
 wildos-shell (0.1.43) trixie; urgency=medium
 
   * The top bar accepts a Taskbar look.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 07:57:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 07:57:55 +0000
 
 wildos-shell (0.1.42) trixie; urgency=medium
 
   * Task Manager and Taskbar settings, from the taskbar's right-click
     menu, open in front instead of only lighting up their taskbar button.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 18:29:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 18:29:48 +0000
 
 wildos-shell (0.1.41) trixie; urgency=medium
 
   * Start and the other popups no longer rebuild their window after being
     closed for half a minute, which left some icons undrawn.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 15:54:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 15:54:57 +0000
 
 wildos-shell (0.1.40) trixie; urgency=medium
 
   * Disk space and activity for the top bar read directly, as ksystemstats
     reports nothing for an encrypted system drive.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 12:53:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 12:53:54 +0000
 
 wildos-shell (0.1.39) trixie; urgency=medium
 
   * Graphics use for cards ksystemstats has no sensors for, Intel's built-in
     graphics among them, read from what the driver reports for each app.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 12:16:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 12:16:05 +0000
 
 wildos-shell (0.1.38) trixie; urgency=medium
 
@@ -634,26 +634,26 @@ wildos-shell (0.1.38) trixie; urgency=medium
     graphics memory half a minute after they close, about 100 MB on a
     4K screen.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 10:24:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 10:24:11 +0000
 
 wildos-shell (0.1.37) trixie; urgency=medium
 
   * The top bar reads an NVIDIA card through its driver's own library, so
     graphics use, temperature and speed show without nvidia-smi.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 14:33:16 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 14:33:16 +0000
 
 wildos-shell (0.1.36) trixie; urgency=medium
 
   * The top bar casts its soft shadow on the desktop, red in Overclock.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:37:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:37:24 +0000
 
 wildos-shell (0.1.35) trixie; urgency=medium
 
   * Supports the new top bar: its panel, settings and the blur behind it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:11:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:11:45 +0000
 
 wildos-shell (0.1.34) trixie; urgency=medium
 
@@ -662,7 +662,7 @@ wildos-shell (0.1.34) trixie; urgency=medium
   * The taskbar underglow also works on the floating taskbar, one glow
     along the top of each pill.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 14:05:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 14:05:57 +0000
 
 wildos-shell (0.1.33) trixie; urgency=medium
 
@@ -670,21 +670,21 @@ wildos-shell (0.1.33) trixie; urgency=medium
     and upload in orange. Widgets added since build 919 switch over by
     themselves.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 08:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 08:50:00 +0000
 
 wildos-shell (0.1.32) trixie; urgency=medium
 
   * Network Speed on the taskbar labels its figures with down and up
     arrows.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:46:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:46:21 +0000
 
 wildos-shell (0.1.31) trixie; urgency=medium
 
   * Network Speed and Disk Activity widgets added to the taskbar show
     their figures as text instead of a faint line graph.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:32:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:32:12 +0000
 
 wildos-shell (0.1.30) trixie; urgency=medium
 
@@ -692,14 +692,14 @@ wildos-shell (0.1.30) trixie; urgency=medium
     the version these effects were built for until a matching update is
     published, so an update run never fails on a newer KWin.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:30:00 +0000
 
 wildos-shell (0.1.29) trixie; urgency=medium
 
   * Built for Debian's KWin update (6.3.6-1+deb13u1), so it installs
     alongside it.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:00:00 +0000
 
 wildos-shell (0.1.28) trixie; urgency=medium
 
@@ -707,7 +707,7 @@ wildos-shell (0.1.28) trixie; urgency=medium
     line faces the desktop, and floating panels keep their gap from the
     screen's edge.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 18:00:00 +0000
 
 wildos-shell (0.1.27) trixie; urgency=medium
 
@@ -715,7 +715,7 @@ wildos-shell (0.1.27) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-shell (0.1.26) trixie; urgency=medium
 
@@ -723,7 +723,7 @@ wildos-shell (0.1.26) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-shell (0.1.25) trixie; urgency=medium
 
@@ -731,27 +731,27 @@ wildos-shell (0.1.25) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-shell (0.1.24) trixie; urgency=medium
 
   * The band just outside a window that resizes it is a little wider.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
 
 wildos-shell (0.1.23) trixie; urgency=medium
 
   * A maximised window no longer has a resize band along its edges, which
     on two screens lay over the edge of the next screen.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 17:30:00 +0000
 
 wildos-shell (0.1.22) trixie; urgency=medium
 
   * A window is easier to resize: the pointer catches it from just outside
     its left, right and bottom edges, not only on the one-pixel frame.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:50:00 +0000
 
 wildos-shell (0.1.21) trixie; urgency=medium
 
@@ -759,55 +759,55 @@ wildos-shell (0.1.21) trixie; urgency=medium
     closes Start. A right click on the taskbar used to leave it open until
     the Start button was clicked.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 10:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 10:20:00 +0000
 
 wildos-shell (0.1.20) trixie; urgency=medium
 
   * The start-up animation no longer has a KWin effect of its own: the boot
     screen plays on until the desktop takes over, which carries it on.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 18:00:00 +0000
 
 wildos-shell (0.1.19) trixie; urgency=medium
 
   * The start-up animation stays on screen while the desktop takes the
     screen over from it, instead of going black for a moment.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
 
 wildos-shell (0.1.18) trixie; urgency=medium
 
   * Hot corners do nothing on new accounts until one is chosen in Settings.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:23:14 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:23:14 +0000
 
 wildos-shell (0.1.17) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-shell (0.1.16) trixie; urgency=medium
 
   * The desktop is ready a little sooner after signing in.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:08:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:08:15 +0000
 
 wildos-shell (0.1.15) trixie; urgency=medium
 
   * Tells the start-up animation when the taskbar is ready, so it can open
     onto the desktop.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 13:52:18 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 13:52:18 +0000
 
 wildos-shell (0.1.14) trixie; urgency=medium
 
   * Double-clicking the edge of an app that draws its own frame, such as
     Brave, stretches it to the screen's full height or width, as it
-    already did for other windows. Wild OS's own apps ask for the same.
+    already did for other windows. Loomra OS's own apps ask for the same.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:05:00 +0000
 
 wildos-shell (0.1.13) trixie; urgency=medium
 
@@ -815,27 +815,27 @@ wildos-shell (0.1.13) trixie; urgency=medium
     an update. It is drawn once under the sign-in screen, which now waits
     for that and for the taskbar to finish loading (3 seconds at most).
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:10:00 +0000
 
 wildos-shell (0.1.12) trixie; urgency=medium
 
   * Picking an accent colour no longer flashes a darker shadow round the
     windows, and with Blur windows in the background on, no longer makes
     the desktop darker with every pick. Windows now fade to their new
-    colours through a Wild OS effect that mixes the old and new looks in
+    colours through a Loomra OS effect that mixes the old and new looks in
     one pass, in place of KWin's Blend Changes, which laid the old look
     over the new one so their shadows added up. The background blur also
     keeps its own drawing while any such fade runs, rather than blurring
     the fade's snapshot of its own work again.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:50:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:50:46 +0000
 
 wildos-shell (0.1.11) trixie; urgency=medium
 
   * The taskbar can be told whether an app's right-click menu offers End
     task (wildosrc [Taskbar] EndTask), and follows the change at once.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:44:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:44:54 +0000
 
 wildos-shell (0.1.10) trixie; urgency=medium
 
@@ -845,7 +845,7 @@ wildos-shell (0.1.10) trixie; urgency=medium
     worked when the thumb moved too. Pinches of three or more fingers are
     still taken and do nothing.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 09:33:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 09:33:32 +0000
 
 wildos-shell (0.1.9) trixie; urgency=medium
 
@@ -856,7 +856,7 @@ wildos-shell (0.1.9) trixie; urgency=medium
     three-finger drag. Win+D moves from the org.wildos.showdesktop script
     into the same KWin effect.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
 
 wildos-shell (0.1.8) trixie; urgency=medium
 
@@ -872,21 +872,21 @@ wildos-shell (0.1.8) trixie; urgency=medium
     taskbar (org.wildos.Shell on plasmashell), for hot corners and touchpad
     gestures.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:47:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:47:01 +0000
 
 wildos-shell (0.1.7) trixie; urgency=medium
 
   * Alt+F4 on the desktop, or with every window closed, opens the shut
     down screen, as on Windows. On a window it still closes the window.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:40:00 +0000
 
 wildos-shell (0.1.6) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-shell (0.1.5) trixie; urgency=medium
 
@@ -895,22 +895,22 @@ wildos-shell (0.1.5) trixie; urgency=medium
     full screen window, while locked or with the screen off, in battery
     saver, and when animations are off.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 17:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 17:50:00 +0000
 
 wildos-shell (0.1.4) trixie; urgency=medium
 
   * The taskbar underglow waits for the desktop to fade in after signing in,
     then fades in itself, instead of showing over the start-up screen.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 15:59:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 15:59:57 +0000
 
 wildos-shell (0.1.3) trixie; urgency=medium
 
   * The close button's hover fills the square corner of a maximised
     window, as on Windows 11, for title bar themes with a
-    close-maximized.svg (Wild OS's, from wildos-branding 0.1.7).
+    close-maximized.svg (Loomra OS's, from wildos-branding 0.1.7).
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 15:54:41 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 15:54:41 +0000
 
 wildos-shell (0.1.2) trixie; urgency=medium
 
@@ -922,17 +922,17 @@ wildos-shell (0.1.2) trixie; urgency=medium
     the background, and can leave out maximised windows and windows that
     fill the screen.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 22:47:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 22:47:59 +0000
 
 wildos-shell (0.1.1) trixie; urgency=medium
 
   * Settings > Accessibility can outline every window, with a thick accent ring
     round the one in use, and blur and dim every window but the one in use.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 08:10:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 08:10:42 +0000
 
 wildos-shell (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

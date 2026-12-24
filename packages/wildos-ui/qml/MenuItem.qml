@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Templates as T
 
-// One row of a Wild OS menu (MenusShell.dc, MenusApps.dc): 34px, radius 7,
+// One row of a Loomra OS menu (MenusShell.dc, MenusApps.dc): 34px, radius 7,
 // a 16px line icon (or theme icon) centred in an 18px column 10px in, 13px
 // text 10px after it, the shortcut in 12px muted text on the right, a
 // chevron for a submenu. A ticked row with no icon shows its tick in the

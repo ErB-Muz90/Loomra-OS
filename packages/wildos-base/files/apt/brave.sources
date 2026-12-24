@@ -1,4 +1,4 @@
-# Brave, from Brave's own repository. Wild OS keeps its own copy of Brave's
+# Brave, from Brave's own repository. Loomra OS keeps its own copy of Brave's
 # key, so Brave updates, and can be installed again after it was removed,
 # whether or not Brave's brave-keyring package is there.
 Types: deb

@@ -12,7 +12,7 @@ class QTcpServer;
 class QTcpSocket;
 
 // "Sign in with Microsoft" for Outlook.com, Hotmail, Live and Microsoft 365,
-// through Wild OS Mail's own app in Microsoft Entra. Microsoft's sign-in
+// through Loomra OS Mail's own app in Microsoft Entra. Microsoft's sign-in
 // page opens in the browser; when the person has signed in, Microsoft sends
 // the browser to http://localhost on a port Mail listens on for that one
 // answer, and Mail trades the code in it for a refresh token. One sign-in
@@ -51,7 +51,7 @@ public:
     // and the person has to sign in again to allow it.
     static bool settingsToken(const QString &refreshToken, QString *token, QString *error, bool *consent);
 
-    // Wild OS Mail's app in Microsoft Entra, which evolution-data-server is
+    // Loomra OS Mail's app in Microsoft Entra, which evolution-data-server is
     // told to use in place of Evolution's.
     static QString clientId();
     static QString redirectUri();

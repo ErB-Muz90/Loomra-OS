@@ -8,8 +8,8 @@
             <translation>Izveidojiet savu kontu</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Šis konts atrodas tikai šajā datorā. Wild OS nekad neprasa pierakstīties tiešsaistē.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Šis konts atrodas tikai šajā datorā. Loomra OS nekad neprasa pierakstīties tiešsaistē.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Pārnesiet savus failus</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Mēs atradām Windows šajā datorā. Izvēlieties, ko kopēt uz Wild OS. Sistēmā Windows nekas netiek noņemts.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Mēs atradām Windows šajā datorā. Izvēlieties, ko kopēt uz Loomra OS. Sistēmā Windows nekas netiek noņemts.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS nevarēja piekļūt savam iestatīšanas pakalpojumam. Restartējiet datoru, lai mēģinātu vēlreiz.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS nevarēja piekļūt savam iestatīšanas pakalpojumam. Restartējiet datoru, lai mēģinātu vēlreiz.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metriskā sistēma</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS nevarēja iestatīt laika joslu. Varat to iestatīt vēlāk sadaļā Iestatījumi &gt; Laiks un valoda.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS nevarēja iestatīt laika joslu. Varat to iestatīt vēlāk sadaļā Iestatījumi &gt; Laiks un valoda.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Jūsu faili netika nokopēti no Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nevarēja vēlreiz atvērt Windows disku. Nokopējiet tos, izmantojot Faili; sistēmā Windows nekas netika mainīts.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS nevarēja vēlreiz atvērt Windows disku. Nokopējiet tos, izmantojot Faili; sistēmā Windows nekas netika mainīts.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS nezina, kur to iegūt.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS nezina, kur to iegūt.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Kā Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nevarēja piekļūt uzdevumjoslai, tāpēc tās izkārtojumu pašlaik nevar mainīt. Varat to mainīt vēlāk sadaļā Iestatījumi &gt; Personalizēšana &gt; Uzdevumjosla.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS nevarēja piekļūt uzdevumjoslai, tāpēc tās izkārtojumu pašlaik nevar mainīt. Varat to mainīt vēlāk sadaļā Iestatījumi &gt; Personalizēšana &gt; Uzdevumjosla.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Jūsu Windows programmas</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Laipni lūdzam Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Laipni lūdzam Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS nevarēja pabeigt iestatīšanu. Restartējiet datoru, lai mēģinātu vēlreiz.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS nevarēja pabeigt iestatīšanu. Restartējiet datoru, lai mēģinātu vēlreiz.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Lai to mainītu, nepieciešama administratora parole, un tā netika ievadīta.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS to nevarēja mainīt. Mēģiniet vēlreiz sadaļā Iestatījumi.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS to nevarēja mainīt. Mēģiniet vēlreiz sadaļā Iestatījumi.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Savienoties ar Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS nepieciešams internets, lai iegūtu drošības atjauninājumus un iestatītu Windows programmas.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS nepieciešams internets, lai iegūtu drošības atjauninājumus un iestatītu Windows programmas.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Šis tīkls tagad ir ārpus darbības zonas.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS nevarēja savienoties ar šo tīklu.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS nevarēja savienoties ar šo tīklu.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Ieteicamie</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Aptuveni %1. Iestatās pati fonā: %2. Wild OS varat izmantot uzreiz.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Aptuveni %1. Iestatās pati fonā: %2. Loomra OS varat izmantot uzreiz.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Lokālais disks</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Windows šajā datorā ir šifrēts ar BitLocker, tāpēc Wild OS nevar nolasīt jūsu failus no tā. Tā vietā nokopējiet tos uz USB disku no Windows.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Windows šajā datorā ir šifrēts ar BitLocker, tāpēc Loomra OS nevar nolasīt jūsu failus no tā. Tā vietā nokopējiet tos uz USB disku no Windows.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Jūsu grāmatzīmes un vēsture pēc brīža būs gatavas pārlūkā Brave.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Notiek kopēšana: %1, %2. Kamēr tā notiek, varat sākt lietot Wild OS.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Notiek kopēšana: %1, %2. Kamēr tā notiek, varat sākt lietot Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Jauns instalētājs no izstrādātājiem, iestatīts ar Windows lietotņu atbalstu</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Tā Wild OS versija no Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Tā Loomra OS versija no Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Jau ir Wild OS</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Jau ir Loomra OS</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Atveriet tās Windows instalētāju sistēmā Wild OS, lai to iestatītu</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Atveriet tās Windows instalētāju sistēmā Loomra OS, lai to iestatītu</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS šo vēl nav izmēģinājis</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS šo vēl nav izmēģinājis</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS šo vēl nav izmēģinājis</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS šo vēl nav izmēģinājis</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 jūsu Windows diskā ir produkta atslēga, kas beidzas ar %2. Windows režīms to izmantos un pabeigs iestatīšanu vēlāk fonā. Microsoft apstiprina licenci, kad Windows režīms startē pirmo reizi.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows režīmam nepieciešama Windows licence, un Wild OS to neatrada šajā datorā vai tā Windows diskā. Nekas netika iestatīts.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows režīmam nepieciešama Windows licence, un Loomra OS to neatrada šajā datorā vai tā Windows diskā. Nekas netika iestatīts.</translation>
         </message>
     </context>
 </TS>

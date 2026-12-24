@@ -2,8 +2,8 @@
 <!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
 
   <!-- Mapping a network drive needs no administrator, as on Windows: the
        helper only mounts a share at a folder in the asking person's own

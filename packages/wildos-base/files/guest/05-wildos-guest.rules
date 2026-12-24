@@ -2,7 +2,7 @@
 // use Wi-Fi and the networks already set up, and plug in a USB stick, and
 // nothing else that asks the system. Everything else is refused outright,
 // so no administrator password prompt even comes up. Being a list of what
-// is allowed, anything added to Wild OS later is refused for the guest too.
+// is allowed, anything added to Loomra OS later is refused for the guest too.
 polkit.addRule(function(action, subject) {
     if (subject.user !== "guest") {
         return polkit.Result.NOT_HANDLED;

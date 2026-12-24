@@ -106,7 +106,7 @@ Item {
     property bool done: false
     // Decode the photo at the size it is shown, grown 1.18 times at most,
     // rather than at its full 4K: decoding it twice at full size held up the
-    // first frame. Wild OS photos are 16:9.
+    // first frame. Loomra OS photos are 16:9.
     readonly property int photoDecodeWidth: Math.ceil(1.18 * Math.max(screenW, screenH * 16 / 9))
     readonly property string assets: "file:///usr/share/plymouth/themes/wildos/"
 
@@ -348,7 +348,7 @@ Item {
         opacity: handoff.reducedMotion ? 0 : handoff.lightWait * (1 - handoff.fin(handoff.k.lightOff))
     }
 
-    // "Wild OS" stays through the wait; after unlocking there is no name.
+    // "Loomra OS" stays through the wait; after unlocking there is no name.
     Placed {
         source: handoff.active && !handoff.afterUnlock ? handoff.dir + "word-40.png" : ""
         ax: -150

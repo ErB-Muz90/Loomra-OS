@@ -1433,8 +1433,8 @@
             <translation>名前</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS ノート PC</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS ノート PC</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>キーリングに保存</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>キーリングは Wild OS のパスワードでロックされているため、保存したパスワードはサインイン中にのみ読み取れます。Windows に受け入れられるまで、何も保存されません。</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>キーリングは Loomra OS のパスワードでロックされているため、保存したパスワードはサインイン中にのみ読み取れます。Windows に受け入れられるまで、何も保存されません。</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>キーリングに保存</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>キーリングは Wild OS のパスワードでロックされているため、保存したパスワードはサインイン中にのみ読み取れます。サーバーに受け入れられるまで、何も保存されません。</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>キーリングは Loomra OS のパスワードでロックされているため、保存したパスワードはサインイン中にのみ読み取れます。サーバーに受け入れられるまで、何も保存されません。</translation>
         </message>
         <message>
             <source>Cancel</source>

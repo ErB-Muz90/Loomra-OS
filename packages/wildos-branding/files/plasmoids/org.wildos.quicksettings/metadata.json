@@ -4,7 +4,7 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             }
         ],
         "Category": "System Information",
@@ -15,7 +15,7 @@
         "License": "GPL-3.0-or-later",
         "Name": "Quick settings",
         "Version": "1.0.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }

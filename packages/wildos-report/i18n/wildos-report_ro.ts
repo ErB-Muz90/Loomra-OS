@@ -308,8 +308,8 @@
             <translation>Recomandate</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Deschide pagina de probleme Wild OS cu titlul și descrierea completate. Raportul este salvat în Descărcări, gata de tras. Necesită un cont GitHub gratuit.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Deschide pagina de probleme Loomra OS cu titlul și descrierea completate. Raportul este salvat în Descărcări, gata de tras. Necesită un cont GitHub gratuit.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Copiere doar a descrierii</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Doar cuvintele dvs. și versiunea Wild OS. Fără jurnale sau detalii despre acest PC.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Doar cuvintele dvs. și versiunea Loomra OS. Fără jurnale sau detalii despre acest PC.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Ce s-a întâmplat?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Care parte din Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Care parte din Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Despre acest PC</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Versiunea Wild OS, modelul PC-ului, grafica și memoria</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Versiunea Loomra OS, modelul PC-ului, grafica și memoria</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, modelul PC-ului, grafica și memoria</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, modelul PC-ului, grafica și memoria</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

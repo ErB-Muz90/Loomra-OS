@@ -1433,8 +1433,8 @@
             <translation>Nom</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Portàtil Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Portàtil Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Desa al meu clauer</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>El clauer està bloquejat amb la contrasenya de Wild OS, de manera que les contrasenyes desades només es poden llegir mentre tens la sessió iniciada. No es desa res fins que el Windows ho accepta.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>El clauer està bloquejat amb la contrasenya de Loomra OS, de manera que les contrasenyes desades només es poden llegir mentre tens la sessió iniciada. No es desa res fins que el Windows ho accepta.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Desa al meu clauer</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>El clauer està bloquejat amb la contrasenya de Wild OS, de manera que les contrasenyes desades només es poden llegir mentre tens la sessió iniciada. No es desa res fins que el servidor ho accepta.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>El clauer està bloquejat amb la contrasenya de Loomra OS, de manera que les contrasenyes desades només es poden llegir mentre tens la sessió iniciada. No es desa res fins que el servidor ho accepta.</translation>
         </message>
         <message>
             <source>Cancel</source>

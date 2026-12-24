@@ -1,4 +1,4 @@
-Description: Wild OS status bars for Write and Tables
+Description: Loomra OS status bars for Write and Tables
  The status bars as on the design boards. Write shows the page, the word
  and character count, the paragraph style at the cursor (a new field) and
  the language, packed on the left, and the zoom on the right. Tables shows
@@ -6,7 +6,7 @@ Description: Wild OS status bars for Write and Tables
  the sum first and set apart by space rather than semicolons, and the
  zoom on the right. In English the paragraph style field uses the style
  gallery's short names (Body text, Quote).
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/sc/source/ui/view/tabvwsha.cxx
@@ -73,7 +73,7 @@ Forwarded: not-needed
                                                  const SfxPoolItem* pState) override;
  };
  
-+/** Wild OS: the paragraph style at the cursor, in English by the names
++/** Loomra OS: the paragraph style at the cursor, in English by the names
 +    of the style gallery's cards. */
 +class SwParaStyleStatusBarControl final : public SfxStatusBarControl
 +{

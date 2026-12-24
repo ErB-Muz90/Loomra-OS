@@ -170,8 +170,8 @@
             <translation>சாண்ட்பாக்ஸ் இல்லாமல் இயங்குகிறது</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 உங்கள் கணினியில் உள்ள எந்த நிரலையும் போலவே இயங்குகிறது, எனவே உங்கள் எந்தக் கோப்பையும் திறக்க முடியும். இது Wild OS இன் மற்ற பகுதியுடன் சேர்ந்து புதுப்பிக்கப்படுகிறது.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 உங்கள் கணினியில் உள்ள எந்த நிரலையும் போலவே இயங்குகிறது, எனவே உங்கள் எந்தக் கோப்பையும் திறக்க முடியும். இது Loomra OS இன் மற்ற பகுதியுடன் சேர்ந்து புதுப்பிக்கப்படுகிறது.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>சாண்ட்பாக்ஸ் செய்யப்பட்ட பதிப்பை Flathub இலிருந்து நிறுவுகிறது</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Wild OS பதிப்பை Debian இலிருந்து நிறுவுகிறது</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Loomra OS பதிப்பை Debian இலிருந்து நிறுவுகிறது</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>பொதுவாக புதிய வெளியீடு. இது சாண்ட்பாக்ஸில் இயங்குகிறது, எனவே நீங்கள் அனுமதிப்பதை மட்டுமே அணுகும். Wild OS இலிருந்து தனியாகத் தானாகப் புதுப்பிக்கப்படும்.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>பொதுவாக புதிய வெளியீடு. இது சாண்ட்பாக்ஸில் இயங்குகிறது, எனவே நீங்கள் அனுமதிப்பதை மட்டுமே அணுகும். Loomra OS இலிருந்து தனியாகத் தானாகப் புதுப்பிக்கப்படும்.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Wild OS உடன் சோதிக்கப்பட்டு உங்கள் கணினியின் மற்ற பகுதியுடன் புதுப்பிக்கப்படுகிறது. இது சாண்ட்பாக்ஸில் இல்லை, எனவே உங்கள் கணக்கு அணுகக்கூடிய அனைத்தையும் அணுகலாம். பெரும்பாலும் பழைய வெளியீடு.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Loomra OS உடன் சோதிக்கப்பட்டு உங்கள் கணினியின் மற்ற பகுதியுடன் புதுப்பிக்கப்படுகிறது. இது சாண்ட்பாக்ஸில் இல்லை, எனவே உங்கள் கணக்கு அணுகக்கூடிய அனைத்தையும் அணுகலாம். பெரும்பாலும் பழைய வெளியீடு.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>அதற்குப் பதிலாக Wild OS பதிப்பை நிறுவு</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>அதற்குப் பதிலாக Loomra OS பதிப்பை நிறுவு</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>ஒன்றுக்கு மேற்பட்ட முறை நிறுவப்பட்டுள்ளது</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 இந்தக் கணினியில் Wild OS பதிப்பாகவும் Flathub பதிப்பாகவும் உள்ளது. நிறுவல் நீக்கு மூலம் எதை அகற்றுவது என்று தேர்வுசெய்யலாம்.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 இந்தக் கணினியில் Loomra OS பதிப்பாகவும் Flathub பதிப்பாகவும் உள்ளது. நிறுவல் நீக்கு மூலம் எதை அகற்றுவது என்று தேர்வுசெய்யலாம்.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Keep everything you do.</source>
             <translation>Store இல் பார்</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS இலிருந்து அல்ல, சரிபார்க்கப்படவில்லை</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Loomra OS இலிருந்து அல்ல, சரிபார்க்கப்படவில்லை</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store இலிருந்து அல்ல, சரிபார்க்கப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS இந்தத் தொகுப்பை உருவாக்கவில்லை, எதுவும் இதைச் சரிபார்க்கவில்லை. இதை நிறுவினால் அதன் சொந்த அமைப்பு உங்கள் கணினிக்கு முழு அணுகலுடன் இயங்கும், அது நிறுவும் பயன்பாடு உங்கள் எந்தக் கோப்பையும் திறக்க முடியும். தொகுப்பு தன் சொந்தப் புதுப்பிப்பு மூலத்தைச் சேர்க்காவிட்டால் Wild OS இதைப் புதுப்பிக்காது. இது எங்கிருந்து வந்தது என்பதை நம்பினால் மட்டும் நிறுவவும்.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS இந்தத் தொகுப்பை உருவாக்கவில்லை, எதுவும் இதைச் சரிபார்க்கவில்லை. இதை நிறுவினால் அதன் சொந்த அமைப்பு உங்கள் கணினிக்கு முழு அணுகலுடன் இயங்கும், அது நிறுவும் பயன்பாடு உங்கள் எந்தக் கோப்பையும் திறக்க முடியும். தொகுப்பு தன் சொந்தப் புதுப்பிப்பு மூலத்தைச் சேர்க்காவிட்டால் Loomra OS இதைப் புதுப்பிக்காது. இது எங்கிருந்து வந்தது என்பதை நம்பினால் மட்டும் நிறுவவும்.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Keep everything you do.</source>
             <translation>இதற்குத் தேவையான பகுதிகள்</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Wild OS இலிருந்து 1 பகுதியையும் நிறுவும்</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Loomra OS இலிருந்து 1 பகுதியையும் நிறுவும்</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Wild OS இலிருந்து %1 பகுதிகளையும் நிறுவும்</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Loomra OS இலிருந்து %1 பகுதிகளையும் நிறுவும்</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Keep everything you do.</source>
             <translation>பயன்பாட்டின் கையொப்பம் பொருந்தவில்லை, எனவே எதுவும் நிறுவப்படவில்லை. கோப்பு சேதமடைந்திருக்கலாம் அல்லது மாற்றப்பட்டிருக்கலாம்.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>இந்தப் பயன்பாட்டுக்கு Flathub இல் Wild OS ஆல் கண்டுபிடிக்க முடியாத ஒரு பகுதி தேவை, எனவே இதை நிறுவ முடியாது.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>இந்தப் பயன்பாட்டுக்கு Flathub இல் Loomra OS ஆல் கண்டுபிடிக்க முடியாத ஒரு பகுதி தேவை, எனவே இதை நிறுவ முடியாது.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Keep everything you do.</source>
             <translation>இந்தக் கோப்பைப் படிக்க முடியவில்லை. இது சேதமடைந்திருக்கலாம் அல்லது பாதி மட்டுமே பதிவிறக்கப்பட்டிருக்கலாம்.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>இது Wild OS உருவாக்கப்பட்ட Debian க்கு அல்லாமல் Ubuntu அல்லது வேறு அமைப்புக்காக உருவாக்கப்பட்டிருக்கலாம். Store இல் பயன்பாட்டைத் தேடவும், அல்லது இந்தக் கோப்பை நீங்கள் பெற்ற இடத்தில் Flatpak அல்லது Debian பதிப்பைத் தேடவும்.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>இது Loomra OS உருவாக்கப்பட்ட Debian க்கு அல்லாமல் Ubuntu அல்லது வேறு அமைப்புக்காக உருவாக்கப்பட்டிருக்கலாம். Store இல் பயன்பாட்டைத் தேடவும், அல்லது இந்தக் கோப்பை நீங்கள் பெற்ற இடத்தில் Flatpak அல்லது Debian பதிப்பைத் தேடவும்.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Keep everything you do.</source>
             <translation>%1 மற்றும் %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>இதற்கு Wild OS இல் இல்லாத பகுதிகள் தேவை. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>இதற்கு Loomra OS இல் இல்லாத பகுதிகள் தேவை. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>இதற்கு Wild OS இல் இல்லாத %1 தேவை. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>இதற்கு Loomra OS இல் இல்லாத %1 தேவை. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>இந்தத் தொகுப்பு வேறு வகைக் கணினிக்காக உருவாக்கப்பட்டது, எனவே இதில் இயங்காது.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>இது Wild OS இன் வேறொரு பகுதிக்குச் சொந்தமான கோப்புகளை மேலெழுதும், எனவே நிறுவப்படவில்லை.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>இது Loomra OS இன் வேறொரு பகுதிக்குச் சொந்தமான கோப்புகளை மேலெழுதும், எனவே நிறுவப்படவில்லை.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>தொகுப்பின் சொந்த அமைப்பு தோல்வியடைந்தது, எனவே இது பகுதியாக மட்டுமே நிறுவப்பட்டிருக்கலாம். அதை உருவாக்கியவரிடம் புதிய பதிப்பு இருக்கலாம்.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>இந்தக் கோப்பு பயன்பாடுகள் இயங்கும் ஒரு பகுதிக்கானது, பயன்பாடு அல்ல. ஒரு பயன்பாட்டுக்குத் தேவைப்படும்போது Wild OS அவற்றைத் தானாகப் பெறும்.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>இந்தக் கோப்பு பயன்பாடுகள் இயங்கும் ஒரு பகுதிக்கானது, பயன்பாடு அல்ல. ஒரு பயன்பாட்டுக்குத் தேவைப்படும்போது Loomra OS அவற்றைத் தானாகப் பெறும்.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Keep everything you do.</source>
             <translation>இந்தக் கோப்பு இனி அங்கே இல்லை. அது நகர்த்தப்பட்டிருக்கலாம் அல்லது நீக்கப்பட்டிருக்கலாம்.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>தொகுப்புகளை நிறுவும் Wild OS இன் பகுதி இயங்கவில்லை. கணினியை மறுதொடக்கம் செய்து மீண்டும் முயலவும்.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>தொகுப்புகளை நிறுவும் Loomra OS இன் பகுதி இயங்கவில்லை. கணினியை மறுதொடக்கம் செய்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>ஏதோ தவறு நடந்தது. சில நிமிடங்களில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>இது Wild OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதியை மாற்றிவிடும், எனவே நிறுவ முடியாது. அதற்குப் பதிலாக Store இல் பயன்பாட்டைத் தேடுங்கள்.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>இது Loomra OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதியை மாற்றிவிடும், எனவே நிறுவ முடியாது. அதற்குப் பதிலாக Store இல் பயன்பாட்டைத் தேடுங்கள்.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>இது %1 ஐ மாற்றிவிடும், அது Wild OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதி, எனவே நிறுவ முடியாது. அதற்குப் பதிலாக Store இல் பயன்பாட்டைத் தேடுங்கள்.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>இது %1 ஐ மாற்றிவிடும், அது Loomra OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதி, எனவே நிறுவ முடியாது. அதற்குப் பதிலாக Store இல் பயன்பாட்டைத் தேடுங்கள்.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Keep everything you do.</source>
             <translation>உங்கள் கோப்புகள் இருக்கும் இடத்திலேயே இருக்கும். நீங்கள் மீண்டும் நிறுவினால் என்பதற்காக அதன் அமைப்புகளும் இருக்கும்.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>உங்கள் கோப்புகள் இருக்கும் இடத்திலேயே இருக்கும். Wild OS நிர்வாகியின் கடவுச்சொல்லைக் கேட்கும்.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>உங்கள் கோப்புகள் இருக்கும் இடத்திலேயே இருக்கும். Loomra OS நிர்வாகியின் கடவுச்சொல்லைக் கேட்கும்.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Keep everything you do.</source>
             <translation>Flathub பதிப்பு, இந்தக் கணினியில் அனைவருக்கும் நிறுவப்பட்டது</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS பதிப்பு</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS பதிப்பு</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 ஒன்றுக்கு மேற்பட்ட முறை நிறுவப்பட்டுள்ளது. எதை நிறுவல் நீக்குவது என்று தேர்வுசெய்யுங்கள். உங்கள் கோப்புகள் இருக்கும் இடத்திலேயே இருக்கும்.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS நிர்வாகி கடவுச்சொல்லைக் கேட்கும்.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS நிர்வாகி கடவுச்சொல்லைக் கேட்கும்.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Keep everything you do.</source>
             <translation>ஏதோ தவறு நடந்தது. சில நிமிடங்களில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS ஆல் பயன்பாட்டுச் சேவையகங்களை அணுக முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS ஆல் பயன்பாட்டுச் சேவையகங்களை அணுக முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Keep everything you do.</source>
             <translation>ரத்துசெய்யப்பட்டது.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Wild OS இன் மற்ற பகுதிகளுக்கு இந்தப் பயன்பாடு தேவை, எனவே இது இருக்க வேண்டும்.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Loomra OS இன் மற்ற பகுதிகளுக்கு இந்தப் பயன்பாடு தேவை, எனவே இது இருக்க வேண்டும்.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>இந்தப் பயன்பாட்டுக்கு Wild OS இப்போது வழங்க முடியாத பகுதிகள் தேவை. உங்கள் அடுத்த புதுப்பிப்புக்குப் பிறகு மீண்டும் முயலவும்.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>இந்தப் பயன்பாட்டுக்கு Loomra OS இப்போது வழங்க முடியாத பகுதிகள் தேவை. உங்கள் அடுத்த புதுப்பிப்புக்குப் பிறகு மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>இந்தப் பயன்பாட்டை நிறுவினால் Wild OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதி அகற்றப்படும், எனவே நிறுவப்படவில்லை.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>இந்தப் பயன்பாட்டை நிறுவினால் Loomra OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதி அகற்றப்படும், எனவே நிறுவப்படவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Keep everything you do.</source>
             <translation>%1 ஐத் தேடுகிறீர்களா?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>இந்த இலவசப் பயன்பாடுகள் Wild OS இல் அதே வேலையைச் செய்கின்றன.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>இந்த இலவசப் பயன்பாடுகள் Loomra OS இல் அதே வேலையைச் செய்கின்றன.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Keep everything you do.</source>
             <translation>%1 நிறுவப்பட்டது</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Wild OS நிர்வகிக்கிறது</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Loomra OS நிர்வகிக்கிறது</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Keep everything you do.</source>
             <translation>Flathub Beta ஐச் சேர்</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>PPA போன்ற தொகுப்புக் களஞ்சியங்களை இங்கே சேர்க்க முடியாது. அவை Wild OS புதுப்பிக்கப்படுவதைத் தடுக்கலாம்.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>PPA போன்ற தொகுப்புக் களஞ்சியங்களை இங்கே சேர்க்க முடியாது. அவை Loomra OS புதுப்பிக்கப்படுவதைத் தடுக்கலாம்.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Keep everything you do.</source>
             <translation>இதன் கையொப்ப விசை நம்பப்படும், எனவே இதிலிருந்து பயன்பாடுகள் மீண்டும் கேட்காமல் நிறுவப்படும்.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>இங்குள்ள பயன்பாடுகளை Wild OS சரிபார்ப்பதில்லை. நீங்கள் நம்பும் மூலங்களை மட்டும் சேர்க்கவும்.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>இங்குள்ள பயன்பாடுகளை Loomra OS சரிபார்ப்பதில்லை. நீங்கள் நம்பும் மூலங்களை மட்டும் சேர்க்கவும்.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Keep everything you do.</source>
             <translation>உருவாக்கியவர்கள் மற்றும் சமூகத்தின் பயன்பாடுகள், Flathub சரிபார்த்து சாண்ட்பாக்ஸில் இயங்குபவை</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Wild OS, நாங்கள் உருவாக்கும் பயன்பாடுகள் மற்றும் அவற்றின் புதுப்பிப்புகள்</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Loomra OS, நாங்கள் உருவாக்கும் பயன்பாடுகள் மற்றும் அவற்றின் புதுப்பிப்புகள்</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Wild OS உருவாக்கப்பட்ட கணினி, மற்றும் அதனுடன் சோதிக்கப்பட்ட ஆயிரக்கணக்கான பயன்பாடுகள்</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Loomra OS உருவாக்கப்பட்ட கணினி, மற்றும் அதனுடன் சோதிக்கப்பட்ட ஆயிரக்கணக்கான பயன்பாடுகள்</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Keep everything you do.</source>
             <translation>%1 பாதுகாப்பான இணைப்பைப் பயன்படுத்தவில்லை, எனவே சேர்க்க முடியாது.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 தன் பயன்பாடுகளுக்குக் கையொப்பமிடுவதில்லை, எனவே சேர்க்க முடியாது. Wild OS கையொப்பமிடும் மூலங்களை மட்டுமே சேர்க்கும்.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 தன் பயன்பாடுகளுக்குக் கையொப்பமிடுவதில்லை, எனவே சேர்க்க முடியாது. Loomra OS கையொப்பமிடும் மூலங்களை மட்டுமே சேர்க்கும்.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Keep everything you do.</source>
             <translation>Steam ஏற்கெனவே நிறுவப்படுகிறது.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>Steam ஐ நிறுவ புதிய Wild OS தேவை. அமைப்புகள் &gt; புதுப்பிப்புகள் என்பதில் புதுப்பித்து, மீண்டும் முயலவும்.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam ஐ நிறுவ புதிய Loomra OS தேவை. அமைப்புகள் &gt; புதுப்பிப்புகள் என்பதில் புதுப்பித்து, மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Keep everything you do.</source>
             <translation>உங்கள் கணினி செருகப்பட்டிருக்கும்போது இரவில் பயன்பாடுகள் புதுப்பிக்கப்படும். திறந்திருக்கும் பயன்பாடு நீங்கள் மூடும் வரை காத்திருக்கும்.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Wild OS புதுப்பிப்புகள்</translation>
+            <source>Loomra OS updates</source>
+            <translation>Loomra OS புதுப்பிப்புகள்</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>நாங்கள் உருவாக்கும் பயன்பாடுகள். அவை Wild OS உடன் வருகின்றன.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>நாங்கள் உருவாக்கும் பயன்பாடுகள். அவை Loomra OS உடன் வருகின்றன.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Keep everything you do.</source>
             <translation>Windows பயன்பாடுகள்</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>இங்கே எதுவும் மாற்றாத நிரல்களுக்கு, Wild OS Windows பதிப்பை இயக்கும்.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>இங்கே எதுவும் மாற்றாத நிரல்களுக்கு, Loomra OS Windows பதிப்பை இயக்கும்.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Keep everything you do.</source>
             <translation>Windows பயன்பாடே தேவையா?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS பல Windows நிரல்களை சாண்ட்பாக்ஸில் இயக்கும். கோப்புகளிலிருந்து .exe கோப்பைத் திறக்கவும், Wild OS அதை நிறுவ வழங்கும்.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS பல Windows நிரல்களை சாண்ட்பாக்ஸில் இயக்கும். கோப்புகளிலிருந்து .exe கோப்பைத் திறக்கவும், Loomra OS அதை நிறுவ வழங்கும்.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

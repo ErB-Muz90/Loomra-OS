@@ -1,5 +1,5 @@
 /* Licence (InstallerLicence.dc), a notesqml step and the first page. It says
- * in plain words that Wild OS is GPL software with no warranty and that its
+ * in plain words that Loomra OS is GPL software with no warranty and that its
  * makers are not liable, and the person ticks the box before going on.
  *
  * The tick lives in Installer.licenceAccepted, so it starts clear on every

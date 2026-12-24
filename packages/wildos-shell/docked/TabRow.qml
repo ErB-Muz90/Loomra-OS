@@ -27,7 +27,7 @@ Window {
 
     flags: Qt.FramelessWindowHint | Qt.BypassWindowManagerHint | Qt.WindowDoesNotAcceptFocus
     color: "transparent"
-    title: "Wild OS docked tab row"
+    title: "Loomra OS docked tab row"
 
     readonly property bool _q_showWithoutActivating: true
 

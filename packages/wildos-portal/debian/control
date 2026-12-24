@@ -1,7 +1,7 @@
 Source: wildos-portal
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -34,12 +34,12 @@ Depends:
  qml6-module-qtquick-templates,
  qml6-module-qtquick-window,
  wildos-ui (>= 0.1.28),
-Description: Wild OS Open and Save dialog and file clash dialog
+Description: Loomra OS Open and Save dialog and file clash dialog
  One Open and Save dialog for every app, laid out like the one on Windows:
  places on the left, a path bar, the file list with dates, types and sizes,
  then the name and type at the bottom. It is a desktop portal backend, so
  Flatpak apps, GTK apps, browsers and Qt and KDE apps all get it.
  .
  It also asks what to do when a copy or move meets a file with the same
- name (replace, skip or keep both), for Files and, through Wild OS's KIO
+ name (replace, skip or keep both), for Files and, through Loomra OS's KIO
  patch, for every other app that copies with KIO.

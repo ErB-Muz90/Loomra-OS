@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -23,7 +23,7 @@ namespace WildOS
 // On Windows every window, whoever draws its frame, can be resized from a
 // band about 8 px wide just outside each edge, with the long double-headed
 // arrow showing there. Here only windows KWin frames get that, from the
-// Wild OS decoration's resize-only borders. Apps that draw their own frame
+// Loomra OS decoration's resize-only borders. Apps that draw their own frame
 // (GTK and GNOME apps, Chromium browsers and Electron apps, Firefox, Steam)
 // bring their own margins: a few pixels, some edges only, or none, each app
 // different.

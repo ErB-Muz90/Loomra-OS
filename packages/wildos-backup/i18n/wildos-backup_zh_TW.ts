@@ -225,8 +225,8 @@
             <translation>外接式磁碟機</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>這是 Wild OS 安裝隨身碟，無法存放備份。</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>這是 Loomra OS 安裝隨身碟，無法存放備份。</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>您的備份密碼</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>您的備份已使用此密碼加密。密碼儲存在您的金鑰圈中，因此「備份」不會要求您輸入。但如果金鑰圈遺失，例如換用新電腦或重新安裝時，您就需要這組密碼才能取回檔案。沒有密碼，任何人都無法開啟您的備份，連 Wild OS 也一樣。</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>您的備份已使用此密碼加密。密碼儲存在您的金鑰圈中，因此「備份」不會要求您輸入。但如果金鑰圈遺失，例如換用新電腦或重新安裝時，您就需要這組密碼才能取回檔案。沒有密碼，任何人都無法開啟您的備份，連 Loomra OS 也一樣。</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>備份已停止。</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>無法啟動 Wild OS 隨附的備份工具。安裝最新更新可能可以解決問題。</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>無法啟動 Loomra OS 隨附的備份工具。安裝最新更新可能可以解決問題。</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>正在要求在磁碟機上建立備份資料夾</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS 無法寫入此磁碟機。請使用已格式化為 Windows 或 Mac 格式 (exFAT) 的磁碟機，或允許「備份」建立它的資料夾。</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS 無法寫入此磁碟機。請使用已格式化為 Windows 或 Mac 格式 (exFAT) 的磁碟機，或允許「備份」建立它的資料夾。</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

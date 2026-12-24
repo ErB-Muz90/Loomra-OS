@@ -11,7 +11,7 @@
 
 #include <KConfigWatcher>
 
-// Everything the Wild OS pages read about the computer, and the small set of
+// Everything the Loomra OS pages read about the computer, and the small set of
 // changes they make directly. Each change goes through the same tool or
 // D-Bus service the desktop itself uses, so the rest of Plasma notices.
 class System : public QObject
@@ -23,8 +23,8 @@ class System : public QObject
     Q_PROPERTY(QString osName READ osName CONSTANT)
     Q_PROPERTY(QString osVersion READ osVersion CONSTANT)
     Q_PROPERTY(QString kernel READ kernel CONSTANT)
-    // The Wild OS build installed, as Windows shows its OS build: 0 when no
-    // Wild OS package carries one (a computer on local builds).
+    // The Loomra OS build installed, as Windows shows its OS build: 0 when no
+    // Loomra OS package carries one (a computer on local builds).
     Q_PROPERTY(int osBuild READ osBuild CONSTANT)
     Q_PROPERTY(QString deviceModel READ deviceModel CONSTANT)
     Q_PROPERTY(QString processor READ processor CONSTANT)
@@ -49,7 +49,7 @@ class System : public QObject
     Q_PROPERTY(bool locationServices READ locationServices CONSTANT)
 
     Q_PROPERTY(QColor accent READ accent NOTIFY accentChanged)
-    // The folder colour from Settings > Colours: yellow (the Wild OS
+    // The folder colour from Settings > Colours: yellow (the Loomra OS
     // default), blue, green, grey, orange, pink, purple, red or teal.
     Q_PROPERTY(QString folderColour READ folderColour NOTIFY folderColourChanged)
     // A folder colour of your own ("custom-rrggbb" in folderColour), or

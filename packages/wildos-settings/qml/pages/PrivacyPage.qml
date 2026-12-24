@@ -58,7 +58,7 @@ PageScroll {
         Layout.fillHeight: false
     }
 
-    // Standard is what Wild OS ships, firewall included. Strict also holds
+    // Standard is what Loomra OS ships, firewall included. Strict also holds
     // back unknown USB devices found at start-up; Maximum also blocks network
     // discovery, Bluetooth and the camera (settings-protection). Both
     // shorten the screen lock.

@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -44,7 +44,7 @@ namespace KWin
 static constexpr qreal s_lineWidth = 1.5;
 static constexpr qreal s_edgeWidth = 1.0;
 static constexpr qreal s_focusWidth = 4.0;
-// The Wild OS title bar and the corner effect round windows to 14
+// The Loomra OS title bar and the corner effect round windows to 14
 // (packages/wildos-branding/files/aurorae/generate.py); GTK, browsers and
 // Windows mode draw their own corners at about 12.
 static constexpr qreal s_decoratedRadius = 14.0;

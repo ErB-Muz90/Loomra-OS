@@ -1,4 +1,4 @@
-# The light Wild OS scheme (design v2 Mica): near-black ink on neutral light
+# The light Loomra OS scheme (design v2 Mica): near-black ink on neutral light
 # grey, accent deepened to #3563d8 with white text on it. Glass tokens are
 # translucent; these are their solid equivalents for the parts of Qt that
 # cannot draw translucency.
@@ -140,7 +140,7 @@ ForegroundVisited=106,75,196
 
 [General]
 ColorScheme=WildOSLight
-Name=Wild OS Light
+Name=Loomra OS Light
 shadeSortColumn=true
 
 [KDE]

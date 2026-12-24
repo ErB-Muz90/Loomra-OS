@@ -96,16 +96,16 @@
             <translation>अपनी सिक्योरिटी की को छुएँ।</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS अभी पासवर्ड जाँच नहीं सका। फिर कोशिश करने के लिए हाँ चुनें।</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS अभी पासवर्ड जाँच नहीं सका। फिर कोशिश करने के लिए हाँ चुनें।</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>इस अनुरोध को अब स्वीकृत नहीं किया जा सकता, पासवर्ड चाहे जो हो। नहीं चुनें, फिर जिस ऐप ने पूछा था उसमें फिर कोशिश करें।</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS उस पासवर्ड की जाँच नहीं कर सका, इसलिए उसे गलत नहीं गिना गया। फिर कोशिश करें।</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS उस पासवर्ड की जाँच नहीं कर सका, इसलिए उसे गलत नहीं गिना गया। फिर कोशिश करें।</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>यह एक 32-bit ऐप है, और सख़्त और अधिकतम सुरक्षा 32-bit ऐप्स को बंद रखती हैं। इसे उपयोग करने के लिए पहले सेटिंग &gt; गोपनीयता और सुरक्षा में मानक सुरक्षा चुनें।</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 एक 32-bit ऐप है, और Wild OS सुरक्षा के लिए इन्हें बंद रखता है। इन्हें चालू करने से यह चल सकता है, पर सिस्टम का वह हिस्सा जुड़ जाता है जिसमें गंभीर सुरक्षा खामियाँ रही हैं। इसके लिए पुनः आरंभ ज़रूरी है।</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 एक 32-bit ऐप है, और Loomra OS सुरक्षा के लिए इन्हें बंद रखता है। इन्हें चालू करने से यह चल सकता है, पर सिस्टम का वह हिस्सा जुड़ जाता है जिसमें गंभीर सुरक्षा खामियाँ रही हैं। इसके लिए पुनः आरंभ ज़रूरी है।</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>यह एक 32-bit ऐप है, और Wild OS सुरक्षा के लिए इन्हें बंद रखता है। इन्हें चालू करने से यह चल सकता है, पर सिस्टम का वह हिस्सा जुड़ जाता है जिसमें गंभीर सुरक्षा खामियाँ रही हैं। इसके लिए पुनः आरंभ ज़रूरी है।</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>यह एक 32-bit ऐप है, और Loomra OS सुरक्षा के लिए इन्हें बंद रखता है। इन्हें चालू करने से यह चल सकता है, पर सिस्टम का वह हिस्सा जुड़ जाता है जिसमें गंभीर सुरक्षा खामियाँ रही हैं। इसके लिए पुनः आरंभ ज़रूरी है।</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 शायद काम न करे</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS को इसके लिए ड्राइवर नहीं मिला।</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS को इसके लिए ड्राइवर नहीं मिला।</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>%1 सेट अप नहीं हो सका</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS इसका ड्राइवर डाउनलोड नहीं कर सका। देखें कि आप ऑनलाइन हैं, फिर प्रिंटर निकालकर फिर से लगाएँ।</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS इसका ड्राइवर डाउनलोड नहीं कर सका। देखें कि आप ऑनलाइन हैं, फिर प्रिंटर निकालकर फिर से लगाएँ।</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>ये पुनः आरंभ करने के बाद काम करना शुरू करते हैं। खुले ऐप्स से पहले सहेजने के लिए कहा जाता है।</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>हमने देखा कि आपने %1 इंस्टॉल किया है। कई गेम को नीचे दी गई दो चीज़ों की ज़रूरत होती है, जिन्हें Wild OS सुरक्षा के लिए बंद रखता है। इन्हें चालू करने से आपकी सुरक्षा थोड़ी कम हो जाती है।</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>हमने देखा कि आपने %1 इंस्टॉल किया है। कई गेम को नीचे दी गई दो चीज़ों की ज़रूरत होती है, जिन्हें Loomra OS सुरक्षा के लिए बंद रखता है। इन्हें चालू करने से आपकी सुरक्षा थोड़ी कम हो जाती है।</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>कई गेम को नीचे दी गई दो चीज़ों की ज़रूरत होती है, जिन्हें Wild OS सुरक्षा के लिए बंद रखता है। इन्हें चालू करने से आपकी सुरक्षा थोड़ी कम हो जाती है।</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>कई गेम को नीचे दी गई दो चीज़ों की ज़रूरत होती है, जिन्हें Loomra OS सुरक्षा के लिए बंद रखता है। इन्हें चालू करने से आपकी सुरक्षा थोड़ी कम हो जाती है।</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Easy Anti-Cheat का उपयोग करने वाले ऑनलाइन गेम को शुरू होने देता है। कुछ गेम के लिए आपके PC के फ़र्मवेयर में भी कुछ चरण ज़रूरी हैं, जो सेटिंग आपको दिखाती है।</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>इन्हें चालू करने के लिए पुनः आरंभ करना होता है। Wild OS पुनः आरंभ करने से पहले पूछता है, ताकि आप पहले अपना काम पूरा कर सकें।</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>इन्हें चालू करने के लिए पुनः आरंभ करना होता है। Loomra OS पुनः आरंभ करने से पहले पूछता है, ताकि आप पहले अपना काम पूरा कर सकें।</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>इसे चालू करने के लिए पुनः आरंभ करना होता है। Wild OS पुनः आरंभ करने से पहले पूछता है, ताकि आप पहले अपना काम पूरा कर सकें।</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>इसे चालू करने के लिए पुनः आरंभ करना होता है। Loomra OS पुनः आरंभ करने से पहले पूछता है, ताकि आप पहले अपना काम पूरा कर सकें।</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -636,8 +636,8 @@
             <translation>आप इसके जवाब देने की प्रतीक्षा कर सकते हैं, या इसे बंद कर सकते हैं। बंद करने पर बिना सहेजा काम खो सकता है।</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>यह किसी दूसरे कंप्यूटर पर चल रहा है, इसलिए Wild OS केवल इसके जवाब देने की प्रतीक्षा कर सकता है।</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>यह किसी दूसरे कंप्यूटर पर चल रहा है, इसलिए Loomra OS केवल इसके जवाब देने की प्रतीक्षा कर सकता है।</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -651,8 +651,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Wild OS सुरक्षा</translation>
+            <source>Loomra OS security</source>
+            <translation>Loomra OS सुरक्षा</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -667,8 +667,8 @@
             <translation>एक ऐप</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>सत्यापित: Wild OS का भाग</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>सत्यापित: Loomra OS का भाग</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -837,16 +837,16 @@
             <translation>कुछ भी चालू नहीं किया जा सका। सेटिंग &gt; गेमिंग में फिर से प्रयास करें।</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS %1 पर पुनः आरंभ होगा</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS %1 पर पुनः आरंभ होगा</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>अपडेट पूरा करने के लिए, आपके चुने समय पर। उससे पहले अपना काम सहेज लें।</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS %1 मिनट में पुनः आरंभ होगा</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS %1 मिनट में पुनः आरंभ होगा</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -872,12 +872,12 @@
             <translation>अपडेट पूरा करने के लिए पुनः आरंभ करें</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS आपके चुने समय पर 1 सेकंड में पुनः आरंभ होगा। आपके ऐप्स और विंडो वहीं फिर खुलेंगे जहाँ आपने उन्हें छोड़ा था।</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS आपके चुने समय पर 1 सेकंड में पुनः आरंभ होगा। आपके ऐप्स और विंडो वहीं फिर खुलेंगे जहाँ आपने उन्हें छोड़ा था।</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS आपके चुने समय पर %1 सेकंड में पुनः आरंभ होगा। आपके ऐप्स और विंडो वहीं फिर खुलेंगे जहाँ आपने उन्हें छोड़ा था।</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS आपके चुने समय पर %1 सेकंड में पुनः आरंभ होगा। आपके ऐप्स और विंडो वहीं फिर खुलेंगे जहाँ आपने उन्हें छोड़ा था।</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -924,12 +924,12 @@
             <translation>अभी पुनः आरंभ करें</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS 1 सेकंड में पुनः आरंभ होगा, क्योंकि कोई PC इस्तेमाल नहीं कर रहा है। बिना सहेजे काम वाले ऐप्स पहले उसे सहेजने के लिए पूछेंगे।</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS 1 सेकंड में पुनः आरंभ होगा, क्योंकि कोई PC इस्तेमाल नहीं कर रहा है। बिना सहेजे काम वाले ऐप्स पहले उसे सहेजने के लिए पूछेंगे।</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS %1 सेकंड में पुनः आरंभ होगा, क्योंकि कोई PC इस्तेमाल नहीं कर रहा है। बिना सहेजे काम वाले ऐप्स पहले उसे सहेजने के लिए पूछेंगे।</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS %1 सेकंड में पुनः आरंभ होगा, क्योंकि कोई PC इस्तेमाल नहीं कर रहा है। बिना सहेजे काम वाले ऐप्स पहले उसे सहेजने के लिए पूछेंगे।</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1079,20 +1079,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>यह अनुरोध Wild OS का भाग नहीं है।</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>यह अनुरोध Loomra OS का भाग नहीं है।</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>यह प्रोग्राम Wild OS का भाग नहीं है।</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>यह प्रोग्राम Loomra OS का भाग नहीं है।</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>यह ऐप Wild OS का भाग नहीं है।</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>यह ऐप Loomra OS का भाग नहीं है।</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>यह स्क्रिप्ट Wild OS का भाग नहीं है।</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>यह स्क्रिप्ट Loomra OS का भाग नहीं है।</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1111,36 +1111,36 @@
             <translation>स्क्रिप्ट इंस्टॉल होने के बाद बदल दी गई थी।</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>अनुरोध Wild OS के बाहर से आता है।</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>अनुरोध Loomra OS के बाहर से आता है।</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>प्रोग्राम Wild OS के बाहर से आता है।</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>प्रोग्राम Loomra OS के बाहर से आता है।</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>ऐप Wild OS के बाहर से आता है।</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>ऐप Loomra OS के बाहर से आता है।</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>स्क्रिप्ट Wild OS के बाहर से आती है।</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>स्क्रिप्ट Loomra OS के बाहर से आती है।</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>अनुरोध %1 से आता है, Wild OS से नहीं।</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>अनुरोध %1 से आता है, Loomra OS से नहीं।</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>प्रोग्राम %1 से आता है, Wild OS से नहीं।</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>प्रोग्राम %1 से आता है, Loomra OS से नहीं।</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>ऐप %1 से आता है, Wild OS से नहीं।</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>ऐप %1 से आता है, Loomra OS से नहीं।</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>स्क्रिप्ट %1 से आती है, Wild OS से नहीं।</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>स्क्रिप्ट %1 से आती है, Loomra OS से नहीं।</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1159,12 +1159,12 @@
             <translation>पुनः आरंभ की प्रतीक्षा कर रहे अपडेट रद्द करना चाहता है।</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>कंप्यूटर के अगली बार पुनः आरंभ होने पर Wild OS अपग्रेड करना चाहता है।</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>कंप्यूटर के अगली बार पुनः आरंभ होने पर Loomra OS अपग्रेड करना चाहता है।</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Wild OS को नए संस्करण पर अपग्रेड करना चाहता है।</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Loomra OS को नए संस्करण पर अपग्रेड करना चाहता है।</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1575,8 +1575,8 @@
             <translation>Windows ऐप्स</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Wild OS द्वारा रोके गए USB डिवाइस को, आपके उसे निकालने तक, अनुमति देना चाहता है।</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Loomra OS द्वारा रोके गए USB डिवाइस को, आपके उसे निकालने तक, अनुमति देना चाहता है।</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1599,8 +1599,8 @@
             <translation>बदलना चाहता है कि यह कंप्यूटर अपडेट कैसे जाँचता है।</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>बदलना चाहता है कि Wild OS अपडेट कैसे इंस्टॉल करता है।</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>बदलना चाहता है कि Loomra OS अपडेट कैसे इंस्टॉल करता है।</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1639,16 +1639,16 @@
             <translation>%1 भले ही किसी ऐप ने इसे रोकने को कहा हो।</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS इस अनुरोध को नहीं जानता।</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS इस अनुरोध को नहीं जानता।</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>ऐप किसी बाहरी ऐप स्रोत से इंस्टॉल किया गया था।</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>यह किसी फ़ाइल से, Wild OS के बाहर का, पैकेज इंस्टॉल करता है, और किसी ने इसे जाँचा नहीं है।</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>यह किसी फ़ाइल से, Loomra OS के बाहर का, पैकेज इंस्टॉल करता है, और किसी ने इसे जाँचा नहीं है।</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1674,8 +1674,8 @@
             <translation>Windows मोड में चल रहा है</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Windows ऐप्स वही कैमरा, माइक्रोफ़ोन और स्पीकर उपयोग करते हैं जो बाकी Wild OS करता है। उपयोग में होने पर आपके कैमरे के पास की लाइट और ट्रे आइकन दिखाते हैं।</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Windows ऐप्स वही कैमरा, माइक्रोफ़ोन और स्पीकर उपयोग करते हैं जो बाकी Loomra OS करता है। उपयोग में होने पर आपके कैमरे के पास की लाइट और ट्रे आइकन दिखाते हैं।</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1768,12 +1768,12 @@
             <translation>Windows शट डाउन करने पर ये बंद हो जाते हैं, और जो बदलाव सहेजे नहीं गए वे खो जाते हैं। पहले उनमें अपना काम सहेजें, या इसके बजाय Windows मोड को डिस्क पर सहेजें, जो सब कुछ जैसा है वैसा रखता है।</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>कुछ नहीं खोएगा। Wild OS इन्हें बिल्कुल वैसा ही रख सकता है जैसे ये हैं, बिना सहेजे बदलावों समेत, और अगली बार साइन इन करने पर फिर खोल सकता है।</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>कुछ नहीं खोएगा। Loomra OS इन्हें बिल्कुल वैसा ही रख सकता है जैसे ये हैं, बिना सहेजे बदलावों समेत, और अगली बार साइन इन करने पर फिर खोल सकता है।</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>कुछ नहीं खोएगा। Wild OS इन्हें बिल्कुल वैसा ही रख सकता है जैसे ये हैं, बिना सहेजे बदलावों समेत, और अगली बार चालू करने पर फिर खोल सकता है।</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>कुछ नहीं खोएगा। Loomra OS इन्हें बिल्कुल वैसा ही रख सकता है जैसे ये हैं, बिना सहेजे बदलावों समेत, और अगली बार चालू करने पर फिर खोल सकता है।</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1792,12 +1792,12 @@
             <translation>खुला</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>अगर आप नहीं चुनते, तो Wild OS 1 सेकंड में आपका काम रख लेता है।</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>अगर आप नहीं चुनते, तो Loomra OS 1 सेकंड में आपका काम रख लेता है।</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>अगर आप नहीं चुनते, तो Wild OS %1 सेकंड में आपका काम रख लेता है।</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>अगर आप नहीं चुनते, तो Loomra OS %1 सेकंड में आपका काम रख लेता है।</translation>
         </message>
         <message>
             <source>Go back</source>

@@ -5,9 +5,9 @@
 #include <QStringList>
 
 // The few things a control needs from the system beyond drawing: whether a
-// Wild OS tool is installed and starting it (the text menu's Emoji row
+// Loomra OS tool is installed and starting it (the text menu's Emoji row
 // opens the emoji panel), and the window menu a right click on a title bar
-// opens, which Wild OS's KWin plugin draws and serves on the session bus,
+// opens, which Loomra OS's KWin plugin draws and serves on the session bus,
 // a person's password hint and whether there is a fingerprint reader.
 class System : public QObject
 {
@@ -61,7 +61,7 @@ public:
     Q_INVOKABLE bool canChooseGraphics(const QString &target) const;
     // The faster card is chosen for it. The choice is a list in wildosrc
     // ([Graphics] Dedicated: an app's .desktop file name, or a program's or
-    // a shortcut's path), which Wild OS's KIO reads each time it starts
+    // a shortcut's path), which Loomra OS's KIO reads each time it starts
     // something, so every launcher honours it. An app that asks for the
     // card itself (PrefersNonDefaultGPU) is not offered the choice.
     Q_INVOKABLE bool dedicatedGraphics(const QString &target) const;

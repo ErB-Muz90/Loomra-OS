@@ -1275,8 +1275,8 @@
             <translation>Faixa rolante</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Boas-vindas ao Wild OS. Saíram atualizações depois que esta cópia foi feita, então vale a pena instalá-las agora. Você também pode fazer isso mais tarde por este ícone.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Boas-vindas ao Loomra OS. Saíram atualizações depois que esta cópia foi feita, então vale a pena instalá-las agora. Você também pode fazer isso mais tarde por este ícone.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%1 de %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>A memória não usada volta para o Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>A memória não usada volta para o Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Preparando o Windows. Seu aplicativo abre assim que ele estiver pronto.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Instalando atualizações do Windows e do Office que o Wild OS testou. Seus aplicativos abrem normalmente quando terminar.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Instalando atualizações do Windows e do Office que o Loomra OS testou. Seus aplicativos abrem normalmente quando terminar.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>Dispositivos USB bloqueados</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>O Wild OS retém novos dispositivos USB até você dizer que estão OK. Permita apenas dispositivos que você reconhece.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>O Loomra OS retém novos dispositivos USB até você dizer que estão OK. Permita apenas dispositivos que você reconhece.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>Você está atualizado</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>As atualizações começam depois que o Wild OS for instalado</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>As atualizações começam depois que o Loomra OS for instalado</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4577,8 +4577,8 @@
             <translation>Reinicie para concluir a atualização</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>O Wild OS está atualizado</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>O Loomra OS está atualizado</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4589,8 +4589,8 @@
             <translation>Atualizações ainda não verificadas</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>O Wild OS se mantém atualizado depois de instalado no seu computador.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>O Loomra OS se mantém atualizado depois de instalado no seu computador.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>As atualizações estão pausadas</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>As atualizações do Wild OS são instaladas sozinhas. Você pode continuar trabalhando.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>As atualizações do Loomra OS são instaladas sozinhas. Você pode continuar trabalhando.</translation>
         </message>
         <message>
             <source>Main and side</source>

@@ -216,7 +216,7 @@ QString aboutPc(const QString &package, bool screens)
 {
     QStringList lines;
     const QString v = version();
-    lines << QStringLiteral("Wild OS: %1, %2 updates").arg(v.isEmpty() ? QStringLiteral("unknown version") : v, channel());
+    lines << QStringLiteral("Loomra OS: %1, %2 updates").arg(v.isEmpty() ? QStringLiteral("unknown version") : v, channel());
     if (!package.isEmpty()) {
         const QString pv = packageVersion(package);
         if (!pv.isEmpty()) {

@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS helpers (clipboard history, widgets)
+Description=Loomra OS helpers (clipboard history, widgets)
 PartOf=graphical-session.target
 After=plasma-plasmashell.service
 # The sign-in screen's account has no desktop.

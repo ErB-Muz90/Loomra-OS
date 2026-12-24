@@ -115,13 +115,13 @@ int main(int argc, char *argv[])
     const bool tables = which == Office::Tables;
     const bool slides = which == Office::Slides;
 
-    // Wild OS draws LibreOffice with its KDE look; a session can still
+    // Loomra OS draws LibreOffice with its KDE look; a session can still
     // choose another.
     setenv("SAL_USE_VCLPLUGIN", "kf6", 0);
     UiLanguage::follow();
 
     // A file from Files or "Open with", or the launcher's New document.
-    // LibreOffice starts without its own splash; on a cold start Wild OS
+    // LibreOffice starts without its own splash; on a cold start Loomra OS
     // shows its splash while it loads, and with LibreOffice already running
     // the window opens at once, so nothing else needs to start.
     const bool opening = !files.empty() || blank;
@@ -146,7 +146,7 @@ int main(int argc, char *argv[])
     }
 
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand open and save dialogs to the Wild OS file dialog.
+    // platform theme hand open and save dialogs to the Loomra OS file dialog.
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-office"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));

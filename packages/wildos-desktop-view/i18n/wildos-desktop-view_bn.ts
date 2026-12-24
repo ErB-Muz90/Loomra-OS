@@ -115,8 +115,8 @@
             <translation>%1 চালাবেন?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>এই শর্টকাট একটি প্রোগ্রাম চালু করে এবং এটি Wild OS বা Store-এর সঙ্গে আসেনি। কোথা থেকে এসেছে জানলে তবেই চালান।</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>এই শর্টকাট একটি প্রোগ্রাম চালু করে এবং এটি Loomra OS বা Store-এর সঙ্গে আসেনি। কোথা থেকে এসেছে জানলে তবেই চালান।</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 অন্য ধরনের প্রসেসরের জন্য তৈরি, তাই এই পিসিতে চলতে পারে না। বদলে x86_64 বা amd64 চিহ্নিত সংস্করণ ডাউনলোড করুন।</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>এটি এমন একটি প্রোগ্রাম যা Wild OS বা Store-এর সঙ্গে আসেনি, এবং কেউ এটি যাচাই করেনি। এটি আপনার যেকোনো ফাইল খুলতে ও বদলাতে পারে। কোথা থেকে এসেছে বিশ্বাস করলে তবেই চালান।</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>এটি এমন একটি প্রোগ্রাম যা Loomra OS বা Store-এর সঙ্গে আসেনি, এবং কেউ এটি যাচাই করেনি। এটি আপনার যেকোনো ফাইল খুলতে ও বদলাতে পারে। কোথা থেকে এসেছে বিশ্বাস করলে তবেই চালান।</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>ফোল্ডার তৈরি করা</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS এটি খুলতে পারেনি।</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS এটি খুলতে পারেনি।</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>শর্টকাট কোথায় যাবে তা টাইপ করুন।</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS “%1” খুঁজে পাচ্ছে না। বানান দেখে নিয়ে আবার চেষ্টা করুন।</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS “%1” খুঁজে পাচ্ছে না। বানান দেখে নিয়ে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>এটি Wild OS-এর চেনা জায়গা নয়। ~/Documents-এর মতো একটি ফোল্ডার বা ফাইল, অথবা একটি ওয়েব ঠিকানা টাইপ করুন।</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>এটি Loomra OS-এর চেনা জায়গা নয়। ~/Documents-এর মতো একটি ফোল্ডার বা ফাইল, অথবা একটি ওয়েব ঠিকানা টাইপ করুন।</translation>
         </message>
         <message>
             <source>make a file</source>

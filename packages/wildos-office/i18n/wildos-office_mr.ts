@@ -67,8 +67,8 @@
             <translation>शीर्षकासाठी तयार रिकामा वाइडस्क्रीन स्लाइड.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS शैलींसह रिकामे A4 पान.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS शैलींसह रिकामे A4 पान.</translation>
         </message>
         <message>
             <source>Home</source>

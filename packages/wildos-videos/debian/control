@@ -1,7 +1,7 @@
 Source: wildos-videos
 Section: video
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -33,7 +33,7 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtquick-dialogs,
  qml6-module-qtqml-workerscript,
-Description: Wild OS Videos
+Description: Loomra OS Videos
  Videos plays the films and clips on your PC: chapters on the seek bar,
  subtitles from the file or a .srt beside it, a choice of audio track,
  speeds from half to double, picture in picture and full screen. It lists

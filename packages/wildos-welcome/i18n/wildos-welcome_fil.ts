@@ -8,8 +8,8 @@
             <translation>Gawin ang account mo</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Sa computer na ito lang ang account na ito. Hindi kailanman hihilingin ng Wild OS na mag-sign in ka online.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Sa computer na ito lang ang account na ito. Hindi kailanman hihilingin ng Loomra OS na mag-sign in ka online.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Dalhin ang mga file mo</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Nakakita kami ng Windows sa computer na ito. Piliin kung ano ang kokopyahin sa Wild OS. Walang aalisin sa Windows.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Nakakita kami ng Windows sa computer na ito. Piliin kung ano ang kokopyahin sa Loomra OS. Walang aalisin sa Windows.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Hindi naabot ng Wild OS ang serbisyo nito sa setup. I-restart ang computer para subukan ulit.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Hindi naabot ng Loomra OS ang serbisyo nito sa setup. I-restart ang computer para subukan ulit.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metric</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Hindi naitakda ng Wild OS ang time zone. Maaari mo itong itakda mamaya sa Mga Setting &gt; Oras at wika.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Hindi naitakda ng Loomra OS ang time zone. Maaari mo itong itakda mamaya sa Mga Setting &gt; Oras at wika.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Hindi nakopya ang mga file mo mula sa Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Hindi na nabuksan ng Wild OS ang drive ng Windows. Kopyahin ang mga ito gamit ang Mga File sa halip; walang binago sa Windows.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Hindi na nabuksan ng Loomra OS ang drive ng Windows. Kopyahin ang mga ito gamit ang Mga File sa halip; walang binago sa Windows.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Hindi alam ng Wild OS kung saan ito kukunin.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Hindi alam ng Loomra OS kung saan ito kukunin.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Gaya ng Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Hindi naabot ng Wild OS ang taskbar, kaya hindi mababago ang layout nito ngayon. Maaari mo itong baguhin mamaya sa Mga Setting &gt; Pag-personalize &gt; Taskbar.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Hindi naabot ng Loomra OS ang taskbar, kaya hindi mababago ang layout nito ngayon. Maaari mo itong baguhin mamaya sa Mga Setting &gt; Pag-personalize &gt; Taskbar.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Ang mga Windows program mo</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Maligayang pagdating sa Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Maligayang pagdating sa Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Hindi natapos ng Wild OS ang pag-set up. I-restart ang computer para subukan ulit.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Hindi natapos ng Loomra OS ang pag-set up. I-restart ang computer para subukan ulit.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Kailangan ng password ng administrator sa pagbabagong ito, at hindi ito ibinigay.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Hindi ito nabago ng Wild OS. Subukan ulit sa Mga Setting.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Hindi ito nabago ng Loomra OS. Subukan ulit sa Mga Setting.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Kumonekta sa Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Kailangan ng Wild OS ang internet para kumuha ng mga update sa seguridad at mag-set up ng mga Windows program.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Kailangan ng Loomra OS ang internet para kumuha ng mga update sa seguridad at mag-set up ng mga Windows program.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Wala na sa saklaw ang network na ito.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Hindi makakonekta ang Wild OS sa network na ito.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Hindi makakonekta ang Loomra OS sa network na ito.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Inirerekomenda</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Mga %1. Nagse-set up nang mag-isa sa background sa %2, at magagamit mo agad ang Wild OS.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Mga %1. Nagse-set up nang mag-isa sa background sa %2, at magagamit mo agad ang Loomra OS.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Local disk</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Naka-encrypt gamit ang BitLocker ang Windows sa computer na ito, kaya hindi mabasa ng Wild OS ang mga file mo mula rito. Kopyahin ang mga ito sa USB drive mula sa Windows sa halip.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Naka-encrypt gamit ang BitLocker ang Windows sa computer na ito, kaya hindi mabasa ng Loomra OS ang mga file mo mula rito. Kopyahin ang mga ito sa USB drive mula sa Windows sa halip.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Magiging handa na sa Brave ang mga bookmark at history mo sa ilang sandali.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Kinokopya ang %1, %2. Maaari mo nang simulang gamitin ang Wild OS habang tumatakbo ito.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Kinokopya ang %1, %2. Maaari mo nang simulang gamitin ang Loomra OS habang tumatakbo ito.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Bagong installer mula sa mga gumawa nito, na naka-set up gamit ang suporta sa Windows app</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Ang bersyon nito para sa Wild OS, mula sa Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Ang bersyon nito para sa Loomra OS, mula sa Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Nasa Wild OS na</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Nasa Loomra OS na</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Buksan ang Windows installer nito sa Wild OS para i-set up ito</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Buksan ang Windows installer nito sa Loomra OS para i-set up ito</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Hindi pa sinusubukan ng Wild OS ang isang ito</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Hindi pa sinusubukan ng Loomra OS ang isang ito</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Hindi pa sinusubukan ng Wild OS ang isang ito</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Hindi pa sinusubukan ng Loomra OS ang isang ito</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>Ang %1 sa Windows drive mo ay may product key na nagtatapos sa %2. Gagamitin ito ng Windows mode at tatapusin ang pag-set up mamaya, sa background. Kinukumpirma ng Microsoft ang lisensya kapag unang nagsimula ang Windows mode.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Kailangan ng Windows mode ng lisensya ng Windows, at wala itong nahanap ang Wild OS sa computer na ito o sa Windows drive nito. Walang na-set up.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Kailangan ng Windows mode ng lisensya ng Windows, at wala itong nahanap ang Loomra OS sa computer na ito o sa Windows drive nito. Walang na-set up.</translation>
         </message>
     </context>
 </TS>

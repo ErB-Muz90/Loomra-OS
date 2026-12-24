@@ -1,7 +1,7 @@
 #!/bin/sh
 # Debian's kernel backs app memory with 2 MB huge pages whenever it can
 # ("always"), which pads every app out to whole 2 MB pages: on a desktop
-# that is hundreds of MB more in use for a little speed. Wild OS gives
+# that is hundreds of MB more in use for a little speed. Loomra OS gives
 # huge pages only to apps that ask for them ("madvise", as Fedora does),
 # and to everything in the Best performance power mode.
 set -eu

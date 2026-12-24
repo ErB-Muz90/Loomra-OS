@@ -141,7 +141,7 @@ Item {
             border.color: UI.Style.borderGlass
         }
 
-        // Red under the pointer, like every other close button in Wild OS.
+        // Red under the pointer, like every other close button in Loomra OS.
         Rectangle {
             id: closeButton
 

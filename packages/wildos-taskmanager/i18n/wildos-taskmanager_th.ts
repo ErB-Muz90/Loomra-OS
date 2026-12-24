@@ -116,8 +116,8 @@
             <translation>ตรวจสอบชื่อแล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS หา “%1” ไม่พบ ตรวจสอบชื่อแล้วลองอีกครั้ง</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS หา “%1” ไม่พบ ตรวจสอบชื่อแล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>เดสก์ท็อป Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>เดสก์ท็อป Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>โพรเซสเบื้องหลัง</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>โพรเซสของ Wild OS</translation>
+            <source>Loomra OS processes</source>
+            <translation>โพรเซสของ Loomra OS</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>ไม่มีสิ่งที่กำลังทำงานตรงกับ “%1”</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS ใช้สิ่งนี้ในการทำงาน การสิ้นสุดอาจทำให้บางส่วนของระบบหยุดทำงานจนกว่าคุณจะเริ่มระบบใหม่</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS ใช้สิ่งนี้ในการทำงาน การสิ้นสุดอาจทำให้บางส่วนของระบบหยุดทำงานจนกว่าคุณจะเริ่มระบบใหม่</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>สร้างงานใหม่</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>พิมพ์ชื่อโปรแกรม แล้ว Wild OS จะเปิดให้คุณ</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>พิมพ์ชื่อโปรแกรม แล้ว Loomra OS จะเปิดให้คุณ</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>บริการตัวตรวจสอบระบบ</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>เดสก์ท็อป Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>เดสก์ท็อป Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>ระบบ</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS ต้องได้รับอนุญาตจากผู้ดูแลระบบจึงจะเปลี่ยนบริการนี้ได้</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS ต้องได้รับอนุญาตจากผู้ดูแลระบบจึงจะเปลี่ยนบริการนี้ได้</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>ไม่มีบริการที่ตรงกับ “%1”</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS อ่านรายการบริการไม่ได้</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS อ่านรายการบริการไม่ได้</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>ความถี่ที่ตัวเลขและกราฟเปลี่ยน</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>แสดงโพรเซสของ Wild OS</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>แสดงโพรเซสของ Loomra OS</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>ไม่มีแอปเริ่มต้นระบบที่ตรงกับ “%1”</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>ไม่มีแอปเริ่มเมื่อคุณลงชื่อเข้าใช้ แอปที่คุณตั้งให้เริ่มพร้อม Wild OS จะแสดงที่นี่</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>ไม่มีแอปเริ่มเมื่อคุณลงชื่อเข้าใช้ แอปที่คุณตั้งให้เริ่มพร้อม Loomra OS จะแสดงที่นี่</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>ดิสก์ (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>ดิสก์ (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>ไม่</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>เปิดใน Wild OS</translation>
+            <source>Open in Loomra OS</source>
+            <translation>เปิดใน Loomra OS</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>ระบบ</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>แกนหลักและไดรเวอร์ของ Wild OS เอง</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>แกนหลักและไดรเวอร์ของ Loomra OS เอง</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

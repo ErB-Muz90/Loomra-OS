@@ -3,11 +3,11 @@
 #include <QObject>
 #include <QQmlEngine>
 
-// The sound scheme (Wild OS's own, KDE's Ocean, or no sounds) and whether a
+// The sound scheme (Loomra OS's own, KDE's Ocean, or no sounds) and whether a
 // sound plays when the desktop starts. Written where KDE's own sound module
 // writes them, kdeglobals [Sounds] Theme and Enable, and the startkde event
 // in plasma_workspace.notifyrc, so every KDE app and Plasma follow. The
-// shutdown sound is Wild OS's own, in wildosrc [Sound] ShutdownSound.
+// shutdown sound is Loomra OS's own, in wildosrc [Sound] ShutdownSound.
 class SoundTheme : public QObject
 {
     Q_OBJECT

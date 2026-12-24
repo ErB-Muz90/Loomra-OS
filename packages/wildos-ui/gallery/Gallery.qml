@@ -20,7 +20,7 @@ Window {
     height: page === "controls" ? 1560 : 900
     visible: true
     color: UI.Style.lakeNavy
-    title: "Wild OS controls"
+    title: "Loomra OS controls"
 
     Image {
         anchors.fill: parent
@@ -159,7 +159,7 @@ Window {
                         model: [UI.Style.weightLight, UI.Style.weightRegular, UI.Style.weightMedium, UI.Style.weightSemiBold, UI.Style.weightBold]
                         UI.Label {
                             required property int modelData
-                            text: "Wild OS " + modelData
+                            text: "Loomra OS " + modelData
                             size: 18
                             font.weight: modelData
                         }
@@ -619,7 +619,7 @@ Window {
 
             UI.Dialog {
                 title: "Install Invoice Maker?"
-                text: "This is a Windows app. Wild OS can run it in a sandbox, so it only reaches your Documents folder and cannot use the internet unless you allow it."
+                text: "This is a Windows app. Loomra OS can run it in a sandbox, so it only reaches your Documents folder and cannot use the internet unless you allow it."
                 size: "large"
                 iconName: "windowsapps"
                 modal: false

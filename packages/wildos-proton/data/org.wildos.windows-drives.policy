@@ -2,12 +2,12 @@
 <!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
  "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
 
   <action id="org.wildos.settings.windows-drives">
     <description>Use a Windows drive for games</description>
-    <message>Let Wild OS open this Windows drive at every start-up, so Steam can play the games on it?</message>
+    <message>Let Loomra OS open this Windows drive at every start-up, so Steam can play the games on it?</message>
     <icon_name>drive-harddisk</icon_name>
     <defaults>
       <allow_any>no</allow_any>

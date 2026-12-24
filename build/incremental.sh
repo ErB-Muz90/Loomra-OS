@@ -1,7 +1,7 @@
 # Incremental ISO builds: sourced by build.sh when it runs with --incremental.
 #
 # Two things are kept between runs:
-#   /cache/debs/<package>/<hash>/   each Wild OS package's .debs, by a hash of
+#   /cache/debs/<package>/<hash>/   each Loomra OS package's .debs, by a hash of
 #                                   its sources and of the builder image, so an
 #                                   unchanged package is never built again
 #   /work/inc/                      the finished root filesystem of the last
@@ -28,7 +28,7 @@ INC_SKIP_HOOKS="85-installer-pool.sh"
 # somewhat larger ISO for a much quicker one.
 SQUASH_LEVEL=${WILDOS_SQUASH_LEVEL:-6}
 
-# What the root filesystem is built from, apart from Wild OS's own packages.
+# What the root filesystem is built from, apart from Loomra OS's own packages.
 inc_base_stamp() {
     (
         cd "$SRC/build"
@@ -38,7 +38,7 @@ inc_base_stamp() {
     ) | sha256sum | cut -c1-16
 }
 
-# Builds the Wild OS packages in $WORK/pkgsrc, reusing cached .debs.
+# Builds the Loomra OS packages in $WORK/pkgsrc, reusing cached .debs.
 inc_build_packages() {
     local pkg name key cached builder
     builder=$(dpkg-query -W | sha256sum | cut -c1-16)

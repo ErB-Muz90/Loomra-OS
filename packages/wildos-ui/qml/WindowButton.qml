@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Shapes
 
 // Minimise, maximise, restore and close: 46 by 42 (52 in the Store's taller
-// bar) with the thin 11px glyphs of the Wild OS window frame. Glyphs and
+// bar) with the thin 11px glyphs of the Loomra OS window frame. Glyphs and
 // strokes are wildos-settings WindowButton, which matches the artboards
 // exactly (12 unit paths, 1.3 and 1.2 strokes, flat ends on minimise);
 // dimming in a window that is not in front comes from wildos-files. Close

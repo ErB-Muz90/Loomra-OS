@@ -1,46 +1,46 @@
 wildos-link (0.1.5) trixie; urgency=medium
 
-  * Links two Wild OS PCs the way a phone links: find each other on a Home
+  * Links two Loomra OS PCs the way a phone links: find each other on a Home
     network, confirm the same six-digit code. Shared clipboard with a
     "Copied on" notice, files between linked devices, and files from
     unlinked PCs nearby after you accept.
   * Mirrored folders: a folder stays the same on your linked PCs, device
     to device on Home networks, with both copies kept when both change.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
 
 wildos-link (0.1.4) trixie; urgency=medium
 
-  * Plugging in a Wild OS phone no longer brings up "Wired connection 2"
+  * Plugging in a Loomra OS phone no longer brings up "Wired connection 2"
     failing with the network unavailable: the phone's USB network gets its
     own profile that waits for the phone and never takes over the PC's
     internet. Pairing over the cable finds the phone's network again.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:03:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:03:22 +0000
 
 wildos-link (0.1.3) trixie; urgency=medium
 
   * The phone's signal and a small picture of its screen reach the Phone
     widget.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 15:21:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 15:21:39 +0000
 
 wildos-link (0.1.2) trixie; urgency=medium
 
   * Phone link no longer asks for the wallet password after signing in with
     a fingerprint. Its keys are kept in files only you can read.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:10:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:10:26 +0000
 
 wildos-link (0.1.1) trixie; urgency=medium
 
   * Pairing without a cable: the computer in pairing mode advertises over
     Bluetooth LE and the phone finds it and connects over the network.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 16:30:00 +0000
 
 wildos-link (0.1.0) trixie; urgency=medium
 
   * First version.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:38:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:38:46 +0000

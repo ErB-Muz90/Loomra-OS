@@ -348,7 +348,7 @@ int main(int argc, char *argv[])
     }
     const int code = WIFEXITED(wstatus) ? WEXITSTATUS(wstatus) : 128 + WTERMSIG(wstatus);
     if (!report.contains("child-pid")) {
-        return fail(QStringLiteral("Wild OS couldn't make the sealed space for it."));
+        return fail(QStringLiteral("Loomra OS couldn't make the sealed space for it."));
     }
     // An app that closes at once with an error most likely needs something
     // the box keeps out, such as the network or its own sandbox.

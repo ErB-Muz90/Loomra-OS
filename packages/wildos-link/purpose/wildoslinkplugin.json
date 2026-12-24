@@ -1,6 +1,6 @@
 {
     "KPlugin": {
-        "Authors": [{ "Email": "dev@wildos.io", "Name": "Wild OS" }],
+        "Authors": [{ "Email": "dev@wildos.io", "Name": "Loomra OS" }],
         "Description": "Send files to your linked phone or PC",
         "Icon": "network-connect",
         "License": "GPL-3.0-or-later",

@@ -87,7 +87,7 @@ def root_luks(runner: Runner = run) -> dict:
             "type": tok.get("type"),
             "keyslots": [int(k) for k in tok.get("keyslots", [])],
             # A TPM token without a PIN releases the key to anyone who
-            # switches the PC on. Wild OS never makes one; a PC set up
+            # switches the PC on. Loomra OS never makes one; a PC set up
             # elsewhere might have one, and the score marks it down.
             "pin": bool(tok.get("tpm2-pin") or tok.get("fido2-clientPin-required")),
             "pcrs": tok.get("tpm2-pcrs") or tok.get("tpm2-hash-pcrs"),

@@ -115,8 +115,8 @@
             <translation>%1 を実行しますか?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>このショートカットは、Wild OS や Store に含まれていないプログラムを起動します。入手元がわかっている場合のみ実行してください。</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>このショートカットは、Loomra OS や Store に含まれていないプログラムを起動します。入手元がわかっている場合のみ実行してください。</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 は別の種類のプロセッサ用に作られているため、この PC では実行できません。x86_64 または amd64 と記載されたバージョンをダウンロードしてください。</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>これは Wild OS や Store に含まれていないプログラムで、何も確認されていません。すべてのファイルを開いたり変更したりできます。入手元を信頼できる場合のみ実行してください。</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>これは Loomra OS や Store に含まれていないプログラムで、何も確認されていません。すべてのファイルを開いたり変更したりできます。入手元を信頼できる場合のみ実行してください。</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>フォルダーを作成する</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS でこれを開けませんでした。</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS でこれを開けませんでした。</translation>
         </message>
     </context>
     <context>
@@ -619,12 +619,12 @@
             <translation>ショートカットの場所を入力してください。</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS で「%1」が見つかりません。スペルを確認して、もう一度お試しください。</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS で「%1」が見つかりません。スペルを確認して、もう一度お試しください。</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS が認識できない場所です。~/Documents などのフォルダーまたはファイル、あるいは Web アドレスを入力してください。</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS が認識できない場所です。~/Documents などのフォルダーまたはファイル、あるいは Web アドレスを入力してください。</translation>
         </message>
         <message>
             <source>make a file</source>

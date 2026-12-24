@@ -169,7 +169,7 @@ FocusScope {
     // run on the calendar as well and send it in diagonally, so it is off.
     onPopupChanged: {
         if (popup) {
-            popup.title = "Wild OS clock calendar";
+            popup.title = "Loomra OS clock calendar";
             if (popup.animated !== undefined) {
                 popup.animated = false;
             }
@@ -241,7 +241,7 @@ FocusScope {
         // A notification-type window is placed where it is told and is never
         // given keyboard focus, on both X11 and Wayland.
         type: PlasmaCore.Dialog.Notification
-        title: "Wild OS clock notifications"
+        title: "Loomra OS clock notifications"
         flags: Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus
         location: PlasmaCore.Types.Floating
         hideOnWindowDeactivate: false

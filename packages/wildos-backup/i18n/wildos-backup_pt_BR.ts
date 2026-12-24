@@ -225,8 +225,8 @@
             <translation>Unidade externa</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Este é um pendrive de instalação do Wild OS, então não pode guardar backups.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Este é um pendrive de instalação do Loomra OS, então não pode guardar backups.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Sua senha do backup</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Seus backups são criptografados com esta senha. Ela fica salva no seu chaveiro, então o Backup nunca a pede. Mas, se o chaveiro for perdido, por exemplo ao trocar de PC ou reinstalar, você vai precisar desta senha para recuperar seus arquivos. Ninguém consegue abrir seus backups sem ela, nem mesmo o Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Seus backups são criptografados com esta senha. Ela fica salva no seu chaveiro, então o Backup nunca a pede. Mas, se o chaveiro for perdido, por exemplo ao trocar de PC ou reinstalar, você vai precisar desta senha para recuperar seus arquivos. Ninguém consegue abrir seus backups sem ela, nem mesmo o Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>O backup foi interrompido.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Não foi possível iniciar a ferramenta de backup que vem com o Wild OS. Instalar as atualizações mais recentes pode resolver.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Não foi possível iniciar a ferramenta de backup que vem com o Loomra OS. Instalar as atualizações mais recentes pode resolver.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Pedindo para criar a pasta do Backup na unidade</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>O Wild OS não pode gravar nesta unidade. Use uma unidade formatada para Windows ou Mac (exFAT) ou permita que o Backup crie a pasta dele.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>O Loomra OS não pode gravar nesta unidade. Use uma unidade formatada para Windows ou Mac (exFAT) ou permita que o Backup crie a pasta dele.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

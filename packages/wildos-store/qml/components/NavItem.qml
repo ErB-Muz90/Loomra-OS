@@ -14,7 +14,7 @@ T.AbstractButton {
     property bool current: false
     property int badge: 0
     property bool working: false
-    // The Wild OS mark in place of a line icon.
+    // The Loomra OS mark in place of a line icon.
     property bool mark: false
     // Only the icon, with the name as a hover label: the folded sidebar. A
     // count or an install in progress shows as a dot on the icon.

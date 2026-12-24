@@ -1,7 +1,7 @@
 Source: wildos-mail
 Section: mail
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -46,13 +46,13 @@ Depends:
  qml6-module-qtqml-workerscript,
  sonnet6-plugins,
  fonts-noto-core,
-Description: Wild OS Mail
- Email for Wild OS on evolution-data-server's mail engine: IMAP and SMTP
+Description: Loomra OS Mail
+ Email for Loomra OS on evolution-data-server's mail engine: IMAP and SMTP
  accounts kept on the PC for offline reading, messages drawn without
  scripts and with web pictures blocked until asked for, trackers blocked
  even then, and photo locations removed from attachments.
  .
- Also Wild OS Calendar, on evolution-data-server's calendar service: day,
+ Also Loomra OS Calendar, on evolution-data-server's calendar service: day,
  week and month views, Google, iCloud, CalDAV and web calendars,
  invitations answered from Mail, and reminders as notifications.
  .

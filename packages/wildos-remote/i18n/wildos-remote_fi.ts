@@ -1433,8 +1433,8 @@
             <translation>Nimi</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS -kannettava</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS -kannettava</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Tallenna avainnippuuni</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Avainnippusi on lukittu Wild OS -salasanallasi, joten tallennetut salasanat ovat luettavissa vain, kun olet kirjautuneena sisään. Mitään ei tallenneta, ennen kuin Windows hyväksyy sen.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Avainnippusi on lukittu Loomra OS -salasanallasi, joten tallennetut salasanat ovat luettavissa vain, kun olet kirjautuneena sisään. Mitään ei tallenneta, ennen kuin Windows hyväksyy sen.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Tallenna avainnippuuni</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Avainnippusi on lukittu Wild OS -salasanallasi, joten tallennetut salasanat ovat luettavissa vain, kun olet kirjautuneena sisään. Mitään ei tallenneta, ennen kuin palvelin hyväksyy sen.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Avainnippusi on lukittu Loomra OS -salasanallasi, joten tallennetut salasanat ovat luettavissa vain, kun olet kirjautuneena sisään. Mitään ei tallenneta, ennen kuin palvelin hyväksyy sen.</translation>
         </message>
         <message>
             <source>Cancel</source>

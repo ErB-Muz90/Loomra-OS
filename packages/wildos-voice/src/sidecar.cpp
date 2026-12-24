@@ -44,7 +44,7 @@ bool Sidecar::write(const QString &opusPath) const
         list.append(double(marker));
     }
     object.insert(QStringLiteral("markers"), list);
-    object.insert(QStringLiteral("app"), QStringLiteral("Wild OS Voice"));
+    object.insert(QStringLiteral("app"), QStringLiteral("Loomra OS Voice"));
     QSaveFile file(VoicePaths::sidecarOf(opusPath));
     if (!file.open(QIODevice::WriteOnly)) {
         return false;

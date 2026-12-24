@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// System > Storage > Free up space (SettingsFreeSpace.dc): what Wild OS can
+// System > Storage > Free up space (SettingsFreeSpace.dc): what Loomra OS can
 // clear, each with its real size from settings-free-space. The four items
 // that cost nothing are ticked to begin with; the three with a consequence
 // are not, and large downloads are only ever cleared from the list in
@@ -332,7 +332,7 @@ PageScroll {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.")
+                text: qsTr("There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.")
                 size: 12.5
                 color: UI.Style.inkMuted
                 wrapMode: Text.Wrap

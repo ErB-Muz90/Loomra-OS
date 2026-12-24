@@ -5,7 +5,7 @@
 #include <QTemporaryDir>
 #include <QTest>
 
-// A made-up machine: Wild OS on sda (EFI on sda1, LUKS root on sda3 as
+// A made-up machine: Loomra OS on sda (EFI on sda1, LUKS root on sda3 as
 // dm-0), a live stick on sdc, swap on nvme0n1, and a USB stick on sdb
 // with an ordinary partition and an unlocked LUKS one (dm-1).
 class FormatSafetyTest : public QObject

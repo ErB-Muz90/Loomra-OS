@@ -67,8 +67,8 @@
             <translation>Пустой широкоформатный слайд, готовый к заголовку.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Пустая страница A4 со стилями Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Пустая страница A4 со стилями Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

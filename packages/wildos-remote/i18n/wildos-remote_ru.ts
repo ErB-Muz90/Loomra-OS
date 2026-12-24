@@ -1433,8 +1433,8 @@
             <translation>Имя</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Ноутбук с Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Ноутбук с Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Сохранить в моей связке ключей</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Ваша связка ключей заблокирована паролем Wild OS, поэтому сохранённые пароли доступны только во время вашего сеанса. Ничего не сохраняется, пока Windows не примет данные.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Ваша связка ключей заблокирована паролем Loomra OS, поэтому сохранённые пароли доступны только во время вашего сеанса. Ничего не сохраняется, пока Windows не примет данные.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Сохранить в моей связке ключей</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Ваша связка ключей заблокирована паролем Wild OS, поэтому сохранённые пароли доступны только во время вашего сеанса. Ничего не сохраняется, пока сервер не примет данные.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Ваша связка ключей заблокирована паролем Loomra OS, поэтому сохранённые пароли доступны только во время вашего сеанса. Ничего не сохраняется, пока сервер не примет данные.</translation>
         </message>
         <message>
             <source>Cancel</source>

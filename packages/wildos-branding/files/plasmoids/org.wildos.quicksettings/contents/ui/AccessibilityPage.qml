@@ -4,7 +4,7 @@ import QtQuick
 import QtQuick.Layouts
 import WildOS.UI as UI
 
-// Accessibility, opened from its tile: the switches Wild OS has for seeing
+// Accessibility, opened from its tile: the switches Loomra OS has for seeing
 // the screen more easily, each one live.
 FocusScope {
     id: page

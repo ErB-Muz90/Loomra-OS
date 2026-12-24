@@ -116,8 +116,8 @@
             <translation>Suriin ang pangalan at subukan ulit.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Hindi mahanap ng Wild OS ang “%1”. Suriin ang pangalan at subukan ulit.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Hindi mahanap ng Loomra OS ang “%1”. Suriin ang pangalan at subukan ulit.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Desktop ng Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Desktop ng Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Mga background process</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Mga proseso ng Wild OS</translation>
+            <source>Loomra OS processes</source>
+            <translation>Mga proseso ng Loomra OS</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Walang tumatakbong tumutugma sa “%1”.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Ginagamit ito ng Wild OS para tumakbo. Ang pagtatapos nito ay maaaring makahinto sa paggana ng bahagi ng system hanggang mag-restart ka.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Ginagamit ito ng Loomra OS para tumakbo. Ang pagtatapos nito ay maaaring makahinto sa paggana ng bahagi ng system hanggang mag-restart ka.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Gumawa ng bagong task</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>I-type ang pangalan ng program at bubuksan ito ng Wild OS para sa iyo.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>I-type ang pangalan ng program at bubuksan ito ng Loomra OS para sa iyo.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Serbisyo ng system monitor</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Desktop ng Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Desktop ng Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>System</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Kailangan ng Wild OS ng pahintulot ng administrator para baguhin ang serbisyong ito.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Kailangan ng Loomra OS ng pahintulot ng administrator para baguhin ang serbisyong ito.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Walang serbisyong tumutugma sa “%1”.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Hindi nabasa ng Wild OS ang listahan ng mga serbisyo.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Hindi nabasa ng Loomra OS ang listahan ng mga serbisyo.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Gaano kadalas nagbabago ang mga numero at graph</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Ipakita ang mga proseso ng Wild OS</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Ipakita ang mga proseso ng Loomra OS</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Walang startup app na tumutugma sa “%1”.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Walang app na nagsisimula kapag nag-sign in ka. Lalabas dito ang mga app na itinakda mong magsimula kasabay ng Wild OS.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Walang app na nagsisimula kapag nag-sign in ka. Lalabas dito ang mga app na itinakda mong magsimula kasabay ng Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Disk (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Disk (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Hindi</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Buksan sa Wild OS</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Buksan sa Loomra OS</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>System</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Sariling core at mga driver ng Wild OS</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Sariling core at mga driver ng Loomra OS</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

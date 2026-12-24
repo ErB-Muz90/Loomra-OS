@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 # libvirt's qemu hook for Windows mode on the Windows already on this PC
 # (winmode/existing.py): puts the virtual PC's disk together before it
-# starts and gives the partition back to Wild OS after it stops. Does
+# starts and gives the partition back to Loomra OS after it stops. Does
 # nothing for any other virtual PC, or for a Windows mode with its own disk.
 import os
 import sys

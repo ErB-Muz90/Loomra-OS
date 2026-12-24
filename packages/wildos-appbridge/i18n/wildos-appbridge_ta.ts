@@ -16,12 +16,12 @@
             <translation>போதுமான காலி இடம் இல்லை. இதற்கு %1 MB தேவை.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>முகப்புக் கோப்புறையில் உள்ள Applications கோப்புறையில் Wild OS ஆல் எழுத முடியவில்லை.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>முகப்புக் கோப்புறையில் உள்ள Applications கோப்புறையில் Loomra OS ஆல் எழுத முடியவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS ஆல் இதைத் தொடக்கத்தில் சேர்க்க முடியவில்லை.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS ஆல் இதைத் தொடக்கத்தில் சேர்க்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>இந்தக் கோப்பு Windows நிரல் அல்ல, அல்லது சேதமடைந்துள்ளது. அது எங்கிருந்து வந்தது என்று சரிபார்த்து, மீண்டும் பதிவிறக்கவும்.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>இந்தக் கணினியில் Windows 11 Home உள்ளது, அது Wild OS-இல் Windows பயன்பாடுகளை இன்னும் இயக்க முடியாது. Windows 11 Pro-க்கு Microsoft வழங்கும் மேம்படுத்தல் இந்தக் கணினியின் உரிமத்தைப் பயன்படுத்துகிறது, அல்லது Wild OS பதிப்பை அல்லது இணையத்தில் Office-ஐப் பயன்படுத்தவும்.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>இந்தக் கணினியில் Windows 11 Home உள்ளது, அது Loomra OS-இல் Windows பயன்பாடுகளை இன்னும் இயக்க முடியாது. Windows 11 Pro-க்கு Microsoft வழங்கும் மேம்படுத்தல் இந்தக் கணினியின் உரிமத்தைப் பயன்படுத்துகிறது, அல்லது Loomra OS பதிப்பை அல்லது இணையத்தில் Office-ஐப் பயன்படுத்தவும்.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>முழுமையாக இயங்காமல் போகலாம்</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OS-இல் இயங்காது</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OS-இல் இயங்காது</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>இன்னும் சோதிக்கப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS இந்தப் பயன்பாட்டைச் சோதித்துள்ளது</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS இந்தப் பயன்பாட்டைச் சோதித்துள்ளது</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>இது இந்தக் கணினியில் இயங்காது</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS இந்தப் பயன்பாட்டை இன்னும் சோதிக்கவில்லை</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS இந்தப் பயன்பாட்டை இன்னும் சோதிக்கவில்லை</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>நீங்கள் நம்பும் பயன்பாடுகளை மட்டும் நிறுவவும்</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 ஒரு Wild OS பயன்பாடாக சிறப்பாக இயங்கும். அழைப்புகள், திரைப் பகிர்வு மற்றும் அறிவிப்புகள் நேரடியாக வேலை செய்யும், Windows பயன்முறை இல்லாமல் உடனே தொடங்கும்.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 ஒரு Loomra OS பயன்பாடாக சிறப்பாக இயங்கும். அழைப்புகள், திரைப் பகிர்வு மற்றும் அறிவிப்புகள் நேரடியாக வேலை செய்யும், Windows பயன்முறை இல்லாமல் உடனே தொடங்கும்.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1 ஐ Wild OS பயன்பாடாக நிறுவு (பரிந்துரைக்கப்படுகிறது)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1 ஐ Loomra OS பயன்பாடாக நிறுவு (பரிந்துரைக்கப்படுகிறது)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 வேறு வகைச் செயலிக்காக உருவாக்கப்பட்டது, எனவே இந்தக் கணினியில் இயங்காது. அதற்குப் பதிலாக x86_64 அல்லது amd64 எனக் குறிக்கப்பட்ட பதிப்பைப் பதிவிறக்கவும்.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>பாதுகாப்பு அமைப்பாக, உங்கள் முகப்புக் கோப்புறையிலிருந்து நிரல்கள் இயங்க முடியாதபடி இந்தக் கணினி அமைக்கப்பட்டுள்ளது. Wild OS இதைத் தவிர்க்காது. Store இலிருந்து பயன்பாடுகளை நிறுவவும், அல்லது இந்தக் கணினியை நிர்வகிப்பவரிடம் கேட்கவும்.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>பாதுகாப்பு அமைப்பாக, உங்கள் முகப்புக் கோப்புறையிலிருந்து நிரல்கள் இயங்க முடியாதபடி இந்தக் கணினி அமைக்கப்பட்டுள்ளது. Loomra OS இதைத் தவிர்க்காது. Store இலிருந்து பயன்பாடுகளை நிறுவவும், அல்லது இந்தக் கணினியை நிர்வகிப்பவரிடம் கேட்கவும்.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

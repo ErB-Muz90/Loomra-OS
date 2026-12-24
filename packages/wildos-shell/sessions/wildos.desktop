@@ -3,5 +3,5 @@ Type=Application
 Exec=/usr/lib/x86_64-linux-gnu/libexec/plasma-dbus-run-session-if-needed /usr/bin/startplasma-wayland
 TryExec=/usr/bin/startplasma-wayland
 DesktopNames=KDE
-Name=Wild OS
-Comment=The Wild OS desktop
+Name=Loomra OS
+Comment=The Loomra OS desktop

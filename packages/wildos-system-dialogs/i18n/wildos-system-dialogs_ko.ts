@@ -96,16 +96,16 @@
             <translation>보안 키를 터치하세요.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS에서 지금 암호를 확인할 수 없습니다. 다시 시도하려면 예를 선택하세요.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS에서 지금 암호를 확인할 수 없습니다. 다시 시도하려면 예를 선택하세요.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>암호와 관계없이 이 요청은 더 이상 승인할 수 없습니다. 아니요를 선택한 다음 요청한 앱에서 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS에서 그 암호를 확인할 수 없어서 틀린 것으로 처리하지 않았습니다. 다시 시도하세요.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS에서 그 암호를 확인할 수 없어서 틀린 것으로 처리하지 않았습니다. 다시 시도하세요.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>이 앱은 32비트 앱이며 엄격 및 최대 보호 수준에서는 32비트 앱이 꺼져 있습니다. 사용하려면 먼저 설정 &gt; 개인 정보 및 보안에서 표준 보호를 선택하세요.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1은(는) 32비트 앱이며 Wild OS는 보안을 위해 32비트 앱을 꺼 둡니다. 켜면 앱을 실행할 수 있지만 심각한 보안 결함이 있었던 시스템 부분이 추가됩니다. 다시 시작해야 합니다.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1은(는) 32비트 앱이며 Loomra OS는 보안을 위해 32비트 앱을 꺼 둡니다. 켜면 앱을 실행할 수 있지만 심각한 보안 결함이 있었던 시스템 부분이 추가됩니다. 다시 시작해야 합니다.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>이 앱은 32비트 앱이며 Wild OS는 보안을 위해 32비트 앱을 꺼 둡니다. 켜면 앱을 실행할 수 있지만 심각한 보안 결함이 있었던 시스템 부분이 추가됩니다. 다시 시작해야 합니다.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>이 앱은 32비트 앱이며 Loomra OS는 보안을 위해 32비트 앱을 꺼 둡니다. 켜면 앱을 실행할 수 있지만 심각한 보안 결함이 있었던 시스템 부분이 추가됩니다. 다시 시작해야 합니다.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1이(가) 작동하지 않을 수 있습니다</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS에서 이 장치의 드라이버를 찾지 못했습니다.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS에서 이 장치의 드라이버를 찾지 못했습니다.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>%1을(를) 설정할 수 없습니다</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS에서 드라이버를 다운로드하지 못했습니다. 인터넷에 연결되어 있는지 확인한 다음, 프린터를 분리했다가 다시 연결하세요.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS에서 드라이버를 다운로드하지 못했습니다. 인터넷에 연결되어 있는지 확인한 다음, 프린터를 분리했다가 다시 연결하세요.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>다시 시작한 후에 작동합니다. 열려 있는 앱에는 먼저 저장하라는 메시지가 표시됩니다.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>%1을(를) 설치하신 것을 확인했습니다. 많은 게임에 아래 두 가지가 필요하지만, Wild OS는 보안을 위해 이 기능을 꺼 둡니다. 켜면 보호 수준이 약간 낮아집니다.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>%1을(를) 설치하신 것을 확인했습니다. 많은 게임에 아래 두 가지가 필요하지만, Loomra OS는 보안을 위해 이 기능을 꺼 둡니다. 켜면 보호 수준이 약간 낮아집니다.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>많은 게임에 아래 두 가지가 필요하지만, Wild OS는 보안을 위해 이 기능을 꺼 둡니다. 켜면 보호 수준이 약간 낮아집니다.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>많은 게임에 아래 두 가지가 필요하지만, Loomra OS는 보안을 위해 이 기능을 꺼 둡니다. 켜면 보호 수준이 약간 낮아집니다.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Easy Anti-Cheat를 사용하는 온라인 게임을 시작할 수 있게 합니다. 일부 게임은 PC 펌웨어에서 추가 단계도 필요하며, 설정에서 안내해 드립니다.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>이 기능들을 켜려면 다시 시작해야 합니다. Wild OS는 다시 시작하기 전에 물어보므로 하던 작업을 먼저 마칠 수 있습니다.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>이 기능들을 켜려면 다시 시작해야 합니다. Loomra OS는 다시 시작하기 전에 물어보므로 하던 작업을 먼저 마칠 수 있습니다.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>이 기능을 켜려면 다시 시작해야 합니다. Wild OS는 다시 시작하기 전에 물어보므로 하던 작업을 먼저 마칠 수 있습니다.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>이 기능을 켜려면 다시 시작해야 합니다. Loomra OS는 다시 시작하기 전에 물어보므로 하던 작업을 먼저 마칠 수 있습니다.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>응답할 때까지 기다리거나 닫을 수 있습니다. 닫으면 저장하지 않은 작업이 사라질 수 있습니다.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>다른 컴퓨터에서 실행 중이므로 Wild OS는 응답을 기다리는 것밖에 할 수 없습니다.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>다른 컴퓨터에서 실행 중이므로 Loomra OS는 응답을 기다리는 것밖에 할 수 없습니다.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Wild OS 보안</translation>
+            <source>Loomra OS security</source>
+            <translation>Loomra OS 보안</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>앱</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>확인됨: Wild OS의 일부</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>확인됨: Loomra OS의 일부</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>아무것도 켤 수 없습니다. 설정 &gt; 게임에서 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS가 %1에 다시 시작됩니다</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS가 %1에 다시 시작됩니다</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>선택한 시간에 업데이트를 완료합니다. 그 전에 작업을 저장하세요.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS가 %1분 후 다시 시작됩니다</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS가 %1분 후 다시 시작됩니다</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>업데이트를 완료하려면 다시 시작하세요</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>선택한 시간에 Wild OS가 1초 후 다시 시작됩니다. 앱과 창은 둔 위치에 다시 열립니다.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>선택한 시간에 Loomra OS가 1초 후 다시 시작됩니다. 앱과 창은 둔 위치에 다시 열립니다.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>선택한 시간에 Wild OS가 %1초 후 다시 시작됩니다. 앱과 창은 둔 위치에 다시 열립니다.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>선택한 시간에 Loomra OS가 %1초 후 다시 시작됩니다. 앱과 창은 둔 위치에 다시 열립니다.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>지금 다시 시작</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>아무도 PC를 사용하지 않으므로 Wild OS가 1초 후 다시 시작됩니다. 저장하지 않은 작업이 있는 앱은 먼저 저장할지 묻습니다.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>아무도 PC를 사용하지 않으므로 Loomra OS가 1초 후 다시 시작됩니다. 저장하지 않은 작업이 있는 앱은 먼저 저장할지 묻습니다.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>아무도 PC를 사용하지 않으므로 Wild OS가 %1초 후 다시 시작됩니다. 저장하지 않은 작업이 있는 앱은 먼저 저장할지 묻습니다.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>아무도 PC를 사용하지 않으므로 Loomra OS가 %1초 후 다시 시작됩니다. 저장하지 않은 작업이 있는 앱은 먼저 저장할지 묻습니다.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>이 요청은 Wild OS의 일부가 아닙니다.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>이 요청은 Loomra OS의 일부가 아닙니다.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>이 프로그램은 Wild OS의 일부가 아닙니다.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>이 프로그램은 Loomra OS의 일부가 아닙니다.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>이 앱은 Wild OS의 일부가 아닙니다.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>이 앱은 Loomra OS의 일부가 아닙니다.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>이 스크립트는 Wild OS의 일부가 아닙니다.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>이 스크립트는 Loomra OS의 일부가 아닙니다.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>이 스크립트는 설치된 후에 변경되었습니다.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>이 요청은 Wild OS 외부에서 왔습니다.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>이 요청은 Loomra OS 외부에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>이 프로그램은 Wild OS 외부에서 왔습니다.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>이 프로그램은 Loomra OS 외부에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>이 앱은 Wild OS 외부에서 왔습니다.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>이 앱은 Loomra OS 외부에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>이 스크립트는 Wild OS 외부에서 왔습니다.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>이 스크립트는 Loomra OS 외부에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>이 요청은 Wild OS가 아니라 %1에서 왔습니다.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>이 요청은 Loomra OS가 아니라 %1에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>이 프로그램은 Wild OS가 아니라 %1에서 왔습니다.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>이 프로그램은 Loomra OS가 아니라 %1에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>이 앱은 Wild OS가 아니라 %1에서 왔습니다.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>이 앱은 Loomra OS가 아니라 %1에서 왔습니다.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>이 스크립트는 Wild OS가 아니라 %1에서 왔습니다.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>이 스크립트는 Loomra OS가 아니라 %1에서 왔습니다.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>다시 시작을 기다리는 업데이트를 취소하려고 합니다.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>컴퓨터를 다음에 다시 시작할 때 Wild OS를 업그레이드하려고 합니다.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>컴퓨터를 다음에 다시 시작할 때 Loomra OS를 업그레이드하려고 합니다.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Wild OS를 새 버전으로 업그레이드하려고 합니다.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Loomra OS를 새 버전으로 업그레이드하려고 합니다.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>Windows 앱</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Wild OS에서 차단한 USB 장치를 뽑을 때까지 허용하려고 합니다.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Loomra OS에서 차단한 USB 장치를 뽑을 때까지 허용하려고 합니다.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>이 컴퓨터가 업데이트를 확인하는 방식을 변경하려고 합니다.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Wild OS가 업데이트를 설치하는 방식을 변경하려고 합니다.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Loomra OS가 업데이트를 설치하는 방식을 변경하려고 합니다.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>앱에서 보류를 요청했는데도 %1</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS에서 알 수 없는 요청입니다.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS에서 알 수 없는 요청입니다.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>이 앱은 외부 앱 소스에서 설치되었습니다.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Wild OS 외부에서 가져온 파일로 패키지를 설치하며 확인된 적이 없습니다.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Loomra OS 외부에서 가져온 파일로 패키지를 설치하며 확인된 적이 없습니다.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>Windows 모드에서 실행 중</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Windows 앱은 Wild OS의 나머지와 같은 카메라, 마이크, 스피커를 사용합니다. 사용 중일 때는 카메라 옆의 표시등과 트레이 아이콘으로 알 수 있습니다.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Windows 앱은 Loomra OS의 나머지와 같은 카메라, 마이크, 스피커를 사용합니다. 사용 중일 때는 카메라 옆의 표시등과 트레이 아이콘으로 알 수 있습니다.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>Windows를 종료하면 앱이 닫히고 저장하지 않은 변경 내용이 사라집니다. 먼저 앱에서 작업을 저장하거나, 모든 것을 그대로 유지하는 Windows 모드 디스크 저장을 대신 사용하세요.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>아무것도 사라지지 않습니다. Wild OS가 저장하지 않은 변경 내용을 포함하여 그대로 유지하고 다음에 로그인할 때 다시 열 수 있습니다.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>아무것도 사라지지 않습니다. Loomra OS가 저장하지 않은 변경 내용을 포함하여 그대로 유지하고 다음에 로그인할 때 다시 열 수 있습니다.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>아무것도 사라지지 않습니다. Wild OS가 저장하지 않은 변경 내용을 포함하여 그대로 유지하고 다음에 켤 때 다시 열 수 있습니다.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>아무것도 사라지지 않습니다. Loomra OS가 저장하지 않은 변경 내용을 포함하여 그대로 유지하고 다음에 켤 때 다시 열 수 있습니다.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>열기</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>선택하지 않으면 Wild OS가 1초 후 작업을 유지합니다.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>선택하지 않으면 Loomra OS가 1초 후 작업을 유지합니다.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>선택하지 않으면 Wild OS가 %1초 후 작업을 유지합니다.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>선택하지 않으면 Loomra OS가 %1초 후 작업을 유지합니다.</translation>
         </message>
         <message>
             <source>Go back</source>

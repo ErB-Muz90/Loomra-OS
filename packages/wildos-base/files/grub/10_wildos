@@ -1,6 +1,6 @@
 #!/bin/sh
-# The Wild OS entries of the start-up menu: "Wild OS" and "Wild OS (safe
-# graphics)", both starting the newest kernel, and "Wild OS (previous
+# The Loomra OS entries of the start-up menu: "Loomra OS" and "Loomra OS (safe
+# graphics)", both starting the newest kernel, and "Loomra OS (previous
 # version)" when an older kernel is still installed. They take the place of
 # Kicksecure's boot mode entries, whose scripts wildos-base moves out of
 # /etc/grub.d (see its preinst).
@@ -8,14 +8,14 @@
 # The titles are written here rather than built from GRUB_DISTRIBUTOR, which
 # has to stay the bare "wildos" that names the EFI folder (40_wildos.cfg).
 #
-# The class of each entry picks its picture in the Wild OS GRUB theme
+# The class of each entry picks its picture in the Loomra OS GRUB theme
 # (wildos-branding), which draws every title as an image.
 set -e
 
 . "$pkgdatadir/grub-mkconfig_lib"
 
 # Newest first. apt keeps the kernel before the newest one installed until a
-# later update replaces it, which is what "Wild OS (previous version)" starts.
+# later update replaces it, which is what "Loomra OS (previous version)" starts.
 kernels=$(for f in /boot/vmlinuz-*; do
     if grub_file_is_not_garbage "$f"; then echo "$f"; fi
 done | version_sort -r | head -n 2)
@@ -58,7 +58,7 @@ use_kernel() {
 # entry TITLE CLASS ID KERNEL_ARGUMENTS [OPTIONS], for the kernel use_kernel
 # last chose.
 #
-# Every Wild OS entry is --unrestricted: when "Ask for my password before
+# Every Loomra OS entry is --unrestricted: when "Ask for my password before
 # starting another system" closes GRUB's menu (wildos-startup's
 # 16_wildos_startup), these are the ones that still start without asking.
 #
@@ -111,13 +111,13 @@ quiet="fbcon=vc:1-62"
 
 use_kernel "$(echo "$kernels" | sed -n 1p)"
 # The id Debian gives its default entry, so a saved default or grub-reboot
-# from before Wild OS took over the menu still finds it.
-entry "Wild OS" wildos "gnulinux-simple-$device_id" "$args $quiet"
+# from before Loomra OS took over the menu still finds it.
+entry "Loomra OS" wildos "gnulinux-simple-$device_id" "$args $quiet"
 # The USB stick's "safe graphics" fix: the firmware's framebuffer instead of
 # the graphics driver, for screens that stay black or garbled.
 # Start-up recovery's Safe mode starts this entry with wildos_safe set
 # (wildos-recovery's 15_wildos_recovery): no NVIDIA modules, no startup apps.
-entry "Wild OS (safe graphics)" wildos-safe-graphics "wildos-safe-graphics-$device_id" "$args nomodeset \${wildos_safe}"
+entry "Loomra OS (safe graphics)" wildos-safe-graphics "wildos-safe-graphics-$device_id" "$args nomodeset \${wildos_safe}"
 
 previous=$(echo "$kernels" | sed -n 2p)
 # After a new kernel failed to reach the desktop, the PC starts this entry
@@ -130,17 +130,17 @@ if [ -n "$ok" ] && [ "/boot/vmlinuz-$ok" != "$(echo "$kernels" | sed -n 1p)" ]  
 fi
 if [ -n "$previous" ]; then
     use_kernel "$previous"
-    # The way back when an update leaves Wild OS unable to start. The id
+    # The way back when an update leaves Loomra OS unable to start. The id
     # leaves the version out, so it stays the same as kernels come and go.
-    entry "Wild OS (previous version)" wildos-previous "wildos-previous-$device_id" "$args $quiet"
+    entry "Loomra OS (previous version)" wildos-previous "wildos-previous-$device_id" "$args $quiet"
 fi
 
-# The start-up manager (wildos-startup): the same start of Wild OS, which
+# The start-up manager (wildos-startup): the same start of Loomra OS, which
 # stops before the boot screen to show everything this PC can start. Space
 # held while the PC starts picks it, as a key press GRUB acts on even with
 # its menu hidden. wsm_how says why GRUB itself sent the start here, if it
 # did (16_wildos_startup). With the manager switched off in Settings the
-# entry starts Wild OS as usual.
+# entry starts Loomra OS as usual.
 if [ -x /usr/lib/wildos/startup-manager ]; then
     if [ -n "$previous" ]; then
         entry "Start-up manager (previous version)" wildos-manager "wildos-manager-previous-$device_id" "$args wildos.manager=\${wsm_how}"

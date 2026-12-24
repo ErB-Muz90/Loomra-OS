@@ -1,4 +1,4 @@
-// wildos-notes: Notes, the Wild OS notes app. Every note is a Markdown file
+// wildos-notes: Notes, the Loomra OS notes app. Every note is a Markdown file
 // in ~/Notes, one folder per notebook, so they read the same in any editor.
 // Nothing goes online.
 //
@@ -76,7 +76,7 @@ QObject *makeSplash(QQmlEngine *engine)
 int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand the picture dialog to the Wild OS file dialog.
+    // platform theme hand the picture dialog to the Loomra OS file dialog.
     QApplication app(argc, argv);
     // KDBusService takes the D-Bus name org.wildos.notes from this domain
     // and name, the name in the desktop file.
@@ -89,7 +89,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-notes")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Notes"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Notes"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addOption({QStringLiteral("quick"), QStringLiteral("Open a quick note.")});

@@ -530,8 +530,8 @@
             <translation>இடம்</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>

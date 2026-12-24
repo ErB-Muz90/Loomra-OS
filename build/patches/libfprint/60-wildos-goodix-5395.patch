@@ -11,7 +11,7 @@ Description: Goodix 27c6:5395 reader (Dell Precision 5540, XPS 15 7590 and 9570)
  tied to the fingerprints either system has stored. With Windows' key in
  /var/lib/fprint/goodix53x5.psk that key is used and nothing is written.
  .
- Wild OS changes: nothing is written until /etc/wildos/fingerprint-keys has
+ Loomra OS changes: nothing is written until /etc/wildos/fingerprint-keys has
  this reader's file, which Settings makes once someone setting up a finger
  has read about the key and gone on; until then opening a reader with
  another key fails. The only production write the family may send is to the
@@ -130,7 +130,7 @@ index 62c3338..6e84b65 100644
    GError                           *pending_enroll_error;
  };
  
--/* Returns the sensor's family. Wild OS builds only the 533c (GM168SEC)
+-/* Returns the sensor's family. Loomra OS builds only the 533c (GM168SEC)
 - * family: the HTSEC family provisions a PSK on 5335/5385/5395 sensors, and
 - * no code that writes a key to a sensor is built. */
 +/* Returns the sensor's family; fixed by its USB id, so valid before open.
@@ -466,7 +466,7 @@ index 0000000..2fe0806
 +  return TRUE;
 +}
 +
-+/* Wild OS: Settings explains the key and asks before the first finger, and
++/* Loomra OS: Settings explains the key and asks before the first finger, and
 + * its root helper then makes this file. Anything that can claim the reader
 + * opens it, so asking in Settings alone would not be enough. */
 +#ifndef GOODIX_HTSEC_KEY_AGREED
@@ -480,7 +480,7 @@ index 0000000..2fe0806
 +}
 +
 +/* The driver gives these sensors its own key, so it may write that one
-+ * production slot, once someone has agreed to it. Wild OS refuses everything
++ * production slot, once someone has agreed to it. Loomra OS refuses everything
 + * else that would change what the sensor stores: any other production write,
 + * a firmware write and an APP erase. The driver sends none of them. */
 +static gboolean

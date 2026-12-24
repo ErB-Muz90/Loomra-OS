@@ -115,8 +115,8 @@
             <translation>%1 uitvoeren?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Deze snelkoppeling start een programma dat niet bij Wild OS of de Store hoort. Voer het alleen uit als je weet waar het vandaan komt.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Deze snelkoppeling start een programma dat niet bij Loomra OS of de Store hoort. Voer het alleen uit als je weet waar het vandaan komt.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 is gemaakt voor een ander type processor en kan dus niet draaien op deze pc. Download in plaats daarvan de versie met x86_64 of amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Dit is een programma dat niet bij Wild OS of de Store hoort en door niets is gecontroleerd. Het kan al je bestanden openen en wijzigen. Voer het alleen uit als je de herkomst vertrouwt.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Dit is een programma dat niet bij Loomra OS of de Store hoort en door niets is gecontroleerd. Het kan al je bestanden openen en wijzigen. Voer het alleen uit als je de herkomst vertrouwt.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>een map te maken</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS kon dit niet openen.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS kon dit niet openen.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Typ waar de snelkoppeling naartoe moet.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS kan "%1" niet vinden. Controleer de spelling en probeer het opnieuw.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS kan "%1" niet vinden. Controleer de spelling en probeer het opnieuw.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Dat is geen plek die Wild OS kent. Typ een map of bestand zoals ~/Documents, of een webadres.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Dat is geen plek die Loomra OS kent. Typ een map of bestand zoals ~/Documents, of een webadres.</translation>
         </message>
         <message>
             <source>make a file</source>

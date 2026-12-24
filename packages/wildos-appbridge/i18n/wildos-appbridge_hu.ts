@@ -16,12 +16,12 @@
             <translation>Nincs elég szabad hely. %1 MB szükséges.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>A Wild OS nem tudott írni a Saját mappában lévő Applications mappába.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>A Loomra OS nem tudott írni a Saját mappában lévő Applications mappába.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>A Wild OS nem tudta hozzáadni a Start menühöz.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>A Loomra OS nem tudta hozzáadni a Start menühöz.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Ez a fájl nem Windows-program, vagy sérült. Ellenőrizze, honnan származik, és töltse le újra.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Ezen a számítógépen Windows 11 Home van, amely még nem tud Windows-alkalmazásokat futtatni a Wild OS rendszeren. A Microsoft Windows 11 Pro-ra való frissítése ennek a számítógépnek a licencét használja, vagy használja a Wild OS-es változatot vagy az Office webes verzióját.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Ezen a számítógépen Windows 11 Home van, amely még nem tud Windows-alkalmazásokat futtatni a Loomra OS rendszeren. A Microsoft Windows 11 Pro-ra való frissítése ennek a számítógépnek a licencét használja, vagy használja a Loomra OS-es változatot vagy az Office webes verzióját.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Lehet, hogy nem fut tökéletesen</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Nem fut a Wild OS rendszeren</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Nem fut a Loomra OS rendszeren</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Még nincs tesztelve</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>A Wild OS tesztelte ezt az alkalmazást</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>A Loomra OS tesztelte ezt az alkalmazást</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Nem futtatható ezen a számítógépen</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>A Wild OS még nem tesztelte ezt az alkalmazást</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>A Loomra OS még nem tesztelte ezt az alkalmazást</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Csak megbízható alkalmazásokat telepítsen</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>A(z) %1 Wild OS-alkalmazásként működik a legjobban. A hívások, a képernyőmegosztás és az értesítések natívan működnek, és a Windows-mód nélkül azonnal elindul.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>A(z) %1 Loomra OS-alkalmazásként működik a legjobban. A hívások, a képernyőmegosztás és az értesítések natívan működnek, és a Windows-mód nélkül azonnal elindul.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1 telepítése Wild OS-alkalmazásként (ajánlott)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1 telepítése Loomra OS-alkalmazásként (ajánlott)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>A(z) %1 más típusú processzorhoz készült, ezért nem futhat ezen a számítógépen. Töltse le helyette az x86_64 vagy amd64 jelölésű verziót.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Ezen a számítógépen biztonsági beállításként a programok nem futhatnak a Saját mappából. A Wild OS ezt nem kerüli meg. Telepítsen alkalmazásokat a Store-ból, vagy kérdezze meg azt, aki a számítógépet kezeli.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Ezen a számítógépen biztonsági beállításként a programok nem futhatnak a Saját mappából. A Loomra OS ezt nem kerüli meg. Telepítsen alkalmazásokat a Store-ból, vagy kérdezze meg azt, aki a számítógépet kezeli.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

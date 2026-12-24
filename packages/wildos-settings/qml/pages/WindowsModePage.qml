@@ -208,8 +208,8 @@ PageScroll {
                 // Windows only takes a new limit when it starts from off, so
                 // until then the row says plainly that the change is waiting.
                 description: page.status.memoryPending
-                    ? qsTr("Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.").arg(page.options.memoryGb || 4)
-                    : qsTr("Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.")
+                    ? qsTr("Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.").arg(page.options.memoryGb || 4)
+                    : qsTr("Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.")
 
                 UI.ComboBox {
                     anchors.verticalCenter: parent.verticalCenter
@@ -224,7 +224,7 @@ PageScroll {
             // slice of Intel's built-in graphics where that is safe; a whole
             // graphics device is only ever given to Windows by choice here.
             // Every choice the PC has is listed with its state: ready, after a
-            // restart (Wild OS makes the change), or not possible and why. The
+            // restart (Loomra OS makes the change), or not possible and why. The
             // drop-down can't grey a choice out, so picking one that isn't
             // possible only says why under the row.
             UI.ListRow {
@@ -268,11 +268,11 @@ PageScroll {
                     switch (reason) {
                     case "screens": return qsTr("It shows your screens.");
                     case "boot": return qsTr("This PC starts up on it.");
-                    case "only-one": return qsTr("Wild OS needs it, as this PC has no other graphics.");
+                    case "only-one": return qsTr("Loomra OS needs it, as this PC has no other graphics.");
                     case "group": return qsTr("It shares its IOMMU group with other devices.");
                     case "memory": return qsTr("This PC needs 15 GB of memory or more.");
                     case "firmware": return qsTr("The IOMMU is off in this PC's firmware settings.");
-                    case "generation": return qsTr("This generation of Intel graphics can't keep a share apart from Wild OS.");
+                    case "generation": return qsTr("This generation of Intel graphics can't keep a share apart from Loomra OS.");
                     case "no-slices": return qsTr("This graphics can't be split into shares.");
                     case "faulted": return qsTr("It stopped working properly with Windows before.");
                     default: return qsTr("It isn't on this PC now.");
@@ -280,7 +280,7 @@ PageScroll {
                 }
                 function restartText(needs) {
                     const what = (needs || []).map(n => n === "driver" ? qsTr("Intel graphics switches to its newer driver.")
-                        : qsTr("Wild OS includes the built-in graphics in the IOMMU."));
+                        : qsTr("Loomra OS includes the built-in graphics in the IOMMU."));
                     return qsTr("Needs a restart. %1").arg(what.join(" "));
                 }
                 function autoText() {
@@ -307,7 +307,7 @@ PageScroll {
                     if (graphicsRow.gpu.route === "slice")
                         return qsTr("Windows has a share of the built-in graphics.");
                     if (graphicsRow.gpu.route === "spare")
-                        return qsTr("Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.").arg(graphicsRow.heldName());
+                        return qsTr("Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.").arg(graphicsRow.heldName());
                     if (graphicsRow.next.route === "slice")
                         return qsTr("Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.");
                     if (graphicsRow.next.route === "spare")
@@ -425,7 +425,7 @@ PageScroll {
     // Devices that only work with Windows. The service (winmode/usb.py)
     // remembers each choice and hands the device over whenever Windows
     // runs; this lists what is plugged in and says plainly why a device
-    // stays with Wild OS.
+    // stays with Loomra OS.
     ColumnLayout {
         id: usbSection
         Layout.fillWidth: true
@@ -469,16 +469,16 @@ PageScroll {
             case "blocked": return WindowsUsb.canAllow ? qsTr("Blocked by USB protection until you allow it")
                                                        : qsTr("Blocked by USB protection. Allow it from the shield on the taskbar.");
             case "refused":
-                if (device.problem === "keyboard") return qsTr("You type into Wild OS with it, so it stays here");
-                if (device.problem === "pointer") return qsTr("You move the pointer in Wild OS with it, so it stays here");
-                return qsTr("Wild OS runs from this drive, so it stays here");
+                if (device.problem === "keyboard") return qsTr("You type into Loomra OS with it, so it stays here");
+                if (device.problem === "pointer") return qsTr("You move the pointer in Loomra OS with it, so it stays here");
+                return qsTr("Loomra OS runs from this drive, so it stays here");
             case "waiting":
                 if (device.problem === "in-use") return qsTr("Goes to Windows once you eject it in Files");
                 if (device.problem === "full") return qsTr("Windows can't take any more devices. Switch one off first.");
                 if (device.problem === "failed") return qsTr("Windows couldn't take it. Unplug it and plug it back in.");
                 return WindowsUsb.running ? qsTr("Going to Windows") : qsTr("Goes to Windows when a Windows app opens");
             default:
-                return device.problem === "in-use" ? qsTr("In use by Wild OS. Eject it in Files before Windows can have it.") : qsTr("Used by Wild OS");
+                return device.problem === "in-use" ? qsTr("In use by Loomra OS. Eject it in Files before Windows can have it.") : qsTr("Used by Loomra OS");
             }
         }
 
@@ -495,7 +495,7 @@ PageScroll {
 
         UI.Label {
             Layout.fillWidth: true
-            text: qsTr("For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.")
+            text: qsTr("For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.")
             size: 12
             color: UI.Style.inkMuted
             wrapMode: Text.Wrap
@@ -620,18 +620,18 @@ PageScroll {
             case "out_of_memory": return qsTr("Windows couldn't start because this PC was short of free memory");
             case "disk_full": return qsTr("Windows couldn't start because this PC's disk was full");
             case "no_virtualisation": return qsTr("Windows couldn't start because virtualisation isn't available");
-            case "libvirt_down": return qsTr("The part of Wild OS that runs Windows didn't answer");
-            case "drive_busy": return qsTr("Windows couldn't start because Wild OS was using its drive");
+            case "libvirt_down": return qsTr("The part of Loomra OS that runs Windows didn't answer");
+            case "drive_busy": return qsTr("Windows couldn't start because Loomra OS was using its drive");
             case "guest_agent_timeout": return qsTr("Windows started but stopped responding");
-            case "remote_desktop_timeout": return qsTr("Windows started but didn't let Wild OS connect");
+            case "remote_desktop_timeout": return qsTr("Windows started but didn't let Loomra OS connect");
             case "timeout": return qsTr("Windows took too long to start");
             case "start_failed": return qsTr("Windows couldn't start");
             case "service_not_answering":
             case "agent_not_answering": return qsTr("Windows mode didn't answer");
             case "no_password": return qsTr("Windows mode couldn't sign in to Windows");
             case "auth_failed": return qsTr("Windows didn't accept Windows mode's sign-in");
-            case "connect_failed": return qsTr("Wild OS couldn't connect to Windows");
-            case "client_failed": return qsTr("Wild OS couldn't open the window for %1").arg(app);
+            case "connect_failed": return qsTr("Loomra OS couldn't connect to Windows");
+            case "client_failed": return qsTr("Loomra OS couldn't open the window for %1").arg(app);
             case "launch_failed": return qsTr("Windows couldn't start %1").arg(app);
             case "session_timeout": return qsTr("Windows signed in but wasn't ready to open %1 in time").arg(app);
             default: return message.length > 0 ? message.replace(/\.$/, "") : qsTr("%1 didn't open").arg(app);

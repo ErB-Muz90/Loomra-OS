@@ -308,8 +308,8 @@
             <translation>Odporúčané</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Otvorí stránku hlásení Wild OS s vyplneným názvom a popisom. Správa sa uloží do priečinka Stiahnuté súbory, pripravená na presunutie. Vyžaduje bezplatný účet GitHub.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Otvorí stránku hlásení Loomra OS s vyplneným názvom a popisom. Správa sa uloží do priečinka Stiahnuté súbory, pripravená na presunutie. Vyžaduje bezplatný účet GitHub.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopírovať iba popis</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Iba vaše slová a verzia Wild OS. Žiadne protokoly ani údaje o tomto počítači.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Iba vaše slová a verzia Loomra OS. Žiadne protokoly ani údaje o tomto počítači.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Čo sa stalo?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Ktorá časť Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Ktorá časť Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Informácie o tomto počítači</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Verzia Wild OS, model počítača, grafika a pamäť</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Verzia Loomra OS, model počítača, grafika a pamäť</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, model počítača, grafika a pamäť</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, model počítača, grafika a pamäť</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

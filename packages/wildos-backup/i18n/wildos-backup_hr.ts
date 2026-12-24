@@ -225,8 +225,8 @@
             <translation>Vanjski pogon</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Ovo je Wild OS instalacijski stick, pa ne može sadržavati sigurnosne kopije.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Ovo je Loomra OS instalacijski stick, pa ne može sadržavati sigurnosne kopije.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Vaša zaporka za sigurnosne kopije</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Vaše su sigurnosne kopije šifrirane ovom zaporkom. Spremljena je u vašem privjesku ključeva, pa je Backup nikad ne traži. No ako izgubite privjesak ključeva, na primjer kad prijeđete na novo računalo ili ponovno instalirate sustav, trebat će vam ova zaporka da biste vratili datoteke. Nitko ne može otvoriti vaše sigurnosne kopije bez nje, pa ni Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Vaše su sigurnosne kopije šifrirane ovom zaporkom. Spremljena je u vašem privjesku ključeva, pa je Backup nikad ne traži. No ako izgubite privjesak ključeva, na primjer kad prijeđete na novo računalo ili ponovno instalirate sustav, trebat će vam ova zaporka da biste vratili datoteke. Nitko ne može otvoriti vaše sigurnosne kopije bez nje, pa ni Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Sigurnosno kopiranje je zaustavljeno.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Alat za sigurnosne kopije koji dolazi uz Wild OS nije se mogao pokrenuti. Instaliranje najnovijih ažuriranja moglo bi to riješiti.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Alat za sigurnosne kopije koji dolazi uz Loomra OS nije se mogao pokrenuti. Instaliranje najnovijih ažuriranja moglo bi to riješiti.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Traženje izrade mape programa Backup na pogonu</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ne može pisati na ovaj pogon. Koristite pogon formatiran za Windows ili Mac (exFAT) ili dopustite programu Backup da izradi svoju mapu.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ne može pisati na ovaj pogon. Koristite pogon formatiran za Windows ili Mac (exFAT) ili dopustite programu Backup da izradi svoju mapu.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

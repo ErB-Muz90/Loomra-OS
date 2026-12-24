@@ -1,4 +1,4 @@
-# Brave is the default browser. PDFs open in Wild OS PDF even though Brave
+# Brave is the default browser. PDFs open in Loomra OS PDF even though Brave
 # also claims them.
 [Default Applications]
 x-scheme-handler/http=brave-browser.desktop
@@ -9,7 +9,7 @@ x-scheme-handler/about=brave-browser.desktop
 x-scheme-handler/unknown=brave-browser.desktop
 application/pdf=org.wildos.pdf.desktop
 
-# Songs and playlists open in Wild OS Music.
+# Songs and playlists open in Loomra OS Music.
 audio/mpeg=org.wildos.music.desktop
 audio/mp3=org.wildos.music.desktop
 audio/x-mp3=org.wildos.music.desktop
@@ -38,7 +38,7 @@ audio/x-mpegurl=org.wildos.music.desktop
 audio/mpegurl=org.wildos.music.desktop
 application/vnd.apple.mpegurl=org.wildos.music.desktop
 
-# Videos open in Wild OS Videos.
+# Videos open in Loomra OS Videos.
 video/mp4=org.wildos.videos.desktop
 video/x-m4v=org.wildos.videos.desktop
 video/quicktime=org.wildos.videos.desktop
@@ -68,7 +68,7 @@ video/x-nsv=org.wildos.videos.desktop
 video/x-anim=org.wildos.videos.desktop
 application/x-matroska=org.wildos.videos.desktop
 
-# Archives open in Wild OS Archive.
+# Archives open in Loomra OS Archive.
 application/zip=org.wildos.archive.desktop
 application/x-zip-compressed=org.wildos.archive.desktop
 application/x-7z-compressed=org.wildos.archive.desktop
@@ -98,7 +98,7 @@ application/x-cpio=org.wildos.archive.desktop
 application/vnd.ms-cab-compressed=org.wildos.archive.desktop
 application/x-lha=org.wildos.archive.desktop
 
-# Text files open in the Text editor (KWrite), the Notepad of Wild OS, not
+# Text files open in the Text editor (KWrite), the Notepad of Loomra OS, not
 # Kate, which is hidden and meant for code. Markdown is listed because Kate
 # claims it by name, which beats the plain text default; logs, readmes and
 # .nfo files are listed so no other editor can do the same.
@@ -109,10 +109,10 @@ text/x-markdown=org.kde.kwrite.desktop
 text/x-nfo=org.kde.kwrite.desktop
 text/x-readme=org.kde.kwrite.desktop
 
-# Email links open in Wild OS Mail.
+# Email links open in Loomra OS Mail.
 x-scheme-handler/mailto=org.wildos.mail.desktop
 
-# Folders open in Wild OS Files, links to apps in the Wild OS Store.
+# Folders open in Loomra OS Files, links to apps in the Loomra OS Store.
 inode/directory=org.wildos.files.desktop
 x-scheme-handler/appstream=org.wildos.store.desktop
 # Flathub's Install button hands its .flatpakref over as a flatpak+https:

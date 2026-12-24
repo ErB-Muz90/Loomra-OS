@@ -48,7 +48,7 @@ StepPage {
             enabled: WinMode.Setup.requirementsMet
             title: qsTr("Set up Windows mode")
             chip: qsTr("Recommended")
-            description: qsTr("About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.").arg(WinMode.Setup.needLabel).arg(page.about(WinMode.Setup.setupMinutes))
+            description: qsTr("About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.").arg(WinMode.Setup.needLabel).arg(page.about(WinMode.Setup.setupMinutes))
             reason: WinMode.Setup.requirementsMet ? "" : qsTr("This PC doesn't meet everything below yet.")
             onClicked: page.setUp = true
         }

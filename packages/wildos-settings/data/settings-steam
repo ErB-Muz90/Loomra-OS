@@ -4,10 +4,10 @@
 # steam_latest.deb opened from Files or a download, run it as root through
 # pkexec (org.wildos.settings.steam).
 #
-# Valve's package on its own is not enough on a fresh Wild OS. Steam's
+# Valve's package on its own is not enough on a fresh Loomra OS. Steam's
 # client is 32-bit, so the first time it starts it wants dpkg's i386
 # architecture and Valve's 32-bit libraries, and asks for them in a
-# terminal with sudo. And Wild OS keeps 32-bit programs out of the kernel
+# terminal with sudo. And Loomra OS keeps 32-bit programs out of the kernel
 # until Steam and 32-bit apps is on. This does all of that the way a
 # terminal would (dpkg --add-architecture i386, apt install), then turns
 # Steam and 32-bit apps on through settings-32bit, the helper Settings

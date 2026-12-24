@@ -308,8 +308,8 @@
             <translation>おすすめ</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>タイトルと説明を入力済みの Wild OS の問題ページを開きます。レポートはダウンロードに保存され、そのままドラッグして添付できます。無料の GitHub アカウントが必要です。</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>タイトルと説明を入力済みの Loomra OS の問題ページを開きます。レポートはダウンロードに保存され、そのままドラッグして添付できます。無料の GitHub アカウントが必要です。</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>説明のみをコピー</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>ご自身の言葉と Wild OS のバージョンだけです。ログや、この PC に関する詳細は含まれません。</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>ご自身の言葉と Loomra OS のバージョンだけです。ログや、この PC に関する詳細は含まれません。</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>何が起きましたか?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OS のどの部分ですか?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OS のどの部分ですか?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>この PC について</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS のバージョン、PC のモデル、グラフィックス、メモリ</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS のバージョン、PC のモデル、グラフィックス、メモリ</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1、PC のモデル、グラフィックス、メモリ</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1、PC のモデル、グラフィックス、メモリ</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

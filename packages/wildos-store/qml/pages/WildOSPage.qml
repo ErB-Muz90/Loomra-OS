@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Store
 import WildOS.UI as UI
 
-// Wild OS (StoreWildOS.dc.html): every app we make, from the curated
+// Loomra OS (StoreWildOS.dc.html): every app we make, from the curated
 // file's "wildos" list, each with Open or Reinstall, and Reinstall all
 // beside the title while any were removed.
 PageFlick {
@@ -21,8 +21,8 @@ PageFlick {
     readonly property var removed: revision >= 0 ? apps.filter(a => !a.installed && !a.busy && !a.queued && !Catalog.isOptional(a.key)) : []
 
     PageTitle {
-        title: "Wild OS"
-        subtitle: qsTr("The apps we make. They come with Wild OS.")
+        title: "Loomra OS"
+        subtitle: qsTr("The apps we make. They come with Loomra OS.")
 
         PillButton {
             visible: page.removed.length > 0 || page.putting.length > 0

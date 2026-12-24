@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS system dialogs
+Description=Loomra OS system dialogs
 PartOf=graphical-session.target
 After=plasma-core.target
 

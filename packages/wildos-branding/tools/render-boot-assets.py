@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the Wild OS start-up animation and disk unlock artwork.
+"""Render the Loomra OS start-up animation and disk unlock artwork.
 
 Plymouth cannot blur, draw soft gradients or render text reliably inside the
 initramfs, so every frame of the boot screen is drawn here, from the logo
@@ -304,13 +304,13 @@ def jobs_for_scale(scale, dest):
         + stops([(0, (255, 255, 255, 0.95)), (0.45, (185, 207, 255, 0.4)), (1, (185, 207, 255, 0))])
         + '</radialGradient>')
 
-    # "Wild OS" settling from wide to its final tracking as it fades in, per
+    # "Loomra OS" settling from wide to its final tracking as it fades in, per
     # step of its eased progress.
     for k in range(WORD_FRAMES):
         e = k / (WORD_FRAMES - 1)
         tracking = 0.3 + (0.02 - 0.3) * e
         add(f"word-{k:02d}", WORD_CANVAS,
-            f'<g opacity="{e:.4f}">{text_el("Wild OS", 30, 480, INK, 50, tracking)}</g>')
+            f'<g opacity="{e:.4f}">{text_el("Loomra OS", 30, 480, INK, 50, tracking)}</g>')
 
     # The glass W and its running light, for each place the W appears.
     for g, pose in (("i", POSE_I), ("u", POSE_U)):
@@ -354,7 +354,7 @@ def jobs_for_scale(scale, dest):
     tile = re.sub(r'<svg xmlns="http://www.w3.org/2000/svg" width="\d+" height="\d+"',
                   '<svg x="-44" y="-200" width="88" height="88"', tile, count=1)
     add("tile", TILE_CANVAS, tile)
-    add("name", NAME_CANVAS, text_el("Wild OS", 22, 550, INK, -94, -0.02))
+    add("name", NAME_CANVAS, text_el("Loomra OS", 22, 550, INK, -94, -0.02))
     add("prompt", PROMPT_CANVAS, text_el("Enter your disk password to start", 14, 400, LABEL, -31))
     add("prompt-retry", PROMPT_CANVAS,
         text_el("That password did not work. Try again.", 14, 400, LABEL, -31))

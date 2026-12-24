@@ -85,7 +85,7 @@ elif [ -n "\${wsm_def_uuid}" -a "\${wsm_mode}" != always ]; then
 		set default=wildos-start-default
 		wsm_uncount
 		# A second for Space to be noticed before the other system has
-		# the PC. Wild OS needs none: it looks again as it starts.
+		# the PC. Loomra OS needs none: it looks again as it starts.
 		if [ "\${wsm_mode}" != off ]; then
 			set timeout=1
 		fi

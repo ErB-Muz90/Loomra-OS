@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -18,7 +18,7 @@ namespace KWin
 
 class GLShader;
 
-// Windows 11 rounds all four corners of a window. The Wild OS Aurorae theme
+// Windows 11 rounds all four corners of a window. The Loomra OS Aurorae theme
 // rounds the top two, where it draws the title bar, but the client below it
 // is a plain rectangle. This effect cuts the bottom corners to the same
 // radius, and squares the top ones while a window is tiled so it sits flush

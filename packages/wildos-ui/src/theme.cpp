@@ -118,7 +118,7 @@ void Theme::read()
     }
 
     // Judged by the window colour of the scheme applied, the same rule the
-    // Wild OS Kvantum theme and title bars follow, so every part of the
+    // Loomra OS Kvantum theme and title bars follow, so every part of the
     // desktop agrees. The scheme's name is only a label and can be missing
     // while its colours are there; it is the fallback when they are not.
     // The variable is for previews and the gallery.

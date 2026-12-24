@@ -1,5 +1,5 @@
 #!/bin/sh
-# Brave as Wild OS starts it: videos decode on the graphics chip where it can
+# Brave as Loomra OS starts it: videos decode on the graphics chip where it can
 # (VA-API through OpenGL, the path Chromium uses on Wayland), falling back to
 # the processor where it can't. Installed over Brave's own link by a dpkg
 # diversion (wildos-desktop's postinst), so a Brave update keeps it.

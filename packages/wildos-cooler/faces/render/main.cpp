@@ -44,7 +44,7 @@ int main(int argc, char **argv)
         { QStringLiteral("out-dir"), QStringLiteral("Folder for --frames, written as 0000.png onwards."), QStringLiteral("folder") },
         { QStringLiteral("readings"), QStringLiteral("Readings as JSON, such as {\"cpuTemp\": 100}. \"now\" takes an ISO date and time."), QStringLiteral("json") },
         { QStringLiteral("theme"), QStringLiteral("Theme colours as accent,accentDeep,ink."), QStringLiteral("colours") },
-        { QStringLiteral("no-mark"), QStringLiteral("Leave the Wild OS mark off.") },
+        { QStringLiteral("no-mark"), QStringLiteral("Leave the Loomra OS mark off.") },
         { QStringLiteral("square"), QStringLiteral("Do not cut the face to a circle.") },
     });
     parser.process(app);

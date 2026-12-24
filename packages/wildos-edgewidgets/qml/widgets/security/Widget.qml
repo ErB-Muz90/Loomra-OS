@@ -102,7 +102,7 @@ EdgeWidget {
         const others = number(s.updates_other);
         const checkedAt = number(s.updates_checked);
         if (s.updates === "na") {
-            return qsTr("Updates start once Wild OS is installed");
+            return qsTr("Updates start once Loomra OS is installed");
         }
         if (s.updates === "unknown") {
             return checkedAt > 0 ? qsTr("Updates not checked since %1").arg(ago(checkedAt)) : qsTr("Updates not checked yet");

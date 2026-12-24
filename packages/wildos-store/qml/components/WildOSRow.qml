@@ -3,7 +3,7 @@ import QtQuick.Templates as T
 import WildOS.Store
 import WildOS.UI as UI
 
-// One of Wild OS's own apps in the Wild OS section (StoreWildOS.dc.html):
+// One of Loomra OS's own apps in the Loomra OS section (StoreWildOS.dc.html):
 // the 52px icon, name and one line, and at the right Open, or Reinstall
 // with the icon dimmed and "Removed" under it. Under the button: what the
 // app takes up, "Reinstalling" while it comes back, or what went wrong.
@@ -14,7 +14,7 @@ T.AbstractButton {
     property bool divider: true
     readonly property var app: Catalog.app(appKey)
     readonly property bool working: !!app && (app.busy || app.queued)
-    // An app that does not come with Wild OS was never removed: it is
+    // An app that does not come with Loomra OS was never removed: it is
     // offered like any other, with Get.
     readonly property bool optional: Catalog.catalogRevision >= 0 && Catalog.isOptional(appKey)
     readonly property bool removed: !!app && !app.installed && !working && !optional

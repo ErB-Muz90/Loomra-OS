@@ -2,7 +2,7 @@ wildos-music (0.1.17) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
 
 wildos-music (0.1.16) trixie; urgency=medium
 
@@ -10,32 +10,32 @@ wildos-music (0.1.16) trixie; urgency=medium
     own page follow changes to the library and playlists straight away,
     instead of keeping the list they first showed.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
 
 wildos-music (0.1.15) trixie; urgency=medium
 
   * Opens straight into its window; the sidebar selection slides.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-music (0.1.14) trixie; urgency=medium
 
   * Music fits half a small screen: the sidebar folds to its icons, the queue takes the page's place, and the player keeps its main buttons.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-music (0.1.13) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-music (0.1.12) trixie; urgency=medium
 
   * Small labels read in sentence case with ordinary letter spacing,
     instead of spaced-out capitals.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:13:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:13:44 +0000
 
 wildos-music (0.1.11) trixie; urgency=medium
 
@@ -46,27 +46,27 @@ wildos-music (0.1.11) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-music (0.1.10) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-music (0.1.9) trixie; urgency=medium
 
   * No longer crashes when closed while a dialog is still open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
 
 wildos-music (0.1.8) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-music (0.1.7) trixie; urgency=medium
 
@@ -74,7 +74,7 @@ wildos-music (0.1.7) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-music (0.1.6) trixie; urgency=medium
 
@@ -82,7 +82,7 @@ wildos-music (0.1.6) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-music (0.1.5) trixie; urgency=medium
 
@@ -90,36 +90,36 @@ wildos-music (0.1.5) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-music (0.1.4) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-music (0.1.3) trixie; urgency=medium
 
   * The mini player's close button closes Music.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 10:21:27 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 10:21:27 +0000
 
 wildos-music (0.1.2) trixie; urgency=medium
 
   * The empty Music folder message, Liked songs and empty playlists sit in
     the middle of the page.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:45:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:45:49 +0000
 
 wildos-music (0.1.1) trixie; urgency=medium
 
   * Music's own icon has its soft shadow.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:43:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:43:52 +0000
 
 wildos-music (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:00:00 +0000

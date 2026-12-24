@@ -8,7 +8,7 @@ class QFileSystemWatcher;
 class QProcess;
 class QTimer;
 
-// "Steam and 32-bit apps", in Privacy and security. Wild OS starts with the
+// "Steam and 32-bit apps", in Privacy and security. Loomra OS starts with the
 // kernel's 32-bit layer off (ia32_emulation=0); turning it on is a boot
 // option written by settings-32bit, so what was chosen and what the running
 // kernel does can differ until the next start-up. Strict and Maximum

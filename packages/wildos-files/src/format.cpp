@@ -114,7 +114,7 @@ QString longDate(const QDateTime &when)
     const QDateTime local = when.toLocalTime();
     const QLocale names = wordsLocale();
     const QLocale format = RegionLocale::time();
-    // Qt writes UK dates as "Monday, 9 November"; Wild OS has no comma.
+    // Qt writes UK dates as "Monday, 9 November"; Loomra OS has no comma.
     QString day = format.dateFormat(QLocale::LongFormat);
     if (day.startsWith(QLatin1String("dddd, d MMMM"))) {
         day.remove(4, 1);

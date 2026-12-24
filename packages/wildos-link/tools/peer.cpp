@@ -16,7 +16,7 @@
 //   wait <seconds>             wait, printing what arrives
 //   approve yes|no             answer approval requests from now on
 // Call audio the other side opens is echoed straight back. With --files DIR
-// it shares that folder read-only, as Wild OS Mobile does for phone:/.
+// it shares that folder read-only, as Loomra OS Mobile does for phone:/.
 // With --discovery-port 1718 it finds and is found by lost paired devices
 // on the network as the daemon does.
 // With --screen FILE it answers wildos.screen.request with that JPEG as the
@@ -235,7 +235,7 @@ int main(int argc, char *argv[])
 {
     QCoreApplication app(argc, argv);
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("A fake phone for testing the Wild OS phone link"));
+    parser.setApplicationDescription(QStringLiteral("A fake phone for testing the Loomra OS phone link"));
     parser.addHelpOption();
     const QCommandLineOption dir(QStringLiteral("dir"), QStringLiteral("Where the fake device keeps its keys."), QStringLiteral("dir"),
                                  QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/wildos-link-peer"));

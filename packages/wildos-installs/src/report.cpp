@@ -1,4 +1,4 @@
-// wildos-installs-report: how Wild OS's shell helpers (graphics driver,
+// wildos-installs-report: how Loomra OS's shell helpers (graphics driver,
 // 32-bit support, printer drivers, codecs) put an install on the card.
 // It never fails the script calling it: with the service missing it warns
 // and exits 0 (except ask, which has no answer to give).

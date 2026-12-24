@@ -69,7 +69,7 @@ Virtualisation virtualisation()
 int processorCores()
 {
     // A core is a package and core id pair. The second thread of a core
-    // that Wild OS keeps offline has no topology folder, so is skipped.
+    // that Loomra OS keeps offline has no topology folder, so is skipped.
     QSet<QPair<QByteArray, QByteArray>> cores;
     QDirIterator it(QStringLiteral("/sys/devices/system/cpu"), {QStringLiteral("cpu[0-9]*")}, QDir::Dirs);
     while (it.hasNext()) {

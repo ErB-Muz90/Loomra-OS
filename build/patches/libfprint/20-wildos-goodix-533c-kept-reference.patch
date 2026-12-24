@@ -172,7 +172,7 @@
                   sizeof (digest)) == 0;
  }
  
-+/* Wild OS: the empty-sensor reference kept between sessions (base.c), also
++/* Loomra OS: the empty-sensor reference kept between sessions (base.c), also
 + * kept on disk so the first open after a restart needs no empty sensor.
 + * Keyed by the same sensor identity as the preprocessing state. */
 +#define GOODIX_KEPT_PREFIX "goodix53x5-kept-"
@@ -330,7 +330,7 @@
    guint16 *hardware_reference;
    guint64  hardware_reference_id;
    gboolean hardware_refresh_pending;
-+  /* Wild OS: the last admitted reference and FDT bases, kept across a clean
++  /* Loomra OS: the last admitted reference and FDT bases, kept across a clean
 +   * close (goodix_kept_reference_save) so a finger already on the sensor at
 +   * the next open can be read instead of blocking reference acquisition. */
 +  guint16 *kept_reference;

@@ -12,7 +12,7 @@
 
 "use strict";
 
-const title = "Wild OS unseen draw";
+const title = "Loomra OS unseen draw";
 
 // KWin adds " <2>" when two windows share a caption, as two screens' Starts
 // drawing at once would.

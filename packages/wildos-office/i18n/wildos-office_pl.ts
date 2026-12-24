@@ -67,8 +67,8 @@
             <translation>Pusty slajd panoramiczny, gotowy na tytuł.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Pusta strona A4 ze stylami Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Pusta strona A4 ze stylami Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

@@ -44,7 +44,7 @@ PlasmoidItem {
 
     // The window in front fills its screen, on any screen, as Windows' "When
     // using an app in full screen mode" rule sees it. Games get the same from
-    // Wild OS's game mode, which holds notifications back itself.
+    // Loomra OS's game mode, which holds notifications back itself.
     property bool fullScreenApp: false
 
     function checkFullScreen(): void {
@@ -82,7 +82,7 @@ PlasmoidItem {
         onNewData: source => disconnectSource(source)
     }
 
-    // Settings ships with Wild OS, but if it has gone the click still says
+    // Settings ships with Loomra OS, but if it has gone the click still says
     // something rather than doing nothing.
     // A translated message can hold an apostrophe, which would end the
     // shell's single quotes.
@@ -92,7 +92,7 @@ PlasmoidItem {
 
     function openSettings(page: string): void {
         shell.connectSource("if command -v wildos-settings >/dev/null; then setsid -f wildos-settings --page " + page + " >/dev/null 2>&1; "
-            + "else notify-send -a 'Wild OS' -i preferences-system " + shellQuote(qsTr("Settings is missing")) + " "
+            + "else notify-send -a 'Loomra OS' -i preferences-system " + shellQuote(qsTr("Settings is missing")) + " "
             + shellQuote(qsTr("Reinstall it from the Store to change this.")) + "; fi");
         clock.expanded = false;
     }

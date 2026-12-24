@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -15,7 +15,7 @@
 // automatically, kept apart from KWin so they can be tested on their own.
 // The layouts follow KineticWE's (https://github.com/theblack-don/KineticWE),
 // and the names stored in kwinrc and sent over D-Bus are KineticWE's too, so
-// tools written for it read Wild OS the same way.
+// tools written for it read Loomra OS the same way.
 namespace WildOS::Arrange
 {
 

@@ -130,7 +130,7 @@ int main(int argc, char *argv[])
                                  "1. First\n2) Second\n\n"
                                  "```python\nprint('**not bold**')  # not a #tag\n```\n\n"
                                  "| Item | Who |\n| --- | :-: |\n| Urn | Sam |\n\n"
-                                 "See [the venue](https://example.org/a_b?c=1#frag) and <https://wildos.io>.\n"
+                                 "See [the venue](https://example.org/a_b?c=1#frag) and <https://github.com/ErB-Muz90/Loomra-OS>.\n"
                                  "![map](Images/car%20park.png)\n"
                                  "Some **bold**, *italic*, _also_, ~~gone~~, <u>under</u> and `code`.\n"
                                  "Non\xc2\xa0" "breaking space and emoji \xf0\x9f\x8c\xbb.\n")},

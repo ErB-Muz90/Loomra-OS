@@ -115,8 +115,8 @@
             <translation>Jalankan %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Pintasan ini memulakan program yang tidak disertakan dengan Wild OS atau Store. Jalankannya hanya jika anda tahu dari mana ia datang.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Pintasan ini memulakan program yang tidak disertakan dengan Loomra OS atau Store. Jalankannya hanya jika anda tahu dari mana ia datang.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 dibuat untuk jenis pemproses yang berbeza, jadi ia tidak boleh berjalan pada PC ini. Muat turun versi yang ditandakan x86_64 atau amd64 sebaliknya.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Ini ialah program yang tidak disertakan dengan Wild OS atau Store, dan tiada apa-apa yang menyemaknya. Ia boleh membuka dan mengubah mana-mana fail anda. Jalankannya hanya jika anda mempercayai dari mana ia datang.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Ini ialah program yang tidak disertakan dengan Loomra OS atau Store, dan tiada apa-apa yang menyemaknya. Ia boleh membuka dan mengubah mana-mana fail anda. Jalankannya hanya jika anda mempercayai dari mana ia datang.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>membuat folder</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS tidak dapat membukanya.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS tidak dapat membukanya.</translation>
         </message>
     </context>
     <context>
@@ -619,12 +619,12 @@
             <translation>Taip ke mana pintasan itu patut pergi.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS tidak dapat mencari “%1”. Semak ejaan dan cuba lagi.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS tidak dapat mencari “%1”. Semak ejaan dan cuba lagi.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Itu bukan tempat yang dikenali Wild OS. Taip folder atau fail seperti ~/Documents, atau alamat web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Itu bukan tempat yang dikenali Loomra OS. Taip folder atau fail seperti ~/Documents, atau alamat web.</translation>
         </message>
         <message>
             <source>make a file</source>

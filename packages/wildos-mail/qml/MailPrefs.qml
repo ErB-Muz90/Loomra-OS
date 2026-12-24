@@ -15,7 +15,7 @@ Settings {
     // The buttons a message shows while the pointer is on it, up to four,
     // in this order.
     property var quickActions: ["archive", "delete", "flag", "read"]
-    // "" follows Wild OS; "light" or "dark" holds Mail to one.
+    // "" follows Loomra OS; "light" or "dark" holds Mail to one.
     property string theme: ""
     onThemeChanged: UI.Theme.appScheme = theme
     Component.onCompleted: UI.Theme.appScheme = theme

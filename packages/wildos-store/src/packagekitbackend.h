@@ -10,7 +10,7 @@
 
 #include <PackageKit/Transaction>
 
-// Packages from the Wild OS repositories, through PackageKit. Installing,
+// Packages from the Loomra OS repositories, through PackageKit. Installing,
 // removing and updating go through polkit, so people get the usual password
 // prompt; refreshing the catalogue is allowed without one (see the polkit
 // rule in wildos-desktop).

@@ -5,7 +5,7 @@ RememberOpenedTabs=false
 ShowFullPathInTitlebar=false
 
 # Icons only on the navigation row; New, Sort, View and Details keep their
-# labels on the command bar, like File Explorer (see the Wild OS dolphinui.rc).
+# labels on the command bar, like File Explorer (see the Loomra OS dolphinui.rc).
 [MainWindow][Toolbar mainToolBar]
 ToolButtonStyle=TextBesideIcon
 

@@ -42,7 +42,7 @@ struct Job {
 };
 
 // org.wildos.Installs1 on /org/wildos/Installs: every install on the PC as
-// a job, for the install card, and the calls Wild OS's own helpers report
+// a job, for the install card, and the calls Loomra OS's own helpers report
 // through.
 class Service : public QObject, protected QDBusContext
 {

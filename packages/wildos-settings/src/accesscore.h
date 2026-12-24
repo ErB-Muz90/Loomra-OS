@@ -25,7 +25,7 @@
 //               stronger text on glass
 namespace AccessCore
 {
-// Wild OS's high contrast scheme (wildos-branding).
+// Loomra OS's high contrast scheme (wildos-branding).
 QString highContrastScheme();
 
 bool stickyKeys();
@@ -107,7 +107,7 @@ void setBlurStrength(int step);
 bool blurDesktop();
 void setBlurDesktop(bool on);
 
-// Glass behind text (the taskbar, Start, the flyouts, Wild OS apps) made
+// Glass behind text (the taskbar, Start, the flyouts, Loomra OS apps) made
 // nearly solid and muted text brighter. WildOS.UI follows the key, and
 // wildos-auto-theme puts on the solid Plasma style that matches the theme.
 bool strongerText();

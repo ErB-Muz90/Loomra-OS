@@ -148,8 +148,8 @@
             <translation>Δεν λειτούργησε. Δεν άλλαξε τίποτα.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Το Wild OS δεν ξεκίνησε σωστά</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Το Loomra OS δεν ξεκίνησε σωστά</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Σταμάτησε δύο φορές κατά την εκκίνηση, κάτι που συνήθως σημαίνει ότι η τελευταία ενημέρωση δεν ταίριαζε με αυτόν τον υπολογιστή. Τα αρχεία σας είναι ασφαλή.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Επιλέξτε πώς θα ξεκινήσει το Wild OS. Τα αρχεία σας είναι ασφαλή.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Επιλέξτε πώς θα ξεκινήσει το Loomra OS. Τα αρχεία σας είναι ασφαλή.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Περισσότερες επιλογές</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Ασφαλής λειτουργία, επαναφορά του Wild OS, εργαλεία επιδιόρθωσης, αναφορά προβλήματος</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Ασφαλής λειτουργία, επαναφορά του Loomra OS, εργαλεία επιδιόρθωσης, αναφορά προβλήματος</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -242,8 +242,8 @@
             <translation>Εκκίνηση σε ασφαλή λειτουργία</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Επαναφορά του Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Επαναφορά του Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -358,12 +358,12 @@
             <translation>Αφαιρούνται: τα πάντα σε αυτόν τον υπολογιστή, τα αρχεία, οι εφαρμογές, οι λογαριασμοί σας και η Λειτουργία Windows. Επιλέγετε νέο κωδικό πρόσβασης δίσκου και λαμβάνετε νέο κλειδί ανάκτησης.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Διαρκεί περίπου 15 λεπτά και ο υπολογιστής επανεκκινείται μία φορά. Χρησιμοποιεί το αντίγραφο του Wild OS που φυλάσσεται σε αυτόν τον υπολογιστή, επομένως λειτουργεί χωρίς Internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Διαρκεί περίπου 15 λεπτά και ο υπολογιστής επανεκκινείται μία φορά. Χρησιμοποιεί το αντίγραφο του Loomra OS που φυλάσσεται σε αυτόν τον υπολογιστή, επομένως λειτουργεί χωρίς Internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Κάθε αρχείο σε αυτόν τον υπολογιστή διαγράφεται οριστικά. Ο υπολογιστής επανεκκινείται και το Wild OS εγκαθίσταται ξανά από το αντίγραφο που φυλάσσεται σε αυτόν.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Κάθε αρχείο σε αυτόν τον υπολογιστή διαγράφεται οριστικά. Ο υπολογιστής επανεκκινείται και το Loomra OS εγκαθίσταται ξανά από το αντίγραφο που φυλάσσεται σε αυτόν.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -382,8 +382,8 @@
             <translation>Σβήνει ολόκληρο τον δίσκο και ρυθμίζει ξανά την κρυπτογράφηση με νέο κλειδί. Για πώληση ή δωρεά του υπολογιστή.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Απαιτεί τουλάχιστον 4 GB μνήμης, επειδή το Wild OS εκτελείται από τη μνήμη ενώ ο δίσκος σβήνεται.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Απαιτεί τουλάχιστον 4 GB μνήμης, επειδή το Loomra OS εκτελείται από τη μνήμη ενώ ο δίσκος σβήνεται.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -394,12 +394,12 @@
             <translation>Επαναφορά</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>για επαναφορά του Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>για επαναφορά του Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Επαναφορά του Wild OS. Διαρκεί περίπου 15 λεπτά.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Επαναφορά του Loomra OS. Διαρκεί περίπου 15 λεπτά.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -422,12 +422,12 @@
             <translation>Πίσω στις επιλογές εκκίνησης</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Το Wild OS εκτελείται από τη μνήμη, ώστε να μπορεί να σβηστεί ο δίσκος. Στη συνέχεια ανοίγει το πρόγραμμα εγκατάστασης: επιλέξτε τον δίσκο, ορίστε νέο κωδικό πρόσβασης δίσκου και σημειώστε το νέο κλειδί ανάκτησης. Κάθε αρχείο σε αυτόν τον υπολογιστή διαγράφεται.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Το Loomra OS εκτελείται από τη μνήμη, ώστε να μπορεί να σβηστεί ο δίσκος. Στη συνέχεια ανοίγει το πρόγραμμα εγκατάστασης: επιλέξτε τον δίσκο, ορίστε νέο κωδικό πρόσβασης δίσκου και σημειώστε το νέο κλειδί ανάκτησης. Κάθε αρχείο σε αυτόν τον υπολογιστή διαγράφεται.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Σβήσιμο του δίσκου και ρύθμιση του Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Σβήσιμο του δίσκου και ρύθμιση του Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -446,8 +446,8 @@
             <translation>Να μην αφαιρεθεί τίποτα</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Επανεκκίνηση και εκκίνηση του Wild OS όπως είναι</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Επανεκκίνηση και εκκίνηση του Loomra OS όπως είναι</translation>
         </message>
         <message>
             <source>English (UK)</source>

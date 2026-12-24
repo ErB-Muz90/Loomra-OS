@@ -1433,8 +1433,8 @@
             <translation>Nimi</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS-i sülearvuti</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS-i sülearvuti</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Salvesta minu võtmehoidlasse</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Sinu võtmehoidlas on lukustatud sinu Wild OS-i parooliga, seega on salvestatud paroolid loetavad ainult siis, kui oled sisse logitud. Midagi ei salvestata enne, kui Windows selle vastu võtab.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Sinu võtmehoidlas on lukustatud sinu Loomra OS-i parooliga, seega on salvestatud paroolid loetavad ainult siis, kui oled sisse logitud. Midagi ei salvestata enne, kui Windows selle vastu võtab.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Salvesta minu võtmehoidlasse</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Sinu võtmehoidlas on lukustatud sinu Wild OS-i parooliga, seega on salvestatud paroolid loetavad ainult siis, kui oled sisse logitud. Midagi ei salvestata enne, kui server selle vastu võtab.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Sinu võtmehoidlas on lukustatud sinu Loomra OS-i parooliga, seega on salvestatud paroolid loetavad ainult siis, kui oled sisse logitud. Midagi ei salvestata enne, kui server selle vastu võtab.</translation>
         </message>
         <message>
             <source>Cancel</source>

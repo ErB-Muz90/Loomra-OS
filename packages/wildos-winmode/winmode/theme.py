@@ -1,6 +1,6 @@
-"""Wild OS's light or dark look and accent colour, as Windows wants them
+"""Loomra OS's light or dark look and accent colour, as Windows wants them
 (brief 5.4 step 8). Read from kdeglobals, which Plasma's colour settings
-and Wild OS's own Settings both write."""
+and Loomra OS's own Settings both write."""
 
 import configparser
 import os

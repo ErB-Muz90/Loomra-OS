@@ -170,8 +170,8 @@
             <translation>Chạy không có sandbox</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 chạy như mọi chương trình trên máy tính của bạn, nên có thể mở bất kỳ tệp nào của bạn. Ứng dụng được cập nhật cùng với phần còn lại của Wild OS.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 chạy như mọi chương trình trên máy tính của bạn, nên có thể mở bất kỳ tệp nào của bạn. Ứng dụng được cập nhật cùng với phần còn lại của Loomra OS.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>Đang cài đặt phiên bản sandbox, từ Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Đang cài đặt phiên bản Wild OS, từ Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Đang cài đặt phiên bản Loomra OS, từ Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>Thường là bản phát hành mới nhất. Ứng dụng chạy trong sandbox, nên chỉ truy cập những gì bạn cho phép. Ứng dụng tự cập nhật, tách biệt với Wild OS.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>Thường là bản phát hành mới nhất. Ứng dụng chạy trong sandbox, nên chỉ truy cập những gì bạn cho phép. Ứng dụng tự cập nhật, tách biệt với Loomra OS.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Được kiểm thử với Wild OS và cập nhật cùng phần còn lại của hệ thống. Ứng dụng không chạy trong sandbox, nên có thể truy cập mọi thứ mà tài khoản của bạn truy cập được. Thường là bản phát hành cũ hơn.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Được kiểm thử với Loomra OS và cập nhật cùng phần còn lại của hệ thống. Ứng dụng không chạy trong sandbox, nên có thể truy cập mọi thứ mà tài khoản của bạn truy cập được. Thường là bản phát hành cũ hơn.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>Cài phiên bản Wild OS thay thế</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>Cài phiên bản Loomra OS thay thế</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>Đã cài nhiều lần</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 có trên PC này ở cả phiên bản Wild OS lẫn phiên bản Flathub. Gỡ cài đặt cho bạn chọn gỡ bản nào.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 có trên PC này ở cả phiên bản Loomra OS lẫn phiên bản Flathub. Gỡ cài đặt cho bạn chọn gỡ bản nào.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Xem trong Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Không đến từ Wild OS và chưa được kiểm tra</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Không đến từ Loomra OS và chưa được kiểm tra</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Không đến từ Store và chưa được kiểm tra</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS không tạo gói này và chưa có gì kiểm tra nó. Cài đặt sẽ chạy phần thiết lập riêng của gói với toàn quyền trên máy tính của bạn, và ứng dụng được cài có thể mở bất kỳ tệp nào của bạn. Wild OS sẽ không cập nhật nó, trừ khi gói tự thêm nguồn cập nhật riêng. Chỉ cài đặt nếu bạn tin tưởng nguồn gốc của nó.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS không tạo gói này và chưa có gì kiểm tra nó. Cài đặt sẽ chạy phần thiết lập riêng của gói với toàn quyền trên máy tính của bạn, và ứng dụng được cài có thể mở bất kỳ tệp nào của bạn. Loomra OS sẽ không cập nhật nó, trừ khi gói tự thêm nguồn cập nhật riêng. Chỉ cài đặt nếu bạn tin tưởng nguồn gốc của nó.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Các thành phần cần thiết</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Cũng cài 1 thành phần từ Wild OS</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Cũng cài 1 thành phần từ Loomra OS</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Cũng cài %1 thành phần từ Wild OS</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Cũng cài %1 thành phần từ Loomra OS</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Chữ ký của ứng dụng không khớp, nên chưa có gì được cài đặt. Tệp có thể bị hỏng hoặc bị thay đổi.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>Ứng dụng này cần một thành phần mà Wild OS không tìm thấy trên Flathub, nên không thể cài đặt.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>Ứng dụng này cần một thành phần mà Loomra OS không tìm thấy trên Flathub, nên không thể cài đặt.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Không đọc được tệp này. Tệp có thể bị hỏng hoặc mới tải xuống một phần.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>Có thể gói này được tạo cho Ubuntu hoặc hệ thống khác chứ không phải Debian, nền tảng mà Wild OS xây dựng trên đó. Hãy tìm ứng dụng trong Store, hoặc phiên bản Flatpak hay Debian ở nơi bạn lấy tệp này.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>Có thể gói này được tạo cho Ubuntu hoặc hệ thống khác chứ không phải Debian, nền tảng mà Loomra OS xây dựng trên đó. Hãy tìm ứng dụng trong Store, hoặc phiên bản Flatpak hay Debian ở nơi bạn lấy tệp này.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>%1 và %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>Gói cần các thành phần mà Wild OS không có. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>Gói cần các thành phần mà Loomra OS không có. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>Gói cần %1, mà Wild OS không có. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>Gói cần %1, mà Loomra OS không có. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>Gói này được tạo cho loại máy tính khác, nên không chạy được trên máy này.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>Gói sẽ ghi đè các tệp thuộc phần khác của Wild OS, nên chưa được cài đặt.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>Gói sẽ ghi đè các tệp thuộc phần khác của Loomra OS, nên chưa được cài đặt.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>Phần thiết lập riêng của gói đã thất bại, nên có thể mới chỉ cài một phần. Nhà sản xuất có thể có phiên bản mới hơn.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>Tệp này dành cho một thành phần mà ứng dụng chạy trên đó, không phải ứng dụng. Wild OS tự lấy các thành phần đó khi ứng dụng cần.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>Tệp này dành cho một thành phần mà ứng dụng chạy trên đó, không phải ứng dụng. Loomra OS tự lấy các thành phần đó khi ứng dụng cần.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Tệp này không còn ở đó nữa. Có thể nó đã bị di chuyển hoặc xóa.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Thành phần của Wild OS dùng để cài gói không chạy. Hãy khởi động lại máy tính và thử lại.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Thành phần của Loomra OS dùng để cài gói không chạy. Hãy khởi động lại máy tính và thử lại.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Đã xảy ra sự cố. Hãy thử lại sau vài phút.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Ứng dụng này sẽ thay thế một phần của Wild OS mà các phần khác cần, nên không thể cài đặt. Hãy tìm ứng dụng trong Store.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Ứng dụng này sẽ thay thế một phần của Loomra OS mà các phần khác cần, nên không thể cài đặt. Hãy tìm ứng dụng trong Store.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Ứng dụng này sẽ thay thế %1, một phần của Wild OS mà các phần khác cần, nên không thể cài đặt. Hãy tìm ứng dụng trong Store.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Ứng dụng này sẽ thay thế %1, một phần của Loomra OS mà các phần khác cần, nên không thể cài đặt. Hãy tìm ứng dụng trong Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Tệp của bạn vẫn còn nguyên. Cài đặt của ứng dụng cũng được giữ, phòng khi bạn cài lại.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>Tệp của bạn vẫn còn nguyên. Wild OS sẽ hỏi mật khẩu quản trị viên.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>Tệp của bạn vẫn còn nguyên. Loomra OS sẽ hỏi mật khẩu quản trị viên.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Phiên bản Flathub, cài cho mọi người trên PC này</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Phiên bản Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Phiên bản Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 đã được cài nhiều lần. Chọn bản cần gỡ. Tệp của bạn vẫn ở nguyên chỗ cũ.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS sẽ hỏi mật khẩu quản trị viên.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS sẽ hỏi mật khẩu quản trị viên.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Đã xảy ra sự cố. Hãy thử lại sau vài phút.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS không kết nối được đến máy chủ ứng dụng. Hãy kiểm tra kết nối internet và thử lại.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS không kết nối được đến máy chủ ứng dụng. Hãy kiểm tra kết nối internet và thử lại.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Đã hủy.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Các thành phần khác của Wild OS cần ứng dụng này, nên nó phải được giữ lại.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Các thành phần khác của Loomra OS cần ứng dụng này, nên nó phải được giữ lại.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>Ứng dụng này cần các thành phần mà Wild OS hiện chưa cung cấp được. Hãy thử lại sau bản cập nhật tiếp theo.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>Ứng dụng này cần các thành phần mà Loomra OS hiện chưa cung cấp được. Hãy thử lại sau bản cập nhật tiếp theo.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>Việc cài đặt ứng dụng này sẽ gỡ một phần của Wild OS mà các phần khác cần, nên ứng dụng chưa được cài đặt.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>Việc cài đặt ứng dụng này sẽ gỡ một phần của Loomra OS mà các phần khác cần, nên ứng dụng chưa được cài đặt.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Bạn đang tìm %1?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>Những ứng dụng miễn phí này làm cùng việc đó trên Wild OS.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>Những ứng dụng miễn phí này làm cùng việc đó trên Loomra OS.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Đã cài đặt %1</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Do Wild OS quản lý</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Do Loomra OS quản lý</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Thêm Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>Không thể thêm kho gói như PPA tại đây. Chúng có thể khiến Wild OS không cập nhật được.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>Không thể thêm kho gói như PPA tại đây. Chúng có thể khiến Loomra OS không cập nhật được.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Khóa ký của nguồn sẽ được tin cậy, nên ứng dụng từ đây được cài đặt mà không hỏi lại.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Ứng dụng từ đây không được Wild OS kiểm tra. Chỉ thêm những nguồn bạn tin cậy.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Ứng dụng từ đây không được Loomra OS kiểm tra. Chỉ thêm những nguồn bạn tin cậy.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Ứng dụng từ nhà phát triển và cộng đồng, được Flathub kiểm tra và chạy trong sandbox</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Bản thân Wild OS, các ứng dụng do chúng tôi tạo và bản cập nhật của chúng</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Bản thân Loomra OS, các ứng dụng do chúng tôi tạo và bản cập nhật của chúng</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Hệ thống nền tảng của Wild OS, cùng hàng nghìn ứng dụng đã được thử nghiệm với hệ thống này</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Hệ thống nền tảng của Loomra OS, cùng hàng nghìn ứng dụng đã được thử nghiệm với hệ thống này</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>%1 không dùng kết nối bảo mật nên không thể thêm.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 không ký ứng dụng của mình nên không thể thêm. Wild OS chỉ thêm những nguồn có ký.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 không ký ứng dụng của mình nên không thể thêm. Loomra OS chỉ thêm những nguồn có ký.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Steam đang được cài đặt.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>Cần phiên bản Wild OS mới hơn để cài đặt Steam. Hãy cập nhật trong Cài đặt &gt; Bản cập nhật, rồi thử lại.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Cần phiên bản Loomra OS mới hơn để cài đặt Steam. Hãy cập nhật trong Cài đặt &gt; Bản cập nhật, rồi thử lại.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Ứng dụng được cập nhật qua đêm khi PC cắm điện. Ứng dụng đang mở sẽ chờ cho đến khi bạn đóng.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Bản cập nhật Wild OS</translation>
+            <source>Loomra OS updates</source>
+            <translation>Bản cập nhật Loomra OS</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Các ứng dụng do chúng tôi làm. Chúng đi kèm Wild OS.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>Các ứng dụng do chúng tôi làm. Chúng đi kèm Loomra OS.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Ứng dụng Windows</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>Với các chương trình không có gì ở đây thay thế được, Wild OS có thể chạy phiên bản Windows.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>Với các chương trình không có gì ở đây thay thế được, Loomra OS có thể chạy phiên bản Windows.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <translation>Cần chính ứng dụng Windows?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS có thể chạy nhiều chương trình Windows trong sandbox. Hãy mở tệp .exe từ Tệp và Wild OS sẽ đề nghị cài đặt.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS có thể chạy nhiều chương trình Windows trong sandbox. Hãy mở tệp .exe từ Tệp và Loomra OS sẽ đề nghị cài đặt.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

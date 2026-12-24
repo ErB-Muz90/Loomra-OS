@@ -1,7 +1,7 @@
 Source: wildos-notes
 Section: editors
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -31,7 +31,7 @@ Depends:
  qml6-module-qtquick-window,
  qml6-module-qtquick-dialogs,
  qml6-module-qtqml-workerscript,
-Description: Wild OS Notes
+Description: Loomra OS Notes
  Notes keeps notes in notebooks, with checklists, headings, links,
  pictures and tables, pinned notes and # tags, and searches every title
  and word. Each note is a Markdown file in ~/Notes, one folder per

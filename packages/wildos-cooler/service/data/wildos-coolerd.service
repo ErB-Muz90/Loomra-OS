@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS Cooler: pump, fans and screen of an NZXT Kraken
+Description=Loomra OS Cooler: pump, fans and screen of an NZXT Kraken
 # Started by udev when a supported cooler is there (70-wildos-cooler.rules)
 # and by the bus when Cooler asks for it. The cooler keeps its pump and fan
 # curves only while it has power, so they are put back here at start-up,

@@ -33,7 +33,7 @@ Item {
     property var cache: ({})
 
     // Nominatim refuses clients that don't say who they are.
-    readonly property string agent: "Wild OS weather (https://wildos.io)"
+    readonly property string agent: "Loomra OS weather (https://github.com/ErB-Muz90/Loomra-OS)"
 
     function plain(text: string): string {
         return String(text).normalize("NFD").replace(/[̀-ͯ]/g, "")

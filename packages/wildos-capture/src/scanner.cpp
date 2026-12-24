@@ -78,7 +78,7 @@ bool writePdfPages(QIODevice *device, const QList<OutPage> &pages, const QString
         return false;
     }
     QPdfWriter writer(device);
-    writer.setCreator(QStringLiteral("Wild OS Capture"));
+    writer.setCreator(QStringLiteral("Loomra OS Capture"));
     writer.setTitle(title);
     QPainter painter;
     for (int i = 0; i < pages.size(); ++i) {

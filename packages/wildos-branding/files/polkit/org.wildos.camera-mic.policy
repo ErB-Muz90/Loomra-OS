@@ -8,8 +8,8 @@
      an app, never asks: they only take access away. Switching one back on
      asks for the password, so an app cannot quietly turn it on again. -->
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
 
   <action id="org.wildos.camera-mic.block">
     <description>Turn off the camera or microphone for every app</description>

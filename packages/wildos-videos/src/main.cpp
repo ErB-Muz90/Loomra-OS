@@ -1,4 +1,4 @@
-// wildos-videos: Videos, the Wild OS video player. Plays the videos on
+// wildos-videos: Videos, the Loomra OS video player. Plays the videos on
 // this PC with libmpv; remembers where you stopped in each. Nothing goes
 // online.
 //
@@ -90,7 +90,7 @@ int main(int argc, char *argv[])
     QQuickWindow::setGraphicsApi(QSGRendererInterface::OpenGL);
 
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand dialogs to the Wild OS ones.
+    // platform theme hand dialogs to the Loomra OS ones.
     QApplication app(argc, argv);
     // libmpv reads numbers with the C locale; Qt has just set the user's.
     std::setlocale(LC_NUMERIC, "C");
@@ -105,7 +105,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-videos")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Videos"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Videos"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("file"), QStringLiteral("The video to play."), QStringLiteral("[file]"));

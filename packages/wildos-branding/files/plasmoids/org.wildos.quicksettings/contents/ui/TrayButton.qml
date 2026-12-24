@@ -95,7 +95,7 @@ MouseArea {
     }
 
     // The connection in use, as a heading, then the way to its settings.
-    // Wild OS has no network troubleshooter, so the board's Diagnose row is
+    // Loomra OS has no network troubleshooter, so the board's Diagnose row is
     // left out.
     function networkEntries(): var {
         const net = quick.network;

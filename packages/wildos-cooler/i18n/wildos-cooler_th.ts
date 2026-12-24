@@ -108,8 +108,8 @@
             <translation>บันทึก</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>สิ่งที่ใช้งานได้บน Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>สิ่งที่ใช้งานได้บน Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>ไม่พร้อมใช้งาน</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler ใช้ได้กับตัวระบายความร้อน NZXT Kraken ที่มีหน้าจอ&lt;/b&gt; ยังไม่รองรับยี่ห้ออื่น Cooler เป็นส่วนหนึ่งของ Wild OS สร้างบนไดรเวอร์โอเพนซอร์ส และไม่ได้ผลิตหรือรับรองโดย NZXT Kraken เป็นเครื่องหมายการค้าของ NZXT</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler ใช้ได้กับตัวระบายความร้อน NZXT Kraken ที่มีหน้าจอ&lt;/b&gt; ยังไม่รองรับยี่ห้ออื่น Cooler เป็นส่วนหนึ่งของ Loomra OS สร้างบนไดรเวอร์โอเพนซอร์ส และไม่ได้ผลิตหรือรับรองโดย NZXT Kraken เป็นเครื่องหมายการค้าของ NZXT</translation>
         </message>
     </context>
     <context>
@@ -942,8 +942,8 @@
             <translation>ไฟทุกดวงในพีซีเครื่องนี้ตามที่เห็นตอนนี้ เอฟเฟกต์เดียวทำงานทั่วทั้งหมด</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>ชิ้นส่วนที่ Wild OS มองเห็นแต่ไม่ได้ควบคุม ไฟของชิ้นส่วนนี้จะคงไว้ตามเดิม</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>ชิ้นส่วนที่ Loomra OS มองเห็นแต่ไม่ได้ควบคุม ไฟของชิ้นส่วนนี้จะคงไว้ตามเดิม</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -982,16 +982,16 @@
             <translation>ใช้เวลาสองสามวินาที</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB ซึ่ง Wild OS ใช้ตั้งค่าไฟ ไม่ได้เริ่มทำงาน ปิดแล้วเปิดไฟอีกครั้งในการตั้งค่า</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB ซึ่ง Loomra OS ใช้ตั้งค่าไฟ ไม่ได้เริ่มทำงาน ปิดแล้วเปิดไฟอีกครั้งในการตั้งค่า</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS ตั้งค่าไฟผ่าน OpenRGB ซึ่งไม่ได้ติดตั้งหรือไม่ได้ทำงานในพีซีเครื่องนี้ หากไม่มี OpenRGB Cooler จะไม่แตะต้องไฟใดๆ</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS ตั้งค่าไฟผ่าน OpenRGB ซึ่งไม่ได้ติดตั้งหรือไม่ได้ทำงานในพีซีเครื่องนี้ หากไม่มี OpenRGB Cooler จะไม่แตะต้องไฟใดๆ</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>ไม่มีชิ้นส่วนใดของพีซีเครื่องนี้ที่ Wild OS ควบคุมได้อย่างปลอดภัยและมีไฟ ไฟบนหน่วยความจำและการ์ดจอส่วนใหญ่ไม่ถูกแตะต้องโดยตั้งใจ เพราะต้องเข้าถึงผ่านการเชื่อมต่อภายในพีซี ซึ่งข้อความที่ผิดพลาดอาจทำให้ฮาร์ดแวร์เสียหายได้</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>ไม่มีชิ้นส่วนใดของพีซีเครื่องนี้ที่ Loomra OS ควบคุมได้อย่างปลอดภัยและมีไฟ ไฟบนหน่วยความจำและการ์ดจอส่วนใหญ่ไม่ถูกแตะต้องโดยตั้งใจ เพราะต้องเข้าถึงผ่านการเชื่อมต่อภายในพีซี ซึ่งข้อความที่ผิดพลาดอาจทำให้ฮาร์ดแวร์เสียหายได้</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1006,8 +1006,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>แต่ละชิ้นส่วนจะบอก Wild OS ว่ามีโซนใดบ้างและแต่ละโซนมีไฟกี่ดวง ไฟจะแสดงที่นี่เป็นแถบ วงแหวน และไฟเดี่ยว ไม่ใช่แผนที่ตำแหน่งที่ไฟอยู่</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>แต่ละชิ้นส่วนจะบอก Loomra OS ว่ามีโซนใดบ้างและแต่ละโซนมีไฟกี่ดวง ไฟจะแสดงที่นี่เป็นแถบ วงแหวน และไฟเดี่ยว ไม่ใช่แผนที่ตำแหน่งที่ไฟอยู่</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1186,12 +1186,12 @@
             <translation>มองเห็นแต่ไม่ได้ควบคุม</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS มองเห็นว่ามีชิ้นส่วนนี้อยู่ แต่ไม่ได้ควบคุมไฟของมัน ไฟเหล่านี้ต้องเข้าถึงผ่านการเชื่อมต่อภายในพีซี ซึ่งข้อความที่ผิดพลาดอาจทำให้ฮาร์ดแวร์เสียหายได้ Cooler จึงไม่ใช้ และปล่อยไฟเหล่านี้ไว้ตามเดิมทุกประการ</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS มองเห็นว่ามีชิ้นส่วนนี้อยู่ แต่ไม่ได้ควบคุมไฟของมัน ไฟเหล่านี้ต้องเข้าถึงผ่านการเชื่อมต่อภายในพีซี ซึ่งข้อความที่ผิดพลาดอาจทำให้ฮาร์ดแวร์เสียหายได้ Cooler จึงไม่ใช้ และปล่อยไฟเหล่านี้ไว้ตามเดิมทุกประการ</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS มองเห็นว่ามีชิ้นส่วนนี้อยู่ แต่ไม่มีวิธีที่ปลอดภัยในการตั้งค่าไฟของมัน Cooler จึงปล่อยไฟไว้ตามเดิมทุกประการ</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS มองเห็นว่ามีชิ้นส่วนนี้อยู่ แต่ไม่มีวิธีที่ปลอดภัยในการตั้งค่าไฟของมัน Cooler จึงปล่อยไฟไว้ตามเดิมทุกประการ</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1338,8 +1338,8 @@
             <translation>คลิกอันใดอันหนึ่งเพื่อส่งไปยังตัวระบายความร้อน</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>แสดงเครื่องหมาย Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>แสดงเครื่องหมาย Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

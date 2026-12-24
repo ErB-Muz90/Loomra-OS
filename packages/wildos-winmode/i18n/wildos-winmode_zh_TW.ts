@@ -180,8 +180,8 @@
             <translation>使用您已有的 Windows 11 檔案</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS 正在虛擬機器中執行，Windows 會在第二層虛擬機器中執行，速度會非常慢</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS 正在虛擬機器中執行，Windows 會在第二層虛擬機器中執行，速度會非常慢</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>這部電腦上的 Windows 是 Windows Home，無法在這裡顯示其應用程式。新副本可以。</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>您的應用程式、檔案和設定，維持原樣。Windows 執行時，它的磁碟機歸 Windows 使用；Windows 關機後會交還給 Wild OS。</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>您的應用程式、檔案和設定，維持原樣。Windows 執行時，它的磁碟機歸 Windows 使用；Windows 關機後會交還給 Loomra OS。</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -521,8 +521,8 @@
             <translation>這部電腦透過它開機。</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS 需要它，因為這部電腦沒有其他圖形裝置。</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS 需要它，因為這部電腦沒有其他圖形裝置。</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -537,8 +537,8 @@
             <translation>這部電腦的韌體設定中已關閉 IOMMU。</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>這一代 Intel 顯示晶片無法讓分出的部分與 Wild OS 保持隔離。</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>這一代 Intel 顯示晶片無法讓分出的部分與 Loomra OS 保持隔離。</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -557,8 +557,8 @@
             <translation>Intel 顯示晶片會切換為較新的驅動程式。</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS 會將內建顯示晶片納入 IOMMU。</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS 會將內建顯示晶片納入 IOMMU。</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -577,12 +577,12 @@
             <translation>Windows 會使用處理器繪圖，就像沒有圖形裝置一樣。</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>3D 和設計類應用程式更快。Windows 使用該圖形裝置時，Wild OS 無法使用它，且 Windows 會直接關機，而不是儲存到磁碟。</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>3D 和設計類應用程式更快。Windows 使用該圖形裝置時，Loomra OS 無法使用它，且 Windows 會直接關機，而不是儲存到磁碟。</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows 會取得部分內建顯示晶片，讓應用程式更流暢，幾乎不影響 Wild OS。</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows 會取得部分內建顯示晶片，讓應用程式更流暢，幾乎不影響 Loomra OS。</translation>
         </message>
         <message>
             <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
@@ -911,12 +911,12 @@
             <translation>仍要設定</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>在虛擬機器中，設定可能需要好幾個小時，Windows 應用程式也會非常慢。Windows 模式是為直接安裝在電腦上的 Wild OS 而設計。</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>在虛擬機器中，設定可能需要好幾個小時，Windows 應用程式也會非常慢。Windows 模式是為直接安裝在電腦上的 Loomra OS 而設計。</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Windows 模式是為直接安裝在電腦上的 Wild OS 而設計，而非虛擬機器中的 Wild OS。</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Windows 模式是為直接安裝在電腦上的 Loomra OS 而設計，而非虛擬機器中的 Loomra OS。</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>在它執行時繼續</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>請關閉這個視窗，準備好時 Wild OS 會通知您。設定只會使用閒置的資源。</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>請關閉這個視窗，準備好時 Loomra OS 會通知您。設定只會使用閒置的資源。</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>下載到的內容不是驅動程式。請稍後再試一次。</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS 正在安裝更新。請在完成後再試一次。</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS 正在安裝更新。請在完成後再試一次。</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>無法讀取產品金鑰。請重新開始並再輸入一次。</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>這個授權是 Windows 11 家用版，無法在 Wild OS 上顯示 Windows 應用程式。</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>這個授權是 Windows 11 家用版，無法在 Loomra OS 上顯示 Windows 應用程式。</translation>
         </message>
         <message>
             <source>The download stopped.</source>

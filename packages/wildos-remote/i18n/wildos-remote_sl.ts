@@ -1433,8 +1433,8 @@
             <translation>Ime</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Prenosnik Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Prenosnik Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Shrani v moj obesek ključev</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Vaš obesek ključev je zaklenjen z geslom za Wild OS, zato so shranjena gesla berljiva samo, dokler ste prijavljeni. Nič se ne shrani, dokler Windows tega ne sprejme.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Vaš obesek ključev je zaklenjen z geslom za Loomra OS, zato so shranjena gesla berljiva samo, dokler ste prijavljeni. Nič se ne shrani, dokler Windows tega ne sprejme.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Shrani v moj obesek ključev</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Vaš obesek ključev je zaklenjen z geslom za Wild OS, zato so shranjena gesla berljiva samo, dokler ste prijavljeni. Nič se ne shrani, dokler strežnik tega ne sprejme.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Vaš obesek ključev je zaklenjen z geslom za Loomra OS, zato so shranjena gesla berljiva samo, dokler ste prijavljeni. Nič se ne shrani, dokler strežnik tega ne sprejme.</translation>
         </message>
         <message>
             <source>Cancel</source>

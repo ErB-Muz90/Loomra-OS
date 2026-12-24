@@ -6,7 +6,7 @@ import WildOS.Store
 import WildOS.UI as UI
 
 // The Store's Settings: where apps come from. Flathub and any Flatpak
-// source added here can be switched off or removed; Wild OS's own
+// source added here can be switched off or removed; Loomra OS's own
 // repositories and Debian's are shown for what they are and left alone.
 // Adding a source reads its .flatpakrepo first and says what it is and
 // what trusting it means before anything is added.
@@ -214,7 +214,7 @@ PageFlick {
                             UI.Label {
                                 visible: row.system
                                 anchors.verticalCenter: parent.verticalCenter
-                                text: qsTr("Managed by Wild OS")
+                                text: qsTr("Managed by Loomra OS")
                                 size: 12.5
                                 color: Metrics.inkTertiary
                             }
@@ -382,7 +382,7 @@ PageFlick {
         UI.Label {
             Layout.fillWidth: true
             Layout.maximumWidth: 760
-            text: qsTr("Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.")
+            text: qsTr("Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.")
             size: 12.5
             lineHeight: 1.45
             color: Metrics.inkTertiary
@@ -497,7 +497,7 @@ PageFlick {
                     UI.Label {
                         id: warning
                         width: parent.width - 26
-                        text: qsTr("Apps from here aren't checked by Wild OS. Only add sources you trust.")
+                        text: qsTr("Apps from here aren't checked by Loomra OS. Only add sources you trust.")
                         size: 13
                         font.weight: UI.Style.weightSemiBold
                         wrapMode: Text.Wrap

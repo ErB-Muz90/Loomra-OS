@@ -10,8 +10,8 @@ Description: Hold back touchpad scrolling of less than a pixel
  whole pixel and its angle is reported with that event. A frame with no
  scrolling of its own, such as the pointer leaving the window, drops what
  is held back rather than sending it on to a window the pointer has left
- (Wild OS #255: that crashed the app).
-Author: Wild OS Developers <dev@wildos.io>
+ (Loomra OS #255: that crashed the app).
+Author: Loomra OS Developers <dev@wildos.io>
 Bug: https://github.com/wildorigins/wildos/issues/246
 Forwarded: no
 Last-Update: 2026-12-18
@@ -41,7 +41,7 @@ Last-Update: 2026-12-18
 +    // Fingers moving slowly on a touchpad move less than a pixel between
 +    // frames. Sent on, such a frame was a wheel event with an angle but no
 +    // pixels, which Qt Quick's Flickable takes for a mouse wheel and flicks
-+    // on from, so a slow scroll shook and jumped back (Wild OS #246); when
++    // on from, so a slow scroll shook and jumped back (Loomra OS #246); when
 +    // the movement came to less than 1/24 pixel it was dropped altogether.
 +    // Hold it back instead until it adds up to a whole pixel, and report
 +    // its angle with that event.

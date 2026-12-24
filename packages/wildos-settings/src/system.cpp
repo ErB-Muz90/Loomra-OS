@@ -265,15 +265,15 @@ void System::readOsRelease()
             values.insert(line.left(eq).trimmed(), value);
         }
     }
-    // Where the release file is not Wild OS's own (the diversion missing,
-    // or Settings running elsewhere), the product is still Wild OS and the
+    // Where the release file is not Loomra OS's own (the diversion missing,
+    // or Settings running elsewhere), the product is still Loomra OS and the
     // other system's name and version are not shown.
     if (values.value(QStringLiteral("ID")) != QLatin1String("wildos")) {
-        m_osName = QStringLiteral("Wild OS");
+        m_osName = QStringLiteral("Loomra OS");
         m_osVersion.clear();
         return;
     }
-    m_osName = values.value(QStringLiteral("NAME"), QStringLiteral("Wild OS"));
+    m_osName = values.value(QStringLiteral("NAME"), QStringLiteral("Loomra OS"));
     m_osVersion = values.value(QStringLiteral("VERSION"), values.value(QStringLiteral("VERSION_ID")));
 }
 
@@ -693,7 +693,7 @@ QVariantList System::wallpapers() const
                 {QStringLiteral("name"), isPackage ? packageName(path) : info.completeBaseName()},
                 {QStringLiteral("thumbnail"), thumbnailFor(path)},
             };
-            // The Wild OS photo leads, as it is the default.
+            // The Loomra OS photo leads, as it is the default.
             if (path == defaultWallpaper) {
                 list.prepend(entry);
             } else {
@@ -943,7 +943,7 @@ void System::readAccent()
 
 void System::setAccent(const QColor &colour)
 {
-    // The key is what the colours module writes and what Wild OS widgets
+    // The key is what the colours module writes and what Loomra OS widgets
     // read; the tool alone recolours the scheme but leaves the key, and
     // /etc/xdg/kdeglobals would then keep reporting Glacier.
     const auto writeKey = [colour] {
@@ -975,7 +975,7 @@ void System::setAccent(const QColor &colour)
 
 // Each folder colour is a small icon theme on top of the light or dark Wild
 // OS one (wildos-fluent-icons): WildOS-blue, WildOS-dark-blue and so on.
-// Yellow is the Wild OS themes themselves.
+// Yellow is the Loomra OS themes themselves.
 void System::readFolderColour()
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
@@ -1003,7 +1003,7 @@ QColor System::folderCustomColour() const
 // A folder colour of your own: the blue folder theme's icons (Fluent draws
 // every folder in one colour, #198ee6, which wildos-fluent-icons swaps for
 // the nine) with that colour swapped for yours, as a small theme in your own
-// icons folder on top of the light and the dark Wild OS icons. The colour is
+// icons folder on top of the light and the dark Loomra OS icons. The colour is
 // in the name, so apps see a new theme and redraw, and the light and dark
 // swap keeps it like any folder colour. Earlier ones are removed.
 void System::setFolderCustomColour(const QColor &colour)
@@ -1048,7 +1048,7 @@ void System::setFolderCustomColour(const QColor &colour)
     for (const auto &[dir, base] : {std::pair{light, QStringLiteral("WildOS")}, std::pair{dark, QStringLiteral("WildOS-dark")}}) {
         QFile index(dir + QStringLiteral("/index.theme"));
         if (index.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
-            index.write(QStringLiteral("[Icon Theme]\nName=Wild OS, your own folder colour\nInherits=%1\nHidden=true\n"
+            index.write(QStringLiteral("[Icon Theme]\nName=Loomra OS, your own folder colour\nInherits=%1\nHidden=true\n"
                                        "Directories=scalable/places\n\n[scalable/places]\nContext=Places\nSize=64\n"
                                        "MinSize=32\nMaxSize=512\nType=Scalable\n").arg(base).toUtf8());
         }
@@ -1069,7 +1069,7 @@ void System::setFolderColour(const QString &colour)
     config->reparseConfiguration();
     const QString current = config->group(QStringLiteral("Icons")).readEntry("Theme", QStringLiteral("WildOS-dark"));
     // Light or dark follows the colour scheme; wildos-auto-theme swaps it
-    // later and keeps the colour. Icons from another theme become Wild OS's.
+    // later and keeps the colour. Icons from another theme become Loomra OS's.
     bool dark = current.startsWith(QLatin1String("WildOS-dark"));
     if (!current.startsWith(QLatin1String("WildOS"))) {
         const QColor window = config->group(QStringLiteral("Colors:Window")).readEntry("BackgroundNormal", QColor(Qt::black));
@@ -1109,7 +1109,7 @@ QString System::evaluatePlasmaScript(const QString &script) const
     return reply.arguments().constFirst().toString().trimmed();
 }
 
-// Wild OS has two kinds of panel: the taskbar, and the top bar (a panel per
+// Loomra OS has two kinds of panel: the taskbar, and the top bar (a panel per
 // screen holding only org.wildos.topbar). Taskbar settings change only the
 // taskbar, found by its own widgets rather than by its place in panels(),
 // where a top bar can come first. A bar without Start or the apps, which the
@@ -1518,7 +1518,7 @@ QString System::thumbnail(const QString &path) const
     return thumbnailFor(localPath(path));
 }
 
-// The taskbar is centred by an expanding spacer before Start (see the Wild OS
+// The taskbar is centred by an expanding spacer before Start (see the Loomra OS
 // look-and-feel layout). Left-aligned, as on Windows 10, is that spacer
 // shrunk to nothing; it stays, so centring again is one change.
 namespace
@@ -1555,7 +1555,7 @@ void System::setTaskbarCentred(bool centred)
 }
 
 // The taskbar's showOnlyCurrentDesktop, the stock task manager's key, which
-// the Wild OS taskbar (org.wildos.tasks) binds its desktop filter to.
+// the Loomra OS taskbar (org.wildos.tasks) binds its desktop filter to.
 namespace
 {
 const QString tasksScript = QStringLiteral(
@@ -1593,7 +1593,7 @@ const QString winModeScript = QStringLiteral(
     "var items = []; panels().forEach(function (p) { items = items.concat(p.widgets('org.wildos.winmode')); });");
 }
 
-// Plasma widgets on the Wild OS desktop (org.wildos.desktop's allowWidgets):
+// Plasma widgets on the Loomra OS desktop (org.wildos.desktop's allowWidgets):
 // off by default, never blocked; every desktop, one per screen, follows it.
 namespace
 {
@@ -1698,7 +1698,7 @@ void System::setTaskbarWidgets(bool allowed)
 }
 
 // The widgets someone added to the taskbar: everything on it that isn't
-// part of the Wild OS taskbar itself. Plasma's own way to remove a panel
+// part of the Loomra OS taskbar itself. Plasma's own way to remove a panel
 // widget is hidden with the rest of the taskbar's right-click menu, so
 // Settings lists them with a Remove button instead.
 void System::readAddedTaskbarWidgets()
@@ -1821,7 +1821,7 @@ void System::setTransparency(bool on)
 
 namespace
 {
-// The Wild OS defaults from /etc/xdg/kdeglobals, at 100%.
+// The Loomra OS defaults from /etc/xdg/kdeglobals, at 100%.
 struct FontKey {
     const char *group;
     const char *key;
@@ -2079,7 +2079,7 @@ void System::refreshUpdatePolicy()
                                    .match(dump);
             return match.hasMatch() ? match.captured(1) : QString();
         };
-        // The channel is the Suites line of the Wild OS source.
+        // The channel is the Suites line of the Loomra OS source.
         QString channel = QStringLiteral("stable");
         QFile sources(QStringLiteral("/etc/apt/sources.list.d/wildos.sources"));
         if (sources.open(QIODevice::ReadOnly)) {
@@ -2105,7 +2105,7 @@ void System::refreshUpdatePolicy()
 }
 
 // Writing apt's configuration needs root. The helper only ever writes the
-// Wild OS files, and polkit asks for the password.
+// Loomra OS files, and polkit asks for the password.
 void System::setUpdatePolicy(const QString &key, const QString &value)
 {
     auto process = new QProcess(this);
@@ -2465,7 +2465,7 @@ const QString placeWinModeScript = taskbarsScript + QStringLiteral(
 
 // Windows 10 offered the top edge too, and some people want the taskbar
 // where a Mac or GNOME puts its bar. Plasma moves the panel and every popup
-// that hangs off it; the rest of Wild OS that has to know (hot corners, the
+// that hangs off it; the rest of Loomra OS that has to know (hot corners, the
 // floating style, the underglow) reads Position.
 void System::setTaskbarTop(bool top)
 {

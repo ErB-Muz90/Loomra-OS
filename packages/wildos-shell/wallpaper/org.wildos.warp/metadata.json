@@ -7,13 +7,13 @@
                 "Name": "Loomra OS"
             }
         ],
-        "Description": "A picture with the Wild OS W at the centre, lit by the taskbar underglow's flowing spectrum",
+        "Description": "A picture with the Loomra OS W at the centre, lit by the taskbar underglow's flowing spectrum",
         "Icon": "preferences-desktop-wallpaper",
         "Id": "org.wildos.warp",
         "License": "GPL-3.0-or-later",
         "Name": "Warp",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-MainScript": "ui/main.qml"
 }

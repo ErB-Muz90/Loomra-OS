@@ -38,7 +38,7 @@ bool isAppImage(const QString &path)
 int main(int argc, char *argv[])
 {
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS App Bridge: opens Windows programs"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS App Bridge: opens Windows programs"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("file"), QStringLiteral("The Windows program or installer to open."));

@@ -8,8 +8,8 @@
             <translation>Luo tilisi</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Tämä tili on vain tässä tietokoneessa. Wild OS ei koskaan pyydä sinua kirjautumaan verkossa.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Tämä tili on vain tässä tietokoneessa. Loomra OS ei koskaan pyydä sinua kirjautumaan verkossa.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Tuo tiedostosi</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Löysimme Windowsin tästä tietokoneesta. Valitse, mitä kopioidaan Wild OS:ään. Windowsista ei poisteta mitään.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Löysimme Windowsin tästä tietokoneesta. Valitse, mitä kopioidaan Loomra OS:ään. Windowsista ei poisteta mitään.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS ei tavoittanut asennuspalveluaan. Yritä uudelleen käynnistämällä tietokone uudelleen.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS ei tavoittanut asennuspalveluaan. Yritä uudelleen käynnistämällä tietokone uudelleen.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metrinen</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS ei voinut asettaa aikavyöhykettä. Voit asettaa sen myöhemmin kohdassa Asetukset &gt; Aika ja kieli.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS ei voinut asettaa aikavyöhykettä. Voit asettaa sen myöhemmin kohdassa Asetukset &gt; Aika ja kieli.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Tiedostojasi ei kopioitu Windowsista</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS ei voinut avata Windows-asemaa uudelleen. Kopioi ne Tiedostoilla; Windowsissa ei muutettu mitään.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS ei voinut avata Windows-asemaa uudelleen. Kopioi ne Tiedostoilla; Windowsissa ei muutettu mitään.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS ei tiedä, mistä sen saa.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS ei tiedä, mistä sen saa.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Kuten Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS ei tavoittanut tehtäväpalkkia, joten sen asettelua ei voi muuttaa juuri nyt. Voit muuttaa sitä myöhemmin kohdassa Asetukset &gt; Mukauttaminen &gt; Tehtäväpalkki.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS ei tavoittanut tehtäväpalkkia, joten sen asettelua ei voi muuttaa juuri nyt. Voit muuttaa sitä myöhemmin kohdassa Asetukset &gt; Mukauttaminen &gt; Tehtäväpalkki.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Windows-ohjelmasi</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Tervetuloa Wild OS:ään</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Tervetuloa Loomra OS:ään</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS ei voinut viimeistellä määritystä. Yritä uudelleen käynnistämällä tietokone uudelleen.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS ei voinut viimeistellä määritystä. Yritä uudelleen käynnistämällä tietokone uudelleen.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Tämän muuttaminen vaatii järjestelmänvalvojan salasanan, eikä sitä annettu.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS ei voinut muuttaa tätä. Yritä uudelleen Asetuksissa.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS ei voinut muuttaa tätä. Yritä uudelleen Asetuksissa.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Yhdistä Wi-Fiin</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS tarvitsee internetin hakeakseen tietoturvapäivityksiä ja määrittääkseen Windows-ohjelmia.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS tarvitsee internetin hakeakseen tietoturvapäivityksiä ja määrittääkseen Windows-ohjelmia.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Tämä verkko on nyt kantaman ulkopuolella.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS ei voinut yhdistää tähän verkkoon.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS ei voinut yhdistää tähän verkkoon.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Suositellut</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Noin %1. Määrittää itsensä taustalla %2, ja voit käyttää Wild OS:ää heti.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Noin %1. Määrittää itsensä taustalla %2, ja voit käyttää Loomra OS:ää heti.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Paikallinen levy</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Tämän tietokoneen Windows on salattu BitLockerilla, joten Wild OS ei voi lukea tiedostojasi siitä. Kopioi ne sen sijaan USB-asemalle Windowsista.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Tämän tietokoneen Windows on salattu BitLockerilla, joten Loomra OS ei voi lukea tiedostojasi siitä. Kopioi ne sen sijaan USB-asemalle Windowsista.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Kirjanmerkkisi ja historiasi ovat hetken kuluttua valmiina Bravessa.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Kopioidaan: %1, %2. Voit alkaa käyttää Wild OS:ää sen ollessa käynnissä.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Kopioidaan: %1, %2. Voit alkaa käyttää Loomra OS:ää sen ollessa käynnissä.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Tuore asennusohjelma tekijöiltä, määritetty Windows-sovellusten tuella</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Sen Wild OS -versio Storesta</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Sen Loomra OS -versio Storesta</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Jo Wild OS:ssä</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Jo Loomra OS:ssä</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Avaa sen Windows-asennusohjelma Wild OS:ssä määrittääksesi sen</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Avaa sen Windows-asennusohjelma Loomra OS:ssä määrittääksesi sen</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS ei ole vielä kokeillut tätä</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS ei ole vielä kokeillut tätä</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS ei ole vielä kokeillut tätä</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS ei ole vielä kokeillut tätä</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 Windows-asemallasi on tuoteavain, joka päättyy %2. Windows-tila käyttää sitä ja viimeistelee määrityksen myöhemmin taustalla. Microsoft vahvistaa lisenssin, kun Windows-tila käynnistyy ensimmäisen kerran.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows-tila tarvitsee Windows-lisenssin, eikä Wild OS löytänyt sellaista tästä tietokoneesta eikä sen Windows-asemalta. Mitään ei määritetty.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows-tila tarvitsee Windows-lisenssin, eikä Loomra OS löytänyt sellaista tästä tietokoneesta eikä sen Windows-asemalta. Mitään ei määritetty.</translation>
         </message>
     </context>
 </TS>

@@ -1433,8 +1433,8 @@
             <translation>Nama</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Komputer riba Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Komputer riba Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Simpan dalam rantai kunci saya</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Rantai kunci anda dikunci dengan kata laluan Wild OS anda, jadi kata laluan yang disimpan hanya boleh dibaca semasa anda mendaftar masuk. Tiada apa-apa disimpan sehingga Windows menerimanya.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Rantai kunci anda dikunci dengan kata laluan Loomra OS anda, jadi kata laluan yang disimpan hanya boleh dibaca semasa anda mendaftar masuk. Tiada apa-apa disimpan sehingga Windows menerimanya.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Simpan dalam rantai kunci saya</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Rantai kunci anda dikunci dengan kata laluan Wild OS anda, jadi kata laluan yang disimpan hanya boleh dibaca semasa anda mendaftar masuk. Tiada apa-apa disimpan sehingga pelayan menerimanya.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Rantai kunci anda dikunci dengan kata laluan Loomra OS anda, jadi kata laluan yang disimpan hanya boleh dibaca semasa anda mendaftar masuk. Tiada apa-apa disimpan sehingga pelayan menerimanya.</translation>
         </message>
         <message>
             <source>Cancel</source>

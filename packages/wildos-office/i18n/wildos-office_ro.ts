@@ -67,8 +67,8 @@
             <translation>Un diapozitiv gol widescreen, gata pentru un titlu.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>O pagină A4 goală cu stilurile Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>O pagină A4 goală cu stilurile Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

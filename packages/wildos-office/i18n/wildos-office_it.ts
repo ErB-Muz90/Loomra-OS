@@ -67,8 +67,8 @@
             <translation>Una diapositiva widescreen vuota, pronta per un titolo.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Una pagina A4 vuota con gli stili di Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Una pagina A4 vuota con gli stili di Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

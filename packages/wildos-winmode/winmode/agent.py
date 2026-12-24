@@ -106,10 +106,10 @@ ACTIVATION_CHECK_SECONDS = 10
 SESSION_WAIT = 90
 # Seconds after sign-in before Windows is started ahead of time.
 PRESTART_DELAY = 45
-# Seconds after the agent starts before Windows apps kept as Wild OS shut
+# Seconds after the agent starts before Windows apps kept as Loomra OS shut
 # down are brought back.
 KEPT_DELAY = 5
-# The question before Windows (or Wild OS) shuts down waits for the person;
+# The question before Windows (or Loomra OS) shuts down waits for the person;
 # the system dialog takes the safe choice itself after 60 seconds.
 ASK_TIMEOUT = 600
 # Windows' own restart and shutdown can take minutes with updates.
@@ -291,7 +291,7 @@ def launch_state(rec):
     return ("warm" if rec.get("warm") else "cold") + "-" + (came_from or "running")
 
 
-# Settings' "Camera and microphone" for Windows apps: ask (Wild OS asks when
+# Settings' "Camera and microphone" for Windows apps: ask (Loomra OS asks when
 # a Windows app starts using one, as for any app), always or never. Printers
 # have a switch of their own. A change reaches the next connection.
 CAMERA_MIC = ("ask", "always", "never")
@@ -322,7 +322,7 @@ def signs_in(creds):
 
 class Keyring:
     """The Windows account's password in the person's keyring (KWallet
-    serves the Secret Service on Wild OS), through libsecret's secret-tool.
+    serves the Secret Service on Loomra OS), through libsecret's secret-tool.
     Without a keyring it is only kept in memory, and a new one is set the
     next time the agent starts."""
 
@@ -507,7 +507,7 @@ class Agent:
         # memory into a session that is ready. The service declines on battery,
         # without enough free memory, or when Windows is already up.
         GLib.timeout_add_seconds(PRESTART_DELAY, lambda: (self.prestart(), False)[1])
-        # Work kept as Wild OS last shut down (board 9.9) comes back a moment
+        # Work kept as Loomra OS last shut down (board 9.9) comes back a moment
         # after sign-in, once the desktop is up.
         GLib.timeout_add_seconds(KEPT_DELAY, lambda: (self.reopen_kept(), False)[1])
         # Asked as the session ends, like an app with unsaved work.
@@ -2158,7 +2158,7 @@ class Agent:
 
         One lookup at a time: preparing the session at sign-in, bringing
         kept apps back and a launch all ask at once, and two of them each
-        asking the service set two passwords in turn, so Wild OS kept one
+        asking the service set two passwords in turn, so Loomra OS kept one
         and Windows the other, and the next connection was refused."""
         account = self.host.get("account", "wild")
         self.trust_current_windows()
@@ -2594,7 +2594,7 @@ class Agent:
         return defer
 
     # Pause, Save to disk, Resume, Start, Restart and Shut down (the taskbar's
-    # Windows mode panel), and the question before Windows or Wild OS shuts
+    # Windows mode panel), and the question before Windows or Loomra OS shuts
     # down with work open (board 9.9).
     def m_power(self, sender, action, defer):
         """"" when done, or a sentence to show. Restart and Shut down ask
@@ -2682,11 +2682,11 @@ class Agent:
         self.credentials(go)
 
     def reopen_kept(self):
-        """Windows apps kept as Wild OS last shut down, signed out or
+        """Windows apps kept as Loomra OS last shut down, signed out or
         restarted: Windows is restored and its windows come back."""
         if not self.host.get("kept") or self.waking:
             return
-        log("bringing back the Windows apps kept when Wild OS last shut down")
+        log("bringing back the Windows apps kept when Loomra OS last shut down")
         self.power(lambda message: message and log("reopening kept work:", message), "resume")
 
     def windows_open(self):
@@ -2732,7 +2732,7 @@ class Agent:
                           ASK_TIMEOUT * 1000, None, finished)
 
     def ask_before_leaving(self, finish):
-        """Wild OS is shutting down, restarting or signing out with Windows
+        """Loomra OS is shutting down, restarting or signing out with Windows
         apps open: board 9.9. Keep my work saves Windows to disk as it is
         (the next sign-in brings it back), Close without saving shuts it
         down, Go back calls the session's end off. finish(cancel)."""
@@ -2751,7 +2751,7 @@ class Agent:
                 finish(False)
                 return
             log("keeping Windows apps' work failed:", reply.get("error"))
-            self.notify(f"Windows mode couldn't keep your Windows apps, so Wild OS didn't {words}. "
+            self.notify(f"Windows mode couldn't keep your Windows apps, so Loomra OS didn't {words}. "
                         "Save your work in them, then try again.")
             finish(True)
             self.power(lambda message: None, "resume")
@@ -2820,7 +2820,7 @@ class Agent:
         when = ("in " + left[0].lower() + left[1:].removesuffix(" left")) if left.startswith("About ") else "soon"
         what = "Word, Excel, PowerPoint and Outlook" if office else "Windows apps"
         self.notify_actions("Setting up Windows mode",
-                            f"Carry on using Wild OS. {what} will be ready {when}. Follow along from Windows mode on the taskbar.",
+                            f"Carry on using Loomra OS. {what} will be ready {when}. Follow along from Windows mode on the taskbar.",
                             [("show-progress", "Show progress", lambda: self.m_show_setup_progress(None)),
                              ("ok", "OK", lambda: None)])
 

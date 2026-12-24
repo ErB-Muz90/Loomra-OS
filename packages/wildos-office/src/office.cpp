@@ -124,7 +124,7 @@ bool Office::running()
 // KDE apps read it. LibreOffice takes the language of new documents from
 // the display language instead, so without this Write kept checking British
 // English after someone chose American (#21). A language picked in
-// LibreOffice's own options since Wild OS last set one is left alone.
+// LibreOffice's own options since Loomra OS last set one is left alone.
 void Office::followSpellingLanguage()
 {
     const QSettings sonnet(QStringLiteral("KDE"), QStringLiteral("Sonnet"));

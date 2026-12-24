@@ -201,7 +201,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("org.wildos.store"), QIcon::fromTheme(QStringLiteral("plasmadiscover"))));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Store"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Store"));
     parser.addHelpOption();
     parser.addVersionOption();
     QCommandLineOption appOption(QStringLiteral("app"), QStringLiteral("Open the page of this app (an AppStream ID, package or Flathub ID)."),

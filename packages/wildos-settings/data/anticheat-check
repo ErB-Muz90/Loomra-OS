@@ -5,7 +5,7 @@ signed in (no root needed), printed as one JSON object.
 
   secure_boot  on | off | setup (no keys yet) | legacy (started without UEFI)
   tpm          on | off (there, but switched off or 1.2 only) | missing
-  iommu        on | off | kept_off (Wild OS or the start-up line turns it
+  iommu        on | off | kept_off (Loomra OS or the start-up line turns it
                off) | missing
   tpm_old      the TPM there is version 1.2 (tpm is then "off": some
                firmware can switch it to 2.0)
@@ -30,7 +30,7 @@ signed in (no root needed), printed as one JSON object.
                [{name, nvidia, covered, loaded}], covered meaning signed
                with that key
   unsigned     other loaded drivers nobody the PC trusts has signed, which
-               Wild OS can't sign: [{name, kind, package}]
+               Loomra OS can't sign: [{name, kind, package}]
   bitlocker    a drive on this PC is encrypted with BitLocker
   boot_id      this start-up, so Settings can tell a restart happened
 
@@ -237,7 +237,7 @@ def package_of(name):
 
 def built_here():
     """Every module dkms built for the running kernel, by name. Read from
-    dkms's own tree: Wild OS keeps /usr/lib/modules to root, but dkms's
+    dkms's own tree: Loomra OS keeps /usr/lib/modules to root, but dkms's
     copies of what it built, the same signed files, are readable."""
     kernel = os.uname().release
     found = {}
@@ -288,7 +288,7 @@ def main():
         # modules never carry it.
         if "E" not in taint:
             continue
-        # Built here by dkms: the key Wild OS sets up signs these too, so
+        # Built here by dkms: the key Loomra OS sets up signs these too, so
         # they are part of that fix, not this list.
         if name in here or name in NVIDIA_MODULES or name.startswith("nvidia"):
             continue

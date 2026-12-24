@@ -91,7 +91,7 @@ PageScroll {
                 title: qsTr("Set time automatically")
                 // sdwdate asks onion sites through Tor, so none of them sees
                 // this computer's address, and no time server is asked.
-                description: page.throughTor ? qsTr("Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address")
+                description: page.throughTor ? qsTr("Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address")
                     : Clock.canAutomatic ? qsTr("Keeps the clock right using a time server on the internet")
                     : qsTr("No time service is installed, so the clock is set by hand")
                 enabled: Clock.canAutomatic && !page.throughTor
@@ -223,7 +223,7 @@ PageScroll {
 
     // Its own card because it is a display choice, kept in wildosrc
     // [Clock] Hours, which works without timedated. WildOS.UI's TimeFormat
-    // reads it for the taskbar, the lock screen and Wild OS's apps.
+    // reads it for the taskbar, the lock screen and Loomra OS's apps.
     UI.Card {
         Layout.fillWidth: true
 

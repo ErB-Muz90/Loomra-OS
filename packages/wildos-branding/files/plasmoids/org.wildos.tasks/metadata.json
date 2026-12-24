@@ -4,7 +4,7 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS"
+                "Name": "Loomra OS"
             },
             {
                 "Email": "hein@kde.org",
@@ -19,7 +19,7 @@
         "License": "GPL-2.0-or-later",
         "Name": "Taskbar apps",
         "Version": "1.0.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API-Minimum-Version": "6.0",
     "X-Plasma-Provides": [

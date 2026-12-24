@@ -24,7 +24,7 @@ override_dh_auto_clean:
 	rm -rf build
 
 # The sources as upstream's install.sh lays them out, with the version it
-# writes in, and Wild OS's own dkms.conf: xone_wired is left out, so
+# writes in, and Loomra OS's own dkms.conf: xone_wired is left out, so
 # controllers on a cable keep xpad and nothing has to be blacklisted.
 override_dh_auto_install:
 	mkdir -p $(DEST)/usr/src/xone-$(VERSION)

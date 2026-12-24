@@ -88,7 +88,7 @@ public:
     QVariantList drives() const { return m_drives; }
     QString startMode() const;
     /// Lists USB drives the key can be saved on: removable, writable, with
-    /// a file system Windows and Wild OS can both read.
+    /// a file system Windows and Loomra OS can both read.
     Q_INVOKABLE void refreshDrives();
     /// Saves the key as a text file on @p device; returns "" or what went wrong.
     Q_INVOKABLE QString saveKey(const QString &device);

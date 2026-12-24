@@ -1,6 +1,6 @@
 #!/bin/sh
 # Downloads the FaceTime HD camera's firmware and calibration files from
-# Apple and puts them where facetimehd asks for them (facetimehd/). Wild OS
+# Apple and puts them where facetimehd asks for them (facetimehd/). Loomra OS
 # can't ship them: they are Apple's, inside Apple's own macOS driver. They
 # come from the macOS Sierra 10.12.6 combo update on Apple's servers, as
 # facetimehd-firmware's install script fetches them: firmware 5.60.0, which

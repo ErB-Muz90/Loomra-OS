@@ -14,7 +14,7 @@ struct Drive {
     QString lineIcon;
     QString mountPath;
     // What kind of drive it is, as a chip on its card: "Encrypted" for a
-    // Wild OS disk or a USB stick behind LUKS, "Windows" for NTFS,
+    // Loomra OS disk or a USB stick behind LUKS, "Windows" for NTFS,
     // "Removable".
     QString chip;
     bool mounted = false;
@@ -50,7 +50,7 @@ struct Drive {
 };
 
 // The drives a person would recognise, labelled as ThisComputer.dc.html
-// does: the system disk is "Wild OS", the Windows system partition is
+// does: the system disk is "Loomra OS", the Windows system partition is
 // "Windows (C:)", others go by their label or size.
 // Boot, swap, loop and other plumbing mounts never appear, except a disc
 // image the person opened.

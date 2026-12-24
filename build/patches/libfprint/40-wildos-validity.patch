@@ -5,7 +5,7 @@ Description: Validity/Synaptics VCSFW driver (ThinkPad 06cb:009a, HP 138a:00ab a
  continues merge request 579. It drives the match-on-chip, TLS-paired
  Synaptics/Validity readers that libfprint lists as unsupported, among them
  06cb:009a in the ThinkPad T480, T480s, T580, X280 and X1 Carbon 6th gen.
- Wild OS changes: the meson registration is moved to 1.94.9's layout; the
+ Loomra OS changes: the meson registration is moved to 1.94.9's layout; the
  driver claims only the readers whose data wildos-validity-data ships,
  06cb:009a and 138a:00ab with the Lenovo data set from python-validity (MIT)
  and 06cb:00b7 in HP's G6 laptops with HP's reset payload; 06cb:00cb and
@@ -92,10 +92,10 @@ index 0000000..ec046d3
 +
 +G_DEFINE_TYPE (FpiDeviceValidity, fpi_device_validity, FP_TYPE_DEVICE)
 +
-+/* Wild OS: only the readers whose data Wild OS ships. 06cb:009a and
++/* Loomra OS: only the readers whose data Loomra OS ships. 06cb:009a and
 + * 138a:00ab use the Lenovo data set from python-validity (MIT); 06cb:00b7 uses
 + * HP's reset payload from libfprint-validity-data. 06cb:00cb and 06cb:00d2
-+ * take the same HP payload and can be added the same way once a Wild OS user
++ * take the same HP payload and can be added the same way once a Loomra OS user
 + * has one to try.
 + *
 + * 138a:0090, 138a:0097 and 138a:009d have HAL data but are left out:

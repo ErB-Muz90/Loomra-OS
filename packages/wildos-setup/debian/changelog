@@ -4,7 +4,7 @@ wildos-setup (0.1.12) trixie; urgency=medium
     English with US formats keeps the US date and 12-hour clock instead
     of being given the UK ones.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-setup (0.1.11) trixie; urgency=medium
 
@@ -12,7 +12,7 @@ wildos-setup (0.1.11) trixie; urgency=medium
     and after every automatic sign-in, not only the first since the PC
     started.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 17:01:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 17:01:38 +0000
 
 wildos-setup (0.1.10) trixie; urgency=medium
 
@@ -20,7 +20,7 @@ wildos-setup (0.1.10) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-setup (0.1.9) trixie; urgency=medium
 
@@ -28,7 +28,7 @@ wildos-setup (0.1.9) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-setup (0.1.8) trixie; urgency=medium
 
@@ -36,7 +36,7 @@ wildos-setup (0.1.8) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-setup (0.1.7) trixie; urgency=medium
 
@@ -46,28 +46,28 @@ wildos-setup (0.1.7) trixie; urgency=medium
     key for an account with a PIN, as it does for automatic sign-in, and
     hands it over once after each sign-in with the right PIN.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
 
 wildos-setup (0.1.6) trixie; urgency=medium
 
   * The saved passwords notice follows the display language chosen in
     Settings, and is in French.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 03:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 03:40:00 +0000
 
 wildos-setup (0.1.5) trixie; urgency=medium
 
-  * Try Wild OS no longer says saved passwords need your password: the
+  * Try Loomra OS no longer says saved passwords need your password: the
     USB stick keeps none.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:01:53 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:01:53 +0000
 
 wildos-setup (0.1.4) trixie; urgency=medium
 
   * After signing in with a fingerprint, the saved passwords notice says
     they are still locked and opens Settings to enter the password once.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
 
 wildos-setup (0.1.3) trixie; urgency=medium
 
@@ -77,16 +77,16 @@ wildos-setup (0.1.3) trixie; urgency=medium
     wallet whose password is not the account's.
   * wildos-wallet-keys checks the caller's own password (CheckPassword).
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 14:00:00 +0000
 
 wildos-setup (0.1.2) trixie; urgency=medium
 
   * wildos-wallet-keys changes an account's own password (ChangePassword):
     it checks the current password, then runs the passwd PAM stack as root
     with the account as the real user, so the password rules apply. passwd
-    has no setuid on Wild OS, so Settings could not change passwords.
+    has no setuid on Loomra OS, so Settings could not change passwords.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 13:00:00 +0000
 
 wildos-setup (0.1.1) trixie; urgency=medium
 
@@ -95,10 +95,10 @@ wildos-setup (0.1.1) trixie; urgency=medium
     root only, and wildos-setup-wallet opens the wallet with it at each
     start. Setup keeps the key when it turns automatic sign-in on.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 12:00:00 +0000
 
 wildos-setup (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

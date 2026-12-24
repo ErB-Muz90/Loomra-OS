@@ -4,7 +4,7 @@ import org.kde.kirigami as Kirigami
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Shows a KDE settings module inside the Settings window under a Wild OS
+// Shows a KDE settings module inside the Settings window under a Loomra OS
 // page title. The module's own pages stack the way System Settings stacks
 // them, and changes that need confirming get an Apply bar at the bottom.
 Item {
@@ -16,7 +16,7 @@ Item {
     readonly property bool dirty: module !== null && module.needsSave
     readonly property int depth: host.pageStack.depth
     // The module's toolbar actions ("Add device", "Add printer"), shown as
-    // Wild OS buttons beside the page title instead of in a KDE toolbar.
+    // Loomra OS buttons beside the page title instead of in a KDE toolbar.
     readonly property var actions: {
         const item = host.pageStack.currentItem;
         const list = [];
@@ -71,7 +71,7 @@ Item {
             error = KcmHost.lastError();
             return;
         }
-        // The Wild OS page title already names the page, so the module's
+        // The Loomra OS page title already names the page, so the module's
         // own first heading would only repeat it.
         module.mainUi.title = "";
         clearBackground(module.mainUi);
@@ -120,8 +120,8 @@ Item {
             warning: true
             title: qsTr("This setting isn't available")
             description: KcmHost.available(page.pluginId)
-                ? qsTr("Wild OS could not open it. Restarting Settings may help.")
-                : qsTr("The part of Wild OS that provides it is not installed on this computer.")
+                ? qsTr("Loomra OS could not open it. Restarting Settings may help.")
+                : qsTr("The part of Loomra OS that provides it is not installed on this computer.")
         }
 
         // The reason the module gave, for anyone helping to fix it.

@@ -2,7 +2,7 @@
 set -e
 
 # Older versions moved Plasma's desktop main.qml aside and put a patched copy
-# in its place, so the desktop's "Personalise" opened Settings. The Wild OS
+# in its place, so the desktop's "Personalise" opened Settings. The Loomra OS
 # desktop (wildos-desktop-view) now draws its own menu, so on upgrade the
 # patched copy goes and Plasma's own file comes back.
 MENU=/usr/share/plasma/plasmoids/org.kde.desktopcontainment/contents/ui/main.qml
@@ -52,7 +52,7 @@ if [ "$1" = "configure" ]; then
     # "Restart when no one is using the PC" used to be unattended-upgrades'
     # own restart, which checked for people signed in only when it ran,
     # then restarted at the set time with no warning, even with someone
-    # at work by then (#232). The choice stays and Wild OS does the
+    # at work by then (#232). The choice stays and Loomra OS does the
     # restarting now; a restart it already set is called off.
     RESTART=/etc/apt/apt.conf.d/52wildos-restart
     if [ -f "$RESTART" ] && grep -q 'Automatic-Reboot "true"' "$RESTART"; then

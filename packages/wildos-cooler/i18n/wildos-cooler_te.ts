@@ -108,8 +108,8 @@
             <translation>సేవ్ చేయి</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Wild OSలో ఏది పని చేస్తుంది</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Loomra OSలో ఏది పని చేస్తుంది</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>అందుబాటులో లేదు</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler స్క్రీన్ ఉన్న NZXT Kraken కూలర్‌లతో పని చేస్తుంది.&lt;/b&gt; ఇతర తయారీదారులు ఇంకా మద్దతు పొందలేదు. ఇది Wild OSలో భాగం, ఓపెన్-సోర్స్ డ్రైవర్‌లపై నిర్మించబడింది, మరియు NZXT తయారు చేయలేదు లేదా ఆమోదించలేదు. Kraken NZXT యొక్క ట్రేడ్‌మార్క్.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler స్క్రీన్ ఉన్న NZXT Kraken కూలర్‌లతో పని చేస్తుంది.&lt;/b&gt; ఇతర తయారీదారులు ఇంకా మద్దతు పొందలేదు. ఇది Loomra OSలో భాగం, ఓపెన్-సోర్స్ డ్రైవర్‌లపై నిర్మించబడింది, మరియు NZXT తయారు చేయలేదు లేదా ఆమోదించలేదు. Kraken NZXT యొక్క ట్రేడ్‌మార్క్.</translation>
         </message>
     </context>
     <context>
@@ -944,8 +944,8 @@
             <translation>ఈ PCలోని ప్రతి లైట్, ఇప్పుడు కనిపిస్తున్నట్లుగా. ఒక ఎఫెక్ట్ వాటన్నిటిపై నడుస్తుంది.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Wild OS చూడగలిగే కానీ నియంత్రించని భాగం. దాని లైట్లు ఉన్నట్లుగానే ఉంచబడతాయి.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Loomra OS చూడగలిగే కానీ నియంత్రించని భాగం. దాని లైట్లు ఉన్నట్లుగానే ఉంచబడతాయి.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -984,16 +984,16 @@
             <translation>దీనికి కొన్ని సెకన్లు పడుతుంది.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Wild OS లైట్లను సెట్ చేసే OpenRGB ప్రారంభం కాలేదు. సెట్టింగ్‌లలో లైటింగ్‌ను ఆఫ్ చేసి మళ్లీ ఆన్ చేయండి.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Loomra OS లైట్లను సెట్ చేసే OpenRGB ప్రారంభం కాలేదు. సెట్టింగ్‌లలో లైటింగ్‌ను ఆఫ్ చేసి మళ్లీ ఆన్ చేయండి.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS OpenRGB ద్వారా లైట్లను సెట్ చేస్తుంది, ఇది ఈ PCలో ఇన్‌స్టాల్ చేయబడలేదు లేదా నడవడం లేదు. అది లేకుండా Cooler ఏ లైట్‌నూ తాకదు.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS OpenRGB ద్వారా లైట్లను సెట్ చేస్తుంది, ఇది ఈ PCలో ఇన్‌స్టాల్ చేయబడలేదు లేదా నడవడం లేదు. అది లేకుండా Cooler ఏ లైట్‌నూ తాకదు.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Wild OS సురక్షితంగా నియంత్రించగల ఈ PCలోని ఏ భాగానికీ లైట్లు లేవు. మెమరీ మరియు చాలా గ్రాఫిక్స్ కార్డ్‌లపై లైట్లు ఉద్దేశపూర్వకంగా వదిలివేయబడ్డాయి: తప్పు సందేశం హార్డ్‌వేర్‌ను దెబ్బతీయగల PC లోపలి కనెక్షన్ ద్వారా వాటిని చేరుకోవాలి.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Loomra OS సురక్షితంగా నియంత్రించగల ఈ PCలోని ఏ భాగానికీ లైట్లు లేవు. మెమరీ మరియు చాలా గ్రాఫిక్స్ కార్డ్‌లపై లైట్లు ఉద్దేశపూర్వకంగా వదిలివేయబడ్డాయి: తప్పు సందేశం హార్డ్‌వేర్‌ను దెబ్బతీయగల PC లోపలి కనెక్షన్ ద్వారా వాటిని చేరుకోవాలి.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1008,8 +1008,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>ప్రతి భాగం తనకు ఏ జోన్‌లు ఉన్నాయో మరియు ప్రతిదానిలో ఎన్ని లైట్లు ఉన్నాయో Wild OSకి చెబుతుంది. అవి ఇక్కడ స్ట్రిప్‌లు, రింగ్‌లు మరియు ఒంటరి లైట్లుగా చూపబడతాయి, అవి ఎక్కడ ఉన్నాయో చూపే మ్యాప్‌గా కాదు.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>ప్రతి భాగం తనకు ఏ జోన్‌లు ఉన్నాయో మరియు ప్రతిదానిలో ఎన్ని లైట్లు ఉన్నాయో Loomra OSకి చెబుతుంది. అవి ఇక్కడ స్ట్రిప్‌లు, రింగ్‌లు మరియు ఒంటరి లైట్లుగా చూపబడతాయి, అవి ఎక్కడ ఉన్నాయో చూపే మ్యాప్‌గా కాదు.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1188,12 +1188,12 @@
             <translation>కనిపిస్తుంది, నియంత్రించబడదు</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>ఈ భాగం ఇక్కడ ఉందని Wild OS చూడగలదు, కానీ దాని లైట్లను నియంత్రించదు. తప్పు సందేశం హార్డ్‌వేర్‌ను దెబ్బతీయగల PC లోపలి కనెక్షన్ ద్వారా వాటిని చేరుకోవాలి, కాబట్టి Cooler దాన్ని ఎప్పుడూ ఉపయోగించదు మరియు ఈ లైట్లను ఉన్నట్లుగానే వదిలివేస్తుంది.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>ఈ భాగం ఇక్కడ ఉందని Loomra OS చూడగలదు, కానీ దాని లైట్లను నియంత్రించదు. తప్పు సందేశం హార్డ్‌వేర్‌ను దెబ్బతీయగల PC లోపలి కనెక్షన్ ద్వారా వాటిని చేరుకోవాలి, కాబట్టి Cooler దాన్ని ఎప్పుడూ ఉపయోగించదు మరియు ఈ లైట్లను ఉన్నట్లుగానే వదిలివేస్తుంది.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>ఈ భాగం ఇక్కడ ఉందని Wild OS చూడగలదు, కానీ దాని లైట్లను సెట్ చేయడానికి సురక్షిత మార్గం లేదు, కాబట్టి Cooler వాటిని ఉన్నట్లుగానే వదిలివేస్తుంది.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>ఈ భాగం ఇక్కడ ఉందని Loomra OS చూడగలదు, కానీ దాని లైట్లను సెట్ చేయడానికి సురక్షిత మార్గం లేదు, కాబట్టి Cooler వాటిని ఉన్నట్లుగానే వదిలివేస్తుంది.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1340,8 +1340,8 @@
             <translation>కూలర్‌కు పంపడానికి ఒకదాన్ని క్లిక్ చేయండి</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Wild OS గుర్తును చూపించు</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Loomra OS గుర్తును చూపించు</translation>
         </message>
         <message>
             <source>A small W on the face</source>

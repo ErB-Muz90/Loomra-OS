@@ -14,7 +14,7 @@
 
 namespace
 {
-const QString keychainService = QStringLiteral("Wild OS Mail");
+const QString keychainService = QStringLiteral("Loomra OS Mail");
 
 QString passwordFile()
 {

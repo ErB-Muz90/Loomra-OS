@@ -9,7 +9,7 @@
 class QProcess;
 
 // Settings > System > Display > Graphics driver: an NVIDIA card can use the
-// open driver Wild OS ships (nouveau) or NVIDIA's driver as NVIDIA builds
+// open driver Loomra OS ships (nouveau) or NVIDIA's driver as NVIDIA builds
 // it, in a series that drives the card. NVIDIA's driver as Debian builds it
 // (550) is offered only to a card none of those series drive.
 // settings-graphics-driver does the switching as root and reports its steps;

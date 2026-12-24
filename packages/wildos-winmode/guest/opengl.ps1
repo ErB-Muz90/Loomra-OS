@@ -1,4 +1,4 @@
-# Wild OS Windows mode: OpenGL for programs that need more than 1.1.
+# Loomra OS Windows mode: OpenGL for programs that need more than 1.1.
 #
 # Windows here has no graphics driver of its own (the virtual PC has a plain
 # display adapter, and Remote Desktop draws the windows), so the only OpenGL

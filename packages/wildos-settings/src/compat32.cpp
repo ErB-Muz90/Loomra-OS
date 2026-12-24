@@ -341,7 +341,7 @@ void Compat32::writeOverlayConfig() const
         lines << QStringLiteral("font_file=") + font;
     }
     writeFile(dir + QStringLiteral("/wildos.conf"),
-              (QStringLiteral("# Written by Wild OS Settings > Steam and games, which replaces it on every change.\n")
+              (QStringLiteral("# Written by Loomra OS Settings > Steam and games, which replaces it on every change.\n")
                + lines.join(QLatin1Char('\n')) + QLatin1Char('\n')).toUtf8());
     writeFile(dir + QStringLiteral("/wildos-presets.conf"), QByteArray(presets));
 }
@@ -392,7 +392,7 @@ void Compat32::setOverlay(bool on)
         steps.append({QStringLiteral("pkexec"), overlayHelper, QStringLiteral("system"), on ? QStringLiteral("on") : QStringLiteral("off")});
     }
     // Steam's menu entry starts it through steam-overlay, so every game it
-    // starts has the overlay, not only the ones through Wild OS Proton.
+    // starts has the overlay, not only the ones through Loomra OS Proton.
     if (on ? steamDeb() : true) {
         steps.append({overlayHelper, QStringLiteral("steam"), on ? QStringLiteral("on") : QStringLiteral("off")});
     }

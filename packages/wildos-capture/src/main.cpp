@@ -1,4 +1,4 @@
-// wildos-capture: Capture, Wild OS's screenshot and screen recording app.
+// wildos-capture: Capture, Loomra OS's screenshot and screen recording app.
 //
 //   wildos-capture               the toolbar over a frozen screen
 //   wildos-capture --record      the same, ready to record

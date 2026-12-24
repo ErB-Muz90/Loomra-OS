@@ -1084,7 +1084,7 @@ void Rail::realize(quint32 id)
         return;
     }
     // A full screen window is never a popup, whatever its styles: a popup
-    // here stays above every other window, Wild OS's own included, and
+    // here stays above every other window, Loomra OS's own included, and
     // cannot fill the screen (issue 92: LogMeIn's full screen view). Nor is
     // a window Windows lists as an app's own that was held back as one
     // (#253: a borderless, see-through main window).

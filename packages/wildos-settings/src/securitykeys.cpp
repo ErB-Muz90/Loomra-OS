@@ -134,7 +134,7 @@ void SecurityKeys::run(const QStringList &args, const QString &busy, const QStri
             // pkexec: the password prompt was closed, or no agent.
             Q_EMIT failed(QString());
         } else {
-            Q_EMIT failed(error.isEmpty() ? tr("Wild OS couldn't change your security keys.") : error);
+            Q_EMIT failed(error.isEmpty() ? tr("Loomra OS couldn't change your security keys.") : error);
         }
     });
     process->start(QStringLiteral("pkexec"), QStringList{helper} + args);

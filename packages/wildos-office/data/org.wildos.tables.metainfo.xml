@@ -14,7 +14,7 @@
     <p>
       Excel files open in Tables and save back as .xlsx unless you
       choose otherwise, so they still open in Excel. Tables is
-      LibreOffice Calc with the Wild OS start screen, ribbon and
+      LibreOffice Calc with the Loomra OS start screen, ribbon and
       defaults.
     </p>
   </description>
@@ -28,9 +28,9 @@
     <binary>wildos-tables</binary>
   </provides>
   <pkgname>wildos-tables</pkgname>
-  <url type="homepage">https://wildos.io</url>
+  <url type="homepage">https://github.com/ErB-Muz90/Loomra-OS</url>
   <developer id="io.wildos">
-    <name>Wild OS</name>
+    <name>Loomra OS</name>
   </developer>
   <screenshots>
     <screenshot type="default">

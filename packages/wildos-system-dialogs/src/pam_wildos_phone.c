@@ -1,6 +1,6 @@
 // pam_wildos_phone: an administrator prompt approved on the linked phone.
 //
-// Wild OS's permission prompt runs a second polkit session beside the one
+// Loomra OS's permission prompt runs a second polkit session beside the one
 // that takes the password or finger, and answers this module's question
 // with "y"; the password session answers it with nothing and carries on
 // as before. In a terminal (pkexec's text agent) the same question can be
@@ -35,10 +35,10 @@
 
 #define LINK_APPROVE "/usr/libexec/wildos/wildos-link-approve"
 #define APPROVERS "/etc/wildos/link-approvers"
-// The exact question the Wild OS prompt looks for.
+// The exact question the Loomra OS prompt looks for.
 #define QUESTION "Approve on your phone? Type y, or press Enter to use your password: "
 
-// Wild OS's permission prompt leaves this in the account's runtime folder
+// Loomra OS's permission prompt leaves this in the account's runtime folder
 // once it is running. A prompt started before phone approvals came in an
 // update does not know the question, would show it as a text box and never
 // reach the fingerprint reader, so without the file nothing is asked.

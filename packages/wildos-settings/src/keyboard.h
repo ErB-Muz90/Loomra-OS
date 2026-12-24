@@ -85,7 +85,7 @@ public:
     // Every keyboard model XKB knows, as { model, name }, sorted by name.
     Q_INVOKABLE QVariantList models();
     Q_INVOKABLE void add(const QString &layout, const QString &variant, const QString &method = QString());
-    // Every typing method Wild OS offers (TypingMethods::all), as { method,
+    // Every typing method Loomra OS offers (TypingMethods::all), as { method,
     // name, detail, added, ready }, for Time and language > Typing methods.
     Q_INVOKABLE QVariantList methods() const;
     Q_INVOKABLE void addMethod(const QString &method);

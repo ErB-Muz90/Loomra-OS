@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -234,7 +234,7 @@ bool WindowMenu::ensureView()
     std::unique_ptr<QObject> object(component.create());
     auto view = qobject_cast<QQuickWindow *>(object.get());
     if (!view) {
-        qWarning() << "Wild OS window menu:" << component.errors();
+        qWarning() << "Loomra OS window menu:" << component.errors();
         m_engine.reset();
         return false;
     }

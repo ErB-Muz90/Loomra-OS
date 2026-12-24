@@ -6,7 +6,7 @@
 
 // Parts with lights that can be recognised without touching them, from
 // what any account may read in sysfs. Their lights sit on the I2C bus
-// inside the PC, where a wrong write can damage hardware, so Wild OS
+// inside the PC, where a wrong write can damage hardware, so Loomra OS
 // never asks for that bus: these are shown as seen and left alone.
 //
 // Only parts whose lights are known for certain are listed. Memory cannot

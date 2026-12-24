@@ -1,7 +1,7 @@
 Source: wildos-xone-dkms
 Section: kernel
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -13,7 +13,7 @@ Description: Driver for the Xbox Wireless Adapter (xone)
  xone, the free driver for Microsoft's Xbox Wireless Adapter for Windows
  (the USB adapter, both models, and the ones built into some ASUS, Lenovo
  and Surface PCs), built by dkms for every kernel installed. Not in the
- Wild OS image: Settings installs it when an adapter is plugged in, then
+ Loomra OS image: Settings installs it when an adapter is plugged in, then
  downloads the adapter's firmware from Microsoft (get-firmware).
  .
  Controllers plugged in by cable keep the kernel's xpad driver.

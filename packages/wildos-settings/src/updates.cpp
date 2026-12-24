@@ -87,12 +87,12 @@ QString notesCache()
 }
 
 // The notes come from the update site, so they go the way apt goes there:
-// through Tor when Wild OS's source is a tor+https one, through apt's proxy
+// through Tor when Loomra OS's source is a tor+https one, through apt's proxy
 // when it has one, and straight there otherwise.
 
 
 // Debian rarely says a restart is needed (no /run/reboot-required without
-// update-notifier, and PackageKit only for a few packages), so Wild OS
+// update-notifier, and PackageKit only for a few packages), so Loomra OS
 // decides from what was installed: anything that only takes effect at
 // start-up or sign-in. Apps pick their update up the next time they open.
 bool needsRestart(const QStringList &packageIds)
@@ -135,7 +135,7 @@ QStringList hostsIn(const QString &path)
     return hosts;
 }
 
-// The servers Wild OS's own packages come from.
+// The servers Loomra OS's own packages come from.
 QStringList wildosHosts()
 {
     QStringList hosts{QStringLiteral("deb.wildos.io")};
@@ -147,7 +147,7 @@ QStringList wildosHosts()
     return hosts;
 }
 
-// Every server the system itself updates from: Wild OS's, and Debian's and
+// Every server the system itself updates from: Loomra OS's, and Debian's and
 // Kicksecure's, which Kicksecure lists in debian.sources and the image in
 // sources.list, mostly through Tor. Any other source was added by the
 // person or by an app's installer (Steam, Chrome, VS Code).
@@ -194,7 +194,7 @@ bool aboutSigning(const QString &line)
 
 // A signature from after the time the clock shows. Right after start-up
 // sdwdate can set the clock back a minute or two, and a source signed in
-// that gap (Wild OS's, right after a release) fails until the clock passes
+// that gap (Loomra OS's, right after a release) fails until the clock passes
 // the signing time again. Seen as sqv's "created after the --not-after
 // date" and "Not live until <time>"; the second is also what a clock hours
 // behind gives (a PC whose hardware clock kept local time for Windows).
@@ -699,11 +699,11 @@ void Updates::applyShared()
 
 // A source someone else added (Steam's, with a signing key Debian no
 // longer accepts) fails the whole refresh in PackageKit, though apt
-// refreshed every other source. That is no reason to say Wild OS could not
+// refreshed every other source. That is no reason to say Loomra OS could not
 // check: the check counts, and the page names what was skipped. Only Wild
 // OS's own server failing is an error.
 //
-// Kicksecure's server being down holds nothing back either: Wild OS
+// Kicksecure's server being down holds nothing back either: Loomra OS
 // republishes the Kicksecure packages it changes, and apt keeps Kicksecure's
 // last lists, so everything else installs and Kicksecure's own updates come
 // with a later check.
@@ -930,7 +930,7 @@ QString Updates::whyCheckFailed(Transaction::Error error, const QString &details
                                   .arg(SecureTime::durationText(behind));
         return clock + QLatin1Char('\n')
             + (SecureTime::settingNow()
-                   ? tr("Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings > Date and time, then try again.")
+                   ? tr("Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings > Date and time, then try again.")
                    : tr("Set the date and time in Settings > Date and time, then try again."));
     }
     const QStringList wildos = wildosHosts();
@@ -975,7 +975,7 @@ QString Updates::whyCheckFailed(Transaction::Error error, const QString &details
     }
     QStringList reasons;
     if (wildosDown) {
-        reasons << tr("Wild OS's update server could not be reached.");
+        reasons << tr("Loomra OS's update server could not be reached.");
     }
     if (torDown) {
         // Long after start-up, waiting for Tor is no longer the likely fix.
@@ -1039,7 +1039,7 @@ void Updates::readUpdates(bool quiet)
         if (status != Transaction::ExitSuccess) {
             m_installAfterList = false;
             if (m_state != QLatin1String("error")) {
-                setState(QStringLiteral("error"), tr("Wild OS could not read the list of updates."));
+                setState(QStringLiteral("error"), tr("Loomra OS could not read the list of updates."));
             }
             return;
         }
@@ -1326,7 +1326,7 @@ QString Updates::errorText(Transaction::Error error, bool installing)
     case Transaction::ErrorNoCache:
     case Transaction::ErrorRepoNotAvailable:
     case Transaction::ErrorCannotFetchSources:
-        return tr("Wild OS could not reach the update servers. Check your internet connection and try again.");
+        return tr("Loomra OS could not reach the update servers. Check your internet connection and try again.");
     case Transaction::ErrorNotAuthorized:
         return installing ? tr("Installing needs the administrator password, and it was not given.")
                           : tr("Checking needs the administrator password, and it was not given.");

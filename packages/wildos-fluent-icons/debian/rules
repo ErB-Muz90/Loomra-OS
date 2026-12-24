@@ -4,7 +4,7 @@ COMMIT := c8a244f571ef8fb47812bdc9dbce76546cedce69
 TARBALL := Fluent-icon-theme-$(COMMIT).tar.gz
 SHA256 := 07b6b593ab557e07f0a7cdb232cda99214af13fb74ad6ce1e77d666057647767
 ICONS := debian/wildos-fluent-icons/usr/share/icons
-# Fluent's folder colours (install.sh's theme_color), yellow being Wild OS's own.
+# Fluent's folder colours (install.sh's theme_color), yellow being Loomra OS's own.
 FOLDER_COLOURS := blue:198ee6 green:67cb6b grey:808080 orange:ff9c33 pink:ff5c93 purple:dc63ee red:ff6666 teal:32c8ba
 
 %:
@@ -23,7 +23,7 @@ override_dh_auto_install:
 	mkdir -p $(ICONS)
 	bash build/Fluent-icon-theme-$(COMMIT)/install.sh --dest $(CURDIR)/$(ICONS) yellow
 	# Brave keeps its own logo: Fluent redraws it (and its web-app
-	# shortcuts), and Wild OS never shipped that look.
+	# shortcuts), and Loomra OS never shipped that look.
 	find $(ICONS) -name 'brave*' -delete
 	# Steam too: Fluent's flat redraw drops Valve's coloured circle, and its
 	# redraws of Steam games' shortcuts (steam_icon_<game>) replace the
@@ -35,7 +35,7 @@ override_dh_auto_install:
 	find $(ICONS) -xtype l -delete
 	# Folder colours for Settings > Colours: per colour, a hidden theme with
 	# only Fluent's folders in that colour, recoloured as install.sh does,
-	# on top of the light or dark Wild OS theme (WildOS-blue, WildOS-dark-blue).
+	# on top of the light or dark Loomra OS theme (WildOS-blue, WildOS-dark-blue).
 	# From 32 px up only, so the small plain folder glyphs stay as they are.
 	# Names that link to other links (folder-home to user-home to
 	# default-user-home) only find their target once that link is there, so
@@ -54,7 +54,7 @@ override_dh_auto_install:
 		done; \
 		ln -s ../WildOS-$$name/scalable $(ICONS)/WildOS-dark-$$name/scalable; \
 		for base in WildOS WildOS-dark; do \
-			printf '%s\n' '[Icon Theme]' "Name=Wild OS, $$name folders" "Inherits=$$base" 'Hidden=true' \
+			printf '%s\n' '[Icon Theme]' "Name=Loomra OS, $$name folders" "Inherits=$$base" 'Hidden=true' \
 				'Directories=scalable/places' '' '[scalable/places]' 'Context=Places' 'Size=64' \
 				'MinSize=32' 'MaxSize=512' 'Type=Scalable' > $(ICONS)/$$base-$$name/index.theme; \
 		done; \
@@ -63,7 +63,7 @@ override_dh_auto_install:
 	# installed system instead.
 	rm -f $(ICONS)/*/icon-theme.cache
 	# GPL-3.0 travels with the icons. Package documentation is left out of
-	# Wild OS images, so the licence sits beside the themes, where Settings
+	# Loomra OS images, so the licence sits beside the themes, where Settings
 	# > About links to it.
 	install -m644 build/Fluent-icon-theme-$(COMMIT)/COPYING $(ICONS)/Fluent-yellow/COPYING
 	install -m644 build/Fluent-icon-theme-$(COMMIT)/AUTHORS $(ICONS)/Fluent-yellow/AUTHORS

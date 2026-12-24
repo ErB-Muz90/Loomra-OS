@@ -627,7 +627,7 @@ PageScroll {
             UI.SettingRow {
                 iconName: "display"
                 title: qsTr("Screen settings are not available")
-                description: qsTr("Wild OS could not read the screens from the display service.")
+                description: qsTr("Loomra OS could not read the screens from the display service.")
             }
         }
     }

@@ -1,4 +1,4 @@
-# Wild OS Mobile's USB cable network (wildos-link-usb on the phone). The
+# Loomra OS Mobile's USB cable network (wildos-link-usb on the phone). The
 # phone hands out 10.77.0.2 from its own DHCP server once its link service
 # is up, which can be well after the cable goes in, or never while it is
 # still starting. Without this profile NetworkManager makes a "Wired

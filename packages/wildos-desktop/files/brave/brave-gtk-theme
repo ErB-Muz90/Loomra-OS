@@ -1,8 +1,8 @@
 #!/bin/sh
-# Puts Brave on its GTK theme once, on accounts made before Wild OS made it
+# Puts Brave on its GTK theme once, on accounts made before Loomra OS made it
 # the default (new profiles get it from initial_preferences). On its own
 # "Classic" theme Brave draws its own round title buttons and ignores the
-# Wild OS GTK theme. A profile whose owner picked a theme keeps it: only one
+# Loomra OS GTK theme. A profile whose owner picked a theme keeps it: only one
 # with no theme saved changes. Brave rewrites Preferences while it runs, so
 # this waits for a sign-in where Brave is closed.
 

@@ -7,11 +7,11 @@ wildos-ui (0.1.71) trixie; urgency=medium
     taskbar clock kept the old short date and the Weather stayed in
     Celsius with US measurements chosen. TimeFormat's regional clock
     follows the same choice, and a change is passed on to the programs a
-    Wild OS app starts afterwards.
-  * regionlocale.h: the same rules for Wild OS's C++ apps, beside
+    Loomra OS app starts afterwards.
+  * regionlocale.h: the same rules for Loomra OS's C++ apps, beside
     clockformat.h, whose times now use it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:45:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:45:12 +0000
 
 wildos-ui (0.1.70) trixie; urgency=medium
 
@@ -19,7 +19,7 @@ wildos-ui (0.1.70) trixie; urgency=medium
     pixel short and cut off with an ellipsis, as Impostazioni di
     alimentazione e batteria was in Italian (#276).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:26:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:26:32 +0000
 
 wildos-ui (0.1.69) trixie; urgency=medium
 
@@ -30,14 +30,14 @@ wildos-ui (0.1.69) trixie; urgency=medium
     the normal size. Each showing now asks again for the state the window
     was hidden in, from the size it had before it was maximised.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:07 +0000
 
 wildos-ui (0.1.68) trixie; urgency=medium
 
   * UI.NoPopupResize can be switched off and on again, so a pop-up such as
     Start can offer its resize edges only when the user asks for them.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:24:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:24:58 +0000
 
 wildos-ui (0.1.67) trixie; urgency=medium
 
@@ -50,7 +50,7 @@ wildos-ui (0.1.67) trixie; urgency=medium
     Those events are now dropped; the part of a pixel they carry arrives
     with the next event's pixels.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:34:53 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:34:53 +0000
 
 wildos-ui (0.1.66) trixie; urgency=medium
 
@@ -71,7 +71,7 @@ wildos-ui (0.1.66) trixie; urgency=medium
     nothing with it, and a glide goes to the list the fingers were dragging
     rather than one that had already passed the movement on to the page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:35:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:35:46 +0000
 
 wildos-ui (0.1.65) trixie; urgency=medium
 
@@ -79,7 +79,7 @@ wildos-ui (0.1.65) trixie; urgency=medium
     shade of your accent colour under white text, as on Windows, instead
     of a faint tint that was hard to see.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
 
 wildos-ui (0.1.64) trixie; urgency=medium
 
@@ -91,7 +91,7 @@ wildos-ui (0.1.64) trixie; urgency=medium
     are now drawn on the GUI thread, and one whose lookup still comes back
     empty is read from its own file.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:29:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:29:31 +0000
 
 wildos-ui (0.1.63) trixie; urgency=medium
 
@@ -101,26 +101,26 @@ wildos-ui (0.1.63) trixie; urgency=medium
     buttons. It now grows to fit, up to 600 (800 for large ones) and 24px
     clear of the window's edges (#242).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:26:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:26:36 +0000
 
 wildos-ui (0.1.62) trixie; urgency=medium
 
-  * A maximised or full screen Wild OS app no longer shows resize arrows
+  * A maximised or full screen Loomra OS app no longer shows resize arrows
     along the edges of the screen (#239). Its resize grips were only
     switched off there, and Qt still shows a switched-off grip's arrow;
     they are now hidden.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:02:28 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:02:28 +0000
 
 wildos-ui (0.1.61) trixie; urgency=medium
 
-  * Wild OS apps' windows no longer show a dark square round their rounded
+  * Loomra OS apps' windows no longer show a dark square round their rounded
     corners. The window shadow was worked out for the square box round the
     window, so its tight inner layer filled the cut corners at full
     strength; both shadow layers are now cast by the rounded window
     itself.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:00:00 +0000
 
 wildos-ui (0.1.60) trixie; urgency=medium
 
@@ -130,7 +130,7 @@ wildos-ui (0.1.60) trixie; urgency=medium
     opened; that full reload is kept for icons with no file to read, at
     most once every ten seconds.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:11:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:11:51 +0000
 
 wildos-ui (0.1.59) trixie; urgency=medium
 
@@ -139,23 +139,23 @@ wildos-ui (0.1.59) trixie; urgency=medium
     replaced came back empty and stayed that way; it is now loaded again
     over the next minute and whenever it is shown again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:38:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:38:08 +0000
 
 wildos-ui (0.1.58) trixie; urgency=medium
 
-  * Text in every Wild OS app follows the font chosen in Settings >
+  * Text in every Loomra OS app follows the font chosen in Settings >
     Personalisation > Fonts, and changes the moment it is picked. Albert
     Sans keeps its tuned weights and letter spacing; another font gets
     the standard weights and its own spacing.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:19:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:19:24 +0000
 
 wildos-ui (0.1.57) trixie; urgency=medium
 
   * Submenus can show an app's own icon, for the entries other apps add to
     Files' right-click menu.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:06:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:06:21 +0000
 
 wildos-ui (0.1.56) trixie; urgency=medium
 
@@ -163,7 +163,7 @@ wildos-ui (0.1.56) trixie; urgency=medium
     shows a resize pointer on its edges, and pressing an edge no longer
     starts a resize.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:25:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:25:54 +0000
 
 wildos-ui (0.1.55) trixie; urgency=medium
 
@@ -171,7 +171,7 @@ wildos-ui (0.1.55) trixie; urgency=medium
     are shown, on whole screen pixels, so small details such as Mail's @
     stay crisp instead of going soft.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:35:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:35:00 +0000
 
 wildos-ui (0.1.54) trixie; urgency=medium
 
@@ -181,7 +181,7 @@ wildos-ui (0.1.54) trixie; urgency=medium
   * Touchpad scrolling glides on after a flick, and text areas scroll
     smoothly.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-ui (0.1.53) trixie; urgency=medium
 
@@ -189,28 +189,28 @@ wildos-ui (0.1.53) trixie; urgency=medium
     other settings rows in right-click menus, show a gear instead of a
     picture that looked like the brightness sun.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:40:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:40:24 +0000
 
 wildos-ui (0.1.52) trixie; urgency=medium
 
   * Apps' opening splash stays in the middle of the screen on a desktop
     whose windows are arranged automatically.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:35:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:35:00 +0000
 
 wildos-ui (0.1.51) trixie; urgency=medium
 
   * Right-clicking text that keeps formatting, such as a Mail message,
     offers Paste as plain text, also Ctrl+Shift+V.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:40:00 +0000
 
 wildos-ui (0.1.50) trixie; urgency=medium
 
   * A picture and line icon for the scrolling strip, and its full-width
     tile under the other layouts.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
 
 wildos-ui (0.1.49) trixie; urgency=medium
 
@@ -218,19 +218,19 @@ wildos-ui (0.1.49) trixie; urgency=medium
     each, shared by Settings, the taskbar, Quick Settings and snap
     layouts.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:00:00 +0000
 
 wildos-ui (0.1.48) trixie; urgency=medium
 
   * A new line icon for arranged windows.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:15:00 +0000
 
 wildos-ui (0.1.47) trixie; urgency=medium
 
   * Laptop icon.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:35:20 +0000
 
 wildos-ui (0.1.46) trixie; urgency=medium
 
@@ -238,14 +238,14 @@ wildos-ui (0.1.46) trixie; urgency=medium
     directly instead of keeping blurred copies of themselves in graphics
     memory. They look the same.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-ui (0.1.45) trixie; urgency=medium
 
   * Drop-down lists tell screen readers which option is chosen, even
     where a page gives the list its own name.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 22:39:41 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 22:39:41 +0000
 
 wildos-ui (0.1.44) trixie; urgency=medium
 
@@ -269,127 +269,127 @@ wildos-ui (0.1.44) trixie; urgency=medium
     once the pointer rests on them. Everything follows Reduce motion.
   * A new Expander control for settings that open to show more.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-ui (0.1.43) trixie; urgency=medium
 
   * An app can choose light or dark for itself instead of following
-    Wild OS, for Mail's own Theme setting.
+    Loomra OS, for Mail's own Theme setting.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 18:30:00 +0000
 
 wildos-ui (0.1.42) trixie; urgency=medium
 
   * Icons for grouping windows, ungrouping them and stepping out of a
     group.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:15:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:15:35 +0000
 
 wildos-ui (0.1.41) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-ui (0.1.40) trixie; urgency=medium
 
   * Small labels read in sentence case with ordinary letter spacing,
     instead of spaced-out capitals.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:13:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:13:44 +0000
 
 wildos-ui (0.1.39) trixie; urgency=medium
 
   * Groundwork for something new.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
 
 wildos-ui (0.1.38) trixie; urgency=medium
 
   * Icons for the edge widgets: memory, graphics card, temperature, network speed, top apps, cloud, calendar and note.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
 
 wildos-ui (0.1.37) trixie; urgency=medium
 
   * A wand icon for guided set-ups.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
 
 wildos-ui (0.1.36) trixie; urgency=medium
 
   * An accent of your own that is too dark for dark mode's text on it is
     lightened until that text reads.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:40:00 +0000
 
 wildos-ui (0.1.35) trixie; urgency=medium
 
   * Label: no binding loop warning when a label's size changes while it
     is shown.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 22:00:00 +0000
 
 wildos-ui (0.1.34) trixie; urgency=medium
 
   * UpdateOrbit: the Updates icon's "Orbit ring". Two arcs orbit a faint
     ring while checking, grow and slow as the download and install go, and
     close the ring into a tick when the update is done.
-  * Mouse-wheel scrolling in Wild OS's apps eases to its place, about
+  * Mouse-wheel scrolling in Loomra OS's apps eases to its place, about
     100 px a notch as on Windows, and notches in a row add up. Touchpads,
     Ctrl and Shift with the wheel, sliders, combo boxes and anything that
     takes the wheel itself are left as they were.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
 
 wildos-ui (0.1.33) trixie; urgency=medium
 
   * Finds the program file an app starts and opens Files on it, for
     Start's "Open file location".
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:25:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:25:22 +0000
 
 wildos-ui (0.1.31) trixie; urgency=medium
 
   * A search field can leave on the first Escape instead of clearing
     first.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 20:50:53 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 20:50:53 +0000
 
 wildos-ui (0.1.30) trixie; urgency=medium
 
   * Tells the sign-in and lock screens how long an account's PIN is.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 09:20:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 09:20:54 +0000
 
 wildos-ui (0.1.29) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-ui (0.1.28) trixie; urgency=medium
 
   * In light mode a hover highlight fades out cleanly instead of leaving a
     grey shadow behind as it goes.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:03:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:03:22 +0000
 
 wildos-ui (0.1.27) trixie; urgency=medium
 
   * Windows have a visible thin grey border in light mode, as in Windows
     11.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:00:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:00:31 +0000
 
 wildos-ui (0.1.26) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-ui (0.1.25) trixie; urgency=medium
 
@@ -397,21 +397,21 @@ wildos-ui (0.1.25) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-ui (0.1.24) trixie; urgency=medium
 
   * Add to desktop makes a shortcut that links to the app, so it keeps up
     with the app's updates instead of keeping the old name or icon.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 22:00:00 +0000
 
 wildos-ui (0.1.23) trixie; urgency=medium
 
   * Apps can be put on the desktop as shortcuts, for Start's Add to
     desktop.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 21:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 21:00:00 +0000
 
 wildos-ui (0.1.22) trixie; urgency=medium
 
@@ -419,7 +419,7 @@ wildos-ui (0.1.22) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-ui (0.1.21) trixie; urgency=medium
 
@@ -427,33 +427,33 @@ wildos-ui (0.1.21) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-ui (0.1.20) trixie; urgency=medium
 
-  * Windows of Wild OS apps are easier to catch for resizing at the
+  * Windows of Loomra OS apps are easier to catch for resizing at the
     corners and the top edge.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
 
 wildos-ui (0.1.19) trixie; urgency=medium
 
   * Right-click menus can offer the faster graphics card for an app or
     program on a PC with two.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:00:00 +0000
 
 wildos-ui (0.1.18) trixie; urgency=medium
 
   * The sign-in screen can tell whether an account signs in with a PIN.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
 
 wildos-ui (0.1.17) trixie; urgency=medium
 
   * The lock screen can tell whether the account has a PIN.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 10:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 10:45:00 +0000
 
 wildos-ui (0.1.16) trixie; urgency=medium
 
@@ -471,14 +471,14 @@ wildos-ui (0.1.16) trixie; urgency=medium
     controls and square toolbar buttons.
   * Menus follow the animation speed setting.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:32:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:32:01 +0000
 
 wildos-ui (0.1.15) trixie; urgency=medium
 
-  * Loads the translations every Wild OS package ships for the display
+  * Loads the translations every Loomra OS package ships for the display
     language chosen in Settings, and its own controls are in French.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-ui (0.1.14) trixie; urgency=medium
 
@@ -486,25 +486,25 @@ wildos-ui (0.1.14) trixie; urgency=medium
     password after a restart or every so many hours is off unless you
     switch it on in Advanced protection (Strict and Maximum switch it on).
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:00:00 +0000
 
 wildos-ui (0.1.13) trixie; urgency=medium
 
   * A password shown as text and then copied goes on the clipboard
     marked as a password, so the clipboard history leaves it out.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
 
 wildos-ui (0.1.12) trixie; urgency=medium
 
   * NoPaste: a field with it takes only what is typed. Paste, Shift+Insert,
     middle click and dropped text do nothing, and its right-click menu has
     no Paste.
-  * Double-clicking the top or bottom edge of a Wild OS app's window
+  * Double-clicking the top or bottom edge of a Loomra OS app's window
     stretches it to the screen's full height, a side to its full width,
     as on Windows. Double-click again to put it back.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
 
 wildos-ui (0.1.11) trixie; urgency=medium
 
@@ -514,7 +514,7 @@ wildos-ui (0.1.11) trixie; urgency=medium
     nowhere, and clicking elsewhere finishes the box as before. An app
     with its own undo, like Notes, can send Undo through the menu.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-ui (0.1.10) trixie; urgency=medium
 
@@ -522,7 +522,7 @@ wildos-ui (0.1.10) trixie; urgency=medium
     as single line ones: Undo, Cut, Copy, Paste, Select all and Emoji.
     The Menu key and Shift+F10 open it too.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:54:43 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:54:43 +0000
 
 wildos-ui (0.1.9) trixie; urgency=medium
 
@@ -530,64 +530,64 @@ wildos-ui (0.1.9) trixie; urgency=medium
     or minimised, so background prompts no longer keep the processor
     awake.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 14:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 14:40:00 +0000
 
 wildos-ui (0.1.8) trixie; urgency=medium
 
   * Two fingers swiped left or right on a touchpad go back and forward in
-    every Wild OS app that follows the mouse's back and forward buttons.
+    every Loomra OS app that follows the mouse's back and forward buttons.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
 
 wildos-ui (0.1.7) trixie; urgency=medium
 
   * Drop-down lists can draw a divider between groups of choices.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:47:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:47:01 +0000
 
 wildos-ui (0.1.6) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-ui (0.1.5) trixie; urgency=medium
 
   * The sign-in screen stops offering the fingerprint reader when "Sign in
     and unlock" is off in Settings > Accounts > Sign-in options.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:00:00 +0000
 
 wildos-ui (0.1.4) trixie; urgency=medium
 
   * System.fingerprintReader(), for the sign-in screen.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
 
 wildos-ui (0.1.3) trixie; urgency=medium
 
-  * TimeFormat, the time format every Wild OS clock uses: the regional
+  * TimeFormat, the time format every Loomra OS clock uses: the regional
     format with the 12-hour or 24-hour clock chosen in Settings > Date
     and time, following a change straight away.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-ui (0.1.2) trixie; urgency=medium
 
   * LoadingSplash, the splash apps show while they open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:02:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:02:15 +0000
 
 wildos-ui (0.1.1) trixie; urgency=medium
 
   * Stronger text on glass makes glass behind text nearly solid and muted text
     brighter.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 08:10:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 08:10:42 +0000
 
 wildos-ui (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

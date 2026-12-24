@@ -7,7 +7,7 @@ SaverBase {
     id: saver
 
     // The board's katakana and digits. Its browser drew the katakana at full
-    // width from a Windows font; Noto Sans CJK, which Wild OS installs for
+    // width from a Windows font; Noto Sans CJK, which Loomra OS installs for
     // Japanese, draws the same full-width ones.
     readonly property string glyphs: "アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワン0123456789"
     // The board's 36 rows on a screen; fewer in a preview, where glyphs that

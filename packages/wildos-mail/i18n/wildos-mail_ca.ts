@@ -104,8 +104,8 @@
             <translation>S'està esperant que inicis la sessió</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>La pàgina de Google esmenta Evolution: és el motor de correu sobre el qual es basa el Correu de Wild OS. Correu demana el teu correu i el teu calendari, i pots retirar-ne l'accés al teu compte de Google.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>La pàgina de Google esmenta Evolution: és el motor de correu sobre el qual es basa el Correu de Loomra OS. Correu demana el teu correu i el teu calendari, i pots retirar-ne l'accés al teu compte de Google.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Hem obert la pàgina d'inici de sessió de Microsoft al navegador. Inicia-hi la sessió, permet l'accés i torna aquí.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Correu demana el teu correu, els teus calendaris, contactes i tasques. Wild OS no veu mai la teva contrasenya, i pots retirar l'accés de Correu al teu compte de Microsoft.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Correu demana el teu correu, els teus calendaris, contactes i tasques. Loomra OS no veu mai la teva contrasenya, i pots retirar l'accés de Correu al teu compte de Microsoft.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>No ho hem pogut saber a partir de %1, així que tria'n un. Les adreces que reconeixem se salten aquest pas i van directament a l'inici de sessió.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Inicies la sessió a la pàgina del teu proveïdor en una finestra segura, de manera que Wild OS no veu mai la teva contrasenya. Pots retirar l'accés en qualsevol moment.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Inicies la sessió a la pàgina del teu proveïdor en una finestra segura, de manera que Loomra OS no veu mai la teva contrasenya. Pots retirar l'accés en qualsevol moment.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Hem obert la pàgina d'inici de sessió de Google al navegador. Inicia-hi la sessió, permet l'accés als teus calendaris i contactes i torna aquí.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>La teva adreça de Google. La pàgina de Google s'obre al navegador perquè hi iniciïs la sessió; Wild OS mai no veu la teva contrasenya.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>La teva adreça de Google. La pàgina de Google s'obre al navegador perquè hi iniciïs la sessió; Loomra OS mai no veu la teva contrasenya.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>Correu no ha pogut iniciar aquest compte. Tanca Correu i torna'l a obrir.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>El Correu de Wild OS necessita la teva contrasenya una altra vegada.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>El Correu de Loomra OS necessita la teva contrasenya una altra vegada.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>Desat a la Safata de sortida. Se n'anirà quan tornis a tenir connexió.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Porta el teu correu a Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Porta el teu correu a Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ s'ha llegit el %4.</translation>
             <translation>Signatures per a cada compte i com comencen els missatges nous</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Porta correu, contactes i calendaris a Wild OS i fora de Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Porta correu, contactes i calendaris a Loomra OS i fora de Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ s'ha llegit el %4.</translation>
             <translation>Tema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>El Correu pot continuar sent clar o fosc, sigui quin sigui el tema de Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>El Correu pot continuar sent clar o fosc, sigui quin sigui el tema de Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Segueix Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Segueix Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

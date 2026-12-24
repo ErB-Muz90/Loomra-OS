@@ -42,7 +42,7 @@ case "$1" in
 esac
 
 mkdir -p /etc/wildos
-tmp=$(mktemp /etc/wildos/.fingerprint.conf.XXXXXX) || fail "Wild OS could not save the change."
+tmp=$(mktemp /etc/wildos/.fingerprint.conf.XXXXXX) || fail "Loomra OS could not save the change."
 cat > "$tmp" <<CONF
 # Where a fingerprint can be used instead of the password, set in Settings >
 # Accounts > Sign-in options. The password always works as well, and the
@@ -52,4 +52,4 @@ signin=$signin
 admin=$admin
 CONF
 chmod 0644 "$tmp"
-mv -f "$tmp" "$CONF" || { rm -f "$tmp"; fail "Wild OS could not save the change."; }
+mv -f "$tmp" "$CONF" || { rm -f "$tmp"; fail "Loomra OS could not save the change."; }

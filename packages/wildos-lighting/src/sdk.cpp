@@ -391,7 +391,7 @@ void Client::handle(quint32 device, quint32 id, const QByteArray &data)
         }
         m_serverProtocol = server;
         m_protocol = qMin(server, newestProtocol);
-        send(0, SetClientName, QByteArray("Wild OS lighting", 17));
+        send(0, SetClientName, QByteArray("Loomra OS lighting", 17));
         readAgain();
         return;
     }

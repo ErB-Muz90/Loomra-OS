@@ -6,7 +6,7 @@
 #include <QQmlEngine>
 #include <QTimer>
 
-// What the system decides for every Wild OS surface: the accent chosen in
+// What the system decides for every Loomra OS surface: the accent chosen in
 // Settings > Personalisation, whether the session is dark or light, and the
 // theme's glass tint. The first two live in kdeglobals ([General]
 // AccentColor and ColorScheme), the theme in wildosrc ([Theme] Id, one of
@@ -22,7 +22,7 @@ class Theme : public QObject
     Q_PROPERTY(QColor accent READ accent NOTIFY accentChanged)
     Q_PROPERTY(bool dark READ dark NOTIFY darkChanged)
     // An app's own choice over the session's: "light", "dark" or "" to
-    // follow Wild OS. It lasts for this process only (Mail's Theme setting).
+    // follow Loomra OS. It lasts for this process only (Mail's Theme setting).
     Q_PROPERTY(QString appScheme READ appScheme WRITE setAppScheme NOTIFY darkChanged)
     Q_PROPERTY(QString colourScheme READ colourScheme NOTIFY darkChanged)
     // Settings > Accessibility > High contrast, which applies the

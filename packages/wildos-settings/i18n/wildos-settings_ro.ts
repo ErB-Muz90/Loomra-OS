@@ -68,8 +68,8 @@
             <translation>Specificații dispozitiv</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Specificații Wild OS</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Specificații Loomra OS</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>Versiunea %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS este gratuit și open source. Sunteți liber să îl folosiți, să îl distribuiți și să îl modificați conform termenilor licențelor sale.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS este gratuit și open source. Sunteți liber să îl folosiți, să îl distribuiți și să îl modificați conform termenilor licențelor sale.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>Obțineți ajutor</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Ghiduri pentru utilizarea și repararea Wild OS pe help.wildos.io</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>Ghiduri pentru utilizarea și repararea Loomra OS pe help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>Spuneți-ne ce nu a mers, ca să poată fi reparat</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Site-ul Wild OS</translation>
+            <source>Loomra OS website</source>
+            <translation>Site-ul Loomra OS</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS nu a putut salva indicatorul. Verificați dacă a mai rămas spațiu pe disc.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS nu a putut salva indicatorul. Verificați dacă a mai rămas spațiu pe disc.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Acel fișier nu este un indicator pe care îl poate folosi Wild OS.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Acel fișier nu este un indicator pe care îl poate folosi Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>Text mai puternic pe sticlă</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>Fundal opac și text mai luminos pe bara de activități, în Start, în meniurile derulante și în aplicațiile Wild OS</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>Fundal opac și text mai luminos pe bara de activități, în Start, în meniurile derulante și în aplicațiile Loomra OS</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>Resetați protecția avansată?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>Tot ce se află pe această pagină revine la starea în care vine Wild OS, iar ce ați modificat aici este uitat. Protecția Strictă și Maximă își activează din nou opțiunile.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>Tot ce se află pe această pagină revine la starea în care vine Loomra OS, iar ce ați modificat aici este uitat. Protecția Strictă și Maximă își activează din nou opțiunile.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>Computerul nu a repornit</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS a fost instalat în modul legacy BIOS, care nu are Boot securizat. Computerul în sine îl acceptă.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS a fost instalat în modul legacy BIOS, care nu are Boot securizat. Computerul în sine îl acceptă.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>Acest procesor a fost fabricat înainte să existe IOMMU. Doar un procesor mai nou îl are.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Wild OS îl ține dezactivat pe acest computer, deoarece acest model nu se trezește din repaus când este activat.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Loomra OS îl ține dezactivat pe acest computer, deoarece acest model nu se trezește din repaus când este activat.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1501,8 +1501,8 @@
             <translation>Acest computer nu poate rula jocuri cu Easy Anti-Cheat</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>Wild OS ar trebui reinstalat pentru a rula aceste jocuri</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>Loomra OS ar trebui reinstalat pentru a rula aceste jocuri</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1513,16 +1513,16 @@
             <translation>Toate cele cinci verificări au trecut. Nu mai este nimic de făcut.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>La pornire apare un meniu albastru. Alegeți Enroll MOK și introduceți codul. Apoi Wild OS pornește ca de obicei.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>La pornire apare un meniu albastru. Alegeți Enroll MOK și introduceți codul. Apoi Loomra OS pornește ca de obicei.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>Îi lipsește hardware de care au nevoie aceste jocuri. Nicio setare nu poate schimba asta.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>Computerul dvs. face față. Wild OS a fost instalat în modul mai vechi, numit legacy BIOS, iar acesta nu are Boot securizat.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>Computerul dvs. face față. Loomra OS a fost instalat în modul mai vechi, numit legacy BIOS, iar acesta nu are Boot securizat.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1565,20 +1565,20 @@
             <translation>În setările firmware ale computerului, setați modul de pornire la %1 și dezactivați %2 sau %3.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>Instalați din nou Wild OS de pe stick-ul USB, apoi reveniți la această pagină.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>Instalați din nou Loomra OS de pe stick-ul USB, apoi reveniți la această pagină.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Nimic altceva din Wild OS nu are nevoie de asta. Este doar pentru aceste jocuri.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Nimic altceva din Loomra OS nu are nevoie de asta. Este doar pentru aceste jocuri.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>Deschidere Copie de rezervă</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>Aceasta este o regulă a sistemului anti-cheat, nu a Wild OS. Restul funcționează normal, la fel ca jocurile care folosesc alt anti-cheat sau niciunul.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>Aceasta este o regulă a sistemului anti-cheat, nu a Loomra OS. Restul funcționează normal, la fel ca jocurile care folosesc alt anti-cheat sau niciunul.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1633,16 +1633,16 @@
             <translation>Verificare</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS verifică din nou și vă spune că jocurile vor porni.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS verifică din nou și vă spune că jocurile vor porni.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Wild OS face asta în ordinea care păstrează ecranul funcțional. Sunt două reporniri, iar după fiecare vă aduce înapoi aici.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Loomra OS face asta în ordinea care păstrează ecranul funcțional. Sunt două reporniri, iar după fiecare vă aduce înapoi aici.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Wild OS face asta în ordinea care păstrează ecranul funcțional. Este o singură repornire, iar după ea vă aduce înapoi aici.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Loomra OS face asta în ordinea care păstrează ecranul funcțional. Este o singură repornire, iar după ea vă aduce înapoi aici.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1673,12 +1673,12 @@
             <translation>Meniul albastru</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Boot securizat încarcă doar drivere în care are încredere. Wild OS poate semna driverul NVIDIA cu o cheie creată pentru acest computer.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Boot securizat încarcă doar drivere în care are încredere. Loomra OS poate semna driverul NVIDIA cu o cheie creată pentru acest computer.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Boot securizat încarcă doar drivere în care are încredere. Wild OS poate semna driverele compilate pe acest computer cu o cheie creată pentru el.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Boot securizat încarcă doar drivere în care are încredere. Loomra OS poate semna driverele compilate pe acest computer cu o cheie creată pentru el.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1721,8 +1721,8 @@
             <translation>Notați-l sau faceți o fotografie. Îl veți introduce în meniul albastru, unde nu se afișează nimic în timp ce tastați.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>Funcționează o singură dată. După repornire, Wild OS îl uită.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>Funcționează o singură dată. După repornire, Loomra OS îl uită.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1757,32 +1757,32 @@
             <translation>Introduceți codul, %1, și apăsați Enter. Nu se afișează nimic în timp ce tastați.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>Alegeți %1. Apoi Wild OS pornește ca de obicei.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>Alegeți %1. Apoi Loomra OS pornește ca de obicei.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>Folosiți tastele săgeți și Enter. Mouse-ul nu funcționează acolo. Faceți mai întâi o fotografie a acestei pagini.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>Dacă îl ratați, nu se strică nimic. Wild OS pornește normal și puteți încerca din nou de aici.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>Dacă îl ratați, nu se strică nimic. Loomra OS pornește normal și puteți încerca din nou de aici.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>Repornire mai târziu</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Acest computer are un cip TPM 2.0, dar este dezactivat în firmware, ecranul de setări care apare înainte de Wild OS. Wild OS poate reporni direct în el.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Acest computer are un cip TPM 2.0, dar este dezactivat în firmware, ecranul de setări care apare înainte de Loomra OS. Loomra OS poate reporni direct în el.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU este un comutator în firmware-ul computerului dvs., ecranul de setări care apare înainte de Wild OS. Wild OS poate reporni direct în el.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU este un comutator în firmware-ul computerului dvs., ecranul de setări care apare înainte de Loomra OS. Loomra OS poate reporni direct în el.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Boot securizat este un comutator în firmware-ul computerului dvs., ecranul de setări care apare înainte de Wild OS. Wild OS poate reporni direct în el.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Boot securizat este un comutator în firmware-ul computerului dvs., ecranul de setări care apare înainte de Loomra OS. Loomra OS poate reporni direct în el.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1913,8 +1913,8 @@
             <translation>Repornire în setările firmware</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>Aceste drivere nu sunt semnate și nu au venit cu Wild OS. Jocurile cu Easy Anti-Cheat nu vor porni cât timp oricare dintre ele este încărcat.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>Aceste drivere nu sunt semnate și nu au venit cu Loomra OS. Jocurile cu Easy Anti-Cheat nu vor porni cât timp oricare dintre ele este încărcat.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1945,8 +1945,8 @@
             <translation>Cum se elimină</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS nu le poate semna în locul dvs. Eliminați-le pe cele de care nu aveți nevoie sau cereți producătorului o versiune semnată.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS nu le poate semna în locul dvs. Eliminați-le pe cele de care nu aveți nevoie sau cereți producătorului o versiune semnată.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1973,8 +1973,8 @@
             <translation>Închidere</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>Dacă vedeți %1 sau %2, setați-l și pe acesta la %3. Wild OS are nevoie de el pentru a porni.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>Dacă vedeți %1 sau %2, setați-l și pe acesta la %3. Loomra OS are nevoie de el pentru a porni.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2009,8 +2009,8 @@
             <translation>Configurat. Reporniți PC-ul pentru a finaliza.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS împiedică programele să se examineze între ele, iar anti-cheat trebuie să examineze jocul. Această setare permite unui program să le examineze pe cele pornite de el, la fel ca în Debian și Ubuntu.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS împiedică programele să se examineze între ele, iar anti-cheat trebuie să examineze jocul. Această setare permite unui program să le examineze pe cele pornite de el, la fel ca în Debian și Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2021,12 +2021,12 @@
             <translation>Instalat de la Epic, pentru fiecare joc care îl folosește.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>Instalat, dar contul dvs. nu are încă voie să îl folosească. Wild OS poate rezolva asta.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>Instalat, dar contul dvs. nu are încă voie să îl folosească. Loomra OS poate rezolva asta.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>Jocurile îl instalează de la Epic la prima pornire. Fără el, se opresc cu o eroare neașteptată. Wild OS îl poate instala acum.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>Jocurile îl instalează de la Epic la prima pornire. Fără el, se opresc cu o eroare neașteptată. Loomra OS îl poate instala acum.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2045,8 +2045,8 @@
             <translation>Setări de pornire</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>Wild OS le configurează după ce tot ce este mai sus este gata.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>Loomra OS le configurează după ce tot ce este mai sus este gata.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2061,24 +2061,24 @@
             <translation>Reporniți PC-ul pentru a finaliza configurarea.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS poate modifica această setare pentru dvs. Necesită o repornire.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS poate modifica această setare pentru dvs. Necesită o repornire.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>Unul este serviciul propriu Easy Anti-Cheat, pe care Wild OS îl poate instala pentru dvs. Celelalte sunt mai jos.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>Unul este serviciul propriu Easy Anti-Cheat, pe care Loomra OS îl poate instala pentru dvs. Celelalte sunt mai jos.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Serviciul propriu Easy Anti-Cheat lipsește. Wild OS îl poate instala pentru dvs. de la Epic.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Serviciul propriu Easy Anti-Cheat lipsește. Loomra OS îl poate instala pentru dvs. de la Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>Setările de pornire sunt configurate. Reporniți PC-ul pentru a finaliza.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS poate modifica setările de pornire pentru dvs. Necesită o repornire.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS poate modifica setările de pornire pentru dvs. Necesită o repornire.</translation>
         </message>
     </context>
     <context>
@@ -2771,8 +2771,8 @@
             <translation>Modul Windows nu a răspuns. Reporniți PC-ul, apoi încercați din nou.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Versiunea Wild OS nu a putut fi eliminată.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Versiunea Loomra OS nu a putut fi eliminată.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3460,16 +3460,16 @@
             <translation>Nu s-a modificat nimic. Pentru aceasta este necesară parola de administrator.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS nu a putut schimba sursa de la care se setează ceasul. Încercați din nou peste puțin timp.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS nu a putut schimba sursa de la care se setează ceasul. Încercați din nou peste puțin timp.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS nu a putut schimba ceasul. Încercați din nou peste puțin timp.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS nu a putut schimba ceasul. Încercați din nou peste puțin timp.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>Aceasta nu este o dată și o oră pe care Wild OS le poate seta.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>Aceasta nu este o dată și o oră pe care Loomra OS le poate seta.</translation>
         </message>
     </context>
     <context>
@@ -3631,8 +3631,8 @@
             <translation>Setare automată a orei</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Wild OS ține ceasul corect întrebând mai multe site-uri prin Tor, astfel încât niciunul să nu vă vadă adresa</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Loomra OS ține ceasul corect întrebând mai multe site-uri prin Tor, astfel încât niciunul să nu vă vadă adresa</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4091,8 +4091,8 @@
             <translation>Permitere</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Wild OS nu are încă driver pentru acest cititor.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Loomra OS nu are încă driver pentru acest cititor.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4459,8 +4459,8 @@
             <translation>De ce este dezactivat</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS ține dezactivat driverul lui, %1: este rareori necesar și a fost folosit pentru atacuri asupra PC-urilor.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS ține dezactivat driverul lui, %1: este rareori necesar și a fost folosit pentru atacuri asupra PC-urilor.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4487,12 +4487,12 @@
             <translation>Niciun driver nu îl rulează.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS nu are driver pentru el, deci ecranul funcționează cu un înlocuitor de bază.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS nu are driver pentru el, deci ecranul funcționează cu un înlocuitor de bază.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS nu are încă driver pentru el.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS nu are încă driver pentru el.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4515,8 +4515,8 @@
             <translation>Driverul lui este instalat și pornește după o repornire.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux nu are driver pentru el. Wild OS poate descărca unul, împreună cu software-ul propriu al camerei de la Apple.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux nu are driver pentru el. Loomra OS poate descărca unul, împreună cu software-ul propriu al camerei de la Apple.</translation>
         </message>
     </context>
     <context>
@@ -4789,8 +4789,8 @@
             <translation>Setările ecranului nu sunt disponibile</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS nu a putut citi ecranele de la serviciul de afișare.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS nu a putut citi ecranele de la serviciul de afișare.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4943,8 +4943,8 @@
             <translation>Stil</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>Cardurile stau pe un fundal, ca restul Wild OS; widgeturile simple stau direct pe imaginea de fundal</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>Cardurile stau pe un fundal, ca restul Loomra OS; widgeturile simple stau direct pe imaginea de fundal</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4971,8 +4971,8 @@
             <translation>Ferestrele se opresc la ele</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>Valorile provin de la acest PC și de la aplicațiile proprii Wild OS. Doar Vremea se conectează la internet, pentru a obține prognoza locului pe care îl tastați.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>Valorile provin de la acest PC și de la aplicațiile proprii Loomra OS. Doar Vremea se conectează la internet, pentru a obține prognoza locului pe care îl tastați.</translation>
         </message>
     </context>
     <context>
@@ -5021,8 +5021,8 @@
             <translation>Încă un pas la următoarea repornire</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Boot securizat este activat, deci Mac-ul dvs. trebuie să aibă încredere în cheia care a semnat driverul camerei. La repornire apare un ecran albastru înainte de Wild OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Boot securizat este activat, deci Mac-ul dvs. trebuie să aibă încredere în cheia care a semnat driverul camerei. La repornire apare un ecran albastru înainte de Loomra OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5114,12 +5114,12 @@
             <translation>Altceva folosește cititorul de amprente. Încercați din nou peste puțin timp.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>Wild OS are nevoie de parola dvs. pentru a elimina o amprentă.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>Loomra OS are nevoie de parola dvs. pentru a elimina o amprentă.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>Wild OS are nevoie de parola dvs. pentru a adăuga o amprentă.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>Loomra OS are nevoie de parola dvs. pentru a adăuga o amprentă.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5142,8 +5142,8 @@
             <translation>Parola nu este corectă.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS nu a putut verifica parola. Încercați din nou.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS nu a putut verifica parola. Încercați din nou.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5170,16 +5170,16 @@
             <translation>Pentru a modifica aceasta este necesară parola de administrator.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS nu a putut face modificarea.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS nu a putut face modificarea.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>Acest cititor conține încă o cheie de la Windows Hello, deci Wild OS nu îl poate folosi. Wild OS nu modifică niciodată acea cheie, deoarece o greșeală ar strica definitiv cititorul. Dacă Windows este încă pe acest PC, cheia lui poate fi adusă încoace: vedeți help.wildos.io/security/fingerprint-dell-xps/. Până atunci, conectați-vă cu parola.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>Acest cititor conține încă o cheie de la Windows Hello, deci Loomra OS nu îl poate folosi. Loomra OS nu modifică niciodată acea cheie, deoarece o greșeală ar strica definitiv cititorul. Dacă Windows este încă pe acest PC, cheia lui poate fi adusă încoace: vedeți help.wildos.io/security/fingerprint-dell-xps/. Până atunci, conectați-vă cu parola.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Wild OS nu a putut verifica ce degete sunt deja configurate. Încercați din nou.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Loomra OS nu a putut verifica ce degete sunt deja configurate. Încercați din nou.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5865,8 +5865,8 @@
             <translation>Mod Windows</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>Comunică doar cu acest PC și niciodată cu rețeaua dvs. Gestionat de Wild OS.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>Comunică doar cu acest PC și niciodată cu rețeaua dvs. Gestionat de Loomra OS.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5950,8 +5950,8 @@
             <translation>Fonturi</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Implicit în Wild OS</translation>
+            <source>Loomra OS default</source>
+            <translation>Implicit în Loomra OS</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5970,8 +5970,8 @@
             <translation>Anulare</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Meniurile, ferestrele și textul din Wild OS și din celelalte aplicații folosesc acest font. Dimensiunea textului rămâne aceeași.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Meniurile, ferestrele și textul din Loomra OS și din celelalte aplicații folosesc acest font. Dimensiunea textului rămâne aceeași.</translation>
         </message>
     </context>
     <context>
@@ -6132,12 +6132,12 @@
             <translation>Mărește textul în toate aplicațiile</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Resetare la fontul implicit Wild OS</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Resetare la fontul implicit Loomra OS</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Reveniți la %1, fontul în care a fost conceput Wild OS</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Reveniți la %1, fontul în care a fost conceput Loomra OS</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6581,8 +6581,8 @@
             <translation>Când mai puțin de 10% din disc este liber, se șterg elementele bifate. Aflați ce a fost eliminat.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>În Wild OS nu există registru de curățat și nimic de defragmentat. Această pagină este doar despre recuperarea spațiului.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>În Loomra OS nu există registru de curățat și nimic de defragmentat. Această pagină este doar despre recuperarea spațiului.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7166,8 +7166,8 @@
             <translation>Driverul NVIDIA nu a pornit pe acest PC</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>Desktopul nu a apărut cu el, deci Wild OS a repus driverul deschis. Ce făcea PC-ul în acel moment este salvat în /var/log/wildos/graphics-driver.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>Desktopul nu a apărut cu el, deci Loomra OS a repus driverul deschis. Ce făcea PC-ul în acel moment este salvat în /var/log/wildos/graphics-driver.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7190,8 +7190,8 @@
             <translation>Driver deschis (integrat)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Vine cu Wild OS și funcționează pe orice placă NVIDIA. Bun pentru utilizarea de zi cu zi, mai lent în jocuri și 3D.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Vine cu Loomra OS și funcționează pe orice placă NVIDIA. Bun pentru utilizarea de zi cu zi, mai lent în jocuri și 3D.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7202,20 +7202,20 @@
             <translation>Încă un pas la următoarea repornire</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul NVIDIA. La repornire apare un ecran albastru înainte de Wild OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul NVIDIA. La repornire apare un ecran albastru înainte de Loomra OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>Nimic nu apare pe ecran pe măsură ce îl tastați. Dacă ecranul albastru trece, Wild OS pornește cu grafică de bază până când cheia este înregistrată. Instalați din nou de aici pentru a primi un cod nou.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>Nimic nu apare pe ecran pe măsură ce îl tastați. Dacă ecranul albastru trece, Loomra OS pornește cu grafică de bază până când cheia este înregistrată. Instalați din nou de aici pentru a primi un cod nou.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>Repornire pentru finalizare</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>Reporniți acum: este posibil ca aplicațiile să nu se deschidă până atunci. Dacă desktopul nu apare cu driverul NVIDIA, lăsați PC-ul pornit. Wild OS repune driverul deschis și repornește singur în câteva minute.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>Reporniți acum: este posibil ca aplicațiile să nu se deschidă până atunci. Dacă desktopul nu apare cu driverul NVIDIA, lăsați PC-ul pornit. Loomra OS repune driverul deschis și repornește singur în câteva minute.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7294,16 +7294,16 @@
             <translation>Recomandat</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>Instalat acum. Versiunea 550, așa cum o livrează Debian, pe care Wild OS nu o mai oferă pentru această placă: are mai multe erori, mai ales cu VSync. Cu VSync dezactivat, jocurile pot pâlpâi și pot avea tearing, iar jocurile care rulează prin Xwayland, precum Minecraft Java Edition, se pot bloca în ecran complet. Versiunea proprie NVIDIA, de mai sus, rezolvă asta.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>Instalat acum. Versiunea 550, așa cum o livrează Debian, pe care Loomra OS nu o mai oferă pentru această placă: are mai multe erori, mai ales cu VSync. Cu VSync dezactivat, jocurile pot pâlpâi și pot avea tearing, iar jocurile care rulează prin Xwayland, precum Minecraft Java Edition, se pot bloca în ecran complet. Versiunea proprie NVIDIA, de mai sus, rezolvă asta.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>Mai rapid în jocuri și în 3D decât driverul deschis. Versiunea 550, așa cum o livrează Debian, singurul driver NVIDIA disponibil pentru această placă. Are mai multe erori decât versiunea proprie NVIDIA, mai ales cu VSync: cu VSync dezactivat, jocurile pot pâlpâi și pot avea tearing, iar jocurile care rulează prin Xwayland, precum Minecraft Java Edition, se pot bloca în ecran complet. Activarea VSync în setările jocului evită majoritatea problemelor.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Niciuna dintre versiunile oferite de Wild OS nu acceptă această placă, așa că nu o poate folosi.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Niciuna dintre versiunile oferite de Loomra OS nu acceptă această placă, așa că nu o poate folosi.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7318,15 +7318,15 @@
             <translation>Instalare driver NVIDIA de la Debian</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>Driverele NVIDIA, direct de la NVIDIA. Alegeți mai jos versiunea: apar doar cele care acceptă această placă. Actualizările din cadrul ei vin împreună cu cele Wild OS.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>Driverele NVIDIA, direct de la NVIDIA. Alegeți mai jos versiunea: apar doar cele care acceptă această placă. Actualizările din cadrul ei vin împreună cu cele Loomra OS.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>Partea din Wild OS care păstrează istoricul nu este instalată.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>Partea din Loomra OS care păstrează istoricul nu este instalată.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7345,8 +7345,8 @@
             <translation>%1 nu a putut fi citit chiar acum.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>Partea din Wild OS care păstrează această listă nu a răspuns.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>Partea din Loomra OS care păstrează această listă nu a răspuns.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7360,8 +7360,8 @@
             <translation>Ce s-a întâmplat</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Ce a făcut Wild OS</translation>
+            <source>What Loomra OS did</source>
+            <translation>Ce a făcut Loomra OS</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7471,8 +7471,8 @@
             <translation>Cameră și microfon</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Istoric Wild OS: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Istoric Loomra OS: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7726,8 +7726,8 @@
             <translation>Nimic, dacă nu se repetă. Dacă se repetă, trimiteți un raport pentru a fi remediat.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>O parte din Wild OS s-a oprit neașteptat</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>O parte din Loomra OS s-a oprit neașteptat</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8166,12 +8166,12 @@
             <translation>A fost salvat un punct de restaurare</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS poate reveni la el.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS poate reveni la el.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>O copie a fișierelor proprii ale Wild OS a fost salvată la %1, deci acest PC poate reveni la starea de atunci.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>O copie a fișierelor proprii ale Loomra OS a fost salvată la %1, deci acest PC poate reveni la starea de atunci.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8270,8 +8270,8 @@
             <translation>%1 din %2.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>Mai puțin de 10% din disc era liber la %1, deci Wild OS a șters elementele bifate în Eliberare spațiu.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>Mai puțin de 10% din disc era liber la %1, deci Loomra OS a șters elementele bifate în Eliberare spațiu.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8482,8 +8482,8 @@
             <translation>Pornit.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>A deblocat discul cu parola dvs. și a pornit Wild OS.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>A deblocat discul cu parola dvs. și a pornit Loomra OS.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8510,8 +8510,8 @@
             <translation>cineva s-a conectat</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>de Wild OS sau de un administrator</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>de Loomra OS sau de un administrator</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8574,16 +8574,16 @@
             <translation>A pierdut alimentarea sau a încetat să răspundă.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Ultimul lucru înregistrat de Wild OS a fost %1. După aceea s-a oprit fără închidere, în timp ce era în repaus: bateria s-a descărcat, alimentarea a fost întreruptă, butonul de pornire a fost ținut apăsat sau a încetat să răspundă.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Ultimul lucru înregistrat de Loomra OS a fost %1. După aceea s-a oprit fără închidere, în timp ce era în repaus: bateria s-a descărcat, alimentarea a fost întreruptă, butonul de pornire a fost ținut apăsat sau a încetat să răspundă.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Ultimul lucru înregistrat de Wild OS a fost %1. După aceea s-a oprit fără închidere, cu capacul închis din %2: bateria s-a descărcat, alimentarea a fost întreruptă, butonul de pornire a fost ținut apăsat sau a încetat să răspundă.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Ultimul lucru înregistrat de Loomra OS a fost %1. După aceea s-a oprit fără închidere, cu capacul închis din %2: bateria s-a descărcat, alimentarea a fost întreruptă, butonul de pornire a fost ținut apăsat sau a încetat să răspundă.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Ultimul lucru înregistrat de Wild OS a fost %1. După aceea s-a oprit fără închidere: bateria s-a descărcat, alimentarea a fost întreruptă, butonul de pornire a fost ținut apăsat sau a încetat să răspundă.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Ultimul lucru înregistrat de Loomra OS a fost %1. După aceea s-a oprit fără închidere: bateria s-a descărcat, alimentarea a fost întreruptă, butonul de pornire a fost ținut apăsat sau a încetat să răspundă.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8610,8 +8610,8 @@
             <translation>cineva</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>când Wild OS i-a cerut-o</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>când Loomra OS i-a cerut-o</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8734,8 +8734,8 @@
             <translation>Nu s-a înregistrat motivul.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1 a cerut Wild OS să nu facă asta cât timp lucra.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1 a cerut Loomra OS să nu facă asta cât timp lucra.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8754,8 +8754,8 @@
             <translation>A fost conectat alt ecran, iar închiderea capacului este setată atunci să nu facă nimic.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>Închiderea capacului este setată la închidere, iar acesta a început să se închidă: Wild OS a început deconectarea. O aplicație deschisă l-a oprit, de obicei întrebând dacă să salveze lucrarea, și nimeni nu a putut răspunde cu capacul închis. După ce o aplicație a întrebat, închiderea este anulată, deci PC-ul rămâne pornit până este închis în alt mod.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>Închiderea capacului este setată la închidere, iar acesta a început să se închidă: Loomra OS a început deconectarea. O aplicație deschisă l-a oprit, de obicei întrebând dacă să salveze lucrarea, și nimeni nu a putut răspunde cu capacul închis. După ce o aplicație a întrebat, închiderea este anulată, deci PC-ul rămâne pornit până este închis în alt mod.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9130,8 +9130,8 @@
             <translation>%1 la %2.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>De Wild OS.</translation>
+            <source>By Loomra OS.</source>
+            <translation>De Loomra OS.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9158,20 +9158,20 @@
             <translation>Revenirea la punctul de restaurare %1 a fost programată la %2, pentru următoarea pornire.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Fișierele proprii ale Wild OS au revenit la punctul de restaurare %1 (%2) la %3, din recuperarea la pornire.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Fișierele proprii ale Loomra OS au revenit la punctul de restaurare %1 (%2) la %3, din recuperarea la pornire.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Fișierele proprii ale Wild OS au revenit la punctul de restaurare %1 (%2) la %3.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Fișierele proprii ale Loomra OS au revenit la punctul de restaurare %1 (%2) la %3.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Fișierele proprii ale Wild OS au revenit la punctul de restaurare %1 la %2, din recuperarea la pornire.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Fișierele proprii ale Loomra OS au revenit la punctul de restaurare %1 la %2, din recuperarea la pornire.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Fișierele proprii ale Wild OS au revenit la punctul de restaurare %1 la %2.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Fișierele proprii ale Loomra OS au revenit la punctul de restaurare %1 la %2.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9210,24 +9210,24 @@
             <translation>Pentru a anula, reveniți la „Înainte de revenirea la o versiune anterioară” în Sistem &gt; Recuperare.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Wild OS a fost resetat</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Loomra OS a fost resetat</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>Fișierele dvs. sunt păstrate. Mai întâi a fost salvat un punct de restaurare.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Resetarea Wild OS a început la %1, din recuperarea la pornire, păstrând fișierele dvs.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Resetarea Loomra OS a început la %1, din recuperarea la pornire, păstrând fișierele dvs.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>S-a salvat un punct de restaurare, apoi fișierele proprii ale Wild OS au fost readuse la copia păstrată pe acest PC. Fișierele și conturile dvs. au fost păstrate.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>S-a salvat un punct de restaurare, apoi fișierele proprii ale Loomra OS au fost readuse la copia păstrată pe acest PC. Fișierele și conturile dvs. au fost păstrate.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>Reinstalați din Store aplicațiile care vă lipsesc. Dacă ceva nu este în regulă, reveniți la „Înainte de resetarea Wild OS” în Sistem &gt; Recuperare.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>Reinstalați din Store aplicațiile care vă lipsesc. Dacă ceva nu este în regulă, reveniți la „Înainte de resetarea Loomra OS” în Sistem &gt; Recuperare.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9250,8 +9250,8 @@
             <translation>Ce s-a întâmplat</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Ce a făcut Wild OS</translation>
+            <source>What Loomra OS did</source>
+            <translation>Ce a făcut Loomra OS</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9702,8 +9702,8 @@
             <translation>Instalate sau actualizate recent</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1 face parte din Wild OS, deci nu poate fi dezinstalată.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1 face parte din Loomra OS, deci nu poate fi dezinstalată.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9766,8 +9766,8 @@
             <translation>Aplicație instalată</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Face parte din Wild OS</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Face parte din Loomra OS</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9814,8 +9814,8 @@
             <translation>Versiunea Flathub, instalată pentru toți pe acest PC</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Versiunea Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Versiunea Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9836,12 +9836,12 @@
             <translation>Această setare nu este disponibilă</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS nu a putut-o deschide. Repornirea Setărilor poate ajuta.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS nu a putut-o deschide. Repornirea Setărilor poate ajuta.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>Partea din Wild OS care o oferă nu este instalată pe acest calculator.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>Partea din Loomra OS care o oferă nu este instalată pe acest calculator.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10297,8 +10297,8 @@
             <translation>Durează un minut.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS descarcă metoda de introducere o singură dată, apoi tasta Windows + Spațiu comută la ea.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS descarcă metoda de introducere o singură dată, apoi tasta Windows + Spațiu comută la ea.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10837,8 +10837,8 @@
             <translation>Legați mai întâi alt PC</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>Foldere oglindite funcționează între PC-uri cu Wild OS legate în Dispozitive legate. Un PC legat apare aici când este în aceeași rețea.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Foldere oglindite funcționează între PC-uri cu Loomra OS legate în Dispozitive legate. Un PC legat apare aici când este în aceeași rețea.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11854,8 +11854,8 @@
             <translation>Parola nu a fost furnizată.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS nu a putut face modificarea. Încercați din nou.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS nu a putut face modificarea. Încercați din nou.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11882,8 +11882,8 @@
             <translation>VPN-ul nu a fost adăugat</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS nu a putut scrie detaliile. Încercați din nou.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS nu a putut scrie detaliile. Încercați din nou.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12347,8 +12347,8 @@
             <translation>Persoanele pe care le adăugați apar aici și pe ecranul de conectare.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>Sunteți utilizator standard, deci Wild OS va cere parola unui administrator înainte de a modifica alte conturi.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>Sunteți utilizator standard, deci Loomra OS va cere parola unui administrator înainte de a modifica alte conturi.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12442,8 +12442,8 @@
             <translation>Această pagină nu s-a putut deschide</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>Lipsește sau este defect ceva de care are nevoie această pagină. Actualizarea Wild OS o remediază de obicei. Dacă nu, spuneți-ne ce făceați.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>Lipsește sau este defect ceva de care are nevoie această pagină. Actualizarea Loomra OS o remediază de obicei. Dacă nu, spuneți-ne ce făceați.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12505,8 +12505,8 @@
             <translation>Notificări</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>Alerte de la aplicații și Wild OS, Nu deranjați</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>Alerte de la aplicații și Loomra OS, Nu deranjați</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12525,8 +12525,8 @@
             <translation>Eliberare spațiu</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Ștergeți ce nu mai au nevoie Wild OS și aplicațiile dvs.</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Ștergeți ce nu mai au nevoie Loomra OS și aplicațiile dvs.</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13232,8 +13232,8 @@
             <translation>PC-uri din apropiere</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>Pe alt PC cu Wild OS din această rețea, deschideți Setări &gt; Dispozitive legate și alegeți Legare dispozitiv. Apare aici. Ambele PC-uri au nevoie ca rețeaua să fie marcată ca Privată.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Pe alt PC cu Loomra OS din această rețea, deschideți Setări &gt; Dispozitive legate și alegeți Legare dispozitiv. Apare aici. Ambele PC-uri au nevoie ca rețeaua să fie marcată ca Privată.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13569,8 +13569,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13689,12 +13689,12 @@
             <translation>Legați telefonul sau alt PC</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>Vedeți aici notificările, mesajele și apelurile telefonului, partajați clipboard-ul și fișierele și folosiți-l ca hotspot. Legați alt PC cu Wild OS pentru a copia pe unul și a lipi pe celălalt și pentru a trimite fișiere între ele. Funcționează direct între cele două, fără cont.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Vedeți aici notificările, mesajele și apelurile telefonului, partajați clipboard-ul și fișierele și folosiți-l ca hotspot. Legați alt PC cu Loomra OS pentru a copia pe unul și a lipi pe celălalt și pentru a trimite fișiere între ele. Funcționează direct între cele două, fără cont.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Dispozitive legate este experimental. Telefoanele au nevoie de Wild OS Mobile, iar PC-urile trebuie să fie într-o rețea marcată ca Privată.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Dispozitive legate este experimental. Telefoanele au nevoie de Loomra OS Mobile, iar PC-urile trebuie să fie într-o rețea marcată ca Privată.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13709,8 +13709,8 @@
             <translation>Afișate mai jos</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13783,12 +13783,12 @@
             <translation>Parola nu este corectă.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS nu a putut salva PIN-ul. Încercați din nou peste puțin timp.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS nu a putut salva PIN-ul. Încercați din nou peste puțin timp.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS nu a putut elimina PIN-ul. Încercați din nou peste puțin timp.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS nu a putut elimina PIN-ul. Încercați din nou peste puțin timp.</translation>
         </message>
     </context>
     <context>
@@ -13942,8 +13942,8 @@
             <translation>Nivel critic al bateriei</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>Sub acest nivel, Wild OS acționează înainte ca bateria să se descarce</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>Sub acest nivel, Loomra OS acționează înainte ca bateria să se descarce</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14456,12 +14456,12 @@
             <translation>Driverul nu a fost instalat</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS nu l-a putut descărca. Verificați dacă sunteți online, apoi încercați din nou.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS nu l-a putut descărca. Verificați dacă sunteți online, apoi încercați din nou.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS nu a putut descărca driverul. Verificați dacă sunteți online, apoi încercați din nou.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS nu a putut descărca driverul. Verificați dacă sunteți online, apoi încercați din nou.</translation>
         </message>
     </context>
     <context>
@@ -14643,16 +14643,16 @@
             <translation>Obțineți driverul</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Wild OS nu are încă driverul acestei imprimante. Se descarcă de pe internet.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Loomra OS nu are încă driverul acestei imprimante. Se descarcă de pe internet.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>Obțineți driverul</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>Wild OS descarcă acest driver când adăugați imprimanta</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>Loomra OS descarcă acest driver când adăugați imprimanta</translation>
         </message>
     </context>
     <context>
@@ -15454,8 +15454,8 @@
             <translation>Verificare</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>Driverul propriu NVIDIA are nevoie de cheia Wild OS în firmware înainte de activarea Boot securizat</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>Driverul propriu NVIDIA are nevoie de cheia Loomra OS în firmware înainte de activarea Boot securizat</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15728,8 +15728,8 @@
             <translation>Criptare disc</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>Fundația pe care se construiește tot restul. Discul a fost criptat când a fost instalat Wild OS.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>Fundația pe care se construiește tot restul. Discul a fost criptat când a fost instalat Loomra OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15752,16 +15752,16 @@
             <translation>Criptarea unui disc pe loc nu este încă disponibilă</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Oricine ia acest PC poate citi ce se află pe el. Pașii următori ajută în continuare cât timp este pornit, iar reinstalarea Wild OS cu criptarea activată îl protejează complet.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>Oricine ia acest PC poate citi ce se află pe el. Pașii următori ajută în continuare cât timp este pornit, iar reinstalarea Loomra OS cu criptarea activată îl protejează complet.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>Stare</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>Activată, pentru Wild OS și tot ce salvați</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>Activată, pentru Loomra OS și tot ce salvați</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15847,8 +15847,8 @@
             <translation>Ecranul de blocare, parola și conectarea cu amprenta</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>Tasta de panică, firewall-ul și tot restul din Wild OS</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>Tasta de panică, firewall-ul și tot restul din Loomra OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16389,8 +16389,8 @@
             <translation>Verificați dacă mai aveți cheia de recuperare</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>Calea de revenire dacă se pierde tot restul. Wild OS a creat-o la instalare și a afișat-o o singură dată. Nu este păstrată nicăieri pe acest PC, deci contează doar copia dvs.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>Calea de revenire dacă se pierde tot restul. Loomra OS a creat-o la instalare și a afișat-o o singură dată. Nu este păstrată nicăieri pe acest PC, deci contează doar copia dvs.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16465,8 +16465,8 @@
             <translation>Imprimare</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Cheie de recuperare Wild OS</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Cheie de recuperare Loomra OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16568,8 +16568,8 @@
             <translation>Activare Boot securizat</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Se asigură că doar fișierele de pornire proprii Wild OS pot rula, ca nimeni să nu le poată înlocui pe ascuns cât sunteți plecat.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Se asigură că doar fișierele de pornire proprii Loomra OS pot rula, ca nimeni să nu le poată înlocui pe ascuns cât sunteți plecat.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16588,16 +16588,16 @@
             <translation>Făcut pentru dvs.</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Fișierele de pornire Wild OS sunt semnate</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Fișierele de pornire Loomra OS sunt semnate</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>Gata</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>Cheia Wild OS a fost adăugată în lista din firmware-ul acestui PC</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>Cheia Loomra OS a fost adăugată în lista din firmware-ul acestui PC</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16652,8 +16652,8 @@
             <translation>Cineva care modifică fișierele de pornire cât PC-ul nu este sub ochii dvs., astfel încât data viitoare când tastați parola, primește o copie a ei</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Programe malware care se ascund sub Wild OS și se încarcă înaintea lui</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Programe malware care se ascund sub Loomra OS și se încarcă înaintea lui</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17381,12 +17381,12 @@
             <translation>Discul este criptat. Fără parola discului, nimeni nu vă poate citi fișierele, nici dacă unitatea este scoasă din acest computer.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>Rulați Wild OS de pe mediul de instalare, deci nimic nu este stocat încă pe acest computer. Criptarea este oferită la instalare.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>Rulați Loomra OS de pe mediul de instalare, deci nimic nu este stocat încă pe acest computer. Criptarea este oferită la instalare.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Fișierele dvs. nu sunt criptate, deci oricine are unitatea acestui computer le poate citi. Criptarea poate fi configurată doar când Wild OS este instalat: pentru a o activa, faceți o copie de rezervă a fișierelor și instalați din nou Wild OS cu opțiunea „Encrypt Wild OS” bifată.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>Fișierele dvs. nu sunt criptate, deci oricine are unitatea acestui computer le poate citi. Criptarea poate fi configurată doar când Loomra OS este instalat: pentru a o activa, faceți o copie de rezervă a fișierelor și instalați din nou Loomra OS cu opțiunea „Encrypt Loomra OS” bifată.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17401,16 +17401,16 @@
             <translation>1 actualizare de securitate este gata de instalare. Remediază probleme care ar putea permite accesul cuiva în acest computer.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS nu a verificat încă actualizările, deci nu poate spune dacă există vreuna în așteptare.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS nu a verificat încă actualizările, deci nu poate spune dacă există vreuna în așteptare.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS nu a putut verifica actualizările de peste o săptămână, deci nu poate spune dacă există vreuna în așteptare.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS nu a putut verifica actualizările de peste o săptămână, deci nu poate spune dacă există vreuna în așteptare.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>Actualizările se instalează după ce Wild OS este pe acest computer.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>Actualizările se instalează după ce Loomra OS este pe acest computer.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17437,16 +17437,16 @@
             <translation>Orice este conectat la un port USB funcționează imediat, inclusiv dispozitivele create pentru a ataca un computer. Activați aceasta pentru a reține dispozitivele noi care nu sunt unități, tastaturi, mouse-uri, camere web sau dispozitive audio obișnuite, până le permiteți.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>Computerul verifică dacă nimic nu a alterat Wild OS înainte de pornire.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>Computerul verifică dacă nimic nu a alterat Loomra OS înainte de pornire.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>Firmware-ul acestui computer nu oferă Secure Boot, deci nu este nimic de activat.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Secure Boot verifică dacă nimic nu a alterat Wild OS înainte de pornire. Se activează din setările firmware ale computerului, nu din Wild OS.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Secure Boot verifică dacă nimic nu a alterat Loomra OS înainte de pornire. Se activează din setările firmware ale computerului, nu din Loomra OS.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17461,24 +17461,24 @@
             <translation>Nimic de pe acest computer nu acceptă conexiuni de la alte computere.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>%1 servicii acceptă conexiuni de la alte computere. Wild OS nu deschide niciunul singur, deci le-a pornit o aplicație instalată de dvs. sau o funcție de partajare activată de dvs. Eliminați sau dezactivați aplicația care are nevoie de el, dacă nu o folosiți.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>%1 servicii acceptă conexiuni de la alte computere. Loomra OS nu deschide niciunul singur, deci le-a pornit o aplicație instalată de dvs. sau o funcție de partajare activată de dvs. Eliminați sau dezactivați aplicația care are nevoie de el, dacă nu o folosiți.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 serviciu acceptă conexiuni de la alte computere. Wild OS nu deschide niciunul singur, deci l-a pornit o aplicație instalată de dvs. sau o funcție de partajare activată de dvs. Eliminați sau dezactivați aplicația care are nevoie de el, dacă nu o folosiți.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 serviciu acceptă conexiuni de la alte computere. Loomra OS nu deschide niciunul singur, deci l-a pornit o aplicație instalată de dvs. sau o funcție de partajare activată de dvs. Eliminați sau dezactivați aplicația care are nevoie de el, dacă nu o folosiți.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Steam și aplicațiile pe 32 de biți este activat, deci programele pe 32 de biți, precum Steam și jocurile mai vechi, pot rula. Pentru a le rula, sistemul păstrează o parte pe care Wild OS o omite în mod normal, iar acea parte a avut defecte grave de securitate de-a lungul anilor. Aplicațiile pe care le rulați pot crea, de asemenea, o tastatură virtuală sau un controler de joc, de care Steam are nevoie pentru controlere. Dezactivați-l când nu mai aveți nevoie de el. Necesită repornire.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Steam și aplicațiile pe 32 de biți este activat, deci programele pe 32 de biți, precum Steam și jocurile mai vechi, pot rula. Pentru a le rula, sistemul păstrează o parte pe care Loomra OS o omite în mod normal, iar acea parte a avut defecte grave de securitate de-a lungul anilor. Aplicațiile pe care le rulați pot crea, de asemenea, o tastatură virtuală sau un controler de joc, de care Steam are nevoie pentru controlere. Dezactivați-l când nu mai aveți nevoie de el. Necesită repornire.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 și %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS nu a putut verifica protecția dvs.</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS nu a putut verifica protecția dvs.</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17513,16 +17513,16 @@
             <translation>Verificarea protecției nu este instalată pe acest computer.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>Aplicațiile pe 32 de biți sunt activate, ceea ce păstrează o parte a sistemului care a avut defecte grave de securitate. Tot restul verificat de Wild OS este în ordine.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>Aplicațiile pe 32 de biți sunt activate, ceea ce păstrează o parte a sistemului care a avut defecte grave de securitate. Tot restul verificat de Loomra OS este în ordine.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1 sunt toate activate.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Tot ce verifică Wild OS este în ordine.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Tot ce verifică Loomra OS este în ordine.</translation>
         </message>
     </context>
     <context>
@@ -17698,8 +17698,8 @@
             <translation>Dacă ceva nu merge bine</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Resetare Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Resetare Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17718,8 +17718,8 @@
             <translation>Versiuni anterioare, mod sigur și instrumente de reparare. Sau țineți apăsat Shift în timp ce PC-ul pornește.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>Versiuni anterioare, mod sigur și instrumente de reparare. Disponibile după ce copia Wild OS se află pe acest PC.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>Versiuni anterioare, mod sigur și instrumente de reparare. Disponibile după ce copia Loomra OS se află pe acest PC.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17781,8 +17781,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Resetare Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Resetare Loomra OS</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17805,8 +17805,8 @@
             <translation>Șterge tot discul și configurează din nou criptarea cu o cheie nouă. Pentru vânzarea sau donarea PC-ului.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Necesită cel puțin 4 GB de memorie, deoarece Wild OS rulează din memorie cât timp discul este șters.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Necesită cel puțin 4 GB de memorie, deoarece Loomra OS rulează din memorie cât timp discul este șters.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17873,24 +17873,24 @@
             <translation>Eliminați tot?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Durează aproximativ 15 minute, iar PC-ul repornește o dată. Folosește copia Wild OS păstrată pe acest PC, deci funcționează fără internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Durează aproximativ 15 minute, iar PC-ul repornește o dată. Folosește copia Loomra OS păstrată pe acest PC, deci funcționează fără internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>Toate fișierele de pe acest PC sunt șterse definitiv, apoi Wild OS se configurează din nou din copia păstrată pe acest PC. Alegeți o parolă nouă pentru disc și primiți o cheie de recuperare nouă.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>Toate fișierele de pe acest PC sunt șterse definitiv, apoi Loomra OS se configurează din nou din copia păstrată pe acest PC. Alegeți o parolă nouă pentru disc și primiți o cheie de recuperare nouă.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>Înțeleg că fișierele mele vor fi șterse</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Copia Wild OS nu se află încă pe acest PC. Apare cu următoarea versiune Wild OS.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Copia Loomra OS nu se află încă pe acest PC. Apare cu următoarea versiune Loomra OS.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>Copia Wild OS de pe acest PC nu a trecut verificarea, deci nu poate fi folosită. O copie nouă apare cu următoarea versiune.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>Copia Loomra OS de pe acest PC nu a trecut verificarea, deci nu poate fi folosită. O copie nouă apare cu următoarea versiune.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18050,8 +18050,8 @@
             <translation>Conform temei</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18070,8 +18070,8 @@
             <translation>Imagini</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>Toate imaginile de fundal Wild OS</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>Toate imaginile de fundal Loomra OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18447,8 +18447,8 @@
             <translation>Rezultatele apar aici într-o clipă</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS nu a putut citi protecția dvs.</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS nu a putut citi protecția dvs.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18482,8 +18482,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS nu a putut modifica cheile de securitate.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS nu a putut modifica cheile de securitate.</translation>
         </message>
     </context>
     <context>
@@ -18888,8 +18888,8 @@
             <translation>Restabiliți toate comenzile rapide?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Comenzile rapide Wild OS revin la tastele cu care au venit. Comenzile dvs. rapide rămân.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Comenzile rapide Loomra OS revin la tastele cu care au venit. Comenzile dvs. rapide rămân.</translation>
         </message>
     </context>
     <context>
@@ -18964,12 +18964,12 @@
             <translation>Ultima modificare: %1 %2</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>Cititorul de amprente al acestui PC nu funcționează încă cu Wild OS</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>Cititorul de amprente al acestui PC nu funcționează încă cu Loomra OS</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>Acest cititor păstrează încă o cheie de la Windows Hello, deci Wild OS nu îl poate folosi</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>Acest cititor păstrează încă o cheie de la Windows Hello, deci Loomra OS nu îl poate folosi</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19144,8 +19144,8 @@
             <translation>Deschideți parolele salvate</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>Parolele dvs. salvate folosesc o parolă diferită de cea a contului. Tastați-le pe amândouă, iar Wild OS le mută pe parola contului, astfel încât să se deschidă la conectare.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>Parolele dvs. salvate folosesc o parolă diferită de cea a contului. Tastați-le pe amândouă, iar Loomra OS le mută pe parola contului, astfel încât să se deschidă la conectare.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19176,12 +19176,12 @@
             <translation>Conectare automată</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Oricine trece de parola discului la pornirea acestui computer ajunge la fișierele și parolele dvs. salvate, fără parola contului. Tastați parola ca Wild OS să vă poată deschide parolele salvate.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Oricine trece de parola discului la pornirea acestui computer ajunge la fișierele și parolele dvs. salvate, fără parola contului. Tastați parola ca Loomra OS să vă poată deschide parolele salvate.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Oricine pornește acest computer ajunge la fișierele și parolele dvs. salvate, fără parolă. Tastați parola ca Wild OS să vă poată deschide parolele salvate.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Oricine pornește acest computer ajunge la fișierele și parolele dvs. salvate, fără parolă. Tastați parola ca Loomra OS să vă poată deschide parolele salvate.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19240,8 +19240,8 @@
             <translation>Schimbați parola</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Tastați parola curentă, apoi pe cea nouă de două ori. Discul în sine se deblochează în continuare cu parola primită la instalarea Wild OS.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>Tastați parola curentă, apoi pe cea nouă de două ori. Discul în sine se deblochează în continuare cu parola primită la instalarea Loomra OS.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19546,8 +19546,8 @@
             <translation>Fără sunete</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Redă un sunet la pornirea Wild OS</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Redă un sunet la pornirea Loomra OS</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19562,12 +19562,12 @@
             <translation>Dezactivat</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Redă un sunet la închiderea Wild OS</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Redă un sunet la închiderea Loomra OS</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>La deconectare, repornire sau închidere. Wild OS așteaptă să se termine, ceea ce adaugă aproximativ 3 secunde.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>La deconectare, repornire sau închidere. Loomra OS așteaptă să se termine, ceea ce adaugă aproximativ 3 secunde.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19686,8 +19686,8 @@
             <translation>Nicio voce naturală pe acest computer</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Vocile Wild OS nu sunt instalate, așa că citește o voce robotică.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Vocile Loomra OS nu sunt instalate, așa că citește o voce robotică.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19747,7 +19747,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>Voce standard</translation>
         </message>
     </context>
@@ -19873,8 +19873,8 @@
             <translation>Oferă acolo punctele de restaurare</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Reveniți la o zi anterioară fără a porni mai întâi Wild OS.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Reveniți la o zi anterioară fără a porni mai întâi Loomra OS.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19948,8 +19948,8 @@
             <translation>Eliminare %1</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Aplicațiile care se oferă să pornească odată cu Wild OS apar aici, fiecare cu un comutator. Adăugați o aplicație pentru a porni una dvs.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Aplicațiile care se oferă să pornească odată cu Loomra OS apar aici, fiecare cu un comutator. Adăugați o aplicație pentru a porni una dvs.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20132,8 +20132,8 @@
             <translation>Nimic de aici nu a putut fi verificat</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Fișiere în care Wild OS nu poate vedea</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Fișiere în care Loomra OS nu poate vedea</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20148,8 +20148,8 @@
             <translation>Doar proprietarul poate deschide acest folder, așa că nu este contorizat. Spațiul său face parte din Altele.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 pachete, inclusiv Wild OS</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 pachete, inclusiv Loomra OS</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20318,8 +20318,8 @@
             <translation>Aplicații și caracteristici</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS și aplicațiile instalate odată cu el, aplicații Flatpak, jocuri și Mod Windows</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS și aplicațiile instalate odată cu el, aplicații Flatpak, jocuri și Mod Windows</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20390,8 +20390,8 @@
             <translation>Sistem și rezervat</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>De ce are nevoie Wild OS pentru a funcționa: setările și datele sale, puncte de restaurare, fișierul swap și spațiul rezervat</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>De ce are nevoie Loomra OS pentru a funcționa: setările și datele sale, puncte de restaurare, fișierul swap și spațiul rezervat</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20402,8 +20402,8 @@
             <translation>Fișiere și foldere care nu se încadrează în celelalte categorii</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS și aplicații din pachete</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS și aplicații din pachete</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20434,8 +20434,8 @@
             <translation>Fișierele de sistem</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>Setările și datele Wild OS din afara folderului personal</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>Setările și datele Loomra OS din afara folderului personal</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20743,8 +20743,8 @@
             <translation>Grilă de aplicații</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Sigla Wild OS</translation>
+            <source>Loomra OS logo</source>
+            <translation>Sigla Loomra OS</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21680,8 +21680,8 @@
             <translation>Durează un minut.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS o descarcă o singură dată, apoi tasta Windows + Spațiu comută la ea.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS o descarcă o singură dată, apoi tasta Windows + Spațiu comută la ea.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21854,8 +21854,8 @@
             <translation>Instrumente de sistem</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Actualizare Wild OS</translation>
+            <source>Loomra OS update</source>
+            <translation>Actualizare Loomra OS</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -22002,8 +22002,8 @@
             <translation>Actualizările nu au fost instalate</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS nu a putut căuta actualizări</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS nu a putut căuta actualizări</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -22018,8 +22018,8 @@
             <translation>Ceasul acestui computer este în urmă cu cel puțin %1.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS îl setează prin Tor, ceea ce poate dura câteva minute după pornire, și verifică din nou imediat ce a reușit.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS îl setează prin Tor, ceea ce poate dura câteva minute după pornire, și verifică din nou imediat ce a reușit.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22050,8 +22050,8 @@
             <translation>Instalați-le acum pentru a rămâne protejat.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>Wild OS va reporni %1, așa cum ați ales.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>Loomra OS va reporni %1, așa cum ați ales.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22118,8 +22118,8 @@
             <translation>Gata de instalare</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS build %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS build %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22158,8 +22158,8 @@
             <translation>Când este necesară o repornire</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Wild OS nu va reporni niciodată în mijlocul lucrului dvs.</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Loomra OS nu va reporni niciodată în mijlocul lucrului dvs.</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22194,8 +22194,8 @@
             <translation>Noutăți</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Noutăți în Wild OS</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Noutăți în Loomra OS</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22274,8 +22274,8 @@
             <translation>Instalare automată a actualizărilor</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS găsește actualizările și așteaptă să le instalați dvs.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS găsește actualizările și așteaptă să le instalați dvs.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22286,8 +22286,8 @@
             <translation>Stabilite după când folosiți acest PC.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Acestea se schimbă după ce Wild OS învață când folosiți acest PC.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Acestea se schimbă după ce Loomra OS învață când folosiți acest PC.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22322,12 +22322,12 @@
             <translation>Repornire când nimeni nu folosește PC-ul</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>Actualizările se instalează în continuare, dar Wild OS nu va reporni pentru ele între %1 și %2.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>Actualizările se instalează în continuare, dar Loomra OS nu va reporni pentru ele între %1 și %2.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS caută actualizări la fiecare câteva ore și le instalează în fundal, la orice oră din zi. Doar repornirea vă așteaptă.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS caută actualizări la fiecare câteva ore și le instalează în fundal, la orice oră din zi. Doar repornirea vă așteaptă.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22377,16 +22377,16 @@
             <translation>Ceasul acestui computer este în urmă cu cel puțin %1, deci actualizările par semnate în viitor.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Wild OS setează ceasul prin Tor după pornire și încă nu a reușit. Setați data și ora în Setări &gt; Oră și limbă, apoi încercați din nou.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Loomra OS setează ceasul prin Tor după pornire și încă nu a reușit. Setați data și ora în Setări &gt; Oră și limbă, apoi încercați din nou.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>Setați data și ora în Setări &gt; Oră și limbă, apoi încercați din nou.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Serverul de actualizări Wild OS nu a putut fi contactat.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Serverul de actualizări Loomra OS nu a putut fi contactat.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22413,8 +22413,8 @@
             <translation>Ceva nu a mers bine la verificare. Încercați din nou peste câteva minute.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS nu a putut citi lista de actualizări.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS nu a putut citi lista de actualizări.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22425,8 +22425,8 @@
             <translation>Actualizările nu au putut fi instalate.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS nu a putut contacta serverele de actualizări. Verificați conexiunea la internet și încercați din nou.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS nu a putut contacta serverele de actualizări. Verificați conexiunea la internet și încercați din nou.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22496,28 +22496,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS nu a putut schimba parola.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS nu a putut schimba parola.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS nu a avut permisiunea să o schimbe.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS nu a avut permisiunea să o schimbe.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS nu a putut salva modificarea.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS nu a putut salva modificarea.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>Un nume nu poate fi gol și nu poate conține două puncte sau virgulă.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Acel fișier nu este o imagine pe care Wild OS o poate deschide.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Acel fișier nu este o imagine pe care Loomra OS o poate deschide.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS nu a putut salva imaginea.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS nu a putut salva imaginea.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22532,8 +22532,8 @@
             <translation>Parola nu este corectă.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS nu a putut verifica parola.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS nu a putut verifica parola.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22544,8 +22544,8 @@
             <translation>Aceea nu este parola folosită de parolele dvs. salvate.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS nu a putut deschide parolele dvs. salvate.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS nu a putut deschide parolele dvs. salvate.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22560,8 +22560,8 @@
             <translation>Pentru aceasta este necesară parola unui administrator.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS nu a putut face modificarea.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS nu a putut face modificarea.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22603,16 +22603,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Aveți versiunea %1 de Wild OS. Iată ce au schimbat ultimele actualizări, începând cu cea mai nouă. Dacă o actualizare a adăugat o setare, linkul ei vă duce direct la ea.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Aveți versiunea %1 de Loomra OS. Iată ce au schimbat ultimele actualizări, începând cu cea mai nouă. Dacă o actualizare a adăugat o setare, linkul ei vă duce direct la ea.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>Nu există încă nimic de afișat</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>Notele vin de pe site-ul de actualizări Wild OS și apar după ce Setări îl accesează.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>Notele vin de pe site-ul de actualizări Loomra OS și apar după ce Setări îl accesează.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22665,8 +22665,8 @@
             <translation>Durează un minut sau două.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1 are nevoie de driverul propriu Broadcom, pe care Wild OS îl poate descărca pentru dvs. Conectați-vă mai întâi la internet cu un cablu de rețea sau cu internetul USB de pe telefon.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1 are nevoie de driverul propriu Broadcom, pe care Loomra OS îl poate descărca pentru dvs. Conectați-vă mai întâi la internet cu un cablu de rețea sau cu internetul USB de pe telefon.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22677,8 +22677,8 @@
             <translation>Încă un pas la următoarea repornire</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul Wi-Fi. La repornire apare un ecran albastru înainte de Wild OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul Wi-Fi. La repornire apare un ecran albastru înainte de Loomra OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22735,8 +22735,8 @@
             <translation>Rulează aplicațiile Windows într-un sandbox. Dezactivați pentru a bloca toate aplicațiile Windows.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Partea din Wild OS care rulează aplicații Windows nu este încă instalată pe acest computer.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Partea din Loomra OS care rulează aplicații Windows nu este încă instalată pe acest computer.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22787,8 +22787,8 @@
             <translation>Nicio aplicație Windows încă</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Deschideți un program de instalare Windows, un fișier .exe sau .msi, și Wild OS se oferă să îl configureze aici.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Deschideți un program de instalare Windows, un fișier .exe sau .msi, și Loomra OS se oferă să îl configureze aici.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22850,12 +22850,12 @@
             <translation>Instalați Steam din Store și deschideți-l mai întâi o dată.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>Descărcarea nu corespunde cu ce așteaptă Wild OS, deci nu a fost folosită. Încercați din nou mai târziu.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>Descărcarea nu corespunde cu ce așteaptă Loomra OS, deci nu a fost folosită. Încercați din nou mai târziu.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Wild OS Proton nu a putut fi descărcat. Verificați dacă sunteți online și încercați din nou.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Loomra OS Proton nu a putut fi descărcat. Verificați dacă sunteți online și încercați din nou.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22885,8 +22885,8 @@
             <translation>Jocuri Windows</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22925,8 +22925,8 @@
             <translation>Steam preia modificarea după ce îl închideți.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>Steam rulează toate jocurile Windows cu Wild OS Proton, dacă nu alegeți altceva în Proprietățile unui joc.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>Steam rulează toate jocurile Windows cu Loomra OS Proton, dacă nu alegeți altceva în Proprietățile unui joc.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22937,8 +22937,8 @@
             <translation>Dezactivat</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>Folosire Wild OS Proton pentru toate jocurile Windows</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>Folosire Loomra OS Proton pentru toate jocurile Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23239,12 +23239,12 @@
             <translation>Memoria pe care o poate folosi modul Windows</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Windows primește %1 GB la următoarea pornire. Wild OS îl repornește singur când nicio aplicație Windows nu este deschisă.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Windows primește %1 GB la următoarea pornire. Loomra OS îl repornește singur când nicio aplicație Windows nu este deschisă.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>Memoria nefolosită este returnată către Wild OS. O modificare se aplică când nicio aplicație Windows nu este deschisă, la repornirea Windows.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>Memoria nefolosită este returnată către Loomra OS. O modificare se aplică când nicio aplicație Windows nu este deschisă, la repornirea Windows.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23367,16 +23367,16 @@
             <translation>Blocat de protecția USB. Permiteți-l din scutul de pe bara de activități.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Tastați în Wild OS cu el, deci rămâne aici</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Tastați în Loomra OS cu el, deci rămâne aici</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Mișcați cursorul în Wild OS cu el, deci rămâne aici</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Mișcați cursorul în Loomra OS cu el, deci rămâne aici</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS rulează de pe această unitate, deci rămâne aici</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS rulează de pe această unitate, deci rămâne aici</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23399,20 +23399,20 @@
             <translation>Trece la Windows când se deschide o aplicație Windows</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Folosit de Wild OS. Scoateți-l în siguranță în Fișiere înainte ca Windows să îl poată primi.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Folosit de Loomra OS. Scoateți-l în siguranță în Fișiere înainte ca Windows să îl poată primi.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Folosit de Wild OS</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Folosit de Loomra OS</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>Dispozitive USB</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>Pentru un dispozitiv care funcționează doar cu Windows, precum un dongle de licență, o imprimantă de etichete sau un scaner. Wild OS îl primește înapoi când îl dezactivați sau Windows se oprește.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>Pentru un dispozitiv care funcționează doar cu Windows, precum un dongle de licență, o imprimantă de etichete sau un scaner. Loomra OS îl primește înapoi când îl dezactivați sau Windows se oprește.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23703,8 +23703,8 @@
             <translation>Windows are o parte din placa grafică integrată.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>Windows are %1. Wild OS nu o poate folosi între timp, iar Windows se închide în loc să salveze pe disc.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>Windows are %1. Loomra OS nu o poate folosi între timp, iar Windows se închide în loc să salveze pe disc.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23747,8 +23747,8 @@
             <translation>Acest PC pornește folosindu-l.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS are nevoie de el, deoarece acest PC nu are altă grafică.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS are nevoie de el, deoarece acest PC nu are altă grafică.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23763,8 +23763,8 @@
             <translation>IOMMU este dezactivat în setările de firmware ale acestui PC.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Această generație de grafică Intel nu poate ține o parte separată de Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Această generație de grafică Intel nu poate ține o parte separată de Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23783,8 +23783,8 @@
             <translation>Placa grafică Intel trece la driverul mai nou.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS include placa grafică integrată în IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS include placa grafică integrată în IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23931,20 +23931,20 @@
             <translation>Windows nu a putut porni deoarece virtualizarea nu este disponibilă</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Partea din Wild OS care rulează Windows nu a răspuns</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Partea din Loomra OS care rulează Windows nu a răspuns</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Windows nu a putut porni deoarece Wild OS folosea unitatea sa</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Windows nu a putut porni deoarece Loomra OS folosea unitatea sa</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows a pornit, dar a încetat să răspundă</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows a pornit, dar nu a permis conectarea Wild OS</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows a pornit, dar nu a permis conectarea Loomra OS</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23967,12 +23967,12 @@
             <translation>Windows nu a acceptat conectarea făcută de Modul Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS nu s-a putut conecta la Windows</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS nu s-a putut conecta la Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Wild OS nu a putut deschide fereastra pentru %1</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Loomra OS nu a putut deschide fereastra pentru %1</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24111,8 +24111,8 @@
             <translation>Durează un minut sau două.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS îl poate descărca pentru dvs. Adaptorul are nevoie și de propriul software, care vine de la Microsoft.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS îl poate descărca pentru dvs. Adaptorul are nevoie și de propriul software, care vine de la Microsoft.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24123,8 +24123,8 @@
             <translation>Încă un pas la următoarea repornire</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul adaptorului. La repornire apare un ecran albastru înainte de Wild OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul adaptorului. La repornire apare un ecran albastru înainte de Loomra OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24210,8 +24210,8 @@
             <translation>Răsfoire fișiere</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Folosire imagine Wild OS</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Folosire imagine Loomra OS</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

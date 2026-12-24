@@ -225,8 +225,8 @@
             <translation>محرك أقراص خارجي</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>هذه وحدة تثبيت Wild OS، لذلك لا يمكنها حفظ النسخ الاحتياطية.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>هذه وحدة تثبيت Loomra OS، لذلك لا يمكنها حفظ النسخ الاحتياطية.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>كلمة مرور النسخ الاحتياطي</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>نسخك الاحتياطية مشفرة بكلمة المرور هذه. وهي محفوظة في سلسلة المفاتيح لديك، لذلك لا يطلبها النسخ الاحتياطي أبدًا. لكن إذا فُقدت سلسلة المفاتيح، مثلًا عند الانتقال إلى كمبيوتر جديد أو إعادة التثبيت، فستحتاج إلى كلمة المرور هذه لاستعادة ملفاتك. لا أحد يستطيع فتح نسخك الاحتياطية بدونها، ولا حتى Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>نسخك الاحتياطية مشفرة بكلمة المرور هذه. وهي محفوظة في سلسلة المفاتيح لديك، لذلك لا يطلبها النسخ الاحتياطي أبدًا. لكن إذا فُقدت سلسلة المفاتيح، مثلًا عند الانتقال إلى كمبيوتر جديد أو إعادة التثبيت، فستحتاج إلى كلمة المرور هذه لاستعادة ملفاتك. لا أحد يستطيع فتح نسخك الاحتياطية بدونها، ولا حتى Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>تم إيقاف النسخ الاحتياطي.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>تعذر تشغيل أداة النسخ الاحتياطي المرفقة مع Wild OS. قد يؤدي تثبيت آخر التحديثات إلى حل المشكلة.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>تعذر تشغيل أداة النسخ الاحتياطي المرفقة مع Loomra OS. قد يؤدي تثبيت آخر التحديثات إلى حل المشكلة.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>جارٍ طلب إنشاء مجلد النسخ الاحتياطي على محرك الأقراص</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>لا يمكن لـ Wild OS الكتابة على محرك الأقراص هذا. استخدم محركًا مهيأً لـ Windows أو Mac (exFAT)، أو اسمح للنسخ الاحتياطي بإنشاء مجلده.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>لا يمكن لـ Loomra OS الكتابة على محرك الأقراص هذا. استخدم محركًا مهيأً لـ Windows أو Mac (exFAT)، أو اسمح للنسخ الاحتياطي بإنشاء مجلده.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

@@ -1,6 +1,6 @@
-Description: Wild OS style gallery cards
+Description: Loomra OS style gallery cards
  The style gallery (.uno:StylesPreview) shows each style as a card, as in
- the Wild OS design boards and Word's gallery: "Aa" in the style's font,
+ the Loomra OS design boards and Word's gallery: "Aa" in the style's font,
  colour, weight and slant over the style's name, on paper white, the
  current style's card outlined in the accent colour. The view keeps no
  selection of its own, so the outline always follows the style at the
@@ -12,7 +12,7 @@ Description: Wild OS style gallery cards
  this patch now also carries the gallery changes that came later in
  wildos-ui-polish, wildos-ui-scale and wildos-v3 (the 6 px spacing, scaling
  with the screen, the band colours and the strip at the gallery's right).
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/svx/source/inc/StylesPreviewWindow.hxx
@@ -21,7 +21,7 @@ Forwarded: not-needed
  
      void Paint(vcl::RenderContext& rRenderContext);
  
-+    // Wild OS: the style as a card, "Aa" in the style over its name, as in
++    // Loomra OS: the style as a card, "Aa" in the style over its name, as in
 +    // Word's gallery; the current style's card has an accent outline.
 +    static constexpr tools::Long CARD_WIDTH = 86;
 +    static constexpr tools::Long CARD_HEIGHT = 58;
@@ -35,7 +35,7 @@ Forwarded: not-needed
  
      StylePreviewList m_aDefaultStyles;
      StylePreviewList m_aAllStyles;
-+    // Wild OS: whether the gallery shows cards (everywhere but in
++    // Loomra OS: whether the gallery shows cards (everywhere but in
 +    // LibreOffice Online), and which card is drawn as the current one.
 +    bool m_bCards;
 +    int m_nCurrentCard = -1;
@@ -63,7 +63,7 @@ Forwarded: not-needed
 +
 +private:
 +    void ApplyCardsBackground();
-+    // Wild OS: the strip at the gallery's right with up, down and expand.
++    // Loomra OS: the strip at the gallery's right with up, down and expand.
 +    VclPtr<vcl::Window> m_xWildOSStrip;
 +    DECL_LINK(WildOSViewEvent, VclWindowEvent&, void);
  };
@@ -103,7 +103,7 @@ Forwarded: not-needed
 +#include <comphelper/dispatchcommand.hxx>
 +#include <basegfx/polygon/b2dpolygon.hxx>
 +
-+// Wild OS: the cards are the boards' pixels at 100 %; on a scaled screen
++// Loomra OS: the cards are the boards' pixels at 100 %; on a scaled screen
 +// (a 4K laptop at 250 %) they grow with everything else.
 +// The ribbon band's colour (the tab control's lcl_wildosBandColor): white
 +// 6 % over the window in dark mode, nearly white in light mode.
@@ -372,7 +372,7 @@ Forwarded: not-needed
      // When the document specifies a style pane filter, skip the hardcoded
      // default styles and let the filter control what is shown.
 -    if (aFilter.bValid)
-+    // Wild OS: the cards are the gallery's styles only; the document's own
++    // Loomra OS: the cards are the gallery's styles only; the document's own
 +    // stay in the Styles deck.
 +    if (aFilter.bValid && !m_bCards)
          m_aAllStyles.clear();
@@ -414,7 +414,7 @@ Forwarded: not-needed
  
 +namespace
 +{
-+// Wild OS: the thin strip at the gallery's right, as on the boards: up and
++// Loomra OS: the thin strip at the gallery's right, as on the boards: up and
 +// down, quiet while every style card is in view, and expand, which opens
 +// the Styles deck with all the document's styles.
 +class WildOSGalleryStrip final : public vcl::Window

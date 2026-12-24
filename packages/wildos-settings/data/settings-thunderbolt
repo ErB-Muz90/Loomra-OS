@@ -11,7 +11,7 @@
 #
 # Kicksecure's security-misc keeps the driver out with an install line in
 # /etc/modprobe.d/30_security-misc_disable.conf, against devices that read
-# memory directly. Wild OS keeps the IOMMU on, which walls each device off
+# memory directly. Loomra OS keeps the IOMMU on, which walls each device off
 # to the memory it was given, and boltd asks before a device is let in. The
 # first install line for a module wins and modprobe.d files are read in
 # name order, so this file only has to sort before security-misc's.
@@ -23,7 +23,7 @@ CONF=/etc/modprobe.d/29-wildos-thunderbolt.conf
 case "${1:-}" in
 on)
     printf '%s\n' \
-        '# Written by Wild OS Settings: Thunderbolt and USB4 turned on in' \
+        '# Written by Loomra OS Settings: Thunderbolt and USB4 turned on in' \
         '# Settings > Devices > Thunderbolt. Delete this file to turn them off.' \
         'install thunderbolt /sbin/modprobe --ignore-install thunderbolt $CMDLINE_OPTS' \
         > "$CONF.new"

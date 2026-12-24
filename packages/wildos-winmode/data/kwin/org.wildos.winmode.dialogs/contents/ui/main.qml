@@ -11,7 +11,7 @@ import org.kde.kwin as KWin
 // window's class is FreeRDP's "RAIL:<handle>" until Windows mode tags it
 // with its app a moment later.
 //
-// Wild OS's own client, wildos-rdp, ties each dialog to its owner window,
+// Loomra OS's own client, wildos-rdp, ties each dialog to its owner window,
 // so KWin keeps it above its app by itself; it names its windows (an app
 // id) and is left alone here. The guess pinned an app's own smaller windows
 // (a trading platform's bar and panels) above every other app.

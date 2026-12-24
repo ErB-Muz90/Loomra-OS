@@ -12,7 +12,7 @@ import unittest
 
 from winmode import setup
 
-# apt-get's own words, from a Debian 13 container with the Wild OS stable
+# apt-get's own words, from a Debian 13 container with the Loomra OS stable
 # repository and no trixie-backports.
 UNRESOLVABLE = """Reading package lists...
 Building dependency tree...

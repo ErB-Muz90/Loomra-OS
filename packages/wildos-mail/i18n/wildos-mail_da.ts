@@ -104,8 +104,8 @@
             <translation>Venter på, at du logger på</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Googles side nævner Evolution: det er den mailmotor, Wild OS Mail er bygget på. Mail beder om din mail og din kalender, og du kan trække dens adgang tilbage i din Google-konto.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Googles side nævner Evolution: det er den mailmotor, Loomra OS Mail er bygget på. Mail beder om din mail og din kalender, og du kan trække dens adgang tilbage i din Google-konto.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Vi har åbnet Microsofts logonside i din browser. Log på dér, giv adgang, og kom derefter tilbage hertil.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Mail beder om din mail, dine kalendere, kontakter og opgaver. Wild OS ser aldrig din adgangskode, og du kan trække Mails adgang tilbage i din Microsoft-konto.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Mail beder om din mail, dine kalendere, kontakter og opgaver. Loomra OS ser aldrig din adgangskode, og du kan trække Mails adgang tilbage i din Microsoft-konto.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Vi kunne ikke se det ud fra %1, så vælg en. Adresser, vi genkender, springer dette trin over og går direkte til login.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Du logger på via din udbyders egen side i et sikkert vindue, så Wild OS ser aldrig din adgangskode. Du kan til enhver tid fjerne adgangen.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Du logger på via din udbyders egen side i et sikkert vindue, så Loomra OS ser aldrig din adgangskode. Du kan til enhver tid fjerne adgangen.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Vi har åbnet Googles logonside i din browser. Log på dér, og giv adgang til dine kalendere og kontakter, og kom derefter tilbage hertil.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Din Google-adresse. Googles egen side åbnes i din browser, så du kan logge på. Wild OS ser aldrig din adgangskode.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Din Google-adresse. Googles egen side åbnes i din browser, så du kan logge på. Loomra OS ser aldrig din adgangskode.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>Mail kunne ikke starte denne konto. Luk Mail, og åbn det igen.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS Mail har brug for din adgangskode igen.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS Mail har brug for din adgangskode igen.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>Gemt i Udbakke. Den sendes, når du er online igen.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Tag din mail med til Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Tag din mail med til Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ blev læst %4.</translation>
             <translation>Signaturer for hver konto, og hvordan nye beskeder starter</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Flyt mail, kontakter og kalendere ind i og ud af Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Flyt mail, kontakter og kalendere ind i og ud af Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ blev læst %4.</translation>
             <translation>Tema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Mail kan forblive lys eller mørk, uanset hvad Wild OS bruger.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Mail kan forblive lys eller mørk, uanset hvad Loomra OS bruger.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Følg Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Følg Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

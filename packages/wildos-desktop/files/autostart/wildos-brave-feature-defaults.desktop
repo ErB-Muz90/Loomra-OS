@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS Brave defaults
+Name=Loomra OS Brave defaults
 Exec=/usr/libexec/wildos/brave-feature-defaults
 OnlyShowIn=KDE;
 NoDisplay=true

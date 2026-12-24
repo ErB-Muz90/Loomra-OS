@@ -13,7 +13,7 @@
         "License": "GPL-3.0-or-later",
         "Name": "Same app windows",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API": "javascript",
     "X-Plasma-MainScript": "code/main.js"

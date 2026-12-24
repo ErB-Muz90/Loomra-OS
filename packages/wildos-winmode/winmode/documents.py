@@ -68,7 +68,7 @@ def documents(windows, office=None, app_name=None):
     """[{app, document, unsaved: True|False|None, hwnd}] for the app windows
     open in Windows. windows: wild-guest's window list. office: wild-guest's
     Office documents, or None when Office could not be asked. app_name(image)
-    gives the name Wild OS shows for a program (its Start entry), or None."""
+    gives the name Loomra OS shows for a program (its Start entry), or None."""
     out = []
     office = office if isinstance(office, list) else None
     for w in windows or []:

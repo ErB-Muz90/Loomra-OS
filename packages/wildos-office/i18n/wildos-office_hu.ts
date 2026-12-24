@@ -67,8 +67,8 @@
             <translation>Egy üres szélesvásznú dia, cím beírására készen.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Egy üres A4-es oldal a Wild OS stílusaival.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Egy üres A4-es oldal a Loomra OS stílusaival.</translation>
         </message>
         <message>
             <source>Home</source>

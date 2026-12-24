@@ -148,8 +148,8 @@
             <translation>ไม่สำเร็จ ไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS เริ่มทำงานไม่สมบูรณ์</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS เริ่มทำงานไม่สมบูรณ์</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>ระบบหยุดทำงานสองครั้งขณะเริ่มต้น ซึ่งมักหมายความว่าการอัปเดตครั้งล่าสุดเข้ากันไม่ได้กับพีซีเครื่องนี้ ไฟล์ของคุณปลอดภัย</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>เลือกวิธีเริ่มต้น Wild OS ไฟล์ของคุณปลอดภัย</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>เลือกวิธีเริ่มต้น Loomra OS ไฟล์ของคุณปลอดภัย</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>ตัวเลือกเพิ่มเติม</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>เซฟโหมด รีเซ็ต Wild OS เครื่องมือซ่อมแซม รายงานปัญหา</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>เซฟโหมด รีเซ็ต Loomra OS เครื่องมือซ่อมแซม รายงานปัญหา</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>กำลังเริ่มในเซฟโหมด</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>รีเซ็ต Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>รีเซ็ต Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>สิ่งที่จะถูกลบ: ทุกอย่างในพีซีเครื่องนี้ ได้แก่ไฟล์ แอป บัญชี และโหมด Windows คุณจะเลือกรหัสผ่านดิสก์ใหม่และได้รับคีย์กู้คืนใหม่</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>ใช้เวลาประมาณ 15 นาที และพีซีจะรีสตาร์ตหนึ่งครั้ง ใช้สำเนา Wild OS ที่เก็บไว้ในพีซีเครื่องนี้ จึงใช้งานได้โดยไม่ต้องมีอินเทอร์เน็ต</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>ใช้เวลาประมาณ 15 นาที และพีซีจะรีสตาร์ตหนึ่งครั้ง ใช้สำเนา Loomra OS ที่เก็บไว้ในพีซีเครื่องนี้ จึงใช้งานได้โดยไม่ต้องมีอินเทอร์เน็ต</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>ไฟล์ทุกไฟล์ในพีซีเครื่องนี้จะถูกลบถาวร พีซีจะรีสตาร์ต แล้ว Wild OS จะตั้งค่าใหม่จากสำเนาที่เก็บไว้ในพีซีเครื่องนี้</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>ไฟล์ทุกไฟล์ในพีซีเครื่องนี้จะถูกลบถาวร พีซีจะรีสตาร์ต แล้ว Loomra OS จะตั้งค่าใหม่จากสำเนาที่เก็บไว้ในพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>ล้างข้อมูลทั้งดิสก์และตั้งค่าการเข้ารหัสใหม่ด้วยคีย์ใหม่ สำหรับตอนขายหรือมอบพีซีให้ผู้อื่น</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>ต้องมีหน่วยความจำอย่างน้อย 4 GB เนื่องจาก Wild OS ทำงานจากหน่วยความจำขณะที่ล้างข้อมูลดิสก์</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>ต้องมีหน่วยความจำอย่างน้อย 4 GB เนื่องจาก Loomra OS ทำงานจากหน่วยความจำขณะที่ล้างข้อมูลดิสก์</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>รีเซ็ต</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>เพื่อรีเซ็ต Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>เพื่อรีเซ็ต Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>กำลังรีเซ็ต Wild OS ใช้เวลาประมาณ 15 นาที</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>กำลังรีเซ็ต Loomra OS ใช้เวลาประมาณ 15 นาที</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>กลับไปที่ตัวเลือกการเริ่มต้นระบบ</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS กำลังทำงานจากหน่วยความจำ จึงล้างข้อมูลดิสก์ได้ จากนั้นตัวติดตั้งจะเปิดขึ้น: เลือกดิสก์ ตั้งรหัสผ่านดิสก์ใหม่ และจดคีย์กู้คืนใหม่ไว้ ไฟล์ทุกไฟล์ในพีซีเครื่องนี้จะถูกลบ</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS กำลังทำงานจากหน่วยความจำ จึงล้างข้อมูลดิสก์ได้ จากนั้นตัวติดตั้งจะเปิดขึ้น: เลือกดิสก์ ตั้งรหัสผ่านดิสก์ใหม่ และจดคีย์กู้คืนใหม่ไว้ ไฟล์ทุกไฟล์ในพีซีเครื่องนี้จะถูกลบ</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>ล้างข้อมูลดิสก์และตั้งค่า Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>ล้างข้อมูลดิสก์และตั้งค่า Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>ไม่ต้องลบอะไร</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>รีสตาร์ตและเริ่ม Wild OS ตามที่เป็นอยู่</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>รีสตาร์ตและเริ่ม Loomra OS ตามที่เป็นอยู่</translation>
         </message>
         <message>
             <source>English (UK)</source>

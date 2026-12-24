@@ -44,8 +44,8 @@ Item {
         : action === "windows-shutdown"
         ? qsTr("Shutting down Windows closes them, and changes that aren't saved are lost. Save your work in them first, or save Windows mode to disk instead, which keeps everything as it is.")
         : action === "signout"
-        ? qsTr("Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.")
-        : qsTr("Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.")
+        ? qsTr("Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.")
+        : qsTr("Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.")
     readonly property string title: qsTr("Your Windows apps are still open")
 
     width: 640
@@ -193,7 +193,7 @@ Item {
             UI.Label {
                 Layout.fillWidth: true
                 visible: card.seconds > 0
-                text: card.seconds === 1 ? qsTr("If you don't choose, Wild OS keeps your work in 1 second.") : qsTr("If you don't choose, Wild OS keeps your work in %1 seconds.").arg(card.seconds)
+                text: card.seconds === 1 ? qsTr("If you don't choose, Loomra OS keeps your work in 1 second.") : qsTr("If you don't choose, Loomra OS keeps your work in %1 seconds.").arg(card.seconds)
                 size: 12
                 color: UI.Style.inkMuted
             }

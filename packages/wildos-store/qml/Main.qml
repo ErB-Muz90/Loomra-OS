@@ -57,14 +57,14 @@ UI.AppWindow {
     deep: true
 
     readonly property var sections: ["discover", "wildos", "swap", "create", "work", "play", "develop", "categories", "windowsapps", "updates", "library", "settings"]
-    // Names other parts of Wild OS, the command line and D-Bus may still
+    // Names other parts of Loomra OS, the command line and D-Bus may still
     // use for the pages these replaced.
     readonly property var aliases: ({ home: "discover", installed: "library", windows: "swap" })
 
     function titleOf(entry) {
         switch (entry.page) {
         case "discover": return qsTr("Discover");
-        case "wildos": return "Wild OS";
+        case "wildos": return "Loomra OS";
         case "swap": return qsTr("Swap from Windows");
         case "create": return qsTr("Create");
         case "work": return qsTr("Work");
@@ -584,7 +584,7 @@ UI.AppWindow {
                 NavItem {
                     compact: root.navCompact && !root.navOpen
                     mark: true
-                    text: "Wild OS"
+                    text: "Loomra OS"
                     current: root.current.section === "wildos"
                     onClicked: root.open("wildos")
                 }
@@ -784,7 +784,7 @@ UI.AppWindow {
     UI.Dialog {
         id: removeDialog
         // Which copies to remove, when the app is on this PC more than once
-        // (the Wild OS version and the Flathub one, say). All are ticked to
+        // (the Loomra OS version and the Flathub one, say). All are ticked to
         // begin with.
         property var picked: []
         readonly property var copies: root.removing ? root.removing.installedCopies : []
@@ -793,7 +793,7 @@ UI.AppWindow {
             switch (copy) {
             case "flatpak": return qsTr("The Flathub version, installed for you");
             case "system": return qsTr("The Flathub version, installed for everyone on this PC");
-            default: return qsTr("The Wild OS version");
+            default: return qsTr("The Loomra OS version");
             }
         }
 
@@ -802,7 +802,7 @@ UI.AppWindow {
             ? qsTr("%1 is installed more than once. Pick which to uninstall. Your files stay where they are.").arg(root.removing.name)
             : copies.length === 1 && copies[0] === "flatpak"
             ? qsTr("Your files stay where they are. Its settings stay too, in case you install it again.")
-            : qsTr("Your files stay where they are. Wild OS will ask for the administrator password.")
+            : qsTr("Your files stay where they are. Loomra OS will ask for the administrator password.")
 
         Repeater {
             model: removeDialog.copies.length > 1 ? removeDialog.copies : []
@@ -821,7 +821,7 @@ UI.AppWindow {
         UI.Label {
             Layout.fillWidth: true
             visible: removeDialog.copies.length > 1 && removeDialog.picked.some(c => c !== "flatpak")
-            text: qsTr("Wild OS will ask for the administrator password.")
+            text: qsTr("Loomra OS will ask for the administrator password.")
             size: 13
             color: UI.Style.inkMuted
             wrapMode: Text.Wrap

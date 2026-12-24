@@ -4,14 +4,14 @@ wildos-office (0.1.21) trixie; urgency=medium
     chosen in Settings instead of always day first, with day names in the
     display language.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-office (0.1.20) trixie; urgency=medium
 
   * Table, Picture and Shape tabs only show while one is selected, in the
     accent colour; Save, Undo and Redo next to File.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:13:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:13:42 +0000
 
 wildos-office (0.1.19) trixie; urgency=medium
 
@@ -19,7 +19,7 @@ wildos-office (0.1.19) trixie; urgency=medium
     Home, right-click menus are shorter, recovery every three minutes,
     closer fonts for Aptos documents, one splash on opening.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-office (0.1.18) trixie; urgency=medium
 
@@ -27,7 +27,7 @@ wildos-office (0.1.18) trixie; urgency=medium
     Settings > Time and language when its LibreOffice language pack is
     installed, even with a regional format in another language.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:39 +0000
 
 wildos-office (0.1.17) trixie; urgency=medium
 
@@ -35,7 +35,7 @@ wildos-office (0.1.17) trixie; urgency=medium
     starts, instead of running on in the background.
   * The Slides templates are translated into every language.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 16:16:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 16:16:46 +0000
 
 wildos-office (0.1.16) trixie; urgency=medium
 
@@ -43,7 +43,7 @@ wildos-office (0.1.16) trixie; urgency=medium
     Lesson, Event and Quarterly review. Each has a title and section
     design and a content design, so slides you add match the rest.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 18:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 18:15:00 +0000
 
 wildos-office (0.1.15) trixie; urgency=medium
 
@@ -51,7 +51,7 @@ wildos-office (0.1.15) trixie; urgency=medium
     language, and in British or American English as the document's
     language says.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 18:30:00 +0000
 
 wildos-office (0.1.14) trixie; urgency=medium
 
@@ -61,28 +61,28 @@ wildos-office (0.1.14) trixie; urgency=medium
     shown), and pressing it again stops. Read aloud and Stop reading are
     on the right-click menu too.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 15:00:00 +0000
 
 wildos-office (0.1.13) trixie; urgency=medium
 
   * The Store pages for Write, Tables and Slides have a description and
     screenshots.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-office (0.1.12) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-office (0.1.11) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-office (0.1.10) trixie; urgency=medium
 
@@ -90,7 +90,7 @@ wildos-office (0.1.10) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-office (0.1.9) trixie; urgency=medium
 
@@ -98,7 +98,7 @@ wildos-office (0.1.9) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-office (0.1.8) trixie; urgency=medium
 
@@ -106,35 +106,35 @@ wildos-office (0.1.8) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-office (0.1.7) trixie; urgency=medium
 
   * In Write, Tables and Slides, a click of the mouse wheel starts
     scrolling by moving the mouse, instead of pasting.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
 
 wildos-office (0.1.6) trixie; urgency=medium
 
-  * Slides, for presentations: LibreOffice Impress with the Wild OS window,
+  * Slides, for presentations: LibreOffice Impress with the Loomra OS window,
     ribbon, start screen and splash. PowerPoint files open with it and save
     back as .pptx. It is its own package, wildos-slides, and a PC that
     already has Write and Tables gets it once.
-  * Ribbon buttons show their short Wild OS names (Picture, Shapes, Page
+  * Ribbon buttons show their short Loomra OS names (Picture, Shapes, Page
     break) with British English installed too: LibreOffice's own language
     pack was putting its names back.
   * Removing one of the three apps can no longer stop the others starting:
     each app's own LibreOffice settings now come with that app.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
 
 wildos-office (0.1.5) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-office (0.1.4) trixie; urgency=medium
 
@@ -142,14 +142,14 @@ wildos-office (0.1.4) trixie; urgency=medium
     wildos-tables, so either can be uninstalled and put back on its own.
     A PC updating from before gets both.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:28:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:28:50 +0000
 
 wildos-office (0.1.3) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-office (0.1.2) trixie; urgency=medium
 
@@ -163,14 +163,14 @@ wildos-office (0.1.2) trixie; urgency=medium
   * Ribbon icons follow the text colour instead of the accent.
   * File > Recent shows each file's app icon, folder and date, for Write
     and Tables files together.
-  * Save as, Save a copy, Open and Export use the Wild OS file dialog.
+  * Save as, Save a copy, Open and Export use the Loomra OS file dialog.
   * Print shows its preview on the left with the printer, copies, pages,
     sides and page set-up on the right, and the rest under More options.
   * Dialogs: 32 px buttons and fields, the main button filled with the
     accent, plain group headings and underline tabs.
   * Tables: Margins opens Page settings on the Page tab.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 16:59:02 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 16:59:02 +0000
 
 wildos-office (0.1.1) trixie; urgency=medium
 
@@ -178,12 +178,12 @@ wildos-office (0.1.1) trixie; urgency=medium
     12-hour or 24-hour clock chosen in Settings > Date and time, where
     they were always on the 24-hour clock.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-office (0.1.0) trixie; urgency=medium
 
-  * Write and Tables: LibreOffice Writer and Calc dressed as Wild OS apps,
-    with their own start screens, Wild OS ribbons and Word and Excel
+  * Write and Tables: LibreOffice Writer and Calc dressed as Loomra OS apps,
+    with their own start screens, Loomra OS ribbons and Word and Excel
     formats by default.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 10:00:00 +0000

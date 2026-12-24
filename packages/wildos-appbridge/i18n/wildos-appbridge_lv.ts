@@ -16,12 +16,12 @@
             <translation>Nepietiek brīvas vietas. Nepieciešami %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS nevarēja rakstīt mapē Applications jūsu mājas mapē.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS nevarēja rakstīt mapē Applications jūsu mājas mapē.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS nevarēja to pievienot izvēlnei Sākums.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS nevarēja to pievienot izvēlnei Sākums.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Šis fails nav Windows programma, vai arī tas ir bojāts. Pārbaudiet, no kurienes tas nāk, un lejupielādējiet to vēlreiz.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Šajā datorā ir Windows 11 Home, kurā Wild OS vēl nevar palaist Windows lietotnes. Microsoft jaunināšana uz Windows 11 Pro izmanto šī datora licenci, vai arī izmanto Wild OS versiju vai Office tīmeklī.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Šajā datorā ir Windows 11 Home, kurā Loomra OS vēl nevar palaist Windows lietotnes. Microsoft jaunināšana uz Windows 11 Pro izmanto šī datora licenci, vai arī izmanto Loomra OS versiju vai Office tīmeklī.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Var nedarboties nevainojami</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OS nedarbosies</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OS nedarbosies</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Vēl nav pārbaudīta</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS ir pārbaudījis šo lietotni</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS ir pārbaudījis šo lietotni</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Tā nevar darboties šajā datorā</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS vēl nav pārbaudījis šo lietotni</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS vēl nav pārbaudījis šo lietotni</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Instalējiet tikai lietotnes, kurām uzticaties</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 vislabāk darbojas kā Wild OS lietotne. Zvani, ekrāna kopīgošana un paziņojumi darbojas natīvi, un tā startē uzreiz bez Windows režīma.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 vislabāk darbojas kā Loomra OS lietotne. Zvani, ekrāna kopīgošana un paziņojumi darbojas natīvi, un tā startē uzreiz bez Windows režīma.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Instalēt %1 kā Wild OS lietotni (ieteicams)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Instalēt %1 kā Loomra OS lietotni (ieteicams)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 ir veidots cita veida procesoram, tāpēc tas nevar darboties šajā datorā. Tā vietā lejupielādējiet versiju ar atzīmi x86_64 vai amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Šis dators drošības nolūkos ir iestatīts tā, ka programmas nevar palaist no jūsu mājas mapes. Wild OS to neapies. Instalējiet lietotnes no Store vai jautājiet tam, kurš pārvalda šo datoru.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Šis dators drošības nolūkos ir iestatīts tā, ka programmas nevar palaist no jūsu mājas mapes. Loomra OS to neapies. Instalējiet lietotnes no Store vai jautājiet tam, kurš pārvalda šo datoru.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS password changes and wallet key for automatic sign-in
+Description=Loomra OS password changes and wallet key for automatic sign-in
 
 [Service]
 Type=dbus

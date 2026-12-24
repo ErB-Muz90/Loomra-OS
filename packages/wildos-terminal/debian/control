@@ -1,7 +1,7 @@
 Source: wildos-terminal
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -37,10 +37,10 @@ Recommends:
  wildos-branding,
 Provides:
  x-terminal-emulator,
-Description: Wild OS Terminal
- Terminal is the Wild OS command line app, laid out like Windows
+Description: Loomra OS Terminal
+ Terminal is the Loomra OS command line app, laid out like Windows
  Terminal: tabs in the title bar with a menu of profiles beside them,
- split panes, and settings that look and work like the rest of Wild OS.
+ split panes, and settings that look and work like the rest of Loomra OS.
  It opens with the Homebrew colour scheme (green on black) and Cascadia
- Mono, and also ships Wild OS, Campbell, One Half and Solarized schemes.
+ Mono, and also ships Loomra OS, Campbell, One Half and Solarized schemes.
  The terminal itself is QTermWidget, the emulator LXQt's terminal uses.

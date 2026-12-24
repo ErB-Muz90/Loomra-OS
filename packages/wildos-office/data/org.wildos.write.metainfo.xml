@@ -15,7 +15,7 @@
       Word files open in Write and save back as .docx unless you
       choose otherwise, so they still open in Word. It also saves
       OpenDocument, rich text and plain text, and exports PDFs. Write
-      is LibreOffice Writer with the Wild OS start screen, ribbon and
+      is LibreOffice Writer with the Loomra OS start screen, ribbon and
       defaults.
     </p>
   </description>
@@ -29,9 +29,9 @@
     <binary>wildos-write</binary>
   </provides>
   <pkgname>wildos-write</pkgname>
-  <url type="homepage">https://wildos.io</url>
+  <url type="homepage">https://github.com/ErB-Muz90/Loomra-OS</url>
   <developer id="io.wildos">
-    <name>Wild OS</name>
+    <name>Loomra OS</name>
   </developer>
   <screenshots>
     <screenshot type="default">

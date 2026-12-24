@@ -232,8 +232,8 @@ void enableTrayAddon(const QString &path)
     }
 }
 
-// Wild OS's Fcitx settings (no switching keys of its own, one state for every
-// window), for someone using a Wild OS typing method. Settings they already
+// Loomra OS's Fcitx settings (no switching keys of its own, one state for every
+// window), for someone using a Loomra OS typing method. Settings they already
 // have are left alone.
 void ensureConfig()
 {
@@ -368,7 +368,7 @@ void TypingFollower::sync()
     const bool wanted = !enginesWanted().isEmpty();
 
     const bool fcitx = kwinRunsFcitx();
-    // What was there before is only written when Wild OS hands typing to
+    // What was there before is only written when Loomra OS hands typing to
     // Fcitx, so Fcitx someone set up themselves is never taken away (it was,
     // from build 922, at every sign-in). KConfig leaves out an empty
     // InputMethodBefore (no input method before, the usual case), so the
@@ -439,7 +439,7 @@ void TypingFollower::giveBack()
 // The engines the list needs, in Fcitx's group beside whatever the person
 // has there, through Fcitx itself: it keeps its profile in memory and writes
 // it back when it stops, so a change to the file would be lost. Bamboo,
-// which Wild OS put there before Lotus, gives its place to Lotus.
+// which Loomra OS put there before Lotus, gives its place to Lotus.
 void TypingFollower::addEngines()
 {
     const QStringList engines = enginesWanted();
@@ -530,7 +530,7 @@ void TypingFollower::fcitxStarted()
 void TypingFollower::follow(uint index)
 {
     m_current = index;
-    // Someone with no Wild OS typing method runs Fcitx their own way. While
+    // Someone with no Loomra OS typing method runs Fcitx their own way. While
     // KWin starts Fcitx again, fcitxStarted follows the layout.
     if (m_restarting || enginesWanted().isEmpty() || !fcitxRunning()) {
         return;

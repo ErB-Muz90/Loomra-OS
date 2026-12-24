@@ -35,7 +35,7 @@ PageScroll {
                 title: qsTr("Windows app support")
                 description: WindowsApps.installed
                     ? qsTr("Runs Windows apps in a sandbox. Turn off to block every Windows app.")
-                    : qsTr("The part of Wild OS that runs Windows apps is not installed on this computer yet.")
+                    : qsTr("The part of Loomra OS that runs Windows apps is not installed on this computer yet.")
                 enabled: WindowsApps.installed
                 status: (WindowsApps.installed && WindowsApps.enabled) ? qsTr("On") : qsTr("Off")
 
@@ -163,7 +163,7 @@ PageScroll {
                     visible: WindowsApps.apps.length === 0 && page.windowsModeApps.length === 0
                     title: qsTr("No Windows apps yet")
                     description: WindowsApps.installed
-                        ? qsTr("Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.")
+                        ? qsTr("Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.")
                         : qsTr("Once Windows app support is installed, apps you set up appear here.")
                 }
             }

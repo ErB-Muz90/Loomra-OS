@@ -5,7 +5,7 @@ import WildOS.UI as UI
 
 // Accessibility > Slow and bounce keys: kaccessrc [Keyboard] SlowKeys and
 // BounceKeys with their delays, as kcm_access keeps them. KWin applies
-// bounce keys itself; slow keys come from the Wild OS KWin plugin
+// bounce keys itself; slow keys come from the Loomra OS KWin plugin
 // (wildos-shell), as KWin 6.3 has none of its own.
 PageScroll {
     id: page

@@ -2,7 +2,7 @@ import QtQuick
 import QtQuick.Effects
 import QtQuick.Templates as T
 
-// Wild OS menus: right-click menus everywhere, drop-down menus off command
+// Loomra OS menus: right-click menus everywhere, drop-down menus off command
 // bar buttons, the power and account menus. Drawn as the right-click menu
 // artboards draw every one of them (MenusShell.dc, MenusApps.dc): radius
 // 12, rgba(23,25,29,0.86), a 0.12 edge and Fluent's pop-up shadow, 6px of

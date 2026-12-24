@@ -2,7 +2,7 @@ pragma Singleton
 
 import QtQuick
 
-// Every Wild OS line icon on the design's 24px grid, as SVG path data: the
+// Every Loomra OS line icon on the design's 24px grid, as SVG path data: the
 // union of the sets in Files, Settings, Store, Welcome, App bridge and the
 // quick settings flyout. Where two packages drew the same name differently
 // the Files or Settings shape keeps the name and the other gets its own

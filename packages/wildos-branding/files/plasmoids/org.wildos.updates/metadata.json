@@ -1,6 +1,6 @@
 {
     "KPlugin": {
-        "Authors": [{ "Email": "dev@wildos.io", "Name": "Wild OS" }],
+        "Authors": [{ "Email": "dev@wildos.io", "Name": "Loomra OS" }],
         "Category": "System Information",
         "Description": "Shows whether updates are waiting, and installs them",
         "Icon": "system-software-update",
@@ -8,7 +8,7 @@
         "License": "GPL-3.0-or-later",
         "Name": "Updates",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "KPackageStructure": "Plasma/Applet",
     "X-Plasma-API-Minimum-Version": "6.0"

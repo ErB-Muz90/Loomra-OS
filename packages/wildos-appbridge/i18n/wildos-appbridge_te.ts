@@ -16,12 +16,12 @@
             <translation>తగినంత ఖాళీ స్థలం లేదు. దీనికి %1 MB కావాలి.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS మీ హోమ్ ఫోల్డర్‌లోని Applications ఫోల్డర్‌కు రాయలేకపోయింది.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS మీ హోమ్ ఫోల్డర్‌లోని Applications ఫోల్డర్‌కు రాయలేకపోయింది.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS దీన్ని ప్రారంభానికి జోడించలేకపోయింది.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS దీన్ని ప్రారంభానికి జోడించలేకపోయింది.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>ఈ ఫైల్ Windows ప్రోగ్రామ్ కాదు, లేదా ఇది పాడైంది. ఇది ఎక్కడినుండి వచ్చిందో చూసి, మళ్లీ డౌన్‌లోడ్ చేయండి.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>ఈ PCలో Windows 11 Home ఉంది, ఇది Wild OSలో ఇంకా Windows యాప్‌లను అమలు చేయలేదు. Microsoft యొక్క Windows 11 Proకి అప్‌గ్రేడ్ ఈ PC లైసెన్స్‌ను ఉపయోగిస్తుంది, లేదా Wild OS వెర్షన్‌ను లేదా వెబ్‌లో Officeను ఉపయోగించండి.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>ఈ PCలో Windows 11 Home ఉంది, ఇది Loomra OSలో ఇంకా Windows యాప్‌లను అమలు చేయలేదు. Microsoft యొక్క Windows 11 Proకి అప్‌గ్రేడ్ ఈ PC లైసెన్స్‌ను ఉపయోగిస్తుంది, లేదా Loomra OS వెర్షన్‌ను లేదా వెబ్‌లో Officeను ఉపయోగించండి.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>పూర్తిగా సరిగా నడవకపోవచ్చు</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OSలో నడవదు</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OSలో నడవదు</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>ఇంకా పరీక్షించలేదు</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS ఈ యాప్‌ను పరీక్షించింది</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS ఈ యాప్‌ను పరీక్షించింది</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>ఇది ఈ PCలో నడవదు</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS ఈ యాప్‌ను ఇంకా పరీక్షించలేదు</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS ఈ యాప్‌ను ఇంకా పరీక్షించలేదు</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>మీరు విశ్వసించే యాప్‌లను మాత్రమే ఇన్‌స్టాల్ చేయండి</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 Wild OS యాప్‌గా ఉత్తమంగా పని చేస్తుంది. కాల్స్, స్క్రీన్ షేరింగ్, నోటిఫికేషన్‌లు స్థానికంగా పని చేస్తాయి, Windows మోడ్ లేకుండానే ఇది వెంటనే ప్రారంభమవుతుంది.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 Loomra OS యాప్‌గా ఉత్తమంగా పని చేస్తుంది. కాల్స్, స్క్రీన్ షేరింగ్, నోటిఫికేషన్‌లు స్థానికంగా పని చేస్తాయి, Windows మోడ్ లేకుండానే ఇది వెంటనే ప్రారంభమవుతుంది.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1ను Wild OS యాప్‌గా ఇన్‌స్టాల్ చేయండి (సిఫార్సు చేయబడింది)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1ను Loomra OS యాప్‌గా ఇన్‌స్టాల్ చేయండి (సిఫార్సు చేయబడింది)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 వేరే రకమైన ప్రాసెసర్ కోసం తయారు చేయబడింది, కాబట్టి ఇది ఈ PCలో నడవదు. బదులుగా x86_64 లేదా amd64 అని గుర్తించిన వెర్షన్‌ను డౌన్‌లోడ్ చేయండి.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>భద్రతా సెట్టింగ్‌గా, మీ హోమ్ ఫోల్డర్ నుండి ప్రోగ్రామ్‌లు నడవకుండా ఈ PC సెటప్ చేయబడింది. Wild OS దీన్ని దాటవేయదు. Store నుండి యాప్‌లను ఇన్‌స్టాల్ చేయండి, లేదా ఈ PCని నిర్వహించే వారిని అడగండి.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>భద్రతా సెట్టింగ్‌గా, మీ హోమ్ ఫోల్డర్ నుండి ప్రోగ్రామ్‌లు నడవకుండా ఈ PC సెటప్ చేయబడింది. Loomra OS దీన్ని దాటవేయదు. Store నుండి యాప్‌లను ఇన్‌స్టాల్ చేయండి, లేదా ఈ PCని నిర్వహించే వారిని అడగండి.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

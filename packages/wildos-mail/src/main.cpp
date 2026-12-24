@@ -426,7 +426,7 @@ int runReminders(int argc, char *argv[])
 int runCalendar(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand open and save dialogs to the Wild OS file dialog.
+    // platform theme hand open and save dialogs to the Loomra OS file dialog.
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-mail"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
@@ -436,7 +436,7 @@ int runCalendar(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("org.wildos.calendar")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Calendar"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Calendar"));
     parser.addHelpOption();
     parser.addVersionOption();
     const QCommandLineOption event(QStringLiteral("event"), QStringLiteral("An event to open."), QStringLiteral("key"));
@@ -726,7 +726,7 @@ int main(int argc, char *argv[])
     }
 
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand open and save dialogs to the Wild OS file dialog.
+    // platform theme hand open and save dialogs to the Loomra OS file dialog.
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-mail"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
@@ -736,7 +736,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("org.wildos.mail")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Mail"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Mail"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("mailto"), QStringLiteral("A mailto: link to start a message from."));

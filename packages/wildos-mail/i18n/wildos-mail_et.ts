@@ -104,8 +104,8 @@
             <translation>Ootab sinu sisselogimist</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google'i leht nimetab Evolutioni: see on meilimootor, millele Wild OS-i Meil on ehitatud. Meil küsib juurdepääsu sinu meilile ja kalendrile ning selle juurdepääsu saad oma Google'i kontol tagasi võtta.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google'i leht nimetab Evolutioni: see on meilimootor, millele Loomra OS-i Meil on ehitatud. Meil küsib juurdepääsu sinu meilile ja kalendrile ning selle juurdepääsu saad oma Google'i kontol tagasi võtta.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Avasime Microsofti sisselogimislehe sinu brauseris. Logi seal sisse ja luba juurdepääs, siis tule siia tagasi.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Meil küsib juurdepääsu sinu meilile, kalendritele, kontaktidele ja ülesannetele. Wild OS ei näe kunagi sinu parooli ning Meili juurdepääsu saad oma Microsofti kontol tagasi võtta.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Meil küsib juurdepääsu sinu meilile, kalendritele, kontaktidele ja ülesannetele. Loomra OS ei näe kunagi sinu parooli ning Meili juurdepääsu saad oma Microsofti kontol tagasi võtta.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Me ei saanud seda aadressist %1 aru, seega vali ise. Tuntud aadresside puhul jäetakse see samm vahele ja minnakse otse sisselogimise juurde.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Logid sisse oma teenusepakkuja enda lehel turvalises aknas, nii et Wild OS ei näe kunagi sinu parooli. Saad juurdepääsu igal ajal eemaldada.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Logid sisse oma teenusepakkuja enda lehel turvalises aknas, nii et Loomra OS ei näe kunagi sinu parooli. Saad juurdepääsu igal ajal eemaldada.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Avasime Google'i sisselogimislehe sinu brauseris. Logi seal sisse ja luba juurdepääs oma kalendritele ja kontaktidele, siis tule siia tagasi.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Sinu Google'i aadress. Sisselogimiseks avaneb Google'i enda leht sinu brauseris; Wild OS ei näe kunagi sinu parooli.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Sinu Google'i aadress. Sisselogimiseks avaneb Google'i enda leht sinu brauseris; Loomra OS ei näe kunagi sinu parooli.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>Meil ei saanud seda kontot käivitada. Sulge Meil ja ava see uuesti.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS-i Meil vajab uuesti sinu parooli.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS-i Meil vajab uuesti sinu parooli.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>Salvestatud kausta Saatmiseks. See läheb, kui oled uuesti võrgus.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Too oma meil Wild OS-i</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Too oma meil Loomra OS-i</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ on loetud %4.</translation>
             <translation>Iga konto allkirjad ja see, kuidas uued kirjad algavad</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Too meil, kontaktid ja kalendrid Wild OS-i ning vii need sealt välja</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Too meil, kontaktid ja kalendrid Loomra OS-i ning vii need sealt välja</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ on loetud %4.</translation>
             <translation>Teema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Meil võib jääda heledaks või tumedaks, olenemata Wild OS-i teemast.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Meil võib jääda heledaks või tumedaks, olenemata Loomra OS-i teemast.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Järgi Wild OS-i</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Järgi Loomra OS-i</translation>
         </message>
         <message>
             <source>Light</source>

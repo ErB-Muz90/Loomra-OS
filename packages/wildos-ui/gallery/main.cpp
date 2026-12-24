@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-ui-gallery"));
-    app.setApplicationDisplayName(QStringLiteral("Wild OS controls"));
+    app.setApplicationDisplayName(QStringLiteral("Loomra OS controls"));
     app.setDesktopFileName(QStringLiteral("org.wildos.uigallery"));
 
     QCommandLineParser parser;

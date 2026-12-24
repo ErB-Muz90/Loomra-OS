@@ -482,7 +482,7 @@ bool NoteDocument::exportPdf(const QUrl &url)
     {
         QPdfWriter writer(&file);
         writer.setTitle(title());
-        writer.setCreator(QStringLiteral("Wild OS Notes"));
+        writer.setCreator(QStringLiteral("Loomra OS Notes"));
         // The paper chosen in Settings > Language and region.
         writer.setPageSize(QPageSize(RegionLocale::letterPaper() ? QPageSize::Letter : QPageSize::A4));
         QTextDocument out;

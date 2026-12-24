@@ -30,7 +30,7 @@ StepPage {
 
     gap: 18
     title: qsTr("Create your account")
-    subtitle: qsTr("This account lives on this computer only. Wild OS never asks you to sign in online.")
+    subtitle: qsTr("This account lives on this computer only. Loomra OS never asks you to sign in online.")
     note: state === "failed" ? FirstBoot.error
         : working ? qsTr("Creating your account.")
         : hintBad ? qsTr("The hint can't contain the password itself.")

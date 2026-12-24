@@ -246,7 +246,7 @@ public:
     Q_INVOKABLE bool hasCategory(const QString &key, const QString &name) const;
     // The keyword a category is stored as on the message. IMAP keywords are
     // plain ASCII words, so other names are written as a hex form that only
-    // Wild OS reads back.
+    // Loomra OS reads back.
     static QString keywordFor(const QString &name);
 
     // Replaces every row; keeps the view where it was when the same rows

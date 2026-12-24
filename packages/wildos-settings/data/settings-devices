@@ -19,7 +19,7 @@ no requests: it writes one JSON object and exits.
                someone, with the file that does it.
 
 Only reads. The kernel log, the drives' health logs and the kernel's module
-list (/usr/lib/modules is root's alone on Wild OS) all need root, which is
+list (/usr/lib/modules is root's alone on Loomra OS) all need root, which is
 why Settings doesn't do this itself.
 """
 
@@ -150,7 +150,7 @@ def module_rules():
             files[os.path.basename(path)] = path
     security, blacklisted = {}, {}
     # modprobe reads these in name order and keeps the first install line
-    # for a module, so a Wild OS file sorting before security-misc's turns
+    # for a module, so a Loomra OS file sorting before security-misc's turns
     # a driver back on.
     installed = set()
     for name in sorted(files):

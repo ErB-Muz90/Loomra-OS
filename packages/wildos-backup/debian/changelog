@@ -4,32 +4,32 @@ wildos-backup (0.1.19) trixie; urgency=medium
     its date order, and the schedule's days start on the regional format's
     first day of the week.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-backup (0.1.18) trixie; urgency=medium
 
   * Network drives mounted in the Home folder are left out of backups and
     of the size count: their files live on the NAS, not on this PC.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 15:19:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 15:19:58 +0000
 
 wildos-backup (0.1.17) trixie; urgency=medium
 
   * Opens straight into its window; the sidebar selection slides.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-backup (0.1.16) trixie; urgency=medium
 
   * Translations for the new wording in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
 
 wildos-backup (0.1.15) trixie; urgency=medium
 
   * Files and Settings can read earlier versions from the backup drive.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
 
 wildos-backup (0.1.14) trixie; urgency=medium
 
@@ -37,13 +37,13 @@ wildos-backup (0.1.14) trixie; urgency=medium
     for the list in Settings.
   * Backup fits half a small screen: the side column folds to its icons and the pages stack their cards.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-backup (0.1.13) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-backup (0.1.12) trixie; urgency=medium
 
@@ -53,27 +53,27 @@ wildos-backup (0.1.12) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-backup (0.1.11) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-backup (0.1.10) trixie; urgency=medium
 
   * No longer crashes when closed while a dialog is still open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
 
 wildos-backup (0.1.9) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-backup (0.1.8) trixie; urgency=medium
 
@@ -81,7 +81,7 @@ wildos-backup (0.1.8) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-backup (0.1.7) trixie; urgency=medium
 
@@ -89,7 +89,7 @@ wildos-backup (0.1.7) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-backup (0.1.6) trixie; urgency=medium
 
@@ -97,47 +97,47 @@ wildos-backup (0.1.6) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-backup (0.1.5) trixie; urgency=medium
 
   * The eye button on password boxes shows the password again.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:15:00 +0000
 
 wildos-backup (0.1.4) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-backup (0.1.3) trixie; urgency=medium
 
   * Backup's password boxes take only what is typed: nothing can be
     pasted into them.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
 
 wildos-backup (0.1.2) trixie; urgency=medium
 
   * The backup password can be copied from a right-click menu.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-backup (0.1.1) trixie; urgency=medium
 
   * Drives plugged in lists every drive you plug in. One Backup can't use
-    is greyed and says why: a Wild OS installer stick, a disc image,
+    is greyed and says why: a Loomra OS installer stick, a disc image,
     read-only, too small, a filesystem Backup can't write to, or locked.
     Format this drive is offered where formatting would fix it.
   * Backup no longer waits for a drive when the one plugged in can't be
     used: it says no drive here can hold backups yet.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:49:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:49:40 +0000
 
 wildos-backup (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 02:00:00 +0000

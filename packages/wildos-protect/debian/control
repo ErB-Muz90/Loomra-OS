@@ -1,7 +1,7 @@
 Source: wildos-protect
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
 Standards-Version: 4.7.0
@@ -25,7 +25,7 @@ Depends:
  libfido2-1,
  fido2-tools,
  mokutil,
-Description: Protect this PC: disk unlock, lockdown and cold sleep for Wild OS
+Description: Protect this PC: disk unlock, lockdown and cold sleep for Loomra OS
  The root service behind Settings > Privacy and security > Protect this
  PC. It reads how this PC is protected, adds TPM plus PIN and YubiKey
  plus PIN as ways to open the disk, checks and replaces the recovery key,

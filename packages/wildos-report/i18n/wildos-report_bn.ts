@@ -308,8 +308,8 @@
             <translation>প্রস্তাবিত</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>আপনার শিরোনাম ও বিবরণ পূরণ করা Wild OS ইস্যু পৃষ্ঠা খোলে। রিপোর্ট ডাউনলোডে সংরক্ষিত হয়, টেনে আনার জন্য তৈরি। একটি বিনামূল্যের GitHub অ্যাকাউন্ট লাগবে।</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>আপনার শিরোনাম ও বিবরণ পূরণ করা Loomra OS ইস্যু পৃষ্ঠা খোলে। রিপোর্ট ডাউনলোডে সংরক্ষিত হয়, টেনে আনার জন্য তৈরি। একটি বিনামূল্যের GitHub অ্যাকাউন্ট লাগবে।</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>শুধু বিবরণ কপি করুন</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>শুধু আপনার লেখা এবং Wild OS সংস্করণ। কোনো লগ বা এই পিসির তথ্য নেই।</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>শুধু আপনার লেখা এবং Loomra OS সংস্করণ। কোনো লগ বা এই পিসির তথ্য নেই।</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>কী হয়েছিল?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OS-এর কোন অংশ?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OS-এর কোন অংশ?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>এই পিসি সম্পর্কে</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS সংস্করণ, পিসির মডেল, গ্রাফিক্স ও মেমরি</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS সংস্করণ, পিসির মডেল, গ্রাফিক্স ও মেমরি</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, পিসির মডেল, গ্রাফিক্স ও মেমরি</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, পিসির মডেল, গ্রাফিক্স ও মেমরি</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

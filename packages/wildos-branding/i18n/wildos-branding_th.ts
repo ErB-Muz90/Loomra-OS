@@ -1275,8 +1275,8 @@
             <translation>แถบหน้าต่างแบบเลื่อน</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>ยินดีต้อนรับสู่ Wild OS มีการอัปเดตออกมาหลังจากที่สร้างสำเนานี้ จึงควรติดตั้งตอนนี้ คุณยังทำได้ภายหลังจากไอคอนนี้</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>ยินดีต้อนรับสู่ Loomra OS มีการอัปเดตออกมาหลังจากที่สร้างสำเนานี้ จึงควรติดตั้งตอนนี้ คุณยังทำได้ภายหลังจากไอคอนนี้</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%1 จาก %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>หน่วยความจำที่ไม่ได้ใช้จะคืนให้ Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>หน่วยความจำที่ไม่ได้ใช้จะคืนให้ Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>กำลังเตรียม Windows แอปของคุณจะเปิดทันทีที่พร้อม</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>กำลังติดตั้งการอัปเดต Windows และ Office ที่ Wild OS ทดสอบแล้ว แอปของคุณจะเปิดตามปกติเมื่อเสร็จ</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>กำลังติดตั้งการอัปเดต Windows และ Office ที่ Loomra OS ทดสอบแล้ว แอปของคุณจะเปิดตามปกติเมื่อเสร็จ</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>อุปกรณ์ USB ที่ถูกบล็อก</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS จะระงับอุปกรณ์ USB ใหม่ไว้จนกว่าคุณจะบอกว่าใช้ได้ อนุญาตเฉพาะอุปกรณ์ที่คุณรู้จัก</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS จะระงับอุปกรณ์ USB ใหม่ไว้จนกว่าคุณจะบอกว่าใช้ได้ อนุญาตเฉพาะอุปกรณ์ที่คุณรู้จัก</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>คุณใช้เวอร์ชันล่าสุดแล้ว</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>การอัปเดตจะเริ่มเมื่อติดตั้ง Wild OS แล้ว</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>การอัปเดตจะเริ่มเมื่อติดตั้ง Loomra OS แล้ว</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4579,8 +4579,8 @@
             <translation>เริ่มระบบใหม่เพื่ออัปเดตให้เสร็จ</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS เป็นเวอร์ชันล่าสุดแล้ว</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS เป็นเวอร์ชันล่าสุดแล้ว</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4591,8 +4591,8 @@
             <translation>ยังไม่ได้ตรวจหาการอัปเดต</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS จะอัปเดตตัวเองให้เป็นปัจจุบันเมื่ออยู่ในคอมพิวเตอร์ของคุณ</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS จะอัปเดตตัวเองให้เป็นปัจจุบันเมื่ออยู่ในคอมพิวเตอร์ของคุณ</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>หยุดการอัปเดตชั่วคราวอยู่</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>การอัปเดต Wild OS จะติดตั้งเอง คุณทำงานต่อได้เลย</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>การอัปเดต Loomra OS จะติดตั้งเอง คุณทำงานต่อได้เลย</translation>
         </message>
         <message>
             <source>Main and side</source>

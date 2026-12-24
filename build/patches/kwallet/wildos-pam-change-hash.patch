@@ -1,4 +1,4 @@
-Description: Wild OS: change a wallet's PAM key without a dialog
+Description: Loomra OS: change a wallet's PAM key without a dialog
  pam_kwallet opens the wallet with a key made from the sign-in password,
  but does nothing when the password changes, so after a change the wallet
  never opens at sign-in again and the first app that needs a secret gets
@@ -6,8 +6,8 @@ Description: Wild OS: change a wallet's PAM key without a dialog
  a dialog. pamChangeHash re-encrypts the wallet from the key made from the
  old password to the key made from the new one, both made the way
  pam_kwallet makes them, and refuses if the old key does not open it.
- Wild OS Settings calls it after changing the account's password.
-Author: Wild OS Developers <dev@wildos.io>
+ Loomra OS Settings calls it after changing the account's password.
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 diff -ru a/src/api/KWallet/org.kde.KWallet.nodeprecated.xml b/src/api/KWallet/org.kde.KWallet.nodeprecated.xml

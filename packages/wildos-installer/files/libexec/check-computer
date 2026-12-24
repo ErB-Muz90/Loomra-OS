@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Checks this computer before Wild OS is installed, for the installer's
+"""Checks this computer before Loomra OS is installed, for the installer's
 "Before we start" page. Prints one JSON object:
 
   {"checks": [{"id", "status", "title", "detail", "steps", "help"}...],
@@ -160,7 +160,7 @@ def main():
         checks.append({
             "id": "bitlocker", "status": "warn",
             "title": "Windows is using BitLocker",
-            "detail": "BitLocker is Windows' own drive encryption. To make room for Wild OS we need to "
+            "detail": "BitLocker is Windows' own drive encryption. To make room for Loomra OS we need to "
                       "resize the Windows drive, which BitLocker blocks. Pause it in Windows for one "
                       "restart; Windows switches it back on afterwards.",
             "steps": ["Restart into Windows and open Settings",
@@ -197,12 +197,12 @@ def main():
         free = ntfs_free(windows["name"])
         if free is not None and free >= NEEDED + MARGIN:
             checks.append({"id": "space", "status": "ok", "title": "Enough space",
-                           "detail": "%s free on Windows (C:). Wild OS needs 40 GB." % gb(free)})
+                           "detail": "%s free on Windows (C:). Loomra OS needs 40 GB." % gb(free)})
         elif free is not None:
             blocked = blocked or "space"
             checks.append({
                 "id": "space", "status": "warn", "title": "Windows (C:) is nearly full",
-                "detail": "Windows has %s free. Wild OS needs 40 GB of it to sit alongside Windows." % gb(free),
+                "detail": "Windows has %s free. Loomra OS needs 40 GB of it to sit alongside Windows." % gb(free),
                 "steps": ["In Windows, open Settings, then System, then Storage",
                           "Use Cleanup recommendations, or move big files to another drive",
                           "Restart into this installer when there is 45 GB free"],
@@ -211,28 +211,28 @@ def main():
         biggest = max((int(d.get("size") or 0) for d in disks), default=0)
         if biggest >= NEEDED:
             checks.append({"id": "space", "status": "ok", "title": "Enough space",
-                           "detail": "Your %s disk has room. Wild OS needs 40 GB." % gb(biggest)})
+                           "detail": "Your %s disk has room. Loomra OS needs 40 GB." % gb(biggest)})
         else:
             checks.append({"id": "space", "status": "warn", "title": "Not enough space",
-                           "detail": "Wild OS needs a disk of at least 40 GB. The biggest one here has %s."
+                           "detail": "Loomra OS needs a disk of at least 40 GB. The biggest one here has %s."
                                      % gb(biggest),
                            "steps": [], "help": "space"})
 
     sb = secure_boot()
     if sb is True:
         checks.append({"id": "secureboot", "status": "ok", "title": "Secure Boot is on",
-                       "detail": "Wild OS works with Secure Boot, so you can leave it on."})
+                       "detail": "Loomra OS works with Secure Boot, so you can leave it on."})
     elif sb is False:
         checks.append({"id": "secureboot", "status": "info", "title": "Secure Boot is off",
-                       "detail": "Wild OS works either way. You don't need to change it."})
+                       "detail": "Loomra OS works either way. You don't need to change it."})
     else:
         checks.append({"id": "secureboot", "status": "info", "title": "This computer starts in legacy BIOS mode",
-                       "detail": "Wild OS installs this way too. There is nothing to change."})
+                       "detail": "Loomra OS installs this way too. There is nothing to change."})
 
     if power() == "battery":
         checks.append({"id": "power", "status": "warn", "title": "Running on battery",
                        "detail": "Plug the computer in before you install. If the battery runs out "
-                                 "halfway, Wild OS will not start.",
+                                 "halfway, Loomra OS will not start.",
                        "steps": [], "help": ""})
     else:
         checks.append({"id": "power", "status": "ok", "title": "Plugged in",

@@ -4,7 +4,7 @@ import WildOS.UI as UI
 
 // What one protection means on this computer and the one thing that can be
 // done about it, opened from its tile on Privacy and security or its chip on
-// Home. Where Wild OS cannot fix something itself, the text says how.
+// Home. Where Loomra OS cannot fix something itself, the text says how.
 UI.Dialog {
     id: dialog
 

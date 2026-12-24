@@ -1,4 +1,4 @@
-/* Wild OS installer footer: a note on the left, the step's buttons on the
+/* Loomra OS installer footer: a note on the left, the step's buttons on the
  * right. Leaving is in the sidebar ("Close the installer").
  *
  * Step indexes follow the sequence in settings.conf, as in the sidebar.

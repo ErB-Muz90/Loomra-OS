@@ -1,25 +1,25 @@
 wildos-recovery (0.1.20) trixie; urgency=medium
 
   * After going back to a restore point, updates install again as soon as
-    a newer Wild OS build is out, instead of failing for two weeks.
+    a newer Loomra OS build is out, instead of failing for two weeks.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 19:09:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 19:09:07 +0000
 
 wildos-recovery (0.1.19) trixie; urgency=medium
 
-  * If the start-up menu is ever found missing or empty, Wild OS writes it
+  * If the start-up menu is ever found missing or empty, Loomra OS writes it
     again at the next start, so the PC doesn't depend on the backup copy
     GRUB fell back to.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 12:00:00 +0000
 
 wildos-recovery (0.1.18) trixie; urgency=medium
 
-  * Rewind: Wild OS keeps earlier versions of your files on this PC,
+  * Rewind: Loomra OS keeps earlier versions of your files on this PC,
     saved each hour that something changed, thinned out with age and kept
     within the space set in Settings > System > Backup and Rewind.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
 
 wildos-recovery (0.1.17) trixie; urgency=medium
 
@@ -27,7 +27,7 @@ wildos-recovery (0.1.17) trixie; urgency=medium
     than after every one, and the file details measuring reads are let go
     straight after. They stayed in memory, 150 to 200 MB shown as in use.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 23:00:00 +0000
 
 wildos-recovery (0.1.16) trixie; urgency=medium
 
@@ -36,14 +36,14 @@ wildos-recovery (0.1.16) trixie; urgency=medium
     downloading the 2 GB release, and tried again the next day. A download
     cut short now carries on from where it stopped.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 22:30:00 +0000
 
 wildos-recovery (0.1.15) trixie; urgency=medium
 
   * Tidying restore points after an update no longer leaves close to a
     gigabyte of memory counted as used.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:15:13 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:15:13 +0000
 
 wildos-recovery (0.1.14) trixie; urgency=medium
 
@@ -51,7 +51,7 @@ wildos-recovery (0.1.14) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-recovery (0.1.13) trixie; urgency=medium
 
@@ -59,7 +59,7 @@ wildos-recovery (0.1.13) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-recovery (0.1.12) trixie; urgency=medium
 
@@ -67,13 +67,13 @@ wildos-recovery (0.1.12) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-recovery (0.1.11) trixie; urgency=medium
 
   * Restore points can be started from the start-up manager.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 16:00:00 +0000
 
 wildos-recovery (0.1.10) trixie; urgency=medium
 
@@ -85,7 +85,7 @@ wildos-recovery (0.1.10) trixie; urgency=medium
     it was meant to. Before, it ran read-only and parts of the desktop
     could not save anything.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:20:00 +0000
 
 wildos-recovery (0.1.9) trixie; urgency=medium
 
@@ -93,64 +93,64 @@ wildos-recovery (0.1.9) trixie; urgency=medium
     that rewrite them in small pieces slow: SQLite's large jobs take about
     half as long.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 18:33:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 18:33:12 +0000
 
 wildos-recovery (0.1.8) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-recovery (0.1.7) trixie; urgency=medium
 
   * The disk password box takes only what is typed: nothing can be pasted
     into it.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
 
 wildos-recovery (0.1.6) trixie; urgency=medium
 
   * When a new kernel can't reach the desktop, the next start uses the
     last one that could, and stays on it until a newer one arrives.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:52:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:52:35 +0000
 
 wildos-recovery (0.1.5) trixie; urgency=medium
 
-  * Going back to a restore point or resetting Wild OS keeps Settings >
+  * Going back to a restore point or resetting Loomra OS keeps Settings >
     System > History as it is.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 15:37:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 15:37:21 +0000
 
 wildos-recovery (0.1.4) trixie; urgency=medium
 
   * The reset copy downloads a release once, not after every start-up, when
     its files do not verify, and its copying no longer crowds out open apps.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 21:14:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 21:14:46 +0000
 
 wildos-recovery (0.1.3) trixie; urgency=medium
 
   * Going back to a restore point keeps Steam's controller support as it
     is now, with the Steam and 32-bit apps choice.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:11:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:11:45 +0000
 
 wildos-recovery (0.1.2) trixie; urgency=medium
 
   * Going back to a restore point keeps the Steam and 32-bit apps choice
     as it is now, like the hyper-threading one.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 14:00:00 +0000
 
 wildos-recovery (0.1.1) trixie; urgency=medium
 
-  * Reset Wild OS is on. Keep my files ends at the sign-in screen with your
+  * Reset Loomra OS is on. Keep my files ends at the sign-in screen with your
     account, password and files. The start-up files it made could not
     unlock the disk, so the PC stopped at a black screen.
   * Remove everything is on, in Settings and in start-up recovery. It wipes
-    the disk from a copy of Wild OS in memory and opens the installer,
+    the disk from a copy of Loomra OS in memory and opens the installer,
     and the new install keeps start-up recovery.
   * After a reset, start-up recovery and the restore points stay in the
     start-up menu.
@@ -159,7 +159,7 @@ wildos-recovery (0.1.1) trixie; urgency=medium
   * Repair start-up checks that the PC can start from what it made.
   * Choose an earlier version reads right with one restore point.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:00:00 +0000
 
 wildos-recovery (0.1.0) trixie; urgency=medium
 
@@ -174,6 +174,6 @@ wildos-recovery (0.1.0) trixie; urgency=medium
     desktop, or with Shift held: start or restore the earlier version, try
     again, safe mode, reset, repair tools and report a problem.
   * A signed copy of the release is kept on the PC for start-up recovery
-    and, in an update, Reset Wild OS.
+    and, in an update, Reset Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000

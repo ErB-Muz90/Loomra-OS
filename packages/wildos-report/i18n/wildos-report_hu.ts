@@ -308,8 +308,8 @@
             <translation>Ajánlott</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Megnyitja a Wild OS hibajegyoldalát a kitöltött címmel és leírással. A jelentés a Letöltések mappába kerül, készen a behúzásra. Ingyenes GitHub-fiók szükséges.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Megnyitja a Loomra OS hibajegyoldalát a kitöltött címmel és leírással. A jelentés a Letöltések mappába kerül, készen a behúzásra. Ingyenes GitHub-fiók szükséges.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Csak a leírás másolása</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Csak a saját szavai és a Wild OS verziója. Nincsenek naplók vagy adatok a számítógépről.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Csak a saját szavai és a Loomra OS verziója. Nincsenek naplók vagy adatok a számítógépről.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Mi történt?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>A Wild OS melyik részéről van szó?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>A Loomra OS melyik részéről van szó?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>A számítógépről</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>A Wild OS verziója, a számítógép típusa, grafikája és memóriája</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>A Loomra OS verziója, a számítógép típusa, grafikája és memóriája</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, a számítógép típusa, grafikája és memóriája</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, a számítógép típusa, grafikája és memóriája</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

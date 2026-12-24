@@ -1433,8 +1433,8 @@
             <translation>Název</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Notebook s Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Notebook s Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Uložit do mé klíčenky</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Vaše klíčenka je zamčená heslem k Wild OS, takže uložená hesla lze přečíst jen během vašeho přihlášení. Nic se neuloží, dokud to Windows nepřijmou.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Vaše klíčenka je zamčená heslem k Loomra OS, takže uložená hesla lze přečíst jen během vašeho přihlášení. Nic se neuloží, dokud to Windows nepřijmou.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Uložit do mé klíčenky</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Vaše klíčenka je zamčená heslem k Wild OS, takže uložená hesla lze přečíst jen během vašeho přihlášení. Nic se neuloží, dokud to server nepřijme.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Vaše klíčenka je zamčená heslem k Loomra OS, takže uložená hesla lze přečíst jen během vašeho přihlášení. Nic se neuloží, dokud to server nepřijme.</translation>
         </message>
         <message>
             <source>Cancel</source>

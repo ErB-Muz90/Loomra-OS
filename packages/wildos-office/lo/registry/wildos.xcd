@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Wild OS defaults for Write, Tables and Slides. A bundled layer: everything here
+<!-- Loomra OS defaults for Write, Tables and Slides. A bundled layer: everything here
      is a default the user can still change in Tools > Options. Only what
      LibreOffice's core defines belongs here. An app's default format,
      template and shortcuts sit in wildos-write.xcd, wildos-tables.xcd and
@@ -209,7 +209,7 @@
     </node>
   </oor:component-data>
 
-  <!-- Icons drawn for Wild OS. They start in the dark theme's light strokes,
+  <!-- Icons drawn for Loomra OS. They start in the dark theme's light strokes,
        and the WildOSOffice.Icons macro swaps to the light theme's set when
        a document window gains focus under light colours. -->
   <oor:component-data oor:package="org.openoffice.Office" oor:name="Common">
@@ -227,7 +227,7 @@
     </node>
   </oor:component-data>
 
-  <!-- The Wild OS ribbon is the only notebookbar offered. LibreOffice's own
+  <!-- The Loomra OS ribbon is the only notebookbar offered. LibreOffice's own
        variants stay installed but only show in experimental mode, so the
        Toolbar Layout menu lists just the ribbon and the classic menus. -->
   <oor:component-data oor:package="org.openoffice.Office.UI" oor:name="ToolbarMode">
@@ -239,7 +239,7 @@
         <prop oor:name="Active"><value>notebookbar_wildos.ui</value></prop>
         <node oor:name="Modes">
           <node oor:name="WildOS" oor:op="replace">
-            <prop oor:name="Label"><value xml:lang="en-US">Wild OS ribbon</value></prop>
+            <prop oor:name="Label"><value xml:lang="en-US">Loomra OS ribbon</value></prop>
             <prop oor:name="CommandArg"><value>notebookbar_wildos.ui</value></prop>
             <prop oor:name="MenuPosition"><value>0</value></prop>
             <prop oor:name="IsExperimental"><value>false</value></prop>
@@ -267,7 +267,7 @@
         <prop oor:name="Active"><value>notebookbar_wildos.ui</value></prop>
         <node oor:name="Modes">
           <node oor:name="WildOS" oor:op="replace">
-            <prop oor:name="Label"><value xml:lang="en-US">Wild OS ribbon</value></prop>
+            <prop oor:name="Label"><value xml:lang="en-US">Loomra OS ribbon</value></prop>
             <prop oor:name="CommandArg"><value>notebookbar_wildos.ui</value></prop>
             <prop oor:name="MenuPosition"><value>0</value></prop>
             <prop oor:name="IsExperimental"><value>false</value></prop>
@@ -294,7 +294,7 @@
         <prop oor:name="Active"><value>notebookbar_wildos.ui</value></prop>
         <node oor:name="Modes">
           <node oor:name="WildOS" oor:op="replace">
-            <prop oor:name="Label"><value xml:lang="en-US">Wild OS ribbon</value></prop>
+            <prop oor:name="Label"><value xml:lang="en-US">Loomra OS ribbon</value></prop>
             <prop oor:name="CommandArg"><value>notebookbar_wildos.ui</value></prop>
             <prop oor:name="MenuPosition"><value>0</value></prop>
             <prop oor:name="IsExperimental"><value>false</value></prop>

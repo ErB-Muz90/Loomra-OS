@@ -14,7 +14,7 @@
 // Its own are what a newly added desktop starts with (each host then keeps
 // its own choice) and whether ssh keeps an idle connection open.
 //
-// Its terminal has no settings of its own: it reads the ones Wild OS
+// Its terminal has no settings of its own: it reads the ones Loomra OS
 // Terminal saves (wildosterminalrc) and follows them as they change, so a
 // colour scheme, font or copy and paste habit chosen once holds in both. A
 // setting nobody has changed is not in that file, and Remote then keeps

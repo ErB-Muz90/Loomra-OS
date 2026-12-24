@@ -1,4 +1,4 @@
-# What Wild OS builds OpenBangla's Fcitx 5 engine from: the develop branch
+# What Loomra OS builds OpenBangla's Fcitx 5 engine from: the develop branch
 # (master has no Fcitx 5 support yet) and its two submodules, each as a
 # tarball checked against its SHA-256. name, version, URL, SHA-256.
 openbangla 3.0.0~git20261017 https://github.com/OpenBangla/OpenBangla-Keyboard/archive/eea66aff18ac14cc43fa1273afd68729be5b5e67.tar.gz 1511f3dbdc09f7220d2d24944b70759bd3b77f6b8c88c157b2ed2f9eec1c2ec1

@@ -1,4 +1,4 @@
-// Takes Wild OS widgets whose package is no longer installed off every
+// Takes Loomra OS widgets whose package is no longer installed off every
 // taskbar. Going from Beta back to Stable installs Stable's older versions,
 // and a widget only Beta had stays on the bar as a "package does not exist"
 // error. Prints the ids it took off, one per line, so taskbar-items can

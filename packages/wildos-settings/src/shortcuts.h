@@ -17,8 +17,8 @@ class KKeySequenceRecorder;
 // this reads and changes them there, so a change counts at once and nothing
 // has to restart.
 //
-// Wild OS's own shortcuts are a fixed list under names a person would use.
-// The service knows many more, most of them KWin's for things Wild OS does
+// Loomra OS's own shortcuts are a fixed list under names a person would use.
+// The service knows many more, most of them KWin's for things Loomra OS does
 // not offer; those stay as they are. "Your shortcuts" start an app or run a
 // command: the service starts whatever a .desktop file names, so a command
 // gets a small one of its own in the account's kglobalaccel folder.

@@ -308,8 +308,8 @@
             <translation>Doporučeno</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Otevře stránku problémů Wild OS s vyplněným názvem a popisem. Hlášení se uloží do složky Stažené soubory, připravené k přetažení. Vyžaduje bezplatný účet GitHub.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Otevře stránku problémů Loomra OS s vyplněným názvem a popisem. Hlášení se uloží do složky Stažené soubory, připravené k přetažení. Vyžaduje bezplatný účet GitHub.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopírovat jen popis</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Jen vaše slova a verze Wild OS. Žádné protokoly ani údaje o tomto počítači.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Jen vaše slova a verze Loomra OS. Žádné protokoly ani údaje o tomto počítači.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Co se stalo?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Které části Wild OS se to týká?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Které části Loomra OS se to týká?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>O tomto počítači</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Verze Wild OS, model počítače, grafika a paměť</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Verze Loomra OS, model počítače, grafika a paměť</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, model počítače, grafika a paměť</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, model počítače, grafika a paměť</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

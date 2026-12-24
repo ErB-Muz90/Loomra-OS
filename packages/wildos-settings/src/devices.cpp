@@ -78,7 +78,7 @@ struct Dev {
     // The device, or the USB interface, that wants a driver and has none.
     QString unboundPath;
     bool virtualHardware = false;
-    // Ahead of others of its kind: the drive Wild OS runs from.
+    // Ahead of others of its kind: the drive Loomra OS runs from.
     bool first = false;
     bool builtIn = false;
     // Interfaces of a USB device that should have a driver and have none.
@@ -490,7 +490,7 @@ QString pciConnection(const QString &address)
 
 // NVIDIA cards Settings > Graphics driver has a driver of NVIDIA's for:
 // Maxwell (GeForce GTX 900, device IDs from 0x1340) and every card since.
-// Older ones need legacy drivers Wild OS doesn't offer, so
+// Older ones need legacy drivers Loomra OS doesn't offer, so
 // the open driver is the best those can have here.
 bool nvidiaSupported(const QString &product)
 {
@@ -726,7 +726,7 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
             d.driver = QStringLiteral("libfprint");
             if (fprint.unsupported.contains(id)) {
                 d.state = QStringLiteral("attention");
-                d.problem = QCoreApplication::translate("Devices", "Wild OS has no driver for this reader yet.");
+                d.problem = QCoreApplication::translate("Devices", "Loomra OS has no driver for this reader yet.");
                 d.badge = QCoreApplication::translate("Devices", "Needs a driver");
                 d.action = QStringLiteral("report");
                 d.actionLabel = QCoreApplication::translate("Devices", "Report it");
@@ -1245,7 +1245,7 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
                 d.action = QStringLiteral("restart");
                 d.actionLabel = QCoreApplication::translate("Devices", "Restart now");
             } else if (!QFile::exists(QStringLiteral("/var/lib/dpkg/info/wildos-facetimehd-dkms.list"))) {
-                d.problem = QCoreApplication::translate("Devices", "Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.");
+                d.problem = QCoreApplication::translate("Devices", "Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.");
                 d.action = QStringLiteral("cameradriver");
                 d.actionLabel = QCoreApplication::translate("Devices", "Install the driver");
             } else {
@@ -1277,7 +1277,7 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
             d.extra << QVariantMap{{QStringLiteral("label"), QCoreApplication::translate("Devices", "Firmware it asked for")}, {QStringLiteral("value"), firmwareFiles.join(QStringLiteral(", "))}};
         } else if (wantsDriver) {
             // settings-devices resolves the driver (the kernel's module list
-            // is root's on Wild OS) and says whether something switched it off.
+            // is root's on Loomra OS) and says whether something switched it off.
             const QJsonObject why = unbound.value(d.unboundPath).toObject();
             const bool known = unbound.contains(d.unboundPath);
             QStringList modules;
@@ -1291,7 +1291,7 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
                 d.line = QCoreApplication::translate("Devices", "Switched off for security");
                 d.badge = QCoreApplication::translate("Devices", "Off");
                 d.extra << QVariantMap{{QStringLiteral("label"), QCoreApplication::translate("Devices", "Why it's off")},
-                                       {QStringLiteral("value"), QCoreApplication::translate("Devices", "Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.").arg(security)}};
+                                       {QStringLiteral("value"), QCoreApplication::translate("Devices", "Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.").arg(security)}};
                 if (security == QLatin1String("thunderbolt")) {
                     d.extra << QVariantMap{{QStringLiteral("label"), QCoreApplication::translate("Devices", "To turn it on")},
                                            {QStringLiteral("value"), QCoreApplication::translate("Devices", "Use the Thunderbolt and USB4 switch in Bluetooth and devices > Thunderbolt.")}};
@@ -1314,9 +1314,9 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
                     d.problem = d.kind == QLatin1String("graphics") ? QCoreApplication::translate("Devices", "No driver is running it, so the screen runs on a basic stand-in.")
                                                                     : QCoreApplication::translate("Devices", "No driver is running it.");
                 } else if (d.kind == QLatin1String("graphics")) {
-                    d.problem = QCoreApplication::translate("Devices", "Wild OS has no driver for it, so the screen runs on a basic stand-in.");
+                    d.problem = QCoreApplication::translate("Devices", "Loomra OS has no driver for it, so the screen runs on a basic stand-in.");
                 } else {
-                    d.problem = QCoreApplication::translate("Devices", "Wild OS has no driver for it yet.");
+                    d.problem = QCoreApplication::translate("Devices", "Loomra OS has no driver for it yet.");
                 }
             }
         } else if (d.functionMissing) {

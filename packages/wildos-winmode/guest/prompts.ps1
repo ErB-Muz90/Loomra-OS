@@ -1,4 +1,4 @@
-# Wild OS Windows mode: "Do you want to allow this app to make changes"
+# Loomra OS Windows mode: "Do you want to allow this app to make changes"
 # prompts show as a window beside the app that asked.
 #
 # Windows normally shows that prompt on the secure desktop, a separate

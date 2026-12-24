@@ -67,7 +67,7 @@ void ModelDownload::start()
     }
     QNetworkRequest request{QUrl(QString::fromLatin1(SpeechModel::url))};
     request.setAttribute(QNetworkRequest::RedirectPolicyAttribute, QNetworkRequest::NoLessSafeRedirectPolicy);
-    request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Wild OS Voice"));
+    request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Loomra OS Voice"));
     request.setTransferTimeout(60000);
     m_reply = m_network->get(request);
     connect(m_reply, &QNetworkReply::readyRead, this, &ModelDownload::take);

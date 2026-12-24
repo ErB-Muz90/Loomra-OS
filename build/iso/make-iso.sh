@@ -63,7 +63,7 @@ grub-mkimage -O i386-pc-eltorito -p /boot/grub -o "$tree/boot/grub/i386-pc/eltor
     all_video png font echo test halt
 
 # The reset copy's list of sums (wildos-recovery's reset-copy): what a new
-# install keeps on the PC for Reset Wild OS and start-up recovery, and what
+# install keeps on the PC for Reset Loomra OS and start-up recovery, and what
 # a PC downloading this release checks before using it. Signed with the
 # update channel's key when the build has it (release builds pass
 # WILDOS_UPDATES_KEY); an unsigned copy is kept but never used.

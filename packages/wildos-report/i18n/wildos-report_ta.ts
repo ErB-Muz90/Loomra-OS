@@ -308,8 +308,8 @@
             <translation>பரிந்துரைக்கப்பட்டவை</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>உங்கள் தலைப்பும் விளக்கமும் நிரப்பப்பட்ட Wild OS சிக்கல் பக்கத்தைத் திறக்கும். அறிக்கை பதிவிறக்கங்களில் சேமிக்கப்படும், இழுத்துவிடத் தயாராக. இலவச GitHub கணக்கு தேவை.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>உங்கள் தலைப்பும் விளக்கமும் நிரப்பப்பட்ட Loomra OS சிக்கல் பக்கத்தைத் திறக்கும். அறிக்கை பதிவிறக்கங்களில் சேமிக்கப்படும், இழுத்துவிடத் தயாராக. இலவச GitHub கணக்கு தேவை.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>விளக்கத்தை மட்டும் நகலெடு</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>உங்கள் சொற்களும் Wild OS பதிப்பும் மட்டும். பதிவுகள் அல்லது இந்தக் கணினியின் விவரங்கள் இல்லை.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>உங்கள் சொற்களும் Loomra OS பதிப்பும் மட்டும். பதிவுகள் அல்லது இந்தக் கணினியின் விவரங்கள் இல்லை.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>என்ன நடந்தது?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OS இன் எந்தப் பகுதி?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OS இன் எந்தப் பகுதி?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>இந்தக் கணினி பற்றி</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS பதிப்பு, கணினியின் மாடல், வரைகலை மற்றும் நினைவகம்</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS பதிப்பு, கணினியின் மாடல், வரைகலை மற்றும் நினைவகம்</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, கணினியின் மாடல், வரைகலை மற்றும் நினைவகம்</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, கணினியின் மாடல், வரைகலை மற்றும் நினைவகம்</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

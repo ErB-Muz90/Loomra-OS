@@ -308,8 +308,8 @@
             <translation>Önerilen</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Başlığınız ve açıklamanız doldurulmuş Wild OS sorun sayfasını açar. Rapor İndirilenler klasörüne kaydedilir, sürüklemeye hazır. Ücretsiz bir GitHub hesabı gerekir.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Başlığınız ve açıklamanız doldurulmuş Loomra OS sorun sayfasını açar. Rapor İndirilenler klasörüne kaydedilir, sürüklemeye hazır. Ücretsiz bir GitHub hesabı gerekir.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Yalnızca açıklamayı kopyala</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Yalnızca yazdıklarınız ve Wild OS sürümü. Günlük veya bu bilgisayar hakkında ayrıntı yok.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Yalnızca yazdıklarınız ve Loomra OS sürümü. Günlük veya bu bilgisayar hakkında ayrıntı yok.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Ne oldu?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OS'un hangi bölümü?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OS'un hangi bölümü?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Bu bilgisayar hakkında</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS sürümü, bilgisayarın modeli, grafikler ve bellek</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS sürümü, bilgisayarın modeli, grafikler ve bellek</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, bilgisayarın modeli, grafikler ve bellek</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, bilgisayarın modeli, grafikler ve bellek</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

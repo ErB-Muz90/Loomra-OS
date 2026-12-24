@@ -131,7 +131,7 @@ HomeCard {
         chevron: false
         enabled: !Protection.busy
         rowHeight: card.compact ? 30 : 40
-        title: Protection.busy ? qsTr("Results show here in a moment") : qsTr("Wild OS couldn't read your protection")
+        title: Protection.busy ? qsTr("Results show here in a moment") : qsTr("Loomra OS couldn't read your protection")
         titleColor: UI.Style.inkMuted
         value: Protection.busy ? "" : qsTr("Check again")
         valueColor: UI.Style.accentText

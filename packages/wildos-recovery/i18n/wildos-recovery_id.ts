@@ -148,8 +148,8 @@
             <translation>Itu tidak berhasil. Tidak ada yang diubah.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS tidak dimulai dengan benar</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS tidak dimulai dengan benar</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Sistem berhenti dua kali saat memulai, yang biasanya berarti pembaruan terakhir tidak cocok dengan PC ini. Berkas Anda aman.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Pilih cara Wild OS dimulai. Berkas Anda aman.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Pilih cara Loomra OS dimulai. Berkas Anda aman.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Opsi lainnya</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Mode aman, atur ulang Wild OS, alat perbaikan, laporkan masalah</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Mode aman, atur ulang Loomra OS, alat perbaikan, laporkan masalah</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>Memulai dalam mode aman</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Atur ulang Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Atur ulang Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>Dihapus: semua yang ada di PC ini, termasuk berkas, aplikasi, akun, dan Mode Windows Anda. Anda memilih kata sandi disk baru dan mendapat kunci pemulihan baru.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Memerlukan sekitar 15 menit dan PC dimulai ulang satu kali. Proses ini memakai salinan Wild OS yang disimpan di PC ini, sehingga berjalan tanpa internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Memerlukan sekitar 15 menit dan PC dimulai ulang satu kali. Proses ini memakai salinan Loomra OS yang disimpan di PC ini, sehingga berjalan tanpa internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Semua berkas di PC ini dihapus permanen. PC dimulai ulang, lalu Wild OS disiapkan kembali dari salinan yang disimpan di PC ini.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Semua berkas di PC ini dihapus permanen. PC dimulai ulang, lalu Loomra OS disiapkan kembali dari salinan yang disimpan di PC ini.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>Menghapus seluruh disk dan menyiapkan enkripsi lagi dengan kunci baru. Untuk menjual atau memberikan PC ini.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Memerlukan memori minimal 4 GB, karena Wild OS berjalan dari memori saat disk dihapus.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Memerlukan memori minimal 4 GB, karena Loomra OS berjalan dari memori saat disk dihapus.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>Atur ulang</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>untuk mengatur ulang Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>untuk mengatur ulang Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Mengatur ulang Wild OS. Ini memerlukan sekitar 15 menit.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Mengatur ulang Loomra OS. Ini memerlukan sekitar 15 menit.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>Kembali ke opsi startup</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS berjalan dari memori, sehingga disk dapat dihapus. Penginstal dibuka berikutnya: pilih disk, tetapkan kata sandi disk baru, dan catat kunci pemulihan yang baru. Semua berkas di PC ini dihapus.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS berjalan dari memori, sehingga disk dapat dihapus. Penginstal dibuka berikutnya: pilih disk, tetapkan kata sandi disk baru, dan catat kunci pemulihan yang baru. Semua berkas di PC ini dihapus.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Hapus disk dan siapkan Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Hapus disk dan siapkan Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>Jangan hapus apa pun</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Mulai ulang dan jalankan Wild OS apa adanya</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Mulai ulang dan jalankan Loomra OS apa adanya</translation>
         </message>
         <message>
             <source>English (UK)</source>

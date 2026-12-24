@@ -227,7 +227,7 @@ Item {
     UI.Label {
         visible: list.count === 0
         anchors.centerIn: list
-        text: Services.search.length > 0 ? qsTr("No service matches “%1”.").arg(Services.search) : qsTr("Wild OS could not read the list of services.")
+        text: Services.search.length > 0 ? qsTr("No service matches “%1”.").arg(Services.search) : qsTr("Loomra OS could not read the list of services.")
         color: UI.Style.inkMuted
     }
 

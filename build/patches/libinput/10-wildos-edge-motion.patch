@@ -18,7 +18,7 @@ Description: Edge motion while dragging
  .
  Based on the edge motion in qwertysd-cmd/my_libinput, branch edge-motion
  (MIT, Copyright 2014-2015 QWERTYSD-CMD): a timer that adds pointer motion,
- faster the closer the finger is to the edge. Wild OS changes: state kept
+ faster the closer the finger is to the edge. Loomra OS changes: state kept
  per touchpad instead of in one global (which broke with two touchpads and
  freed its timer when any touchpad went away), button and clickpad drags
  as well as tap-and-drag, the speed rising smoothly through the band
@@ -27,7 +27,7 @@ Description: Edge motion while dragging
  instead of leaping, and tests.
 Origin: https://github.com/qwertysd-cmd/my_libinput/tree/edge-motion
 Bug: https://gitlab.freedesktop.org/libinput/libinput/-/issues/131
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 ---
 diff --git a/meson.build b/meson.build
@@ -50,7 +50,7 @@ index 0000000..bb458e1
 @@ -0,0 +1,308 @@
 +/*
 + * Copyright © 2014-2015 QWERTYSD-CMD.
-+ * Copyright © 2026 Wild OS Developers
++ * Copyright © 2026 Loomra OS Developers
 + *
 + * Permission is hereby granted, free of charge, to any person obtaining a
 + * copy of this software and associated documentation files (the "Software"),

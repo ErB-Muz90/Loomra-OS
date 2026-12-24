@@ -1122,7 +1122,7 @@ void Printers::loadDrivers()
             finish();
             ippDelete(response);
         }
-        // Wild OS installs no printer drivers, so the catalogue adds every
+        // Loomra OS installs no printer drivers, so the catalogue adds every
         // one it can download; one already installed is listed once.
         QSet<QString> installedPpds;
         QSet<QString> installedModels;
@@ -1238,7 +1238,7 @@ void Printers::getDriver(const QString &deviceId, const QString &name)
         } else if (code == 126 || code == 127) {
             Q_EMIT failed(tr("The driver was not installed"), tr("An administrator's password is needed for this."));
         } else {
-            Q_EMIT failed(tr("The driver was not installed"), tr("Wild OS couldn't download it. Check you're online, then try again."));
+            Q_EMIT failed(tr("The driver was not installed"), tr("Loomra OS couldn't download it. Check you're online, then try again."));
         }
     });
     process->start(QStringLiteral("pkexec"), {QString::fromLatin1(printerDriver), QStringLiteral("get"), deviceId});
@@ -1299,7 +1299,7 @@ void Printers::addWithDriver(const QString &uri, const QString &driver, const QS
             } else if (code == 126 || code == 127) {
                 Q_EMIT failed(tr("The printer was not added"), tr("An administrator's password is needed for this."));
             } else {
-                Q_EMIT failed(tr("The printer was not added"), tr("Wild OS couldn't download its driver. Check you're online, then try again."));
+                Q_EMIT failed(tr("The printer was not added"), tr("Loomra OS couldn't download its driver. Check you're online, then try again."));
             }
         });
         process->start(QStringLiteral("pkexec"), {QString::fromLatin1(printerDriver), QStringLiteral("install"), driver});

@@ -15,7 +15,7 @@ index 1b5d1e7..3fe7980 100644
      }
  }
  
-+/* Wild OS: a calibration that doesn't settle, a frame darker than the
++/* Loomra OS: a calibration that doesn't settle, a frame darker than the
 + * background (a finger still on the sensor while it calibrated) or a reader
 + * that answers "not calibrated" are passing states on these sensors, most
 + * often a swipe finger that hadn't lifted yet. Upstream ends the whole

@@ -6,7 +6,7 @@ using Microsoft.Win32;
 
 namespace WildOS.Guest
 {
-    // Light or dark and the accent colour, from Wild OS (brief 5.4 step 8).
+    // Light or dark and the accent colour, from Loomra OS (brief 5.4 step 8).
     // Windows draws the title bars of RemoteApp windows itself, so these
     // decide whether they match the rest of the desktop. The values are the
     // ones Settings, Personalisation, Colours writes.

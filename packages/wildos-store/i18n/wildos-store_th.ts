@@ -170,8 +170,8 @@
             <translation>ทำงานโดยไม่มีแซนด์บ็อกซ์</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 ทำงานเหมือนโปรแกรมทั่วไปบนคอมพิวเตอร์ของคุณ จึงเปิดไฟล์ใดของคุณก็ได้ และอัปเดตไปพร้อมกับ Wild OS ส่วนที่เหลือ</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 ทำงานเหมือนโปรแกรมทั่วไปบนคอมพิวเตอร์ของคุณ จึงเปิดไฟล์ใดของคุณก็ได้ และอัปเดตไปพร้อมกับ Loomra OS ส่วนที่เหลือ</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>กำลังติดตั้งเวอร์ชันที่อยู่ในแซนด์บ็อกซ์ จาก Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>กำลังติดตั้งเวอร์ชันของ Wild OS จาก Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>กำลังติดตั้งเวอร์ชันของ Loomra OS จาก Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>มักเป็นรุ่นล่าสุด ทำงานในแซนด์บ็อกซ์ จึงเข้าถึงได้เฉพาะสิ่งที่คุณอนุญาต อัปเดตเองแยกจาก Wild OS</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>มักเป็นรุ่นล่าสุด ทำงานในแซนด์บ็อกซ์ จึงเข้าถึงได้เฉพาะสิ่งที่คุณอนุญาต อัปเดตเองแยกจาก Loomra OS</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>ทดสอบกับ Wild OS และอัปเดตไปพร้อมกับระบบส่วนที่เหลือ ไม่อยู่ในแซนด์บ็อกซ์ จึงเข้าถึงทุกอย่างที่บัญชีของคุณเข้าถึงได้ มักเป็นรุ่นเก่ากว่า</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>ทดสอบกับ Loomra OS และอัปเดตไปพร้อมกับระบบส่วนที่เหลือ ไม่อยู่ในแซนด์บ็อกซ์ จึงเข้าถึงทุกอย่างที่บัญชีของคุณเข้าถึงได้ มักเป็นรุ่นเก่ากว่า</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>ติดตั้งเวอร์ชันของ Wild OS แทน</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>ติดตั้งเวอร์ชันของ Loomra OS แทน</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>ติดตั้งไว้มากกว่าหนึ่งครั้ง</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 อยู่ในพีซีนี้ทั้งเวอร์ชันของ Wild OS และเวอร์ชันจาก Flathub ถอนการติดตั้งให้คุณเลือกได้ว่าจะเอาอันไหนออก</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 อยู่ในพีซีนี้ทั้งเวอร์ชันของ Loomra OS และเวอร์ชันจาก Flathub ถอนการติดตั้งให้คุณเลือกได้ว่าจะเอาอันไหนออก</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Keep everything you do.</source>
             <translation>ดูใน Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>ไม่ได้มาจาก Wild OS และไม่ได้ตรวจสอบ</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>ไม่ได้มาจาก Loomra OS และไม่ได้ตรวจสอบ</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>ไม่ได้มาจาก Store และไม่ได้ตรวจสอบ</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS ไม่ได้สร้างแพ็กเกจนี้และยังไม่มีใครตรวจสอบ การติดตั้งจะเรียกใช้การตั้งค่าของแพ็กเกจเองด้วยสิทธิ์เต็มบนคอมพิวเตอร์ของคุณ และแอปที่ติดตั้งเปิดไฟล์ใดของคุณก็ได้ Wild OS จะไม่อัปเดตแพ็กเกจนี้ เว้นแต่แพ็กเกจจะเพิ่มแหล่งอัปเดตของตัวเอง ติดตั้งเฉพาะเมื่อคุณเชื่อถือแหล่งที่มา</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS ไม่ได้สร้างแพ็กเกจนี้และยังไม่มีใครตรวจสอบ การติดตั้งจะเรียกใช้การตั้งค่าของแพ็กเกจเองด้วยสิทธิ์เต็มบนคอมพิวเตอร์ของคุณ และแอปที่ติดตั้งเปิดไฟล์ใดของคุณก็ได้ Loomra OS จะไม่อัปเดตแพ็กเกจนี้ เว้นแต่แพ็กเกจจะเพิ่มแหล่งอัปเดตของตัวเอง ติดตั้งเฉพาะเมื่อคุณเชื่อถือแหล่งที่มา</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Keep everything you do.</source>
             <translation>ส่วนที่ต้องใช้</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>ติดตั้ง 1 ส่วนจาก Wild OS เพิ่มเติม</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>ติดตั้ง 1 ส่วนจาก Loomra OS เพิ่มเติม</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>ติดตั้ง %1 ส่วนจาก Wild OS เพิ่มเติม</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>ติดตั้ง %1 ส่วนจาก Loomra OS เพิ่มเติม</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Keep everything you do.</source>
             <translation>ลายเซ็นของแอปไม่ตรงกัน จึงไม่ได้ติดตั้งสิ่งใด ไฟล์อาจเสียหายหรือถูกเปลี่ยนแปลง</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>แอปนี้ต้องใช้ส่วนที่ Wild OS หาไม่พบบน Flathub จึงติดตั้งไม่ได้</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>แอปนี้ต้องใช้ส่วนที่ Loomra OS หาไม่พบบน Flathub จึงติดตั้งไม่ได้</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Keep everything you do.</source>
             <translation>อ่านไฟล์นี้ไม่ได้ ไฟล์อาจเสียหายหรือดาวน์โหลดมาไม่ครบ</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>แอปนี้น่าจะสร้างมาสำหรับ Ubuntu หรือระบบอื่น ไม่ใช่ Debian ซึ่งเป็นพื้นฐานของ Wild OS ลองหาแอปใน Store หรือหาเวอร์ชัน Flatpak หรือ Debian จากที่ที่คุณได้ไฟล์นี้มา</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>แอปนี้น่าจะสร้างมาสำหรับ Ubuntu หรือระบบอื่น ไม่ใช่ Debian ซึ่งเป็นพื้นฐานของ Loomra OS ลองหาแอปใน Store หรือหาเวอร์ชัน Flatpak หรือ Debian จากที่ที่คุณได้ไฟล์นี้มา</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Keep everything you do.</source>
             <translation>%1 และ %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>ต้องใช้ส่วนที่ Wild OS ไม่มี %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>ต้องใช้ส่วนที่ Loomra OS ไม่มี %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>ต้องใช้ %1 ซึ่ง Wild OS ไม่มี %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>ต้องใช้ %1 ซึ่ง Loomra OS ไม่มี %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>แพ็กเกจนี้สร้างมาสำหรับคอมพิวเตอร์ชนิดอื่น จึงทำงานบนเครื่องนี้ไม่ได้</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>แพ็กเกจจะเขียนทับไฟล์ที่เป็นของส่วนอื่นของ Wild OS จึงไม่ได้ติดตั้ง</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>แพ็กเกจจะเขียนทับไฟล์ที่เป็นของส่วนอื่นของ Loomra OS จึงไม่ได้ติดตั้ง</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>การตั้งค่าของแพ็กเกจเองล้มเหลว จึงอาจติดตั้งไม่สมบูรณ์ ผู้สร้างอาจมีเวอร์ชันที่ใหม่กว่า</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>ไฟล์นี้เป็นส่วนที่แอปใช้ทำงาน ไม่ใช่แอป Wild OS จะดึงส่วนเหล่านี้มาเองเมื่อแอปต้องใช้</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>ไฟล์นี้เป็นส่วนที่แอปใช้ทำงาน ไม่ใช่แอป Loomra OS จะดึงส่วนเหล่านี้มาเองเมื่อแอปต้องใช้</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Keep everything you do.</source>
             <translation>ไม่มีไฟล์นี้อีกแล้ว อาจถูกย้ายหรือลบ</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>ส่วนของ Wild OS ที่ติดตั้งแพ็กเกจไม่ทำงาน เริ่มคอมพิวเตอร์ใหม่แล้วลองอีกครั้ง</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>ส่วนของ Loomra OS ที่ติดตั้งแพ็กเกจไม่ทำงาน เริ่มคอมพิวเตอร์ใหม่แล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>เกิดข้อผิดพลาด ลองอีกครั้งในอีกสองสามนาที</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>แอปนี้จะแทนที่ส่วนหนึ่งของ Wild OS ที่ส่วนอื่นต้องใช้ จึงติดตั้งไม่ได้ ให้ค้นหาแอปใน Store แทน</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>แอปนี้จะแทนที่ส่วนหนึ่งของ Loomra OS ที่ส่วนอื่นต้องใช้ จึงติดตั้งไม่ได้ ให้ค้นหาแอปใน Store แทน</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>แอปนี้จะแทนที่ %1 ซึ่งเป็นส่วนหนึ่งของ Wild OS ที่ส่วนอื่นต้องใช้ จึงติดตั้งไม่ได้ ให้ค้นหาแอปใน Store แทน</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>แอปนี้จะแทนที่ %1 ซึ่งเป็นส่วนหนึ่งของ Loomra OS ที่ส่วนอื่นต้องใช้ จึงติดตั้งไม่ได้ ให้ค้นหาแอปใน Store แทน</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Keep everything you do.</source>
             <translation>ไฟล์ของคุณจะอยู่ที่เดิม การตั้งค่าของแอปก็อยู่ด้วย เผื่อคุณติดตั้งอีกครั้ง</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>ไฟล์ของคุณจะอยู่ที่เดิม Wild OS จะขอรหัสผ่านของผู้ดูแลระบบ</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>ไฟล์ของคุณจะอยู่ที่เดิม Loomra OS จะขอรหัสผ่านของผู้ดูแลระบบ</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Keep everything you do.</source>
             <translation>เวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับทุกคนในพีซีนี้</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>เวอร์ชันของ Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>เวอร์ชันของ Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 ติดตั้งไว้มากกว่าหนึ่งครั้ง เลือกว่าจะถอนการติดตั้งอันไหน ไฟล์ของคุณยังอยู่ที่เดิม</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS จะขอรหัสผ่านผู้ดูแลระบบ</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS จะขอรหัสผ่านผู้ดูแลระบบ</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Keep everything you do.</source>
             <translation>เกิดข้อผิดพลาด ลองอีกครั้งในอีกสองสามนาที</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS เข้าถึงเซิร์ฟเวอร์แอปไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS เข้าถึงเซิร์ฟเวอร์แอปไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Keep everything you do.</source>
             <translation>ยกเลิกแล้ว</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>ส่วนอื่นของ Wild OS ต้องใช้แอปนี้ จึงต้องเก็บไว้</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>ส่วนอื่นของ Loomra OS ต้องใช้แอปนี้ จึงต้องเก็บไว้</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>แอปนี้ต้องใช้ส่วนที่ Wild OS ยังให้ไม่ได้ในขณะนี้ ลองอีกครั้งหลังการอัปเดตครั้งถัดไป</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>แอปนี้ต้องใช้ส่วนที่ Loomra OS ยังให้ไม่ได้ในขณะนี้ ลองอีกครั้งหลังการอัปเดตครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>การติดตั้งแอปนี้จะลบส่วนหนึ่งของ Wild OS ที่ส่วนอื่นต้องใช้ จึงไม่ได้ติดตั้ง</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>การติดตั้งแอปนี้จะลบส่วนหนึ่งของ Loomra OS ที่ส่วนอื่นต้องใช้ จึงไม่ได้ติดตั้ง</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Keep everything you do.</source>
             <translation>กำลังมองหา %1 ใช่ไหม</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>แอปฟรีเหล่านี้ทำงานเดียวกันบน Wild OS</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>แอปฟรีเหล่านี้ทำงานเดียวกันบน Loomra OS</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Keep everything you do.</source>
             <translation>ติดตั้ง %1 แล้ว</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>จัดการโดย Wild OS</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>จัดการโดย Loomra OS</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Keep everything you do.</source>
             <translation>เพิ่ม Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>เพิ่มที่เก็บแพ็กเกจ เช่น PPA ที่นี่ไม่ได้ เพราะอาจทำให้ Wild OS อัปเดตไม่ได้</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>เพิ่มที่เก็บแพ็กเกจ เช่น PPA ที่นี่ไม่ได้ เพราะอาจทำให้ Loomra OS อัปเดตไม่ได้</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Keep everything you do.</source>
             <translation>คีย์ลงนามของแหล่งนี้จะได้รับความเชื่อถือ แอปจากแหล่งนี้จึงติดตั้งโดยไม่ถามอีก</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Wild OS ไม่ได้ตรวจสอบแอปจากที่นี่ เพิ่มเฉพาะแหล่งที่คุณเชื่อถือ</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Loomra OS ไม่ได้ตรวจสอบแอปจากที่นี่ เพิ่มเฉพาะแหล่งที่คุณเชื่อถือ</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Keep everything you do.</source>
             <translation>แอปจากผู้สร้างและชุมชน ตรวจสอบโดย Flathub และทำงานในแซนด์บ็อกซ์</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Wild OS เอง แอปที่เราสร้าง และการอัปเดตของแอปเหล่านั้น</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Loomra OS เอง แอปที่เราสร้าง และการอัปเดตของแอปเหล่านั้น</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>ระบบที่ Wild OS สร้างขึ้นบนนั้น และแอปนับพันที่ทดสอบกับระบบนี้</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>ระบบที่ Loomra OS สร้างขึ้นบนนั้น และแอปนับพันที่ทดสอบกับระบบนี้</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Keep everything you do.</source>
             <translation>%1 ไม่ได้ใช้การเชื่อมต่อที่ปลอดภัย จึงเพิ่มไม่ได้</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 ไม่ได้ลงนามแอปของตน จึงเพิ่มไม่ได้ Wild OS เพิ่มเฉพาะแหล่งที่ลงนาม</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 ไม่ได้ลงนามแอปของตน จึงเพิ่มไม่ได้ Loomra OS เพิ่มเฉพาะแหล่งที่ลงนาม</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Keep everything you do.</source>
             <translation>กำลังติดตั้ง Steam อยู่แล้ว</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>การติดตั้ง Steam ต้องใช้ Wild OS ที่ใหม่กว่า อัปเดตใน การตั้งค่า &gt; การอัปเดต แล้วลองอีกครั้ง</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>การติดตั้ง Steam ต้องใช้ Loomra OS ที่ใหม่กว่า อัปเดตใน การตั้งค่า &gt; การอัปเดต แล้วลองอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Keep everything you do.</source>
             <translation>แอปจะอัปเดตข้ามคืนขณะที่พีซีเสียบปลั๊กอยู่ แอปที่เปิดอยู่จะรอจนกว่าคุณปิด</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>การอัปเดต Wild OS</translation>
+            <source>Loomra OS updates</source>
+            <translation>การอัปเดต Loomra OS</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>แอปที่เราสร้าง มาพร้อม Wild OS</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>แอปที่เราสร้าง มาพร้อม Loomra OS</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Keep everything you do.</source>
             <translation>แอป Windows</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>สำหรับโปรแกรมที่ไม่มีอะไรที่นี่มาแทนได้ Wild OS เรียกใช้เวอร์ชัน Windows ให้ได้</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>สำหรับโปรแกรมที่ไม่มีอะไรที่นี่มาแทนได้ Loomra OS เรียกใช้เวอร์ชัน Windows ให้ได้</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Keep everything you do.</source>
             <translation>ต้องใช้แอป Windows ตัวนั้นเองหรือไม่</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS เรียกใช้โปรแกรม Windows จำนวนมากในแซนด์บ็อกซ์ได้ เปิดไฟล์ .exe จากไฟล์ แล้ว Wild OS จะเสนอให้ติดตั้ง</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS เรียกใช้โปรแกรม Windows จำนวนมากในแซนด์บ็อกซ์ได้ เปิดไฟล์ .exe จากไฟล์ แล้ว Loomra OS จะเสนอให้ติดตั้ง</translation>
         </message>
         <message>
             <source>Windows app settings</source>

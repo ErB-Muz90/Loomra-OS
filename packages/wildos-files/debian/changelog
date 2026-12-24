@@ -7,7 +7,7 @@ wildos-files (0.1.66) trixie; urgency=medium
     Pictures dragged off a page are still saved as pictures.
   * Windows Internet shortcuts (.url files) open the page they point at.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:24:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:24:33 +0000
 
 wildos-files (0.1.65) trixie; urgency=medium
 
@@ -19,13 +19,13 @@ wildos-files (0.1.65) trixie; urgency=medium
     Gallery's month headings follow the formats chosen in Settings as
     they are now; month headings are in the display language.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-files (0.1.64) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
 
 wildos-files (0.1.63) trixie; urgency=medium
 
@@ -36,7 +36,7 @@ wildos-files (0.1.63) trixie; urgency=medium
     the default; the choice is KDE's own, so the desktop and open and save
     windows follow it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
 
 wildos-files (0.1.62) trixie; urgency=medium
 
@@ -45,7 +45,7 @@ wildos-files (0.1.62) trixie; urgency=medium
     opening it as text. Linux programs ask the same question. Open with
     still opens a script in a text editor.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:49:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:49:59 +0000
 
 wildos-files (0.1.61) trixie; urgency=medium
 
@@ -53,7 +53,7 @@ wildos-files (0.1.61) trixie; urgency=medium
     archive inside it, so the files don't land loose in the chosen folder
     (#241).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:30:00 +0000
 
 wildos-files (0.1.60) trixie; urgency=medium
 
@@ -63,7 +63,7 @@ wildos-files (0.1.60) trixie; urgency=medium
     folder to extract to. Extract here still extracts beside the archive
     without asking.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:00:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:00:32 +0000
 
 wildos-files (0.1.59) trixie; urgency=medium
 
@@ -75,14 +75,14 @@ wildos-files (0.1.59) trixie; urgency=medium
   * Share in the row of icons at the top of the file menu opens its list
     and keeps it open, instead of closing the whole menu.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:30:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:30:36 +0000
 
 wildos-files (0.1.58) trixie; urgency=medium
 
   * The cloud badge on a file changes as soon as the file is downloaded,
     pinned or freed up, instead of keeping the state it first showed.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
 
 wildos-files (0.1.57) trixie; urgency=medium
 
@@ -95,7 +95,7 @@ wildos-files (0.1.57) trixie; urgency=medium
   * Connecting, reconnecting and disconnecting network drives is written
     to the log that Report a problem includes.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:55:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:55:58 +0000
 
 wildos-files (0.1.56) trixie; urgency=medium
 
@@ -103,7 +103,7 @@ wildos-files (0.1.56) trixie; urgency=medium
     headers in Details, the edge of the sidebar and the edge of the
     Details and Preview panes.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:56:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:56:00 +0000
 
 wildos-files (0.1.55) trixie; urgency=medium
 
@@ -111,7 +111,7 @@ wildos-files (0.1.55) trixie; urgency=medium
   * Latvian counts of items, files and folders use the right word for one
     and for none.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:19:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:19:55 +0000
 
 wildos-files (0.1.54) trixie; urgency=medium
 
@@ -151,14 +151,14 @@ wildos-files (0.1.54) trixie; urgency=medium
   * Phones, cameras and other devices plugged in by USB show in This
     computer.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:06:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:06:21 +0000
 
 wildos-files (0.1.53) trixie; urgency=medium
 
   * Column titles and values in the details view keep a gap from the lines
     between columns, in every column as in Name.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:53:04 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:53:04 +0000
 
 wildos-files (0.1.52) trixie; urgency=medium
 
@@ -168,7 +168,7 @@ wildos-files (0.1.52) trixie; urgency=medium
     them to fit. Columns wider than the window scroll sideways, and Files
     remembers the widths.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:33:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:33:55 +0000
 
 wildos-files (0.1.51) trixie; urgency=medium
 
@@ -181,7 +181,7 @@ wildos-files (0.1.51) trixie; urgency=medium
     onto the divider under them, is pinned right there. Dropped onto the
     middle of a pin it still goes into that folder.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:30:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:30:05 +0000
 
 wildos-files (0.1.50) trixie; urgency=medium
 
@@ -205,14 +205,14 @@ wildos-files (0.1.50) trixie; urgency=medium
   * The SMB client is loaded only for these drives: Kicksecure's
     security-misc keeps it switched off for everything else.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:04:19 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:04:19 +0000
 
 wildos-files (0.1.49) trixie; urgency=medium
 
   * Opening an AppImage opens the App installer, which can add it to
     Start, run it once or run it in the safe box.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:50:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:50:46 +0000
 
 wildos-files (0.1.48) trixie; urgency=medium
 
@@ -230,13 +230,13 @@ wildos-files (0.1.48) trixie; urgency=medium
   * The progress window says Moving, not Copying, for these moves.
   * Translations for the new wording in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:10:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:10:49 +0000
 
 wildos-files (0.1.46) trixie; urgency=medium
 
   * Translations for the new wording in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
 
 wildos-files (0.1.45) trixie; urgency=medium
 
@@ -246,7 +246,7 @@ wildos-files (0.1.45) trixie; urgency=medium
   * Send to: right-click a file to send it to a linked phone or PC, or a
     PC nearby.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
 
 wildos-files (0.1.44) trixie; urgency=medium
 
@@ -254,13 +254,13 @@ wildos-files (0.1.44) trixie; urgency=medium
     directly instead of keeping blurred copies in graphics memory. They
     look the same.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-files (0.1.43) trixie; urgency=medium
 
   * Opening a disc image works: it was let go before it could be opened.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 13:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 13:20:00 +0000
 
 wildos-files (0.1.42) trixie; urgency=medium
 
@@ -268,7 +268,7 @@ wildos-files (0.1.42) trixie; urgency=medium
     File Explorer does. Its first right-click item is Mount; it shows in
     This computer while mounted, and Eject takes it away.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 13:00:00 +0000
 
 wildos-files (0.1.41) trixie; urgency=medium
 
@@ -276,14 +276,14 @@ wildos-files (0.1.41) trixie; urgency=medium
     of its kind opens in (photos and videos, or everything else), and Reset
     all folders goes back to the built-in views, as in File Explorer.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 19:00:00 +0000
 
 wildos-files (0.1.40) trixie; urgency=medium
 
   * Drives mounted under /mnt, as Disks does when its mount options are
     changed, show in Files again.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:30:00 +0000
 
 wildos-files (0.1.39) trixie; urgency=medium
 
@@ -291,7 +291,7 @@ wildos-files (0.1.39) trixie; urgency=medium
     made for GNOME with a nested bash -c "...", start instead of showing
     an error. They still ask before running the first time.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 16:33:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 16:33:40 +0000
 
 wildos-files (0.1.38) trixie; urgency=medium
 
@@ -313,27 +313,27 @@ wildos-files (0.1.38) trixie; urgency=medium
     Length and Authors, filled in without slowing the folder down.
   * Show > Item check boxes puts a box on each item to tick it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-files (0.1.37) trixie; urgency=medium
 
   * Large Windows installers and AppImages show their own icon in Files too;
     programs over 100 MB used to get a plain one.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 08:34:04 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 08:34:04 +0000
 
 wildos-files (0.1.36) trixie; urgency=medium
 
   * The Up and Down arrow keys move through files again after renaming one.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 21:06:18 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 21:06:18 +0000
 
 wildos-files (0.1.35) trixie; urgency=medium
 
   * Renaming with extensions shown selects only the name, not the
     extension, as in Explorer.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
 
 wildos-files (0.1.34) trixie; urgency=medium
 
@@ -341,27 +341,27 @@ wildos-files (0.1.34) trixie; urgency=medium
     computer or a NAS, typed as \\nas\Media, joins the drives and the
     sidebar and opens at once. Its right-click menu has Disconnect.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 18:00:00 +0000
 
 wildos-files (0.1.33) trixie; urgency=medium
 
   * Network drives show their share and server, such as "Media (nas)",
     instead of their size, with a Network label and a server icon.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:30:00 +0000
 
 wildos-files (0.1.32) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-files (0.1.31) trixie; urgency=medium
 
   * Groundwork for something new.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
 
 wildos-files (0.1.30) trixie; urgency=medium
 
@@ -369,7 +369,7 @@ wildos-files (0.1.30) trixie; urgency=medium
     folder colour shows on every folder at once, not only on folders not
     yet seen.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:50:00 +0000
 
 wildos-files (0.1.29) trixie; urgency=medium
 
@@ -377,14 +377,14 @@ wildos-files (0.1.29) trixie; urgency=medium
     row, as in Windows and on the desktop, instead of stepping up and down
     with the length of each name.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 16:03:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 16:03:45 +0000
 
 wildos-files (0.1.28) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-files (0.1.27) trixie; urgency=medium
 
@@ -392,28 +392,28 @@ wildos-files (0.1.27) trixie; urgency=medium
     The side list lights one place at a time, with no grey trail in light
     mode.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 09:58:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 09:58:46 +0000
 
 wildos-files (0.1.26) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-files (0.1.25) trixie; urgency=medium
 
   * Videos, songs, documents and more picture types now show a small preview
     in place of their icon, as in File Explorer on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:48:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:48:25 +0000
 
 wildos-files (0.1.24) trixie; urgency=medium
 
   * A system folder you are not allowed to open now has a Continue button,
     as on Windows: type your password and it opens as an administrator.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:32:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:32:59 +0000
 
 wildos-files (0.1.23) trixie; urgency=medium
 
@@ -421,7 +421,7 @@ wildos-files (0.1.23) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-files (0.1.22) trixie; urgency=medium
 
@@ -431,7 +431,7 @@ wildos-files (0.1.22) trixie; urgency=medium
   * Item counts in the status bar and Properties read correctly in every
     language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-files (0.1.21) trixie; urgency=medium
 
@@ -439,20 +439,20 @@ wildos-files (0.1.21) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-files (0.1.20) trixie; urgency=medium
 
   * New > Slides presentation makes a .pptx that opens in Slides.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
 
 wildos-files (0.1.19) trixie; urgency=medium
 
   * On a PC with two graphics cards, the right-click menu of an app shortcut
     or a program such as an AppImage has Dedicated graphics card.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:00:00 +0000
 
 wildos-files (0.1.18) trixie; urgency=medium
 
@@ -460,28 +460,28 @@ wildos-files (0.1.18) trixie; urgency=medium
     are removed a few minutes after the next start-up. Any that were
     installed on purpose, or that another program needs, stay.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 11:00:00 +0000
 
 wildos-files (0.1.17) trixie; urgency=medium
 
   * Files no longer brings Qt's developer tools with it. They were listed
     as needed to run it by mistake, and came down with updates.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 10:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 10:20:00 +0000
 
 wildos-files (0.1.16) trixie; urgency=medium
 
   * Network folders, such as a share on a NAS, can be pinned to the
     sidebar, and a Windows network path like \\nas\share opens it.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 14:28:43 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 14:28:43 +0000
 
 wildos-files (0.1.15) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-files (0.1.14) trixie; urgency=medium
 
@@ -489,21 +489,21 @@ wildos-files (0.1.14) trixie; urgency=medium
     spreadsheet, made as Word and Excel files like everything Write and
     Tables save, instead of LibreOffice's Writer and Calc names and formats.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:20:00 +0000
 
 wildos-files (0.1.13) trixie; urgency=medium
 
   * The format window leaves "Encrypt this drive" out when
     Password-locked USB sticks is off in Advanced protection.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
 
 wildos-files (0.1.12) trixie; urgency=medium
 
   * The password box for an encrypted drive takes only what is typed:
     nothing can be pasted into it.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
 
 wildos-files (0.1.11) trixie; urgency=medium
 
@@ -511,7 +511,7 @@ wildos-files (0.1.11) trixie; urgency=medium
     Copy, Paste and Select all, and the preview of a text file has
     Copy and Select all. Renaming stays open while the menu is up.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-files (0.1.10) trixie; urgency=medium
 
@@ -519,18 +519,18 @@ wildos-files (0.1.10) trixie; urgency=medium
     left blank by a format that did not finish, shows in Files as needing
     formatting. Opening it offers to format it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 13:27:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 13:27:58 +0000
 
 wildos-files (0.1.9) trixie; urgency=medium
 
   * Format... is in the right-click menu of USB sticks, SD cards and
     external drives, as in Windows: exFAT, NTFS, FAT32 or ext4, a label,
     quick or full format, and a password to encrypt the drive if wanted.
-    The drive Wild OS runs from is never offered.
+    The drive Loomra OS runs from is never offered.
   * Encrypted USB drives show in Files and ask for their password when
     opened.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:48:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:48:01 +0000
 
 wildos-files (0.1.8) trixie; urgency=medium
 
@@ -540,7 +540,7 @@ wildos-files (0.1.8) trixie; urgency=medium
   * Open containing folder in Pictures, and Show in folder in other apps,
     work for files with spaces in their names and bring Files to the front.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
 
 wildos-files (0.1.7) trixie; urgency=medium
 
@@ -553,13 +553,13 @@ wildos-files (0.1.7) trixie; urgency=medium
     opened, and addresses on other computers or with hidden characters are
     ignored.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:15:00 +0000
 
 wildos-files (0.1.6) trixie; urgency=medium
 
   * Report a problem in the More menu opens Report a problem with Files chosen.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:10:00 +0000
 
 wildos-files (0.1.5) trixie; urgency=medium
 
@@ -569,26 +569,26 @@ wildos-files (0.1.5) trixie; urgency=medium
   * Compress... beside Compress to ZIP file opens Archive's New archive
     with what is selected, to pick the name, ZIP or 7z, and the folder.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:02:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:02:55 +0000
 
 wildos-files (0.1.4) trixie; urgency=medium
 
   * This computer always shows the desktop computer icon, on laptops too.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 21:25:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 21:25:54 +0000
 
 wildos-files (0.1.3) trixie; urgency=medium
 
   * This computer in the address bar is drawn as a laptop on laptops.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 16:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 16:10:00 +0000
 
 wildos-files (0.1.2) trixie; urgency=medium
 
   * Modified times follow the 12-hour or 24-hour clock chosen in
     Settings > Date and time.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-files (0.1.1) trixie; urgency=medium
 
@@ -596,10 +596,10 @@ wildos-files (0.1.1) trixie; urgency=medium
     Windows mode, thumbnail caches and folder setting files stay hidden even
     with hidden items shown, like Windows' protected system files.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:03:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:03:33 +0000
 
 wildos-files (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

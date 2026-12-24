@@ -308,8 +308,8 @@
             <translation>Recomendado</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Abre la página de incidencias de Wild OS con tu título y tu descripción rellenados. El informe se guarda en Descargas, listo para arrastrarlo. Necesita una cuenta de GitHub gratuita.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Abre la página de incidencias de Loomra OS con tu título y tu descripción rellenados. El informe se guarda en Descargas, listo para arrastrarlo. Necesita una cuenta de GitHub gratuita.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Copiar solo la descripción</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Solo tus palabras y la versión de Wild OS. Sin registros ni datos de este PC.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Solo tus palabras y la versión de Loomra OS. Sin registros ni datos de este PC.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>¿Qué ha pasado?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>¿Qué parte de Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>¿Qué parte de Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Acerca de este PC</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>La versión de Wild OS, el modelo del PC, los gráficos y la memoria</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>La versión de Loomra OS, el modelo del PC, los gráficos y la memoria</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, el modelo del PC, los gráficos y la memoria</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, el modelo del PC, los gráficos y la memoria</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

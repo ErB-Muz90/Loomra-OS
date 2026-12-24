@@ -437,7 +437,7 @@ PageFlick {
             title: qsTr("Runs without a sandbox")
             iconName: "info"
             tint: UI.Style.accent
-            text: page.app ? qsTr("%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.").arg(page.app.name) : ""
+            text: page.app ? qsTr("%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.").arg(page.app.name) : ""
         }
     }
 
@@ -594,7 +594,7 @@ PageFlick {
         }
     }
 
-    // The Wild OS version and a Flathub one can both be on the PC (Discover
+    // The Loomra OS version and a Flathub one can both be on the PC (Discover
     // or the flatpak command put the second there). When they share a
     // launcher Start shows only one, so removing it seemed to do nothing.
     Column {
@@ -612,7 +612,7 @@ PageFlick {
         UI.Label {
             width: parent.width
             text: !page.app ? ""
-                : page.app.installedCopies.indexOf("apt") >= 0 ? qsTr("%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.").arg(page.app.name)
+                : page.app.installedCopies.indexOf("apt") >= 0 ? qsTr("%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.").arg(page.app.name)
                 : qsTr("%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.").arg(page.app.name)
             size: 13
             lineHeight: 1.45
@@ -657,7 +657,7 @@ PageFlick {
         }
     }
 
-    // Some apps come both from Flathub and from Wild OS's own (Debian)
+    // Some apps come both from Flathub and from Loomra OS's own (Debian)
     // packages. Which one is about to install, and what that means for the
     // person, in plain words, with the switch to the other.
     Column {
@@ -667,7 +667,7 @@ PageFlick {
 
         UI.Label {
             width: parent.width
-            text: !page.sandboxed ? qsTr("Installing the Wild OS version, from Debian")
+            text: !page.sandboxed ? qsTr("Installing the Loomra OS version, from Debian")
                 : page.app.remote !== "flathub" ? qsTr("Installing the sandboxed version, from %1").arg(page.app.remoteTitle)
                 : qsTr("Installing the sandboxed version, from Flathub")
             size: 13.5
@@ -677,8 +677,8 @@ PageFlick {
         UI.Label {
             width: parent.width
             text: page.sandboxed
-                ? qsTr("Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.")
-                : qsTr("Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.")
+                ? qsTr("Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.")
+                : qsTr("Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.")
             size: 13
             lineHeight: 1.45
             color: Metrics.inkSecondary
@@ -687,7 +687,7 @@ PageFlick {
         }
 
         StoreLink {
-            text: page.sandboxed ? qsTr("Install the Wild OS version instead") : qsTr("Install the sandboxed version instead")
+            text: page.sandboxed ? qsTr("Install the Loomra OS version instead") : qsTr("Install the sandboxed version instead")
             onClicked: page.app.useSource(page.sandboxed ? "apt" : "flatpak")
         }
     }
@@ -732,7 +732,7 @@ PageFlick {
     }
 
     // Advice for an app whose Flathub version has known limits (Steam), with
-    // where to get the one Wild OS recommends.
+    // where to get the one Loomra OS recommends.
     Column {
         Layout.fillWidth: true
         visible: page.app !== null && page.app.advice.length > 0 && (page.sandboxed || page.app.vendorOnly)

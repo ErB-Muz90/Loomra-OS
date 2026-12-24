@@ -1,5 +1,5 @@
 #!/bin/sh
-# Two Wild OS PCs and a stranger's, as three containers on one network,
+# Two Loomra OS PCs and a stranger's, as three containers on one network,
 # each with its own session bus, the fakes in fakes.py and the real
 # daemon. Proves: finding each other, pairing with matching codes, the
 # clipboard both ways (and a secret staying put), a file between linked

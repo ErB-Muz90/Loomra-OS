@@ -104,8 +104,8 @@
             <translation>Čeká se na vaše přihlášení</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Na stránce Googlu se uvádí Evolution: to je poštovní jádro, na kterém Pošta ve Wild OS stojí. Pošta žádá o přístup k vaší poště a kalendáři a ten můžete ve svém účtu Google odvolat.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Na stránce Googlu se uvádí Evolution: to je poštovní jádro, na kterém Pošta ve Loomra OS stojí. Pošta žádá o přístup k vaší poště a kalendáři a ten můžete ve svém účtu Google odvolat.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>V prohlížeči jsme otevřeli přihlašovací stránku Microsoftu. Přihlaste se tam, povolte přístup a vraťte se sem.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Pošta žádá o přístup k vaší poště, kalendářům, kontaktům a úkolům. Wild OS vaše heslo nikdy nevidí a přístup Pošty můžete ve svém účtu Microsoft odvolat.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Pošta žádá o přístup k vaší poště, kalendářům, kontaktům a úkolům. Loomra OS vaše heslo nikdy nevidí a přístup Pošty můžete ve svém účtu Microsoft odvolat.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Z adresy %1 jsme to nepoznali, proto vyberte. Adresy, které rozpoznáme, tento krok přeskočí a přejdou rovnou k přihlášení.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Přihlašujete se na vlastní stránce svého poskytovatele v zabezpečeném okně, takže Wild OS vaše heslo nikdy nevidí. Přístup můžete kdykoli odebrat.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Přihlašujete se na vlastní stránce svého poskytovatele v zabezpečeném okně, takže Loomra OS vaše heslo nikdy nevidí. Přístup můžete kdykoli odebrat.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>V prohlížeči jsme otevřeli přihlašovací stránku Googlu. Přihlaste se tam, povolte přístup ke kalendářům a kontaktům a vraťte se sem.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Vaše adresa Google. Přihlašovací stránka Googlu se otevře ve vašem prohlížeči. Wild OS vaše heslo nikdy nevidí.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Vaše adresa Google. Přihlašovací stránka Googlu se otevře ve vašem prohlížeči. Loomra OS vaše heslo nikdy nevidí.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2420,8 +2420,8 @@
             <translation>Poště se tento účet nepodařilo spustit. Zavřete Poštu a znovu ji otevřete.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Pošta ve Wild OS znovu potřebuje vaše heslo.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Pošta ve Loomra OS znovu potřebuje vaše heslo.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3045,8 +3045,8 @@
             <translation>Uloženo v poště k odeslání. Odejde, až budete zase online.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Přineste si poštu do Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Přineste si poštu do Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5529,8 +5529,8 @@ byla přečtena %4.</translation>
             <translation>Podpisy pro každý účet a jak začínají nové zprávy</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Přesun pošty, kontaktů a kalendářů do Wild OS a z něj</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Přesun pošty, kontaktů a kalendářů do Loomra OS a z něj</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5661,12 +5661,12 @@ byla přečtena %4.</translation>
             <translation>Motiv</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Pošta může zůstat světlá nebo tmavá bez ohledu na to, co používá Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Pošta může zůstat světlá nebo tmavá bez ohledu na to, co používá Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Podle Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Podle Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

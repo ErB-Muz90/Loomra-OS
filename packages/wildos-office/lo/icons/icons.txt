@@ -1,4 +1,4 @@
-# Which icon each LibreOffice command or image gets in the Wild OS theme.
+# Which icon each LibreOffice command or image gets in the Loomra OS theme.
 #
 #   target   icon   [tone]
 #

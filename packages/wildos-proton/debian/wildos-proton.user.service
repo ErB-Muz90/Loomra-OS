@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS Proton: keep Windows games set up in Steam
+Description=Loomra OS Proton: keep Windows games set up in Steam
 After=graphical-session.target
 
 [Service]

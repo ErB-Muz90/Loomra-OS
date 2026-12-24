@@ -104,8 +104,8 @@
             <translation>तुम्ही साइन इन करण्याची वाट पाहत आहे</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google च्या पानावर Evolution असे नाव दिसते: Wild OS मेल ज्यावर बनवलेला आहे ते मेल इंजिन तेच आहे. मेल तुमचा मेल आणि तुमचे कॅलेंडर मागतो, आणि त्याचा प्रवेश तुम्ही तुमच्या Google खात्यात परत घेऊ शकता.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google च्या पानावर Evolution असे नाव दिसते: Loomra OS मेल ज्यावर बनवलेला आहे ते मेल इंजिन तेच आहे. मेल तुमचा मेल आणि तुमचे कॅलेंडर मागतो, आणि त्याचा प्रवेश तुम्ही तुमच्या Google खात्यात परत घेऊ शकता.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>आम्ही तुमच्या ब्राउझरमध्ये Microsoft चे साइन इन पान उघडले आहे. तिथे साइन इन करा आणि प्रवेशाला परवानगी द्या, मग इथे परत या.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>मेल तुमचा मेल, कॅलेंडर्स, संपर्क आणि कार्ये मागतो. Wild OS ला तुमचा पासवर्ड कधीच दिसत नाही, आणि मेलचा प्रवेश तुम्ही तुमच्या Microsoft खात्यात परत घेऊ शकता.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>मेल तुमचा मेल, कॅलेंडर्स, संपर्क आणि कार्ये मागतो. Loomra OS ला तुमचा पासवर्ड कधीच दिसत नाही, आणि मेलचा प्रवेश तुम्ही तुमच्या Microsoft खात्यात परत घेऊ शकता.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>%1 वरून आम्हाला ओळखता आले नाही, म्हणून एक निवडा. आम्ही ओळखत असलेले पत्ते ही पायरी वगळतात आणि थेट साइन इनकडे जातात.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>तुम्ही तुमच्या प्रदात्याच्या स्वतःच्या पेजवर सुरक्षित विंडोमध्ये साइन इन करता, त्यामुळे Wild OS ला तुमचा पासवर्ड कधीच दिसत नाही. तुम्ही कधीही प्रवेश काढून टाकू शकता.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>तुम्ही तुमच्या प्रदात्याच्या स्वतःच्या पेजवर सुरक्षित विंडोमध्ये साइन इन करता, त्यामुळे Loomra OS ला तुमचा पासवर्ड कधीच दिसत नाही. तुम्ही कधीही प्रवेश काढून टाकू शकता.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>आम्ही तुमच्या ब्राउझरमध्ये Google चे साइन इन पान उघडले आहे. तिथे साइन इन करा आणि तुमच्या कॅलेंडर्स व संपर्कांच्या प्रवेशाला परवानगी द्या, मग इथे परत या.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>तुमचा Google पत्ता. साइन इन करण्यासाठी Google चे स्वतःचे पान तुमच्या ब्राउझरमध्ये उघडते; Wild OS ला तुमचा पासवर्ड कधीच दिसत नाही.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>तुमचा Google पत्ता. साइन इन करण्यासाठी Google चे स्वतःचे पान तुमच्या ब्राउझरमध्ये उघडते; Loomra OS ला तुमचा पासवर्ड कधीच दिसत नाही.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>मेल हे खाते सुरू करू शकला नाही. मेल बंद करून पुन्हा उघडा.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS मेलला पुन्हा तुमचा पासवर्ड हवा आहे.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS मेलला पुन्हा तुमचा पासवर्ड हवा आहे.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>आउटबॉक्समध्ये जतन केले. तुम्ही ऑनलाइन परत आल्यावर ते जाते.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>तुमचा मेल Wild OS वर आणा</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>तुमचा मेल Loomra OS वर आणा</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ was read on %4.</source>
             <translation>प्रत्येक खात्यासाठी स्वाक्षऱ्या, आणि नवीन संदेश कसे सुरू होतात</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Wild OS मध्ये आणि बाहेर मेल, संपर्क आणि कॅलेंडर हलवा</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Loomra OS मध्ये आणि बाहेर मेल, संपर्क आणि कॅलेंडर हलवा</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ was read on %4.</source>
             <translation>थीम</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Wild OS काहीही वापरत असले तरी मेल फिकट किंवा गडद राहू शकतो.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Loomra OS काहीही वापरत असले तरी मेल फिकट किंवा गडद राहू शकतो.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Wild OS प्रमाणे</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Loomra OS प्रमाणे</translation>
         </message>
         <message>
             <source>Light</source>

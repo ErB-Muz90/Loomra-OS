@@ -1,4 +1,4 @@
-/* Wild OS installer stylesheet for the pages Calamares draws with widgets
+/* Loomra OS installer stylesheet for the pages Calamares draws with widgets
  * (partitioning, the install progress and every dialog).
  *
  * QSS cannot import the WildOS.UI QML module, so the values are copied from
@@ -459,7 +459,7 @@ QLabel#exec-message,
     border: none;
 }
 
-/* Partitioning: the disk page (ChoicePage), "Where should Wild OS go?" in
+/* Partitioning: the disk page (ChoicePage), "Where should Loomra OS go?" in
  * the design. Its layout and wording come from wildos-disk-page.patch. */
 
 #ChoicePage QLabel#m_drivesLabel {
@@ -689,7 +689,7 @@ QMessageBox#sheetDialog QLabel#qt_msgbox_informativelabel {
     color: rgba(232, 236, 248, 0.8);
 }
 
-/* Qt's stock question mark has no place in the Wild OS dialogs; the title
+/* Qt's stock question mark has no place in the Loomra OS dialogs; the title
    already asks the question. */
 QMessageBox QLabel#qt_msgboxex_icon_label {
     image: none;

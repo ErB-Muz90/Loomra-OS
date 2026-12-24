@@ -16,12 +16,12 @@
             <translation>空き領域が足りません。%1 MB 必要です。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS はホーム フォルダー内の Applications フォルダーに書き込めませんでした。</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS はホーム フォルダー内の Applications フォルダーに書き込めませんでした。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS はスタートに追加できませんでした。</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS はスタートに追加できませんでした。</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>このファイルは Windows プログラムではないか、破損しています。入手元を確認して、もう一度ダウンロードしてください。</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>この PC は Windows 11 Home のため、Wild OS ではまだ Windows アプリを実行できません。Windows 11 Pro へのアップグレード (この PC のライセンスを使用) を行うか、Wild OS 版または Office on the web をご利用ください。</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>この PC は Windows 11 Home のため、Loomra OS ではまだ Windows アプリを実行できません。Windows 11 Pro へのアップグレード (この PC のライセンスを使用) を行うか、Loomra OS 版または Office on the web をご利用ください。</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>完全には動作しない可能性があります</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OS では動作しません</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OS では動作しません</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>まだテストされていません</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS でテスト済みのアプリです</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS でテスト済みのアプリです</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>この PC では実行できません</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS ではまだこのアプリをテストしていません</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS ではまだこのアプリをテストしていません</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>信頼できるアプリだけをインストールしてください</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 は Wild OS アプリとして使うのが最適です。通話、画面共有、通知がネイティブに動作し、Windows モードなしですぐに起動します。</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 は Loomra OS アプリとして使うのが最適です。通話、画面共有、通知がネイティブに動作し、Windows モードなしですぐに起動します。</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1 を Wild OS アプリとしてインストール (推奨)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1 を Loomra OS アプリとしてインストール (推奨)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 は別の種類のプロセッサ用に作られているため、この PC では実行できません。代わりに x86_64 または amd64 と書かれたバージョンをダウンロードしてください。</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>この PC は、セキュリティ設定によりホーム フォルダーからプログラムを実行できないようになっています。Wild OS はこの設定を回避しません。Store からアプリをインストールするか、この PC の管理者に問い合わせてください。</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>この PC は、セキュリティ設定によりホーム フォルダーからプログラムを実行できないようになっています。Loomra OS はこの設定を回避しません。Store からアプリをインストールするか、この PC の管理者に問い合わせてください。</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

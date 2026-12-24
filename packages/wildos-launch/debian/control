@@ -1,7 +1,7 @@
 Source: wildos-launch
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -22,7 +22,7 @@ Depends:
  ${misc:Depends},
  kwin-wayland,
  qt6-wayland,
-Description: Wild OS app start tracking
+Description: Loomra OS app start tracking
  Follows each app from the moment it is started until its window opens,
  so the taskbar's starting line lasts exactly as long as the start, even
  when another window is clicked meanwhile. After sign-in the most used

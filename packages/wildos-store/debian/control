@@ -1,7 +1,7 @@
 Source: wildos-store
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -24,7 +24,7 @@ Architecture: any
 # apt refuses to remove it, even from a terminal, unless told
 # --allow-remove-essential.
 Protected: yes
-# Takes over the Wild OS theme's Ganger icon from older Ganger packages.
+# Takes over the Loomra OS theme's Ganger icon from older Ganger packages.
 Replaces: ganger (<< 0.16.0~beta.2+r1)
 Depends:
  ${shlibs:Depends},
@@ -47,12 +47,12 @@ Recommends:
 # settings-steam, which Get on Steam runs.
  wildos-settings (>= 0.1.231),
  plasma-integration,
-Description: Wild OS Store
- The app store of Wild OS, laid out the way the Microsoft Store is: a home
+Description: Loomra OS Store
+ The app store of Loomra OS, laid out the way the Microsoft Store is: a home
  page of free apps that replace the ones people used on Windows, browsing by
  category, search that understands Windows app names, and an Installed and
  Updates view.
  .
- Apps come from the Wild OS package repositories through PackageKit and from
+ Apps come from the Loomra OS package repositories through PackageKit and from
  Flathub through libflatpak. Flathub apps install for the signed-in user and
  their sandbox permissions can be changed on the app's page.

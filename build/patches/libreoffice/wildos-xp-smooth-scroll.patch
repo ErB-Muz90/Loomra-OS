@@ -16,7 +16,7 @@ Description: Smooth wheel and touchpad scrolling in Write and Slides
  animations off a notch jumps and there is no fling.
  The functions are extern "C" and declared where they are used, so no public
  header changes.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/vcl/qt5/QtWidget.cxx
@@ -33,7 +33,7 @@ Forwarded: not-needed
      handleMouseEnterLeaveEvent(pEvent);
  }
  
-+// Wild OS: defined in vcl (window2.cxx). Write and Slides scroll by pixels,
++// Loomra OS: defined in vcl (window2.cxx). Write and Slides scroll by pixels,
 +// so they need what the Qt event knows and SalWheelMouseEvent does not: a
 +// touchpad's pixel distance and where in a gesture the event falls.
 +extern "C" void wildos_vcl_set_wheel(bool bValid, double fPixelX, double fPixelY, double fAngleX,
@@ -98,7 +98,7 @@ Forwarded: not-needed
  
  /* vim:set shiftwidth=4 softtabstop=4 expandtab: */
 +
-+// Wild OS: smooth scrolling for Write and Slides. A wheel notch eases the view
++// Loomra OS: smooth scrolling for Write and Slides. A wheel notch eases the view
 +// to its new place, the way Word and PowerPoint do, instead of jumping three
 +// lines; a touchpad moves the view pixel for pixel and a fling carries on and
 +// slows down after the fingers lift. Distances are worked out in screen
@@ -343,7 +343,7 @@ Forwarded: not-needed
      SfxViewShell::Move();
  }
  
-+// Wild OS: smooth wheel and touchpad scrolling, in vcl (window2.cxx).
++// Loomra OS: smooth wheel and touchpad scrolling, in vcl (window2.cxx).
 +extern "C" bool wildos_vcl_smooth_scroll(vcl::Window* pWin, const CommandEvent* pCmd,
 +                                         Scrollable* pVScrl);
 +
@@ -366,7 +366,7 @@ Forwarded: not-needed
      return bRet;
  }
  
-+// Wild OS: smooth wheel and touchpad scrolling, in vcl (window2.cxx).
++// Loomra OS: smooth wheel and touchpad scrolling, in vcl (window2.cxx).
 +extern "C" bool wildos_vcl_smooth_scroll(vcl::Window* pWin, const CommandEvent* pCmd,
 +                                         Scrollable* pVScrl);
 +

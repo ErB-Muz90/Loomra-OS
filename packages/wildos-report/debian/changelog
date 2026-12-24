@@ -1,18 +1,18 @@
 wildos-report (0.1.27) trixie; urgency=medium
 
-  * The Wild OS guide is on the desktop, as Get Started is on a new
+  * The Loomra OS guide is on the desktop, as Get Started is on a new
     Windows PC. New accounts find it there at their first sign-in, and
     accounts made before this get it once at their next. Its name follows
     the language chosen in Settings, it opens without asking, and once
     deleted it stays deleted.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:20:29 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:20:29 +0000
 
 wildos-report (0.1.26) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:37:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:37:37 +0000
 
 wildos-report (0.1.25) trixie; urgency=medium
 
@@ -23,21 +23,21 @@ wildos-report (0.1.25) trixie; urgency=medium
   * If your issue goes up without the zip, a notification a few minutes
     later says so, with buttons to open the issue and show the file.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:36:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:36:11 +0000
 
 wildos-report (0.1.24) trixie; urgency=medium
 
-  * Wild OS guide in Start opens a short guide to Wild OS in your language:
+  * Loomra OS guide in Start opens a short guide to Loomra OS in your language:
     the shortcuts worth knowing, where things are, and what to try when
     something goes wrong (#290).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 18:30:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 18:30:54 +0000
 
 wildos-report (0.1.23) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
 
 wildos-report (0.1.22) trixie; urgency=medium
 
@@ -45,7 +45,7 @@ wildos-report (0.1.22) trixie; urgency=medium
     date order chosen in Settings, and screenshot and video sizes the
     number format.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-report (0.1.21) trixie; urgency=medium
 
@@ -58,7 +58,7 @@ wildos-report (0.1.21) trixie; urgency=medium
     and Open GitHub puts each one beside it in Downloads to drag into the
     issue so it plays there (#282).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:53:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:53:44 +0000
 
 wildos-report (0.1.20) trixie; urgency=medium
 
@@ -67,7 +67,7 @@ wildos-report (0.1.20) trixie; urgency=medium
     onto the list, which lights up with "Drop pictures here". They are
     saved as a clean PNG and sized down like a chosen picture (#254).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:19:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:19:11 +0000
 
 wildos-report (0.1.19) trixie; urgency=medium
 
@@ -75,7 +75,7 @@ wildos-report (0.1.19) trixie; urgency=medium
     lines when they don't fit on one, as in Italian, instead of pushing the
     text and buttons past the dialog's edge (#242).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:26:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:26:36 +0000
 
 wildos-report (0.1.17) trixie; urgency=medium
 
@@ -84,48 +84,48 @@ wildos-report (0.1.17) trixie; urgency=medium
     log, with personal details taken out as everywhere else in the report
     (#237).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:53:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:53:12 +0000
 
 wildos-report (0.1.16) trixie; urgency=medium
 
   * Opens straight into its window.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-report (0.1.15) trixie; urgency=medium
 
   * A report about Windows mode includes its setup log, so a setup that
     failed earlier, even before a restart, shows what went wrong.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:47:43 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:47:43 +0000
 
 wildos-report (0.1.14) trixie; urgency=medium
 
   * A report about the Calendar includes the taskbar's logs too, for the
     calendar that opens from the clock.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 13:52:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 13:52:51 +0000
 
 wildos-report (0.1.13) trixie; urgency=medium
 
   * Dialog buttons follow Windows 11's order.
   * Report a problem fits half a small screen: the steps keep only their numbers and the fields stack.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-report (0.1.12) trixie; urgency=medium
 
   * The loading screen no longer repeats a privacy promise.
   * The steps column no longer has the Nothing is sent for you card.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:08 +0000
 
 wildos-report (0.1.11) trixie; urgency=medium
 
   * Report a problem no longer crashes when you close it while the Finish
     in your browser dialog is still open after Open GitHub.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 21:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 21:00:00 +0000
 
 wildos-report (0.1.10) trixie; urgency=medium
 
@@ -133,7 +133,7 @@ wildos-report (0.1.10) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-report (0.1.9) trixie; urgency=medium
 
@@ -141,7 +141,7 @@ wildos-report (0.1.9) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-report (0.1.8) trixie; urgency=medium
 
@@ -149,14 +149,14 @@ wildos-report (0.1.8) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-report (0.1.7) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-report (0.1.6) trixie; urgency=medium
 
@@ -169,7 +169,7 @@ wildos-report (0.1.6) trixie; urgency=medium
     public list of new issues for up to half an hour, without signing in
     and without sending anything.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:54:43 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:54:43 +0000
 
 wildos-report (0.1.5) trixie; urgency=medium
 
@@ -178,37 +178,37 @@ wildos-report (0.1.5) trixie; urgency=medium
     Each is added as a fresh copy with no location, camera details or
     file name in it, as a new screenshot is.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:26:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:26:50 +0000
 
 wildos-report (0.1.4) trixie; urgency=medium
 
   * Report a problem from an event in Settings > System > History comes
     with that event attached, and looks at the logs from when it happened.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 14:12:47 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 14:12:47 +0000
 
 wildos-report (0.1.3) trixie; urgency=medium
 
   * Starting an app no longer fills the system log with lines about KDE's
     crash reporter, which stays off.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 12:19:13 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 12:19:13 +0000
 
 wildos-report (0.1.2) trixie; urgency=medium
 
   * Closing the window ends the app, so it opens again the next time.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 10:21:27 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 10:21:27 +0000
 
 wildos-report (0.1.1) trixie; urgency=medium
 
   * Crash notices: crashes are recorded again, as which program, the signal
     and the time only.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:09:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:09:32 +0000
 
 wildos-report (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:55:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:55:00 +0000

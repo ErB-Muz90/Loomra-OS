@@ -5,7 +5,7 @@ it is typed. The cursor was drawn across the whole preedit, so a bar
 cursor stayed at the start of the word while the letters appeared after
 it. It is now drawn in one cell at the input method's cursor position,
 after the word unless the input method says otherwise.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 
 --- a/lib/TerminalDisplay.h
 +++ b/lib/TerminalDisplay.h

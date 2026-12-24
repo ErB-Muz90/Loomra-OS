@@ -5,12 +5,12 @@
 <!-- Settings > System > Recovery. One helper, which takes only its own
      fixed requests (see /usr/libexec/wildos/settings-recovery). -->
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
 
   <action id="org.wildos.settings.recovery">
     <description>Manage restore points and recovery</description>
-    <message>Change the restore points or how Wild OS starts?</message>
+    <message>Change the restore points or how Loomra OS starts?</message>
     <icon_name>document-revert</icon_name>
     <defaults>
       <allow_any>no</allow_any>

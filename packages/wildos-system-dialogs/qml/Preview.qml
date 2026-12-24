@@ -26,7 +26,7 @@ Window {
     height: 900
     visible: true
     color: UI.Style.lakeNavy
-    title: "Wild OS preview"
+    title: "Loomra OS preview"
 
     Image {
         id: picture
@@ -191,7 +191,7 @@ Window {
         Caption {
             x: 60; y: 330
             heading: "Where files are saved"
-            body: "Saving in Word or Excel writes straight into your Wild OS Documents folder, so files are never trapped inside Windows."
+            body: "Saving in Word or Excel writes straight into your Loomra OS Documents folder, so files are never trapped inside Windows."
         }
         Caption {
             x: 1080; y: 160

@@ -9,7 +9,7 @@
 
 namespace
 {
-// Made by udev only while a cooler Wild OS drives is plugged in
+// Made by udev only while a cooler Loomra OS drives is plugged in
 // (packages/wildos-cooler, 70-wildos-cooler.rules). Asking the service on a
 // PC without one would start it for nothing.
 const QString coolerDevice = QStringLiteral("/dev/wildos-cooler");

@@ -128,7 +128,7 @@ PageScroll {
         title: Keyboard.downloading ? Keyboard.downloadStep : qsTr("A typing method needs a download")
         description: Keyboard.downloading ? qsTr("This takes a minute.")
             : Keyboard.downloadError.length > 0 ? Keyboard.downloadError
-            : qsTr("Wild OS downloads the typing method once, then Windows key + Space switches to it.")
+            : qsTr("Loomra OS downloads the typing method once, then Windows key + Space switches to it.")
 
         UI.Button {
             visible: !Keyboard.downloading

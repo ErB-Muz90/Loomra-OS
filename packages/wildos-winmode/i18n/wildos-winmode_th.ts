@@ -180,8 +180,8 @@
             <translation>ใช้ไฟล์ Windows 11 ที่คุณมี</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS ทำงานอยู่ในเครื่องเสมือน Windows จึงต้องทำงานในเครื่องเสมือนอีกเครื่องหนึ่งและจะช้ามาก</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS ทำงานอยู่ในเครื่องเสมือน Windows จึงต้องทำงานในเครื่องเสมือนอีกเครื่องหนึ่งและจะช้ามาก</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Windows ในพีซีเครื่องนี้เป็น Windows Home ซึ่งแสดงแอปของตัวเองที่นี่ไม่ได้ สำเนาใหม่ทำได้</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>แอป ไฟล์ และการตั้งค่าของคุณ ตามที่เป็นอยู่ ไดรฟ์ของ Windows จะเป็นของ Windows ขณะที่ Windows ทำงาน และจะกลับมาเป็นของ Wild OS เมื่อ Windows ปิด</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>แอป ไฟล์ และการตั้งค่าของคุณ ตามที่เป็นอยู่ ไดรฟ์ของ Windows จะเป็นของ Windows ขณะที่ Windows ทำงาน และจะกลับมาเป็นของ Loomra OS เมื่อ Windows ปิด</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows ใช้โปรเซสเซอร์ในการแสดงผล เหมือนไม่มีอุปกรณ์กราฟิก</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>เร็วขึ้นสำหรับแอป 3D และแอปออกแบบ Wild OS ใช้อุปกรณ์กราฟิกนั้นไม่ได้ขณะที่ Windows ใช้อยู่ และ Windows จะปิดเครื่องแทนการบันทึกลงดิสก์</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>เร็วขึ้นสำหรับแอป 3D และแอปออกแบบ Loomra OS ใช้อุปกรณ์กราฟิกนั้นไม่ได้ขณะที่ Windows ใช้อยู่ และ Windows จะปิดเครื่องแทนการบันทึกลงดิสก์</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows ได้ใช้กราฟิกในตัวร่วมกัน ทำให้แอปลื่นขึ้นโดยแทบไม่กระทบ Wild OS</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows ได้ใช้กราฟิกในตัวร่วมกัน ทำให้แอปลื่นขึ้นโดยแทบไม่กระทบ Loomra OS</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>พีซีเครื่องนี้เริ่มระบบด้วยอุปกรณ์นี้</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS ต้องใช้อุปกรณ์นี้ เพราะพีซีเครื่องนี้ไม่มีกราฟิกอื่น</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS ต้องใช้อุปกรณ์นี้ เพราะพีซีเครื่องนี้ไม่มีกราฟิกอื่น</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU ปิดอยู่ในการตั้งค่าเฟิร์มแวร์ของพีซีเครื่องนี้</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>กราฟิก Intel รุ่นนี้แยกส่วนที่แบ่งออกไปให้อยู่ห่างจาก Wild OS ไม่ได้</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>กราฟิก Intel รุ่นนี้แยกส่วนที่แบ่งออกไปให้อยู่ห่างจาก Loomra OS ไม่ได้</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>กราฟิก Intel จะเปลี่ยนไปใช้ไดรเวอร์ที่ใหม่กว่า</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS รวมกราฟิกในตัวไว้ใน IOMMU</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS รวมกราฟิกในตัวไว้ใน IOMMU</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>ตั้งค่าต่อไป</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>ในเครื่องเสมือน การตั้งค่าอาจใช้เวลาหลายชั่วโมง และแอป Windows จะช้ามาก โหมด Windows สร้างมาสำหรับ Wild OS ที่ติดตั้งบนพีซีโดยตรง</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>ในเครื่องเสมือน การตั้งค่าอาจใช้เวลาหลายชั่วโมง และแอป Windows จะช้ามาก โหมด Windows สร้างมาสำหรับ Loomra OS ที่ติดตั้งบนพีซีโดยตรง</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>โหมด Windows สร้างมาสำหรับ Wild OS ที่ติดตั้งบนพีซีโดยตรง ไม่ใช่ในเครื่องเสมือน</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>โหมด Windows สร้างมาสำหรับ Loomra OS ที่ติดตั้งบนพีซีโดยตรง ไม่ใช่ในเครื่องเสมือน</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>ทำอย่างอื่นต่อระหว่างที่ทำงาน</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>ปิดหน้าต่างนี้ แล้ว Wild OS จะแจ้งให้ทราบเมื่อพร้อม การตั้งค่าใช้เฉพาะกำลังที่เหลือ</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>ปิดหน้าต่างนี้ แล้ว Loomra OS จะแจ้งให้ทราบเมื่อพร้อม การตั้งค่าใช้เฉพาะกำลังที่เหลือ</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>สิ่งที่ดาวน์โหลดมาไม่ใช่ไดรเวอร์ ลองอีกครั้งในภายหลัง</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS กำลังติดตั้งการอัปเดต ลองอีกครั้งเมื่อเสร็จแล้ว</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS กำลังติดตั้งการอัปเดต ลองอีกครั้งเมื่อเสร็จแล้ว</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>อ่านผลิตภัณฑ์คีย์ไม่ได้ เริ่มใหม่และพิมพ์อีกครั้ง</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>สิทธิ์การใช้งานนี้เป็นของ Windows 11 Home ซึ่งแสดงแอป Windows บน Wild OS ไม่ได้</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>สิทธิ์การใช้งานนี้เป็นของ Windows 11 Home ซึ่งแสดงแอป Windows บน Loomra OS ไม่ได้</translation>
         </message>
         <message>
             <source>The download stopped.</source>

@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS で「%1」が見つかりません。スペルを確認して、もう一度お試しください。</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS で「%1」が見つかりません。スペルを確認して、もう一度お試しください。</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>ドライブが接続されていません。</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>ファイルがフォーマットできるのは取り外し可能なドライブのみで、Wild OS が動作しているドライブはフォーマットできません。</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>ファイルがフォーマットできるのは取り外し可能なドライブのみで、Loomra OS が動作しているドライブはフォーマットできません。</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>このディスク イメージを開けませんでした。読み取り権限があるか確認して、もう一度お試しください。</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>このディスク イメージを開けませんでした。破損しているか、Wild OS が読み取れない種類のディスク イメージの可能性があります。</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>このディスク イメージを開けませんでした。破損しているか、Loomra OS が読み取れない種類のディスク イメージの可能性があります。</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 に %2 という共有フォルダーはありません。名前を確認してもう一度お試しください。</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 は SMB1 でしかファイルを共有していません。SMB1 は古く、もう安全ではないため、Wild OS では使いません。機器の設定で SMB2 または SMB3 をオンにしてから、もう一度お試しください。</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 は SMB1 でしかファイルを共有していません。SMB1 は古く、もう安全ではないため、Loomra OS では使いません。機器の設定で SMB2 または SMB3 をオンにしてから、もう一度お試しください。</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>%1 を実行しますか?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>このショートカットは、Wild OS や Store に含まれていないプログラムを起動します。入手元がわかっている場合のみ実行してください。</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>このショートカットは、Loomra OS や Store に含まれていないプログラムを起動します。入手元がわかっている場合のみ実行してください。</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>この項目はもうありません。移動または削除された可能性があります。</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS は%1ことができませんでした。</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS は%1ことができませんでした。</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 は別の種類のプロセッサ用に作られているため、この PC では実行できません。x86_64 または amd64 と記載されたバージョンをダウンロードしてください。</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>これは Wild OS や Store に含まれていないプログラムで、何も確認されていません。すべてのファイルを開いたり変更したりできます。入手元を信頼できる場合のみ実行してください。</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>これは Loomra OS や Store に含まれていないプログラムで、何も確認されていません。すべてのファイルを開いたり変更したりできます。入手元を信頼できる場合のみ実行してください。</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>削除した項目はごみ箱にないため、元に戻せません。</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS でこれを開けませんでした。</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS でこれを開けませんでした。</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>ショートカットの場所を入力してください。</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS で「%1」が見つかりません。スペルを確認して、もう一度お試しください。</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS で「%1」が見つかりません。スペルを確認して、もう一度お試しください。</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS が認識できない場所です。~/Documents などのフォルダーまたはファイル、あるいは Web アドレスを入力してください。</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS が認識できない場所です。~/Documents などのフォルダーまたはファイル、あるいは Web アドレスを入力してください。</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>セーフ ボックスで開きますか?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1ファイルやネットワークから隔離され、サウンドもカメラも使えない状態で動作します。保存したものは閉じると消えます。これでほとんどの被害を防げますが、Wild OS 自体を攻撃するために作られたプログラムは、突破する可能性があります。</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1ファイルやネットワークから隔離され、サウンドもカメラも使えない状態で動作します。保存したものは閉じると消えます。これでほとんどの被害を防げますが、Loomra OS 自体を攻撃するために作られたプログラムは、突破する可能性があります。</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>ファイル</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>ファイルがフォーマットできるのは USB スティックや SD カードなどの取り外し可能なドライブのみで、Wild OS が動作しているドライブはフォーマットできません。</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>ファイルがフォーマットできるのは USB スティックや SD カードなどの取り外し可能なドライブのみで、Loomra OS が動作しているドライブはフォーマットできません。</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>この %1 をフォーマットしますか?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>この %1 には Wild OS が読み取れるものがないため、使用する前にフォーマットが必要です。フォーマットすると、中のデータはすべて消去されます。</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>この %1 には Loomra OS が読み取れるものがないため、使用する前にフォーマットが必要です。フォーマットすると、中のデータはすべて消去されます。</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>このフォルダーは取り外せるドライブにあります。他の PC に接続した人は、これらのファイルを開けます。</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>これらのフォルダーは Wild OS のものです。表示はできますが、変更できるのは管理者のみです。</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>これらのフォルダーは Loomra OS のものです。表示はできますが、変更できるのは管理者のみです。</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>これはフォルダーではなくファイルです。</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS でこのフォルダーを開けませんでした。</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS でこのフォルダーを開けませんでした。</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>管理者</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>このフォルダーを管理者として開いています。ここでの変更は Wild OS 自体に影響するため、注意してください。</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>このフォルダーを管理者として開いています。ここでの変更は Loomra OS 自体に影響するため、注意してください。</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>近くの PC に送信</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>このネットワーク上にある、この PC とリンクされていない Wild OS PC です。受信側の PC で受け取る前に確認されます。</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>このネットワーク上にある、この PC とリンクされていない Loomra OS PC です。受信側の PC で受け取る前に確認されます。</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>近くの PC を探しています。両方に Wild OS が必要で、このネットワークを両方でホームに設定している必要があります。</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>近くの PC を探しています。両方に Loomra OS が必要で、このネットワークを両方でホームに設定している必要があります。</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>このデジタル署名は正常です。</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>このデジタル署名は無効です。署名後にファイルが変更されたか、署名者が Wild OS の信頼する署名者ではない可能性があります。</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>このデジタル署名は無効です。署名後にファイルが変更されたか、署名者が Loomra OS の信頼する署名者ではない可能性があります。</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>署名時刻</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Wild OS が信頼する証明機関に対してオフラインで確認しているため、その後に失効した証明書は検出されません。</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Loomra OS が信頼する証明機関に対してオフラインで確認しているため、その後に失効した証明書は検出されません。</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>展開先</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS はここに %1 を作成できませんでした。空き容量があること、およびこのフォルダーに保存できることを確認してください。</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS はここに %1 を作成できませんでした。空き容量があること、およびこのフォルダーに保存できることを確認してください。</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

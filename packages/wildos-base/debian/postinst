@@ -44,7 +44,7 @@ retire_other_brave_sources() {
     for f in /etc/apt/sources.list /etc/apt/sources.list.d/*.list; do
         [ -f "$f" ] || continue
         if grep -q '^[[:space:]]*deb[^#]*brave-browser-apt-release\.s3\.brave\.com' "$f"; then
-            sed -i 's|^\([[:space:]]*deb[^#]*brave-browser-apt-release\.s3\.brave\.com.*\)$|# Wild OS: brave.sources has this now. \1|' "$f"
+            sed -i 's|^\([[:space:]]*deb[^#]*brave-browser-apt-release\.s3\.brave\.com.*\)$|# Loomra OS: brave.sources has this now. \1|' "$f"
         fi
     done
     for f in /etc/apt/sources.list.d/*.sources; do
@@ -67,13 +67,13 @@ if [ "$1" = "configure" ]; then
         sed -i 's/^Architectures: amd64$/Architectures: amd64 i386/' /etc/apt/sources.list.d/wildos.sources
     fi
     # base-files owns /usr/lib/os-release. A diversion keeps its copy on disk
-    # under another name, so base-files upgrades never overwrite the Wild OS
+    # under another name, so base-files upgrades never overwrite the Loomra OS
     # identity.
     dpkg-divert --package wildos-base --add --rename \
         --divert /usr/lib/os-release.debian /usr/lib/os-release
     ln -sfn wildos/os-release /usr/lib/os-release
 
-    # Wild OS's update-grub runs one at a time and never leaves grub.cfg
+    # Loomra OS's update-grub runs one at a time and never leaves grub.cfg
     # half written (see /usr/libexec/wildos/update-grub). grub2-common's
     # copy is kept under another name, as os-release's is above, and GRUB
     # updates write theirs there. It goes in before the menu is written
@@ -121,7 +121,7 @@ if [ "$1" = "triggered" ]; then
 fi
 
 # Kicksecure's privleap only serves its own account names and the privleap
-# group, so leapctl failed at every sign-in for accounts Wild OS made. New
+# group, so leapctl failed at every sign-in for accounts Loomra OS made. New
 # accounts get the group (wildos-setup, settings-users); everyone who can
 # sign in (the console group) gets it here.
 if [ "$1" = "configure" ] && getent group privleap >/dev/null && getent group console >/dev/null; then

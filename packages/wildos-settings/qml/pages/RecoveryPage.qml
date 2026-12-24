@@ -5,7 +5,7 @@ import WildOS.UI as UI
 
 // System > Recovery (RecoveryPage.dc): restore points, taken before every
 // update and driver install and on demand, each with Go back; then what to
-// do if something goes wrong: Reset Wild OS, start-up options, and a way
+// do if something goes wrong: Reset Loomra OS, start-up options, and a way
 // to Backup and Rewind for people's own files.
 // Everything here is the restore-points tool of wildos-recovery, through
 // Recovery and its one root helper.
@@ -241,7 +241,7 @@ PageScroll {
                         strokeWidth: 1.8
                         color: UI.Style.ink
                     }
-                    title: qsTr("Reset Wild OS")
+                    title: qsTr("Reset Loomra OS")
                     description: qsTr("Back to how it was when installed. Keep your files, or remove everything.")
 
                     UI.Button {
@@ -265,7 +265,7 @@ PageScroll {
                     title: qsTr("Start-up options")
                     description: Recovery.startupRecovery
                         ? qsTr("Earlier versions, safe mode and repair tools. Or hold Shift while the PC starts.")
-                        : qsTr("Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.")
+                        : qsTr("Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.")
 
                     UI.Button {
                         anchors.verticalCenter: parent.verticalCenter

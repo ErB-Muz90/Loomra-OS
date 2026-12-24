@@ -17,7 +17,7 @@
 
 namespace
 {
-const QString service = QStringLiteral("Wild OS PDF");
+const QString service = QStringLiteral("Loomra OS PDF");
 const QString key = QStringLiteral("signatures");
 // fonts-dancingscript, a Depends of this package.
 const QString handwriting = QStringLiteral("Dancing Script");

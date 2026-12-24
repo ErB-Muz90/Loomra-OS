@@ -4,8 +4,8 @@ import WildOS.Welcome
 import WildOS.UI as UI
 
 // Step 6, from WelcomePrivacy.dc.html (3.8). Every switch reads and writes the
-// real setting. A switch Wild OS cannot change on this computer stays
-// locked at what is actually true and says why; the two things Wild OS has
+// real setting. A switch Loomra OS cannot change on this computer stays
+// locked at what is actually true and says why; the two things Loomra OS has
 // no switch for at all (location, web search from Start) are stated as
 // plain facts rather than drawn as switches that never move.
 StepPage {

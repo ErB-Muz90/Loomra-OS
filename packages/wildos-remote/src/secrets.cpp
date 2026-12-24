@@ -4,7 +4,7 @@
 
 namespace
 {
-const QString service = QStringLiteral("Wild OS Remote");
+const QString service = QStringLiteral("Loomra OS Remote");
 }
 
 Secrets *Secrets::instance()

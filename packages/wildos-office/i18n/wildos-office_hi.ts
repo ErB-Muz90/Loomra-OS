@@ -67,8 +67,8 @@
             <translation>एक खाली वाइडस्क्रीन स्लाइड, शीर्षक के लिए तैयार।</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS शैलियों वाला एक खाली A4 पेज।</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS शैलियों वाला एक खाली A4 पेज।</translation>
         </message>
         <message>
             <source>Home</source>

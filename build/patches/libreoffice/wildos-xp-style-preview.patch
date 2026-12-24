@@ -11,7 +11,7 @@ Description: Live preview of paragraph styles from the style cards
  style for real as before.
  The font name and size boxes are not covered: their drop-down lists give
  no hover position to preview.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/svx/source/inc/StylesPreviewWindow.hxx
@@ -28,7 +28,7 @@ Forwarded: not-needed
  
      OUString m_sSelectedStyle;
  
-+    // Wild OS: resting the pointer on a card shows the style in the document,
++    // Loomra OS: resting the pointer on a card shows the style in the document,
 +    // as Word's gallery does, and moving off takes it back. The preview is
 +    // one undo step that is undone again and never stays in the history.
 +    Timer m_aWildOSPreviewTimer;

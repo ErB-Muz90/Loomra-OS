@@ -1,6 +1,6 @@
 // Notices a game launcher (Steam, Heroic, Lutris) being installed and asks
 // the session's system dialogs (wildos-system-dialogs, ShowGameReady) to
-// offer what games need that Wild OS keeps off: Steam and 32-bit apps, and
+// offer what games need that Loomra OS keeps off: Steam and 32-bit apps, and
 // anti-cheat support.
 //
 // It is not left running: wildos-game-launchers.path starts it each time

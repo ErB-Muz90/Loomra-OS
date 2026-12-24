@@ -1433,8 +1433,8 @@
             <translation>Nome</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Notebook Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Notebook Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Salvar no meu chaveiro</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Seu chaveiro é bloqueado com a senha do Wild OS, então as senhas salvas só podem ser lidas enquanto você está conectado. Nada é salvo até o Windows aceitar.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Seu chaveiro é bloqueado com a senha do Loomra OS, então as senhas salvas só podem ser lidas enquanto você está conectado. Nada é salvo até o Windows aceitar.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Salvar no meu chaveiro</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Seu chaveiro é bloqueado com a senha do Wild OS, então as senhas salvas só podem ser lidas enquanto você está conectado. Nada é salvo até o servidor aceitar.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Seu chaveiro é bloqueado com a senha do Loomra OS, então as senhas salvas só podem ser lidas enquanto você está conectado. Nada é salvo até o servidor aceitar.</translation>
         </message>
         <message>
             <source>Cancel</source>

@@ -5,8 +5,8 @@ using System.Text;
 
 namespace WildOS.Guest
 {
-    // The top-level windows of this session that RemoteApp shows on Wild OS,
-    // with the program behind each. Wild OS matches them to its own windows
+    // The top-level windows of this session that RemoteApp shows on Loomra OS,
+    // with the program behind each. Loomra OS matches them to its own windows
     // by handle: FreeRDP names each RemoteApp window "RAIL:<handle>".
     static class Windows
     {
@@ -88,7 +88,7 @@ namespace WildOS.Guest
             w["width"] = (long)width;
             w["height"] = (long)height;
             // What decides whether RemoteApp's client shows a window, for
-            // the record when one Windows lists never reaches Wild OS (#253).
+            // the record when one Windows lists never reaches Loomra OS (#253).
             w["style"] = Native.GetWindowLong(hwnd, Native.GWL_STYLE) & 0xffffffffL;
             w["exstyle"] = ex & 0xffffffffL;
             w["x"] = (long)rect.Left;
@@ -170,7 +170,7 @@ namespace WildOS.Guest
         }
 
         // A short fingerprint, so a change is only reported when something
-        // Wild OS cares about changed.
+        // Loomra OS cares about changed.
         public static string Fingerprint(List<object> windows)
         {
             var sb = new StringBuilder();

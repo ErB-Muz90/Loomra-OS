@@ -116,8 +116,8 @@
             <translation>Sjekk navnet og prøv på nytt.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS finner ikke «%1». Sjekk navnet og prøv på nytt.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS finner ikke «%1». Sjekk navnet og prøv på nytt.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS-skrivebord</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS-skrivebord</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Bakgrunnsprosesser</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS-prosesser</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS-prosesser</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Ingenting som kjører, samsvarer med «%1».</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS bruker denne for å kjøre. Å avslutte den kan føre til at deler av systemet slutter å fungere til du starter på nytt.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS bruker denne for å kjøre. Å avslutte den kan føre til at deler av systemet slutter å fungere til du starter på nytt.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Opprett ny oppgave</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Skriv navnet på et program, så åpner Wild OS det for deg.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Skriv navnet på et program, så åpner Loomra OS det for deg.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Tjeneste for systemovervåking</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS-skrivebord</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS-skrivebord</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>System</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS trenger tillatelse fra en administrator for å endre denne tjenesten.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS trenger tillatelse fra en administrator for å endre denne tjenesten.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Ingen tjeneste samsvarer med «%1».</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS kunne ikke lese listen over tjenester.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS kunne ikke lese listen over tjenester.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Hvor ofte tallene og grafene endres</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Vis Wild OS-prosesser</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Vis Loomra OS-prosesser</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Ingen oppstartsapp samsvarer med «%1».</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Ingen apper starter når du logger på. Apper du setter til å starte med Wild OS, vises her.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Ingen apper starter når du logger på. Apper du setter til å starte med Loomra OS, vises her.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Disk (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Disk (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Nei</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Åpne i Wild OS</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Åpne i Loomra OS</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>System</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS sin egen kjerne og drivere</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS sin egen kjerne og drivere</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

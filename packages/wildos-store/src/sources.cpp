@@ -117,12 +117,12 @@ QVariantList Sources::list() const
             {QStringLiteral("installed"), int(std::count(origins.cbegin(), origins.cend(), s.name))},
         };
     }
-    // Wild OS's own repositories, which Wild OS keeps and updates itself.
+    // Loomra OS's own repositories, which Loomra OS keeps and updates itself.
     out << QVariantMap{
         {QStringLiteral("name"), QStringLiteral("@debian")},
         {QStringLiteral("title"), QStringLiteral("Debian")},
         {QStringLiteral("address"), QStringLiteral("deb.debian.org")},
-        {QStringLiteral("comment"), tr("The system Wild OS is built on, and thousands of apps tested with it")},
+        {QStringLiteral("comment"), tr("The system Loomra OS is built on, and thousands of apps tested with it")},
         {QStringLiteral("kind"), QStringLiteral("system")},
         {QStringLiteral("enabled"), true},
         {QStringLiteral("locked"), true},
@@ -284,7 +284,7 @@ Sources::Parsed Sources::parse(const QByteArray &data, const QString &nameHint, 
         return out;
     }
     if (key.isEmpty() || QByteArray::fromBase64(key.toLatin1()).size() < 32) {
-        out.problem = tr("%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.").arg(out.title);
+        out.problem = tr("%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.").arg(out.title);
         return out;
     }
     if (takenUrls.contains(sameUrl(out.url))) {

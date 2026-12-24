@@ -533,7 +533,7 @@ QString install(const AppImageInfo &info, const std::function<void(int)> &progre
         // version that is open keeps running and nothing is left half done.
         QSaveFile out(target);
         if (!out.open(QIODevice::WriteOnly)) {
-            return QCoreApplication::translate("AppImageSetup", "Wild OS couldn't write to the Applications folder in your Home folder.");
+            return QCoreApplication::translate("AppImageSetup", "Loomra OS couldn't write to the Applications folder in your Home folder.");
         }
         qint64 done = 0;
         int shown = -1;
@@ -544,7 +544,7 @@ QString install(const AppImageInfo &info, const std::function<void(int)> &progre
                 out.cancelWriting();
                 return in.error() != QFileDevice::NoError
                     ? QCoreApplication::translate("AppImageSetup", "The file can't be read. It may have been moved, or the drive taken out.")
-                    : QCoreApplication::translate("AppImageSetup", "Wild OS couldn't write to the Applications folder in your Home folder.");
+                    : QCoreApplication::translate("AppImageSetup", "Loomra OS couldn't write to the Applications folder in your Home folder.");
             }
             done += chunk.size();
             const int percent = total > 0 ? int(done * 100 / total) : 100;
@@ -554,7 +554,7 @@ QString install(const AppImageInfo &info, const std::function<void(int)> &progre
             }
         }
         if (!out.commit()) {
-            return QCoreApplication::translate("AppImageSetup", "Wild OS couldn't write to the Applications folder in your Home folder.");
+            return QCoreApplication::translate("AppImageSetup", "Loomra OS couldn't write to the Applications folder in your Home folder.");
         }
     }
     QFile::setPermissions(target, QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner | QFileDevice::ReadGroup | QFileDevice::ExeGroup
@@ -607,11 +607,11 @@ QString install(const AppImageInfo &info, const std::function<void(int)> &progre
     QDir().mkpath(launchersFolder());
     QSaveFile launcher(launcherPath(info.id));
     if (!launcher.open(QIODevice::WriteOnly | QIODevice::Text)) {
-        return QCoreApplication::translate("AppImageSetup", "Wild OS couldn't add it to Start.");
+        return QCoreApplication::translate("AppImageSetup", "Loomra OS couldn't add it to Start.");
     }
     launcher.write((lines.join(QLatin1Char('\n')) + QLatin1Char('\n')).toUtf8());
     if (!launcher.commit()) {
-        return QCoreApplication::translate("AppImageSetup", "Wild OS couldn't add it to Start.");
+        return QCoreApplication::translate("AppImageSetup", "Loomra OS couldn't add it to Start.");
     }
     QFile::setPermissions(launcherPath(info.id), QFileDevice::ReadOwner | QFileDevice::WriteOwner | QFileDevice::ExeOwner | QFileDevice::ReadGroup
                                                      | QFileDevice::ReadOther);

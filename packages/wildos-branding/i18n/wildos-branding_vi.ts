@@ -1275,8 +1275,8 @@
             <translation>Dải cuộn</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Chào mừng bạn đến với Wild OS. Đã có bản cập nhật ra mắt sau khi bản sao này được tạo, nên bạn nên cài đặt ngay bây giờ. Bạn cũng có thể làm việc này sau từ biểu tượng này.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Chào mừng bạn đến với Loomra OS. Đã có bản cập nhật ra mắt sau khi bản sao này được tạo, nên bạn nên cài đặt ngay bây giờ. Bạn cũng có thể làm việc này sau từ biểu tượng này.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%1 trong %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Bộ nhớ không dùng được trả lại cho Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Bộ nhớ không dùng được trả lại cho Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>Đang chuẩn bị Windows. Ứng dụng của bạn mở ngay khi xong.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Đang cài đặt các bản cập nhật Windows và Office mà Wild OS đã kiểm tra. Ứng dụng của bạn sẽ mở như bình thường khi hoàn tất.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Đang cài đặt các bản cập nhật Windows và Office mà Loomra OS đã kiểm tra. Ứng dụng của bạn sẽ mở như bình thường khi hoàn tất.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>Thiết bị USB bị chặn</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS giữ các thiết bị USB mới cho đến khi bạn cho phép. Chỉ cho phép thiết bị mà bạn nhận ra.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS giữ các thiết bị USB mới cho đến khi bạn cho phép. Chỉ cho phép thiết bị mà bạn nhận ra.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>Bạn đã được cập nhật</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Bản cập nhật bắt đầu khi Wild OS được cài đặt</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Bản cập nhật bắt đầu khi Loomra OS được cài đặt</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4575,8 +4575,8 @@
             <translation>Khởi động lại để hoàn tất cập nhật</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS đã được cập nhật</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS đã được cập nhật</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4587,8 +4587,8 @@
             <translation>Chưa kiểm tra bản cập nhật</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS tự cập nhật sau khi được cài đặt trên máy tính của bạn.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS tự cập nhật sau khi được cài đặt trên máy tính của bạn.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>Cập nhật đang tạm dừng</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Bản cập nhật của Wild OS tự cài đặt. Bạn có thể tiếp tục làm việc.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Bản cập nhật của Loomra OS tự cài đặt. Bạn có thể tiếp tục làm việc.</translation>
         </message>
         <message>
             <source>Main and side</source>

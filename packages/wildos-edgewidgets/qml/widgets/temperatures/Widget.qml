@@ -3,7 +3,7 @@ import QtQuick.Window
 import WildOS.UI as UI
 import org.wildos.edgewidgets
 
-// The temperatures worth watching: processor, graphics, a Wild OS cooler's
+// The temperatures worth watching: processor, graphics, a Loomra OS cooler's
 // liquid and drives. A card gives each a bar; a strip lays them out two to
 // a line, without bars.
 EdgeWidget {

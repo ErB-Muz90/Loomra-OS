@@ -694,7 +694,7 @@ void Service::dialPairing(const QHostAddress &address, quint16 port)
     socket->connectToHost(address, port);
 }
 
-// Wild OS Mobile's USB network (wildos-link-usb) is a /30 with the phone at
+// Loomra OS Mobile's USB network (wildos-link-usb) is a /30 with the phone at
 // one end and the computer at the other, so the computer's address follows
 // from the phone's.
 void Service::dialUsbPeer()

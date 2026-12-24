@@ -79,7 +79,7 @@ FocusScope {
         const url = String(m.url ?? "");
         const favoriteId = String(m.favoriteId ?? "");
         if (group === "Applications" || favoriteId.startsWith("applications:")) {
-            // With Wild OS Settings installed, KDE's System Settings would be
+            // With Loomra OS Settings installed, KDE's System Settings would be
             // a confusing second "Settings".
             if (launcher.hasWildSettings && Helpers.storageId(favoriteId) === "systemsettings") {
                 return "hidden";
@@ -155,7 +155,7 @@ FocusScope {
         if (calc) {
             items.push({ header: false, kind: "calc", src: -1, title: calc.value, subtitle: calc.expression, detail: calc.expression + " =", icon: "accessories-calculator", plain: calc.plain });
         }
-        // Wild OS's own Settings pages, which KRunner doesn't know: first
+        // Loomra OS's own Settings pages, which KRunner doesn't know: first
         // when the name was typed, after the rest when only a keyword was.
         const pages = (filter === "all" || filter === "settings" ? Helpers.wildosPageMatches(launcher.query) : [])
             .map(p => ({ header: false, kind: "settings", src: -1, page: p.page, title: p.title, subtitle: p.category, detail: p.category,

@@ -1,6 +1,6 @@
 #!/usr/bin/python3
-# Wild OS Proton for the person signed in: installs the pinned GE-Proton as a
-# Steam compatibility tool with Wild OS's launcher in front, makes it Steam's
+# Loomra OS Proton for the person signed in: installs the pinned GE-Proton as a
+# Steam compatibility tool with Loomra OS's launcher in front, makes it Steam's
 # default, and adds games installed on Windows drives to Steam without
 # copying them. Settings > Gaming runs it; so does a login service, which
 # keeps everything in step after updates and after time spent in Windows.
@@ -8,7 +8,7 @@
 #   status            JSON for Settings
 #   install           download and set up the pinned version (prints progress N)
 #   ensure            what the login service runs: update, sync, apply
-#   default on|off    Wild OS Proton for every Windows game
+#   default on|off    Loomra OS Proton for every Windows game
 #   hdr auto|off      HDR in games when the desktop is in HDR
 #   sync              link games from Windows drives into Steam
 #   apply [--wait]    write what Steam's config needs (waits for Steam to close)
@@ -29,7 +29,7 @@ CONFIG = os.path.join(os.environ.get("XDG_CONFIG_HOME", os.path.join(HOME, ".con
 STATE = os.path.join(os.environ.get("XDG_STATE_HOME", os.path.join(HOME, ".local", "state")), "wildos-proton")
 CACHE = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.join(HOME, ".cache")), "wildos-proton")
 TOOL_NAME = "wildos-proton"
-DISPLAY_NAME = "Wild OS Proton"
+DISPLAY_NAME = "Loomra OS Proton"
 
 # Windows-only runtimes and tools a Windows Steam library holds; Linux Steam
 # brings its own.
@@ -149,7 +149,7 @@ def set_pref(key, value):
 # Installing
 
 def write_tool_files(root):
-    """The parts of the tool that are Wild OS's, copied rather than linked:
+    """The parts of the tool that are Loomra OS's, copied rather than linked:
     Steam's container sees the host's /usr only under /run/host."""
     tool = tool_dir(root)
     shutil.copy2(os.path.join(SHARE, "wildos-run"), os.path.join(tool, "wildos-run"))
@@ -333,7 +333,7 @@ def sync():
             if appid in linked:
                 continue
             link = os.path.join(target_apps, "common", installdir)
-            # Linked by hand before Wild OS did it: taken over as is.
+            # Linked by hand before Loomra OS did it: taken over as is.
             if os.path.islink(link) and os.path.realpath(link) == os.path.realpath(game) \
                     and os.path.exists(os.path.join(target_apps, name)):
                 linked[appid] = {"name": state.get("name", installdir), "link": link, "target": os.readlink(link),
@@ -369,7 +369,7 @@ def sync():
 
 def apply(wait):
     """CompatToolMapping in Steam's config.vdf: "0" is the default for every
-    Windows game, and games linked from Windows are pinned to Wild OS Proton
+    Windows game, and games linked from Windows are pinned to Loomra OS Proton
     so Steam never swaps their Windows files for a Linux build. Steam keeps
     this file in memory and writes it back as it closes, so it is changed
     only while Steam is closed."""

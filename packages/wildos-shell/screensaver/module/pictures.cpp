@@ -130,7 +130,7 @@ QString PictureList::pick(const QString &path) const
     return best.isEmpty() ? largest : best;
 }
 
-// The same list as Settings > Background shows, the Wild OS photo first.
+// The same list as Settings > Background shows, the Loomra OS photo first.
 QStringList PictureList::wallpapers() const
 {
     QStringList list;

@@ -308,8 +308,8 @@
             <translation>Inirerekomenda</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Binubuksan ang pahina ng issue ng Wild OS na may nakalagay na ang iyong pamagat at paglalarawan. Naka-save ang ulat sa Mga Download, handang i-drag. Kailangan ng libreng GitHub account.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Binubuksan ang pahina ng issue ng Loomra OS na may nakalagay na ang iyong pamagat at paglalarawan. Naka-save ang ulat sa Mga Download, handang i-drag. Kailangan ng libreng GitHub account.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Paglalarawan lang ang kopyahin</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Ang mga salita mo lang at ang bersyon ng Wild OS. Walang mga log o detalye tungkol sa PC na ito.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Ang mga salita mo lang at ang bersyon ng Loomra OS. Walang mga log o detalye tungkol sa PC na ito.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Ano ang nangyari?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Aling bahagi ng Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Aling bahagi ng Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Tungkol sa PC na ito</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Bersyon ng Wild OS, modelo ng PC, graphics at memory</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Bersyon ng Loomra OS, modelo ng PC, graphics at memory</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, modelo ng PC, graphics at memory</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, modelo ng PC, graphics at memory</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

@@ -5,7 +5,7 @@ Description: External monitor brightness is written at once, then throttled
  Now a change is sent to the worker at once if no write is in flight; while
  one is, only the latest value is kept and sent when the write finishes. The
  retry backoff on a failed write is unchanged.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 diff --git a/daemon/controllers/ddcutildisplay.cpp b/daemon/controllers/ddcutildisplay.cpp
@@ -24,7 +24,7 @@ index 28be7fd..1ea3164 100644
      Q_EMIT retryInitFinished(m_supportsBrightness);
  }
  
-+// Wild OS: a throttle, not a debounce. Upstream waited for a second of quiet
++// Loomra OS: a throttle, not a debounce. Upstream waited for a second of quiet
 +// before writing, so a click took a second to show on the monitor and a drag
 +// showed nothing until the pointer rested. Now the first change is written at
 +// once and, while the monitor is busy with a write (one DDC/CI write with its

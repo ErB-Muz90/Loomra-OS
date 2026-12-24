@@ -67,8 +67,8 @@
             <translation>Tukšs platekrāna slaids, gatavs virsrakstam.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Tukša A4 lapa ar Wild OS stiliem.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Tukša A4 lapa ar Loomra OS stiliem.</translation>
         </message>
         <message>
             <source>Home</source>

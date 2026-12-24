@@ -1,4 +1,4 @@
-# Lock screen fingerprint unlock for Wild OS. kscreenlocker runs this beside
+# Lock screen fingerprint unlock for Loomra OS. kscreenlocker runs this beside
 # the password (/etc/pam.d/kde) and unlocks with whichever succeeds first.
 # Takes precedence over /usr/lib/pam.d/kde-fingerprint.
 #

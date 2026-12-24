@@ -1,5 +1,5 @@
 #!/usr/bin/python3 -I
-"""Wild OS Rewind: earlier versions of people's own files.
+"""Loomra OS Rewind: earlier versions of people's own files.
 
 A read-only Btrfs snapshot of the /home subvolume each hour (or quarter
 hour, or day) that something in it changed, kept beside the restore points

@@ -1,6 +1,6 @@
 #version 440
 
-// The Wild OS saver's floor: lines running from a point on the horizon to
+// The Loomra OS saver's floor: lines running from a point on the horizon to
 // the foot of the screen, and lines across it that come towards you, closer
 // together towards the horizon. Pink far away and blue up close, as the
 // board strokes them. Drawn over the area below the horizon.

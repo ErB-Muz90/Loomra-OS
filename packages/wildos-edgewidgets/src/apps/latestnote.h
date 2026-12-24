@@ -6,7 +6,7 @@
 #include <QTimer>
 #include <QVariantList>
 
-// The newest note in Wild OS Notes, for the Notes widget. Notes keeps each
+// The newest note in Loomra OS Notes, for the Notes widget. Notes keeps each
 // note as a Markdown file in a notebook folder under ~/Notes (wildos-notes
 // NoteStore); the one changed last is the newest. Folders whose names start
 // with a dot are Notes' own and never notebooks.

@@ -905,7 +905,7 @@ void Prompts::checkRestart()
         if (now < at) {
             if (now.secsTo(at) <= noticeMinutes * 60 && m_noticeFor != at) {
                 m_noticeFor = at;
-                notifyRestart(tr("Wild OS will restart at %1").arg(ClockFormat::time(at.time())),
+                notifyRestart(tr("Loomra OS will restart at %1").arg(ClockFormat::time(at.time())),
                               tr("To finish updating, at the time you chose. Save your work before then."));
             }
             return;
@@ -947,7 +947,7 @@ bool Prompts::checkAutoRestart(const QDateTime &now)
     }
     if (!m_autoNoticeAt.isValid()) {
         m_autoNoticeAt = now;
-        notifyRestart(tr("Wild OS will restart in %1 minutes").arg(noticeMinutes),
+        notifyRestart(tr("Loomra OS will restart in %1 minutes").arg(noticeMinutes),
                       tr("To finish updating, as no one is using the PC. Using it again puts the restart off."));
         return true;
     }
@@ -1077,7 +1077,7 @@ void Prompts::notifyRestart(const QString &title, const QString &body)
     const QStringList actions{QStringLiteral("restart"), tr("Restart now"), QStringLiteral("later"), tr("Not now")};
     const QVariantMap hints{{QStringLiteral("urgency"), QVariant::fromValue(uchar(2))},
                             {QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.settings")}};
-    message << QStringLiteral("Wild OS") << m_noticeId << QStringLiteral("system-reboot") << title << body << actions << hints << -1;
+    message << QStringLiteral("Loomra OS") << m_noticeId << QStringLiteral("system-reboot") << title << body << actions << hints << -1;
     auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(message), this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
         watcher->deleteLater();
@@ -1160,7 +1160,7 @@ void Prompts::showRestart()
     if (m_demo) {
         security = true;
     }
-    // What the Wild OS update waiting on this restart brings, in a few
+    // What the Loomra OS update waiting on this restart brings, in a few
     // words, left by Settings > Updates when it installed it.
     QString summary;
     QFile summaryFile(QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QStringLiteral("/wildos-update-summary"));
@@ -1179,7 +1179,7 @@ void Prompts::showRestart()
 }
 
 // The countdown ran out and nobody chose Snooze: the restart goes ahead
-// whatever apps say, the one case Wild OS ends apps without asking (#232).
+// whatever apps say, the one case Loomra OS ends apps without asking (#232).
 // Browsers close first, then the sign-out gives every app its usual
 // chance to save; forceReboot ends whatever is still holding it.
 void Prompts::restartUnattended()
@@ -1458,7 +1458,7 @@ void Prompts::askWindowsShutdown(const QString &action, const QString &appsJson,
         {QStringLiteral("apps"), apps},
         {QStringLiteral("reopen"), reopen},
     };
-    // Wild OS shutting down can't wait for ever, so after a minute the work
+    // Loomra OS shutting down can't wait for ever, so after a minute the work
     // is kept. Restarting or shutting down Windows alone can wait: nothing
     // happens until the person says.
     const bool windowsOnly = action.startsWith(QLatin1String("windows-"));
@@ -1473,7 +1473,7 @@ void Prompts::askWindowsShutdown(const QString &action, const QString &appsJson,
 
 QString Prompts::safeShutdownAnswer() const
 {
-    // Wild OS ending the session keeps the work; Windows' own restart or
+    // Loomra OS ending the session keeps the work; Windows' own restart or
     // shutdown simply doesn't happen.
     return m_shutdownAction.startsWith(QLatin1String("windows-")) ? QStringLiteral("back") : QStringLiteral("keep");
 }

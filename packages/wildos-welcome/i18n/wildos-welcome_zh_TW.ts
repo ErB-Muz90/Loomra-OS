@@ -8,8 +8,8 @@
             <translation>建立您的帳戶</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>這個帳戶只存在於這部電腦上。Wild OS 絕不會要求您在線上登入。</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>這個帳戶只存在於這部電腦上。Loomra OS 絕不會要求您在線上登入。</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>帶著您的檔案過來</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>我們在這部電腦上找到了 Windows。請選擇要複製到 Wild OS 的內容。不會從 Windows 移除任何內容。</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>我們在這部電腦上找到了 Windows。請選擇要複製到 Loomra OS 的內容。不會從 Windows 移除任何內容。</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS 無法連線到它的設定服務。請重新啟動電腦後再試一次。</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS 無法連線到它的設定服務。請重新啟動電腦後再試一次。</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>公制</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS 無法設定時區。您之後可以在「設定」&gt;「時間與語言」中設定。</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS 無法設定時區。您之後可以在「設定」&gt;「時間與語言」中設定。</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>未從 Windows 複製您的檔案</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS 無法再次開啟 Windows 磁碟機。請改用「檔案」複製；Windows 上沒有任何變更。</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS 無法再次開啟 Windows 磁碟機。請改用「檔案」複製；Windows 上沒有任何變更。</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1：%2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS 不知道要從哪裡取得它。</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS 不知道要從哪裡取得它。</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>類似 Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS 無法連線到工作列，因此目前無法變更其配置。您之後可以在「設定」&gt;「個人化」&gt;「工作列」中變更。</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS 無法連線到工作列，因此目前無法變更其配置。您之後可以在「設定」&gt;「個人化」&gt;「工作列」中變更。</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>您的 Windows 程式</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>歡迎使用 Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>歡迎使用 Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS 無法完成設定。請重新啟動電腦後再試一次。</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS 無法完成設定。請重新啟動電腦後再試一次。</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>變更這項需要系統管理員密碼，但未輸入。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS 無法變更這項。請在「設定」中再試一次。</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS 無法變更這項。請在「設定」中再試一次。</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>連線到 Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS 需要網際網路來取得安全性更新並設定 Windows 程式。</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS 需要網際網路來取得安全性更新並設定 Windows 程式。</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>這個網路現在已超出範圍。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS 無法連線到這個網路。</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS 無法連線到這個網路。</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>建議</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>約 %1。會在 %2 於背景自行設定，您可以立即使用 Wild OS。</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>約 %1。會在 %2 於背景自行設定，您可以立即使用 Loomra OS。</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>本機磁碟</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>這部電腦上的 Windows 使用 BitLocker 加密，因此 Wild OS 無法讀取其中的檔案。請改在 Windows 中將它們複製到 USB 磁碟機。</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>這部電腦上的 Windows 使用 BitLocker 加密，因此 Loomra OS 無法讀取其中的檔案。請改在 Windows 中將它們複製到 USB 磁碟機。</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>您的書籤和歷程記錄很快就會在 Brave 中準備好。</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>正在複製 %1，%2。執行期間您可以開始使用 Wild OS。</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>正在複製 %1，%2。執行期間您可以開始使用 Loomra OS。</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>製造商提供的全新安裝程式，搭配 Windows 應用程式支援設定</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>來自 Store 的 Wild OS 版本</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>來自 Store 的 Loomra OS 版本</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>已在 Wild OS 上</translation>
+            <source>Already on Loomra OS</source>
+            <translation>已在 Loomra OS 上</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>在 Wild OS 上開啟它的 Windows 安裝程式即可設定</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>在 Loomra OS 上開啟它的 Windows 安裝程式即可設定</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS 還沒有試過這個</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS 還沒有試過這個</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS 還沒有試過這個</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS 還沒有試過這個</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>您 Windows 磁碟機上的 %1 有一組結尾為 %2 的產品金鑰。Windows 模式會使用它，並稍後在背景中完成設定。Windows 模式首次啟動時，Microsoft 會確認該授權。</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows 模式需要 Windows 授權，但 Wild OS 在這部電腦或其 Windows 磁碟機上都沒有找到。未設定任何項目。</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows 模式需要 Windows 授權，但 Loomra OS 在這部電腦或其 Windows 磁碟機上都沒有找到。未設定任何項目。</translation>
         </message>
     </context>
 </TS>

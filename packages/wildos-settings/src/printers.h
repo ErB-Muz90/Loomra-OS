@@ -19,7 +19,7 @@
 // preferences kept per person in lpoptions like the default printer, and
 // adding a printer that needs a driver, chosen from the PPDs CUPS knows
 // (CUPS-Get-PPDs) for a device CUPS finds (CUPS-Get-Devices, lpinfo -v).
-// A driver Wild OS does not have yet is fetched from the internet first
+// A driver Loomra OS does not have yet is fetched from the internet first
 // (printer-driver).
 //
 // Printers and scanners also shows ink and toner levels, from the queue
@@ -32,7 +32,7 @@
 // without being told.
 //
 // Adding and removing are CUPS administration. Members of lpadmin (every
-// administrator Wild OS creates) are let in by CUPS itself over the local
+// administrator Loomra OS creates) are let in by CUPS itself over the local
 // socket; anyone else is asked for an administrator's password through
 // pkexec.
 class Printers : public QObject
@@ -115,7 +115,7 @@ public:
     // uri from `devices`, or built from an address with socket, lpd or ipp.
     Q_INVOKABLE void addWithDriver(const QString &uri, const QString &driver, const QString &name);
     Q_INVOKABLE QString addressUri(const QString &address, const QString &protocol) const;
-    // A driver Wild OS can fetch from the internet for a device's IEEE 1284
+    // A driver Loomra OS can fetch from the internet for a device's IEEE 1284
     // device ID (`devices` deviceId): its name, or nothing when there is
     // none to get or it is installed already.
     Q_INVOKABLE QString driverToGet(const QString &deviceId) const;

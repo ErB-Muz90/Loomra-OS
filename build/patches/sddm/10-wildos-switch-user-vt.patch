@@ -1,9 +1,9 @@
-Description: Wild OS: also count a session's VT by number
+Description: Loomra OS: also count a session's VT by number
  Switch user picks a VT by asking logind which sessions use each tty, by
  name. As a second guard, a session whose VT number matches counts as using
- that VT too, in case logind has no TTY name for it. The freeze in Wild OS
+ that VT too, in case logind has no TTY name for it. The freeze in Loomra OS
  #151 itself came from the name SDDM asked about (20-initial-vt-name.patch).
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Bug-KDE: https://bugs.kde.org/show_bug.cgi?id=496959
 Forwarded: no
 

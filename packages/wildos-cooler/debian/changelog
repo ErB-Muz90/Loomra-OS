@@ -3,25 +3,25 @@ wildos-cooler (0.1.20) trixie; urgency=medium
   * The clock faces follow the 12 or 24-hour clock and the date order
     chosen in Settings, on the cooler's screen and in the previews.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-cooler (0.1.19) trixie; urgency=medium
 
   * Translations for the newest text in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:29:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:29:42 +0000
 
 wildos-cooler (0.1.18) trixie; urgency=medium
 
   * Opens straight into its window; the sidebar selection slides.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-cooler (0.1.17) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-cooler (0.1.16) trixie; urgency=medium
 
@@ -32,7 +32,7 @@ wildos-cooler (0.1.16) trixie; urgency=medium
   * The service has HoldCurves, which runs given curves in place of the
     kept ones until let go or until the caller leaves the bus.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:45:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 19:45:51 +0000
 
 wildos-cooler (0.1.15) trixie; urgency=medium
 
@@ -43,14 +43,14 @@ wildos-cooler (0.1.15) trixie; urgency=medium
   * The Screen page groups the faces as Bold, Your own and Classic. The
     twelve faces from before are under Classic, as they were.
   * Ring colour: six ready-made blends or any two colours, the Theme blend
-    following the Wild OS accent, and a ring that turns amber to red from
+    following the Loomra OS accent, and a ring that turns amber to red from
     80 degrees, which can be switched off.
   * Your own picture or GIF on the cooler: GIF, PNG, JPG or WebP up to
     32 MB, kept in your Cooler folder and scaled for the screen, filling
     it or shown whole, dimmed or not, with one temperature, both or none
     on top. Animated pictures loop.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:00:00 +0000
 
 wildos-cooler (0.1.14) trixie; urgency=medium
 
@@ -58,22 +58,22 @@ wildos-cooler (0.1.14) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-cooler (0.1.13) trixie; urgency=medium
 
-  * The cooler's screen no longer goes dark when Wild OS updates Cooler or
+  * The cooler's screen no longer goes dark when Loomra OS updates Cooler or
     restarts its service while the W is showing.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 18:24:47 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 18:24:47 +0000
 
 wildos-cooler (0.1.12) trixie; urgency=medium
 
   * Before signing in, when locked and after shutting down, the cooler's
-    screen plays the Wild OS W with its light lapping the outline, kept in
+    screen plays the Loomra OS W with its light lapping the outline, kept in
     the cooler's own memory, instead of the maker's liquid screen.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
 
 wildos-cooler (0.1.11) trixie; urgency=medium
 
@@ -81,20 +81,20 @@ wildos-cooler (0.1.11) trixie; urgency=medium
     until the faces start again after signing in, instead of freezing on
     the last face of the session before.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 16:08:04 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 16:08:04 +0000
 
 wildos-cooler (0.1.10) trixie; urgency=medium
 
   * No longer crashes when closed while a dialog is still open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
 
 wildos-cooler (0.1.9) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-cooler (0.1.8) trixie; urgency=medium
 
@@ -105,7 +105,7 @@ wildos-cooler (0.1.8) trixie; urgency=medium
     no longer leaves a frozen picture and a cooler nothing can find until
     the power is cut.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 15:30:00 +0000
 
 wildos-cooler (0.1.7) trixie; urgency=medium
 
@@ -113,7 +113,7 @@ wildos-cooler (0.1.7) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-cooler (0.1.6) trixie; urgency=medium
 
@@ -121,7 +121,7 @@ wildos-cooler (0.1.6) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-cooler (0.1.5) trixie; urgency=medium
 
@@ -129,7 +129,7 @@ wildos-cooler (0.1.5) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-cooler (0.1.3) trixie; urgency=medium
 
@@ -140,7 +140,7 @@ wildos-cooler (0.1.3) trixie; urgency=medium
     side, each with its name, instead of taking turns. Last minute still
     takes turns, as its line follows one temperature.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 21:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 21:00:00 +0000
 
 wildos-cooler (0.1.2) trixie; urgency=medium
 
@@ -149,19 +149,19 @@ wildos-cooler (0.1.2) trixie; urgency=medium
   * The smaller writing on every face is larger, so it can be read on the
     cooler's screen.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 18:30:00 +0000
 
 wildos-cooler (0.1.1) trixie; urgency=medium
 
-  * When Wild OS shuts down or restarts, Cooler finishes the picture it is
+  * When Loomra OS shuts down or restarts, Cooler finishes the picture it is
     sending to the cooler's screen before it lets go, so the cooler is not
     left half way through one.
   * The RGB ring face shows on PCs with an NVIDIA graphics card.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 17:30:00 +0000
 
 wildos-cooler (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 10:00:00 +0000

@@ -67,8 +67,8 @@
             <translation>Prázdný širokoúhlý snímek, připravený na nadpis.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Prázdná stránka A4 se styly Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Prázdná stránka A4 se styly Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

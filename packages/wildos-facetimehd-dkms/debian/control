@@ -1,7 +1,7 @@
 Source: wildos-facetimehd-dkms
 Section: kernel
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -12,6 +12,6 @@ Depends: ${misc:Depends}, dkms, curl, ca-certificates, xz-utils, gzip
 Description: Driver for the FaceTime HD camera in Macs from 2013 to 2017 (facetimehd)
  facetimehd, the free driver for the Broadcom 1570 PCIe camera built into
  MacBook Pro, MacBook Air, iMac and 12-inch MacBook models from late 2013
- on, built by dkms for every kernel installed. Not in the Wild OS image:
+ on, built by dkms for every kernel installed. Not in the Loomra OS image:
  Settings installs it when the camera is found, then downloads the
  camera's firmware from Apple (get-firmware).

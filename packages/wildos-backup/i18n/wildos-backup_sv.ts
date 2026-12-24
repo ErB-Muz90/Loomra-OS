@@ -225,8 +225,8 @@
             <translation>Extern enhet</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Det här är ett Wild OS-installationsminne, så det kan inte innehålla säkerhetskopior.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Det här är ett Loomra OS-installationsminne, så det kan inte innehålla säkerhetskopior.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Ditt lösenord för säkerhetskopior</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Dina säkerhetskopior är krypterade med det här lösenordet. Det är sparat i din nyckelring, så Säkerhetskopiering frågar aldrig efter det. Men om din nyckelring går förlorad, till exempel när du byter till en ny dator eller installerar om, behöver du det här lösenordet för att få tillbaka dina filer. Ingen kan öppna dina säkerhetskopior utan det, inte ens Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Dina säkerhetskopior är krypterade med det här lösenordet. Det är sparat i din nyckelring, så Säkerhetskopiering frågar aldrig efter det. Men om din nyckelring går förlorad, till exempel när du byter till en ny dator eller installerar om, behöver du det här lösenordet för att få tillbaka dina filer. Ingen kan öppna dina säkerhetskopior utan det, inte ens Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Säkerhetskopieringen stoppades.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Verktyget för säkerhetskopiering som följer med Wild OS kunde inte startas. Att installera de senaste uppdateringarna kan lösa det.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Verktyget för säkerhetskopiering som följer med Loomra OS kunde inte startas. Att installera de senaste uppdateringarna kan lösa det.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Ber om att få skapa mappen för Säkerhetskopiering på enheten</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS kan inte skriva till den här enheten. Använd en enhet formaterad för Windows eller Mac (exFAT), eller tillåt Säkerhetskopiering att skapa sin mapp.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS kan inte skriva till den här enheten. Använd en enhet formaterad för Windows eller Mac (exFAT), eller tillåt Säkerhetskopiering att skapa sin mapp.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

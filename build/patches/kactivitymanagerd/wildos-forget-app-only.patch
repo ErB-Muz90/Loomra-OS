@@ -5,7 +5,7 @@ Description: Forgetting one app's recent files keeps every other app's
  deleted for every resource, and lists filtered by type, like Start's
  recent files, then dropped every file. Now a resource's mimetype and
  title go only once no history, score or link refers to it.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/src/service/plugins/sqlite/StatsPlugin.cpp

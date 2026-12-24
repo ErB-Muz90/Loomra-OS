@@ -2,14 +2,14 @@ wildos-taskmanager (0.1.19) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
 
 wildos-taskmanager (0.1.18) trixie; urgency=medium
 
   * Task Manager's Windows mode page shows the memory in Windows out of
     what it was given, and separately what Windows mode takes from this PC.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:06:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:06:33 +0000
 
 wildos-taskmanager (0.1.17) trixie; urgency=medium
 
@@ -17,13 +17,13 @@ wildos-taskmanager (0.1.17) trixie; urgency=medium
     cards from before 2012) show their name without a 0% that was never
     measured, and the Graphics page says the driver doesn't report it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 10:36:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 10:36:00 +0000
 
 wildos-taskmanager (0.1.16) trixie; urgency=medium
 
   * Task Manager fits half a small screen: the page list folds to its icons, and the tables leave out their less used columns before the names get too short.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-taskmanager (0.1.15) trixie; urgency=medium
 
@@ -32,63 +32,63 @@ wildos-taskmanager (0.1.15) trixie; urgency=medium
     memory, the system's own, the cache and what is free, each with its
     size and what it means.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 18:30:00 +0000
 
 wildos-taskmanager (0.1.14) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-taskmanager (0.1.13) trixie; urgency=medium
 
   * Task Manager comes to the front when it is started again while
     already open.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 18:29:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 18:29:48 +0000
 
 wildos-taskmanager (0.1.12) trixie; urgency=medium
 
   * Performance shows an NVIDIA card's use, memory, temperature, speed
     and power, and the apps using it, without nvidia-smi.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 14:36:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 14:36:58 +0000
 
 wildos-taskmanager (0.1.11) trixie; urgency=medium
 
   * Can open on one resource of the Performance page
     (--page performance/cpu, memory, gpu, network or disk-system).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:50:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:50:01 +0000
 
 wildos-taskmanager (0.1.10) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-taskmanager (0.1.9) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-taskmanager (0.1.8) trixie; urgency=medium
 
-  * Disk activity shows on Wild OS installs, whose Btrfs drive Task
+  * Disk activity shows on Loomra OS installs, whose Btrfs drive Task
     Manager did not recognise.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 18:00:00 +0000
 
 wildos-taskmanager (0.1.7) trixie; urgency=medium
 
   * Performance remembers whether the processor graph shows Overall or
     Each core.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 17:30:00 +0000
 
 wildos-taskmanager (0.1.6) trixie; urgency=medium
 
@@ -96,7 +96,7 @@ wildos-taskmanager (0.1.6) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-taskmanager (0.1.5) trixie; urgency=medium
 
@@ -104,7 +104,7 @@ wildos-taskmanager (0.1.5) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-taskmanager (0.1.4) trixie; urgency=medium
 
@@ -112,14 +112,14 @@ wildos-taskmanager (0.1.4) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-taskmanager (0.1.3) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-taskmanager (0.1.2) trixie; urgency=medium
 
@@ -127,16 +127,16 @@ wildos-taskmanager (0.1.2) trixie; urgency=medium
     running three seconds after being asked to quit is ended, and a
     suspended one is woken so it can quit.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:44:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:44:54 +0000
 
 wildos-taskmanager (0.1.1) trixie; urgency=medium
 
   * Windows mode's windows are listed as Windows mode.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
 
 wildos-taskmanager (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

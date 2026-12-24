@@ -1275,8 +1275,8 @@
             <translation>Ritināma josla</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Laipni lūdzam Wild OS. Pēc šīs kopijas izveides ir iznākuši atjauninājumi, tāpēc ir vērts tos instalēt tūlīt. To varat izdarīt arī vēlāk, izmantojot šo ikonu.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Laipni lūdzam Loomra OS. Pēc šīs kopijas izveides ir iznākuši atjauninājumi, tāpēc ir vērts tos instalēt tūlīt. To varat izdarīt arī vēlāk, izmantojot šo ikonu.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2916,8 +2916,8 @@
             <translation>%1 no %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Neizmantotā atmiņa tiek atdota sistēmai Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Neizmantotā atmiņa tiek atdota sistēmai Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2928,8 +2928,8 @@
             <translation>Notiek Windows sagatavošana. Jūsu lietotne atvērsies, tiklīdz tas būs gatavs.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Notiek Windows un Office atjauninājumu instalēšana, ko Wild OS ir pārbaudījis. Kad tas būs pabeigts, jūsu lietotnes atvērsies kā parasti.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Notiek Windows un Office atjauninājumu instalēšana, ko Loomra OS ir pārbaudījis. Kad tas būs pabeigts, jūsu lietotnes atvērsies kā parasti.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3259,8 +3259,8 @@
             <translation>Bloķētās USB ierīces</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS aptur jaunas USB ierīces, līdz jūs apstiprināt, ka tās ir drošas. Atļaujiet tikai ierīces, ko atpazīstat.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS aptur jaunas USB ierīces, līdz jūs apstiprināt, ka tās ir drošas. Atļaujiet tikai ierīces, ko atpazīstat.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4214,8 +4214,8 @@
             <translation>Viss ir atjaunināts</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Atjauninājumi sākas, kad Wild OS ir instalēts</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Atjauninājumi sākas, kad Loomra OS ir instalēts</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4583,8 +4583,8 @@
             <translation>Restartējiet, lai pabeigtu atjaunināšanu</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS ir atjaunināts</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS ir atjaunināts</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4595,8 +4595,8 @@
             <translation>Atjauninājumi vēl nav pārbaudīti</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS pats uzturas atjaunināts, kad ir jūsu datorā.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS pats uzturas atjaunināts, kad ir jūsu datorā.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5007,8 +5007,8 @@
             <translation>Atjauninājumi ir apturēti</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS atjauninājumi instalējas paši. Varat turpināt strādāt.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS atjauninājumi instalējas paši. Varat turpināt strādāt.</translation>
         </message>
         <message>
             <source>Main and side</source>

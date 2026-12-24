@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Title bar metrics of the Aurorae theme Wild OS ships (aurorae/WildOS/WildOSrc,
+  Title bar metrics of the Aurorae theme Loomra OS ships (aurorae/WildOS/WildOSrc,
   [Layout]). KWin effects cannot read other files, so they are repeated here
   and can be overridden in kwinrc under [Effect-org.wildos.snap] if the theme
   changes. They are only used for windows whose title bar is the height these

@@ -1,8 +1,8 @@
 Description: Draw partition labels in the view palette colour
  Calamares draws the legend under the disk bars in hard-coded black, which
- is unreadable on the dark Wild OS installer. Use the palette instead, which
+ is unreadable on the dark Loomra OS installer. Use the palette instead, which
  the branding stylesheet sets.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/src/modules/partition/gui/PartitionLabelsView.cpp	2026-11-07 10:11:38.684750500 +0000

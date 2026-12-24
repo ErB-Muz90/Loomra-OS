@@ -23,7 +23,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS first-run welcome"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS first-run welcome"));
     parser.addHelpOption();
     parser.addVersionOption();
     QCommandLineOption autostartOption(QStringLiteral("autostart"), QStringLiteral("Started at sign-in: only show if this account has not been set up yet."));

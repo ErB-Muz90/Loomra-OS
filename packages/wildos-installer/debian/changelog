@@ -4,71 +4,71 @@ wildos-installer (0.1.16) trixie; urgency=medium
     session, the layout indicator included, instead of the installer
     window alone.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 12:00:00 +0000
 
 wildos-installer (0.1.15) trixie; urgency=medium
 
   * The install progress bar moves more smoothly.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-installer (0.1.14) trixie; urgency=medium
 
   * New installs mount the EFI partition with nofail.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:06:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:06:15 +0000
 
 wildos-installer (0.1.13) trixie; urgency=medium
 
   * When another system is on the PC (Windows or another Linux), the
-    start-up menu shows at every start with a countdown to Wild OS,
+    start-up menu shows at every start with a countdown to Loomra OS,
     instead of only while Space is held.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 13:17:03 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 13:17:03 +0000
 
 wildos-installer (0.1.12) trixie; urgency=medium
 
   * The install no longer fails at the boot loader on computers whose
     firmware refuses a new boot entry: it carries on without one, and
-    Wild OS starts from the fallback path.
+    Loomra OS starts from the fallback path.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 21 Nov 2026 21:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 21 Nov 2026 21:10:00 +0000
 
 wildos-installer (0.1.11) trixie; urgency=medium
 
   * The keyboard search finds layouts by country, language and key order
     too: Belgium or AZERTY find Belgian.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 12:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 12:20:00 +0000
 
 wildos-installer (0.1.10) trixie; urgency=medium
 
   * The disk password and account password boxes take only what is typed:
     nothing can be pasted into them.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
 
 wildos-installer (0.1.9) trixie; urgency=medium
 
   * Encrypted installs get TRIM and the faster encryption settings.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:15:00 +0000
 
 wildos-installer (0.1.8) trixie; urgency=medium
 
   * Closing the installer before the install starts no longer ends on a
     crash report.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:00:00 +0000
 
 wildos-installer (0.1.7) trixie; urgency=medium
 
-  * The first step is a licence page: Wild OS is free software under the
+  * The first step is a licence page: Loomra OS is free software under the
     GNU GPL with no warranty, its makers are not liable, and the box must
     be ticked to go on. The full licence opens at sections 15 and 16 and
     can be saved. Quit leaves the PC untouched.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 12:00:00 +0000
 
 wildos-installer (0.1.6) trixie; urgency=medium
 
@@ -78,28 +78,28 @@ wildos-installer (0.1.6) trixie; urgency=medium
   * The install keeps its own log in /var/log/wildos-install.log, readable
     only by the administrator.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 11:00:00 +0000
 
 wildos-installer (0.1.5) trixie; urgency=medium
 
   * Remove everything no longer asks to remove a USB stick or mentions a trial.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:11:19 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:11:19 +0000
 
 wildos-installer (0.1.4) trixie; urgency=medium
 
   * The sign-in and lock screens say the disk is encrypted on new installs
     too.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 13:00:00 +0000
 
 wildos-installer (0.1.3) trixie; urgency=medium
 
   * The installer window uses the same neutral greys as the rest of
-    Wild OS: no navy behind the pages, in the disk bar or on the picked
+    Loomra OS: no navy behind the pages, in the disk bar or on the picked
     choice.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:00:00 +0000
 
 wildos-installer (0.1.2) trixie; urgency=medium
 
@@ -107,20 +107,20 @@ wildos-installer (0.1.2) trixie; urgency=medium
     separate subvolumes for home, restore points, logs, caches, Windows
     mode and the reset copy, so the system can go back to a restore
     point.
-  * A signed copy of Wild OS is kept on the new system for Reset Wild OS
+  * A signed copy of Loomra OS is kept on the new system for Reset Loomra OS
     and start-up recovery.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
 
 wildos-installer (0.1.1) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-installer (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000

@@ -225,8 +225,8 @@
             <translation>Disque externe</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Ceci est une clé d'installation de Wild OS : elle ne peut pas contenir de sauvegardes.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Ceci est une clé d'installation de Loomra OS : elle ne peut pas contenir de sauvegardes.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Votre mot de passe de sauvegarde</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Vos sauvegardes sont chiffrées avec ce mot de passe. Il est enregistré dans votre trousseau de clés, donc Sauvegarde ne vous le demande jamais. Mais si votre trousseau est perdu, par exemple quand vous passez à un nouveau PC ou réinstallez, vous aurez besoin de ce mot de passe pour récupérer vos fichiers. Personne ne peut ouvrir vos sauvegardes sans lui, pas même Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Vos sauvegardes sont chiffrées avec ce mot de passe. Il est enregistré dans votre trousseau de clés, donc Sauvegarde ne vous le demande jamais. Mais si votre trousseau est perdu, par exemple quand vous passez à un nouveau PC ou réinstallez, vous aurez besoin de ce mot de passe pour récupérer vos fichiers. Personne ne peut ouvrir vos sauvegardes sans lui, pas même Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -669,8 +669,8 @@
             <translation>restic s'est arrêté avec l'erreur %1 sans dire pourquoi.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>L'outil de sauvegarde fourni avec Wild OS n'a pas pu démarrer. L'installation des dernières mises à jour peut résoudre le problème.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>L'outil de sauvegarde fourni avec Loomra OS n'a pas pu démarrer. L'installation des dernières mises à jour peut résoudre le problème.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Demande de création du dossier de Sauvegarde sur le lecteur</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ne peut pas écrire sur ce lecteur. Utilisez un lecteur formaté pour Windows ou Mac (exFAT), ou autorisez Sauvegarde à créer son dossier.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ne peut pas écrire sur ce lecteur. Utilisez un lecteur formaté pour Windows ou Mac (exFAT), ou autorisez Sauvegarde à créer son dossier.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

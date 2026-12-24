@@ -2,7 +2,7 @@ import QtQuick
 import WildOS.UI as UI
 
 // The page header's buttons (TaskManager.dc "Run new task", "End task"):
-// the small Wild OS button with a 16px icon and 12px padding. In a narrow
+// the small Loomra OS button with a 16px icon and 12px padding. In a narrow
 // window only the icon shows, with the name as a hover label, as Windows'
 // Task Manager does.
 UI.Button {

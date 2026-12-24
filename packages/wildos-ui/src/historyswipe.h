@@ -10,7 +10,7 @@ class QQuickWindow;
 class QWheelEvent;
 
 // Two fingers swiped left or right on a touchpad go back and forward, as on
-// a Mac, in every Wild OS app: the swipe becomes the mouse's back or
+// a Mac, in every Loomra OS app: the swipe becomes the mouse's back or
 // forward button, which Files, Settings, Store and Music already follow.
 //
 // The touchpad's scroll reaches the window first; while the swipe is

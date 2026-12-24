@@ -107,11 +107,11 @@ public:
     virtual int rotation() const = 0;
     virtual void setRotation(int degrees) = 0;
 
-    // The small Wild OS W is drawn on the face.
+    // The small Loomra OS W is drawn on the face.
     virtual bool showMark() const = 0;
     virtual void setShowMark(bool show) = 0;
 
-    // Faces take their colours from the Wild OS theme instead of their own.
+    // Faces take their colours from the Loomra OS theme instead of their own.
     virtual bool themeColours() const = 0;
     virtual void setThemeColours(bool use) = 0;
 

@@ -67,8 +67,8 @@
             <translation>Празен широкоекранен слайд, готов за заглавие.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Празна страница A4 със стиловете на Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Празна страница A4 със стиловете на Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

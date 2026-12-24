@@ -84,7 +84,7 @@ PageScroll {
     }
 
     // The low battery profile is powerdevil's third, used below the low
-    // battery level. Wild OS shows two like Windows, so the battery choice
+    // battery level. Loomra OS shows two like Windows, so the battery choice
     // covers it too and the lid never behaves differently at 9%.
     function setButtonAction(profile, key, value) {
         System.setConfig("powerdevilrc", profile + "/SuspendAndShutdown", key, value);
@@ -318,7 +318,7 @@ PageScroll {
                 UI.SettingRow {
                     iconName: "battery"
                     title: qsTr("Critical battery level")
-                    description: qsTr("Below this, Wild OS acts before the battery runs out")
+                    description: qsTr("Below this, Loomra OS acts before the battery runs out")
 
                     UI.ComboBox {
                         anchors.verticalCenter: parent.verticalCenter

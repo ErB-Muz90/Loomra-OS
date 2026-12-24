@@ -8,7 +8,7 @@
 #   delete <id>                delete restore point <id>
 #   limits <3|5|10> <10|20|40> <on|off>
 #   restart-recovery           start in start-up recovery once
-#   reset keep|everything      Reset Wild OS, in start-up recovery
+#   reset keep|everything      Reset Loomra OS, in start-up recovery
 
 set -eu
 RP=/usr/libexec/wildos/restore-points

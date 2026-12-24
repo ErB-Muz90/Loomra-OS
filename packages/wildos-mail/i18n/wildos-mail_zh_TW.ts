@@ -104,8 +104,8 @@
             <translation>正在等您登入</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google 的頁面會提到 Evolution：那是 Wild OS 郵件所採用的郵件引擎。「郵件」會要求存取您的郵件和行事曆，您可以在 Google 帳戶中收回它的存取權。</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google 的頁面會提到 Evolution：那是 Loomra OS 郵件所採用的郵件引擎。「郵件」會要求存取您的郵件和行事曆，您可以在 Google 帳戶中收回它的存取權。</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>我們已在您的瀏覽器中開啟 Microsoft 登入頁面。請在該處登入並允許存取，然後回到這裡。</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>「郵件」會要求存取您的郵件、行事曆、連絡人和工作。Wild OS 絕不會看到您的密碼，您可以在 Microsoft 帳戶中收回「郵件」的存取權。</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>「郵件」會要求存取您的郵件、行事曆、連絡人和工作。Loomra OS 絕不會看到您的密碼，您可以在 Microsoft 帳戶中收回「郵件」的存取權。</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>我們無法從 %1 判斷，請選擇一個。我們能辨識的地址會跳過這個步驟，直接進入登入。</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>您會在安全視窗中提供者自己的頁面上登入，因此 Wild OS 永遠不會看到您的密碼。您可以隨時撤銷存取權。</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>您會在安全視窗中提供者自己的頁面上登入，因此 Loomra OS 永遠不會看到您的密碼。您可以隨時撤銷存取權。</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>我們已在您的瀏覽器中開啟 Google 登入頁面。請在該處登入並允許存取您的行事曆和連絡人，然後回到這裡。</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>您的 Google 位址。Google 自己的頁面會在瀏覽器中開啟供您登入；Wild OS 永遠看不到您的密碼。</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>您的 Google 位址。Google 自己的頁面會在瀏覽器中開啟供您登入；Loomra OS 永遠看不到您的密碼。</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>「郵件」無法啟動此帳戶。請關閉「郵件」後重新開啟。</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS 郵件需要您再次輸入密碼。</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS 郵件需要您再次輸入密碼。</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>已儲存在寄件匣中。重新連線後就會傳送。</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>將您的郵件帶到 Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>將您的郵件帶到 Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ was read on %4.</source>
             <translation>每個帳戶的簽名，以及新郵件的開頭方式</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>將郵件、連絡人和行事曆移入或移出 Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>將郵件、連絡人和行事曆移入或移出 Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ was read on %4.</source>
             <translation>佈景主題</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>無論 Wild OS 使用哪種模式，「郵件」都可以維持淺色或深色。</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>無論 Loomra OS 使用哪種模式，「郵件」都可以維持淺色或深色。</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>跟隨 Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>跟隨 Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

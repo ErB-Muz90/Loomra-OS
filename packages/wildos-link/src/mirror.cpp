@@ -418,7 +418,7 @@ void Mirror::sendHello(const QString &deviceId, bool answer)
                                                   {QStringLiteral("answer"), answer}}));
 }
 
-// Only PCs that can mirror answer. Wild OS Mobile has the sync feature
+// Only PCs that can mirror answer. Loomra OS Mobile has the sync feature
 // name but no engine yet, so it never says hello and is never offered.
 void Mirror::onNear(const QString &deviceId)
 {
@@ -1038,7 +1038,7 @@ void Mirror::walkForConflicts(const QString &folderId)
 // The device id in a conflict copy's name is the device that made the
 // copy, which renames it here at once. A copy another device made is that
 // device's to rename; if it is still here two minutes later (that device
-// is off, or is not running Wild OS) it is renamed here instead.
+// is off, or is not running Loomra OS) it is renamed here instead.
 void Mirror::handleConflictFile(const QString &folderId, const QString &relative, bool late)
 {
     const auto folder = m_folders.constFind(folderId);

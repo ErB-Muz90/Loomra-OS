@@ -1275,8 +1275,8 @@
             <translation>స్క్రోలింగ్ స్ట్రిప్</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Wild OS కు స్వాగతం. ఈ కాపీ తయారైన తర్వాత నవీకరణలు విడుదలయ్యాయి, కాబట్టి వాటిని ఇప్పుడే ఇన్‌స్టాల్ చేయడం మంచిది. మీరు దీన్ని తర్వాత ఈ ఐకాన్ నుండి కూడా చేయవచ్చు.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Loomra OS కు స్వాగతం. ఈ కాపీ తయారైన తర్వాత నవీకరణలు విడుదలయ్యాయి, కాబట్టి వాటిని ఇప్పుడే ఇన్‌స్టాల్ చేయడం మంచిది. మీరు దీన్ని తర్వాత ఈ ఐకాన్ నుండి కూడా చేయవచ్చు.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%2లో %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>ఉపయోగించని మెమరీ Wild OSకి తిరిగి వెళ్తుంది</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>ఉపయోగించని మెమరీ Loomra OSకి తిరిగి వెళ్తుంది</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Windowsను సిద్ధం చేస్తోంది. అది సిద్ధమైన వెంటనే మీ యాప్ తెరుచుకుంటుంది.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS పరీక్షించిన Windows మరియు Office నవీకరణలను ఇన్‌స్టాల్ చేస్తోంది. పూర్తయ్యాక మీ యాప్‌లు సాధారణంగా తెరుచుకుంటాయి.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS పరీక్షించిన Windows మరియు Office నవీకరణలను ఇన్‌స్టాల్ చేస్తోంది. పూర్తయ్యాక మీ యాప్‌లు సాధారణంగా తెరుచుకుంటాయి.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>బ్లాక్ చేసిన USB పరికరాలు</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>మీరు సరే అని చెప్పే వరకు Wild OS కొత్త USB పరికరాలను ఆపి ఉంచుతుంది. మీకు తెలిసిన పరికరాలను మాత్రమే అనుమతించండి.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>మీరు సరే అని చెప్పే వరకు Loomra OS కొత్త USB పరికరాలను ఆపి ఉంచుతుంది. మీకు తెలిసిన పరికరాలను మాత్రమే అనుమతించండి.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>మీరు తాజాగా ఉన్నారు</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Wild OS ఇన్‌స్టాల్ అయిన తర్వాత నవీకరణలు ప్రారంభమవుతాయి</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Loomra OS ఇన్‌స్టాల్ అయిన తర్వాత నవీకరణలు ప్రారంభమవుతాయి</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4581,8 +4581,8 @@
             <translation>నవీకరణను పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS తాజాగా ఉంది</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS తాజాగా ఉంది</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4593,8 +4593,8 @@
             <translation>నవీకరణల కోసం ఇంకా తనిఖీ చేయలేదు</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS మీ కంప్యూటర్‌లో ఉన్న తర్వాత తనను తాను తాజాగా ఉంచుకుంటుంది.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS మీ కంప్యూటర్‌లో ఉన్న తర్వాత తనను తాను తాజాగా ఉంచుకుంటుంది.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>నవీకరణలు పాజ్ చేయబడ్డాయి</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS నవీకరణలు వాటంతట అవే ఇన్‌స్టాల్ అవుతాయి. మీరు పని కొనసాగించవచ్చు.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS నవీకరణలు వాటంతట అవే ఇన్‌స్టాల్ అవుతాయి. మీరు పని కొనసాగించవచ్చు.</translation>
         </message>
         <message>
             <source>Main and side</source>

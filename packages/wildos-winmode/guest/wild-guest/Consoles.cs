@@ -11,7 +11,7 @@ namespace WildOS.Guest
     // console to Windows Terminal (the "Default terminal application"
     // setting, HKCU\Console\%%Startup), and inside a RemoteApp session that
     // handover can leave the program with no window at all; when it works,
-    // the window is Windows Terminal's, so Wild OS can't tell it belongs to
+    // the window is Windows Terminal's, so Loomra OS can't tell it belongs to
     // the program it started. conhost started with a command line hosts the
     // program itself and never hands it over.
     static class Consoles

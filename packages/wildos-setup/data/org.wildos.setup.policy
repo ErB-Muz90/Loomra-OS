@@ -5,8 +5,8 @@
      setup account may, through 10-wildos-setup.rules, while the computer
      has not been set up. -->
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
   <icon_name>wildos</icon_name>
 
   <action id="org.wildos.setup.create-account">

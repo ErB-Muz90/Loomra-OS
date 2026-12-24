@@ -4,14 +4,14 @@ wildos-notes (0.1.15) trixie; urgency=medium
     Settings (November 9 for US English) with month names in the display
     language, and PDF export uses the paper size chosen there.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-notes (0.1.14) trixie; urgency=medium
 
   * Notes no longer answers a Start search for Notepad, which now finds
     the Text editor (#277).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:56:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:56:23 +0000
 
 wildos-notes (0.1.13) trixie; urgency=medium
 
@@ -19,20 +19,20 @@ wildos-notes (0.1.13) trixie; urgency=medium
     lighter, pasting keeps formatting and pictures, the sidebar folds
     away and the list can be resized.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-notes (0.1.12) trixie; urgency=medium
 
   * The quick note opens with Win+Alt+N, since Win+N opens notifications as
     on Windows 11.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
 
 wildos-notes (0.1.11) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-notes (0.1.10) trixie; urgency=medium
 
@@ -41,27 +41,27 @@ wildos-notes (0.1.10) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-notes (0.1.9) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-notes (0.1.8) trixie; urgency=medium
 
   * No longer crashes when closed while a dialog is still open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
 
 wildos-notes (0.1.7) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-notes (0.1.6) trixie; urgency=medium
 
@@ -69,7 +69,7 @@ wildos-notes (0.1.6) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-notes (0.1.5) trixie; urgency=medium
 
@@ -77,7 +77,7 @@ wildos-notes (0.1.5) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-notes (0.1.4) trixie; urgency=medium
 
@@ -85,14 +85,14 @@ wildos-notes (0.1.4) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-notes (0.1.3) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-notes (0.1.2) trixie; urgency=medium
 
@@ -101,17 +101,17 @@ wildos-notes (0.1.2) trixie; urgency=medium
     Ctrl+Z does. The empty search box stays open while its menu is up,
     so you can paste into it.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-notes (0.1.1) trixie; urgency=medium
 
   * Report a problem in a note's More menu opens Report a problem with Notes
     chosen.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:52:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:52:01 +0000
 
 wildos-notes (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:00:00 +0000

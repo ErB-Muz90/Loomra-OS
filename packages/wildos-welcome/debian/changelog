@@ -3,13 +3,13 @@ wildos-welcome (0.1.13) trixie; urgency=medium
   * The welcome sheet draws its shadow directly instead of keeping
     blurred copies in graphics memory. It looks the same.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-welcome (0.1.12) trixie; urgency=medium
 
   * Setup finds the taskbar by its widgets, not as the first panel.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:11:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:11:45 +0000
 
 wildos-welcome (0.1.11) trixie; urgency=medium
 
@@ -17,7 +17,7 @@ wildos-welcome (0.1.11) trixie; urgency=medium
     nobody has to scroll a long list. Search by a language's own name or
     by a city or country.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 15:00:00 +0000
 
 wildos-welcome (0.1.10) trixie; urgency=medium
 
@@ -25,7 +25,7 @@ wildos-welcome (0.1.10) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-welcome (0.1.9) trixie; urgency=medium
 
@@ -33,7 +33,7 @@ wildos-welcome (0.1.9) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-welcome (0.1.8) trixie; urgency=medium
 
@@ -41,28 +41,28 @@ wildos-welcome (0.1.8) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-welcome (0.1.7) trixie; urgency=medium
 
   * Setting up the computer takes a password of any length. A short one is
     marked as weak and the choice is yours.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
 
 wildos-welcome (0.1.6) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-welcome (0.1.5) trixie; urgency=medium
 
   * Password boxes in setup (your account and Wi-Fi) take only what is
     typed: nothing can be pasted into them.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
 
 wildos-welcome (0.1.4) trixie; urgency=medium
 
@@ -71,21 +71,21 @@ wildos-welcome (0.1.4) trixie; urgency=medium
     after Finish, at the new account's first sign-in. It replaces the
     list of Windows programs to set up again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:30:00 +0000
 
 wildos-welcome (0.1.3) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-welcome (0.1.2) trixie; urgency=medium
 
   * Setup's "Use my disk password to sign in" is on by default when the disk
     is encrypted, so starting the PC takes one password.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 13:08:56 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 13:08:56 +0000
 
 wildos-welcome (0.1.1) trixie; urgency=medium
 
@@ -93,10 +93,10 @@ wildos-welcome (0.1.1) trixie; urgency=medium
     looks (weak, fair or strong, and why when it is weak), scored with
     libpwquality. It is advice only and never stops a password.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:40:00 +0000
 
 wildos-welcome (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

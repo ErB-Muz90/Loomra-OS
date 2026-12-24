@@ -15,7 +15,7 @@ SUPPORTED=/usr/share/i18n/SUPPORTED
 
 for locale in "$@"; do
     line=$(grep -m1 -x -F "$locale UTF-8" "$SUPPORTED") ||
-        { echo "Wild OS doesn't know the language $locale." >&2; exit 2; }
+        { echo "Loomra OS doesn't know the language $locale." >&2; exit 2; }
     if grep -q -x -F "$line" "$GEN" 2>/dev/null; then
         continue
     fi

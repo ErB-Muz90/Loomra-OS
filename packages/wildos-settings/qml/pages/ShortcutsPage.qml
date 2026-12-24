@@ -4,7 +4,7 @@ import QtQuick.Window
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Keyboard shortcuts that work everywhere: Wild OS's own under the names a
+// Keyboard shortcuts that work everywhere: Loomra OS's own under the names a
 // person would use, and the person's own for starting an app or running a
 // command. Every change goes straight to the desktop's shortcut service
 // (Shortcuts), so it counts as soon as it is saved.
@@ -461,7 +461,7 @@ PageScroll {
     UI.Dialog {
         id: resetDialog
         title: qsTr("Put every shortcut back?")
-        text: qsTr("Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.")
+        text: qsTr("Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.")
 
         buttons: [
             UI.Button {

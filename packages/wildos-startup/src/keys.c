@@ -117,7 +117,7 @@ bool sm_key_held(int code)
     return held_seen(code, &keyboards) || (code == KEY_SPACE && held_asked(usage));
 }
 
-/* For the look as Wild OS starts. A USB keyboard can take a few tenths of a
+/* For the look as Loomra OS starts. A USB keyboard can take a few tenths of a
  * second longer to appear than this runs, so when there is no keyboard at
  * all yet, wait that long for one. A PC whose keyboard is already there
  * (every laptop) is not held up. */

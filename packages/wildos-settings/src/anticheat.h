@@ -10,7 +10,7 @@ class QProcess;
 
 // Settings > Gaming > Anti-cheat: whether this PC passes the five checks
 // Easy Anti-Cheat for Linux, version 2, makes before a game may start, and
-// the one fix Wild OS can make itself: signing the drivers built on this PC
+// the one fix Loomra OS can make itself: signing the drivers built on this PC
 // (NVIDIA's above all) with a key made for it, which the firmware's MOK
 // Manager is then asked to trust at the next start-up.
 //

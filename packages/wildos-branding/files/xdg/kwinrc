@@ -1,4 +1,4 @@
-# The Wild OS Aurorae decoration draws the design's 42px title bar, thin
+# The Loomra OS Aurorae decoration draws the design's 42px title bar, thin
 # glyphs, calm red close and 14px corners, which Breeze cannot be configured
 # to do. Breeze settings in breezerc remain as the fallback.
 # Windows order: minimise, maximise, close on the right, nothing on the left.
@@ -58,7 +58,7 @@ shakecursorEnabled=false
 BlurStrength=12
 NoiseStrength=0
 
-# The Wild OS window switcher, with a plain dim behind it instead of KWin
+# The Loomra OS window switcher, with a plain dim behind it instead of KWin
 # fading the other windows.
 [TabBox]
 LayoutName=org.wildos.switcher

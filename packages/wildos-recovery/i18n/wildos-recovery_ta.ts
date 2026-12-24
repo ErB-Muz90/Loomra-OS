@@ -148,8 +148,8 @@
             <translation>அது வேலை செய்யவில்லை. எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS சரியாகத் தொடங்கவில்லை</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS சரியாகத் தொடங்கவில்லை</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>தொடங்கும்போது இரண்டு முறை நின்றுவிட்டது, அதாவது கடைசிப் புதுப்பிப்பு இந்தக் கணினியுடன் பொருந்தவில்லை. உங்கள் கோப்புகள் பாதுகாப்பாக உள்ளன.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Wild OS எப்படித் தொடங்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும். உங்கள் கோப்புகள் பாதுகாப்பாக உள்ளன.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Loomra OS எப்படித் தொடங்க வேண்டும் என்பதைத் தேர்ந்தெடுக்கவும். உங்கள் கோப்புகள் பாதுகாப்பாக உள்ளன.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>மேலும் விருப்பங்கள்</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>பாதுகாப்பு பயன்முறை, Wild OS ஐ மீட்டமை, பழுதுபார்ப்புக் கருவிகள், சிக்கலைப் புகாரளி</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>பாதுகாப்பு பயன்முறை, Loomra OS ஐ மீட்டமை, பழுதுபார்ப்புக் கருவிகள், சிக்கலைப் புகாரளி</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -242,8 +242,8 @@
             <translation>பாதுகாப்பு பயன்முறையில் தொடங்குகிறது</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS ஐ மீட்டமை</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS ஐ மீட்டமை</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -358,12 +358,12 @@
             <translation>நீக்கப்படுபவை: இந்தக் கணினியில் உள்ள அனைத்தும், உங்கள் கோப்புகள், பயன்பாடுகள், கணக்குகள் மற்றும் Windows பயன்முறை. புதிய வட்டுக் கடவுச்சொல்லைத் தேர்ந்தெடுத்து புதிய மீட்பு விசையைப் பெறுவீர்கள்.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>சுமார் 15 நிமிடங்கள் ஆகும், கணினி ஒருமுறை மறுதொடக்கம் செய்யும். இந்தக் கணினியில் வைத்துள்ள Wild OS நகலைப் பயன்படுத்துவதால் இணையம் இல்லாமலும் வேலை செய்யும்.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>சுமார் 15 நிமிடங்கள் ஆகும், கணினி ஒருமுறை மறுதொடக்கம் செய்யும். இந்தக் கணினியில் வைத்துள்ள Loomra OS நகலைப் பயன்படுத்துவதால் இணையம் இல்லாமலும் வேலை செய்யும்.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>இந்தக் கணினியில் உள்ள ஒவ்வொரு கோப்பும் நிரந்தரமாக நீக்கப்படும். கணினி மறுதொடக்கம் செய்து, பின்னர் இந்தக் கணினியில் வைத்துள்ள நகலிலிருந்து Wild OS மீண்டும் அமைக்கப்படும்.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>இந்தக் கணினியில் உள்ள ஒவ்வொரு கோப்பும் நிரந்தரமாக நீக்கப்படும். கணினி மறுதொடக்கம் செய்து, பின்னர் இந்தக் கணினியில் வைத்துள்ள நகலிலிருந்து Loomra OS மீண்டும் அமைக்கப்படும்.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -382,8 +382,8 @@
             <translation>முழு வட்டையும் அழித்து, புதிய விசையுடன் குறியாக்கத்தை மீண்டும் அமைக்கிறது. கணினியை விற்கும்போது அல்லது கொடுக்கும்போது பயன்படுத்த.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>குறைந்தது 4 GB நினைவகம் தேவை, ஏனெனில் வட்டு அழிக்கப்படும்போது Wild OS நினைவகத்திலிருந்து இயங்கும்.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>குறைந்தது 4 GB நினைவகம் தேவை, ஏனெனில் வட்டு அழிக்கப்படும்போது Loomra OS நினைவகத்திலிருந்து இயங்கும்.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -394,12 +394,12 @@
             <translation>மீட்டமை</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>Wild OS ஐ மீட்டமைக்க</translation>
+            <source>to reset Loomra OS</source>
+            <translation>Loomra OS ஐ மீட்டமைக்க</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Wild OS ஐ மீட்டமைக்கிறது. இதற்குச் சுமார் 15 நிமிடங்கள் ஆகும்.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Loomra OS ஐ மீட்டமைக்கிறது. இதற்குச் சுமார் 15 நிமிடங்கள் ஆகும்.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -422,12 +422,12 @@
             <translation>தொடக்க விருப்பங்களுக்குத் திரும்பு</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS நினைவகத்திலிருந்து இயங்குவதால் வட்டை அழிக்க முடியும். அடுத்து நிறுவி திறக்கும்: வட்டைத் தேர்ந்தெடுத்து, புதிய வட்டுக் கடவுச்சொல்லை அமைத்து, புதிய மீட்பு விசையை எழுதி வைக்கவும். இந்தக் கணினியில் உள்ள ஒவ்வொரு கோப்பும் நீக்கப்படும்.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS நினைவகத்திலிருந்து இயங்குவதால் வட்டை அழிக்க முடியும். அடுத்து நிறுவி திறக்கும்: வட்டைத் தேர்ந்தெடுத்து, புதிய வட்டுக் கடவுச்சொல்லை அமைத்து, புதிய மீட்பு விசையை எழுதி வைக்கவும். இந்தக் கணினியில் உள்ள ஒவ்வொரு கோப்பும் நீக்கப்படும்.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>வட்டை அழித்து Wild OS ஐ அமை</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>வட்டை அழித்து Loomra OS ஐ அமை</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -446,8 +446,8 @@
             <translation>எதையும் நீக்காதே</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>மறுதொடக்கம் செய்து Wild OS ஐ இருப்பது போலவே தொடங்கு</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>மறுதொடக்கம் செய்து Loomra OS ஐ இருப்பது போலவே தொடங்கு</translation>
         </message>
         <message>
             <source>English (UK)</source>

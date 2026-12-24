@@ -100,7 +100,7 @@ offer() {
 
     # Critical, so it waits on screen until answered instead of timing out
     # into the history, where its button would no longer work.
-    answer=$(notify-send --app-name="Wild OS" --icon=network-offline --urgency=critical \
+    answer=$(notify-send --app-name="Loomra OS" --icon=network-offline --urgency=critical \
         --action=on="Turn back on" --wait \
         "The network is off" "The panic key cut it. Turn it back on when you are ready.")
     [ "$answer" = on ] || exit 0

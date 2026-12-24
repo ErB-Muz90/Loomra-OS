@@ -1,5 +1,5 @@
 // Puts the Updates icon on a taskbar made before it existed, just after the
-// security chip. New accounts get it from the Wild OS layout, and a taskbar
+// security chip. New accounts get it from the Loomra OS layout, and a taskbar
 // that has it already, or has no security chip to sit beside, is left alone.
 // taskbar-items runs this once per account, on a running shell.
 panels().forEach(function (p) {

@@ -65,7 +65,7 @@ bool realPath(const QString &path)
 
 bool systemMount(const QString &mountPoint)
 {
-    // The last three are the live system's own medium, when Wild OS runs
+    // The last three are the live system's own medium, when Loomra OS runs
     // from the stick: that stick is not one the person plugged in.
     static const QStringList system{
         QStringLiteral("/"), QStringLiteral("/home"), QStringLiteral("/boot"), QStringLiteral("/boot/efi"),
@@ -86,7 +86,7 @@ bool liveMarker(const QStringList &mounts)
 {
     for (const QString &m : mounts) {
         QFile info(m + QStringLiteral("/.disk/info"));
-        if (info.open(QIODevice::ReadOnly) && info.read(256).startsWith("Wild OS")) {
+        if (info.open(QIODevice::ReadOnly) && info.read(256).startsWith("Loomra OS")) {
             return true;
         }
     }
@@ -313,7 +313,7 @@ void DriveClass::judge(DriveInfo &d, qint64 needed)
         }
     }
     if (d.reason == QLatin1String("installer")) {
-        d.reasonText = QCoreApplication::translate("Drives", "This is a Wild OS installer stick, so it can't hold backups.");
+        d.reasonText = QCoreApplication::translate("Drives", "This is a Loomra OS installer stick, so it can't hold backups.");
     } else if (d.reason == QLatin1String("image")) {
         d.reasonText = QCoreApplication::translate("Drives", "This drive holds a disc image, so it can't hold backups.");
     } else if (d.reason == QLatin1String("readOnly")) {

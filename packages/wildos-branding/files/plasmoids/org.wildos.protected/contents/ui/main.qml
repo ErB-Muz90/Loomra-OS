@@ -16,7 +16,7 @@ PlasmoidItem {
     id: security
 
     readonly property string libexec: "/usr/libexec/wildos/"
-    // Articles on Wild OS's help site, help.wildos.io. A topic without an
+    // Articles on Loomra OS's help site, help.wildos.io. A topic without an
     // article of its own opens the site's front page until it has one.
     readonly property string helpBase: "https://help.wildos.io/"
     readonly property var helpArticles: ({
@@ -105,7 +105,7 @@ PlasmoidItem {
                 number(s.updates_other) > 0 ? qsTr("No security updates waiting") : qsTr("You're up to date"),
                 "ok", "", "updates");
         } else if (s.updates === "na") {
-            row("updates", "refresh", qsTr("Security updates"), qsTr("Updates start once Wild OS is installed"), "quiet", "", "privacy");
+            row("updates", "refresh", qsTr("Security updates"), qsTr("Updates start once Loomra OS is installed"), "quiet", "", "privacy");
         } else {
             const checkedAt = number(s.updates_checked);
             const days = checkedAt > 0 ? Math.floor((now / 1000 - checkedAt) / 86400) : 0;
@@ -417,12 +417,12 @@ PlasmoidItem {
         dismissed = next;
     }
 
-    // Settings ships with Wild OS, but if it has gone the click still says
+    // Settings ships with Loomra OS, but if it has gone the click still says
     // something rather than doing nothing.
     function openSettings(page: string): void {
         const quoted = text => "'" + text.replace(/'/g, "'\\''") + "'";
         run("if command -v wildos-settings >/dev/null; then setsid -f wildos-settings --page " + page + " >/dev/null 2>&1; "
-            + "else notify-send -a 'Wild OS' -i preferences-system " + quoted(qsTr("Settings is missing")) + " "
+            + "else notify-send -a 'Loomra OS' -i preferences-system " + quoted(qsTr("Settings is missing")) + " "
             + quoted(qsTr("Reinstall it from the Store to change this.")) + "; fi");
         expanded = false;
     }

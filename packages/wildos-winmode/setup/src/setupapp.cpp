@@ -355,7 +355,7 @@ bool SetupApp::coresOk() const
 }
 
 // Offered only when speed is the one thing in the way (a small processor,
-// or Wild OS in a virtual machine), so the button never looks like it gets
+// or Loomra OS in a virtual machine), so the button never looks like it gets
 // past something else.
 bool SetupApp::canAcceptSlow() const
 {
@@ -409,7 +409,7 @@ bool SetupApp::canStart() const
 }
 
 // The sizes this PC can spare: up to two fifths of the memory fitted, so
-// Wild OS and its apps keep the rest (6 GB of a 16 GB PC). 4 GB, the least
+// Loomra OS and its apps keep the rest (6 GB of a 16 GB PC). 4 GB, the least
 // Windows 11 runs in, is always offered.
 QVariantList SetupApp::memoryChoices() const
 {

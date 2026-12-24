@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// What one or more Wild OS builds changed, under New, Improved and Fixed,
+// What one or more Loomra OS builds changed, under New, Improved and Fixed,
 // one short line each. A computer several builds behind gets every build's
 // lines together. Past `limit` lines the rest wait behind "Show all".
 // A line about a new setting carries a link that opens it.

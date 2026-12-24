@@ -2,7 +2,7 @@
  * layouts. The parent supplies the model and names the roles that hold the
  * visible text ("modelData" for a plain string list); picking a row emits
  * picked(index). Colours, hover and the focus ring are WildOS.UI's, the
- * ring only after the keyboard has been used, as everywhere in Wild OS.
+ * ring only after the keyboard has been used, as everywhere in Loomra OS.
  */
 import QtQuick
 import QtQuick.Layouts

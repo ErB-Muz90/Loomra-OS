@@ -225,8 +225,8 @@
             <translation>Externe schijf</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Dit is een Wild OS-installatiestick en kan dus geen back-ups bevatten.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Dit is een Loomra OS-installatiestick en kan dus geen back-ups bevatten.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Je back-upwachtwoord</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Je back-ups zijn versleuteld met dit wachtwoord. Het is opgeslagen in je sleutelhanger, dus Back-up vraagt er nooit om. Maar als je sleutelhanger verloren gaat, bijvoorbeeld als je naar een nieuwe pc verhuist of opnieuw installeert, heb je dit wachtwoord nodig om je bestanden terug te krijgen. Zonder dit wachtwoord kan niemand je back-ups openen, zelfs Wild OS niet.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Je back-ups zijn versleuteld met dit wachtwoord. Het is opgeslagen in je sleutelhanger, dus Back-up vraagt er nooit om. Maar als je sleutelhanger verloren gaat, bijvoorbeeld als je naar een nieuwe pc verhuist of opnieuw installeert, heb je dit wachtwoord nodig om je bestanden terug te krijgen. Zonder dit wachtwoord kan niemand je back-ups openen, zelfs Loomra OS niet.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>De back-up is gestopt.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>De back-uptool die bij Wild OS wordt geleverd kon niet worden gestart. Het installeren van de nieuwste updates lost dit mogelijk op.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>De back-uptool die bij Loomra OS wordt geleverd kon niet worden gestart. Het installeren van de nieuwste updates lost dit mogelijk op.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Vragen om de map van Back-up op de schijf te maken</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS kan niet naar deze schijf schrijven. Gebruik een schijf die is geformatteerd voor Windows of Mac (exFAT), of sta toe dat Back-up zijn map maakt.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS kan niet naar deze schijf schrijven. Gebruik een schijf die is geformatteerd voor Windows of Mac (exFAT), of sta toe dat Back-up zijn map maakt.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

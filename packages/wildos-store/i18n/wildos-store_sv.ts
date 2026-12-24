@@ -170,8 +170,8 @@
             <translation>Körs utan sandlåda</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 körs som vilket program som helst på din dator, så den kan öppna alla dina filer. Den uppdateras tillsammans med resten av Wild OS.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 körs som vilket program som helst på din dator, så den kan öppna alla dina filer. Den uppdateras tillsammans med resten av Loomra OS.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>Installerar sandlådeversionen, från Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Installerar Wild OS-versionen, från Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Installerar Loomra OS-versionen, från Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>Oftast den nyaste versionen. Den körs i en sandlåda, så den når bara det du tillåter. Den uppdateras på egen hand, skilt från Wild OS.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>Oftast den nyaste versionen. Den körs i en sandlåda, så den når bara det du tillåter. Den uppdateras på egen hand, skilt från Loomra OS.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Testad med Wild OS och uppdaterad tillsammans med resten av systemet. Den är inte i sandlåda, så den kan nå allt som ditt konto kan. Ofta en äldre version.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Testad med Loomra OS och uppdaterad tillsammans med resten av systemet. Den är inte i sandlåda, så den kan nå allt som ditt konto kan. Ofta en äldre version.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>Installera Wild OS-versionen i stället</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>Installera Loomra OS-versionen i stället</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>Installerad mer än en gång</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 finns på den här datorn både som Wild OS-versionen och som Flathub-versionen. Under Avinstallera väljer du vilken som ska bort.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 finns på den här datorn både som Loomra OS-versionen och som Flathub-versionen. Under Avinstallera väljer du vilken som ska bort.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Behåll allt du gör.</translation>
             <translation>Se den i Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Inte från Wild OS och inte kontrollerad</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Inte från Loomra OS och inte kontrollerad</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Inte från Store och inte kontrollerad</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS har inte gjort det här paketet och ingenting har kontrollerat det. Installationen kör dess egen installation med full åtkomst till din dator, och appen den installerar kan öppna alla dina filer. Wild OS uppdaterar den inte, om inte paketet lägger till en egen uppdateringskälla. Installera den bara om du litar på var den kommer ifrån.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS har inte gjort det här paketet och ingenting har kontrollerat det. Installationen kör dess egen installation med full åtkomst till din dator, och appen den installerar kan öppna alla dina filer. Loomra OS uppdaterar den inte, om inte paketet lägger till en egen uppdateringskälla. Installera den bara om du litar på var den kommer ifrån.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Behåll allt du gör.</translation>
             <translation>Delar den behöver</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Installerar också 1 del från Wild OS</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Installerar också 1 del från Loomra OS</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Installerar också %1 delar från Wild OS</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Installerar också %1 delar från Loomra OS</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Behåll allt du gör.</translation>
             <translation>Appens signatur matchade inte, så ingenting installerades. Filen kan vara skadad eller ändrad.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>Den här appen behöver en del som Wild OS inte hittar på Flathub, så den kan inte installeras.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>Den här appen behöver en del som Loomra OS inte hittar på Flathub, så den kan inte installeras.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Behåll allt du gör.</translation>
             <translation>Den här filen kan inte läsas. Den kan vara skadad eller bara delvis hämtad.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>Den gjordes förmodligen för Ubuntu eller ett annat system i stället för Debian, som Wild OS bygger på. Leta efter appen i Store, eller efter en Flatpak- eller Debian-version där du fick den här filen.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>Den gjordes förmodligen för Ubuntu eller ett annat system i stället för Debian, som Loomra OS bygger på. Leta efter appen i Store, eller efter en Flatpak- eller Debian-version där du fick den här filen.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Behåll allt du gör.</translation>
             <translation>%1 och %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>Det behöver delar som Wild OS inte har. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>Det behöver delar som Loomra OS inte har. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>Det behöver %1, som Wild OS inte har. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>Det behöver %1, som Loomra OS inte har. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>Det här paketet är gjort för en annan typ av dator, så det kan inte köras på den här.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>Det skulle skriva över filer som tillhör en annan del av Wild OS, så det installerades inte.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>Det skulle skriva över filer som tillhör en annan del av Loomra OS, så det installerades inte.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>Paketets egen installation misslyckades, så det kan vara bara delvis installerat. Dess tillverkare kan ha en nyare version.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>Den här filen är för en del som appar körs på, inte en app. Wild OS hämtar sådana av sig självt när en app behöver en.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>Den här filen är för en del som appar körs på, inte en app. Loomra OS hämtar sådana av sig självt när en app behöver en.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Behåll allt du gör.</translation>
             <translation>Den här filen finns inte kvar. Den kan ha flyttats eller tagits bort.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Delen av Wild OS som installerar paket körs inte. Starta om datorn och försök igen.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Delen av Loomra OS som installerar paket körs inte. Starta om datorn och försök igen.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Något gick fel. Försök igen om några minuter.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Den skulle ersätta en del av Wild OS som andra delar behöver, så den kan inte installeras. Leta efter appen i Store i stället.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Den skulle ersätta en del av Loomra OS som andra delar behöver, så den kan inte installeras. Leta efter appen i Store i stället.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Den skulle ersätta %1, en del av Wild OS som andra delar behöver, så den kan inte installeras. Leta efter appen i Store i stället.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Den skulle ersätta %1, en del av Loomra OS som andra delar behöver, så den kan inte installeras. Leta efter appen i Store i stället.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Behåll allt du gör.</translation>
             <translation>Dina filer finns kvar där de är. Dess inställningar finns också kvar, ifall du installerar den igen.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>Dina filer finns kvar där de är. Wild OS frågar efter administratörslösenordet.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>Dina filer finns kvar där de är. Loomra OS frågar efter administratörslösenordet.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Behåll allt du gör.</translation>
             <translation>Flathub-versionen, installerad för alla på den här datorn</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS-versionen</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS-versionen</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 är installerad mer än en gång. Välj vad som ska avinstalleras. Dina filer ligger kvar där de är.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS frågar efter administratörslösenordet.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS frågar efter administratörslösenordet.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Behåll allt du gör.</translation>
             <translation>Något gick fel. Försök igen om några minuter.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS kunde inte nå appservrarna. Kontrollera din internetanslutning och försök igen.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS kunde inte nå appservrarna. Kontrollera din internetanslutning och försök igen.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Behåll allt du gör.</translation>
             <translation>Avbrutet.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Andra delar av Wild OS behöver den här appen, så den måste stanna.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Andra delar av Loomra OS behöver den här appen, så den måste stanna.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>Den här appen behöver delar som Wild OS inte kan tillhandahålla just nu. Försök igen efter nästa uppdatering.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>Den här appen behöver delar som Loomra OS inte kan tillhandahålla just nu. Försök igen efter nästa uppdatering.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>Att installera den här appen skulle ta bort en del av Wild OS som andra delar behöver, så den installerades inte.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>Att installera den här appen skulle ta bort en del av Loomra OS som andra delar behöver, så den installerades inte.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Behåll allt du gör.</translation>
             <translation>Letar du efter %1?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>De här gratisapparna gör samma jobb i Wild OS.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>De här gratisapparna gör samma jobb i Loomra OS.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Behåll allt du gör.</translation>
             <translation>%1 installerade</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Hanteras av Wild OS</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Hanteras av Loomra OS</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Behåll allt du gör.</translation>
             <translation>Lägg till Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>Paketförråd, till exempel PPA:er, kan inte läggas till här. De kan hindra Wild OS från att uppdateras.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>Paketförråd, till exempel PPA:er, kan inte läggas till här. De kan hindra Loomra OS från att uppdateras.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Behåll allt du gör.</translation>
             <translation>Dess signeringsnyckel blir betrodd, så appar från den installeras utan att du behöver godkänna igen.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Appar härifrån kontrolleras inte av Wild OS. Lägg bara till källor du litar på.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Appar härifrån kontrolleras inte av Loomra OS. Lägg bara till källor du litar på.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Behåll allt du gör.</translation>
             <translation>Appar från sina skapare och communityn, kontrollerade av Flathub och körda i en sandlåda</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Själva Wild OS, apparna vi gör och deras uppdateringar</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Själva Loomra OS, apparna vi gör och deras uppdateringar</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Systemet Wild OS bygger på, och tusentals appar som testats med det</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Systemet Loomra OS bygger på, och tusentals appar som testats med det</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Behåll allt du gör.</translation>
             <translation>%1 använder ingen säker anslutning, så den kan inte läggas till.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 signerar inte sina appar, så den kan inte läggas till. Wild OS lägger bara till källor som gör det.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 signerar inte sina appar, så den kan inte läggas till. Loomra OS lägger bara till källor som gör det.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Behåll allt du gör.</translation>
             <translation>Steam installeras redan.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>För att installera Steam behövs en nyare Wild OS. Uppdatera i Inställningar &gt; Uppdateringar och försök sedan igen.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>För att installera Steam behövs en nyare Loomra OS. Uppdatera i Inställningar &gt; Uppdateringar och försök sedan igen.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Behåll allt du gör.</translation>
             <translation>Appar uppdateras över natten medan datorn är ansluten till elnätet. En app som är öppen väntar tills du stänger den.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Wild OS-uppdateringar</translation>
+            <source>Loomra OS updates</source>
+            <translation>Loomra OS-uppdateringar</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Behåll allt du gör.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Apparna vi gör. De följer med Wild OS.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>Apparna vi gör. De följer med Loomra OS.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Behåll allt du gör.</translation>
             <translation>Windows-appar</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>För de program som inget här ersätter kan Wild OS köra Windows-versionen.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>För de program som inget här ersätter kan Loomra OS köra Windows-versionen.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Behåll allt du gör.</translation>
             <translation>Behöver du själva Windows-appen?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS kan köra många Windows-program i en sandlåda. Öppna .exe-filen från Filer så erbjuder Wild OS att installera den.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS kan köra många Windows-program i en sandlåda. Öppna .exe-filen från Filer så erbjuder Loomra OS att installera den.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

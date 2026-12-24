@@ -10,7 +10,7 @@
 // Advanced protection's "Clipboard forgets passwords" (clipboard_forget in
 // /etc/wildos/advanced-protection, on unless it says off). Anything put on
 // the clipboard marked x-kde-passwordManagerHint=secret, as password
-// managers and Wild OS's own password boxes mark what they copy, is wiped
+// managers and Loomra OS's own password boxes mark what they copy, is wiped
 // 60 seconds later, if the clipboard still holds it then. Lives in the
 // clipboard panel because that runs in every session from sign-in.
 //

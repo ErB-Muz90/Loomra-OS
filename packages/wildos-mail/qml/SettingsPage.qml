@@ -151,7 +151,7 @@ Rectangle {
                     text: page.section === "accounts" ? qsTr("Mail, calendar and contacts accounts on this PC")
                         : page.section === "mail" ? qsTr("Layout, reading and how messages are sorted")
                         : page.section === "writing" ? qsTr("Signatures for each account, and how new messages start")
-                        : page.section === "transfer" ? qsTr("Move mail, contacts and calendars in and out of Wild OS")
+                        : page.section === "transfer" ? qsTr("Move mail, contacts and calendars in and out of Loomra OS")
                         : page.section === "replies" ? qsTr("A reply that sends itself while you are away")
                         : page.section === "rules" ? qsTr("Sort, tag and tidy mail as it arrives")
                         : page.section === "junk" ? qsTr("Senders whose mail always or never goes to Junk email")
@@ -302,12 +302,12 @@ Rectangle {
                         UI.SettingRow {
                             Layout.fillWidth: true
                             title: qsTr("Theme")
-                            description: qsTr("Mail can stay light or dark whatever Wild OS uses.")
+                            description: qsTr("Mail can stay light or dark whatever Loomra OS uses.")
                             Row {
                                 spacing: 4
                                 Repeater {
                                     model: [
-                                        { value: "", text: qsTr("Follow Wild OS") },
+                                        { value: "", text: qsTr("Follow Loomra OS") },
                                         { value: "light", text: qsTr("Light") },
                                         { value: "dark", text: qsTr("Dark") }
                                     ]

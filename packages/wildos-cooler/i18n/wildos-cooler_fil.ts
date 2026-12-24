@@ -108,8 +108,8 @@
             <translation>I-save</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Ano ang gumagana sa Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Ano ang gumagana sa Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Hindi available</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Gumagana ang Cooler sa mga NZXT Kraken cooler na may screen.&lt;/b&gt; Hindi pa suportado ang ibang brand. Bahagi ito ng Wild OS, binuo sa mga open-source na driver, at hindi ginawa o inendorso ng NZXT. Trademark ng NZXT ang Kraken.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Gumagana ang Cooler sa mga NZXT Kraken cooler na may screen.&lt;/b&gt; Hindi pa suportado ang ibang brand. Bahagi ito ng Loomra OS, binuo sa mga open-source na driver, at hindi ginawa o inendorso ng NZXT. Trademark ng NZXT ang Kraken.</translation>
         </message>
     </context>
     <context>
@@ -944,8 +944,8 @@
             <translation>Bawat ilaw sa PC na ito, ayon sa itsura ngayon. Isang effect ang tumatakbo sa lahat ng ito.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Bahaging nakikita ng Wild OS pero hindi kinokontrol. Iniiwan ang mga ilaw nito kung ano ang mga ito.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Bahaging nakikita ng Loomra OS pero hindi kinokontrol. Iniiwan ang mga ilaw nito kung ano ang mga ito.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -984,16 +984,16 @@
             <translation>Tatagal ito nang ilang segundo.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Hindi nagsimula ang OpenRGB, na ginagamit ng Wild OS sa pagtatakda ng mga ilaw. I-off at i-on ulit ang pag-iilaw sa Mga Setting.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Hindi nagsimula ang OpenRGB, na ginagamit ng Loomra OS sa pagtatakda ng mga ilaw. I-off at i-on ulit ang pag-iilaw sa Mga Setting.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Ginagamit ng Wild OS ang OpenRGB sa pagtatakda ng mga ilaw, na hindi naka-install o hindi tumatakbo sa PC na ito. Walang ilaw na ginagalaw ang Cooler kung wala ito.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Ginagamit ng Loomra OS ang OpenRGB sa pagtatakda ng mga ilaw, na hindi naka-install o hindi tumatakbo sa PC na ito. Walang ilaw na ginagalaw ang Cooler kung wala ito.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Walang bahagi ng PC na ito na ligtas makokontrol ng Wild OS ang may mga ilaw. Sadyang hindi ginagalaw ang mga ilaw sa memory at sa karamihan ng graphics card: inaabot ang mga ito sa pamamagitan ng koneksyon sa loob ng PC kung saan maaaring makasira ng hardware ang maling mensahe.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Walang bahagi ng PC na ito na ligtas makokontrol ng Loomra OS ang may mga ilaw. Sadyang hindi ginagalaw ang mga ilaw sa memory at sa karamihan ng graphics card: inaabot ang mga ito sa pamamagitan ng koneksyon sa loob ng PC kung saan maaaring makasira ng hardware ang maling mensahe.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1008,8 +1008,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Sinasabi ng bawat bahagi sa Wild OS kung anong mga zone ang mayroon ito at ilang ilaw ang nasa bawat isa. Iginuguhit ang mga ito rito bilang mga strip, ring at solong ilaw, hindi bilang mapa kung nasaan ang mga ito.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Sinasabi ng bawat bahagi sa Loomra OS kung anong mga zone ang mayroon ito at ilang ilaw ang nasa bawat isa. Iginuguhit ang mga ito rito bilang mga strip, ring at solong ilaw, hindi bilang mapa kung nasaan ang mga ito.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1188,12 +1188,12 @@
             <translation>Nakikita, hindi kontrolado</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Nakikita ng Wild OS na nandito ang bahaging ito, pero hindi nito kinokontrol ang mga ilaw nito. Inaabot ang mga ito sa pamamagitan ng koneksyon sa loob ng PC kung saan maaaring makasira ng hardware ang maling mensahe, kaya hindi ito ginagamit ng Cooler at iniiwan ang mga ilaw na ito kung ano ang mga ito.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Nakikita ng Loomra OS na nandito ang bahaging ito, pero hindi nito kinokontrol ang mga ilaw nito. Inaabot ang mga ito sa pamamagitan ng koneksyon sa loob ng PC kung saan maaaring makasira ng hardware ang maling mensahe, kaya hindi ito ginagamit ng Cooler at iniiwan ang mga ilaw na ito kung ano ang mga ito.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Nakikita ng Wild OS na nandito ang bahaging ito, pero wala itong ligtas na paraan para itakda ang mga ilaw nito, kaya iniiwan ng Cooler ang mga ito kung ano ang mga ito.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Nakikita ng Loomra OS na nandito ang bahaging ito, pero wala itong ligtas na paraan para itakda ang mga ilaw nito, kaya iniiwan ng Cooler ang mga ito kung ano ang mga ito.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1340,8 +1340,8 @@
             <translation>Mag-click ng isa para ipadala ito sa cooler</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Ipakita ang marka ng Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Ipakita ang marka ng Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

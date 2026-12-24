@@ -7,6 +7,6 @@ autoload=false
 [Module-browserintegrationflatpakintegrator]
 autoload=false
 
-# KDE's own once-a-year request for donations is not a Wild OS message.
+# KDE's own once-a-year request for donations is not a Loomra OS message.
 [Module-donationmessage]
 autoload=false

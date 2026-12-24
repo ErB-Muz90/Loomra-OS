@@ -16,7 +16,7 @@
 // password change. Adding, removing and promoting
 // people and automatic sign-in need root and go through
 // /usr/libexec/wildos/settings-users under pkexec, which also puts every
-// new account in the groups Wild OS needs (console above all, or the
+// new account in the groups Loomra OS needs (console above all, or the
 // console lockdown refuses to let them sign in).
 //
 // Your wallet (KWallet, where apps keep passwords) opens at sign-in with a

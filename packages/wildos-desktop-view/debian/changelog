@@ -7,7 +7,7 @@ wildos-desktop-view (0.1.35) trixie; urgency=medium
     dragged off a page are still saved as pictures.
   * Windows Internet shortcuts (.url files) open the page they point at.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:24:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:24:33 +0000
 
 wildos-desktop-view (0.1.34) trixie; urgency=medium
 
@@ -15,7 +15,7 @@ wildos-desktop-view (0.1.34) trixie; urgency=medium
     the regional format chosen in Settings instead of UK English rules,
     and dates and sizes follow the formats as they are now.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-desktop-view (0.1.33) trixie; urgency=medium
 
@@ -23,7 +23,7 @@ wildos-desktop-view (0.1.33) trixie; urgency=medium
     one click opens an icon, resting the pointer selects it and its name is
     underlined.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
 
 wildos-desktop-view (0.1.32) trixie; urgency=medium
 
@@ -31,7 +31,7 @@ wildos-desktop-view (0.1.32) trixie; urgency=medium
     want to run this file?" and runs it in Terminal, instead of opening
     it as text. Linux programs ask the same question.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:49:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:49:59 +0000
 
 wildos-desktop-view (0.1.31) trixie; urgency=medium
 
@@ -40,21 +40,21 @@ wildos-desktop-view (0.1.31) trixie; urgency=medium
     back in the same place. View on the desktop menu leads there with
     Desktop icon settings.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:17:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:17:32 +0000
 
 wildos-desktop-view (0.1.30) trixie; urgency=medium
 
   * Opening an AppImage on the desktop opens the App installer, which
     can add it to Start or run it once.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:50:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:50:46 +0000
 
 wildos-desktop-view (0.1.29) trixie; urgency=medium
 
   * With more than one screen, desktop questions such as Empty Recycle
     Bin come up once, on the screen you used, instead of once per screen.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 10:00:00 +0000
 
 wildos-desktop-view (0.1.28) trixie; urgency=medium
 
@@ -62,90 +62,90 @@ wildos-desktop-view (0.1.28) trixie; urgency=medium
     made for GNOME with a nested bash -c "...", start instead of showing
     an error. They still ask before running the first time.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 16:33:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 16:33:40 +0000
 
 wildos-desktop-view (0.1.27) trixie; urgency=medium
 
   * Copy and move questions list Try again before Skip, as Windows does,
     with Cancel last.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-desktop-view (0.1.26) trixie; urgency=medium
 
   * Windows programs (.exe) and AppImages on the desktop show their own icon
     instead of a plain one, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 08:34:04 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 08:34:04 +0000
 
 wildos-desktop-view (0.1.25) trixie; urgency=medium
 
   * Renaming with extensions shown selects only the name, not the
     extension, as in Explorer.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
 
 wildos-desktop-view (0.1.24) trixie; urgency=medium
 
   * Add widgets opens the widget list on the screen you right-clicked, and
     widgets go on that screen, with more than one display.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:30:00 +0000
 
 wildos-desktop-view (0.1.23) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-desktop-view (0.1.22) trixie; urgency=medium
 
   * Desktop icons keep clear of widgets along the screen edges, even when
     windows are allowed to cover them.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:35:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:35:07 +0000
 
 wildos-desktop-view (0.1.21) trixie; urgency=medium
 
   * Right-clicking the desktop offers Edit widgets.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
 
 wildos-desktop-view (0.1.20) trixie; urgency=medium
 
   * The remove button on a desktop widget removes it for good; before, it
     only hid the widget until the next start.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 08:47:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 08:47:52 +0000
 
 wildos-desktop-view (0.1.19) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-desktop-view (0.1.18) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-desktop-view (0.1.17) trixie; urgency=medium
 
   * Videos, songs and documents on the desktop now show a preview, not only
     pictures.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:48:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:48:25 +0000
 
 wildos-desktop-view (0.1.16) trixie; urgency=medium
 
   * With widgets on the desktop switched on, the weather widget and the rest
     of the widgets KDE makes can be added.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 11:00:00 +0000
 
 wildos-desktop-view (0.1.15) trixie; urgency=medium
 
@@ -153,7 +153,7 @@ wildos-desktop-view (0.1.15) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-desktop-view (0.1.14) trixie; urgency=medium
 
@@ -162,7 +162,7 @@ wildos-desktop-view (0.1.14) trixie; urgency=medium
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
   * Item counts in Properties read correctly in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-desktop-view (0.1.13) trixie; urgency=medium
 
@@ -170,21 +170,21 @@ wildos-desktop-view (0.1.13) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-desktop-view (0.1.12) trixie; urgency=medium
 
   * New > Slides presentation on the desktop makes a .pptx that opens in
     Slides.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 16:00:00 +0000
 
 wildos-desktop-view (0.1.11) trixie; urgency=medium
 
   * On a PC with two graphics cards, the right-click menu of an app shortcut
     or a program on the desktop has Dedicated graphics card.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 12:00:00 +0000
 
 wildos-desktop-view (0.1.10) trixie; urgency=medium
 
@@ -192,14 +192,14 @@ wildos-desktop-view (0.1.10) trixie; urgency=medium
     Personalisation: Add widgets in the desktop's right-click menu, then
     press and hold a widget to move, resize or remove it.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 08:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 08:30:00 +0000
 
 wildos-desktop-view (0.1.9) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-desktop-view (0.1.8) trixie; urgency=medium
 
@@ -207,14 +207,14 @@ wildos-desktop-view (0.1.8) trixie; urgency=medium
     spreadsheet, made as Word and Excel files like everything Write and
     Tables save, instead of LibreOffice's Writer and Calc names and formats.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:20:00 +0000
 
 wildos-desktop-view (0.1.7) trixie; urgency=medium
 
   * Renaming on the desktop has the right-click menu with Cut, Copy,
     Paste and Select all. The rename stays open while the menu is up.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-desktop-view (0.1.6) trixie; urgency=medium
 
@@ -222,43 +222,43 @@ wildos-desktop-view (0.1.6) trixie; urgency=medium
     name and never end the rename, and the name keeps its normal colour
     while selected.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
 
 wildos-desktop-view (0.1.5) trixie; urgency=medium
 
   * The home folder on the desktop is "Alex's files", or "My files" when the
     account has no name.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:18:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:18:11 +0000
 
 wildos-desktop-view (0.1.4) trixie; urgency=medium
 
   * This computer always shows the desktop computer icon, on laptops too.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 21:25:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 21:25:54 +0000
 
 wildos-desktop-view (0.1.3) trixie; urgency=medium
 
   * This computer, Home and the Recycle Bin on the desktop use the icon
     theme, and This computer is drawn as a laptop on laptops.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 15:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 15:05:00 +0000
 
 wildos-desktop-view (0.1.2) trixie; urgency=medium
 
   * Times follow the 12-hour or 24-hour clock chosen in Settings > Date
     and time.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-desktop-view (0.1.1) trixie; urgency=medium
 
   * The same system files stay off the desktop even with hidden items shown.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:03:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:03:33 +0000
 
 wildos-desktop-view (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

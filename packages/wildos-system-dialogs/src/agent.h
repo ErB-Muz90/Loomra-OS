@@ -16,10 +16,10 @@
 
 #include <functional>
 
-// The Wild OS permission prompt: a polkit authentication agent in place of
+// The Loomra OS permission prompt: a polkit authentication agent in place of
 // KDE's, for the session it runs in. Polkit hands it a request (an action
 // id, the identities that may approve it, a cookie); this works out who is
-// asking and whether Wild OS vouches for them, then runs the password
+// asking and whether Loomra OS vouches for them, then runs the password
 // through polkit's own helper. Requests that arrive while one is showing
 // wait their turn.
 //
@@ -38,7 +38,7 @@
 // whose app has gone is closed. A helper that ends before it was given
 // anything is started again rather than counted.
 //
-// Fingerprints: Wild OS's PAM profile (wildos-desktop's
+// Fingerprints: Loomra OS's PAM profile (wildos-desktop's
 // wildos-fingerprint) takes an empty password as "use my finger" for an
 // account with one enrolled. When the chosen person is you and fprintd has
 // your finger, the prompt answers polkit's first password question with an

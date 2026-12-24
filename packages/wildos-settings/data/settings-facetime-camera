@@ -1,5 +1,5 @@
 #!/bin/sh
-# The FaceTime HD camera's driver (facetimehd, Wild OS's
+# The FaceTime HD camera's driver (facetimehd, Loomra OS's
 # wildos-facetimehd-dkms) for System > Devices. Macs from late 2013 to 2017
 # have a Broadcom 1570 camera on PCIe that Linux has no driver for, and it
 # also needs firmware only Apple supplies, which get-firmware downloads from

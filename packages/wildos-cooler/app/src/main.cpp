@@ -1,4 +1,4 @@
-// wildos-cooler: Cooler, the Wild OS app for liquid coolers with a screen.
+// wildos-cooler: Cooler, the Loomra OS app for liquid coolers with a screen.
 // It chooses the face on the cooler's screen, sets the pump and fan speeds
 // and shows the readings. Nothing goes online.
 //
@@ -76,7 +76,7 @@ QObject *makeSplash(QQmlEngine *engine)
 int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand "Save a report" to the Wild OS file dialog.
+    // platform theme hand "Save a report" to the Loomra OS file dialog.
     QApplication app(argc, argv);
     // KDBusService takes the D-Bus name org.wildos.cooler from this domain
     // and name, the name in the desktop file.
@@ -89,7 +89,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-cooler")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Cooler"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Cooler"));
     parser.addHelpOption();
     parser.addVersionOption();
     QCommandLineOption pageOption(QStringLiteral("page"), QStringLiteral("Open on this page: screen, cooling, lighting or about."),

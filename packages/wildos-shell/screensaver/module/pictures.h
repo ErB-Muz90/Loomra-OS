@@ -6,7 +6,7 @@
 #include <QStringList>
 
 // The pictures a picture saver drifts through: every wallpaper that comes
-// with Wild OS (what Settings > Background lists), only the one on the
+// with Loomra OS (what Settings > Background lists), only the one on the
 // desktop now, or the pictures in a folder of the person's own. Wallpaper
 // packages hold the same photo at many sizes; the one nearest the screen's
 // is taken.

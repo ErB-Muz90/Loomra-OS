@@ -5,7 +5,7 @@
 #include <QStringList>
 #include <QVariantList>
 
-// The parts of Wild OS someone can report a problem with: the first
+// The parts of Loomra OS someone can report a problem with: the first
 // question in the app, and what `--part` and wildos-report:<part> name.
 struct Part {
     QString id;

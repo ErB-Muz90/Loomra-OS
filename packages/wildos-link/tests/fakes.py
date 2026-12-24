@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-# Stand-ins for what a Wild OS session gives wildos-link, for testing two
+# Stand-ins for what a Loomra OS session gives wildos-link, for testing two
 # daemons without a desktop: Klipper (org.kde.klipper), a notification
 # server (org.freedesktop.Notifications) and the clipboard panel's secret
 # check (org.wildos.clipboard). Every notification is logged as one JSON

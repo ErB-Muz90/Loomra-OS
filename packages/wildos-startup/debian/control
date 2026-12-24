@@ -1,7 +1,7 @@
 Source: wildos-startup
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -26,9 +26,9 @@ Depends:
  util-linux,
  wildos-fonts,
  wildos-base (>= 0.1.16),
-Description: Wild OS start-up manager
+Description: Loomra OS start-up manager
  Chooses what a PC with more than one system starts. Holding Space while the
- PC starts shows a picture menu of Wild OS, Windows or another system on any
+ PC starts shows a picture menu of Loomra OS, Windows or another system on any
  disk, a USB stick that can start, and restore points. It can also show at
  every start with a countdown.
  .
@@ -37,5 +37,5 @@ Description: Wild OS start-up manager
  Settings > System > Start-up disk sets what starts by default and restarts
  straight into another system.
  .
- The manager runs from Wild OS's own start-up files. GRUB stays the first
+ The manager runs from Loomra OS's own start-up files. GRUB stays the first
  thing the PC runs and is never seen.

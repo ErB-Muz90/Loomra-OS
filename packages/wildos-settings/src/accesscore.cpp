@@ -448,7 +448,7 @@ void setHighContrast(bool on, QObject *context, const std::function<void()> &don
 
     // As Settings and wildos-auto-theme apply a scheme: the tool resets the
     // accent key, so the accent goes back on afterwards through the tool's
-    // own option and then the key Wild OS widgets read.
+    // own option and then the key Loomra OS widgets read.
     auto apply = new QProcess(context);
     QPointer<QObject> guard(context);
     runAfter(apply, context, [accent, writeAccent, context, guard, done] {

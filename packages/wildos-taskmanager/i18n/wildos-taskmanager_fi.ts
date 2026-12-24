@@ -116,8 +116,8 @@
             <translation>Tarkista nimi ja yritä uudelleen.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS ei löydä kohdetta ”%1”. Tarkista nimi ja yritä uudelleen.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS ei löydä kohdetta ”%1”. Tarkista nimi ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS -työpöytä</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS -työpöytä</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Taustaprosessit</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS -prosessit</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS -prosessit</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Mikään käynnissä oleva ei vastaa ”%1”.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS tarvitsee tätä toimiakseen. Sen lopettaminen voi saada osan järjestelmästä lakkaamaan toimimasta, kunnes käynnistät uudelleen.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS tarvitsee tätä toimiakseen. Sen lopettaminen voi saada osan järjestelmästä lakkaamaan toimimasta, kunnes käynnistät uudelleen.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Luo uusi tehtävä</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Kirjoita ohjelman nimi, niin Wild OS avaa sen puolestasi.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Kirjoita ohjelman nimi, niin Loomra OS avaa sen puolestasi.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Järjestelmänvalvontapalvelu</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS -työpöytä</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS -työpöytä</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>Järjestelmä</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS tarvitsee järjestelmänvalvojan luvan tämän palvelun muuttamiseen.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS tarvitsee järjestelmänvalvojan luvan tämän palvelun muuttamiseen.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Mikään palvelu ei vastaa ”%1”.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS ei voinut lukea palveluluetteloa.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS ei voinut lukea palveluluetteloa.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Kuinka usein numerot ja kaaviot muuttuvat</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Näytä Wild OS -prosessit</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Näytä Loomra OS -prosessit</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Mikään käynnistyssovellus ei vastaa ”%1”.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Mikään sovellus ei käynnisty sisäänkirjautuessa. Sovellukset, jotka asetat käynnistymään Wild OS:n mukana, näkyvät tässä.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Mikään sovellus ei käynnisty sisäänkirjautuessa. Sovellukset, jotka asetat käynnistymään Loomra OS:n mukana, näkyvät tässä.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 Mt</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Levy (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Levy (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Ei</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Avaa Wild OS:ssä</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Avaa Loomra OS:ssä</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>Järjestelmä</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS:n oma ydin ja ajurit</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS:n oma ydin ja ajurit</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

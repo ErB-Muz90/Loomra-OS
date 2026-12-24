@@ -68,7 +68,7 @@ PageScroll {
         { key: "InputIndicator", title: qsTr("Show the input indicator"), description: qsTr("The keyboard language beside Wi-Fi and sound, when you have more than one") }
     ]
 
-    // Wild OS's own icons in the taskbar corner, each on unless turned off,
+    // Loomra OS's own icons in the taskbar corner, each on unless turned off,
     // as Windows 11 lets its own corner icons be hidden. Wi-Fi, sound,
     // battery and the clock always stay, as they do on Windows. The shield
     // still shows when something needs doing, and Updates while an update
@@ -193,7 +193,7 @@ PageScroll {
     property string startIcon: "wildos-start"
     readonly property var startIcons: [
         { icon: "wildos-start", title: qsTr("App grid") },
-        { icon: "wildos-start-logo", title: qsTr("Wild OS logo") }
+        { icon: "wildos-start-logo", title: qsTr("Loomra OS logo") }
     ]
     readonly property string startScript:
         "var s = []; panels().forEach(function (p) { s = s.concat(p.widgets('org.wildos.start')); });"

@@ -5,7 +5,7 @@ import WildOS.UI as UI
 
 // The Xbox Wireless Adapter, at the top of Game controllers when one is
 // plugged in or its driver is installed. Linux has no driver for it and it
-// needs Microsoft's own firmware, so Wild OS fetches both when asked.
+// needs Microsoft's own firmware, so Loomra OS fetches both when asked.
 ColumnLayout {
     id: card
 
@@ -32,7 +32,7 @@ ColumnLayout {
             : qsTr("Your Xbox Wireless Adapter needs a driver")
         description: XboxAdapter.busy ? qsTr("This takes a minute or two.")
             : XboxAdapter.error.length > 0 ? XboxAdapter.error
-            : qsTr("Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.")
+            : qsTr("Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.")
 
         UI.Button {
             visible: !XboxAdapter.busy && !XboxAdapter.installed
@@ -62,7 +62,7 @@ ColumnLayout {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
+                text: qsTr("Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
                 wrapMode: Text.WordWrap
                 color: UI.Style.inkMuted
             }

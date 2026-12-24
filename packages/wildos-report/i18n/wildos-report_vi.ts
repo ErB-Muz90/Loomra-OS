@@ -308,8 +308,8 @@
             <translation>Đề xuất</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Mở trang vấn đề của Wild OS với tiêu đề và mô tả của bạn đã điền sẵn. Báo cáo được lưu vào Tải xuống, sẵn sàng để kéo vào. Cần tài khoản GitHub miễn phí.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Mở trang vấn đề của Loomra OS với tiêu đề và mô tả của bạn đã điền sẵn. Báo cáo được lưu vào Tải xuống, sẵn sàng để kéo vào. Cần tài khoản GitHub miễn phí.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Chỉ sao chép mô tả</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Chỉ lời của bạn và phiên bản Wild OS. Không có nhật ký hay thông tin về PC này.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Chỉ lời của bạn và phiên bản Loomra OS. Không có nhật ký hay thông tin về PC này.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Đã xảy ra chuyện gì?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Phần nào của Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Phần nào của Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Giới thiệu về PC này</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Phiên bản Wild OS, kiểu máy, đồ họa và bộ nhớ của PC</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Phiên bản Loomra OS, kiểu máy, đồ họa và bộ nhớ của PC</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, kiểu máy, đồ họa và bộ nhớ của PC</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, kiểu máy, đồ họa và bộ nhớ của PC</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

@@ -67,8 +67,8 @@
             <translation>สไลด์จอกว้างเปล่า พร้อมใส่ชื่อเรื่อง</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>หน้า A4 เปล่าพร้อมสไตล์ของ Wild OS</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>หน้า A4 เปล่าพร้อมสไตล์ของ Loomra OS</translation>
         </message>
         <message>
             <source>Home</source>

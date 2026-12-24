@@ -108,8 +108,8 @@
             <translation>Įrašyti</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Kas veikia sistemoje Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Kas veikia sistemoje Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Nepasiekiama</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler veikia su NZXT Kraken aušintuvais, turinčiais ekraną.&lt;/b&gt; Kitų gamintojų kol kas nepalaikoma. Tai Wild OS dalis, sukurta naudojant atvirojo kodo tvarkykles, ir NZXT jos nekūrė bei nepatvirtino. Kraken yra NZXT prekių ženklas.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler veikia su NZXT Kraken aušintuvais, turinčiais ekraną.&lt;/b&gt; Kitų gamintojų kol kas nepalaikoma. Tai Loomra OS dalis, sukurta naudojant atvirojo kodo tvarkykles, ir NZXT jos nekūrė bei nepatvirtino. Kraken yra NZXT prekių ženklas.</translation>
         </message>
     </context>
     <context>
@@ -946,8 +946,8 @@
             <translation>Kiekviena šio kompiuterio lemputė tokia, kokia dabar atrodo. Visoms taikomas vienas efektas.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Dalis, kurią Wild OS mato, bet nevaldo. Jos lemputės paliekamos tokios, kokios yra.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Dalis, kurią Loomra OS mato, bet nevaldo. Jos lemputės paliekamos tokios, kokios yra.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -986,16 +986,16 @@
             <translation>Tai užtruks kelias sekundes.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, per kurią Wild OS nustato apšvietimą, nepasileido. Parametruose išjunkite ir vėl įjunkite apšvietimą.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, per kurią Loomra OS nustato apšvietimą, nepasileido. Parametruose išjunkite ir vėl įjunkite apšvietimą.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS apšvietimą nustato per OpenRGB, kuri šiame kompiuteryje neįdiegta arba neveikia. Be jos Cooler nelies jokių lempučių.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS apšvietimą nustato per OpenRGB, kuri šiame kompiuteryje neįdiegta arba neveikia. Be jos Cooler nelies jokių lempučių.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Nė viena šio kompiuterio dalis, kurią Wild OS gali saugiai valdyti, neturi lempučių. Atminties ir daugumos vaizdo plokščių lemputės sąmoningai paliekamos ramybėje: jos pasiekiamos per kompiuterio viduje esantį ryšį, kuriuo klaidingas pranešimas gali sugadinti įrangą.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Nė viena šio kompiuterio dalis, kurią Loomra OS gali saugiai valdyti, neturi lempučių. Atminties ir daugumos vaizdo plokščių lemputės sąmoningai paliekamos ramybėje: jos pasiekiamos per kompiuterio viduje esantį ryšį, kuriuo klaidingas pranešimas gali sugadinti įrangą.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1010,8 +1010,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Kiekviena dalis Wild OS pasako, kokias zonas turi ir kiek lempučių yra kiekvienoje. Čia jos braižomos kaip juostos, žiedai ir pavienės lemputės, o ne kaip jų išdėstymo žemėlapis.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Kiekviena dalis Loomra OS pasako, kokias zonas turi ir kiek lempučių yra kiekvienoje. Čia jos braižomos kaip juostos, žiedai ir pavienės lemputės, o ne kaip jų išdėstymo žemėlapis.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1190,12 +1190,12 @@
             <translation>Matoma, nevaldoma</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS mato, kad ši dalis čia yra, bet nevaldo jos lempučių. Jos pasiekiamos per kompiuterio viduje esantį ryšį, kuriuo klaidingas pranešimas gali sugadinti įrangą, todėl Cooler jo niekada nenaudoja ir šias lemputes palieka tiksliai tokias, kokios yra.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS mato, kad ši dalis čia yra, bet nevaldo jos lempučių. Jos pasiekiamos per kompiuterio viduje esantį ryšį, kuriuo klaidingas pranešimas gali sugadinti įrangą, todėl Cooler jo niekada nenaudoja ir šias lemputes palieka tiksliai tokias, kokios yra.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS mato, kad ši dalis čia yra, bet neturi saugaus būdo nustatyti jos lempučių, todėl Cooler palieka jas tiksliai tokias, kokios yra.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS mato, kad ši dalis čia yra, bet neturi saugaus būdo nustatyti jos lempučių, todėl Cooler palieka jas tiksliai tokias, kokios yra.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1342,8 +1342,8 @@
             <translation>Spustelėkite vieną, kad išsiųstumėte į aušintuvą</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Rodyti Wild OS ženklą</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Rodyti Loomra OS ženklą</translation>
         </message>
         <message>
             <source>A small W on the face</source>

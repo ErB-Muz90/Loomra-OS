@@ -67,8 +67,8 @@
             <translation>Een lege breedbeeldsdia, klaar voor een titel.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Een lege A4-pagina met de Wild OS-stijlen.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Een lege A4-pagina met de Loomra OS-stijlen.</translation>
         </message>
         <message>
             <source>Home</source>

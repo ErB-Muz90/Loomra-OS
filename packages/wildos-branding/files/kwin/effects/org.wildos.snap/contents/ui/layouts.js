@@ -59,11 +59,11 @@ function sameRect(a, b) {
 
 // Where the window's maximise button is, in global coordinates. Scripts
 // cannot see decoration buttons, so this works from what they can see: the
-// title bar height (frame top to client top). Wild OS puts minimise, maximise
+// title bar height (frame top to client top). Loomra OS puts minimise, maximise
 // and close on the right (ButtonsOnRight=IAX), so maximise is second from the
 // right. Three decorations are recognised, in this order:
 //
-//  - The Wild OS Aurorae theme, using its own metrics (passed in as `theme`,
+//  - The Loomra OS Aurorae theme, using its own metrics (passed in as `theme`,
 //    the effect's configuration), when the title bar is the height the theme
 //    produces. Aurorae lines the right button group up with the frame's right
 //    edge less TitleEdgeRight and scales buttons by its ButtonSize factor.

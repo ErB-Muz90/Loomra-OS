@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-# The start-up menu is Wild OS's own (/etc/grub.d/10_wildos and
+# The start-up menu is Loomra OS's own (/etc/grub.d/10_wildos and
 # 31_wildos_firmware). Each script below would add entries nobody should see:
 #
 #   dist-base-files  10_00_linux_dist, 10_05_linux_main ("PERSISTENT Mode |

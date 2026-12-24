@@ -103,7 +103,7 @@ QString Prefs::runTask(const QString &command)
         return QCoreApplication::translate("Prefs", "Check the name and try again.");
     }
     if (QStandardPaths::findExecutable(args.constFirst()).isEmpty() && !args.constFirst().contains(QLatin1Char('/'))) {
-        return QCoreApplication::translate("Prefs", "Wild OS cannot find “%1”. Check the name and try again.").arg(args.constFirst());
+        return QCoreApplication::translate("Prefs", "Loomra OS cannot find “%1”. Check the name and try again.").arg(args.constFirst());
     }
     // kstart gives it an app scope of its own, as Start does, so it shows
     // under Apps and can be ended as one.

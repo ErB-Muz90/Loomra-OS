@@ -1,4 +1,4 @@
-// Smooth mouse-wheel scrolling in every Wild OS app, as Windows has it.
+// Smooth mouse-wheel scrolling in every Loomra OS app, as Windows has it.
 //
 // Qt Quick moves a list a whole step at each notch of a mouse wheel. Here a
 // notch on a wheel (not a touchpad, which already scrolls smoothly) over a
@@ -18,7 +18,7 @@
 // decay, never past the end), and touching the touchpad again, a click or
 // a key stops it.
 //
-// Installed once per app by WildOS.UI, which every Wild OS app loads.
+// Installed once per app by WildOS.UI, which every Loomra OS app loads.
 
 #include <QCoreApplication>
 #include <algorithm>
@@ -421,7 +421,7 @@ void installSmoothWheel()
     if (!qobject_cast<QGuiApplication *>(QCoreApplication::instance())) {
         return;
     }
-    // Plasma's own widgets keep Qt's wheel; this is for Wild OS's apps.
+    // Plasma's own widgets keep Qt's wheel; this is for Loomra OS's apps.
     if (QCoreApplication::applicationName() == QLatin1String("plasmashell")) {
         return;
     }

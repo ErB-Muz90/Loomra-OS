@@ -3,7 +3,7 @@ Description: Odd-sized recordings get an encoder of the padded size
  so a 1301 pixel wide stream got a 1300 pixel encoder while the pad filter
  made 1302 pixel frames. libx264 refused every frame and the recording was
  an empty MP4. Upstream fixed this after 6.3.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 
 diff --git a/src/libx264encoder.cpp b/src/libx264encoder.cpp
 index 9101164..aaadd75 100644

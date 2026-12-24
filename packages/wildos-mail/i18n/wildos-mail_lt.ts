@@ -104,8 +104,8 @@
             <translation>Laukiama, kol prisijungsite</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google puslapyje minima Evolution: tai pašto variklis, ant kurio sukurtas Wild OS Paštas. Paštas prašo prieigos prie jūsų pašto ir kalendoriaus, o šią prieigą galite atšaukti savo Google paskyroje.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google puslapyje minima Evolution: tai pašto variklis, ant kurio sukurtas Loomra OS Paštas. Paštas prašo prieigos prie jūsų pašto ir kalendoriaus, o šią prieigą galite atšaukti savo Google paskyroje.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Naršyklėje atidarėme Microsoft prisijungimo puslapį. Prisijunkite ten ir leiskite prieigą, tada grįžkite čia.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Paštas prašo prieigos prie jūsų pašto, kalendorių, kontaktų ir užduočių. Wild OS niekada nemato jūsų slaptažodžio, o Pašto prieigą galite atšaukti savo Microsoft paskyroje.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Paštas prašo prieigos prie jūsų pašto, kalendorių, kontaktų ir užduočių. Loomra OS niekada nemato jūsų slaptažodžio, o Pašto prieigą galite atšaukti savo Microsoft paskyroje.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Iš %1 to nustatyti nepavyko, todėl pasirinkite patys. Atpažįstami adresai šį žingsnį praleidžia ir iškart pereina prie prisijungimo.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Prisijungiate paties paslaugų teikėjo puslapyje saugiame lange, todėl Wild OS niekada nemato jūsų slaptažodžio. Prieigą galite pašalinti bet kada.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Prisijungiate paties paslaugų teikėjo puslapyje saugiame lange, todėl Loomra OS niekada nemato jūsų slaptažodžio. Prieigą galite pašalinti bet kada.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Naršyklėje atidarėme Google prisijungimo puslapį. Prisijunkite ten ir leiskite prieigą prie kalendorių ir kontaktų, tada grįžkite čia.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Jūsų Google adresas. Prisijungti naršyklėje atidaromas paties Google puslapis; Wild OS niekada nemato jūsų slaptažodžio.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Jūsų Google adresas. Prisijungti naršyklėje atidaromas paties Google puslapis; Loomra OS niekada nemato jūsų slaptažodžio.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2420,8 +2420,8 @@
             <translation>Paštas nepaleido šios paskyros. Uždarykite Paštą ir atidarykite iš naujo.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS Paštui vėl reikia jūsų slaptažodžio.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS Paštui vėl reikia jūsų slaptažodžio.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3045,8 +3045,8 @@
             <translation>Įrašyta Siunčiamuosiuose. Bus išsiųsta, kai vėl prisijungsite.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Perkelkite savo paštą į Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Perkelkite savo paštą į Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5529,8 +5529,8 @@ perskaitytas %4.</translation>
             <translation>Kiekvienos paskyros parašai ir kaip pradedami nauji laiškai</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Perkelkite paštą, kontaktus ir kalendorius į Wild OS ir iš jos</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Perkelkite paštą, kontaktus ir kalendorius į Loomra OS ir iš jos</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5661,12 +5661,12 @@ perskaitytas %4.</translation>
             <translation>Tema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Paštas gali likti šviesus arba tamsus, nepriklausomai nuo Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Paštas gali likti šviesus arba tamsus, nepriklausomai nuo Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Sekti Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Sekti Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

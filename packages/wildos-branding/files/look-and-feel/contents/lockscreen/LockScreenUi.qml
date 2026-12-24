@@ -12,10 +12,10 @@ import WildOS.UI as UI
 import "components"
 import "components/messages.js" as Messages
 
-// Wild OS lock screen. The behaviour follows Plasma's own lock screen line for
+// Loomra OS lock screen. The behaviour follows Plasma's own lock screen line for
 // line (authenticator handling, grace lock, fade out when idle, virtual
 // keyboard, media controls, sleep, hibernate, switch user, battery and the
-// on-screen display); only the look is Wild OS. Visual spec: Lock.dc.html.
+// on-screen display); only the look is Loomra OS. Visual spec: Lock.dc.html.
 Item {
     id: lockScreenUi
 
@@ -157,7 +157,7 @@ Item {
 
         function onFailed(kind) {
             // A finger that doesn't match is retried by pam_fprintd itself,
-            // and smartcards are not part of Wild OS, so only the password's
+            // and smartcards are not part of Loomra OS, so only the password's
             // failures reach the screen. 1 is the fingerprint.
             if (kind == 1)
                 lockScreenUi.fingerprintStopped();

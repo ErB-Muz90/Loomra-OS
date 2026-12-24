@@ -18,7 +18,7 @@ class WindowsUsb : public QObject
 
     // { port, name, kind, use, state, problem } per device, where state is
     // windows, waiting, wildos, blocked or refused, and problem says why a
-    // device stays with Wild OS (keyboard, pointer, system, in-use, blocked)
+    // device stays with Loomra OS (keyboard, pointer, system, in-use, blocked)
     // or why Windows didn't take it (full, failed).
     Q_PROPERTY(QVariantList devices READ devices NOTIFY changed)
     // Windows is running or paused, so a remembered device is with it now.

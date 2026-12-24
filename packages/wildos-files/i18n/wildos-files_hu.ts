@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>A Wild OS nem találja ezt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>A Loomra OS nem találja ezt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>A meghajtó már nincs csatlakoztatva.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>A Fájlok alkalmazás csak cserélhető meghajtókat formáz, soha azt, amelyről a Wild OS fut.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>A Fájlok alkalmazás csak cserélhető meghajtókat formáz, soha azt, amelyről a Loomra OS fut.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Ezt a lemezképet nem sikerült megnyitni. Ellenőrizze, hogy van-e olvasási joga hozzá, majd próbálja újra.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Ezt a lemezképet nem sikerült megnyitni. Lehet, hogy sérült, vagy a Wild OS nem tud ilyen típusú lemezképet olvasni.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Ezt a lemezképet nem sikerült megnyitni. Lehet, hogy sérült, vagy a Loomra OS nem tud ilyen típusú lemezképet olvasni.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>A(z) %1 eszközön nincs %2 nevű megosztott mappa. Ellenőrizze a nevet, és próbálja újra.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>A(z) %1 csak SMB1-en keresztül oszt meg fájlokat, ez egy régi és már nem biztonságos módszer, ezért a Wild OS nem használja. Kapcsolja be az SMB2-t vagy az SMB3-at az eszköz beállításaiban, majd próbálja újra.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>A(z) %1 csak SMB1-en keresztül oszt meg fájlokat, ez egy régi és már nem biztonságos módszer, ezért a Loomra OS nem használja. Kapcsolja be az SMB2-t vagy az SMB3-at az eszköz beállításaiban, majd próbálja újra.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Futtatja ezt: %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ez a parancsikon egy programot indít el, amely nem a Wild OS-szel vagy a Store-ral érkezett. Csak akkor futtassa, ha tudja, honnan származik.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ez a parancsikon egy programot indít el, amely nem a Loomra OS-szel vagy a Store-ral érkezett. Csak akkor futtassa, ha tudja, honnan származik.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Az elem már nincs ott. Lehet, hogy át lett helyezve vagy törölve lett.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>A Wild OS nem tudta elvégezni ezt: %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>A Loomra OS nem tudta elvégezni ezt: %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>A(z) %1 másik típusú processzorra készült, ezért nem futtatható ezen a számítógépen. Töltse le inkább az x86_64 vagy amd64 jelölésű változatot.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Ez egy olyan program, amely nem a Wild OS-szel vagy a Store-ral érkezett, és semmi nem ellenőrizte. Bármelyik fájlját megnyithatja és módosíthatja. Csak akkor futtassa, ha megbízik a forrásában.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Ez egy olyan program, amely nem a Loomra OS-szel vagy a Store-ral érkezett, és semmi nem ellenőrizte. Bármelyik fájlját megnyithatja és módosíthatja. Csak akkor futtassa, ha megbízik a forrásában.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>A törölt elemek már nincsenek a Lomtárban, ezért nem állíthatók vissza.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>A Wild OS nem tudta megnyitni ezt.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>A Loomra OS nem tudta megnyitni ezt.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Írja be, hová mutasson a parancsikon.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>A Wild OS nem találja ezt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>A Loomra OS nem találja ezt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Ez nem egy ismert hely a Wild OS számára. Írjon be egy mappát vagy fájlt, például ~/Documents, vagy egy webcímet.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Ez nem egy ismert hely a Loomra OS számára. Írjon be egy mappát vagy fájlt, például ~/Documents, vagy egy webcímet.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Megnyitja a biztonságos dobozban?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 elzárva a fájloktól és a hálózattól, hang és kamera nélkül. Amit elment, az bezáráskor megsemmisül. Ez megakadályozza a legtöbb kárt, de egy magát a Wild OS-t támadó program még kitörhet.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 elzárva a fájloktól és a hálózattól, hang és kamera nélkül. Amit elment, az bezáráskor megsemmisül. Ez megakadályozza a legtöbb kárt, de egy magát a Loomra OS-t támadó program még kitörhet.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>Fájlok</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>A Fájlok alkalmazás csak cserélhető meghajtókat formáz, például USB-pendrive-okat és SD-kártyákat, soha azt, amelyről a Wild OS fut.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>A Fájlok alkalmazás csak cserélhető meghajtókat formáz, például USB-pendrive-okat és SD-kártyákat, soha azt, amelyről a Loomra OS fut.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>Formázza ezt a meghajtót (%1)?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Ezen a meghajtón (%1) nincs semmi, amit a Wild OS olvasni tudna, ezért a használat előtt formázni kell. A formázás mindent töröl rajta.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Ezen a meghajtón (%1) nincs semmi, amit a Loomra OS olvasni tudna, ezért a használat előtt formázni kell. A formázás mindent töröl rajta.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>Ez a mappa kihúzható meghajtón van. Bárki megnyithatja a fájlokat, ha másik számítógépbe csatlakoztatja.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Ezek a mappák a Wild OS-hez tartoznak. Böngészhet bennük, de módosítani csak rendszergazda tudja őket.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Ezek a mappák a Loomra OS-hez tartoznak. Böngészhet bennük, de módosítani csak rendszergazda tudja őket.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>Ez egy fájl, nem mappa.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>A Wild OS nem tudta megnyitni ezt a mappát.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>A Loomra OS nem tudta megnyitni ezt a mappát.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Rendszergazda</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Ezt a mappát rendszergazdaként nyitotta meg. Bármi, amit itt módosít, magát a Wild OS-t módosítja, ezért legyen óvatos.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Ezt a mappát rendszergazdaként nyitotta meg. Bármi, amit itt módosít, magát a Loomra OS-t módosítja, ezért legyen óvatos.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>Küldés egy közeli számítógépre</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Ezen a hálózaton lévő Wild OS-es számítógépek, amelyek nincsenek ehhez társítva. A másik számítógép rákérdez, mielőtt bármi megérkezne.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Ezen a hálózaton lévő Loomra OS-es számítógépek, amelyek nincsenek ehhez társítva. A másik számítógép rákérdez, mielőtt bármi megérkezne.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Közeli számítógépek keresése. Wild OS kell rajtuk, és mindkettőn Otthoni jelölésű legyen ez a hálózat.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Közeli számítógépek keresése. Loomra OS kell rajtuk, és mindkettőn Otthoni jelölésű legyen ez a hálózat.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>Ez a digitális aláírás rendben van.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Ez a digitális aláírás érvénytelen. Lehet, hogy a fájlt az aláírás óta módosították, vagy a Wild OS nem bízik meg az aláíróban.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Ez a digitális aláírás érvénytelen. Lehet, hogy a fájlt az aláírás óta módosították, vagy a Loomra OS nem bízik meg az aláíróban.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>Aláírás ideje</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Ellenőrizve a Wild OS által megbízhatónak tartott hitelesítésszolgáltatókkal, internetkapcsolat nélkül, így az azóta visszavont tanúsítványok nem derülnek ki.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Ellenőrizve a Loomra OS által megbízhatónak tartott hitelesítésszolgáltatókkal, internetkapcsolat nélkül, így az azóta visszavont tanúsítványok nem derülnek ki.</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>Ide</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>A Wild OS nem tudta létrehozni a(z) %1 fájlt itt. Ellenőrizze, hogy van-e hely, és menthet-e ebbe a mappába.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>A Loomra OS nem tudta létrehozni a(z) %1 fájlt itt. Ellenőrizze, hogy van-e hely, és menthet-e ebbe a mappába.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

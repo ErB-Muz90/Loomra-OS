@@ -1,4 +1,4 @@
-Name: Fingerprint and phone for the sign-in screen, sudo and administrator prompts (Wild OS)
+Name: Fingerprint and phone for the sign-in screen, sudo and administrator prompts (Loomra OS)
 Default: yes
 Priority: 400
 Conflicts: fprintd

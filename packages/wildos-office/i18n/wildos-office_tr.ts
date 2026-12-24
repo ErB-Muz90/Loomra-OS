@@ -67,8 +67,8 @@
             <translation>Başlığa hazır boş bir geniş ekran slaydı.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS stilleriyle boş bir A4 sayfası.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS stilleriyle boş bir A4 sayfası.</translation>
         </message>
         <message>
             <source>Home</source>

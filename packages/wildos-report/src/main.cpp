@@ -1,6 +1,6 @@
-// wildos-report: Report a problem. Writes up what went wrong in Wild OS,
+// wildos-report: Report a problem. Writes up what went wrong in Loomra OS,
 // with the details that could identify someone removed, for the person to
-// send themselves. Wild OS has no server and nothing is sent for them.
+// send themselves. Loomra OS has no server and nothing is sent for them.
 //
 //   wildos-report                      the window
 //   wildos-report wildos-report:files  the window, with Files chosen (the
@@ -115,7 +115,7 @@ int saveHeadless(int argc, char *argv[])
     QCommandLineParser parser;
     parser.addHelpOption();
     parser.addOption({QStringLiteral("save"), QStringLiteral("Save the report to this folder."), QStringLiteral("dir")});
-    parser.addOption({QStringLiteral("part"), QStringLiteral("The part of Wild OS."), QStringLiteral("part"), QStringLiteral("system")});
+    parser.addOption({QStringLiteral("part"), QStringLiteral("The part of Loomra OS."), QStringLiteral("part"), QStringLiteral("system")});
     parser.addOption({QStringLiteral("since"), QStringLiteral("Logs from, in seconds since 1970."), QStringLiteral("secs")});
     parser.addOption({QStringLiteral("until"), QStringLiteral("Logs until, in seconds since 1970."), QStringLiteral("secs")});
     parser.addOption({QStringLiteral("boot"), QStringLiteral("0 for this start-up, -1 for the one before."), QStringLiteral("n"), QStringLiteral("0")});
@@ -160,7 +160,7 @@ int main(int argc, char *argv[])
     }
 
     // A QApplication, so the KDE platform theme hands the save dialog to
-    // the Wild OS file dialog.
+    // the Loomra OS file dialog.
     QApplication app(argc, argv);
     setNames(app);
     app.setApplicationDisplayName(QStringLiteral("Report a problem"));
@@ -171,10 +171,10 @@ int main(int argc, char *argv[])
     app.setQuitOnLastWindowClosed(false);
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Report a problem"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Report a problem"));
     parser.addHelpOption();
     parser.addVersionOption();
-    parser.addOption({QStringLiteral("part"), QStringLiteral("The part of Wild OS to report a problem with."), QStringLiteral("part")});
+    parser.addOption({QStringLiteral("part"), QStringLiteral("The part of Loomra OS to report a problem with."), QStringLiteral("part")});
     parser.addOption({QStringLiteral("crash"), QStringLiteral("When it crashed, in microseconds since 1970."), QStringLiteral("usec")});
     parser.addOption({QStringLiteral("app"), QStringLiteral("The name of the app that crashed."), QStringLiteral("name")});
     parser.addOption({QStringLiteral("event"), QStringLiteral("An event from History to attach."), QStringLiteral("file")});

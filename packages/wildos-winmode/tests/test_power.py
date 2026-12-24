@@ -1,5 +1,5 @@
 """Save to disk, Resume, Start, Restart and Shut down, and the question
-asked before Windows or Wild OS shuts down with work open."""
+asked before Windows or Loomra OS shuts down with work open."""
 
 import base64
 import json

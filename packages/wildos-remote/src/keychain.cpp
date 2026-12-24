@@ -305,7 +305,7 @@ void Keychain::refresh()
 
 void Keychain::generate(const QString &label, const QString &passphrase, bool savePassphrase, const QJSValue &callback)
 {
-    const QString name = label.trimmed().isEmpty() ? QStringLiteral("Wild OS") : label.trimmed();
+    const QString name = label.trimmed().isEmpty() ? QStringLiteral("Loomra OS") : label.trimmed();
     const QString path = uniquePath(Paths::ssh() + QStringLiteral("/id_ed25519_") + slug(name));
     auto *p = new QProcess(this);
     // The passphrase goes to ssh-keygen through askpass, never as an

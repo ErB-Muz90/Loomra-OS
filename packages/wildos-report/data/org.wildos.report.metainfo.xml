@@ -7,9 +7,9 @@
   <summary>Tell us what went wrong, with personal details removed</summary>
   <description>
     <p>
-      Report a problem helps you write up what went wrong in Wild OS: what
+      Report a problem helps you write up what went wrong in Loomra OS: what
       happened, when, and whether it happens again, with a screenshot if
-      you like. It adds what helps fix it: the Wild OS version and the PC's
+      you like. It adds what helps fix it: the Loomra OS version and the PC's
       model, the crash record, the log for that time and the recent updates.
     </p>
     <p>
@@ -19,7 +19,7 @@
       report and can leave anything out.
     </p>
     <p>
-      Nothing is ever sent for you. There is no Wild OS server: you choose
+      Nothing is ever sent for you. There is no Loomra OS server: you choose
       to open an issue on GitHub, save the report or copy your description.
     </p>
   </description>
@@ -33,10 +33,10 @@
     <binary>wildos-report</binary>
   </provides>
   <pkgname>wildos-report</pkgname>
-  <url type="homepage">https://wildos.io</url>
+  <url type="homepage">https://github.com/ErB-Muz90/Loomra-OS</url>
   <url type="help">https://help.wildos.io/troubleshooting/report-a-problem/</url>
   <developer id="io.wildos">
-    <name>Wild OS</name>
+    <name>Loomra OS</name>
   </developer>
   <content_rating type="oars-1.1"/>
   <releases>

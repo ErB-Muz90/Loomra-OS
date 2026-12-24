@@ -180,8 +180,8 @@
             <translation>Gunakan fail Windows 11 yang anda ada</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS berada dalam mesin maya, jadi Windows akan berjalan dalam mesin maya kedua dan menjadi sangat perlahan</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS berada dalam mesin maya, jadi Windows akan berjalan dalam mesin maya kedua dan menjadi sangat perlahan</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Windows pada PC ini ialah Windows Home, yang tidak dapat memaparkan aplnya di sini. Salinan baharu boleh.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Apl, fail dan tetapan anda, seperti sedia ada. Pemacunya milik Windows semasa Windows berjalan, dan kembali kepada Wild OS apabila ia dimatikan.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Apl, fail dan tetapan anda, seperti sedia ada. Pemacunya milik Windows semasa Windows berjalan, dan kembali kepada Loomra OS apabila ia dimatikan.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows melukis menggunakan pemproses, seperti tanpa peranti grafik.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Lebih pantas untuk apl 3D dan reka bentuk. Wild OS tidak boleh menggunakan peranti grafik itu semasa Windows memilikinya, dan Windows dimatikan dan bukannya disimpan ke cakera.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Lebih pantas untuk apl 3D dan reka bentuk. Loomra OS tidak boleh menggunakan peranti grafik itu semasa Windows memilikinya, dan Windows dimatikan dan bukannya disimpan ke cakera.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows mendapat sebahagian grafik terbina dalam, untuk apl yang lebih lancar dengan hampir tiada kos kepada Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows mendapat sebahagian grafik terbina dalam, untuk apl yang lebih lancar dengan hampir tiada kos kepada Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>PC ini dimulakan menggunakannya.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS memerlukannya, kerana PC ini tiada grafik lain.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS memerlukannya, kerana PC ini tiada grafik lain.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU dimatikan dalam tetapan perisian tegar PC ini.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Generasi grafik Intel ini tidak dapat memastikan sebahagian grafik terasing daripada Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Generasi grafik Intel ini tidak dapat memastikan sebahagian grafik terasing daripada Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Grafik Intel bertukar kepada pemacunya yang lebih baharu.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS memasukkan grafik terbina dalam ke dalam IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS memasukkan grafik terbina dalam ke dalam IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Sediakan juga</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Dalam mesin maya, penyediaan boleh mengambil masa berjam-jam dan apl Windows sangat perlahan. Mod Windows dibuat untuk Wild OS yang dipasang pada PC itu sendiri.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Dalam mesin maya, penyediaan boleh mengambil masa berjam-jam dan apl Windows sangat perlahan. Mod Windows dibuat untuk Loomra OS yang dipasang pada PC itu sendiri.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Mod Windows dibuat untuk Wild OS yang dipasang pada PC itu sendiri, bukan dalam mesin maya.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Mod Windows dibuat untuk Loomra OS yang dipasang pada PC itu sendiri, bukan dalam mesin maya.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Teruskan semasa ia berjalan</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Tutup tetingkap ini dan Wild OS akan memberitahu anda apabila ia sedia. Penyediaan hanya menggunakan kapasiti lebihan.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Tutup tetingkap ini dan Loomra OS akan memberitahu anda apabila ia sedia. Penyediaan hanya menggunakan kapasiti lebihan.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Muat turun pemacu kembali sebagai sesuatu selain pemacu. Cuba lagi sebentar lagi.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS sedang memasang kemas kini. Cuba lagi apabila ia selesai.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS sedang memasang kemas kini. Cuba lagi apabila ia selesai.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Kunci produk tidak dapat dibaca. Mulakan semula dan taipkannya sekali lagi.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Lesen ini untuk Windows 11 Home, yang tidak dapat memaparkan apl Windows pada Wild OS.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Lesen ini untuk Windows 11 Home, yang tidak dapat memaparkan apl Windows pada Loomra OS.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

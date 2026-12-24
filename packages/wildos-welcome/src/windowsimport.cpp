@@ -319,7 +319,7 @@ void WindowsImport::finishScan()
     if (!m_mountError.isEmpty()) {
         setState(QStringLiteral("error"), m_mountError);
     } else if (m_sawBitLocker) {
-        setState(QStringLiteral("locked"), QCoreApplication::translate("WindowsImport", "Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead."));
+        setState(QStringLiteral("locked"), QCoreApplication::translate("WindowsImport", "Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead."));
     } else {
         setState(QStringLiteral("none"), QCoreApplication::translate("WindowsImport", "There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup."));
     }
@@ -701,5 +701,5 @@ QString WindowsImport::estimate() const
     if (bytes == 0) {
         return QCoreApplication::translate("WindowsImport", "Your bookmarks and history will be ready in Brave in a moment.");
     }
-    return QCoreApplication::translate("WindowsImport", "Copying %1, %2. You can start using Wild OS while it runs.").arg(formatBytes(bytes, true), time);
+    return QCoreApplication::translate("WindowsImport", "Copying %1, %2. You can start using Loomra OS while it runs.").arg(formatBytes(bytes, true), time);
 }

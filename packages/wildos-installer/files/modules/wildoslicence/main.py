@@ -18,5 +18,5 @@ def run():
     if libcalamares.globalstorage.value("wildosLicenceAccepted") is True:
         return None
     return ("The licence was not accepted",
-            "Wild OS installs only after the box on the first page is ticked. "
+            "Loomra OS installs only after the box on the first page is ticked. "
             "Nothing on this computer has been changed.")

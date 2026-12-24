@@ -41,7 +41,7 @@ notice() {
     notifications_up || return 0
     mkdir -p "$TOLD"
     echo "$when" > "$TOLD/$key"
-    choice=$(notify-send --app-name="Wild OS" --icon="$icon" --expire-time=0 \
+    choice=$(notify-send --app-name="Loomra OS" --icon="$icon" --expire-time=0 \
         --action=default="Open Settings" --action=open="Open Settings" --wait "$title" "$body" 2>/dev/null)
     case $choice in
     default | open) wildos-settings --page "$page" ;;
@@ -52,7 +52,7 @@ if when=$(untold graphics-driver "$TRIAL_FAILED"); then
     reason=$(head -n 1 "$TRIAL_FAILED")
     notice graphics-driver "$when" video-display graphicsdriver \
         "NVIDIA's driver was taken out" \
-        "${reason:+$reason }Wild OS put the open driver back so the screen keeps working, then restarted. You can try NVIDIA's driver again or pick another version in Settings > Graphics driver. What the PC was doing is saved in /var/log/wildos/graphics-driver." &
+        "${reason:+$reason }Loomra OS put the open driver back so the screen keeps working, then restarted. You can try NVIDIA's driver again or pick another version in Settings > Graphics driver. What the PC was doing is saved in /var/log/wildos/graphics-driver." &
 fi
 
 if when=$(untold 32bit-repair "$COMPAT_REPAIR"); then
@@ -60,12 +60,12 @@ if when=$(untold 32bit-repair "$COMPAT_REPAIR"); then
     fixed)
         notice 32bit-repair "$when" system-reboot steamgames \
             "Restart once more for 32-bit apps" \
-            "Steam and 32-bit apps were switched on, but the start-up menu was never updated, so they stayed off. Wild OS has updated it now. Restart once more and they will work." &
+            "Steam and 32-bit apps were switched on, but the start-up menu was never updated, so they stayed off. Loomra OS has updated it now. Restart once more and they will work." &
         ;;
     failed)
         notice 32bit-repair "$when" dialog-warning steamgames \
             "32-bit apps couldn't be turned on" \
-            "Steam and 32-bit apps are switched on, but Wild OS couldn't update the start-up menu, so they are still off and restarting won't change that. What went wrong is in /var/log/wildos/32bit.log." &
+            "Steam and 32-bit apps are switched on, but Loomra OS couldn't update the start-up menu, so they are still off and restarting won't change that. What went wrong is in /var/log/wildos/32bit.log." &
         ;;
     esac
 fi

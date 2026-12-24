@@ -148,8 +148,8 @@
             <translation>うまくいきませんでした。何も変更されていません。</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS が正常に起動しませんでした</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS が正常に起動しませんでした</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>起動中に 2 回停止しました。これは通常、最後の更新プログラムがこの PC に合っていないことを意味します。ファイルは安全です。</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Wild OS の起動方法を選んでください。ファイルは安全です。</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Loomra OS の起動方法を選んでください。ファイルは安全です。</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>その他のオプション</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>セーフ モード、Wild OS のリセット、修復ツール、問題の報告</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>セーフ モード、Loomra OS のリセット、修復ツール、問題の報告</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>セーフ モードで起動しています</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS のリセット</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS のリセット</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>削除されるもの: この PC のすべて、つまりファイル、アプリ、アカウント、Windows モード。新しいディスク パスワードを設定し、新しい回復キーを受け取ります。</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>所要時間は約 15 分で、PC は 1 回再起動します。この PC に保存されている Wild OS のコピーを使うため、インターネットなしで実行できます。</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>所要時間は約 15 分で、PC は 1 回再起動します。この PC に保存されている Loomra OS のコピーを使うため、インターネットなしで実行できます。</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>この PC のすべてのファイルが完全に削除されます。PC が再起動し、この PC に保存されているコピーから Wild OS が再びセットアップされます。</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>この PC のすべてのファイルが完全に削除されます。PC が再起動し、この PC に保存されているコピーから Loomra OS が再びセットアップされます。</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>ディスク全体を消去し、新しいキーで暗号化を設定し直します。PC を売却または譲渡する場合に使います。</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>ディスクの消去中は Wild OS がメモリから実行されるため、4 GB 以上のメモリが必要です。</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>ディスクの消去中は Loomra OS がメモリから実行されるため、4 GB 以上のメモリが必要です。</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>リセット</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>Wild OS をリセットするには</translation>
+            <source>to reset Loomra OS</source>
+            <translation>Loomra OS をリセットするには</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Wild OS をリセットしています。約 15 分かかります。</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Loomra OS をリセットしています。約 15 分かかります。</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>スタートアップ オプションに戻る</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS はメモリから実行されているため、ディスクを消去できます。次にインストーラーが開きます。ディスクを選び、新しいディスク パスワードを設定して、新しい回復キーを書き留めてください。この PC のすべてのファイルが削除されます。</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS はメモリから実行されているため、ディスクを消去できます。次にインストーラーが開きます。ディスクを選び、新しいディスク パスワードを設定して、新しい回復キーを書き留めてください。この PC のすべてのファイルが削除されます。</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>ディスクを消去して Wild OS をセットアップ</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>ディスクを消去して Loomra OS をセットアップ</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>何も削除しない</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>再起動して、Wild OS をそのまま起動します</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>再起動して、Loomra OS をそのまま起動します</translation>
         </message>
         <message>
             <source>English (UK)</source>

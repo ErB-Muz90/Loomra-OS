@@ -115,8 +115,8 @@
             <translation>%1ను రన్ చేయాలా?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>ఈ షార్ట్‌కట్ ఒక ప్రోగ్రామ్‌ను ప్రారంభిస్తుంది మరియు ఇది Wild OSతో లేదా Store నుండి రాలేదు. అది ఎక్కడినుండి వచ్చిందో మీకు తెలిస్తేనే రన్ చేయండి.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>ఈ షార్ట్‌కట్ ఒక ప్రోగ్రామ్‌ను ప్రారంభిస్తుంది మరియు ఇది Loomra OSతో లేదా Store నుండి రాలేదు. అది ఎక్కడినుండి వచ్చిందో మీకు తెలిస్తేనే రన్ చేయండి.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 వేరే రకం ప్రాసెసర్ కోసం తయారు చేయబడింది, కాబట్టి ఇది ఈ PCలో నడవదు. బదులుగా x86‌64 లేదా amd64 అని గుర్తించిన వెర్షన్‌ను డౌన్‌లోడ్ చేయండి.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>ఇది Wild OSతో లేదా Store నుండి రాని ప్రోగ్రామ్, మరియు దీన్ని ఎవరూ తనిఖీ చేయలేదు. ఇది మీ ఫైళ్లలో దేన్నైనా తెరవగలదు మరియు మార్చగలదు. అది ఎక్కడినుండి వచ్చిందో మీరు విశ్వసిస్తేనే రన్ చేయండి.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>ఇది Loomra OSతో లేదా Store నుండి రాని ప్రోగ్రామ్, మరియు దీన్ని ఎవరూ తనిఖీ చేయలేదు. ఇది మీ ఫైళ్లలో దేన్నైనా తెరవగలదు మరియు మార్చగలదు. అది ఎక్కడినుండి వచ్చిందో మీరు విశ్వసిస్తేనే రన్ చేయండి.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>ఫోల్డర్‌ను తయారు చేయడానికి</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS దీన్ని తెరవలేకపోయింది.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS దీన్ని తెరవలేకపోయింది.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>షార్ట్‌కట్ ఎక్కడికి వెళ్లాలో టైప్ చేయండి.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS “%1”ను కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS “%1”ను కనుగొనలేకపోయింది. స్పెల్లింగ్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>అది Wild OSకి తెలిసిన స్థలం కాదు. ~/Documents వంటి ఫోల్డర్ లేదా ఫైల్‌ను, లేదా వెబ్ చిరునామాను టైప్ చేయండి.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>అది Loomra OSకి తెలిసిన స్థలం కాదు. ~/Documents వంటి ఫోల్డర్ లేదా ఫైల్‌ను, లేదా వెబ్ చిరునామాను టైప్ చేయండి.</translation>
         </message>
         <message>
             <source>make a file</source>

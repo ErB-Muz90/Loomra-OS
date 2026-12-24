@@ -180,8 +180,8 @@
             <translation>Χρήση αρχείου Windows 11 που έχετε</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Το Wild OS εκτελείται σε εικονική μηχανή, οπότε τα Windows θα εκτελούνταν μέσα σε δεύτερη και θα ήταν πολύ αργά</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Το Loomra OS εκτελείται σε εικονική μηχανή, οπότε τα Windows θα εκτελούνταν μέσα σε δεύτερη και θα ήταν πολύ αργά</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Τα Windows αυτού του υπολογιστή είναι Windows Home, που δεν μπορούν να εμφανίσουν τις εφαρμογές τους εδώ. Ένα νέο αντίγραφο μπορεί.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Οι εφαρμογές, τα αρχεία και οι ρυθμίσεις σας, όπως είναι. Ο δίσκος του ανήκει στα Windows όσο εκτελούνται και επιστρέφει στο Wild OS όταν τερματιστούν.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Οι εφαρμογές, τα αρχεία και οι ρυθμίσεις σας, όπως είναι. Ο δίσκος του ανήκει στα Windows όσο εκτελούνται και επιστρέφει στο Loomra OS όταν τερματιστούν.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Τα Windows σχεδιάζουν με τον επεξεργαστή, όπως χωρίς συσκευή γραφικών.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Ταχύτερο για εφαρμογές 3D και σχεδίασης. Το Wild OS δεν μπορεί να χρησιμοποιήσει αυτή τη συσκευή γραφικών όσο την έχουν τα Windows, και τα Windows τερματίζονται αντί να αποθηκεύονται στον δίσκο.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Ταχύτερο για εφαρμογές 3D και σχεδίασης. Το Loomra OS δεν μπορεί να χρησιμοποιήσει αυτή τη συσκευή γραφικών όσο την έχουν τα Windows, και τα Windows τερματίζονται αντί να αποθηκεύονται στον δίσκο.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Τα Windows παίρνουν ένα μερίδιο των ενσωματωμένων γραφικών, για πιο ομαλές εφαρμογές σχεδόν χωρίς κόστος για το Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Τα Windows παίρνουν ένα μερίδιο των ενσωματωμένων γραφικών, για πιο ομαλές εφαρμογές σχεδόν χωρίς κόστος για το Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Αυτός ο υπολογιστής ξεκινά από αυτή.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Το Wild OS τη χρειάζεται, αφού αυτός ο υπολογιστής δεν έχει άλλα γραφικά.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Το Loomra OS τη χρειάζεται, αφού αυτός ο υπολογιστής δεν έχει άλλα γραφικά.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>Το IOMMU είναι απενεργοποιημένο στις ρυθμίσεις υλικολογισμικού αυτού του υπολογιστή.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Αυτή η γενιά γραφικών Intel δεν μπορεί να κρατήσει ένα μερίδιο χωριστά από το Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Αυτή η γενιά γραφικών Intel δεν μπορεί να κρατήσει ένα μερίδιο χωριστά από το Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Τα γραφικά Intel περνούν στο νεότερο πρόγραμμα οδήγησής τους.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Το Wild OS εντάσσει τα ενσωματωμένα γραφικά στο IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Το Loomra OS εντάσσει τα ενσωματωμένα γραφικά στο IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Ρύθμιση παρ' όλα αυτά</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Σε εικονική μηχανή, η ρύθμιση μπορεί να διαρκέσει ώρες και οι εφαρμογές Windows είναι πολύ αργές. Η λειτουργία Windows είναι φτιαγμένη για το Wild OS εγκατεστημένο στον ίδιο τον υπολογιστή.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Σε εικονική μηχανή, η ρύθμιση μπορεί να διαρκέσει ώρες και οι εφαρμογές Windows είναι πολύ αργές. Η λειτουργία Windows είναι φτιαγμένη για το Loomra OS εγκατεστημένο στον ίδιο τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Η λειτουργία Windows είναι φτιαγμένη για το Wild OS εγκατεστημένο στον ίδιο τον υπολογιστή, όχι σε εικονική μηχανή.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Η λειτουργία Windows είναι φτιαγμένη για το Loomra OS εγκατεστημένο στον ίδιο τον υπολογιστή, όχι σε εικονική μηχανή.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Συνέχεια όσο εργάζεται</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Κλείστε αυτό το παράθυρο και το Wild OS θα σας ενημερώσει όταν είναι έτοιμο. Η ρύθμιση χρησιμοποιεί μόνο εφεδρική ισχύ.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Κλείστε αυτό το παράθυρο και το Loomra OS θα σας ενημερώσει όταν είναι έτοιμο. Η ρύθμιση χρησιμοποιεί μόνο εφεδρική ισχύ.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Η λήψη των προγραμμάτων οδήγησης επέστρεψε κάτι άλλο εκτός από τα προγράμματα οδήγησης. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Το Wild OS εγκαθιστά ενημερώσεις. Δοκιμάστε ξανά όταν ολοκληρωθούν.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Το Loomra OS εγκαθιστά ενημερώσεις. Δοκιμάστε ξανά όταν ολοκληρωθούν.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Το κλειδί προϊόντος δεν μπόρεσε να διαβαστεί. Ξεκινήστε από την αρχή και πληκτρολογήστε το ξανά.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Αυτή η άδεια χρήσης είναι για Windows 11 Home, που δεν μπορούν να εμφανίσουν εφαρμογές Windows στο Wild OS.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Αυτή η άδεια χρήσης είναι για Windows 11 Home, που δεν μπορούν να εμφανίσουν εφαρμογές Windows στο Loomra OS.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

@@ -1,5 +1,5 @@
 #!/bin/sh
-# The Xbox Wireless Adapter's driver (xone, Wild OS's wildos-xone-dkms) for
+# The Xbox Wireless Adapter's driver (xone, Loomra OS's wildos-xone-dkms) for
 # Settings > Bluetooth and devices > Game controllers. Linux has no driver
 # for the adapter, and it also needs firmware only Microsoft supplies, which
 # get-firmware downloads from Microsoft. Runs as root through pkexec

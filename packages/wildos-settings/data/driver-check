@@ -98,9 +98,9 @@ firmware() {
     fi
     log "firmware: installed"
     people | while read -r uid user; do
-        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=system-reboot \
+        as_person "$uid" "$user" notify-send --app-name="Loomra OS" --icon=system-reboot \
             "Drivers installed" \
-            "Wild OS installed drivers for hardware in this PC. Restart to start using them." || true
+            "Loomra OS installed drivers for hardware in this PC. Restart to start using them." || true
     done
 }
 
@@ -174,15 +174,15 @@ sound() {
     printf '%s\n' "$kernel" | grep -q 'hda codecs found' || return 0
     log "sound: the DSP didn't start, using the HDA driver from the next start-up"
     cat > "$SOUND_FALLBACK" <<'EOF'
-# Written by Wild OS's driver check: this PC's sound DSP failed to start
+# Written by Loomra OS's driver check: this PC's sound DSP failed to start
 # with the SOF driver, so sound uses the HDA driver instead. Delete this
 # file and restart to try SOF again.
 options snd_intel_dspcfg dsp_driver=1
 EOF
     people | while read -r uid user; do
-        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=audio-speakers \
+        as_person "$uid" "$user" notify-send --app-name="Loomra OS" --icon=audio-speakers \
             "Restart to get sound" \
-            "This PC's sound chip didn't start with its usual driver. Wild OS switched it to another one, which works after a restart." || true
+            "This PC's sound chip didn't start with its usual driver. Loomra OS switched it to another one, which works after a restart." || true
     done
 }
 
@@ -245,7 +245,7 @@ graphics() {
     if [ ! -e "$GPU_FALLBACK" ] && iommu_forced; then
         log "graphics: $slot failed to start with the IOMMU forced on, letting it reach memory directly from the next start-up"
         cat > "$GPU_FALLBACK" <<'EOF'
-# Written by Wild OS's driver check: this PC's AMD graphics card failed to
+# Written by Loomra OS's driver check: this PC's AMD graphics card failed to
 # start with every device's memory access forced through the IOMMU, so
 # devices reach memory directly (iommu=pt), as on stock Debian. The IOMMU
 # stays on for devices that are plugged in. Delete this file and run
@@ -261,9 +261,9 @@ EOF
             return 0
         fi
         people | while read -r uid user; do
-            as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=system-reboot \
+            as_person "$uid" "$user" notify-send --app-name="Loomra OS" --icon=system-reboot \
                 "Restart to fix your graphics" \
-                "Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Wild OS changed a setting that this PC doesn't get on with. Restart to use the card." || true
+                "Your graphics card didn't start properly, so the screen is being drawn by the processor and videos and websites will be slow. Loomra OS changed a setting that this PC doesn't get on with. Restart to use the card." || true
         done
         return 0
     fi
@@ -274,9 +274,9 @@ EOF
     log "graphics: $slot still not working"
     shown=
     while read -r uid user; do
-        as_person "$uid" "$user" notify-send --app-name="Wild OS" --icon=video-display \
+        as_person "$uid" "$user" notify-send --app-name="Loomra OS" --icon=video-display \
             "Your graphics card isn't working" \
-            "Wild OS couldn't start this PC's graphics card, so the screen is drawn by the processor. Videos, games and some websites will be slower than they should be." && shown=1
+            "Loomra OS couldn't start this PC's graphics card, so the screen is drawn by the processor. Videos, games and some websites will be slower than they should be." && shown=1
     done <<EOF
 $(people)
 EOF
@@ -344,7 +344,7 @@ offer)
         ;;
     *) exit 2 ;;
     esac
-    choice=$(notify-send --app-name="Wild OS" --icon="$icon" --expire-time=0 \
+    choice=$(notify-send --app-name="Loomra OS" --icon="$icon" --expire-time=0 \
         --action=default="Set up" --action=open="Set up" --wait "$title" "$body" 2>/dev/null)
     case $choice in
     default | open) exec wildos-settings --page "$page" ;;

@@ -5,8 +5,8 @@
 <!-- Settings > System > Start-up disk. Two helpers: one only reads, one
      takes the page's fixed requests (see /usr/libexec/wildos/startup-ctl). -->
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
 
   <action id="org.wildos.settings.startup.read">
     <description>See what this PC can start</description>

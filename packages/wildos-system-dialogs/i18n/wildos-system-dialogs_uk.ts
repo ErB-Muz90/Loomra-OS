@@ -96,16 +96,16 @@
             <translation>Торкніться ключа безпеки.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS зараз не вдалося перевірити паролі. Виберіть «Так», щоб повторити спробу.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS зараз не вдалося перевірити паролі. Виберіть «Так», щоб повторити спробу.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Цей запит уже не можна схвалити, хоч би який був пароль. Виберіть «Ні», а потім повторіть спробу в програмі, яка його надіслала.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS не вдалося перевірити цей пароль, тому його не зараховано як неправильний. Повторіть спробу.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS не вдалося перевірити цей пароль, тому його не зараховано як неправильний. Повторіть спробу.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Це 32-розрядна програма, а рівні захисту «Суворий» і «Максимальний» тримають 32-розрядні програми вимкненими. Щоб нею користуватися, спершу виберіть стандартний захист у розділі «Параметри &gt; Конфіденційність і захист».</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 є 32-розрядною програмою, а Wild OS тримає такі програми вимкненими з міркувань безпеки. Їх увімкнення дозволяє їй працювати, але додає частину системи, у якій виявляли серйозні вразливості. Потрібне перезавантаження.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 є 32-розрядною програмою, а Loomra OS тримає такі програми вимкненими з міркувань безпеки. Їх увімкнення дозволяє їй працювати, але додає частину системи, у якій виявляли серйозні вразливості. Потрібне перезавантаження.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Це 32-розрядна програма, а Wild OS тримає такі програми вимкненими з міркувань безпеки. Їх увімкнення дозволяє їй працювати, але додає частину системи, у якій виявляли серйозні вразливості. Потрібне перезавантаження.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Це 32-розрядна програма, а Loomra OS тримає такі програми вимкненими з міркувань безпеки. Їх увімкнення дозволяє їй працювати, але додає частину системи, у якій виявляли серйозні вразливості. Потрібне перезавантаження.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 може не працювати</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS не вдалося знайти для нього драйвер.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS не вдалося знайти для нього драйвер.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>Не вдалося налаштувати %1</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS не вдалося завантажити драйвер. Перевірте підключення до інтернету, потім від'єднайте принтер і під'єднайте знову.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS не вдалося завантажити драйвер. Перевірте підключення до інтернету, потім від'єднайте принтер і під'єднайте знову.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Почнуть працювати після перезавантаження. Відкритим програмам спершу буде запропоновано зберегти дані.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Ми помітили, що ви встановили %1. Багатьом іграм потрібні дві функції нижче, які Wild OS тримає вимкненими задля безпеки. Якщо їх увімкнути, ваш захист трохи послабиться.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Ми помітили, що ви встановили %1. Багатьом іграм потрібні дві функції нижче, які Loomra OS тримає вимкненими задля безпеки. Якщо їх увімкнути, ваш захист трохи послабиться.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Багатьом іграм потрібні дві функції нижче, які Wild OS тримає вимкненими задля безпеки. Якщо їх увімкнути, ваш захист трохи послабиться.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Багатьом іграм потрібні дві функції нижче, які Loomra OS тримає вимкненими задля безпеки. Якщо їх увімкнути, ваш захист трохи послабиться.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Дає змогу запускати онлайн-ігри, які використовують Easy Anti-Cheat. Для деяких також потрібні кроки в мікропрограмі ПК, які покажуть Параметри.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Щоб увімкнути ці функції, потрібне перезавантаження. Wild OS запитає перед перезавантаженням, тож ви зможете спершу завершити те, що робите.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Щоб увімкнути ці функції, потрібне перезавантаження. Loomra OS запитає перед перезавантаженням, тож ви зможете спершу завершити те, що робите.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Щоб увімкнути цю функцію, потрібне перезавантаження. Wild OS запитає перед перезавантаженням, тож ви зможете спершу завершити те, що робите.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Щоб увімкнути цю функцію, потрібне перезавантаження. Loomra OS запитає перед перезавантаженням, тож ви зможете спершу завершити те, що робите.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -637,8 +637,8 @@
             <translation>Ви можете почекати, доки вона відповість, або закрити її. Якщо закрити, незбережену роботу може бути втрачено.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>Вона працює на іншому комп'ютері, тому Wild OS може лише чекати на її відповідь.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>Вона працює на іншому комп'ютері, тому Loomra OS може лише чекати на її відповідь.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -652,8 +652,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Безпека Wild OS</translation>
+            <source>Loomra OS security</source>
+            <translation>Безпека Loomra OS</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -668,8 +668,8 @@
             <translation>Програму</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Перевірено: частина Wild OS</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Перевірено: частина Loomra OS</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -838,16 +838,16 @@
             <translation>Не вдалося нічого ввімкнути. Спробуйте ще раз у розділі «Параметри &gt; Ігри».</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS перезавантажиться о %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS перезавантажиться о %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>Щоб завершити оновлення, у вибраний вами час. Збережіть роботу до цього.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS перезавантажиться через %1 хв</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS перезавантажиться через %1 хв</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -873,12 +873,12 @@
             <translation>Перезавантажте, щоб завершити оновлення</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS перезавантажиться через 1 секунду, у вибраний вами час. Ваші програми й вікна відкриються там, де ви їх залишили.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS перезавантажиться через 1 секунду, у вибраний вами час. Ваші програми й вікна відкриються там, де ви їх залишили.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS перезавантажиться через %1 с, у вибраний вами час. Ваші програми й вікна відкриються там, де ви їх залишили.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS перезавантажиться через %1 с, у вибраний вами час. Ваші програми й вікна відкриються там, де ви їх залишили.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -925,12 +925,12 @@
             <translation>Перезавантажити зараз</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS перезавантажиться через 1 секунду, бо ПК ніхто не використовує. Програми з незбереженою роботою спершу запропонують її зберегти.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS перезавантажиться через 1 секунду, бо ПК ніхто не використовує. Програми з незбереженою роботою спершу запропонують її зберегти.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS перезавантажиться через %1 с, бо ПК ніхто не використовує. Програми з незбереженою роботою спершу запропонують її зберегти.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS перезавантажиться через %1 с, бо ПК ніхто не використовує. Програми з незбереженою роботою спершу запропонують її зберегти.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1080,20 +1080,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>Цей запит не є частиною Wild OS.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>Цей запит не є частиною Loomra OS.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>Ця програма не є частиною Wild OS.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>Ця програма не є частиною Loomra OS.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>Ця програма не є частиною Wild OS.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>Ця програма не є частиною Loomra OS.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>Цей сценарій не є частиною Wild OS.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>Цей сценарій не є частиною Loomra OS.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1112,36 +1112,36 @@
             <translation>Сценарій було змінено після встановлення.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>Запит надходить ззовні Wild OS.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>Запит надходить ззовні Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>Програма надходить ззовні Wild OS.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>Програма надходить ззовні Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>Програма надходить ззовні Wild OS.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>Програма надходить ззовні Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>Сценарій надходить ззовні Wild OS.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>Сценарій надходить ззовні Loomra OS.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>Запит надходить від %1, а не від Wild OS.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>Запит надходить від %1, а не від Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>Програма надходить від %1, а не від Wild OS.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>Програма надходить від %1, а не від Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>Програма надходить від %1, а не від Wild OS.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>Програма надходить від %1, а не від Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>Сценарій надходить від %1, а не від Wild OS.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>Сценарій надходить від %1, а не від Loomra OS.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1160,12 +1160,12 @@
             <translation>Хоче скасувати оновлення, що очікують перезавантаження.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>Хоче оновити Wild OS під час наступного перезавантаження комп'ютера.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>Хоче оновити Loomra OS під час наступного перезавантаження комп'ютера.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Хоче оновити Wild OS до нової версії.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Хоче оновити Loomra OS до нової версії.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1576,8 +1576,8 @@
             <translation>Програми Windows</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Хоче дозволити USB-пристрій, заблокований Wild OS, доки ви його не від'єднаєте.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Хоче дозволити USB-пристрій, заблокований Loomra OS, доки ви його не від'єднаєте.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1600,8 +1600,8 @@
             <translation>Хоче змінити спосіб перевірки оновлень на цьому комп'ютері.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Хоче змінити спосіб встановлення оновлень Wild OS.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Хоче змінити спосіб встановлення оновлень Loomra OS.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1640,16 +1640,16 @@
             <translation>%1, хоча програма просила цього не робити.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS не знає цього запиту.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS не знає цього запиту.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>Програму встановлено із зовнішнього джерела програм.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Вона встановлює пакет із файлу ззовні Wild OS, і його ніхто не перевіряв.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Вона встановлює пакет із файлу ззовні Loomra OS, і його ніхто не перевіряв.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1675,8 +1675,8 @@
             <translation>Працює в режимі Windows</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Програми Windows використовують ту саму камеру, мікрофон і динаміки, що й решта Wild OS. Індикатор біля камери та значок у треї показують, коли вони використовуються.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Програми Windows використовують ту саму камеру, мікрофон і динаміки, що й решта Loomra OS. Індикатор біля камери та значок у треї показують, коли вони використовуються.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1769,12 +1769,12 @@
             <translation>Завершення роботи Windows закриває їх, а незбережені зміни буде втрачено. Спершу збережіть у них свою роботу або натомість збережіть режим Windows на диск, що залишає все як є.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>Нічого не буде втрачено. Wild OS може зберегти їх точно такими, як вони є, разом із незбереженими змінами, і відкрити знову під час наступного входу.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>Нічого не буде втрачено. Loomra OS може зберегти їх точно такими, як вони є, разом із незбереженими змінами, і відкрити знову під час наступного входу.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>Нічого не буде втрачено. Wild OS може зберегти їх точно такими, як вони є, разом із незбереженими змінами, і відкрити знову під час наступного ввімкнення.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>Нічого не буде втрачено. Loomra OS може зберегти їх точно такими, як вони є, разом із незбереженими змінами, і відкрити знову під час наступного ввімкнення.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1793,12 +1793,12 @@
             <translation>Відкрита</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Якщо ви не виберете, Wild OS збереже вашу роботу через 1 секунду.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Якщо ви не виберете, Loomra OS збереже вашу роботу через 1 секунду.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Якщо ви не виберете, Wild OS збереже вашу роботу через %1 с.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Якщо ви не виберете, Loomra OS збереже вашу роботу через %1 с.</translation>
         </message>
         <message>
             <source>Go back</source>

@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS system dialogs (Open, Save and file clashes)
+Description=Loomra OS system dialogs (Open, Save and file clashes)
 PartOf=graphical-session.target
 # Only the compositor is needed. Waiting for the graphical session would wait
 # for the desktop, and the desktop asks the portal for its settings while it

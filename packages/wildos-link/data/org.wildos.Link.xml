@@ -2,7 +2,7 @@
  "http://www.freedesktop.org/standards/dbus/1.0/introspect.dtd">
 <!--
   org.wildos.Link, version 1: the wildos-link daemon's API, the same on both
-  Wild OS (session bus) and Wild OS Mobile (system bus). Object path
+  Loomra OS (session bus) and Loomra OS Mobile (system bus). Object path
   /org/wildos/Link. Protocol v1 in the build brief is the wire contract
   between the two devices; this is the contract between the daemon and the
   apps, Settings pages and system hooks on one device.
@@ -53,7 +53,7 @@
         formFactor       s   a PC's "laptop" or "desktop", from its identity
                              packet (empty for a phone or before it connected)
         identityKey      s   its Ed25519 public key, base64 (for wildos-link-approvers)
-      A "desktop" is another Wild OS PC. Its switches start with clipboard,
+      A "desktop" is another Loomra OS PC. Its switches start with clipboard,
       share, presence and sync on and everything else off. Between two PCs
       "notifications" on one side means that side's own notifications show
       on the other, so it is usable when either side has it on.
@@ -96,7 +96,7 @@
     </method>
 
     <!--
-      Wild OS PCs that answered this PC's nearby queries in the last few
+      Loomra OS PCs that answered this PC's nearby queries in the last few
       seconds, linked or not. Queries go out only while pairing mode is
       open or for the time FindNearby asked for, and they are only answered
       on networks the firewall lets UDP 1718 in on (Home). Each entry:

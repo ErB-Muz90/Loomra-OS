@@ -14,7 +14,7 @@
         "License": "GPL-3.0-or-later",
         "Name": "Clock flyout slide",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-KDE-Ordering": 40,
     "X-Plasma-API": "javascript"

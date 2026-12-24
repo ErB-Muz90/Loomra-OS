@@ -258,7 +258,7 @@ void setAvatar(const QString &userName, const QString &avatar)
     writeAtomically(users + QLatin1Char('/') + userName, "[User]\nIcon=" + QFile::encodeName(icon) + "\nSystemAccount=false\n", 0600);
 }
 
-// Only the pictures the setup page offers: Wild OS's own and the photos
+// Only the pictures the setup page offers: Loomra OS's own and the photos
 // that come with the desktop. Anything else would let the setup account
 // have root copy a file of its choosing.
 QString allowedPicture(const QString &path)
@@ -504,7 +504,7 @@ QString SetupService::CreateAccount(const QString &realName, const QString &pass
         return {};
     }
     if (!groupExists(QStringLiteral("console"))) {
-        refuse(QStringLiteral("Broken"), QStringLiteral("Wild OS is missing the console group, so a new account could not sign in."));
+        refuse(QStringLiteral("Broken"), QStringLiteral("Loomra OS is missing the console group, so a new account could not sign in."));
         return {};
     }
 
@@ -512,7 +512,7 @@ QString SetupService::CreateAccount(const QString &realName, const QString &pass
 
     const QString userName = userNameFor(name);
     if (!writeAtomically(stateFile, userName.toUtf8() + '\n', 0600)) {
-        refuse(QStringLiteral("Failed"), QStringLiteral("Wild OS could not save its progress. The disk may be full."));
+        refuse(QStringLiteral("Failed"), QStringLiteral("Loomra OS could not save its progress. The disk may be full."));
         return {};
     }
 
@@ -556,7 +556,7 @@ QString SetupService::CreateAccount(const QString &realName, const QString &pass
     }
 
     if (autoLogin) {
-        if (!writeAtomically(autoLoginConf, autoLoginFile(userName, "Written by Wild OS setup. Settings > Accounts > Sign-in options turns it off."), 0644)) {
+        if (!writeAtomically(autoLoginConf, autoLoginFile(userName, "Written by Loomra OS setup. Settings > Accounts > Sign-in options turns it off."), 0644)) {
             refuse(QStringLiteral("Failed"), QStringLiteral("Automatic sign-in could not be turned on."));
             return {};
         }
@@ -634,15 +634,15 @@ void SetupService::Finish(const QString &plan)
     // Steps 4 to 7 were chosen before the account could sign in; its own
     // welcome applies them, as itself, the first time it does.
     if (!plan.isEmpty() && !writePlan(pw, plan.toUtf8())) {
-        refuse(QStringLiteral("Failed"), QStringLiteral("Wild OS could not save your choices. The disk may be full."));
+        refuse(QStringLiteral("Failed"), QStringLiteral("Loomra OS could not save your choices. The disk may be full."));
         return;
     }
 
     // Signed straight in, once. When automatic sign-in was chosen its own
     // file already does that, every time.
     if (!namesUser(autoLoginConf, userName)
-        && !writeAtomically(firstSignIn, autoLoginFile(userName, "Written by Wild OS setup for the first sign-in only. Removed once it has happened."), 0644)) {
-        refuse(QStringLiteral("Failed"), QStringLiteral("Wild OS could not sign you in. Restart the computer to try again."));
+        && !writeAtomically(firstSignIn, autoLoginFile(userName, "Written by Loomra OS setup for the first sign-in only. Removed once it has happened."), 0644)) {
+        refuse(QStringLiteral("Failed"), QStringLiteral("Loomra OS could not sign you in. Restart the computer to try again."));
         return;
     }
     removeDurably(setupConf);
@@ -703,7 +703,7 @@ bool SetupService::SetLocale(const QString &language, const QString &formats)
         return refuse(QStringLiteral("NotAllowed"), QStringLiteral("Only the setup screen can change the language here."));
     }
     if (!supportedLocale(language) || !supportedLocale(formats)) {
-        return refuse(QStringLiteral("InvalidLocale"), QStringLiteral("Wild OS doesn't have that language or region."));
+        return refuse(QStringLiteral("InvalidLocale"), QStringLiteral("Loomra OS doesn't have that language or region."));
     }
 
     // locale.gen lists every locale the computer can use; locale-gen makes
@@ -735,7 +735,7 @@ bool SetupService::SetLocale(const QString &language, const QString &formats)
     const Result made = run(QStringLiteral("locale-gen"), {});
     if (made.code != 0) {
         qWarning("locale-gen failed: %s", qPrintable(made.error));
-        return refuse(QStringLiteral("Failed"), QStringLiteral("Wild OS could not prepare that language."));
+        return refuse(QStringLiteral("Failed"), QStringLiteral("Loomra OS could not prepare that language."));
     }
 
     // The formats are written even when they are the language's: without

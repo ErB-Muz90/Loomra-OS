@@ -1275,8 +1275,8 @@
             <translation>Strip gulir</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Selamat datang di Wild OS. Pembaruan dirilis setelah salinan ini dibuat, jadi sebaiknya instal sekarang. Anda juga bisa melakukannya nanti dari ikon ini.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Selamat datang di Loomra OS. Pembaruan dirilis setelah salinan ini dibuat, jadi sebaiknya instal sekarang. Anda juga bisa melakukannya nanti dari ikon ini.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%1 dari %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Memori yang tidak terpakai dikembalikan ke Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Memori yang tidak terpakai dikembalikan ke Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>Menyiapkan Windows. Aplikasi Anda terbuka begitu siap.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Menginstal pembaruan Windows dan Office yang sudah diuji Wild OS. Aplikasi Anda terbuka seperti biasa setelah selesai.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Menginstal pembaruan Windows dan Office yang sudah diuji Loomra OS. Aplikasi Anda terbuka seperti biasa setelah selesai.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>Perangkat USB yang diblokir</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS menahan perangkat USB baru sampai Anda menyatakan perangkat itu aman. Hanya izinkan perangkat yang Anda kenali.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS menahan perangkat USB baru sampai Anda menyatakan perangkat itu aman. Hanya izinkan perangkat yang Anda kenali.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>Sudah yang terbaru</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Pembaruan dimulai setelah Wild OS terinstal</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Pembaruan dimulai setelah Loomra OS terinstal</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4575,8 +4575,8 @@
             <translation>Mulai ulang untuk menyelesaikan pembaruan</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS sudah yang terbaru</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS sudah yang terbaru</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4587,8 +4587,8 @@
             <translation>Belum memeriksa pembaruan</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS memperbarui dirinya sendiri setelah berada di komputer Anda.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS memperbarui dirinya sendiri setelah berada di komputer Anda.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>Pembaruan dijeda</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Pembaruan Wild OS terinstal dengan sendirinya. Anda dapat terus bekerja.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Pembaruan Loomra OS terinstal dengan sendirinya. Anda dapat terus bekerja.</translation>
         </message>
         <message>
             <source>Main and side</source>

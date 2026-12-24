@@ -1,7 +1,7 @@
 Source: wildos-remote
 Section: net
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -44,7 +44,7 @@ Depends:
  qml6-module-qtquick-dialogs,
  qml6-module-qtqml-workerscript,
  fonts-jetbrains-mono,
-Description: Wild OS Remote
+Description: Loomra OS Remote
  Remote connects to other computers: Windows PCs and servers with Remote
  Desktop, and servers over SSH. Desktops are drawn by the same engine as
  Windows mode, full screen or in a window. SSH hosts open in a terminal

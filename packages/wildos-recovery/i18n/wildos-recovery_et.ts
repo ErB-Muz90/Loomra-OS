@@ -148,8 +148,8 @@
             <translation>See ei õnnestunud. Midagi ei muudetud.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS ei käivitunud korralikult</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS ei käivitunud korralikult</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>See peatus käivitamisel kaks korda, mis tähendab tavaliselt, et viimane värskendus ei sobinud selle arvutiga. Sinu failid on turvaliselt alles.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Vali, kuidas Wild OS käivitub. Sinu failid on turvaliselt alles.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Vali, kuidas Loomra OS käivitub. Sinu failid on turvaliselt alles.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Veel valikuid</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Turvarežiim, Wild OS-i lähtestamine, parandustööriistad, Teata probleemist</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Turvarežiim, Loomra OS-i lähtestamine, parandustööriistad, Teata probleemist</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -242,8 +242,8 @@
             <translation>Käivitamine turvarežiimis</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Lähtesta Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Lähtesta Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -358,12 +358,12 @@
             <translation>Eemaldatakse: kõik sellel arvutil, sinu failid, rakendused, kontod ja Windowsi režiim. Valid uue kettaparooli ja saad uue taastevõtme.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Võtab umbes 15 minutit ja arvuti taaskäivitub üks kord. Kasutatakse sellel arvutil hoitavat Wild OS-i koopiat, seega töötab see ka ilma internetita.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Võtab umbes 15 minutit ja arvuti taaskäivitub üks kord. Kasutatakse sellel arvutil hoitavat Loomra OS-i koopiat, seega töötab see ka ilma internetita.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Kõik sellel arvutil olevad failid kustutatakse jäädavalt. Arvuti taaskäivitub ja seejärel seadistatakse Wild OS uuesti selle arvuti koopiast.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Kõik sellel arvutil olevad failid kustutatakse jäädavalt. Arvuti taaskäivitub ja seejärel seadistatakse Loomra OS uuesti selle arvuti koopiast.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -382,8 +382,8 @@
             <translation>Kustutab kogu ketta ja seadistab krüpteerimise uuesti uue võtmega. Müümiseks või ära andmiseks.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Vajab vähemalt 4 GB mälu, sest Wild OS töötab ketta kustutamise ajal mälust.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Vajab vähemalt 4 GB mälu, sest Loomra OS töötab ketta kustutamise ajal mälust.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -394,12 +394,12 @@
             <translation>Lähtesta</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>Wild OS-i lähtestamiseks</translation>
+            <source>to reset Loomra OS</source>
+            <translation>Loomra OS-i lähtestamiseks</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Wild OS-i lähtestamine. See võtab umbes 15 minutit.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Loomra OS-i lähtestamine. See võtab umbes 15 minutit.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -422,12 +422,12 @@
             <translation>Tagasi käivitusvalikute juurde</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS töötab mälust, seega saab ketta kustutada. Järgmisena avaneb installer: vali ketas, määra uus kettaparool ja kirjuta üles uus taastevõti. Kõik sellel arvutil olevad failid kustutatakse.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS töötab mälust, seega saab ketta kustutada. Järgmisena avaneb installer: vali ketas, määra uus kettaparool ja kirjuta üles uus taastevõti. Kõik sellel arvutil olevad failid kustutatakse.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Kustuta ketas ja seadista Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Kustuta ketas ja seadista Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -446,8 +446,8 @@
             <translation>Ära eemalda midagi</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Taaskäivita ja käivita Wild OS praegusel kujul</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Taaskäivita ja käivita Loomra OS praegusel kujul</translation>
         </message>
         <message>
             <source>English (UK)</source>

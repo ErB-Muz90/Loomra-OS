@@ -1433,8 +1433,8 @@
             <translation>పేరు</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS ల్యాప్‌టాప్</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS ల్యాప్‌టాప్</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>నా కీరింగ్‌లో సేవ్ చేయి</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>మీ కీరింగ్ మీ Wild OS పాస్‌వర్డ్‌తో లాక్ చేయబడింది, కాబట్టి సేవ్ చేసిన పాస్‌వర్డ్‌లు మీరు సైన్ ఇన్ చేసి ఉన్నప్పుడు మాత్రమే చదవగలవు. Windows అంగీకరించే వరకు ఏదీ సేవ్ చేయబడదు.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>మీ కీరింగ్ మీ Loomra OS పాస్‌వర్డ్‌తో లాక్ చేయబడింది, కాబట్టి సేవ్ చేసిన పాస్‌వర్డ్‌లు మీరు సైన్ ఇన్ చేసి ఉన్నప్పుడు మాత్రమే చదవగలవు. Windows అంగీకరించే వరకు ఏదీ సేవ్ చేయబడదు.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>నా కీరింగ్‌లో సేవ్ చేయి</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>మీ కీరింగ్ మీ Wild OS పాస్‌వర్డ్‌తో లాక్ చేయబడింది, కాబట్టి సేవ్ చేసిన పాస్‌వర్డ్‌లు మీరు సైన్ ఇన్ చేసి ఉన్నప్పుడు మాత్రమే చదవగలవు. సర్వర్ అంగీకరించే వరకు ఏదీ సేవ్ చేయబడదు.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>మీ కీరింగ్ మీ Loomra OS పాస్‌వర్డ్‌తో లాక్ చేయబడింది, కాబట్టి సేవ్ చేసిన పాస్‌వర్డ్‌లు మీరు సైన్ ఇన్ చేసి ఉన్నప్పుడు మాత్రమే చదవగలవు. సర్వర్ అంగీకరించే వరకు ఏదీ సేవ్ చేయబడదు.</translation>
         </message>
         <message>
             <source>Cancel</source>

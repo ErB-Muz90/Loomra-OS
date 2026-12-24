@@ -1,7 +1,7 @@
 Source: wildos-files
 Section: utils
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -73,8 +73,8 @@ Recommends:
 # Properties > Digital Signatures for Windows programs; App Bridge already
 # brings it in.
  osslsigncode,
-Description: Wild OS Files, the file manager
- Files is the Wild OS file manager, laid out like File Explorer on
+Description: Loomra OS Files, the file manager
+ Files is the Loomra OS file manager, laid out like File Explorer on
  Windows 11: tabs in the title bar, a breadcrumb address bar, a command
  bar, and Home folders, drives and the Recycle Bin in the sidebar. File name
  extensions are hidden for known types. Folders are read and changed

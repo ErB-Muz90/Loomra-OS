@@ -23,7 +23,7 @@ var sets = {
 };
 
 // The board's own colours turned round the colour wheel to the theme's
-// accent: Wild OS blue (#2f62d8) gives exactly the board's set, and another
+// accent: Loomra OS blue (#2f62d8) gives exactly the board's set, and another
 // accent the same set in its own hue. Grey accents keep the board's.
 var wildBlueHue = 222 / 360;
 

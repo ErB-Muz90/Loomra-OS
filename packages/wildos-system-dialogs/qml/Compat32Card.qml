@@ -29,8 +29,8 @@ PromptCard {
             line = named ? qsTr("%1 is a 32-bit app, and Strict and Maximum protection keep 32-bit apps off. To use it, choose Standard protection in Settings > Privacy and security first.").arg(card.appName)
                          : qsTr("This is a 32-bit app, and Strict and Maximum protection keep 32-bit apps off. To use it, choose Standard protection in Settings > Privacy and security first.");
         } else {
-            line = named ? qsTr("%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.").arg(card.appName)
-                         : qsTr("This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.");
+            line = named ? qsTr("%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.").arg(card.appName)
+                         : qsTr("This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.");
         }
         return card.error.length > 0 ? card.error + " " + line : line;
     }

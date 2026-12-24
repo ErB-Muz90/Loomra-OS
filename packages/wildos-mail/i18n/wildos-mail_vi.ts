@@ -104,8 +104,8 @@
             <translation>Đang chờ bạn đăng nhập</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Trang của Google nêu tên Evolution: đó là công cụ thư mà Thư của Wild OS được xây dựng trên đó. Thư yêu cầu quyền truy cập thư và lịch của bạn, và bạn có thể thu hồi quyền truy cập trong tài khoản Google.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Trang của Google nêu tên Evolution: đó là công cụ thư mà Thư của Loomra OS được xây dựng trên đó. Thư yêu cầu quyền truy cập thư và lịch của bạn, và bạn có thể thu hồi quyền truy cập trong tài khoản Google.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Chúng tôi đã mở trang đăng nhập của Microsoft trong trình duyệt. Hãy đăng nhập ở đó và cho phép truy cập, rồi quay lại đây.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Thư yêu cầu quyền truy cập thư, lịch, danh bạ và công việc của bạn. Wild OS không bao giờ thấy mật khẩu của bạn, và bạn có thể thu hồi quyền truy cập của Thư trong tài khoản Microsoft.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Thư yêu cầu quyền truy cập thư, lịch, danh bạ và công việc của bạn. Loomra OS không bao giờ thấy mật khẩu của bạn, và bạn có thể thu hồi quyền truy cập của Thư trong tài khoản Microsoft.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Chúng tôi không xác định được từ %1, nên hãy chọn một nhà cung cấp. Các địa chỉ chúng tôi nhận ra sẽ bỏ qua bước này và chuyển thẳng đến đăng nhập.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Bạn đăng nhập trên trang riêng của nhà cung cấp trong một cửa sổ bảo mật, nên Wild OS không bao giờ thấy mật khẩu của bạn. Bạn có thể thu hồi quyền truy cập bất cứ lúc nào.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Bạn đăng nhập trên trang riêng của nhà cung cấp trong một cửa sổ bảo mật, nên Loomra OS không bao giờ thấy mật khẩu của bạn. Bạn có thể thu hồi quyền truy cập bất cứ lúc nào.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Chúng tôi đã mở trang đăng nhập của Google trong trình duyệt. Hãy đăng nhập ở đó và cho phép truy cập lịch và danh bạ của bạn, rồi quay lại đây.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Địa chỉ Google của bạn. Trang riêng của Google mở trong trình duyệt để đăng nhập; Wild OS không bao giờ thấy mật khẩu của bạn.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Địa chỉ Google của bạn. Trang riêng của Google mở trong trình duyệt để đăng nhập; Loomra OS không bao giờ thấy mật khẩu của bạn.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>Thư không thể khởi động tài khoản này. Hãy đóng Thư và mở lại.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Thư của Wild OS cần mật khẩu của bạn một lần nữa.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Thư của Loomra OS cần mật khẩu của bạn một lần nữa.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>Đã lưu trong Hộp thư đi. Thư sẽ được gửi khi bạn trực tuyến trở lại.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Đưa thư của bạn đến Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Đưa thư của bạn đến Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ Chủ đề: %2
             <translation>Chữ ký cho từng tài khoản và cách bắt đầu thư mới</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Chuyển thư, danh bạ và lịch vào và ra khỏi Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Chuyển thư, danh bạ và lịch vào và ra khỏi Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ Chủ đề: %2
             <translation>Giao diện</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Thư có thể luôn sáng hoặc tối, bất kể Wild OS dùng giao diện nào.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Thư có thể luôn sáng hoặc tối, bất kể Loomra OS dùng giao diện nào.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Theo Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Theo Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

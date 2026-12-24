@@ -200,16 +200,16 @@ function askShell(what) {
     callDBus("org.kde.plasmashell", "/org/wildos/Shell", "org.wildos.Shell", "Open", what, screen ? screen.name : "");
 }
 
-registerShortcut("Wild OS maximise", "Maximise the window, or snap it up", "Meta+Up", up);
-registerShortcut("Wild OS restore or minimise", "Restore or minimise the window, or snap it down", "Meta+Down", down);
-registerShortcut("Wild OS minimise others", "Minimise every window but the one in use", "Meta+Home", minimiseOthers);
-registerShortcut("Wild OS minimise all", "Minimise every window", "Meta+M", minimiseAll);
-registerShortcut("Wild OS restore minimised", "Bring back the minimised windows", "Meta+Shift+M", restoreMinimised);
-registerShortcut("Wild OS stretch", "Stretch the window to the full height of the screen", "Meta+Shift+Up", stretch);
-registerShortcut("Wild OS unstretch", "Undo stretching the window, or minimise it", "Meta+Shift+Down", unstretch);
-registerShortcut("Wild OS new desktop", "Add a desktop and go to it", "Meta+Ctrl+D", addDesktop);
-registerShortcut("Wild OS close desktop", "Close the desktop in use", "Meta+Ctrl+F4", closeDesktop);
-registerShortcut("Wild OS start menu", "Open the Start button's menu", "Meta+X", () => askShell("startmenu"));
-registerShortcut("Wild OS quick settings", "Open quick settings", "Meta+A", () => askShell("quicksettings"));
-registerShortcut("Wild OS calendar", "Open the calendar and notifications", "Meta+Alt+D", () => askShell("calendar"));
-registerShortcut("Wild OS notifications", "Open notifications and the calendar", "Meta+N", () => askShell("calendar"));
+registerShortcut("Loomra OS maximise", "Maximise the window, or snap it up", "Meta+Up", up);
+registerShortcut("Loomra OS restore or minimise", "Restore or minimise the window, or snap it down", "Meta+Down", down);
+registerShortcut("Loomra OS minimise others", "Minimise every window but the one in use", "Meta+Home", minimiseOthers);
+registerShortcut("Loomra OS minimise all", "Minimise every window", "Meta+M", minimiseAll);
+registerShortcut("Loomra OS restore minimised", "Bring back the minimised windows", "Meta+Shift+M", restoreMinimised);
+registerShortcut("Loomra OS stretch", "Stretch the window to the full height of the screen", "Meta+Shift+Up", stretch);
+registerShortcut("Loomra OS unstretch", "Undo stretching the window, or minimise it", "Meta+Shift+Down", unstretch);
+registerShortcut("Loomra OS new desktop", "Add a desktop and go to it", "Meta+Ctrl+D", addDesktop);
+registerShortcut("Loomra OS close desktop", "Close the desktop in use", "Meta+Ctrl+F4", closeDesktop);
+registerShortcut("Loomra OS start menu", "Open the Start button's menu", "Meta+X", () => askShell("startmenu"));
+registerShortcut("Loomra OS quick settings", "Open quick settings", "Meta+A", () => askShell("quicksettings"));
+registerShortcut("Loomra OS calendar", "Open the calendar and notifications", "Meta+Alt+D", () => askShell("calendar"));
+registerShortcut("Loomra OS notifications", "Open notifications and the calendar", "Meta+N", () => askShell("calendar"));

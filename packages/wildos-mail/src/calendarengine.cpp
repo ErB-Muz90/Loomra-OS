@@ -2026,8 +2026,8 @@ void CalendarEngine::addMicrosoftAccount(const QString &email, const QString &re
         Q_EMIT accountFailed(tr("Microsoft calendars aren't available on this PC. Install the latest updates and try again."));
         return;
     }
-    // Wild OS Mail's app, so Microsoft's page and the person's account list
-    // name Wild OS Mail, and one sign-in covers mail and calendars.
+    // Loomra OS Mail's app, so Microsoft's page and the person's account list
+    // name Loomra OS Mail, and one sign-in covers mail and calendars.
     g_object_set(settings,
                  "email", email.toUtf8().constData(),
                  "user", email.toUtf8().constData(),
@@ -2483,7 +2483,7 @@ void CalendarEngine::answerInvitation(const QString &ics, const QString &status,
         if (!handledByServer && !outcome->organizer.isEmpty()) {
             ICalComponent *reply = i_cal_component_new_vcalendar();
             i_cal_component_take_property(reply, i_cal_property_new_version("2.0"));
-            i_cal_component_take_property(reply, i_cal_property_new_prodid("-//Wild OS//Calendar//EN"));
+            i_cal_component_take_property(reply, i_cal_property_new_prodid("-//Loomra OS//Calendar//EN"));
             i_cal_component_set_method(reply, I_CAL_METHOD_REPLY);
             for (ICalComponent *tz = i_cal_component_get_first_component(cal, I_CAL_VTIMEZONE_COMPONENT); tz;
                  tz = i_cal_component_get_next_component(cal, I_CAL_VTIMEZONE_COMPONENT)) {
@@ -2605,7 +2605,7 @@ int writeCalendar(ECalClient *client, const QString &path, QString *error)
         }
     }
     g_slist_free_full(objects, g_object_unref);
-    QByteArray head = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Wild OS//Mail//EN\r\n";
+    QByteArray head = "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Loomra OS//Mail//EN\r\n";
     for (const QByteArray &tzid : std::as_const(zones)) {
         ICalTimezone *zone = nullptr;
         if (e_cal_client_get_timezone_sync(client, tzid.constData(), &zone, nullptr, nullptr) && zone) {
@@ -3055,7 +3055,7 @@ void CalendarEngine::proposeTime(const QString &ics, const QDateTime &start, con
     // organiser to accept or decline in their own calendar.
     ICalComponent *counter = i_cal_component_new_vcalendar();
     i_cal_component_take_property(counter, i_cal_property_new_version("2.0"));
-    i_cal_component_take_property(counter, i_cal_property_new_prodid("-//Wild OS//Calendar//EN"));
+    i_cal_component_take_property(counter, i_cal_property_new_prodid("-//Loomra OS//Calendar//EN"));
     i_cal_component_set_method(counter, I_CAL_METHOD_COUNTER);
     ICalComponent *proposal = i_cal_component_new_vevent();
     i_cal_component_set_uid(proposal, uid.toUtf8().constData());

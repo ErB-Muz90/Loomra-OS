@@ -1,7 +1,7 @@
 Source: wildos-system-dialogs
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -45,11 +45,11 @@ Recommends:
  powerdevil,
  power-profiles-daemon,
  upower,
-Description: Wild OS system dialogs
- The prompts the system itself puts up, drawn to the Wild OS design:
+Description: Loomra OS system dialogs
+ The prompts the system itself puts up, drawn to the Loomra OS design:
  .
   * the permission prompt, a polkit agent in place of KDE's, which dims
-    every screen, says plainly what the app wants and whether Wild OS
+    every screen, says plainly what the app wants and whether Loomra OS
     vouches for it, and asks for the password;
   * the Ctrl+Alt+Del screen (lock, switch user, sign out, change password,
     Task Manager), which works even when an app or the desktop has frozen;

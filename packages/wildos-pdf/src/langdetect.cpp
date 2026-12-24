@@ -461,7 +461,7 @@ QString speechLanguage(const QString &language, const QString &text, const QList
         if (pt != br) {
             country = pt > br ? QStringLiteral("PT") : QStringLiteral("BR");
         }
-        // eSpeak's and Wild OS's plain pt is Portugal's.
+        // eSpeak's and Loomra OS's plain pt is Portugal's.
         return country == QLatin1String("PT") ? QStringLiteral("pt") : QStringLiteral("pt-BR");
     }
     if (language == QLatin1String("en")) {

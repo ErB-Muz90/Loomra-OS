@@ -541,8 +541,8 @@
             <translation>pirms %1 d.</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Atjauninājumi sākas, kad Wild OS ir instalēts</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Atjauninājumi sākas, kad Loomra OS ir instalēts</translation>
         </message>
         <message>
             <source>Updates not checked since %1</source>

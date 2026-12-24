@@ -16,12 +16,12 @@
             <translation>พื้นที่ว่างไม่พอ ต้องใช้ %1 MB</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS เขียนลงในโฟลเดอร์ Applications ในโฟลเดอร์หลักของคุณไม่ได้</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS เขียนลงในโฟลเดอร์ Applications ในโฟลเดอร์หลักของคุณไม่ได้</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS เพิ่มแอปนี้ลงใน เริ่ม ไม่ได้</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS เพิ่มแอปนี้ลงใน เริ่ม ไม่ได้</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>ไฟล์นี้ไม่ใช่โปรแกรม Windows หรือไฟล์เสียหาย ตรวจสอบว่าไฟล์มาจากไหน แล้วดาวน์โหลดอีกครั้ง</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>พีซีเครื่องนี้ใช้ Windows 11 Home ซึ่งยังไม่สามารถเรียกใช้แอป Windows บน Wild OS ได้ การอัปเกรดเป็น Windows 11 Pro ของ Microsoft ใช้สิทธิ์การใช้งานของพีซีเครื่องนี้ หรือจะใช้เวอร์ชัน Wild OS หรือ Office บนเว็บก็ได้</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>พีซีเครื่องนี้ใช้ Windows 11 Home ซึ่งยังไม่สามารถเรียกใช้แอป Windows บน Loomra OS ได้ การอัปเกรดเป็น Windows 11 Pro ของ Microsoft ใช้สิทธิ์การใช้งานของพีซีเครื่องนี้ หรือจะใช้เวอร์ชัน Loomra OS หรือ Office บนเว็บก็ได้</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>อาจทำงานได้ไม่สมบูรณ์</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>จะไม่ทำงานบน Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>จะไม่ทำงานบน Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>ยังไม่ได้ทดสอบ</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS ได้ทดสอบแอปนี้แล้ว</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS ได้ทดสอบแอปนี้แล้ว</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>ไม่สามารถทำงานบนพีซีเครื่องนี้ได้</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS ยังไม่ได้ทดสอบแอปนี้</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS ยังไม่ได้ทดสอบแอปนี้</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>ติดตั้งเฉพาะแอปที่คุณไว้วางใจ</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 ทำงานได้ดีที่สุดในรูปแบบแอป Wild OS การโทร การแชร์หน้าจอ และการแจ้งเตือนทำงานได้โดยตรง และเริ่มทำงานทันทีโดยไม่ต้องใช้โหมด Windows</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 ทำงานได้ดีที่สุดในรูปแบบแอป Loomra OS การโทร การแชร์หน้าจอ และการแจ้งเตือนทำงานได้โดยตรง และเริ่มทำงานทันทีโดยไม่ต้องใช้โหมด Windows</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>ติดตั้ง %1 เป็นแอป Wild OS (แนะนำ)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>ติดตั้ง %1 เป็นแอป Loomra OS (แนะนำ)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 สร้างมาสำหรับโปรเซสเซอร์ประเภทอื่น จึงทำงานบนพีซีเครื่องนี้ไม่ได้ ให้ดาวน์โหลดเวอร์ชันที่ระบุว่า x86_64 หรือ amd64 แทน</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>พีซีนี้ตั้งค่าไว้ไม่ให้โปรแกรมทำงานจากโฟลเดอร์หลักของคุณ เพื่อความปลอดภัย Wild OS จะไม่หลีกเลี่ยงการตั้งค่านี้ ติดตั้งแอปจาก Store หรือสอบถามผู้ที่ดูแลพีซีนี้</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>พีซีนี้ตั้งค่าไว้ไม่ให้โปรแกรมทำงานจากโฟลเดอร์หลักของคุณ เพื่อความปลอดภัย Loomra OS จะไม่หลีกเลี่ยงการตั้งค่านี้ ติดตั้งแอปจาก Store หรือสอบถามผู้ที่ดูแลพีซีนี้</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

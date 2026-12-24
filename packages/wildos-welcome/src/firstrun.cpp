@@ -91,7 +91,7 @@ void startCopy(QJsonObject job)
     }
     if (root.isEmpty()) {
         Background::notify(QCoreApplication::translate("FirstRun", "Your files weren't copied from Windows"),
-                           QCoreApplication::translate("FirstRun", "Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows."));
+                           QCoreApplication::translate("FirstRun", "Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows."));
         return;
     }
 
@@ -340,7 +340,7 @@ void DownloadJob::next()
     const QString repo = program.value(QStringLiteral("github")).toString();
     static const QRegularExpression repoShape(QStringLiteral("^[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$"));
     if (!repoShape.match(repo).hasMatch()) {
-        fail(name, QCoreApplication::translate("FirstRun", "Wild OS doesn't know where to get it."));
+        fail(name, QCoreApplication::translate("FirstRun", "Loomra OS doesn't know where to get it."));
         return;
     }
     QNetworkRequest request(QUrl(QStringLiteral("https://api.github.com/repos/%1/releases/latest").arg(repo)));

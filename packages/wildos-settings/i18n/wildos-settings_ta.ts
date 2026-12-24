@@ -68,8 +68,8 @@
             <translation>சாதன விவரக்குறிப்புகள்</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Wild OS விவரக்குறிப்புகள்</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Loomra OS விவரக்குறிப்புகள்</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>பதிப்பு %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS இலவசமானது மற்றும் திறந்த மூலமானது. அதன் உரிமங்களின் விதிமுறைகளின்படி அதைப் பயன்படுத்தவும், பகிரவும், மாற்றவும் உங்களுக்குச் சுதந்திரம் உண்டு.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS இலவசமானது மற்றும் திறந்த மூலமானது. அதன் உரிமங்களின் விதிமுறைகளின்படி அதைப் பயன்படுத்தவும், பகிரவும், மாற்றவும் உங்களுக்குச் சுதந்திரம் உண்டு.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>உதவி பெறு</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>help.wildos.io இல் Wild OS ஐப் பயன்படுத்தவும் சரிசெய்யவும் வழிகாட்டிகள்</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>help.wildos.io இல் Loomra OS ஐப் பயன்படுத்தவும் சரிசெய்யவும் வழிகாட்டிகள்</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>என்ன தவறு நடந்தது என்று சொல்லுங்கள், அதைச் சரிசெய்யலாம்</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Wild OS இணையதளம்</translation>
+            <source>Loomra OS website</source>
+            <translation>Loomra OS இணையதளம்</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS ஆல் சுட்டியைச் சேமிக்க முடியவில்லை. வட்டில் இடம் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS ஆல் சுட்டியைச் சேமிக்க முடியவில்லை. வட்டில் இடம் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>அந்தக் கோப்பு Wild OS பயன்படுத்தக்கூடிய சுட்டி அல்ல.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>அந்தக் கோப்பு Loomra OS பயன்படுத்தக்கூடிய சுட்டி அல்ல.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>கண்ணாடியில் வலுவான உரை</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>பணிப்பட்டி, தொடக்கம், பாப்-அப்கள் மற்றும் Wild OS பயன்பாடுகளில் திடமான பின்னணி மற்றும் பிரகாசமான உரை</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>பணிப்பட்டி, தொடக்கம், பாப்-அப்கள் மற்றும் Loomra OS பயன்பாடுகளில் திடமான பின்னணி மற்றும் பிரகாசமான உரை</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>மேம்பட்ட பாதுகாப்பை மீட்டமைக்கவா?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>இந்தப் பக்கத்தில் உள்ள அனைத்தும் Wild OS வரும் நிலைக்குத் திரும்பும், இங்கே நீங்கள் மாற்றியவை மறக்கப்படும். கடுமையான மற்றும் அதிகபட்சப் பாதுகாப்பு தங்கள் விருப்பங்களை மீண்டும் இயக்கும்.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>இந்தப் பக்கத்தில் உள்ள அனைத்தும் Loomra OS வரும் நிலைக்குத் திரும்பும், இங்கே நீங்கள் மாற்றியவை மறக்கப்படும். கடுமையான மற்றும் அதிகபட்சப் பாதுகாப்பு தங்கள் விருப்பங்களை மீண்டும் இயக்கும்.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>கணினி மறுதொடக்கம் ஆகவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS பழைய legacy BIOS பயன்முறையில் நிறுவப்பட்டது, அதில் Secure Boot இல்லை. கணினி அதை ஆதரிக்கிறது.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS பழைய legacy BIOS பயன்முறையில் நிறுவப்பட்டது, அதில் Secure Boot இல்லை. கணினி அதை ஆதரிக்கிறது.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>இந்தச் செயலி IOMMU வருவதற்கு முன் தயாரிக்கப்பட்டது. புதிய செயலியில் மட்டுமே அது உள்ளது.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Wild OS இந்தக் கணினியில் இதை முடக்கியே வைக்கிறது, ஏனெனில் இது இயக்கத்தில் இருந்தால் இந்த மாடல் உறக்கத்திலிருந்து விழிப்பதில்லை.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Loomra OS இந்தக் கணினியில் இதை முடக்கியே வைக்கிறது, ஏனெனில் இது இயக்கத்தில் இருந்தால் இந்த மாடல் உறக்கத்திலிருந்து விழிப்பதில்லை.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1499,8 +1499,8 @@
             <translation>இந்தக் கணினியில் Easy Anti-Cheat கொண்ட கேம்களை இயக்க முடியாது</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>இந்த கேம்களை இயக்க Wild OS ஐ மீண்டும் நிறுவ வேண்டும்</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>இந்த கேம்களை இயக்க Loomra OS ஐ மீண்டும் நிறுவ வேண்டும்</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1511,16 +1511,16 @@
             <translation>ஐந்து சரிபார்ப்புகளும் வெற்றி. வேறு எதுவும் செய்ய வேண்டியதில்லை.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>தொடக்கத்தில் ஒரு நீலத் திரை தோன்றும். Enroll MOK ஐத் தேர்ந்தெடுத்து உங்கள் குறியீட்டைத் தட்டச்சு செய்யவும். பிறகு Wild OS வழக்கம்போல் தொடங்கும்.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>தொடக்கத்தில் ஒரு நீலத் திரை தோன்றும். Enroll MOK ஐத் தேர்ந்தெடுத்து உங்கள் குறியீட்டைத் தட்டச்சு செய்யவும். பிறகு Loomra OS வழக்கம்போல் தொடங்கும்.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>இந்த கேம்களுக்குத் தேவையான வன்பொருள் இதில் இல்லை. எந்த அமைப்பாலும் அதை மாற்ற முடியாது.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>உங்கள் கணினிக்குத் திறன் உள்ளது. Wild OS பழைய முறையில், legacy BIOS எனப்படும் முறையில் நிறுவப்பட்டது, அந்த முறையில் Secure Boot இல்லை.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>உங்கள் கணினிக்குத் திறன் உள்ளது. Loomra OS பழைய முறையில், legacy BIOS எனப்படும் முறையில் நிறுவப்பட்டது, அந்த முறையில் Secure Boot இல்லை.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1563,20 +1563,20 @@
             <translation>உங்கள் கணினியின் நிலைபொருள் அமைப்புகளில், பூட் பயன்முறையை %1 என அமைத்து %2 அல்லது %3 ஐ முடக்கவும்.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>USB ஸ்டிக்கிலிருந்து Wild OS ஐ மீண்டும் நிறுவி, இந்தப் பக்கத்துக்குத் திரும்பவும்.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>USB ஸ்டிக்கிலிருந்து Loomra OS ஐ மீண்டும் நிறுவி, இந்தப் பக்கத்துக்குத் திரும்பவும்.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Wild OS இன் வேறு எதற்கும் இது தேவையில்லை. இது இந்த கேம்களுக்கு மட்டுமே.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Loomra OS இன் வேறு எதற்கும் இது தேவையில்லை. இது இந்த கேம்களுக்கு மட்டுமே.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>காப்புப் பிரதியைத் திற</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>இது ஆன்டி-சீட்டின் விதி, Wild OS இன் விதி அல்ல. மற்ற அனைத்தும் வழக்கம்போல் இயங்கும், வேறு ஆன்டி-சீட் பயன்படுத்தும் அல்லது ஆன்டி-சீட் இல்லாத கேம்களும் இயங்கும்.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>இது ஆன்டி-சீட்டின் விதி, Loomra OS இன் விதி அல்ல. மற்ற அனைத்தும் வழக்கம்போல் இயங்கும், வேறு ஆன்டி-சீட் பயன்படுத்தும் அல்லது ஆன்டி-சீட் இல்லாத கேம்களும் இயங்கும்.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1631,16 +1631,16 @@
             <translation>சரிபார்ப்பு</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS மீண்டும் பார்த்து கேம்கள் தொடங்கும் என்று உங்களுக்குச் சொல்லும்.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS மீண்டும் பார்த்து கேம்கள் தொடங்கும் என்று உங்களுக்குச் சொல்லும்.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>உங்கள் திரை இயங்கிக்கொண்டே இருக்கும் வரிசையில் Wild OS இவற்றைச் செய்கிறது. இரண்டு மறுதொடக்கங்கள் உள்ளன, ஒவ்வொன்றுக்குப் பிறகும் உங்களை இங்கே திரும்பக் கொண்டுவரும்.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>உங்கள் திரை இயங்கிக்கொண்டே இருக்கும் வரிசையில் Loomra OS இவற்றைச் செய்கிறது. இரண்டு மறுதொடக்கங்கள் உள்ளன, ஒவ்வொன்றுக்குப் பிறகும் உங்களை இங்கே திரும்பக் கொண்டுவரும்.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>உங்கள் திரை இயங்கிக்கொண்டே இருக்கும் வரிசையில் Wild OS இதைச் செய்கிறது. ஒரு மறுதொடக்கம் உள்ளது, அதன் பிறகு உங்களை இங்கே திரும்பக் கொண்டுவரும்.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>உங்கள் திரை இயங்கிக்கொண்டே இருக்கும் வரிசையில் Loomra OS இதைச் செய்கிறது. ஒரு மறுதொடக்கம் உள்ளது, அதன் பிறகு உங்களை இங்கே திரும்பக் கொண்டுவரும்.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1671,12 +1671,12 @@
             <translation>நீலத் திரை</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Secure Boot தான் நம்பும் இயக்கிகளை மட்டுமே ஏற்றும். இந்தக் கணினிக்காக உருவாக்கப்பட்ட சாவியைக் கொண்டு Wild OS, NVIDIA இயக்கியில் கையொப்பமிடலாம்.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Secure Boot தான் நம்பும் இயக்கிகளை மட்டுமே ஏற்றும். இந்தக் கணினிக்காக உருவாக்கப்பட்ட சாவியைக் கொண்டு Loomra OS, NVIDIA இயக்கியில் கையொப்பமிடலாம்.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Secure Boot தான் நம்பும் இயக்கிகளை மட்டுமே ஏற்றும். இந்தக் கணினிக்காக உருவாக்கப்பட்ட சாவியைக் கொண்டு Wild OS, இங்கு உருவாக்கப்பட்ட இயக்கிகளில் கையொப்பமிடலாம்.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Secure Boot தான் நம்பும் இயக்கிகளை மட்டுமே ஏற்றும். இந்தக் கணினிக்காக உருவாக்கப்பட்ட சாவியைக் கொண்டு Loomra OS, இங்கு உருவாக்கப்பட்ட இயக்கிகளில் கையொப்பமிடலாம்.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1719,8 +1719,8 @@
             <translation>இதை எழுதிவைக்கவும் அல்லது படம் எடுக்கவும். நீலத் திரையில் இதைத் தட்டச்சு செய்வீர்கள், அங்கே தட்டச்சு செய்யும்போது எதுவும் தெரியாது.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>இது ஒருமுறை மட்டுமே வேலை செய்யும். மறுதொடக்கத்திற்குப் பிறகு Wild OS இதை மறந்துவிடும்.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>இது ஒருமுறை மட்டுமே வேலை செய்யும். மறுதொடக்கத்திற்குப் பிறகு Loomra OS இதை மறந்துவிடும்.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1755,32 +1755,32 @@
             <translation>உங்கள் குறியீடு %1 ஐத் தட்டச்சு செய்து Enter ஐ அழுத்தவும். தட்டச்சு செய்யும்போது எதுவும் தெரியாது.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>%1 ஐத் தேர்ந்தெடுக்கவும். பிறகு Wild OS வழக்கம்போல் தொடங்கும்.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>%1 ஐத் தேர்ந்தெடுக்கவும். பிறகு Loomra OS வழக்கம்போல் தொடங்கும்.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>அம்புக்குறி விசைகளையும் Enter ஐயும் பயன்படுத்தவும். அங்கே சுட்டி வேலை செய்யாது. முதலில் இந்தப் பக்கத்தைப் படம் எடுக்கவும்.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>தவறவிட்டாலும் எதுவும் உடையாது. Wild OS வழக்கம்போல் தொடங்கும், இங்கிருந்து மீண்டும் முயலலாம்.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>தவறவிட்டாலும் எதுவும் உடையாது. Loomra OS வழக்கம்போல் தொடங்கும், இங்கிருந்து மீண்டும் முயலலாம்.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>பிறகு மறுதொடக்கம் செய்</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>இந்தக் கணினியில் TPM 2.0 சிப் உள்ளது, ஆனால் அது நிலைபொருளில் முடக்கப்பட்டுள்ளது, அதாவது Wild OS க்கு முன் வரும் அமைப்புகள் திரையில். Wild OS நேரடியாக அங்கே மறுதொடக்கம் செய்யலாம்.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>இந்தக் கணினியில் TPM 2.0 சிப் உள்ளது, ஆனால் அது நிலைபொருளில் முடக்கப்பட்டுள்ளது, அதாவது Loomra OS க்கு முன் வரும் அமைப்புகள் திரையில். Loomra OS நேரடியாக அங்கே மறுதொடக்கம் செய்யலாம்.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU என்பது உங்கள் கணினியின் நிலைபொருளில் உள்ள ஒரு சுவிட்ச், அதாவது Wild OS க்கு முன் வரும் அமைப்புகள் திரை. Wild OS நேரடியாக அங்கே மறுதொடக்கம் செய்யலாம்.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU என்பது உங்கள் கணினியின் நிலைபொருளில் உள்ள ஒரு சுவிட்ச், அதாவது Loomra OS க்கு முன் வரும் அமைப்புகள் திரை. Loomra OS நேரடியாக அங்கே மறுதொடக்கம் செய்யலாம்.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Secure Boot என்பது உங்கள் கணினியின் நிலைபொருளில் உள்ள ஒரு சுவிட்ச், அதாவது Wild OS க்கு முன் வரும் அமைப்புகள் திரை. Wild OS நேரடியாக அங்கே மறுதொடக்கம் செய்யலாம்.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Secure Boot என்பது உங்கள் கணினியின் நிலைபொருளில் உள்ள ஒரு சுவிட்ச், அதாவது Loomra OS க்கு முன் வரும் அமைப்புகள் திரை. Loomra OS நேரடியாக அங்கே மறுதொடக்கம் செய்யலாம்.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1911,8 +1911,8 @@
             <translation>நிலைபொருள் அமைப்புகளுக்கு மறுதொடக்கம் செய்</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>இந்த இயக்கிகளில் கையொப்பம் இல்லை, இவை Wild OS உடன் வரவில்லை. இவற்றில் ஏதேனும் ஒன்று ஏற்றப்பட்டிருக்கும் வரை Easy Anti-Cheat கொண்ட கேம்கள் தொடங்காது.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>இந்த இயக்கிகளில் கையொப்பம் இல்லை, இவை Loomra OS உடன் வரவில்லை. இவற்றில் ஏதேனும் ஒன்று ஏற்றப்பட்டிருக்கும் வரை Easy Anti-Cheat கொண்ட கேம்கள் தொடங்காது.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1943,8 +1943,8 @@
             <translation>எப்படி அகற்றுவது</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS ஆல் இவற்றில் உங்களுக்காகக் கையொப்பமிட முடியாது. தேவையில்லாதவற்றை அகற்றவும், அல்லது அவற்றை உருவாக்குபவரிடம் கையொப்பமிட்ட பதிப்பைக் கேட்கவும்.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS ஆல் இவற்றில் உங்களுக்காகக் கையொப்பமிட முடியாது. தேவையில்லாதவற்றை அகற்றவும், அல்லது அவற்றை உருவாக்குபவரிடம் கையொப்பமிட்ட பதிப்பைக் கேட்கவும்.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1971,8 +1971,8 @@
             <translation>மூடு</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>%1 அல்லது %2 தெரிந்தால், அதையும் %3 என அமைக்கவும். Wild OS தொடங்க அது தேவை.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>%1 அல்லது %2 தெரிந்தால், அதையும் %3 என அமைக்கவும். Loomra OS தொடங்க அது தேவை.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2007,8 +2007,8 @@
             <translation>அமைக்கப்பட்டது. முடிக்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS நிரல்கள் ஒன்றையொன்று பார்ப்பதைத் தடுக்கிறது, ஆனால் ஆன்டி-சீட் கேமைப் பார்க்க வேண்டும். இது Debian மற்றும் Ubuntu போல, ஒரு நிரல் தான் தொடங்கியவற்றைப் பார்க்க அனுமதிக்கிறது.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS நிரல்கள் ஒன்றையொன்று பார்ப்பதைத் தடுக்கிறது, ஆனால் ஆன்டி-சீட் கேமைப் பார்க்க வேண்டும். இது Debian மற்றும் Ubuntu போல, ஒரு நிரல் தான் தொடங்கியவற்றைப் பார்க்க அனுமதிக்கிறது.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2019,12 +2019,12 @@
             <translation>அதைப் பயன்படுத்தும் ஒவ்வொரு கேமுக்கும், Epic இலிருந்து நிறுவப்பட்டது.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>நிறுவப்பட்டது, ஆனால் உங்கள் கணக்கு இன்னும் அதைப் பயன்படுத்த அனுமதிக்கப்படவில்லை. Wild OS அதைச் சரிசெய்யலாம்.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>நிறுவப்பட்டது, ஆனால் உங்கள் கணக்கு இன்னும் அதைப் பயன்படுத்த அனுமதிக்கப்படவில்லை. Loomra OS அதைச் சரிசெய்யலாம்.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>கேம்கள் முதல் முறை தொடங்கும்போது இதை Epic இலிருந்து நிறுவுகின்றன. இது இல்லாமல் அவை எதிர்பாராத பிழையுடன் நின்றுவிடும். Wild OS இதை இப்போது நிறுவலாம்.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>கேம்கள் முதல் முறை தொடங்கும்போது இதை Epic இலிருந்து நிறுவுகின்றன. இது இல்லாமல் அவை எதிர்பாராத பிழையுடன் நின்றுவிடும். Loomra OS இதை இப்போது நிறுவலாம்.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2043,8 +2043,8 @@
             <translation>தொடக்க அமைப்புகள்</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>மேலே உள்ள அனைத்தும் முடிந்ததும் Wild OS இவற்றை அமைக்கும்.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>மேலே உள்ள அனைத்தும் முடிந்ததும் Loomra OS இவற்றை அமைக்கும்.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2059,24 +2059,24 @@
             <translation>அமைப்பை முடிக்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS இந்த அமைப்பை உங்களுக்காக மாற்றலாம். இதற்கு மறுதொடக்கம் தேவை.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS இந்த அமைப்பை உங்களுக்காக மாற்றலாம். இதற்கு மறுதொடக்கம் தேவை.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>ஒன்று Easy Anti-Cheat இன் சொந்த சேவை, அதை Wild OS உங்களுக்காக நிறுவலாம். மற்றவை கீழே உள்ளன.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>ஒன்று Easy Anti-Cheat இன் சொந்த சேவை, அதை Loomra OS உங்களுக்காக நிறுவலாம். மற்றவை கீழே உள்ளன.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Easy Anti-Cheat இன் சொந்த சேவை இல்லை. Wild OS அதை Epic இலிருந்து உங்களுக்காக நிறுவலாம்.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Easy Anti-Cheat இன் சொந்த சேவை இல்லை. Loomra OS அதை Epic இலிருந்து உங்களுக்காக நிறுவலாம்.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>தொடக்க அமைப்புகள் அமைக்கப்பட்டன. முடிக்க கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS தொடக்க அமைப்புகளை உங்களுக்காக மாற்றலாம். இதற்கு மறுதொடக்கம் தேவை.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS தொடக்க அமைப்புகளை உங்களுக்காக மாற்றலாம். இதற்கு மறுதொடக்கம் தேவை.</translation>
         </message>
     </context>
     <context>
@@ -2769,8 +2769,8 @@
             <translation>Windows பயன்முறை பதிலளிக்கவில்லை. கணினியை மறுதொடக்கம் செய்து, மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Wild OS பதிப்பை அகற்ற முடியவில்லை.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Loomra OS பதிப்பை அகற்ற முடியவில்லை.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3457,16 +3457,16 @@
             <translation>எதுவும் மாற்றப்படவில்லை. இதற்கு நிர்வாகி கடவுச்சொல் தேவை.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS ஆல் கடிகாரம் எங்கிருந்து அமைக்கப்படுகிறது என்பதை மாற்ற முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS ஆல் கடிகாரம் எங்கிருந்து அமைக்கப்படுகிறது என்பதை மாற்ற முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS ஆல் கடிகாரத்தை மாற்ற முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS ஆல் கடிகாரத்தை மாற்ற முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>அது Wild OS அமைக்கக்கூடிய தேதி மற்றும் நேரம் அல்ல.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>அது Loomra OS அமைக்கக்கூடிய தேதி மற்றும் நேரம் அல்ல.</translation>
         </message>
     </context>
     <context>
@@ -3628,8 +3628,8 @@
             <translation>நேரத்தைத் தானாக அமை</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>பல தளங்களிடம் Tor வழியாகக் கேட்டு Wild OS கடிகாரத்தைச் சரியாக வைத்திருக்கிறது, எனவே அவற்றில் எதுவும் உங்கள் முகவரியைப் பார்க்காது</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>பல தளங்களிடம் Tor வழியாகக் கேட்டு Loomra OS கடிகாரத்தைச் சரியாக வைத்திருக்கிறது, எனவே அவற்றில் எதுவும் உங்கள் முகவரியைப் பார்க்காது</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4088,8 +4088,8 @@
             <translation>அனுமதி</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>இந்த ரீடருக்கு Wild OS இல் இன்னும் இயக்கி இல்லை.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>இந்த ரீடருக்கு Loomra OS இல் இன்னும் இயக்கி இல்லை.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4456,8 +4456,8 @@
             <translation>ஏன் அணைக்கப்பட்டுள்ளது</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS அதன் இயக்கியான %1 ஐ அணைத்து வைக்கிறது: இது அரிதாகவே தேவைப்படுகிறது, கணினிகளைத் தாக்கவும் பயன்படுத்தப்பட்டுள்ளது.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS அதன் இயக்கியான %1 ஐ அணைத்து வைக்கிறது: இது அரிதாகவே தேவைப்படுகிறது, கணினிகளைத் தாக்கவும் பயன்படுத்தப்பட்டுள்ளது.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4484,12 +4484,12 @@
             <translation>எந்த இயக்கியும் அதை இயக்கவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS இல் அதற்கான இயக்கி இல்லை, எனவே திரை அடிப்படை மாற்றுநிலையில் இயங்குகிறது.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS இல் அதற்கான இயக்கி இல்லை, எனவே திரை அடிப்படை மாற்றுநிலையில் இயங்குகிறது.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS இல் அதற்கான இயக்கி இன்னும் இல்லை.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS இல் அதற்கான இயக்கி இன்னும் இல்லை.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4512,8 +4512,8 @@
             <translation>அதன் இயக்கி நிறுவப்பட்டுள்ளது, மறுதொடக்கத்துக்குப் பிறகு தொடங்கும்.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux இல் இதற்கு இயக்கி இல்லை. Wild OS ஆனது Apple இலிருந்து கேமராவின் சொந்த மென்பொருளுடன் ஓர் இயக்கியைப் பதிவிறக்க முடியும்.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux இல் இதற்கு இயக்கி இல்லை. Loomra OS ஆனது Apple இலிருந்து கேமராவின் சொந்த மென்பொருளுடன் ஓர் இயக்கியைப் பதிவிறக்க முடியும்.</translation>
         </message>
     </context>
     <context>
@@ -4786,8 +4786,8 @@
             <translation>திரை அமைப்புகள் கிடைக்கவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS ஆல் காட்சிச் சேவையிலிருந்து திரைகளைப் படிக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS ஆல் காட்சிச் சேவையிலிருந்து திரைகளைப் படிக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4940,8 +4940,8 @@
             <translation>பாணி</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>அட்டைகள் Wild OS இன் மற்ற பகுதிகளைப் போல ஒரு பின்தளத்தில் அமரும்; வெற்று விட்ஜெட்கள் நேரடியாக வால்பேப்பரில் அமரும்</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>அட்டைகள் Loomra OS இன் மற்ற பகுதிகளைப் போல ஒரு பின்தளத்தில் அமரும்; வெற்று விட்ஜெட்கள் நேரடியாக வால்பேப்பரில் அமரும்</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4968,8 +4968,8 @@
             <translation>சாளரங்கள் அவற்றிடம் நிற்கும்</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>அளவீடுகள் இந்தக் கணினியிலிருந்தும் Wild OS இன் சொந்தப் பயன்பாடுகளிலிருந்தும் வருகின்றன. நீங்கள் தட்டச்சு செய்யும் இடத்திற்கான முன்னறிவிப்பைப் பெற வானிலை மட்டுமே ஆன்லைனுக்குச் செல்லும்.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>அளவீடுகள் இந்தக் கணினியிலிருந்தும் Loomra OS இன் சொந்தப் பயன்பாடுகளிலிருந்தும் வருகின்றன. நீங்கள் தட்டச்சு செய்யும் இடத்திற்கான முன்னறிவிப்பைப் பெற வானிலை மட்டுமே ஆன்லைனுக்குச் செல்லும்.</translation>
         </message>
     </context>
     <context>
@@ -5018,8 +5018,8 @@
             <translation>அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே கேமராவின் இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் Mac நம்ப வேண்டும். அது மறுதொடக்கம் ஆகும்போது, Wild OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, பிறகு Enroll MOK, Continue, Yes ஆகியவற்றைத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பிறகு Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே கேமராவின் இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் Mac நம்ப வேண்டும். அது மறுதொடக்கம் ஆகும்போது, Loomra OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, பிறகு Enroll MOK, Continue, Yes ஆகியவற்றைத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பிறகு Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5111,12 +5111,12 @@
             <translation>வேறு ஏதோ கைரேகை ரீடரைப் பயன்படுத்துகிறது. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>கைரேகையை நீக்க Wild OS க்கு உங்கள் கடவுச்சொல் தேவை.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>கைரேகையை நீக்க Loomra OS க்கு உங்கள் கடவுச்சொல் தேவை.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>கைரேகையைச் சேர்க்க Wild OS க்கு உங்கள் கடவுச்சொல் தேவை.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>கைரேகையைச் சேர்க்க Loomra OS க்கு உங்கள் கடவுச்சொல் தேவை.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5139,8 +5139,8 @@
             <translation>அந்தக் கடவுச்சொல் சரியில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS ஆல் உங்கள் கடவுச்சொல்லைச் சரிபார்க்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS ஆல் உங்கள் கடவுச்சொல்லைச் சரிபார்க்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5167,16 +5167,16 @@
             <translation>இதை மாற்ற நிர்வாகியின் கடவுச்சொல் தேவை.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS ஆல் மாற்றத்தைச் செய்ய முடியவில்லை.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS ஆல் மாற்றத்தைச் செய்ய முடியவில்லை.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>இந்த ரீடர் இன்னும் Windows Hello இலிருந்து ஒரு விசையை வைத்திருக்கிறது, எனவே Wild OS ஆல் அதைப் பயன்படுத்த முடியாது. தவறு நேர்ந்தால் ரீடர் நிரந்தரமாகப் பழுதாகிவிடும் என்பதால், Wild OS அந்த விசையை ஒருபோதும் மாற்றாது. Windows இன்னும் இந்தக் கணினியில் இருந்தால், அதன் விசையைக் கொண்டுவரலாம்: help.wildos.io/security/fingerprint-dell-xps/ ஐப் பார்க்கவும். அதுவரை உங்கள் கடவுச்சொல்லால் உள்நுழையவும்.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>இந்த ரீடர் இன்னும் Windows Hello இலிருந்து ஒரு விசையை வைத்திருக்கிறது, எனவே Loomra OS ஆல் அதைப் பயன்படுத்த முடியாது. தவறு நேர்ந்தால் ரீடர் நிரந்தரமாகப் பழுதாகிவிடும் என்பதால், Loomra OS அந்த விசையை ஒருபோதும் மாற்றாது. Windows இன்னும் இந்தக் கணினியில் இருந்தால், அதன் விசையைக் கொண்டுவரலாம்: help.wildos.io/security/fingerprint-dell-xps/ ஐப் பார்க்கவும். அதுவரை உங்கள் கடவுச்சொல்லால் உள்நுழையவும்.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>எந்த விரல்கள் ஏற்கெனவே அமைக்கப்பட்டுள்ளன என்பதை Wild OS ஆல் சரிபார்க்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>எந்த விரல்கள் ஏற்கெனவே அமைக்கப்பட்டுள்ளன என்பதை Loomra OS ஆல் சரிபார்க்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5862,8 +5862,8 @@
             <translation>Windows பயன்முறை</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>இந்தக் கணினியுடன் மட்டுமே பேசும், உங்கள் நெட்வொர்க்குடன் ஒருபோதும் பேசாது. Wild OS ஆல் நிர்வகிக்கப்படுகிறது.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>இந்தக் கணினியுடன் மட்டுமே பேசும், உங்கள் நெட்வொர்க்குடன் ஒருபோதும் பேசாது. Loomra OS ஆல் நிர்வகிக்கப்படுகிறது.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5947,8 +5947,8 @@
             <translation>எழுத்துருக்கள்</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Wild OS இயல்புநிலை</translation>
+            <source>Loomra OS default</source>
+            <translation>Loomra OS இயல்புநிலை</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5967,8 +5967,8 @@
             <translation>ரத்துசெய்</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Wild OS மற்றும் உங்கள் பிற ஆப்களில் உள்ள மெனுக்கள், சாளரங்கள், உரை இந்த எழுத்துருவைப் பயன்படுத்தும். உரையின் அளவு மாறாது.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Loomra OS மற்றும் உங்கள் பிற ஆப்களில் உள்ள மெனுக்கள், சாளரங்கள், உரை இந்த எழுத்துருவைப் பயன்படுத்தும். உரையின் அளவு மாறாது.</translation>
         </message>
     </context>
     <context>
@@ -6129,12 +6129,12 @@
             <translation>ஒவ்வொரு பயன்பாட்டிலும் உரையைப் பெரிதாக்கும்</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Wild OS இயல்புநிலைக்கு மீட்டமை</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Loomra OS இயல்புநிலைக்கு மீட்டமை</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Wild OS வடிவமைக்கப்பட்ட எழுத்துருவான %1 க்குத் திரும்பு</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Loomra OS வடிவமைக்கப்பட்ட எழுத்துருவான %1 க்குத் திரும்பு</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6578,8 +6578,8 @@
             <translation>வட்டில் 10% க்கும் குறைவான இடம் காலியாக இருக்கும்போது, தேர்வுசெய்த உருப்படிகளை அழிக்கும். எவை நீக்கப்பட்டன என்பது உங்களுக்குச் சொல்லப்படும்.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>Wild OS இல் சுத்தம் செய்ய ரெஜிஸ்ட்ரி இல்லை, டிஃப்ராக்மென்ட் செய்ய எதுவும் இல்லை. இந்தப் பக்கம் இடத்தைத் திரும்பப் பெறுவது பற்றி மட்டுமே.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>Loomra OS இல் சுத்தம் செய்ய ரெஜிஸ்ட்ரி இல்லை, டிஃப்ராக்மென்ட் செய்ய எதுவும் இல்லை. இந்தப் பக்கம் இடத்தைத் திரும்பப் பெறுவது பற்றி மட்டுமே.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7162,8 +7162,8 @@
             <translation>NVIDIA இன் இயக்கி இந்தக் கணினியில் தொடங்கவில்லை</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>அதனுடன் டெஸ்க்டாப் தோன்றவே இல்லை, எனவே Wild OS திறந்த மூல இயக்கியை மீண்டும் வைத்தது. அந்த நேரத்தில் கணினி என்ன செய்து கொண்டிருந்தது என்பது /var/log/wildos/graphics-driver இல் சேமிக்கப்பட்டுள்ளது.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>அதனுடன் டெஸ்க்டாப் தோன்றவே இல்லை, எனவே Loomra OS திறந்த மூல இயக்கியை மீண்டும் வைத்தது. அந்த நேரத்தில் கணினி என்ன செய்து கொண்டிருந்தது என்பது /var/log/wildos/graphics-driver இல் சேமிக்கப்பட்டுள்ளது.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7186,8 +7186,8 @@
             <translation>திறந்த மூல இயக்கி (உள்ளமைந்தது)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Wild OS உடன் வருகிறது, ஒவ்வொரு NVIDIA அட்டையிலும் வேலை செய்யும். அன்றாடப் பயன்பாட்டுக்கு நன்று, கேம்கள் மற்றும் 3D இல் மெதுவானது.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Loomra OS உடன் வருகிறது, ஒவ்வொரு NVIDIA அட்டையிலும் வேலை செய்யும். அன்றாடப் பயன்பாட்டுக்கு நன்று, கேம்கள் மற்றும் 3D இல் மெதுவானது.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7198,20 +7198,20 @@
             <translation>அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே NVIDIA இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் கணினி நம்ப வேண்டும். அது மறுதொடக்கம் செய்யும்போது, Wild OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, Enroll MOK, Continue மற்றும் Yes ஐத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பின்னர் Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே NVIDIA இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் கணினி நம்ப வேண்டும். அது மறுதொடக்கம் செய்யும்போது, Loomra OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, Enroll MOK, Continue மற்றும் Yes ஐத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பின்னர் Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>நீங்கள் தட்டச்சு செய்யும்போது திரையில் எதுவும் தோன்றாது. நீலத் திரை கடந்துவிட்டால், விசை பதிவு செய்யப்படும் வரை Wild OS அடிப்படை வரைகலையுடன் தொடங்கும். புதிய குறியீட்டைப் பெற இங்கிருந்து மீண்டும் நிறுவவும்.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>நீங்கள் தட்டச்சு செய்யும்போது திரையில் எதுவும் தோன்றாது. நீலத் திரை கடந்துவிட்டால், விசை பதிவு செய்யப்படும் வரை Loomra OS அடிப்படை வரைகலையுடன் தொடங்கும். புதிய குறியீட்டைப் பெற இங்கிருந்து மீண்டும் நிறுவவும்.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>முடிக்க மறுதொடக்கம் செய்</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>இப்போது மறுதொடக்கம் செய்யவும்: நீங்கள் செய்யும் வரை பயன்பாடுகள் திறக்காமல் போகலாம். NVIDIA இயக்கியுடன் டெஸ்க்டாப் தோன்றாவிட்டால், கணினியை இயக்கத்திலேயே வைக்கவும். Wild OS திறந்த மூல இயக்கியை மீண்டும் வைத்து, சில நிமிடங்களுக்குள் தானாகவே மறுதொடக்கம் செய்யும்.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>இப்போது மறுதொடக்கம் செய்யவும்: நீங்கள் செய்யும் வரை பயன்பாடுகள் திறக்காமல் போகலாம். NVIDIA இயக்கியுடன் டெஸ்க்டாப் தோன்றாவிட்டால், கணினியை இயக்கத்திலேயே வைக்கவும். Loomra OS திறந்த மூல இயக்கியை மீண்டும் வைத்து, சில நிமிடங்களுக்குள் தானாகவே மறுதொடக்கம் செய்யும்.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7290,16 +7290,16 @@
             <translation>பரிந்துரைக்கப்பட்டது</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>இப்போது நிறுவப்பட்டுள்ளது. Debian வழங்கும் பதிப்பு 550, இந்த அட்டைக்கு Wild OS இனி வழங்காதது. இதில் பிழைகள் அதிகம், குறிப்பாக VSync இல். VSync முடக்கத்தில் இருந்தால் விளையாட்டுகளில் மினுமினுப்பும் கிழிவும் ஏற்படலாம், Minecraft Java Edition போன்ற Xwayland வழியாக இயங்கும் விளையாட்டுகள் முழுத்திரையில் செயலிழக்கலாம். மேலே உள்ள NVIDIA இன் சொந்த பதிப்பு இதைச் சரிசெய்கிறது.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>இப்போது நிறுவப்பட்டுள்ளது. Debian வழங்கும் பதிப்பு 550, இந்த அட்டைக்கு Loomra OS இனி வழங்காதது. இதில் பிழைகள் அதிகம், குறிப்பாக VSync இல். VSync முடக்கத்தில் இருந்தால் விளையாட்டுகளில் மினுமினுப்பும் கிழிவும் ஏற்படலாம், Minecraft Java Edition போன்ற Xwayland வழியாக இயங்கும் விளையாட்டுகள் முழுத்திரையில் செயலிழக்கலாம். மேலே உள்ள NVIDIA இன் சொந்த பதிப்பு இதைச் சரிசெய்கிறது.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>திறந்த இயக்கியை விட விளையாட்டுகளிலும் 3D யிலும் வேகமானது. Debian வழங்கும் பதிப்பு 550, இந்த அட்டைக்குக் கிடைக்கும் ஒரே NVIDIA இயக்கி. இது NVIDIA இன் சொந்த பதிப்பை விடப் பிழைகள் அதிகம் கொண்டது, குறிப்பாக VSync இல்: VSync முடக்கத்தில் இருந்தால் விளையாட்டுகளில் மினுமினுப்பும் கிழிவும் ஏற்படலாம், Minecraft Java Edition போன்ற Xwayland வழியாக இயங்கும் விளையாட்டுகள் முழுத்திரையில் செயலிழக்கலாம். விளையாட்டின் அமைப்புகளில் VSync ஐ இயக்கினால் பெரும்பாலானவை தவிர்க்கப்படும்.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Wild OS வழங்கும் பதிப்புகள் எதுவும் இந்த அட்டையை ஆதரிக்கவில்லை, எனவே இதைப் பயன்படுத்த முடியாது.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Loomra OS வழங்கும் பதிப்புகள் எதுவும் இந்த அட்டையை ஆதரிக்கவில்லை, எனவே இதைப் பயன்படுத்த முடியாது.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7314,15 +7314,15 @@
             <translation>Debian இன் NVIDIA இயக்கியை நிறுவு</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>NVIDIA இயக்கிகள், நேரடியாக NVIDIA இடமிருந்து. கீழே பதிப்பைத் தேர்ந்தெடுக்கவும்: இந்த அட்டையை ஆதரிப்பவை மட்டுமே பட்டியலிடப்பட்டுள்ளன. அதற்குள் வரும் புதுப்பிப்புகள் Wild OS புதுப்பிப்புகளுடன் வரும்.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>NVIDIA இயக்கிகள், நேரடியாக NVIDIA இடமிருந்து. கீழே பதிப்பைத் தேர்ந்தெடுக்கவும்: இந்த அட்டையை ஆதரிப்பவை மட்டுமே பட்டியலிடப்பட்டுள்ளன. அதற்குள் வரும் புதுப்பிப்புகள் Loomra OS புதுப்பிப்புகளுடன் வரும்.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>வரலாற்றை வைத்திருக்கும் Wild OS இன் பகுதி நிறுவப்படவில்லை.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>வரலாற்றை வைத்திருக்கும் Loomra OS இன் பகுதி நிறுவப்படவில்லை.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7341,8 +7341,8 @@
             <translation>%1 ஐ இப்போது படிக்க முடியவில்லை.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>இந்தப் பட்டியலை வைத்திருக்கும் Wild OS இன் பகுதி பதிலளிக்கவில்லை.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>இந்தப் பட்டியலை வைத்திருக்கும் Loomra OS இன் பகுதி பதிலளிக்கவில்லை.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7356,8 +7356,8 @@
             <translation>என்ன நடந்தது</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS என்ன செய்தது</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS என்ன செய்தது</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7467,8 +7467,8 @@
             <translation>கேமரா மற்றும் மைக்ரோஃபோன்</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Wild OS வரலாறு: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Loomra OS வரலாறு: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7720,8 +7720,8 @@
             <translation>தொடர்ந்து நடக்காவிட்டால் எதுவும் தேவையில்லை. தொடர்ந்தால், சரிசெய்யப்பட ஒரு அறிக்கையை அனுப்பவும்.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>Wild OS இன் ஒரு பகுதி எதிர்பாராமல் நின்றது</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>Loomra OS இன் ஒரு பகுதி எதிர்பாராமல் நின்றது</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8160,12 +8160,12 @@
             <translation>ஒரு மீட்டெடுப்புப் புள்ளி சேமிக்கப்பட்டது</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS அதற்குத் திரும்ப முடியும்.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS அதற்குத் திரும்ப முடியும்.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>Wild OS இன் சொந்தக் கோப்புகளின் நகல் %1 மணிக்குச் சேமிக்கப்பட்டது, எனவே இந்தக் கணினி அப்போது இருந்த நிலைக்குத் திரும்ப முடியும்.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>Loomra OS இன் சொந்தக் கோப்புகளின் நகல் %1 மணிக்குச் சேமிக்கப்பட்டது, எனவே இந்தக் கணினி அப்போது இருந்த நிலைக்குத் திரும்ப முடியும்.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8264,8 +8264,8 @@
             <translation>%2 இலிருந்து %1.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>%1 மணிக்கு வட்டில் 10% க்கும் குறைவான இடமே காலியாக இருந்தது, எனவே இடத்தை விடுவி என்பதில் தேர்வுசெய்த உருப்படிகளை Wild OS அழித்தது.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>%1 மணிக்கு வட்டில் 10% க்கும் குறைவான இடமே காலியாக இருந்தது, எனவே இடத்தை விடுவி என்பதில் தேர்வுசெய்த உருப்படிகளை Loomra OS அழித்தது.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8475,8 +8475,8 @@
             <translation>தொடங்கியது.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>உங்கள் கடவுச்சொல்லால் வட்டைத் திறந்து Wild OS ஐத் தொடங்கியது.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>உங்கள் கடவுச்சொல்லால் வட்டைத் திறந்து Loomra OS ஐத் தொடங்கியது.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8503,8 +8503,8 @@
             <translation>யாரோ உள்நுழைந்தார்கள்</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>Wild OS அல்லது ஒரு நிர்வாகியால்</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>Loomra OS அல்லது ஒரு நிர்வாகியால்</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8567,16 +8567,16 @@
             <translation>மின்சாரம் போனது அல்லது பதிலளிப்பதை நிறுத்தியது.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS பதிவு செய்த கடைசி விஷயம் %1. அதன் பிறகு உறக்கத்தில் இருக்கும்போது நிறுத்தாமலேயே நின்றது: பேட்டரி தீர்ந்தது, மின்சாரம் துண்டிக்கப்பட்டது, ஆற்றல் பொத்தான் அழுத்திப் பிடிக்கப்பட்டது அல்லது அது பதிலளிப்பதை நிறுத்தியது.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS பதிவு செய்த கடைசி விஷயம் %1. அதன் பிறகு உறக்கத்தில் இருக்கும்போது நிறுத்தாமலேயே நின்றது: பேட்டரி தீர்ந்தது, மின்சாரம் துண்டிக்கப்பட்டது, ஆற்றல் பொத்தான் அழுத்திப் பிடிக்கப்பட்டது அல்லது அது பதிலளிப்பதை நிறுத்தியது.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS பதிவு செய்த கடைசி விஷயம் %1. அதன் பிறகு %2 முதல் மூடி மூடப்பட்ட நிலையில் நிறுத்தாமலேயே நின்றது: பேட்டரி தீர்ந்தது, மின்சாரம் துண்டிக்கப்பட்டது, ஆற்றல் பொத்தான் அழுத்திப் பிடிக்கப்பட்டது அல்லது அது பதிலளிப்பதை நிறுத்தியது.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS பதிவு செய்த கடைசி விஷயம் %1. அதன் பிறகு %2 முதல் மூடி மூடப்பட்ட நிலையில் நிறுத்தாமலேயே நின்றது: பேட்டரி தீர்ந்தது, மின்சாரம் துண்டிக்கப்பட்டது, ஆற்றல் பொத்தான் அழுத்திப் பிடிக்கப்பட்டது அல்லது அது பதிலளிப்பதை நிறுத்தியது.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS பதிவு செய்த கடைசி விஷயம் %1. அதன் பிறகு நிறுத்தாமலேயே நின்றது: பேட்டரி தீர்ந்தது, மின்சாரம் துண்டிக்கப்பட்டது, ஆற்றல் பொத்தான் அழுத்திப் பிடிக்கப்பட்டது அல்லது அது பதிலளிப்பதை நிறுத்தியது.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS பதிவு செய்த கடைசி விஷயம் %1. அதன் பிறகு நிறுத்தாமலேயே நின்றது: பேட்டரி தீர்ந்தது, மின்சாரம் துண்டிக்கப்பட்டது, ஆற்றல் பொத்தான் அழுத்திப் பிடிக்கப்பட்டது அல்லது அது பதிலளிப்பதை நிறுத்தியது.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8603,8 +8603,8 @@
             <translation>யாரோ</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>Wild OS கேட்டபோது</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>Loomra OS கேட்டபோது</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8727,8 +8727,8 @@
             <translation>ஏன் என்று எதுவும் பதிவு செய்யப்படவில்லை.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1 வேலை செய்யும்போது அவ்வாறு செய்ய வேண்டாம் என்று Wild OS ஐக் கேட்டுக்கொண்டது.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1 வேலை செய்யும்போது அவ்வாறு செய்ய வேண்டாம் என்று Loomra OS ஐக் கேட்டுக்கொண்டது.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8747,8 +8747,8 @@
             <translation>மற்றொரு திரை இணைக்கப்பட்டது, அப்போது மூடியை மூடுவது எதுவும் செய்யாது என அமைக்கப்பட்டுள்ளது.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>மூடியை மூடுவது நிறுத்து என அமைக்கப்பட்டுள்ளது, அது தொடங்கியது: Wild OS வெளியேறத் தொடங்கியது. திறந்திருந்த பயன்பாடு அதைத் தாமதப்படுத்தியது, பொதுவாக உங்கள் வேலையைச் சேமிக்கவா எனக் கேட்டு, மூடி மூடியிருக்கும்போது யாரும் பதிலளிக்க முடியாது. ஒரு பயன்பாடு கேட்டவுடன் நிறுத்தம் ரத்தாகும், எனவே வேறு வழியில் நிறுத்தும் வரை கணினி இயக்கத்திலேயே இருக்கும்.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>மூடியை மூடுவது நிறுத்து என அமைக்கப்பட்டுள்ளது, அது தொடங்கியது: Loomra OS வெளியேறத் தொடங்கியது. திறந்திருந்த பயன்பாடு அதைத் தாமதப்படுத்தியது, பொதுவாக உங்கள் வேலையைச் சேமிக்கவா எனக் கேட்டு, மூடி மூடியிருக்கும்போது யாரும் பதிலளிக்க முடியாது. ஒரு பயன்பாடு கேட்டவுடன் நிறுத்தம் ரத்தாகும், எனவே வேறு வழியில் நிறுத்தும் வரை கணினி இயக்கத்திலேயே இருக்கும்.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9122,8 +9122,8 @@
             <translation>%1 %2 மணிக்கு.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>Wild OS ஆல்.</translation>
+            <source>By Loomra OS.</source>
+            <translation>Loomra OS ஆல்.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9150,20 +9150,20 @@
             <translation>மீட்டெடுப்புப் புள்ளி %1 க்குத் திரும்புவது %2 மணிக்கு அமைக்கப்பட்டது, அடுத்த தொடக்கத்தில் நடக்கும்.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Wild OS இன் சொந்தக் கோப்புகள் %3 மணிக்கு தொடக்க மீட்பிலிருந்து மீட்டெடுப்புப் புள்ளி %1 (%2) க்குத் திரும்பின.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Loomra OS இன் சொந்தக் கோப்புகள் %3 மணிக்கு தொடக்க மீட்பிலிருந்து மீட்டெடுப்புப் புள்ளி %1 (%2) க்குத் திரும்பின.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Wild OS இன் சொந்தக் கோப்புகள் %3 மணிக்கு மீட்டெடுப்புப் புள்ளி %1 (%2) க்குத் திரும்பின.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Loomra OS இன் சொந்தக் கோப்புகள் %3 மணிக்கு மீட்டெடுப்புப் புள்ளி %1 (%2) க்குத் திரும்பின.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Wild OS இன் சொந்தக் கோப்புகள் %2 மணிக்கு தொடக்க மீட்பிலிருந்து மீட்டெடுப்புப் புள்ளி %1 க்குத் திரும்பின.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Loomra OS இன் சொந்தக் கோப்புகள் %2 மணிக்கு தொடக்க மீட்பிலிருந்து மீட்டெடுப்புப் புள்ளி %1 க்குத் திரும்பின.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Wild OS இன் சொந்தக் கோப்புகள் %2 மணிக்கு மீட்டெடுப்புப் புள்ளி %1 க்குத் திரும்பின.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Loomra OS இன் சொந்தக் கோப்புகள் %2 மணிக்கு மீட்டெடுப்புப் புள்ளி %1 க்குத் திரும்பின.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9202,24 +9202,24 @@
             <translation>செயல்தவிர்க்க, கணினி &gt; மீட்பு என்பதில் “முந்தைய பதிப்புக்குத் திரும்பும் முன்” என்பதற்குத் திரும்பவும்.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Wild OS மீட்டமைக்கப்பட்டது</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Loomra OS மீட்டமைக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>உங்கள் கோப்புகளை வைத்து. முதலில் ஒரு மீட்டெடுப்புப் புள்ளி சேமிக்கப்பட்டது.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Wild OS ஐ மீட்டமைப்பது %1 மணிக்கு தொடக்க மீட்பிலிருந்து, உங்கள் கோப்புகளை வைத்துத் தொடங்கியது.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Loomra OS ஐ மீட்டமைப்பது %1 மணிக்கு தொடக்க மீட்பிலிருந்து, உங்கள் கோப்புகளை வைத்துத் தொடங்கியது.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>ஒரு மீட்டெடுப்புப் புள்ளியைச் சேமித்து, பின்னர் Wild OS இன் சொந்தக் கோப்புகளை இந்தக் கணினியில் வைத்துள்ள நகலுக்குத் திரும்ப வைத்தது. உங்கள் கோப்புகளும் கணக்குகளும் வைக்கப்பட்டன.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>ஒரு மீட்டெடுப்புப் புள்ளியைச் சேமித்து, பின்னர் Loomra OS இன் சொந்தக் கோப்புகளை இந்தக் கணினியில் வைத்துள்ள நகலுக்குத் திரும்ப வைத்தது. உங்கள் கோப்புகளும் கணக்குகளும் வைக்கப்பட்டன.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>தவறவிடும் பயன்பாடுகளை Store இலிருந்து மீண்டும் நிறுவவும். ஏதாவது தவறாக இருந்தால், கணினி &gt; மீட்பு என்பதில் “Wild OS ஐ மீட்டமைக்கும் முன்” என்பதற்குத் திரும்பவும்.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>தவறவிடும் பயன்பாடுகளை Store இலிருந்து மீண்டும் நிறுவவும். ஏதாவது தவறாக இருந்தால், கணினி &gt; மீட்பு என்பதில் “Loomra OS ஐ மீட்டமைக்கும் முன்” என்பதற்குத் திரும்பவும்.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9242,8 +9242,8 @@
             <translation>என்ன நடந்தது</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS என்ன செய்தது</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS என்ன செய்தது</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9694,8 +9694,8 @@
             <translation>சமீபத்தில் நிறுவப்பட்ட அல்லது புதுப்பிக்கப்பட்டவை</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1 Wild OS இன் பகுதி, எனவே நிறுவல் நீக்க முடியாது.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1 Loomra OS இன் பகுதி, எனவே நிறுவல் நீக்க முடியாது.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9758,8 +9758,8 @@
             <translation>நிறுவப்பட்ட பயன்பாடு</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Wild OS இன் பகுதி</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Loomra OS இன் பகுதி</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9806,8 +9806,8 @@
             <translation>Flathub பதிப்பு, இந்தக் கணினியில் அனைவருக்கும் நிறுவப்பட்டது</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS பதிப்பு</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS பதிப்பு</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9828,12 +9828,12 @@
             <translation>இந்த அமைப்பு கிடைக்கவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS ஆல் அதைத் திறக்க முடியவில்லை. அமைப்புகளை மறுதொடக்கம் செய்தால் உதவலாம்.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS ஆல் அதைத் திறக்க முடியவில்லை. அமைப்புகளை மறுதொடக்கம் செய்தால் உதவலாம்.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>அதை வழங்கும் Wild OS இன் பகுதி இந்தக் கணினியில் நிறுவப்படவில்லை.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>அதை வழங்கும் Loomra OS இன் பகுதி இந்தக் கணினியில் நிறுவப்படவில்லை.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10289,8 +10289,8 @@
             <translation>இதற்கு ஒரு நிமிடம் ஆகும்.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS உள்ளீட்டு முறையை ஒருமுறை பதிவிறக்கும், பிறகு Windows விசை + Space அதற்கு மாற்றும்.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS உள்ளீட்டு முறையை ஒருமுறை பதிவிறக்கும், பிறகு Windows விசை + Space அதற்கு மாற்றும்.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10829,8 +10829,8 @@
             <translation>முதலில் வேறொரு கணினியை இணைக்கவும்</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>இணைக்கப்பட்ட சாதனங்களில் இணைக்கப்பட்ட, Wild OS இயங்கும் கணினிகளுக்கிடையே பிரதிபலித்த கோப்புறைகள் செயல்படும். இணைக்கப்பட்ட கணினி அதே நெட்வொர்க்கில் இருக்கும்போது இங்கே தோன்றும்.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>இணைக்கப்பட்ட சாதனங்களில் இணைக்கப்பட்ட, Loomra OS இயங்கும் கணினிகளுக்கிடையே பிரதிபலித்த கோப்புறைகள் செயல்படும். இணைக்கப்பட்ட கணினி அதே நெட்வொர்க்கில் இருக்கும்போது இங்கே தோன்றும்.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11846,8 +11846,8 @@
             <translation>கடவுச்சொல் கொடுக்கப்படவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS ஆல் அதை மாற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS ஆல் அதை மாற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11874,8 +11874,8 @@
             <translation>VPN சேர்க்கப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS ஆல் அதன் விவரங்களை எழுதி வைக்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS ஆல் அதன் விவரங்களை எழுதி வைக்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12339,8 +12339,8 @@
             <translation>நீங்கள் சேர்க்கும் நபர்கள் இங்கேயும், உள்நுழைவுத் திரையிலும் தோன்றுவார்கள்.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>நீங்கள் நிலையான பயனர், எனவே பிற கணக்குகளை மாற்றும் முன் Wild OS நிர்வாகியின் கடவுச்சொல்லைக் கேட்கும்.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>நீங்கள் நிலையான பயனர், எனவே பிற கணக்குகளை மாற்றும் முன் Loomra OS நிர்வாகியின் கடவுச்சொல்லைக் கேட்கும்.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12434,8 +12434,8 @@
             <translation>இந்தப் பக்கத்தைத் திறக்க முடியவில்லை</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>இந்தப் பக்கத்துக்குத் தேவையான ஏதோ ஒன்று விடுபட்டுள்ளது அல்லது பழுதாகியுள்ளது. Wild OS ஐப் புதுப்பித்தால் பொதுவாகச் சரியாகும். இல்லையென்றால், நீங்கள் என்ன செய்துகொண்டிருந்தீர்கள் என்று தயவுசெய்து எங்களிடம் சொல்லவும்.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>இந்தப் பக்கத்துக்குத் தேவையான ஏதோ ஒன்று விடுபட்டுள்ளது அல்லது பழுதாகியுள்ளது. Loomra OS ஐப் புதுப்பித்தால் பொதுவாகச் சரியாகும். இல்லையென்றால், நீங்கள் என்ன செய்துகொண்டிருந்தீர்கள் என்று தயவுசெய்து எங்களிடம் சொல்லவும்.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12497,8 +12497,8 @@
             <translation>அறிவிப்புகள்</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>பயன்பாடுகள் மற்றும் Wild OS இலிருந்து எச்சரிக்கைகள், தொந்தரவு செய்யாதே</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>பயன்பாடுகள் மற்றும் Loomra OS இலிருந்து எச்சரிக்கைகள், தொந்தரவு செய்யாதே</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12517,8 +12517,8 @@
             <translation>இடத்தை விடுவி</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Wild OS க்கும் உங்கள் பயன்பாடுகளுக்கும் இனி தேவையில்லாதவற்றை அழிக்கவும்</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Loomra OS க்கும் உங்கள் பயன்பாடுகளுக்கும் இனி தேவையில்லாதவற்றை அழிக்கவும்</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13224,8 +13224,8 @@
             <translation>அருகிலுள்ள கணினிகள்</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>இந்த நெட்வொர்க்கில் உள்ள வேறொரு Wild OS கணினியில், அமைப்புகள் &gt; இணைக்கப்பட்ட சாதனங்கள் என்பதைத் திறந்து சாதனத்தை இணை என்பதைத் தேர்ந்தெடுக்கவும். அது இங்கே தோன்றும். இரண்டு கணினிகளிலும் நெட்வொர்க் முகப்பு எனக் குறிக்கப்பட்டிருக்க வேண்டும்.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>இந்த நெட்வொர்க்கில் உள்ள வேறொரு Loomra OS கணினியில், அமைப்புகள் &gt; இணைக்கப்பட்ட சாதனங்கள் என்பதைத் திறந்து சாதனத்தை இணை என்பதைத் தேர்ந்தெடுக்கவும். அது இங்கே தோன்றும். இரண்டு கணினிகளிலும் நெட்வொர்க் முகப்பு எனக் குறிக்கப்பட்டிருக்க வேண்டும்.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13561,8 +13561,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13681,12 +13681,12 @@
             <translation>உங்கள் ஃபோனையோ வேறொரு கணினியையோ இணைக்கவும்</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>உங்கள் ஃபோனின் அறிவிப்புகள், குறுஞ்செய்திகள் மற்றும் அழைப்புகளை இங்கே பார்க்கவும், கிளிப்போர்டையும் கோப்புகளையும் பகிரவும், அதை ஹாட்ஸ்பாட்டாகப் பயன்படுத்தவும். ஒன்றில் நகலெடுத்து மற்றொன்றில் ஒட்டவும், அவற்றுக்கிடையே கோப்புகளை அனுப்பவும் வேறொரு Wild OS கணினியை இணைக்கவும். இது கணக்கு இல்லாமல், இரண்டுக்கும் இடையே நேரடியாகச் செயல்படும்.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>உங்கள் ஃபோனின் அறிவிப்புகள், குறுஞ்செய்திகள் மற்றும் அழைப்புகளை இங்கே பார்க்கவும், கிளிப்போர்டையும் கோப்புகளையும் பகிரவும், அதை ஹாட்ஸ்பாட்டாகப் பயன்படுத்தவும். ஒன்றில் நகலெடுத்து மற்றொன்றில் ஒட்டவும், அவற்றுக்கிடையே கோப்புகளை அனுப்பவும் வேறொரு Loomra OS கணினியை இணைக்கவும். இது கணக்கு இல்லாமல், இரண்டுக்கும் இடையே நேரடியாகச் செயல்படும்.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>இணைக்கப்பட்ட சாதனங்கள் சோதனை நிலையில் உள்ளது. ஃபோன்களுக்கு Wild OS Mobile தேவை, கணினிகள் முகப்பு எனக் குறிக்கப்பட்ட நெட்வொர்க்கில் இருக்க வேண்டும்.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>இணைக்கப்பட்ட சாதனங்கள் சோதனை நிலையில் உள்ளது. ஃபோன்களுக்கு Loomra OS Mobile தேவை, கணினிகள் முகப்பு எனக் குறிக்கப்பட்ட நெட்வொர்க்கில் இருக்க வேண்டும்.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13701,8 +13701,8 @@
             <translation>கீழே காட்டப்பட்டுள்ளது</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13775,12 +13775,12 @@
             <translation>அந்தக் கடவுச்சொல் சரியில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS ஆல் பின்னைச் சேமிக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS ஆல் பின்னைச் சேமிக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS ஆல் பின்னை நீக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS ஆல் பின்னை நீக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -13932,8 +13932,8 @@
             <translation>மிகக் குறைந்த பேட்டரி நிலை</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>இதற்குக் கீழே, பேட்டரி தீரும் முன் Wild OS செயல்படும்</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>இதற்குக் கீழே, பேட்டரி தீரும் முன் Loomra OS செயல்படும்</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14444,12 +14444,12 @@
             <translation>இயக்கி நிறுவப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS ஆல் அதைப் பதிவிறக்க முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS ஆல் அதைப் பதிவிறக்க முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS ஆல் அதன் இயக்கியைப் பதிவிறக்க முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS ஆல் அதன் இயக்கியைப் பதிவிறக்க முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -14631,16 +14631,16 @@
             <translation>அதன் இயக்கியைப் பெறு</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>இந்த அச்சுப்பொறியின் இயக்கி Wild OS இல் இன்னும் இல்லை. இது இணையத்திலிருந்து பதிவிறக்கப்படும்.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>இந்த அச்சுப்பொறியின் இயக்கி Loomra OS இல் இன்னும் இல்லை. இது இணையத்திலிருந்து பதிவிறக்கப்படும்.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>இயக்கியைப் பெறு</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>அச்சுப்பொறியைச் சேர்க்கும்போது Wild OS இந்த இயக்கியைப் பதிவிறக்கும்</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>அச்சுப்பொறியைச் சேர்க்கும்போது Loomra OS இந்த இயக்கியைப் பதிவிறக்கும்</translation>
         </message>
     </context>
     <context>
@@ -15442,8 +15442,8 @@
             <translation>சரிபார்ப்பு</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>Secure Boot இயங்கும் முன் NVIDIA இன் சொந்த இயக்கிக்கு நிலைபொருளில் Wild OS இன் சாவி தேவை</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>Secure Boot இயங்கும் முன் NVIDIA இன் சொந்த இயக்கிக்கு நிலைபொருளில் Loomra OS இன் சாவி தேவை</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15715,8 +15715,8 @@
             <translation>வட்டுக் குறியாக்கம்</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>மற்ற அனைத்தும் கட்டமைக்கப்படும் அடித்தளம். Wild OS நிறுவப்பட்டபோது உங்கள் வட்டு குறியாக்கப்பட்டது.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>மற்ற அனைத்தும் கட்டமைக்கப்படும் அடித்தளம். Loomra OS நிறுவப்பட்டபோது உங்கள் வட்டு குறியாக்கப்பட்டது.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15739,16 +15739,16 @@
             <translation>இருக்கும் இடத்திலேயே வட்டைக் குறியாக்குவது இன்னும் கிடைக்கவில்லை</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>இந்தக் கணினியை எடுப்பவர் யாரும் அதிலுள்ளதைப் படிக்க முடியும். அடுத்து வரும் படிகள் அது இயக்கத்தில் இருக்கும்போது இன்னும் உதவும், குறியாக்கத்தை இயக்கி Wild OS ஐ மீண்டும் நிறுவினால் அது முழுமையாகப் பாதுகாக்கப்படும்.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>இந்தக் கணினியை எடுப்பவர் யாரும் அதிலுள்ளதைப் படிக்க முடியும். அடுத்து வரும் படிகள் அது இயக்கத்தில் இருக்கும்போது இன்னும் உதவும், குறியாக்கத்தை இயக்கி Loomra OS ஐ மீண்டும் நிறுவினால் அது முழுமையாகப் பாதுகாக்கப்படும்.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>நிலை</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>இயக்கத்தில், Wild OS க்கும் நீங்கள் சேமிக்கும் அனைத்துக்கும்</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>இயக்கத்தில், Loomra OS க்கும் நீங்கள் சேமிக்கும் அனைத்துக்கும்</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15834,8 +15834,8 @@
             <translation>பூட்டுத் திரை, கடவுச்சொல் மற்றும் கைரேகை உள்நுழைவு</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>பீதி விசை, ஃபயர்வால் மற்றும் Wild OS இல் உள்ள மற்ற அனைத்தும்</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>பீதி விசை, ஃபயர்வால் மற்றும் Loomra OS இல் உள்ள மற்ற அனைத்தும்</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16376,8 +16376,8 @@
             <translation>உங்கள் மீட்புச் சாவி இன்னும் உங்களிடம் உள்ளதா எனச் சரிபார்க்கவும்</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>மற்ற அனைத்தும் தொலைந்தால் உள்ளே வரும் வழி. நிறுவப்பட்டபோது Wild OS அதை உருவாக்கி ஒருமுறை காட்டியது. இது இந்தக் கணினியில் எங்கும் வைக்கப்படவில்லை, எனவே உங்கள் நகல் மட்டுமே கணக்கில் வரும்.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>மற்ற அனைத்தும் தொலைந்தால் உள்ளே வரும் வழி. நிறுவப்பட்டபோது Loomra OS அதை உருவாக்கி ஒருமுறை காட்டியது. இது இந்தக் கணினியில் எங்கும் வைக்கப்படவில்லை, எனவே உங்கள் நகல் மட்டுமே கணக்கில் வரும்.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16452,8 +16452,8 @@
             <translation>அச்சிடு</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Wild OS மீட்புச் சாவி</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Loomra OS மீட்புச் சாவி</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16555,8 +16555,8 @@
             <translation>Secure Boot ஐ இயக்கு</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Wild OS இன் சொந்தத் தொடக்கக் கோப்புகள் மட்டுமே இயங்குவதை உறுதிசெய்கிறது, எனவே நீங்கள் இல்லாதபோது யாரும் அவற்றை அமைதியாக மாற்ற முடியாது.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Loomra OS இன் சொந்தத் தொடக்கக் கோப்புகள் மட்டுமே இயங்குவதை உறுதிசெய்கிறது, எனவே நீங்கள் இல்லாதபோது யாரும் அவற்றை அமைதியாக மாற்ற முடியாது.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16575,16 +16575,16 @@
             <translation>உங்களுக்காகச் செய்யப்பட்டது</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Wild OS தொடக்கக் கோப்புகள் கையொப்பமிடப்பட்டுள்ளன</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Loomra OS தொடக்கக் கோப்புகள் கையொப்பமிடப்பட்டுள்ளன</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>முடிந்தது</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>இந்தக் கணினியின் நிலைபொருள் பட்டியலில் Wild OS சாவி சேர்க்கப்பட்டது</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>இந்தக் கணினியின் நிலைபொருள் பட்டியலில் Loomra OS சாவி சேர்க்கப்பட்டது</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16639,8 +16639,8 @@
             <translation>கணினி உங்கள் பார்வையில் இல்லாதபோது ஒருவர் தொடக்கக் கோப்புகளை மாற்றி, அடுத்த முறை நீங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யும்போது அதன் நகலைப் பெறுவது</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Wild OS க்குக் கீழே ஒளிந்து அதற்கு முன் ஏற்றப்படும் தீம்பொருள்</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Loomra OS க்குக் கீழே ஒளிந்து அதற்கு முன் ஏற்றப்படும் தீம்பொருள்</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17368,12 +17368,12 @@
             <translation>வட்டு குறியாக்கம் செய்யப்பட்டுள்ளது. உங்கள் வட்டு கடவுச்சொல் இல்லாமல், இந்தக் கணினியிலிருந்து டிரைவை எடுத்தாலும் யாராலும் உங்கள் கோப்புகளைப் படிக்க முடியாது.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>நீங்கள் நிறுவல் ஊடகத்திலிருந்து Wild OS ஐ இயக்குகிறீர்கள், எனவே இந்தக் கணினியில் இன்னும் எதுவும் சேமிக்கப்படவில்லை. நிறுவும்போது குறியாக்கம் வழங்கப்படும்.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>நீங்கள் நிறுவல் ஊடகத்திலிருந்து Loomra OS ஐ இயக்குகிறீர்கள், எனவே இந்தக் கணினியில் இன்னும் எதுவும் சேமிக்கப்படவில்லை. நிறுவும்போது குறியாக்கம் வழங்கப்படும்.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>உங்கள் கோப்புகள் குறியாக்கம் செய்யப்படவில்லை, எனவே இந்தக் கணினியின் டிரைவ் வைத்திருக்கும் எவரும் அவற்றைப் படிக்கலாம். Wild OS நிறுவப்படும்போது மட்டுமே குறியாக்கத்தை அமைக்க முடியும்: இயக்க, உங்கள் கோப்புகளைக் காப்புப் பிரதி எடுத்து, “Wild OS ஐக் குறியாக்கு” என்பதைத் தேர்ந்தெடுத்து Wild OS ஐ மீண்டும் நிறுவவும்.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>உங்கள் கோப்புகள் குறியாக்கம் செய்யப்படவில்லை, எனவே இந்தக் கணினியின் டிரைவ் வைத்திருக்கும் எவரும் அவற்றைப் படிக்கலாம். Loomra OS நிறுவப்படும்போது மட்டுமே குறியாக்கத்தை அமைக்க முடியும்: இயக்க, உங்கள் கோப்புகளைக் காப்புப் பிரதி எடுத்து, “Loomra OS ஐக் குறியாக்கு” என்பதைத் தேர்ந்தெடுத்து Loomra OS ஐ மீண்டும் நிறுவவும்.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17388,16 +17388,16 @@
             <translation>1 பாதுகாப்பு புதுப்பிப்பு நிறுவத் தயாராக உள்ளது. இவை யாரேனும் இந்தக் கணினிக்குள் நுழைய அனுமதிக்கும் சிக்கல்களைச் சரிசெய்கின்றன.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS இன்னும் புதுப்பிப்புகளைச் சரிபார்க்கவில்லை, எனவே ஏதேனும் காத்திருக்கின்றனவா என்று சொல்ல முடியாது.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS இன்னும் புதுப்பிப்புகளைச் சரிபார்க்கவில்லை, எனவே ஏதேனும் காத்திருக்கின்றனவா என்று சொல்ல முடியாது.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS ஒரு வாரத்துக்கும் மேலாகப் புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை, எனவே ஏதேனும் காத்திருக்கின்றனவா என்று சொல்ல முடியாது.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS ஒரு வாரத்துக்கும் மேலாகப் புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை, எனவே ஏதேனும் காத்திருக்கின்றனவா என்று சொல்ல முடியாது.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>இந்தக் கணினியில் Wild OS இருந்தால் புதுப்பிப்புகள் நிறுவப்படும்.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>இந்தக் கணினியில் Loomra OS இருந்தால் புதுப்பிப்புகள் நிறுவப்படும்.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17424,16 +17424,16 @@
             <translation>USB போர்ட்டில் செருகப்படும் எதுவும் உடனே செயல்படும், கணினியைத் தாக்க உருவாக்கப்பட்ட சாதனங்களும் கூட. சாதாரண டிரைவ்கள், விசைப்பலகைகள், மவுஸ்கள், வெப்கேம்கள் அல்லது ஆடியோ சாதனங்கள் அல்லாத புதிய சாதனங்களை நீங்கள் அனுமதிக்கும் வரை தடுக்க இதை இயக்கவும்.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>Wild OS தொடங்கும் முன் அதில் யாரும் தலையிடவில்லை என்பதைக் கணினி சரிபார்க்கிறது.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>Loomra OS தொடங்கும் முன் அதில் யாரும் தலையிடவில்லை என்பதைக் கணினி சரிபார்க்கிறது.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>இந்தக் கணினியின் ஃபார்ம்வேர் Secure Boot ஐ வழங்கவில்லை, எனவே இயக்க எதுவும் இல்லை.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Wild OS தொடங்கும் முன் அதில் யாரும் தலையிடவில்லை என்பதை Secure Boot சரிபார்க்கிறது. இது Wild OS இல் அல்ல, கணினியின் ஃபார்ம்வேர் அமைப்புகளில் இயக்கப்படுகிறது.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Loomra OS தொடங்கும் முன் அதில் யாரும் தலையிடவில்லை என்பதை Secure Boot சரிபார்க்கிறது. இது Loomra OS இல் அல்ல, கணினியின் ஃபார்ம்வேர் அமைப்புகளில் இயக்கப்படுகிறது.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17448,24 +17448,24 @@
             <translation>இந்தக் கணினியில் எதுவும் மற்ற கணினிகளிலிருந்து இணைப்புகளை ஏற்காது.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>%1 சேவைகள் மற்ற கணினிகளிலிருந்து இணைப்புகளை ஏற்கின்றன. Wild OS தானாக எதையும் திறப்பதில்லை, எனவே நீங்கள் நிறுவிய பயன்பாடு அல்லது இயக்கிய பகிர்வு அம்சம் இதைத் தொடங்கியுள்ளது. நீங்கள் பயன்படுத்தாவிட்டால், அதற்குத் தேவையான பயன்பாட்டை அகற்றவும் அல்லது முடக்கவும்.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>%1 சேவைகள் மற்ற கணினிகளிலிருந்து இணைப்புகளை ஏற்கின்றன. Loomra OS தானாக எதையும் திறப்பதில்லை, எனவே நீங்கள் நிறுவிய பயன்பாடு அல்லது இயக்கிய பகிர்வு அம்சம் இதைத் தொடங்கியுள்ளது. நீங்கள் பயன்படுத்தாவிட்டால், அதற்குத் தேவையான பயன்பாட்டை அகற்றவும் அல்லது முடக்கவும்.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 சேவை மற்ற கணினிகளிலிருந்து இணைப்புகளை ஏற்கிறது. Wild OS தானாக எதையும் திறப்பதில்லை, எனவே நீங்கள் நிறுவிய பயன்பாடு அல்லது இயக்கிய பகிர்வு அம்சம் இதைத் தொடங்கியுள்ளது. நீங்கள் பயன்படுத்தாவிட்டால், அதற்குத் தேவையான பயன்பாட்டை அகற்றவும் அல்லது முடக்கவும்.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 சேவை மற்ற கணினிகளிலிருந்து இணைப்புகளை ஏற்கிறது. Loomra OS தானாக எதையும் திறப்பதில்லை, எனவே நீங்கள் நிறுவிய பயன்பாடு அல்லது இயக்கிய பகிர்வு அம்சம் இதைத் தொடங்கியுள்ளது. நீங்கள் பயன்படுத்தாவிட்டால், அதற்குத் தேவையான பயன்பாட்டை அகற்றவும் அல்லது முடக்கவும்.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Steam மற்றும் 32-பிட் பயன்பாடுகள் இயக்கத்தில் உள்ளன, எனவே Steam மற்றும் பழைய விளையாட்டுகள் போன்ற 32-பிட் நிரல்கள் இயங்கலாம். அவற்றை இயக்க, Wild OS வழக்கமாக விலக்கி வைக்கும் ஒரு பகுதியைக் கணினி வைத்திருக்கிறது, அந்தப் பகுதியில் ஆண்டுகளாகக் கடுமையான பாதுகாப்புக் குறைபாடுகள் இருந்துள்ளன. நீங்கள் இயக்கும் பயன்பாடுகள் மெய்நிகர் விசைப்பலகை அல்லது கேம் கட்டுப்படுத்தியையும் உருவாக்கலாம், கட்டுப்படுத்திகளுக்கு Steam க்கு இது தேவை. இனி தேவையில்லை என்றால் முடக்கவும். மறுதொடக்கம் தேவை.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Steam மற்றும் 32-பிட் பயன்பாடுகள் இயக்கத்தில் உள்ளன, எனவே Steam மற்றும் பழைய விளையாட்டுகள் போன்ற 32-பிட் நிரல்கள் இயங்கலாம். அவற்றை இயக்க, Loomra OS வழக்கமாக விலக்கி வைக்கும் ஒரு பகுதியைக் கணினி வைத்திருக்கிறது, அந்தப் பகுதியில் ஆண்டுகளாகக் கடுமையான பாதுகாப்புக் குறைபாடுகள் இருந்துள்ளன. நீங்கள் இயக்கும் பயன்பாடுகள் மெய்நிகர் விசைப்பலகை அல்லது கேம் கட்டுப்படுத்தியையும் உருவாக்கலாம், கட்டுப்படுத்திகளுக்கு Steam க்கு இது தேவை. இனி தேவையில்லை என்றால் முடக்கவும். மறுதொடக்கம் தேவை.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 மற்றும் %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS உங்கள் பாதுகாப்பைச் சரிபார்க்க முடியவில்லை</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS உங்கள் பாதுகாப்பைச் சரிபார்க்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17500,16 +17500,16 @@
             <translation>பாதுகாப்புச் சரிபார்ப்பு இந்தக் கணினியில் நிறுவப்படவில்லை.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>32-பிட் பயன்பாடுகள் இயக்கத்தில் உள்ளன, இது கடுமையான பாதுகாப்புக் குறைபாடுகள் இருந்த கணினியின் ஒரு பகுதியை வைத்திருக்கிறது. Wild OS சரிபார்க்கும் மற்ற அனைத்தும் சரியாக உள்ளன.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>32-பிட் பயன்பாடுகள் இயக்கத்தில் உள்ளன, இது கடுமையான பாதுகாப்புக் குறைபாடுகள் இருந்த கணினியின் ஒரு பகுதியை வைத்திருக்கிறது. Loomra OS சரிபார்க்கும் மற்ற அனைத்தும் சரியாக உள்ளன.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1 அனைத்தும் இயக்கத்தில் உள்ளன.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Wild OS சரிபார்க்கும் அனைத்தும் சரியாக உள்ளன.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Loomra OS சரிபார்க்கும் அனைத்தும் சரியாக உள்ளன.</translation>
         </message>
     </context>
     <context>
@@ -17685,8 +17685,8 @@
             <translation>ஏதாவது தவறாகப் போனால்</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS ஐ மீட்டமை</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS ஐ மீட்டமை</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17705,8 +17705,8 @@
             <translation>முந்தைய பதிப்புகள், பாதுகாப்பான பயன்முறை மற்றும் பழுதுபார்ப்புக் கருவிகள். அல்லது கணினி தொடங்கும்போது Shift ஐ அழுத்திப் பிடிக்கவும்.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>முந்தைய பதிப்புகள், பாதுகாப்பான பயன்முறை மற்றும் பழுதுபார்ப்புக் கருவிகள். இந்தக் கணினியில் Wild OS இன் நகல் வந்தவுடன் கிடைக்கும்.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>முந்தைய பதிப்புகள், பாதுகாப்பான பயன்முறை மற்றும் பழுதுபார்ப்புக் கருவிகள். இந்தக் கணினியில் Loomra OS இன் நகல் வந்தவுடன் கிடைக்கும்.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17768,8 +17768,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS ஐ மீட்டமை</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS ஐ மீட்டமை</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17792,8 +17792,8 @@
             <translation>முழு வட்டையும் அழித்து, புதிய விசையுடன் குறியாக்கத்தை மீண்டும் அமைக்கும். கணினியை விற்க அல்லது கொடுக்க.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>குறைந்தது 4 GB நினைவகம் தேவை, ஏனெனில் வட்டு அழிக்கப்படும்போது Wild OS நினைவகத்திலிருந்து இயங்கும்.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>குறைந்தது 4 GB நினைவகம் தேவை, ஏனெனில் வட்டு அழிக்கப்படும்போது Loomra OS நினைவகத்திலிருந்து இயங்கும்.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17860,24 +17860,24 @@
             <translation>அனைத்தையும் அகற்றவா?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>சுமார் 15 நிமிடங்கள் ஆகும், கணினி ஒருமுறை மறுதொடக்கம் ஆகும். இந்தக் கணினியில் வைக்கப்பட்டுள்ள Wild OS நகலைப் பயன்படுத்துகிறது, எனவே இணையம் இல்லாமலும் செயல்படும்.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>சுமார் 15 நிமிடங்கள் ஆகும், கணினி ஒருமுறை மறுதொடக்கம் ஆகும். இந்தக் கணினியில் வைக்கப்பட்டுள்ள Loomra OS நகலைப் பயன்படுத்துகிறது, எனவே இணையம் இல்லாமலும் செயல்படும்.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>இந்தக் கணினியில் உள்ள ஒவ்வொரு கோப்பும் நிரந்தரமாக நீக்கப்படும், பிறகு இந்தக் கணினியில் வைக்கப்பட்டுள்ள நகலிலிருந்து Wild OS மீண்டும் அமைக்கப்படும். நீங்கள் புதிய வட்டு கடவுச்சொல்லைத் தேர்ந்தெடுத்து புதிய மீட்பு விசையைப் பெறுவீர்கள்.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>இந்தக் கணினியில் உள்ள ஒவ்வொரு கோப்பும் நிரந்தரமாக நீக்கப்படும், பிறகு இந்தக் கணினியில் வைக்கப்பட்டுள்ள நகலிலிருந்து Loomra OS மீண்டும் அமைக்கப்படும். நீங்கள் புதிய வட்டு கடவுச்சொல்லைத் தேர்ந்தெடுத்து புதிய மீட்பு விசையைப் பெறுவீர்கள்.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>என் கோப்புகள் நீக்கப்படும் என்பதைப் புரிந்துகொள்கிறேன்</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Wild OS இன் நகல் இன்னும் இந்தக் கணினியில் இல்லை. அடுத்த Wild OS வெளியீட்டுடன் அது வரும்.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Loomra OS இன் நகல் இன்னும் இந்தக் கணினியில் இல்லை. அடுத்த Loomra OS வெளியீட்டுடன் அது வரும்.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>இந்தக் கணினியில் உள்ள Wild OS நகல் சரிபார்ப்பில் தேறவில்லை, எனவே பயன்படுத்த முடியாது. புதியது அடுத்த வெளியீட்டுடன் வரும்.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>இந்தக் கணினியில் உள்ள Loomra OS நகல் சரிபார்ப்பில் தேறவில்லை, எனவே பயன்படுத்த முடியாது. புதியது அடுத்த வெளியீட்டுடன் வரும்.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18037,8 +18037,8 @@
             <translation>தீமைப் பின்பற்று</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18057,8 +18057,8 @@
             <translation>படங்கள்</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>எல்லா Wild OS வால்பேப்பர்களும்</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>எல்லா Loomra OS வால்பேப்பர்களும்</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18434,8 +18434,8 @@
             <translation>முடிவுகள் சிறிது நேரத்தில் இங்கே தோன்றும்</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS உங்கள் பாதுகாப்பைப் படிக்க முடியவில்லை</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS உங்கள் பாதுகாப்பைப் படிக்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18469,8 +18469,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS ஆல் உங்கள் பாதுகாப்புச் சாவிகளை மாற்ற முடியவில்லை.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS ஆல் உங்கள் பாதுகாப்புச் சாவிகளை மாற்ற முடியவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -18875,8 +18875,8 @@
             <translation>ஒவ்வொரு குறுக்குவழியையும் மீண்டும் வைக்கவா?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Wild OS இன் குறுக்குவழிகள் அவை வந்த விசைகளுக்குத் திரும்பும். உங்கள் சொந்தக் குறுக்குவழிகள் அப்படியே இருக்கும்.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Loomra OS இன் குறுக்குவழிகள் அவை வந்த விசைகளுக்குத் திரும்பும். உங்கள் சொந்தக் குறுக்குவழிகள் அப்படியே இருக்கும்.</translation>
         </message>
     </context>
     <context>
@@ -18951,12 +18951,12 @@
             <translation>கடைசியாக %1 %2 இல் மாற்றப்பட்டது</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>இந்தக் கணினியின் கைரேகை ரீடர் இன்னும் Wild OS உடன் செயல்படவில்லை</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>இந்தக் கணினியின் கைரேகை ரீடர் இன்னும் Loomra OS உடன் செயல்படவில்லை</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>இந்த வாசிப்பான் இன்னும் Windows Hello இன் விசையை வைத்திருக்கிறது, எனவே Wild OS ஆல் இதைப் பயன்படுத்த முடியாது</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>இந்த வாசிப்பான் இன்னும் Windows Hello இன் விசையை வைத்திருக்கிறது, எனவே Loomra OS ஆல் இதைப் பயன்படுத்த முடியாது</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19131,8 +19131,8 @@
             <translation>உங்கள் சேமித்த கடவுச்சொற்களைத் திற</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>உங்கள் சேமித்த கடவுச்சொற்கள் உங்கள் கணக்கிலிருந்து வேறுபட்ட கடவுச்சொல்லைப் பயன்படுத்துகின்றன. இரண்டையும் தட்டச்சு செய்யவும், நீங்கள் உள்நுழையும்போது திறக்கும்படி Wild OS அவற்றை உங்கள் கணக்கு கடவுச்சொல்லுக்கு மாற்றும்.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>உங்கள் சேமித்த கடவுச்சொற்கள் உங்கள் கணக்கிலிருந்து வேறுபட்ட கடவுச்சொல்லைப் பயன்படுத்துகின்றன. இரண்டையும் தட்டச்சு செய்யவும், நீங்கள் உள்நுழையும்போது திறக்கும்படி Loomra OS அவற்றை உங்கள் கணக்கு கடவுச்சொல்லுக்கு மாற்றும்.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19163,12 +19163,12 @@
             <translation>தானாக உள்நுழை</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>இந்தக் கணினி தொடங்கும்போது வட்டு கடவுச்சொல்லைக் கடந்து செல்லும் எவரும் உங்கள் கணக்கு கடவுச்சொல் இல்லாமல் உங்கள் கோப்புகளையும் சேமித்த கடவுச்சொற்களையும் அணுகுவர். Wild OS உங்களுக்காக உங்கள் சேமித்த கடவுச்சொற்களைத் திறக்க உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>இந்தக் கணினி தொடங்கும்போது வட்டு கடவுச்சொல்லைக் கடந்து செல்லும் எவரும் உங்கள் கணக்கு கடவுச்சொல் இல்லாமல் உங்கள் கோப்புகளையும் சேமித்த கடவுச்சொற்களையும் அணுகுவர். Loomra OS உங்களுக்காக உங்கள் சேமித்த கடவுச்சொற்களைத் திறக்க உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>இந்தக் கணினியை இயக்கும் எவரும் கடவுச்சொல் இல்லாமல் உங்கள் கோப்புகளையும் சேமித்த கடவுச்சொற்களையும் அணுகுவர். Wild OS உங்களுக்காக உங்கள் சேமித்த கடவுச்சொற்களைத் திறக்க உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>இந்தக் கணினியை இயக்கும் எவரும் கடவுச்சொல் இல்லாமல் உங்கள் கோப்புகளையும் சேமித்த கடவுச்சொற்களையும் அணுகுவர். Loomra OS உங்களுக்காக உங்கள் சேமித்த கடவுச்சொற்களைத் திறக்க உங்கள் கடவுச்சொல்லைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19227,8 +19227,8 @@
             <translation>உங்கள் கடவுச்சொல்லை மாற்று</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>உங்கள் தற்போதைய கடவுச்சொல்லையும், பிறகு புதியதை இருமுறையும் தட்டச்சு செய்யவும். Wild OS நிறுவப்பட்டபோது கொடுக்கப்பட்ட கடவுச்சொல்லுடன்தான் வட்டு இன்னும் திறக்கும்.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>உங்கள் தற்போதைய கடவுச்சொல்லையும், பிறகு புதியதை இருமுறையும் தட்டச்சு செய்யவும். Loomra OS நிறுவப்பட்டபோது கொடுக்கப்பட்ட கடவுச்சொல்லுடன்தான் வட்டு இன்னும் திறக்கும்.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19533,8 +19533,8 @@
             <translation>ஒலிகள் இல்லை</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Wild OS தொடங்கும்போது ஒலியை இயக்கு</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Loomra OS தொடங்கும்போது ஒலியை இயக்கு</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19549,12 +19549,12 @@
             <translation>முடக்கத்தில்</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Wild OS நிறுத்தப்படும்போது ஒலியை இயக்கு</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Loomra OS நிறுத்தப்படும்போது ஒலியை இயக்கு</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>நீங்கள் வெளியேறும்போது, மறுதொடக்கம் செய்யும்போது அல்லது நிறுத்தும்போது. Wild OS அது முடியும் வரை காத்திருக்கும், இதனால் சுமார் 3 விநாடிகள் கூடும்.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>நீங்கள் வெளியேறும்போது, மறுதொடக்கம் செய்யும்போது அல்லது நிறுத்தும்போது. Loomra OS அது முடியும் வரை காத்திருக்கும், இதனால் சுமார் 3 விநாடிகள் கூடும்.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19673,8 +19673,8 @@
             <translation>இந்தக் கணினியில் இயல்பான குரல்கள் இல்லை</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Wild OS குரல்கள் நிறுவப்படவில்லை, எனவே ஒரு இயந்திரக் குரல் உரக்கப் படிக்கிறது.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Loomra OS குரல்கள் நிறுவப்படவில்லை, எனவே ஒரு இயந்திரக் குரல் உரக்கப் படிக்கிறது.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19734,7 +19734,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>நிலையான குரல்</translation>
         </message>
     </context>
@@ -19860,8 +19860,8 @@
             <translation>அங்கே மீட்டெடுப்புப் புள்ளிகளை வழங்கு</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>முதலில் Wild OS ஐத் தொடங்காமல் முந்தைய நாளுக்குத் திரும்பு.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>முதலில் Loomra OS ஐத் தொடங்காமல் முந்தைய நாளுக்குத் திரும்பு.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19935,8 +19935,8 @@
             <translation>%1 ஐ அகற்று</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Wild OS உடன் தொடங்க முன்வரும் பயன்பாடுகள் இங்கே தோன்றும், ஒவ்வொன்றுக்கும் ஒரு சுவிட்ச் உண்டு. நீங்களே ஒன்றைத் தொடங்க வைக்க பயன்பாட்டைச் சேர்க்கவும்.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Loomra OS உடன் தொடங்க முன்வரும் பயன்பாடுகள் இங்கே தோன்றும், ஒவ்வொன்றுக்கும் ஒரு சுவிட்ச் உண்டு. நீங்களே ஒன்றைத் தொடங்க வைக்க பயன்பாட்டைச் சேர்க்கவும்.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20119,8 +20119,8 @@
             <translation>இங்கே எதையும் பார்க்க முடியவில்லை</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Wild OS உள்ளே பார்க்க முடியாத கோப்புகள்</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Loomra OS உள்ளே பார்க்க முடியாத கோப்புகள்</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20135,8 +20135,8 @@
             <translation>இந்தக் கோப்புறையை அதன் உரிமையாளர் மட்டுமே திறக்க முடியும், எனவே இது கணக்கிடப்படவில்லை. இதன் இடம் பிற என்பதில் சேரும்.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 தொகுப்புகள், Wild OS உட்பட</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 தொகுப்புகள், Loomra OS உட்பட</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20305,8 +20305,8 @@
             <translation>பயன்பாடுகள் மற்றும் அம்சங்கள்</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS மற்றும் அதனுடன் நிறுவப்பட்ட பயன்பாடுகள், Flatpak பயன்பாடுகள், கேம்கள் மற்றும் Windows பயன்முறை</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS மற்றும் அதனுடன் நிறுவப்பட்ட பயன்பாடுகள், Flatpak பயன்பாடுகள், கேம்கள் மற்றும் Windows பயன்முறை</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20377,8 +20377,8 @@
             <translation>கணினி மற்றும் ஒதுக்கப்பட்டவை</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Wild OS இயங்கத் தேவையானவை: அதன் அமைப்புகள் மற்றும் தரவு, மீட்டெடுப்புப் புள்ளிகள், ஸ்வாப் கோப்பு மற்றும் ஒதுக்கப்பட்ட இடம்</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Loomra OS இயங்கத் தேவையானவை: அதன் அமைப்புகள் மற்றும் தரவு, மீட்டெடுப்புப் புள்ளிகள், ஸ்வாப் கோப்பு மற்றும் ஒதுக்கப்பட்ட இடம்</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20389,8 +20389,8 @@
             <translation>மற்ற வகைகளில் சேராத கோப்புகளும் கோப்புறைகளும்</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS மற்றும் தொகுப்புகளிலிருந்து வந்த பயன்பாடுகள்</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS மற்றும் தொகுப்புகளிலிருந்து வந்த பயன்பாடுகள்</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20421,8 +20421,8 @@
             <translation>கணினிக் கோப்புகள்</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>உங்கள் முகப்புக் கோப்புறைக்கு வெளியே உள்ள Wild OS இன் அமைப்புகளும் தரவும்</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>உங்கள் முகப்புக் கோப்புறைக்கு வெளியே உள்ள Loomra OS இன் அமைப்புகளும் தரவும்</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20730,8 +20730,8 @@
             <translation>பயன்பாட்டுக் கட்டம்</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Wild OS லோகோ</translation>
+            <source>Loomra OS logo</source>
+            <translation>Loomra OS லோகோ</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21667,8 +21667,8 @@
             <translation>இதற்கு ஒரு நிமிடம் ஆகும்.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS இதை ஒருமுறை பதிவிறக்கும், பிறகு Windows விசை + Space அதற்கு மாற்றும்.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS இதை ஒருமுறை பதிவிறக்கும், பிறகு Windows விசை + Space அதற்கு மாற்றும்.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21841,8 +21841,8 @@
             <translation>கணினிக் கருவிகள்</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Wild OS புதுப்பிப்பு</translation>
+            <source>Loomra OS update</source>
+            <translation>Loomra OS புதுப்பிப்பு</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21989,8 +21989,8 @@
             <translation>புதுப்பிப்புகள் நிறுவப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS ஆல் புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS ஆல் புதுப்பிப்புகளைச் சரிபார்க்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -22005,8 +22005,8 @@
             <translation>இந்தக் கணினியின் கடிகாரம் குறைந்தது %1 பின்தங்கியுள்ளது.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS அதை Tor வழியாக அமைக்கிறது, தொடக்கத்திற்குப் பிறகு இதற்குச் சில நிமிடங்கள் ஆகலாம், அமைத்தவுடன் மீண்டும் சரிபார்க்கும்.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS அதை Tor வழியாக அமைக்கிறது, தொடக்கத்திற்குப் பிறகு இதற்குச் சில நிமிடங்கள் ஆகலாம், அமைத்தவுடன் மீண்டும் சரிபார்க்கும்.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22037,8 +22037,8 @@
             <translation>பாதுகாப்பாக இருக்க அவற்றை இப்போதே நிறுவவும்.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>நீங்கள் தேர்ந்தெடுத்தபடி Wild OS %1 மறுதொடக்கம் செய்யும்.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>நீங்கள் தேர்ந்தெடுத்தபடி Loomra OS %1 மறுதொடக்கம் செய்யும்.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22105,8 +22105,8 @@
             <translation>நிறுவத் தயார்</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS பதிப்பு %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS பதிப்பு %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22145,8 +22145,8 @@
             <translation>மறுதொடக்கம் தேவைப்படும்போது</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>உங்கள் வேலையின் நடுவில் Wild OS ஒருபோதும் மறுதொடக்கம் செய்யாது</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>உங்கள் வேலையின் நடுவில் Loomra OS ஒருபோதும் மறுதொடக்கம் செய்யாது</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22181,8 +22181,8 @@
             <translation>புதிய அம்சங்கள்</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Wild OS இல் புதிய அம்சங்கள்</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Loomra OS இல் புதிய அம்சங்கள்</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22260,8 +22260,8 @@
             <translation>புதுப்பிப்புகளைத் தானாக நிறுவு</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS புதுப்பிப்புகளைக் கண்டறிந்து, நீங்கள் நிறுவும் வரை காத்திருக்கும்.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS புதுப்பிப்புகளைக் கண்டறிந்து, நீங்கள் நிறுவும் வரை காத்திருக்கும்.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22272,8 +22272,8 @@
             <translation>நீங்கள் இந்தக் கணினியைப் பயன்படுத்தும் நேரத்திலிருந்து அமைக்கப்பட்டது.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>நீங்கள் இந்தக் கணினியை எப்போது பயன்படுத்துகிறீர்கள் என்று Wild OS அறிந்ததும் இவை மாறும்.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>நீங்கள் இந்தக் கணினியை எப்போது பயன்படுத்துகிறீர்கள் என்று Loomra OS அறிந்ததும் இவை மாறும்.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22308,12 +22308,12 @@
             <translation>கணினியை யாரும் பயன்படுத்தாதபோது மறுதொடக்கம் செய்</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>புதுப்பிப்புகள் தொடர்ந்து நிறுவப்படும், ஆனால் %1 முதல் %2 வரை அவற்றுக்காக Wild OS மறுதொடக்கம் செய்யாது.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>புதுப்பிப்புகள் தொடர்ந்து நிறுவப்படும், ஆனால் %1 முதல் %2 வரை அவற்றுக்காக Loomra OS மறுதொடக்கம் செய்யாது.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS சில மணிநேரங்களுக்கு ஒருமுறை புதுப்பிப்புகளைச் சரிபார்த்து, நாளின் எந்த நேரத்திலும் பின்னணியில் அவற்றை நிறுவும். மறுதொடக்கம் மட்டுமே உங்களுக்காகக் காத்திருக்கும்.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS சில மணிநேரங்களுக்கு ஒருமுறை புதுப்பிப்புகளைச் சரிபார்த்து, நாளின் எந்த நேரத்திலும் பின்னணியில் அவற்றை நிறுவும். மறுதொடக்கம் மட்டுமே உங்களுக்காகக் காத்திருக்கும்.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22367,16 +22367,16 @@
             <translation>இந்தக் கணினியின் கடிகாரம் குறைந்தது %1 பின்தங்கியுள்ளது, எனவே புதுப்பிப்புகள் எதிர்காலத்தில் கையொப்பமிடப்பட்டது போலத் தெரிகின்றன.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>தொடக்கத்திற்குப் பிறகு Wild OS கடிகாரத்தை Tor வழியாக அமைக்கிறது, இன்னும் முடியவில்லை. அமைப்புகள் &gt; தேதி மற்றும் நேரம் என்பதில் தேதியையும் நேரத்தையும் அமைத்து, மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>தொடக்கத்திற்குப் பிறகு Loomra OS கடிகாரத்தை Tor வழியாக அமைக்கிறது, இன்னும் முடியவில்லை. அமைப்புகள் &gt; தேதி மற்றும் நேரம் என்பதில் தேதியையும் நேரத்தையும் அமைத்து, மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>அமைப்புகள் &gt; தேதி மற்றும் நேரம் என்பதில் தேதியையும் நேரத்தையும் அமைத்து, மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Wild OS இன் புதுப்பிப்புச் சேவையகத்தை அணுக முடியவில்லை.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Loomra OS இன் புதுப்பிப்புச் சேவையகத்தை அணுக முடியவில்லை.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22403,8 +22403,8 @@
             <translation>சரிபார்க்கும்போது ஏதோ தவறு நடந்தது. சில நிமிடங்களில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS ஆல் புதுப்பிப்புகளின் பட்டியலைப் படிக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS ஆல் புதுப்பிப்புகளின் பட்டியலைப் படிக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22415,8 +22415,8 @@
             <translation>புதுப்பிப்புகளை நிறுவ முடியவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS ஆல் புதுப்பிப்புச் சேவையகங்களை அணுக முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS ஆல் புதுப்பிப்புச் சேவையகங்களை அணுக முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22482,28 +22482,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS ஆல் கடவுச்சொல்லை மாற்ற முடியவில்லை.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS ஆல் கடவுச்சொல்லை மாற்ற முடியவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS ஐ அதை மாற்ற அனுமதிக்கவில்லை.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS ஐ அதை மாற்ற அனுமதிக்கவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS ஆல் மாற்றத்தைச் சேமிக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS ஆல் மாற்றத்தைச் சேமிக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>பெயர் காலியாக இருக்கவோ கோலன் அல்லது கமா கொண்டிருக்கவோ கூடாது.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>அந்தக் கோப்பு Wild OS ஆல் திறக்கக்கூடிய படம் அல்ல.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>அந்தக் கோப்பு Loomra OS ஆல் திறக்கக்கூடிய படம் அல்ல.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS ஆல் படத்தைச் சேமிக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS ஆல் படத்தைச் சேமிக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22518,8 +22518,8 @@
             <translation>அந்தக் கடவுச்சொல் சரியில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS ஆல் உங்கள் கடவுச்சொல்லைச் சரிபார்க்க முடியவில்லை.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS ஆல் உங்கள் கடவுச்சொல்லைச் சரிபார்க்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22530,8 +22530,8 @@
             <translation>அது உங்கள் சேமித்த கடவுச்சொற்கள் பயன்படுத்தும் கடவுச்சொல் அல்ல.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS ஆல் உங்கள் சேமித்த கடவுச்சொற்களைத் திறக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS ஆல் உங்கள் சேமித்த கடவுச்சொற்களைத் திறக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22546,8 +22546,8 @@
             <translation>இதற்கு நிர்வாகியின் கடவுச்சொல் தேவை.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS ஆல் மாற்றத்தைச் செய்ய முடியவில்லை.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS ஆல் மாற்றத்தைச் செய்ய முடியவில்லை.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22589,16 +22589,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>உங்களிடம் Wild OS பில்ட் %1 உள்ளது. சமீபத்திய புதுப்பிப்புகள் மாற்றியவை இதோ, புதியது முதலில். ஒரு புதுப்பிப்பு அமைப்பைச் சேர்த்திருந்தால், அதன் இணைப்பு உங்களை அங்கே கொண்டு செல்லும்.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>உங்களிடம் Loomra OS பில்ட் %1 உள்ளது. சமீபத்திய புதுப்பிப்புகள் மாற்றியவை இதோ, புதியது முதலில். ஒரு புதுப்பிப்பு அமைப்பைச் சேர்த்திருந்தால், அதன் இணைப்பு உங்களை அங்கே கொண்டு செல்லும்.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>காட்ட இன்னும் எதுவும் இல்லை</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>குறிப்புகள் Wild OS புதுப்பிப்புத் தளத்திலிருந்து வருகின்றன, அமைப்புகள் அதை அடைந்ததும் தோன்றும்.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>குறிப்புகள் Loomra OS புதுப்பிப்புத் தளத்திலிருந்து வருகின்றன, அமைப்புகள் அதை அடைந்ததும் தோன்றும்.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22651,8 +22651,8 @@
             <translation>இதற்கு ஒரு நிமிடம் அல்லது இரண்டு நிமிடங்கள் ஆகும்.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1 க்கு Broadcom இன் சொந்த இயக்கி தேவை, அதை Wild OS உங்களுக்காகப் பதிவிறக்க முடியும். முதலில் நெட்வொர்க் கேபிள் அல்லது உங்கள் தொலைபேசியின் USB இணையம் மூலம் இணையத்துடன் இணையவும்.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1 க்கு Broadcom இன் சொந்த இயக்கி தேவை, அதை Loomra OS உங்களுக்காகப் பதிவிறக்க முடியும். முதலில் நெட்வொர்க் கேபிள் அல்லது உங்கள் தொலைபேசியின் USB இணையம் மூலம் இணையத்துடன் இணையவும்.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22663,8 +22663,8 @@
             <translation>அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே Wi-Fi இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் கணினி நம்ப வேண்டும். அது மறுதொடக்கம் செய்யும்போது, Wild OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, Enroll MOK, Continue மற்றும் Yes ஐத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பின்னர் Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே Wi-Fi இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் கணினி நம்ப வேண்டும். அது மறுதொடக்கம் செய்யும்போது, Loomra OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, Enroll MOK, Continue மற்றும் Yes ஐத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பின்னர் Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22721,8 +22721,8 @@
             <translation>Windows பயன்பாடுகளை சாண்ட்பாக்ஸில் இயக்கும். ஒவ்வொரு Windows பயன்பாட்டையும் தடுக்க முடக்கவும்.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Windows பயன்பாடுகளை இயக்கும் Wild OS இன் பகுதி இந்தக் கணினியில் இன்னும் நிறுவப்படவில்லை.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Windows பயன்பாடுகளை இயக்கும் Loomra OS இன் பகுதி இந்தக் கணினியில் இன்னும் நிறுவப்படவில்லை.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22773,8 +22773,8 @@
             <translation>Windows பயன்பாடுகள் இன்னும் இல்லை</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>ஒரு Windows நிறுவியை, .exe அல்லது .msi கோப்பைத் திறக்கவும், Wild OS இங்கே அதை அமைக்க வழங்கும்.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>ஒரு Windows நிறுவியை, .exe அல்லது .msi கோப்பைத் திறக்கவும், Loomra OS இங்கே அதை அமைக்க வழங்கும்.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22836,12 +22836,12 @@
             <translation>முதலில் Store இலிருந்து Steam ஐ நிறுவி ஒருமுறை திறக்கவும்.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>பதிவிறக்கம் Wild OS எதிர்பார்ப்பதுடன் பொருந்தவில்லை, எனவே அது பயன்படுத்தப்படவில்லை. பிறகு மீண்டும் முயலவும்.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>பதிவிறக்கம் Loomra OS எதிர்பார்ப்பதுடன் பொருந்தவில்லை, எனவே அது பயன்படுத்தப்படவில்லை. பிறகு மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Wild OS Proton ஐப் பதிவிறக்க முடியவில்லை. நீங்கள் ஆன்லைனில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Loomra OS Proton ஐப் பதிவிறக்க முடியவில்லை. நீங்கள் ஆன்லைனில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22871,8 +22871,8 @@
             <translation>Windows கேம்கள்</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22911,8 +22911,8 @@
             <translation>நீங்கள் Steam ஐ மூடியதும் அது இதை ஏற்கும்.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>ஒரு கேமின் Properties இல் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், Steam ஒவ்வொரு Windows கேமையும் Wild OS Proton உடன் இயக்கும்.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>ஒரு கேமின் Properties இல் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால், Steam ஒவ்வொரு Windows கேமையும் Loomra OS Proton உடன் இயக்கும்.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22923,8 +22923,8 @@
             <translation>முடக்கத்தில்</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>எல்லா Windows கேம்களுக்கும் Wild OS Proton ஐப் பயன்படுத்து</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>எல்லா Windows கேம்களுக்கும் Loomra OS Proton ஐப் பயன்படுத்து</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23224,12 +23224,12 @@
             <translation>Windows பயன்முறை பயன்படுத்தக்கூடிய நினைவகம்</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Windows அடுத்து தொடங்கும்போது %1 GB பெறும். எந்த Windows பயன்பாடும் திறக்காதபோது Wild OS அதைத் தானாக மறுதொடக்கம் செய்யும்.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Windows அடுத்து தொடங்கும்போது %1 GB பெறும். எந்த Windows பயன்பாடும் திறக்காதபோது Loomra OS அதைத் தானாக மறுதொடக்கம் செய்யும்.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>பயன்படுத்தப்படாத நினைவகம் Wild OS க்குத் திருப்பிக் கொடுக்கப்படும். எந்த Windows பயன்பாடும் திறக்காதபோது, Windows மறுதொடக்கம் ஆகும்போது மாற்றம் செயல்படும்.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>பயன்படுத்தப்படாத நினைவகம் Loomra OS க்குத் திருப்பிக் கொடுக்கப்படும். எந்த Windows பயன்பாடும் திறக்காதபோது, Windows மறுதொடக்கம் ஆகும்போது மாற்றம் செயல்படும்.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23352,16 +23352,16 @@
             <translation>USB பாதுகாப்பால் தடுக்கப்பட்டுள்ளது. பணிப்பட்டியில் உள்ள கேடயத்திலிருந்து அனுமதிக்கவும்.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Wild OS இல் அதைக் கொண்டு நீங்கள் தட்டச்சு செய்கிறீர்கள், எனவே அது இங்கேயே இருக்கும்</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Loomra OS இல் அதைக் கொண்டு நீங்கள் தட்டச்சு செய்கிறீர்கள், எனவே அது இங்கேயே இருக்கும்</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Wild OS இல் அதைக் கொண்டு சுட்டியை நகர்த்துகிறீர்கள், எனவே அது இங்கேயே இருக்கும்</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Loomra OS இல் அதைக் கொண்டு சுட்டியை நகர்த்துகிறீர்கள், எனவே அது இங்கேயே இருக்கும்</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS இந்த டிரைவிலிருந்து இயங்குகிறது, எனவே அது இங்கேயே இருக்கும்</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS இந்த டிரைவிலிருந்து இயங்குகிறது, எனவே அது இங்கேயே இருக்கும்</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23384,20 +23384,20 @@
             <translation>Windows பயன்பாடு திறக்கும்போது Windows க்குச் செல்லும்</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Wild OS பயன்படுத்துகிறது. Windows பெறும் முன் கோப்புகளில் அதை வெளியேற்றவும்.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Loomra OS பயன்படுத்துகிறது. Windows பெறும் முன் கோப்புகளில் அதை வெளியேற்றவும்.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Wild OS பயன்படுத்துகிறது</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Loomra OS பயன்படுத்துகிறது</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>USB சாதனங்கள்</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>உரிம டாங்கிள், லேபிள் அச்சுப்பொறி அல்லது ஸ்கேனர் போன்ற Windows உடன் மட்டுமே செயல்படும் சாதனத்திற்கு. நீங்கள் அதை அணைக்கும்போது அல்லது Windows நிற்கும்போது Wild OS அதைத் திரும்பப் பெறும்.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>உரிம டாங்கிள், லேபிள் அச்சுப்பொறி அல்லது ஸ்கேனர் போன்ற Windows உடன் மட்டுமே செயல்படும் சாதனத்திற்கு. நீங்கள் அதை அணைக்கும்போது அல்லது Windows நிற்கும்போது Loomra OS அதைத் திரும்பப் பெறும்.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23688,8 +23688,8 @@
             <translation>உள்ளமைந்த வரைகலையில் ஒரு பங்கு Windows இடம் உள்ளது.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>%1 Windows இடம் உள்ளது. இதற்கிடையில் Wild OS அதைப் பயன்படுத்த முடியாது, மேலும் Windows வட்டில் சேமிப்பதற்குப் பதிலாக அணைந்துவிடும்.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>%1 Windows இடம் உள்ளது. இதற்கிடையில் Loomra OS அதைப் பயன்படுத்த முடியாது, மேலும் Windows வட்டில் சேமிப்பதற்குப் பதிலாக அணைந்துவிடும்.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23732,8 +23732,8 @@
             <translation>இந்தக் கணினி இதைக் கொண்டு தொடங்குகிறது.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>இந்தக் கணினியில் வேறு வரைகலை இல்லாததால், Wild OS க்கு இது தேவை.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>இந்தக் கணினியில் வேறு வரைகலை இல்லாததால், Loomra OS க்கு இது தேவை.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23748,8 +23748,8 @@
             <translation>இந்தக் கணினியின் நிலைபொருள் அமைப்புகளில் IOMMU முடக்கப்பட்டுள்ளது.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>இந்தத் தலைமுறை Intel வரைகலையால் ஒரு பங்கை Wild OS இலிருந்து தனியாக வைத்திருக்க முடியாது.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>இந்தத் தலைமுறை Intel வரைகலையால் ஒரு பங்கை Loomra OS இலிருந்து தனியாக வைத்திருக்க முடியாது.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23768,8 +23768,8 @@
             <translation>Intel வரைகலை அதன் புதிய இயக்கிக்கு மாறுகிறது.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS உள்ளமைந்த வரைகலையை IOMMU இல் சேர்க்கிறது.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS உள்ளமைந்த வரைகலையை IOMMU இல் சேர்க்கிறது.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23915,20 +23915,20 @@
             <translation>மெய்நிகராக்கம் கிடைக்காததால் Windows தொடங்கவில்லை</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Windows ஐ இயக்கும் Wild OS பகுதி பதிலளிக்கவில்லை</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Windows ஐ இயக்கும் Loomra OS பகுதி பதிலளிக்கவில்லை</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Wild OS அதன் இயக்ககத்தைப் பயன்படுத்திக்கொண்டிருந்ததால் Windows தொடங்கவில்லை</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Loomra OS அதன் இயக்ககத்தைப் பயன்படுத்திக்கொண்டிருந்ததால் Windows தொடங்கவில்லை</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows தொடங்கியது, ஆனால் பதிலளிப்பதை நிறுத்தியது</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows தொடங்கியது, ஆனால் Wild OS ஐ இணைய அனுமதிக்கவில்லை</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows தொடங்கியது, ஆனால் Loomra OS ஐ இணைய அனுமதிக்கவில்லை</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23951,12 +23951,12 @@
             <translation>Windows பயன்முறையின் உள்நுழைவை Windows ஏற்கவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS ஆல் Windows உடன் இணைய முடியவில்லை</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS ஆல் Windows உடன் இணைய முடியவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>%1 க்கான சாளரத்தை Wild OS ஆல் திறக்க முடியவில்லை</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>%1 க்கான சாளரத்தை Loomra OS ஆல் திறக்க முடியவில்லை</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24095,8 +24095,8 @@
             <translation>இதற்கு ஒரு நிமிடம் அல்லது இரண்டு நிமிடங்கள் ஆகும்.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS உங்களுக்காக அதைப் பதிவிறக்க முடியும். அடாப்டருக்கு அதன் சொந்த மென்பொருளும் தேவை, அது Microsoft இலிருந்து வருகிறது.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS உங்களுக்காக அதைப் பதிவிறக்க முடியும். அடாப்டருக்கு அதன் சொந்த மென்பொருளும் தேவை, அது Microsoft இலிருந்து வருகிறது.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24107,8 +24107,8 @@
             <translation>அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே அடாப்டரின் இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் கணினி நம்ப வேண்டும். அது மறுதொடக்கம் செய்யும்போது, Wild OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, Enroll MOK, Continue மற்றும் Yes ஐத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பின்னர் Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே அடாப்டரின் இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் கணினி நம்ப வேண்டும். அது மறுதொடக்கம் செய்யும்போது, Loomra OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, Enroll MOK, Continue மற்றும் Yes ஐத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பின்னர் Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24194,8 +24194,8 @@
             <translation>கோப்புகளை உலாவு</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Wild OS படத்தைப் பயன்படுத்து</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Loomra OS படத்தைப் பயன்படுத்து</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

@@ -7,7 +7,7 @@ namespace WildOS.Guest
 {
     // A program's own icon as an .ico file, built from its RT_GROUP_ICON and
     // RT_ICON resources, so every size it carries (256 px included) reaches
-    // Wild OS. The Shell's ExtractAssociatedIcon gives 32 px only.
+    // Loomra OS. The Shell's ExtractAssociatedIcon gives 32 px only.
     static class Icons
     {
         public static byte[] FromExecutable(string path)
@@ -69,7 +69,7 @@ namespace WildOS.Guest
         }
 
         // A PNG (a packaged app's logo) as a one-image .ico, the form every
-        // icon travels to Wild OS in; .ico has carried PNG images since
+        // icon travels to Loomra OS in; .ico has carried PNG images since
         // Windows Vista. A width or height of 0 in the entry means 256.
         public static byte[] FromPng(byte[] png)
         {

@@ -1,7 +1,7 @@
 Source: wildos-desktop
 Section: metapackages
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -118,7 +118,7 @@ Conflicts:
  desktop-base,
  sddm-theme-debian-breeze,
  xwaylandvideobridge,
-# Wild OS's own apps are recommended, not required: each can be uninstalled
+# Loomra OS's own apps are recommended, not required: each can be uninstalled
 # from Settings or the Store without taking the desktop with it, and put back
 # from the Store. The image installs them all, and apt never
 # brings one back on its own once it has been removed.
@@ -163,7 +163,7 @@ Recommends:
  print-manager,
  cups,
  system-config-printer-udev,
-Description: Wild OS desktop
- KDE Plasma 6 on Wayland with the Wild OS default application set: file
- manager, terminal, document and image viewers, the Wild OS Store with Flathub,
+Description: Loomra OS desktop
+ KDE Plasma 6 on Wayland with the Loomra OS default application set: file
+ manager, terminal, document and image viewers, the Loomra OS Store with Flathub,
  the Brave browser, password manager and printing.

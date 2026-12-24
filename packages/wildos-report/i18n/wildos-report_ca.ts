@@ -308,8 +308,8 @@
             <translation>Recomanats</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Obre la pàgina d'incidències de Wild OS amb el títol i la descripció ja omplerts. L'informe es desa a Baixades, a punt per arrossegar-lo. Cal un compte gratuït de GitHub.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Obre la pàgina d'incidències de Loomra OS amb el títol i la descripció ja omplerts. L'informe es desa a Baixades, a punt per arrossegar-lo. Cal un compte gratuït de GitHub.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Copia només la descripció</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Només les teves paraules i la versió de Wild OS. Cap registre ni dada d'aquest PC.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Només les teves paraules i la versió de Loomra OS. Cap registre ni dada d'aquest PC.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Què ha passat?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Quina part de Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Quina part de Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Informació d'aquest PC</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>La versió de Wild OS, el model del PC, els gràfics i la memòria</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>La versió de Loomra OS, el model del PC, els gràfics i la memòria</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, el model del PC, els gràfics i la memòria</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, el model del PC, els gràfics i la memòria</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

@@ -4,7 +4,7 @@ import WildOS.Cooler
 import WildOS.UI as UI
 
 // About this cooler (10.12): which cooler it is and whether it is
-// answering, what is known about it, what Cooler can do with it on Wild OS,
+// answering, what is known about it, what Cooler can do with it on Loomra OS,
 // and the two things to do when something is wrong: put everything back,
 // and save a report. What the page says about the screen, the fans and the
 // lights is what this cooler reports, not what the board's example has.
@@ -208,7 +208,7 @@ Page {
             spacing: 8
 
             Words {
-                text: qsTr("What works on Wild OS")
+                text: qsTr("What works on Loomra OS")
                 size: 14
                 font.weight: UI.Style.weightSemiBold
                 Accessible.role: Accessible.Heading
@@ -274,7 +274,7 @@ Page {
                         width: parent.width - x
                         // The first sentence is the one that matters, so it
                         // is in the full ink and weight 550.
-                        text: qsTr("<b>Cooler works with NZXT Kraken coolers that have a screen.</b> Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.")
+                        text: qsTr("<b>Cooler works with NZXT Kraken coolers that have a screen.</b> Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.")
                             .replace("<b>", "<span style=\"font-weight:%1; color:%2\">".arg(UI.Style.weightSemiBold).arg(UI.Style.ink))
                             .replace("</b>", "</span>")
                         textFormat: Text.RichText

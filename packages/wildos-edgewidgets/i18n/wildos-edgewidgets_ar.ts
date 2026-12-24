@@ -541,8 +541,8 @@
             <translation>قبل %1 يوم</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>تبدأ التحديثات بعد تثبيت Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>تبدأ التحديثات بعد تثبيت Loomra OS</translation>
         </message>
         <message>
             <source>Updates not checked since %1</source>

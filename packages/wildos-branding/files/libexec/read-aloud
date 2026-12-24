@@ -327,7 +327,7 @@ def speech_language(lang, text, preferred):
         pt, br = len(words & PT_PT), len(words & PT_BR)
         if pt != br:
             country = 'PT' if pt > br else 'BR'
-        # eSpeak's and Wild OS's plain pt is Portugal's.
+        # eSpeak's and Loomra OS's plain pt is Portugal's.
         return 'pt' if country == 'PT' else 'pt-BR'
     if lang == 'en':
         return 'en-US' if country == 'US' else 'en-GB'

@@ -18,7 +18,7 @@ PromptCard {
     width: 440
     title: qsTr("%1 isn't responding").arg(appName)
     text: canEnd ? qsTr("You can wait for it to respond, or close it. If you close it, unsaved work may be lost.")
-                 : qsTr("It's running on another computer, so Wild OS can only wait for it to respond.")
+                 : qsTr("It's running on another computer, so Loomra OS can only wait for it to respond.")
 
     picture: AppPicture {
         iconName: card.iconName

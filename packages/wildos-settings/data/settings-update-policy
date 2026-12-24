@@ -5,18 +5,18 @@
 # only ever writes the four files below.
 #
 #   auto on|off            Install security updates automatically.
-#   install auto|manual    "auto" installs Wild OS updates in the background
+#   install auto|manual    "auto" installs Loomra OS updates in the background
 #                          (updates-background install); "manual" leaves
 #                          them waiting for Install in Settings.
 #   restart ask|idle       "ask" leaves restarting to the person; "idle" lets
-#                          Wild OS restart outside active hours while nobody
+#                          Loomra OS restart outside active hours while nobody
 #                          is using the PC: updates-background restart when
 #                          nobody is signed in, otherwise the restart prompt
 #                          in the session, which warns first and signs out
 #                          properly so apps can ask to save. The file is
 #                          only the choice: unattended-upgrades' own restart
 #                          stays off, as it gives no warning at all.
-#   channel stable|beta    Which Wild OS update channel this computer follows.
+#   channel stable|beta    Which Loomra OS update channel this computer follows.
 
 set -eu
 
@@ -27,7 +27,7 @@ INSTALL=/etc/wildos/updates-auto-install
 
 # wildos-settings' postinst runs "restart idle" over the old file, which had
 # unattended-upgrades restart by itself.
-RESTART_IDLE='// Written by Wild OS Settings: restart after updates that need it, outside
+RESTART_IDLE='// Written by Loomra OS Settings: restart after updates that need it, outside
 // active hours and only while nobody is using the PC (updates-background
 // restart, and the restart prompt in each session). unattended-upgrades
 // never restarts by itself: it gives no warning.
@@ -64,13 +64,13 @@ APT::Periodic::Unattended-Upgrade "0";
         ;;
     "install auto")
         mkdir -p /etc/wildos
-        write "$INSTALL" '# Written by Wild OS Settings: install Wild OS updates in the background.
+        write "$INSTALL" '# Written by Loomra OS Settings: install Loomra OS updates in the background.
 '
         ;;
     "install manual")
         rm -f "$INSTALL"
         ;;
-    # Only the Suites line of the Wild OS source changes, so the choice
+    # Only the Suites line of the Loomra OS source changes, so the choice
     # survives updates of wildos-base, which ships the file.
     "channel stable" | "channel beta")
         sed -i "s/^Suites: .*/Suites: $2/" "$CHANNEL"

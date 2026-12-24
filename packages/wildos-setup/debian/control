@@ -1,7 +1,7 @@
 Source: wildos-setup
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -28,7 +28,7 @@ Depends:
  libpam-runtime,
  procps,
  systemd,
-Description: Wild OS first boot setup
+Description: Loomra OS first boot setup
  The one-time session a newly installed computer starts in: it joins
  Wi-Fi, sets the time zone and creates the first account, then signs in to
  it. Runs as a locked system user in a compositor showing nothing but the

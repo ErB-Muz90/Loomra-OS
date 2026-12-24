@@ -1,7 +1,7 @@
 Source: wildos-installer
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -30,8 +30,8 @@ Depends:
  wildos-fonts,
  wildos-branding,
  wildos-ui (>= 0.1.12),
-Description: Wild OS installer
- Calamares configuration, branding and helper scripts that install Wild OS
+Description: Loomra OS installer
+ Calamares configuration, branding and helper scripts that install Loomra OS
  from the live session to disk, with full disk encryption and a recovery
  key on by default. It checks the computer first (free space, power,
  Secure Boot, and the Windows settings BitLocker and Fast Startup), and

@@ -190,7 +190,7 @@ install(PROGRAMS data/advanced-protection.d/usb_locked data/advanced-protection.
 install(PROGRAMS data/wildos-radios-idle DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/wildos-usb-lock.service data/wildos-radios-idle.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system)
 install(FILES data/wildos-advanced-session.service DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/user)
-# Updates in the background (updates-background): installing Wild OS
+# Updates in the background (updates-background): installing Loomra OS
 # updates by themselves when chosen, learning active hours, restarting
 # while nobody is signed in, and a pause that apt's daily check and the
 # automatic security updates both obey.
@@ -217,14 +217,14 @@ target_include_directories(wildos-access PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src
 target_link_libraries(wildos-access PRIVATE Qt6::Core Qt6::Gui Qt6::DBus KF6::ConfigCore KF6::GlobalAccel)
 install(TARGETS wildos-access RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.access.desktop DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/autostart)
-# How Fcitx 5 behaves once a Wild OS typing method brings it in: copied into
+# How Fcitx 5 behaves once a Loomra OS typing method brings it in: copied into
 # the person's own Fcitx settings then (typingfollower.cpp), never put in
 # /etc/xdg, where it took the switching keys and tray icon from anyone who
 # set up Fcitx themselves. Keeping KDE's layout list to itself (#79) helps
 # everyone, so that one is system-wide.
 install(FILES data/fcitx5/config DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/fcitx5)
 install(FILES data/fcitx5/conf/wayland.conf DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg/fcitx5/conf)
-# Lotus's own unit stays as upstream wrote it; Wild OS's limits go beside it.
+# Lotus's own unit stays as upstream wrote it; Loomra OS's limits go beside it.
 install(FILES data/fcitx5-lotus-server-hardening.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/systemd/system/fcitx5-lotus-server@.service.d
     RENAME 50-wildos-hardening.conf)
 # The on-screen keyboard's language key (over Maliit's own, see debian/preinst)

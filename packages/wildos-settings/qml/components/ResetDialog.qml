@@ -4,9 +4,9 @@ import QtQuick.Templates as T
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Reset Wild OS (RecoveryReset.dc): three steps in one dialog. Choose what
+// Reset Loomra OS (RecoveryReset.dc): three steps in one dialog. Choose what
 // happens to your files, see what is removed and kept, confirm. The reset
-// itself runs in start-up recovery from the copy of Wild OS kept on the PC,
+// itself runs in start-up recovery from the copy of Loomra OS kept on the PC,
 // so the PC restarts into it. "Remove everything" asks a second time.
 RecoveryDialog {
     id: dialog
@@ -22,7 +22,7 @@ RecoveryDialog {
         open();
     }
 
-    title: qsTr("Reset Wild OS")
+    title: qsTr("Reset Loomra OS")
     iconName: "rotate-ccw"
     dialogWidth: 520
 
@@ -45,7 +45,7 @@ RecoveryDialog {
                   text: qsTr("The system and apps go back to how they were when installed. Your home folder, Mail and Windows mode stay.") },
                 { key: "everything", icon: "trash-round", title: qsTr("Remove everything"),
                   text: Recovery.wipeFits ? qsTr("Wipes the whole disk and sets up encryption again with a new key. For selling or giving the PC away.")
-                      : qsTr("Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.") }
+                      : qsTr("Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.") }
             ]
 
             T.AbstractButton {
@@ -309,8 +309,8 @@ RecoveryDialog {
             Layout.alignment: Qt.AlignHCenter
             horizontalAlignment: Text.AlignHCenter
             text: dialog.how === "keep"
-                ? qsTr("Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.")
-                : qsTr("Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.")
+                ? qsTr("Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.")
+                : qsTr("Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.")
             size: 13
             lineHeight: 1.5
             color: UI.Style.inkMuted
@@ -331,8 +331,8 @@ RecoveryDialog {
             visible: !Recovery.resetReady
             horizontalAlignment: Text.AlignHCenter
             text: Recovery.resetWhy === "missing" || Recovery.resetWhy === ""
-                ? qsTr("The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.")
-                : qsTr("The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.")
+                ? qsTr("The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.")
+                : qsTr("The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.")
             size: 12.5
             color: UI.Style.danger
             wrapMode: Text.Wrap

@@ -7,13 +7,13 @@
 // What a report says about this PC, and what the redactor must take out.
 namespace SysInfo
 {
-// "1.2.1", or empty off Wild OS.
+// "1.2.1", or empty off Loomra OS.
 QString version();
-// "stable" or "beta": the Suites line of the Wild OS source.
+// "stable" or "beta": the Suites line of the Loomra OS source.
 QString channel();
 // "Dell Inc. XPS 13 9310", or empty when the firmware doesn't say.
 QString model();
-// Wild OS version, model, processor, graphics, memory, firmware, session
+// Loomra OS version, model, processor, graphics, memory, firmware, session
 // and screens, one per line, plus the version of `package` if given.
 // `screens` lists the displays and needs a GUI application.
 QString aboutPc(const QString &package, bool screens);

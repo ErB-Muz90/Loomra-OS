@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -102,7 +102,7 @@ Tiling::Tiling()
     m_syncTimer.setInterval(0);
     connect(&m_syncTimer, &QTimer::timeout, this, &Tiling::sync);
 
-    // KWin has Wild OS's translations only once something in it imports
+    // KWin has Loomra OS's translations only once something in it imports
     // WildOS.UI, and the layout names show in the on-screen message.
     auto *translator = new QTranslator(this);
     if (translator->load(QLocale(), QStringLiteral("wildos-shell"), QStringLiteral("_"), QStringLiteral("/usr/share/wildos/translations"))) {
@@ -165,31 +165,31 @@ Tiling::Tiling()
     QDBusConnection::sessionBus().registerObject(busPath, m_bus.get(),
                                                  QDBusConnection::ExportScriptableSlots | QDBusConnection::ExportScriptableSignals);
 
-    addAction(QStringLiteral("Wild OS tiling next layout"), QCoreApplication::translate("Tiling", "Arrange the desktop in the next layout"),
+    addAction(QStringLiteral("Loomra OS tiling next layout"), QCoreApplication::translate("Tiling", "Arrange the desktop in the next layout"),
               Qt::META | Qt::SHIFT | Qt::Key_Space);
     connect(m_actions.back().get(), &QAction::triggered, this, &Tiling::cycleLayout);
-    addAction(QStringLiteral("Wild OS tiling float"), QCoreApplication::translate("Tiling", "Take the window out of the layout, or put it back"),
+    addAction(QStringLiteral("Loomra OS tiling float"), QCoreApplication::translate("Tiling", "Take the window out of the layout, or put it back"),
               Qt::META | Qt::SHIFT | Qt::Key_F);
     connect(m_actions.back().get(), &QAction::triggered, this, &Tiling::toggleFloat);
-    addAction(QStringLiteral("Wild OS tiling make main"), QCoreApplication::translate("Tiling", "Make the window the main one in the layout"),
+    addAction(QStringLiteral("Loomra OS tiling make main"), QCoreApplication::translate("Tiling", "Make the window the main one in the layout"),
               Qt::META | Qt::SHIFT | Qt::Key_Return);
     connect(m_actions.back().get(), &QAction::triggered, this, &Tiling::makeMain);
-    addAction(QStringLiteral("Wild OS tiling focus left"), QCoreApplication::translate("Tiling", "Go to the window on the left in the layout"),
+    addAction(QStringLiteral("Loomra OS tiling focus left"), QCoreApplication::translate("Tiling", "Go to the window on the left in the layout"),
               Qt::META | Qt::ALT | Qt::Key_Left);
     connect(m_actions.back().get(), &QAction::triggered, this, [this] {
         focusNeighbour(-1);
     });
-    addAction(QStringLiteral("Wild OS tiling focus right"), QCoreApplication::translate("Tiling", "Go to the window on the right in the layout"),
+    addAction(QStringLiteral("Loomra OS tiling focus right"), QCoreApplication::translate("Tiling", "Go to the window on the right in the layout"),
               Qt::META | Qt::ALT | Qt::Key_Right);
     connect(m_actions.back().get(), &QAction::triggered, this, [this] {
         focusNeighbour(1);
     });
-    addAction(QStringLiteral("Wild OS tiling grow main"), QCoreApplication::translate("Tiling", "Make the main part of the layout wider"),
+    addAction(QStringLiteral("Loomra OS tiling grow main"), QCoreApplication::translate("Tiling", "Make the main part of the layout wider"),
               Qt::META | Qt::CTRL | Qt::SHIFT | Qt::Key_Right);
     connect(m_actions.back().get(), &QAction::triggered, this, [this] {
         growMain(ratioStep);
     });
-    addAction(QStringLiteral("Wild OS tiling shrink main"), QCoreApplication::translate("Tiling", "Make the main part of the layout narrower"),
+    addAction(QStringLiteral("Loomra OS tiling shrink main"), QCoreApplication::translate("Tiling", "Make the main part of the layout narrower"),
               Qt::META | Qt::CTRL | Qt::SHIFT | Qt::Key_Left);
     connect(m_actions.back().get(), &QAction::triggered, this, [this] {
         growMain(-ratioStep);
@@ -1405,7 +1405,7 @@ void Tiling::toggleFloat()
     }
 }
 
-// The on-screen message the volume and keyboard keys show. Wild OS's
+// The on-screen message the volume and keyboard keys show. Loomra OS's
 // Osd.qml draws an icon named wildos-arrange-<layout> as that layout's
 // picture, with the text's two parts, the layout and the desktop, split by a
 // tab. A Plasma without it shows the words.

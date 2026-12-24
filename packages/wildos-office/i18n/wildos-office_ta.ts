@@ -67,8 +67,8 @@
             <translation>தலைப்புக்குத் தயாராக ஒரு வெற்று அகலத்திரை ஸ்லைடு.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS பாணிகளுடன் ஒரு வெற்று A4 பக்கம்.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS பாணிகளுடன் ஒரு வெற்று A4 பக்கம்.</translation>
         </message>
         <message>
             <source>Home</source>

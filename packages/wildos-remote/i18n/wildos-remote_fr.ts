@@ -1433,8 +1433,8 @@
             <translation>Nom</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Portable Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Portable Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1964,8 +1964,8 @@
             <translation>Enregistrer dans mon trousseau de clés</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Votre trousseau de clés est verrouillé par votre mot de passe Wild OS : les mots de passe enregistrés ne sont lisibles que lorsque vous êtes connecté. Rien n'est enregistré avant que Windows l'accepte.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Votre trousseau de clés est verrouillé par votre mot de passe Loomra OS : les mots de passe enregistrés ne sont lisibles que lorsque vous êtes connecté. Rien n'est enregistré avant que Windows l'accepte.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Enregistrer dans mon trousseau de clés</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Votre trousseau de clés est verrouillé par votre mot de passe Wild OS : les mots de passe enregistrés ne sont lisibles que lorsque vous êtes connecté. Rien n'est enregistré avant que le serveur l'accepte.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Votre trousseau de clés est verrouillé par votre mot de passe Loomra OS : les mots de passe enregistrés ne sont lisibles que lorsque vous êtes connecté. Rien n'est enregistré avant que le serveur l'accepte.</translation>
         </message>
         <message>
             <source>Cancel</source>

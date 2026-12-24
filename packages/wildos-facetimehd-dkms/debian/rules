@@ -2,7 +2,7 @@
 
 # facetimehd has had no release since 0.7.2 (2024); master carries the
 # fixes for kernel 7, firmware 5.60.0 and kernels started with debugfs=off,
-# as Wild OS's are. Pinned to that commit (20 Nov 2026) and checked.
+# as Loomra OS's are. Pinned to that commit (20 Nov 2026) and checked.
 COMMIT := 4159eef064e4170cbd94fd6c633cbd04bf589c4d
 VERSION := 0.7.2+4159eef
 TARBALL := facetimehd-4159eef.tar.gz

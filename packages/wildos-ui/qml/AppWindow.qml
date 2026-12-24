@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Window
 
-// A Wild OS app window that draws its own title bar: frameless, the glass
+// A Loomra OS app window that draws its own title bar: frameless, the glass
 // sheet with its 14px corners and 1px edge, the compositor's shadow and
 // blur through WindowFrame, and resize grips. Put a TitleBar at the top of
 // the content; it moves the window and its buttons act on it.

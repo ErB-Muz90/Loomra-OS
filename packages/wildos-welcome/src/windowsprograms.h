@@ -12,16 +12,16 @@
  * hive (with WOW6432Node, for 32-bit programs) and of the person's own
  * NTUSER.DAT, read with hivex, plus the folders in Program Files for
  * anything the registry does not list. Each program is matched against the
- * App Bridge's list (alternatives.json) and Wild OS's additions
+ * App Bridge's list (alternatives.json) and Loomra OS's additions
  * (windows-programs.json) and put in one of these kinds:
  *
- *   desktop      runs on the Wild OS desktop: its Store replacement, or
+ *   desktop      runs on the Loomra OS desktop: its Store replacement, or
  *                its own Windows installer, fetched fresh, through the App
  *                Bridge's Windows app support
  *   windows      needs Windows mode, the background tier with a real copy
  *                of Windows, which needs the person's own licence
- *   unsupported  cannot run on Wild OS, with the App Bridge's reason
- *   unknown      not on either list, so Wild OS has not tried it
+ *   unsupported  cannot run on Loomra OS, with the App Bridge's reason
+ *   unknown      not on either list, so Loomra OS has not tried it
  *
  * Nothing is fetched or installed here: plan() hands the ticked programs to
  * the account's own background job (Background::runPrograms).

@@ -115,8 +115,8 @@
             <translation>Покренути %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ова пречица покреће програм који није дошао уз Wild OS ни Store. Покрените је само ако знате одакле потиче.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ова пречица покреће програм који није дошао уз Loomra OS ни Store. Покрените је само ако знате одакле потиче.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 је направљен за други тип процесора, па не може да ради на овом рачунару. Преузмите верзију означену као x86_64 или amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Ово је програм који није дошао уз Wild OS ни Store и ништа га није проверило. Може да отвори и измени било коју вашу датотеку. Покрените га само ако верујете одакле потиче.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Ово је програм који није дошао уз Loomra OS ни Store и ништа га није проверило. Може да отвори и измени било коју вашу датотеку. Покрените га само ако верујете одакле потиче.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>прављење фасцикле</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS није могао да отвори ово.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS није могао да отвори ово.</translation>
         </message>
     </context>
     <context>
@@ -625,12 +625,12 @@
             <translation>Унесите куда пречица треба да води.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не може да пронађе „%1“. Проверите правопис и покушајте поново.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не може да пронађе „%1“. Проверите правопис и покушајте поново.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>То није место које Wild OS познаје. Унесите фасциклу или датотеку као што је ~/Documents или веб адресу.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>То није место које Loomra OS познаје. Унесите фасциклу или датотеку као што је ~/Documents или веб адресу.</translation>
         </message>
         <message>
             <source>make a file</source>

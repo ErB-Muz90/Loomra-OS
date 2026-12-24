@@ -1,7 +1,7 @@
 Source: wildos-helpers
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -21,7 +21,7 @@ Replaces:
 Breaks:
  wildos-settings (<< 0.1.115),
  wildos-branding (<< 0.1.128),
-Description: Wild OS background helpers
+Description: Loomra OS background helpers
  The small programs behind Advanced protection's USB lock and session
  options, finishing lid and power button shutdowns, the camera and
  microphone lights on the taskbar, and the offer to get the PC ready for

@@ -85,7 +85,7 @@ SAFE_RESTART_WAIT = 300
 SHUTDOWN_JOIN = 10
 SWITCHED_OFF = "switched off"
 # The task a retry of the tune stage runs setup.ps1 from again.
-RERUN_TASK = "Wild OS setup again"
+RERUN_TASK = "Loomra OS setup again"
 # setup.ps1's steps, in order (guest/setup.ps1), for the "tune" stage.
 GUEST_STEPS = ["guest-tools", "shared-folder", "wild-guest", "remote-desktop", "account", "tuning", "updates",
                "known-folders", "office-policies", "startup-trim", "opengl", "theme", "ready-task"]
@@ -120,7 +120,7 @@ foreach ($p in $running) {
 }
 """
 
-TOOL_AGENT = "wildos-winmode (+https://wildos.io)"
+TOOL_AGENT = "wildos-winmode (+https://github.com/ErB-Muz90/Loomra-OS)"
 VIRTIO_BASE = "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads"
 # Microsoft's published generic installation key for Pro: installs Pro but
 # never activates. Every setup installs with it, so Windows is always Pro,
@@ -216,7 +216,7 @@ def secure_boot_vars():
         return path
     try:
         subprocess.run(["virt-fw-vars", "--input", "/usr/share/OVMF/OVMF_VARS_4M.fd", "--output", path + ".new",
-                        "--enroll-generate", "Wild OS Windows mode", "--microsoft-kek", "all", "--sb"],
+                        "--enroll-generate", "Loomra OS Windows mode", "--microsoft-kek", "all", "--sb"],
                        check=True, capture_output=True, timeout=60)
     except (OSError, subprocess.SubprocessError) as e:
         log("couldn't make firmware settings with the 2023 certificates:", e)
@@ -683,7 +683,7 @@ def stage_title(stage, licence, own=False):
     source = licence.get("source")
     if source == "existing":
         return {"media": "Get the drivers Windows needs", "install": "Start your Windows in Windows mode",
-                "tune": "Connect your Windows to Wild OS"}.get(stage, "")
+                "tune": "Connect your Windows to Loomra OS"}.get(stage, "")
     return {
         "media": "Copy Windows 11 from your file" if own else "Download Windows 11 from Microsoft",
         "install": "Install Windows",
@@ -836,10 +836,10 @@ class Setup:
         if not found:
             return "That Windows isn't on this PC any more."
         if found["edition"] not in ("Professional", "ProfessionalWorkstation", "Enterprise", "Education"):
-            return "This Windows is Windows Home, which can't show its apps on Wild OS. Windows Pro can."
+            return "This Windows is Windows Home, which can't show its apps on Loomra OS. Windows Pro can."
         if found["hibernated"]:
             return ("This Windows was hibernated or shut down with Fast Startup, so some of it is still in a "
-                    "memory image. Start it, choose Restart, and come back to Wild OS from there.")
+                    "memory image. Start it, choose Restart, and come back to Loomra OS from there.")
         account = ask.get("account") or ""
         if account not in found["accounts"]:
             return "That account isn't one of this Windows' accounts."
@@ -866,7 +866,7 @@ class Setup:
                   licence={"source": "existing", "edition": "pro"}, iso=None, terms={"at": int(time.time())},
                   background=bool(request.get("background")), stages={}, done=[], problem=None, failed=None,
                   paused=False)
-        # The partition goes back to Wild OS whenever Windows is off, so it
+        # The partition goes back to Loomra OS whenever Windows is off, so it
         # shuts down when no Windows app is open rather than staying paused.
         self.svc.state["when_idle"] = "shutdown"
         self.svc.save_state()
@@ -913,7 +913,7 @@ class Setup:
         if request.get("existing"):
             return self.start_existing(request, owner_uid)
         # The answer file skips Windows' own licence screen, and the Office
-        # Deployment Tool's, so the terms are accepted in Wild OS instead and
+        # Deployment Tool's, so the terms are accepted in Loomra OS instead and
         # kept with the setup they were accepted for.
         terms = request.get("terms") if isinstance(request.get("terms"), dict) else {}
         o = request.get("options") or {}
@@ -1444,7 +1444,7 @@ class Setup:
 
     def runtime(self):
         """The virtual PC (QEMU, libvirt, wildos-rdp) is its own package, which
-        the Wild OS image leaves out so that people who never set up Windows
+        the Loomra OS image leaves out so that people who never set up Windows
         mode never download it."""
         if runtime_installed():
             return
@@ -1482,7 +1482,7 @@ class Setup:
         if p.returncode != 0:
             log_apt("apt-get install", p)
             if apt_locked(p):
-                raise Problem("download", "Wild OS is installing updates. Try again when they've finished.")
+                raise Problem("download", "Loomra OS is installing updates. Try again when they've finished.")
             if dpkg_interrupted(p):
                 raise Problem("failed", "An earlier software install on this PC was left half done, and Windows mode "
                                         "couldn't finish it. Send it with Report a problem so we can put it right.",
@@ -2025,7 +2025,7 @@ class Setup:
             virsh.run("managedsave-remove", domain, check=False)
             st = "shut off"
         if st in ("shut off", "saved") and self.existing():
-            # Windows' partition is taken from Wild OS just before Windows
+            # Windows' partition is taken from Loomra OS just before Windows
             # starts, so that what is using it can be named.
             existing.attach(self.existing())
         if st in ("", "shut off"):
@@ -2077,7 +2077,7 @@ class Setup:
         with open(os.path.join(work, "autounattend.xml"), "w", encoding="utf-8") as f:
             f.write(render("autounattend.xml.in", {
                 "LANG": lang, "INPUT_LOCALE": keyboard, "TIMEZONE": xml_escape(tz), "COMPUTER_NAME": computer,
-                "ACCOUNT": self.cfg["account"], "PASSWORD": xml_escape(pw), "PRODUCT_KEY": key, "FULL_NAME": "Wild OS"}))
+                "ACCOUNT": self.cfg["account"], "PASSWORD": xml_escape(pw), "PRODUCT_KEY": key, "FULL_NAME": "Loomra OS"}))
         return lang
 
     def payload_files(self, work, account, lang):
@@ -2134,7 +2134,7 @@ class Setup:
         shape = cpus.everything() if installing else cpus.current_plan()
         with open("/proc/cpuinfo") as f:
             cpu_off = "svm" if re.search(r"\bsvm\b", f.read()) else "vmx"
-        vendor = _read("/sys/class/dmi/id/sys_vendor") or "Wild OS"
+        vendor = _read("/sys/class/dmi/id/sys_vendor") or "Loomra OS"
         product = _read("/sys/class/dmi/id/product_name") or "Windows mode"
         msdm = os.path.join(SECRETS, "msdm.bin")
         # libvirt attaches the licence table itself, so it also lets QEMU read
@@ -2282,14 +2282,14 @@ class Setup:
     def allow_blank_sign_in(self, domain):
         """Remote Desktop refuses an account with no password unless
         LimitBlankPasswordUse is off. A task at each start turns it off only
-        inside Wild OS (a virtio device is there) and back on when the PC
+        inside Loomra OS (a virtio device is there) and back on when the PC
         starts this Windows itself, so nothing else on a network can sign
         in to the account."""
         code, out, err = qga.powershell(domain, BLANK_SIGN_IN, 120)
         if code != 0 or "ready" not in out:
             log("allowing the account's blank password:", (err or out).strip()[-300:])
             raise Problem("failed", "Windows mode couldn't set up signing in to your account. Try again.")
-        log("blank password sign-in allowed inside Wild OS only")
+        log("blank password sign-in allowed inside Loomra OS only")
 
     # activate
     def step_activate(self):
@@ -2469,7 +2469,7 @@ class Setup:
                 self.save(licence=lic)
                 if lic["edition"] == "home":
                     # Windows 11 Home has no Remote Desktop host (brief 2.2).
-                    raise Problem("home", "This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.",
+                    raise Problem("home", "This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.",
                                   retry=False)
                 break
             stage = self._guest_json(r"C:\ProgramData\WildOS\stage.json")
@@ -2504,7 +2504,7 @@ class Setup:
         if name not in OPTIONAL_GUEST_STEPS or name in skipped or self.existing():
             raise Problem("failed", STEP_STALLED, detail=f"Stalled at: {name}")
         code, out, err = qga.powershell(domain, STOP_GUEST_SETUP + rf"""
-Set-Content -Encoding UTF8 -Path 'C:\ProgramData\WildOS\done-{name}' -Value 'skipped by Wild OS: it stalled'
+Set-Content -Encoding UTF8 -Path 'C:\ProgramData\WildOS\done-{name}' -Value 'skipped by Loomra OS: it stalled'
 'skipped'
 """, 120)
         if code != 0 or "skipped" not in out:
@@ -2676,10 +2676,10 @@ function Set-Letter($guid, $letter) {
 
 BLANK_SIGN_IN = r"""$ErrorActionPreference = 'Stop'
 $script = @'
-# Wild OS Windows mode signs in to this PC's account, which has no password,
-# over Remote Desktop from Wild OS. Windows allows that only with
+# Loomra OS Windows mode signs in to this PC's account, which has no password,
+# over Remote Desktop from Loomra OS. Windows allows that only with
 # LimitBlankPasswordUse off, so it is off only while Windows runs inside
-# Wild OS, where a virtio device is present, and on otherwise.
+# Loomra OS, where a virtio device is present, and on otherwise.
 $vm = @(Get-CimInstance Win32_PnPEntity -Filter "PNPDeviceID LIKE 'PCI\\VEN_1AF4%'").Count -gt 0
 Set-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\Lsa -Name LimitBlankPasswordUse -Value ([int](-not $vm)) -Type DWord
 '@
@@ -2687,7 +2687,7 @@ New-Item -ItemType Directory -Force C:\ProgramData\WildOS | Out-Null
 Set-Content -Path C:\ProgramData\WildOS\blank-sign-in.ps1 -Value $script -Encoding UTF8
 $a = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument '-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\ProgramData\WildOS\blank-sign-in.ps1'
 $t = New-ScheduledTaskTrigger -AtStartup
-Register-ScheduledTask -TaskName 'Wild OS Windows mode sign-in' -Action $a -Trigger $t -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
+Register-ScheduledTask -TaskName 'Loomra OS Windows mode sign-in' -Action $a -Trigger $t -User 'SYSTEM' -RunLevel Highest -Force | Out-Null
 & powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\ProgramData\WildOS\blank-sign-in.ps1
 if ((Get-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\Lsa).LimitBlankPasswordUse -ne 0) { throw 'no virtio device found' }
 'ready'

@@ -1433,8 +1433,8 @@
             <translation>Име</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS лаптоп</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS лаптоп</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Сачувај у мом привеску кључева</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Ваш привезак кључева је закључан вашом лозинком за Wild OS, па се сачуване лозинке могу прочитати само док сте пријављени. Ништа се не чува док Windows не прихвати податке.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Ваш привезак кључева је закључан вашом лозинком за Loomra OS, па се сачуване лозинке могу прочитати само док сте пријављени. Ништа се не чува док Windows не прихвати податке.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Сачувај у мом привеску кључева</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Ваш привезак кључева је закључан вашом лозинком за Wild OS, па се сачуване лозинке могу прочитати само док сте пријављени. Ништа се не чува док сервер не прихвати податке.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Ваш привезак кључева је закључан вашом лозинком за Loomra OS, па се сачуване лозинке могу прочитати само док сте пријављени. Ништа се не чува док сервер не прихвати податке.</translation>
         </message>
         <message>
             <source>Cancel</source>

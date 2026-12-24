@@ -9,7 +9,7 @@ FLAG=/etc/wildos/vpn-kill-switch
 case "${1:-}" in
     on)
         mkdir -p "$(dirname "$FLAG")"
-        echo "# Written by Wild OS Settings: the VPN kill switch is on." > "$FLAG"
+        echo "# Written by Loomra OS Settings: the VPN kill switch is on." > "$FLAG"
         ;;
     off)
         rm -f "$FLAG"

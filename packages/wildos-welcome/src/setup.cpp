@@ -170,7 +170,7 @@ void Setup::setAccent(const QColor &colour)
 {
     // The same two steps as Settings > Personalisation > Colours: the tool
     // recolours selections and title bars and tells running apps, then the
-    // key Wild OS widgets read is written after it so the tool's own write
+    // key Loomra OS widgets read is written after it so the tool's own write
     // of kdeglobals cannot undo it.
     const auto writeKey = [colour] {
         KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));

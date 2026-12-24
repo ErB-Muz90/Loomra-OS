@@ -115,8 +115,8 @@
             <translation>Želite zagnati %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ta bližnjica zažene program, ki ni prišel s sistemom Wild OS ali iz aplikacije Store. Zaženite jo samo, če veste, od kod izvira.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ta bližnjica zažene program, ki ni prišel s sistemom Loomra OS ali iz aplikacije Store. Zaženite jo samo, če veste, od kod izvira.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 je narejen za drugo vrsto procesorja, zato ne more delovati v tem računalniku. Namesto tega prenesite različico, označeno z x86_64 ali amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>To je program, ki ni prišel s sistemom Wild OS ali iz aplikacije Store, in nihče ga ni preveril. Lahko odpre in spremeni katero koli vašo datoteko. Zaženite ga samo, če zaupate viru, od koder izvira.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>To je program, ki ni prišel s sistemom Loomra OS ali iz aplikacije Store, in nihče ga ni preveril. Lahko odpre in spremeni katero koli vašo datoteko. Zaženite ga samo, če zaupate viru, od koder izvira.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>ustvarjanje mape</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS tega ni mogel odpreti.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS tega ni mogel odpreti.</translation>
         </message>
     </context>
     <context>
@@ -628,12 +628,12 @@
             <translation>Vnesite, kam naj kaže bližnjica.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ne najde „%1“. Preverite črkovanje in poskusite znova.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ne najde „%1“. Preverite črkovanje in poskusite znova.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>To ni mesto, ki ga Wild OS pozna. Vnesite mapo ali datoteko, na primer ~/Documents, ali spletni naslov.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>To ni mesto, ki ga Loomra OS pozna. Vnesite mapo ali datoteko, na primer ~/Documents, ali spletni naslov.</translation>
         </message>
         <message>
             <source>make a file</source>

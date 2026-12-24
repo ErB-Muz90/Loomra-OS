@@ -8,7 +8,7 @@
 // started by a program that was, kept the old formats until the next
 // sign-in. This reads the file as it is now.
 //
-// WildOS.UI's RegionFormat singleton uses this for QML. Wild OS's C++ apps
+// WildOS.UI's RegionFormat singleton uses this for QML. Loomra OS's C++ apps
 // cannot link a QML plugin, so each one that needs it carries a copy of
 // this file beside clockformat.h. packages/wildos-ui/src/regionlocale.h is
 // the one to edit; tools/check-deps.sh fails if a copy differs from it.

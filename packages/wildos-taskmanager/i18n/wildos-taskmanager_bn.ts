@@ -116,8 +116,8 @@
             <translation>নাম দেখে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS “%1” খুঁজে পাচ্ছে না। নাম দেখে আবার চেষ্টা করুন।</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS “%1” খুঁজে পাচ্ছে না। নাম দেখে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS ডেস্কটপ</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS ডেস্কটপ</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>ব্যাকগ্রাউন্ড প্রসেস</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS প্রসেস</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS প্রসেস</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>“%1” মেলে এমন কিছু চলছে না।</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS চলার জন্য এটি ব্যবহার করে। এটি শেষ করলে রিস্টার্ট না করা পর্যন্ত সিস্টেমের একটি অংশ কাজ করা বন্ধ করতে পারে।</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS চলার জন্য এটি ব্যবহার করে। এটি শেষ করলে রিস্টার্ট না করা পর্যন্ত সিস্টেমের একটি অংশ কাজ করা বন্ধ করতে পারে।</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>নতুন কাজ তৈরি করুন</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>একটি প্রোগ্রামের নাম টাইপ করুন, Wild OS সেটি আপনার জন্য খুলবে।</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>একটি প্রোগ্রামের নাম টাইপ করুন, Loomra OS সেটি আপনার জন্য খুলবে।</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>সিস্টেম মনিটর পরিষেবা</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS ডেস্কটপ</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS ডেস্কটপ</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>সিস্টেম</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>এই পরিষেবা বদলাতে Wild OS-এর অ্যাডমিনিস্ট্রেটরের অনুমতি লাগে।</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>এই পরিষেবা বদলাতে Loomra OS-এর অ্যাডমিনিস্ট্রেটরের অনুমতি লাগে।</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>“%1” মেলে এমন কোনো পরিষেবা নেই।</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS পরিষেবার তালিকা পড়তে পারেনি।</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS পরিষেবার তালিকা পড়তে পারেনি।</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>সংখ্যা ও গ্রাফ কত ঘন ঘন বদলায়</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Wild OS প্রসেস দেখান</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Loomra OS প্রসেস দেখান</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>“%1” মেলে এমন কোনো স্টার্টআপ অ্যাপ নেই।</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>সাইন ইন করলে কোনো অ্যাপ চালু হয় না। Wild OS-এর সঙ্গে চালু হওয়ার জন্য সেট করা অ্যাপ এখানে দেখা যায়।</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>সাইন ইন করলে কোনো অ্যাপ চালু হয় না। Loomra OS-এর সঙ্গে চালু হওয়ার জন্য সেট করা অ্যাপ এখানে দেখা যায়।</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>ডিস্ক (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>ডিস্ক (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>না</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Wild OS-এ খুলুন</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Loomra OS-এ খুলুন</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>সিস্টেম</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Wild OS-এর নিজের কোর আর ড্রাইভার</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Loomra OS-এর নিজের কোর আর ড্রাইভার</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

@@ -104,7 +104,7 @@ def run(args, what):
     try:
         done = subprocess.run(args, capture_output=True, text=True, timeout=600)
     except FileNotFoundError:
-        raise Refused(f"Wild OS is missing {what}, which this needs.")
+        raise Refused(f"Loomra OS is missing {what}, which this needs.")
     except subprocess.TimeoutExpired:
         raise Refused("This file took too long to clean.")
     return done
@@ -227,7 +227,7 @@ def clean_audio(src, dest, choices):
         import mutagen
         from mutagen.id3 import ID3, ID3NoHeaderError
     except ImportError:
-        raise Refused("Wild OS is missing mutagen, which this needs.")
+        raise Refused("Loomra OS is missing mutagen, which this needs.")
     shutil.copyfile(src, dest)
     ext = dest.rsplit(".", 1)[-1].lower()
     try:
@@ -396,7 +396,7 @@ MEDIA = re.compile(r"^(word/media|xl/media|ppt/media|docProps|Pictures|Thumbnail
 
 def clean_office(src, dest, choices, odf):
     if not zipfile.is_zipfile(src):
-        raise Refused("This document is password protected or isn't in a format Wild OS can change.")
+        raise Refused("This document is password protected or isn't in a format Loomra OS can change.")
     work = tempfile.mkdtemp(prefix="remove-details-")
     left = set()
     checked = {}
@@ -471,7 +471,7 @@ def clean(path, choices):
         raise Refused("This file is no longer there.")
     kind = kind_of(path)
     if kind is None:
-        raise Refused("Wild OS can't remove details from this kind of file.")
+        raise Refused("Loomra OS can't remove details from this kind of file.")
     dest = copy_name(path)
     folder = os.path.dirname(dest) or "."
     if not os.access(folder, os.W_OK):

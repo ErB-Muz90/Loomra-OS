@@ -67,8 +67,8 @@
             <translation>タイトルを入力できる、空のワイド画面のスライドです。</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS のスタイルが設定された空の A4 ページです。</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS のスタイルが設定された空の A4 ページです。</translation>
         </message>
         <message>
             <source>Home</source>

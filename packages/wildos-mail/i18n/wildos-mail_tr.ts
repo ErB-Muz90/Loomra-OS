@@ -104,8 +104,8 @@
             <translation>Oturum açmanız bekleniyor</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google'ın sayfası Evolution'ı belirtir: Wild OS Posta'nın üzerine kurulduğu posta motoru budur. Posta, postanızı ve takviminizi ister ve erişimini Google hesabınızdan geri alabilirsiniz.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google'ın sayfası Evolution'ı belirtir: Loomra OS Posta'nın üzerine kurulduğu posta motoru budur. Posta, postanızı ve takviminizi ister ve erişimini Google hesabınızdan geri alabilirsiniz.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Microsoft'un oturum açma sayfasını tarayıcınızda açtık. Orada oturum açın, erişime izin verin, sonra buraya dönün.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Posta, postanızı, takvimlerinizi, kişilerinizi ve görevlerinizi ister. Wild OS parolanızı asla görmez ve Posta'nın erişimini Microsoft hesabınızdan geri alabilirsiniz.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Posta, postanızı, takvimlerinizi, kişilerinizi ve görevlerinizi ister. Loomra OS parolanızı asla görmez ve Posta'nın erişimini Microsoft hesabınızdan geri alabilirsiniz.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Bunu %1 adresinden anlayamadık, bu yüzden birini seçin. Tanıdığımız adreslerde bu adım atlanır ve doğrudan oturum açmaya geçilir.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Sağlayıcınızın kendi sayfasında, güvenli bir pencerede oturum açarsınız, bu yüzden Wild OS parolanızı hiçbir zaman görmez. Erişimi istediğiniz zaman kaldırabilirsiniz.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Sağlayıcınızın kendi sayfasında, güvenli bir pencerede oturum açarsınız, bu yüzden Loomra OS parolanızı hiçbir zaman görmez. Erişimi istediğiniz zaman kaldırabilirsiniz.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Google'ın oturum açma sayfasını tarayıcınızda açtık. Orada oturum açın, takvimlerinize ve kişilerinize erişime izin verin, sonra buraya dönün.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Google adresiniz. Oturum açmak için Google'ın kendi sayfası tarayıcınızda açılır; Wild OS parolanızı asla görmez.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Google adresiniz. Oturum açmak için Google'ın kendi sayfası tarayıcınızda açılır; Loomra OS parolanızı asla görmez.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>Posta bu hesabı başlatamadı. Posta'yı kapatıp yeniden açın.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS Posta parolanızı yeniden istiyor.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS Posta parolanızı yeniden istiyor.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>Giden Kutusu'na kaydedildi. Yeniden çevrimiçi olduğunuzda gider.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Postanızı Wild OS'a getirin</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Postanızı Loomra OS'a getirin</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ Gönderilme: %3
             <translation>Her hesap için imzalar ve yeni iletilerin nasıl başlayacağı</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Postaları, kişileri ve takvimleri Wild OS'a alın ya da Wild OS'tan çıkarın</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Postaları, kişileri ve takvimleri Loomra OS'a alın ya da Loomra OS'tan çıkarın</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ Gönderilme: %3
             <translation>Tema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Posta, Wild OS ne kullanırsa kullansın açık ya da koyu kalabilir.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Posta, Loomra OS ne kullanırsa kullansın açık ya da koyu kalabilir.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Wild OS'u izle</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Loomra OS'u izle</translation>
         </message>
         <message>
             <source>Light</source>

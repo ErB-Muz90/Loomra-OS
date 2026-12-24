@@ -96,16 +96,16 @@
             <translation>แตะที่คีย์ความปลอดภัยของคุณ</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS ตรวจสอบรหัสผ่านไม่ได้ในขณะนี้ เลือก ใช่ เพื่อลองอีกครั้ง</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS ตรวจสอบรหัสผ่านไม่ได้ในขณะนี้ เลือก ใช่ เพื่อลองอีกครั้ง</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>คำขอนี้อนุมัติไม่ได้อีกแล้ว ไม่ว่ารหัสผ่านจะเป็นอะไร เลือก ไม่ แล้วลองอีกครั้งในแอปที่ขอ</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS ตรวจสอบรหัสผ่านนั้นไม่ได้ จึงไม่นับว่าผิด ลองอีกครั้ง</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS ตรวจสอบรหัสผ่านนั้นไม่ได้ จึงไม่นับว่าผิด ลองอีกครั้ง</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>นี่เป็นแอป 32 บิต และการป้องกันระดับเข้มงวดและสูงสุดปิดแอป 32 บิตไว้ หากต้องการใช้ ให้เลือกการป้องกันระดับมาตรฐานใน การตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย ก่อน</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 เป็นแอป 32 บิต และ Wild OS ปิดแอปประเภทนี้ไว้เพื่อความปลอดภัย การเปิดจะทำให้แอปทำงานได้ แต่เพิ่มส่วนหนึ่งของระบบที่เคยมีช่องโหว่ด้านความปลอดภัยร้ายแรง ต้องเริ่มระบบใหม่</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 เป็นแอป 32 บิต และ Loomra OS ปิดแอปประเภทนี้ไว้เพื่อความปลอดภัย การเปิดจะทำให้แอปทำงานได้ แต่เพิ่มส่วนหนึ่งของระบบที่เคยมีช่องโหว่ด้านความปลอดภัยร้ายแรง ต้องเริ่มระบบใหม่</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>นี่เป็นแอป 32 บิต และ Wild OS ปิดแอปประเภทนี้ไว้เพื่อความปลอดภัย การเปิดจะทำให้แอปทำงานได้ แต่เพิ่มส่วนหนึ่งของระบบที่เคยมีช่องโหว่ด้านความปลอดภัยร้ายแรง ต้องเริ่มระบบใหม่</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>นี่เป็นแอป 32 บิต และ Loomra OS ปิดแอปประเภทนี้ไว้เพื่อความปลอดภัย การเปิดจะทำให้แอปทำงานได้ แต่เพิ่มส่วนหนึ่งของระบบที่เคยมีช่องโหว่ด้านความปลอดภัยร้ายแรง ต้องเริ่มระบบใหม่</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 อาจไม่ทำงาน</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS ไม่พบไดรเวอร์สำหรับอุปกรณ์นี้</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS ไม่พบไดรเวอร์สำหรับอุปกรณ์นี้</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>ไม่สามารถตั้งค่า %1 ได้</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS ดาวน์โหลดไดรเวอร์ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่ จากนั้นถอดเครื่องพิมพ์แล้วเสียบกลับเข้าไปใหม่</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS ดาวน์โหลดไดรเวอร์ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่ จากนั้นถอดเครื่องพิมพ์แล้วเสียบกลับเข้าไปใหม่</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>ทั้งสองอย่างจะเริ่มทำงานหลังจากรีสตาร์ต แอปที่เปิดอยู่จะได้รับแจ้งให้บันทึกก่อน</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>เราพบว่าคุณติดตั้ง %1 แล้ว เกมจำนวนมากต้องใช้สองอย่างด้านล่างนี้ ซึ่ง Wild OS ปิดไว้เพื่อความปลอดภัย การเปิดใช้จะลดการป้องกันของคุณลงเล็กน้อย</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>เราพบว่าคุณติดตั้ง %1 แล้ว เกมจำนวนมากต้องใช้สองอย่างด้านล่างนี้ ซึ่ง Loomra OS ปิดไว้เพื่อความปลอดภัย การเปิดใช้จะลดการป้องกันของคุณลงเล็กน้อย</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>เกมจำนวนมากต้องใช้สองอย่างด้านล่างนี้ ซึ่ง Wild OS ปิดไว้เพื่อความปลอดภัย การเปิดใช้จะลดการป้องกันของคุณลงเล็กน้อย</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>เกมจำนวนมากต้องใช้สองอย่างด้านล่างนี้ ซึ่ง Loomra OS ปิดไว้เพื่อความปลอดภัย การเปิดใช้จะลดการป้องกันของคุณลงเล็กน้อย</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>ช่วยให้เกมออนไลน์ที่ใช้ Easy Anti-Cheat เริ่มทำงานได้ บางเกมต้องทำขั้นตอนในเฟิร์มแวร์ของพีซีด้วย ซึ่งการตั้งค่าจะแสดงให้คุณดู</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>การเปิดสิ่งเหล่านี้ต้องรีสตาร์ต Wild OS จะถามก่อนรีสตาร์ต คุณจึงทำงานที่ทำอยู่ให้เสร็จก่อนได้</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>การเปิดสิ่งเหล่านี้ต้องรีสตาร์ต Loomra OS จะถามก่อนรีสตาร์ต คุณจึงทำงานที่ทำอยู่ให้เสร็จก่อนได้</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>การเปิดสิ่งนี้ต้องรีสตาร์ต Wild OS จะถามก่อนรีสตาร์ต คุณจึงทำงานที่ทำอยู่ให้เสร็จก่อนได้</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>การเปิดสิ่งนี้ต้องรีสตาร์ต Loomra OS จะถามก่อนรีสตาร์ต คุณจึงทำงานที่ทำอยู่ให้เสร็จก่อนได้</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>คุณรอให้ตอบสนองหรือปิดแอปได้ หากปิด งานที่ยังไม่ได้บันทึกอาจสูญหาย</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>แอปทำงานอยู่บนคอมพิวเตอร์เครื่องอื่น Wild OS จึงทำได้เพียงรอให้ตอบสนอง</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>แอปทำงานอยู่บนคอมพิวเตอร์เครื่องอื่น Loomra OS จึงทำได้เพียงรอให้ตอบสนอง</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>ความปลอดภัยของ Wild OS</translation>
+            <source>Loomra OS security</source>
+            <translation>ความปลอดภัยของ Loomra OS</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>แอป</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>ตรวจสอบแล้ว: เป็นส่วนหนึ่งของ Wild OS</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>ตรวจสอบแล้ว: เป็นส่วนหนึ่งของ Loomra OS</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>ไม่สามารถเปิดสิ่งใดได้ ลองอีกครั้งใน การตั้งค่า &gt; เกม</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS จะเริ่มระบบใหม่เวลา %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่เวลา %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>เพื่ออัปเดตให้เสร็จ ตามเวลาที่คุณเลือก บันทึกงานของคุณก่อนถึงเวลานั้น</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS จะเริ่มระบบใหม่ใน %1 นาที</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่ใน %1 นาที</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>เริ่มระบบใหม่เพื่ออัปเดตให้เสร็จ</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS จะเริ่มระบบใหม่ใน 1 วินาที ตามเวลาที่คุณเลือก แอปและหน้าต่างของคุณจะเปิดอีกครั้งตามที่ทิ้งไว้</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่ใน 1 วินาที ตามเวลาที่คุณเลือก แอปและหน้าต่างของคุณจะเปิดอีกครั้งตามที่ทิ้งไว้</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS จะเริ่มระบบใหม่ใน %1 วินาที ตามเวลาที่คุณเลือก แอปและหน้าต่างของคุณจะเปิดอีกครั้งตามที่ทิ้งไว้</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่ใน %1 วินาที ตามเวลาที่คุณเลือก แอปและหน้าต่างของคุณจะเปิดอีกครั้งตามที่ทิ้งไว้</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>รีสตาร์ตเดี๋ยวนี้</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS จะเริ่มระบบใหม่ใน 1 วินาที เนื่องจากไม่มีใครใช้พีซี แอปที่มีงานที่ยังไม่ได้บันทึกจะขอให้บันทึกก่อน</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่ใน 1 วินาที เนื่องจากไม่มีใครใช้พีซี แอปที่มีงานที่ยังไม่ได้บันทึกจะขอให้บันทึกก่อน</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS จะเริ่มระบบใหม่ใน %1 วินาที เนื่องจากไม่มีใครใช้พีซี แอปที่มีงานที่ยังไม่ได้บันทึกจะขอให้บันทึกก่อน</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS จะเริ่มระบบใหม่ใน %1 วินาที เนื่องจากไม่มีใครใช้พีซี แอปที่มีงานที่ยังไม่ได้บันทึกจะขอให้บันทึกก่อน</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>คำขอนี้ไม่ได้เป็นส่วนหนึ่งของ Wild OS</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>คำขอนี้ไม่ได้เป็นส่วนหนึ่งของ Loomra OS</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>โปรแกรมนี้ไม่ได้เป็นส่วนหนึ่งของ Wild OS</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>โปรแกรมนี้ไม่ได้เป็นส่วนหนึ่งของ Loomra OS</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>แอปนี้ไม่ได้เป็นส่วนหนึ่งของ Wild OS</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>แอปนี้ไม่ได้เป็นส่วนหนึ่งของ Loomra OS</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>สคริปต์นี้ไม่ได้เป็นส่วนหนึ่งของ Wild OS</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>สคริปต์นี้ไม่ได้เป็นส่วนหนึ่งของ Loomra OS</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>สคริปต์นี้ถูกเปลี่ยนแปลงหลังจากติดตั้ง</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>คำขอนี้มาจากภายนอก Wild OS</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>คำขอนี้มาจากภายนอก Loomra OS</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>โปรแกรมนี้มาจากภายนอก Wild OS</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>โปรแกรมนี้มาจากภายนอก Loomra OS</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>แอปนี้มาจากภายนอก Wild OS</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>แอปนี้มาจากภายนอก Loomra OS</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>สคริปต์นี้มาจากภายนอก Wild OS</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>สคริปต์นี้มาจากภายนอก Loomra OS</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>คำขอนี้มาจาก %1 ไม่ใช่จาก Wild OS</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>คำขอนี้มาจาก %1 ไม่ใช่จาก Loomra OS</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>โปรแกรมนี้มาจาก %1 ไม่ใช่จาก Wild OS</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>โปรแกรมนี้มาจาก %1 ไม่ใช่จาก Loomra OS</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>แอปนี้มาจาก %1 ไม่ใช่จาก Wild OS</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>แอปนี้มาจาก %1 ไม่ใช่จาก Loomra OS</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>สคริปต์นี้มาจาก %1 ไม่ใช่จาก Wild OS</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>สคริปต์นี้มาจาก %1 ไม่ใช่จาก Loomra OS</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>ต้องการยกเลิกการอัปเดตที่รอการเริ่มระบบใหม่</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>ต้องการอัปเกรด Wild OS เมื่อคอมพิวเตอร์เริ่มระบบใหม่ครั้งถัดไป</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>ต้องการอัปเกรด Loomra OS เมื่อคอมพิวเตอร์เริ่มระบบใหม่ครั้งถัดไป</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>ต้องการอัปเกรด Wild OS เป็นเวอร์ชันใหม่</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>ต้องการอัปเกรด Loomra OS เป็นเวอร์ชันใหม่</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>แอป Windows</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>ต้องการอนุญาตอุปกรณ์ USB ที่ Wild OS บล็อกไว้ จนกว่าคุณจะถอดออก</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>ต้องการอนุญาตอุปกรณ์ USB ที่ Loomra OS บล็อกไว้ จนกว่าคุณจะถอดออก</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>ต้องการเปลี่ยนวิธีที่คอมพิวเตอร์เครื่องนี้ตรวจสอบการอัปเดต</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>ต้องการเปลี่ยนวิธีที่ Wild OS ติดตั้งการอัปเดต</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>ต้องการเปลี่ยนวิธีที่ Loomra OS ติดตั้งการอัปเดต</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>%1 แม้ว่าแอปจะขอให้เลื่อนไว้</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS ไม่รู้จักคำขอนี้</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS ไม่รู้จักคำขอนี้</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>แอปนี้ถูกติดตั้งจากแหล่งแอปภายนอก</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>จะติดตั้งแพ็กเกจจากไฟล์ซึ่งมาจากภายนอก Wild OS และยังไม่มีใครตรวจสอบ</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>จะติดตั้งแพ็กเกจจากไฟล์ซึ่งมาจากภายนอก Loomra OS และยังไม่มีใครตรวจสอบ</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>ทำงานในโหมด Windows</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>แอป Windows ใช้กล้อง ไมโครโฟน และลำโพงชุดเดียวกับส่วนที่เหลือของ Wild OS ไฟข้างกล้องและไอคอนในถาดระบบจะแสดงเมื่อมีการใช้งาน</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>แอป Windows ใช้กล้อง ไมโครโฟน และลำโพงชุดเดียวกับส่วนที่เหลือของ Loomra OS ไฟข้างกล้องและไอคอนในถาดระบบจะแสดงเมื่อมีการใช้งาน</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>การปิด Windows จะปิดแอปเหล่านั้น และการเปลี่ยนแปลงที่ยังไม่ได้บันทึกจะสูญหาย บันทึกงานในแอปก่อน หรือบันทึกโหมด Windows ลงดิสก์แทน ซึ่งจะเก็บทุกอย่างตามที่เป็นอยู่</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>จะไม่มีสิ่งใดสูญหาย Wild OS เก็บทุกอย่างไว้ตามที่เป็นอยู่ รวมถึงการเปลี่ยนแปลงที่ยังไม่ได้บันทึก และเปิดอีกครั้งเมื่อคุณลงชื่อเข้าใช้ครั้งหน้า</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>จะไม่มีสิ่งใดสูญหาย Loomra OS เก็บทุกอย่างไว้ตามที่เป็นอยู่ รวมถึงการเปลี่ยนแปลงที่ยังไม่ได้บันทึก และเปิดอีกครั้งเมื่อคุณลงชื่อเข้าใช้ครั้งหน้า</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>จะไม่มีสิ่งใดสูญหาย Wild OS เก็บทุกอย่างไว้ตามที่เป็นอยู่ รวมถึงการเปลี่ยนแปลงที่ยังไม่ได้บันทึก และเปิดอีกครั้งเมื่อคุณเปิดเครื่องครั้งหน้า</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>จะไม่มีสิ่งใดสูญหาย Loomra OS เก็บทุกอย่างไว้ตามที่เป็นอยู่ รวมถึงการเปลี่ยนแปลงที่ยังไม่ได้บันทึก และเปิดอีกครั้งเมื่อคุณเปิดเครื่องครั้งหน้า</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>เปิด</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>หากคุณไม่เลือก Wild OS จะเก็บงานของคุณใน 1 วินาที</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>หากคุณไม่เลือก Loomra OS จะเก็บงานของคุณใน 1 วินาที</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>หากคุณไม่เลือก Wild OS จะเก็บงานของคุณใน %1 วินาที</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>หากคุณไม่เลือก Loomra OS จะเก็บงานของคุณใน %1 วินาที</translation>
         </message>
         <message>
             <source>Go back</source>

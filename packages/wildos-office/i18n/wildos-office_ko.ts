@@ -67,8 +67,8 @@
             <translation>제목을 넣을 수 있는 빈 와이드 슬라이드입니다.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Wild OS 스타일이 적용된 빈 A4 페이지입니다.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Loomra OS 스타일이 적용된 빈 A4 페이지입니다.</translation>
         </message>
         <message>
             <source>Home</source>

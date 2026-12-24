@@ -1,7 +1,7 @@
 #!/bin/sh
 # Gets the driver a printer needs from the internet the first time it is
 # plugged in or added, the way Windows Update does, so older printers that
-# do not print driverless still set themselves up. Wild OS ships no printer
+# do not print driverless still set themselves up. Loomra OS ships no printer
 # drivers; printer-drivers.tsv lists
 # every printer Debian's driver packages drive, by the maker and model the
 # printer reports, with the packages it needs.
@@ -23,7 +23,7 @@
 #                      when the download or install failed.
 #   install PPD-NAME   Gets the packages one driver in printer-catalogue.tsv
 #                      needs (Settings, when a printer is added by hand with
-#                      a driver Wild OS doesn't have yet). Same steps and
+#                      a driver Loomra OS doesn't have yet). Same steps and
 #                      exit codes as get.
 #
 # The HP LaserJet 1000, 1005, 1018, 1020, P1005 to P1008 and P1505 also need
@@ -189,7 +189,7 @@ get() {
     return 0
 }
 
-# Notifications for everyone signed in at the screen. Wild OS's session
+# Notifications for everyone signed in at the screen. Loomra OS's session
 # service (wildos-system-dialogs) words them in the language each person
 # chose and keeps one per printer, so "Setting up" turns into "ready"
 # rather than piling up. Without it they are in English, and ID files do
@@ -203,7 +203,7 @@ notify() {
         ;;
     failed)
         title="$name couldn't be set up"
-        body="Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in."
+        body="Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in."
         ;;
     ready)
         title="$name is ready"
@@ -228,7 +228,7 @@ notify() {
         idfile="$STATE/notice-$uid-$tag"
         id=$(cat "$idfile" 2>/dev/null)
         case $id in '' | *[!0-9]*) id=0 ;; esac
-        new=$(timeout 10 runuser -u "$user" -- env DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$uid/bus"             notify-send --app-name="Wild OS" --icon=printer --print-id --replace-id="$id" "$title" "$body" 2>/dev/null)
+        new=$(timeout 10 runuser -u "$user" -- env DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/$uid/bus"             notify-send --app-name="Loomra OS" --icon=printer --print-id --replace-id="$id" "$title" "$body" 2>/dev/null)
         case $new in '' | *[!0-9]*) ;; *) echo "$new" > "$idfile" ;; esac
     done
 }

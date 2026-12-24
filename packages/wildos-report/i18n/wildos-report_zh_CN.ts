@@ -308,8 +308,8 @@
             <translation>推荐的项目</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>打开 Wild OS 问题页面，并填好你的标题和描述。报告会保存到“下载”，可直接拖入。需要免费的 GitHub 账户。</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>打开 Loomra OS 问题页面，并填好你的标题和描述。报告会保存到“下载”，可直接拖入。需要免费的 GitHub 账户。</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>仅复制描述</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>只包含你的文字和 Wild OS 版本。不含日志或这台电脑的详细信息。</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>只包含你的文字和 Loomra OS 版本。不含日志或这台电脑的详细信息。</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>发生了什么？</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OS 的哪个部分？</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OS 的哪个部分？</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>关于这台电脑</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS 版本、电脑型号、显卡和内存</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS 版本、电脑型号、显卡和内存</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1、电脑型号、显卡和内存</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1、电脑型号、显卡和内存</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

@@ -16,15 +16,15 @@ built with device-mapper from three pieces:
 The partition table and every identifier in it are the real ones, so
 Windows' boot configuration finds its partition exactly as it does on the
 hardware. The EFI partition the virtual PC boots from is only a copy:
-nothing in the virtual PC can write to the real one, which Wild OS starts
+nothing in the virtual PC can write to the real one, which Loomra OS starts
 from on many PCs.
 
-Only one of Wild OS and Windows can have the partition open at a time.
+Only one of Loomra OS and Windows can have the partition open at a time.
 device-mapper claims the partition for itself, so while the virtual PC's
-disk exists the kernel refuses to mount it, and while Wild OS has it
+disk exists the kernel refuses to mount it, and while Loomra OS has it
 mounted the disk can't be put together. attach() takes the partition from
-Wild OS (unmounting it) and detach() gives it back once Windows has shut
-down. A Windows saved to disk would come back to a partition Wild OS or
+Loomra OS (unmounting it) and detach() gives it back once Windows has shut
+down. A Windows saved to disk would come back to a partition Loomra OS or
 the native Windows may have changed meanwhile, so this Windows is never
 saved, only paused and shut down (Service.save_ok).
 """
@@ -43,7 +43,7 @@ DIR = os.path.join(config.STATE_DIR, "existing")
 HEAD = os.path.join(DIR, "head.img")
 TAIL = os.path.join(DIR, "tail.img")
 DM_NAME = "wildos-windows-disk"
-# Where Wild OS had the partition mounted before Windows took it, for
+# Where Loomra OS had the partition mounted before Windows took it, for
 # give_back, which the libvirt hook runs in a process of its own. In /run:
 # after a restart the PC mounts it from fstab anyway.
 RELEASED = "/run/wildos-winmode-released.json"
@@ -58,7 +58,7 @@ ADOPT_DIR = "ProgramData/WildOS"
 
 
 class Busy(RuntimeError):
-    """Wild OS is using the Windows partition, so Windows can't have it."""
+    """Loomra OS is using the Windows partition, so Windows can't have it."""
 
 
 def log(*parts):
@@ -145,7 +145,7 @@ def microsoft_accounts(sam):
 
 
 class Mounted:
-    """The Windows partition's files: where Wild OS has it mounted already,
+    """The Windows partition's files: where Loomra OS has it mounted already,
     or mounted for the moment (read-only unless asked) and unmounted after."""
 
     def __init__(self, dev, write=False):
@@ -308,7 +308,7 @@ def esp_before(part):
 def fix_fallback_boot(image, part):
     """A fresh virtual PC has no boot entries, so it starts \\EFI\\BOOT\\
     BOOTX64.EFI from the first EFI partition it finds. On a PC that also
-    starts Wild OS that is often Wild OS's own loader; in the copy it is
+    starts Loomra OS that is often Loomra OS's own loader; in the copy it is
     Windows Boot Manager instead. The copy's partition table describes the
     whole disk, which Linux won't read from a file this short, so the EFI
     partition is found on the real disk and opened at the same place."""
@@ -369,7 +369,7 @@ def _unit_for(mp):
 
 
 def _mounts(dev):
-    """How Wild OS has the partition mounted: [{point, type, options}]."""
+    """How Loomra OS has the partition mounted: [{point, type, options}]."""
     dev = os.path.realpath(dev)
     out = []
     with open("/proc/self/mountinfo") as f:
@@ -384,7 +384,7 @@ def _mounts(dev):
 
 
 def release_from_host(dev):
-    """Unmounts the partition everywhere Wild OS has it. Returns how it was
+    """Unmounts the partition everywhere Loomra OS has it. Returns how it was
     mounted, for give_back. Busy, naming what is using it, if it can't."""
     points = _mounts(dev)
     for m in points:
@@ -395,7 +395,7 @@ def release_from_host(dev):
         if mp in mountpoints(dev):
             who = _holders(mp)
             raise Busy(("Windows can't start while " + ", ".join(who) + f" is using files in {mp}. Close it and try again.")
-                       if who else f"Windows can't start while Wild OS is using {mp}. Close anything open from it and try again.")
+                       if who else f"Windows can't start while Loomra OS is using {mp}. Close anything open from it and try again.")
     _release_elsewhere(dev)
     return points
 
@@ -458,7 +458,7 @@ def _remember_released(points):
 
 def attach(rec):
     """Puts the virtual PC's disk together from the partition recorded in
-    `rec` (state["existing"]). Wild OS gives the partition up first."""
+    `rec` (state["existing"]). Loomra OS gives the partition up first."""
     if attached():
         attach_drives(rec)
         return DISK
@@ -520,7 +520,7 @@ def drive_files(drive):
 
 def prepare_drive(drive, dev):
     """A disk of its own for one of Windows' other drives, which shares its
-    physical disk with Wild OS: a partition table made here, with that
+    physical disk with Loomra OS: a partition table made here, with that
     disk's ID and only this partition, at the same place and with the same
     ID, around the live partition. Windows sees nothing else on that disk."""
     part = partition_info(dev)
@@ -575,7 +575,7 @@ def attach_drive(drive):
 
 def detach(rec):
     """Takes the virtual PC's disk apart and gives the partition back to
-    Wild OS, mounted where it was. Only once Windows is off."""
+    Loomra OS, mounted where it was. Only once Windows is off."""
     ok = True
     for drive in rec.get("drives") or []:
         name = drive_dm(drive)
@@ -589,7 +589,7 @@ def detach(rec):
         if p.returncode != 0:
             log("couldn't take the virtual PC's disk apart:", p.stderr.strip())
             return False
-        log("Windows' partition is back with Wild OS")
+        log("Windows' partition is back with Loomra OS")
     if ok:
         give_back()
     return ok
@@ -616,7 +616,7 @@ def give_back():
     os.remove(RELEASED)
 
 
-ADOPT_PS1 = r"""# Wild OS Windows mode: starts setup inside Windows the first time it
+ADOPT_PS1 = r"""# Loomra OS Windows mode: starts setup inside Windows the first time it
 # starts in Windows mode's virtual PC. On this PC's own hardware there is no
 # QEMU disk and no setup disc, so it does nothing.
 if (-not (Get-CimInstance Win32_DiskDrive | Where-Object { $_.Model -match 'QEMU' })) { exit 0 }
@@ -657,7 +657,7 @@ def inject(dev):
                '"ErrorControl"=dword:00000000\n'
                f'"ImagePath"=str(2):"{_reg_escape(command)}"\n'
                '"ObjectName"="LocalSystem"\n'
-               '"DisplayName"="Wild OS Windows mode setup"\n')
+               '"DisplayName"="Loomra OS Windows mode setup"\n')
         with tempfile.NamedTemporaryFile("w", suffix=".reg", delete=False) as f:
             f.write(reg)
             path = f.name
@@ -671,7 +671,7 @@ def inject(dev):
 
 def forget(rec):
     """Windows mode no longer uses this Windows: the partition goes back to
-    Wild OS, the setup service comes out of Windows if it never ran, and
+    Loomra OS, the setup service comes out of Windows if it never ran, and
     the copies go. Windows itself is left as it is."""
     detach(rec)
     dev = by_partuuid(rec.get("partuuid", ""))
@@ -811,7 +811,7 @@ def hook(domain_name, op, cfg, state):
     together before the virtual PC starts by any route, and taken apart
     once it has stopped, giving the partition back. Not after a save to
     disk: that Windows' memory still expects the partition as it was, so
-    Wild OS must not mount it meanwhile."""
+    Loomra OS must not mount it meanwhile."""
     rec = state.get("existing")
     if domain_name != cfg["domain"] or not rec:
         return 0
@@ -823,7 +823,7 @@ def hook(domain_name, op, cfg, state):
             return 1
     elif op == "release":
         if os.path.exists(f"/var/lib/libvirt/qemu/save/{domain_name}.save"):
-            log("Windows was saved to disk: keeping its partition from Wild OS")
+            log("Windows was saved to disk: keeping its partition from Loomra OS")
             return 0
         detach(rec)
     return 0

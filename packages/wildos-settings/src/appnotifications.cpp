@@ -97,7 +97,7 @@ KService::Ptr appService(const QString &desktopEntry)
     if (!service || service->name().isEmpty()) {
         return {};
     }
-    // Hidden entries are left out, except the ones Wild OS makes so that a
+    // Hidden entries are left out, except the ones Loomra OS makes so that a
     // Flathub browser's notifications can be told apart (wildos-branding's
     // browser-notifications).
     if (service->noDisplay() && service->property<QString>(QStringLiteral("X-WildOS-NotificationAlias")).isEmpty()) {
@@ -157,7 +157,7 @@ void AppNotifications::reload()
         }
     }
 
-    // Flathub browsers, through the hidden entries Wild OS gives them
+    // Flathub browsers, through the hidden entries Loomra OS gives them
     // (wildos-branding's browser-notifications). Plasma never records a
     // hidden entry as an app it has heard from, so these are listed as
     // soon as the browser is installed.

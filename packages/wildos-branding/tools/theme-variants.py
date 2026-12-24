@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Builds a Plasma style for each theme's glass from the Wild OS one.
+"""Builds a Plasma style for each theme's glass from the Loomra OS one.
 
     python3 tools/theme-variants.py files/desktoptheme files/themes <desktoptheme dir>
 
 Start, the flyouts, tooltips and every Plasma popup are drawn from the
 frames in files/desktoptheme, whose glass is Dawn's. A theme with glass of its
 own names a Plasma style in its "desktopTheme" (wildos-overclock, ...); this
-writes that style as a copy of the Wild OS one with the glass recoloured, the
+writes that style as a copy of the Loomra OS one with the glass recoloured, the
 same way WildOS.UI's Style.tinted recolours the app surfaces: each channel
 scaled by the theme's share of the reference glass, the alpha moved by the
 difference. "wildos-light" is the light glass of the light artboards.
@@ -117,7 +117,7 @@ def build(source, dest, name, title, light, glass, taskbar, panel=None, solid=Fa
         shutil.rmtree(target)
     shutil.copytree(source, target)
     for svg in target.rglob("*.svg"):
-        # The task manager's frames are Plasma's own, which Wild OS does not
+        # The task manager's frames are Plasma's own, which Loomra OS does not
         # show; they keep their colours.
         if svg.name == "tasks.svg":
             continue
@@ -134,8 +134,8 @@ def main():
     source, themes, dest = (Path(p) for p in sys.argv[1:4])
     dest.mkdir(parents=True, exist_ok=True)
     styles = [
-        ("wildos", "Wild OS", False, DARK_REFERENCE, None, None),
-        ("wildos-light", "Wild OS Light", True, LIGHT_REFERENCE, None, None),
+        ("wildos", "Loomra OS", False, DARK_REFERENCE, None, None),
+        ("wildos-light", "Loomra OS Light", True, LIGHT_REFERENCE, None, None),
     ]
     named = {"wildos", "wildos-light"}
     for path in sorted(themes.glob("*.json")):
@@ -147,7 +147,7 @@ def main():
         glass = hex_colour(theme["glass"])
         taskbar = hex_colour(theme["taskbarGlass"]) if "taskbarGlass" in theme else None
         panel = hex_colour(theme["panelGlass"]) if "panelGlass" in theme else None
-        styles.append((name, "Wild OS " + theme["name"], light, glass, taskbar, panel))
+        styles.append((name, "Loomra OS " + theme["name"], light, glass, taskbar, panel))
         named.add(name)
 
     for name, title, light, glass, taskbar, panel in styles:

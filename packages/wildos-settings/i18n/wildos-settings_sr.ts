@@ -68,8 +68,8 @@
             <translation>Спецификације уређаја</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Спецификације система Wild OS</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Спецификације система Loomra OS</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>Верзија %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS је бесплатан и отвореног кода. Слободно га користите, делите и мењајте под условима његових лиценци.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS је бесплатан и отвореног кода. Слободно га користите, делите и мењајте под условима његових лиценци.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>Потражите помоћ</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Водичи за коришћење и поправку система Wild OS на help.wildos.io</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>Водичи за коришћење и поправку система Loomra OS на help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>Реците нам шта није у реду да би могло да се поправи</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Веб-сајт Wild OS</translation>
+            <source>Loomra OS website</source>
+            <translation>Веб-сајт Loomra OS</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS није могао да сачува показивач. Проверите да ли је на диску остало места.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS није могао да сачува показивач. Проверите да ли је на диску остало места.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Та датотека није показивач који Wild OS може да користи.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Та датотека није показивач који Loomra OS може да користи.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>Јачи текст на стаклу</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>Чврста подлога и светлији текст на траци задатака, у Старту, искачућим панелима и апликацијама система Wild OS</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>Чврста подлога и светлији текст на траци задатака, у Старту, искачућим панелима и апликацијама система Loomra OS</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>Ресетовати напредну заштиту?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>Све на овој страници се враћа на стање у којем долази Wild OS, а оно што сте овде променили се заборавља. Строга и максимална заштита поново укључују своје опције.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>Све на овој страници се враћа на стање у којем долази Loomra OS, а оно што сте овде променили се заборавља. Строга и максимална заштита поново укључују своје опције.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>Рачунар се није поново покренуо</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS је инсталиран у legacy BIOS режиму, који нема Secure Boot. Сам рачунар га подржава.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS је инсталиран у legacy BIOS режиму, који нема Secure Boot. Сам рачунар га подржава.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>Овај процесор је направљен пре него што је IOMMU постојао. Има га само новији процесор.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Wild OS га на овом рачунару држи искљученим јер се овај модел са њим укљученим не буди из стања спавања.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Loomra OS га на овом рачунару држи искљученим јер се овај модел са њим укљученим не буди из стања спавања.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1501,8 +1501,8 @@
             <translation>Овај рачунар не може да покреће игре са Easy Anti-Cheat</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>Wild OS би требало поново инсталирати да би се ове игре покретале</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>Loomra OS би требало поново инсталирати да би се ове игре покретале</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1513,16 +1513,16 @@
             <translation>Свих пет провера је прошло. Нема више ништа да се ради.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>При покретању се појављује плави екран MOK. Изаберите Enroll MOK и укуцајте свој код. Затим се Wild OS покреће као и обично.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>При покретању се појављује плави екран MOK. Изаберите Enroll MOK и укуцајте свој код. Затим се Loomra OS покреће као и обично.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>Недостаје му хардвер који је овим играма потребан. Ниједно подешавање то не може да промени.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>Ваш рачунар је дорастао томе. Wild OS је инсталиран на старији начин, назван legacy BIOS, а тај начин нема Secure Boot.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>Ваш рачунар је дорастао томе. Loomra OS је инсталиран на старији начин, назван legacy BIOS, а тај начин нема Secure Boot.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1565,20 +1565,20 @@
             <translation>У подешавањима фирмвера рачунара поставите режим покретања на %1 и искључите %2 или %3.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>Поново инсталирајте Wild OS са USB меморије, па се вратите на ову страницу.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>Поново инсталирајте Loomra OS са USB меморије, па се вратите на ову страницу.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Ништа друго у Wild OS-у ово не захтева. Само је за ове игре.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Ништа друго у Loomra OS-у ово не захтева. Само је за ове игре.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>Отвори Резервну копију</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>Ово је правило анти-чита, а не Wild OS-а. Све остало ради нормално, као и игре које користе други анти-чит или никакав.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>Ово је правило анти-чита, а не Loomra OS-а. Све остало ради нормално, као и игре које користе други анти-чит или никакав.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1633,16 +1633,16 @@
             <translation>Провера</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS поново проверава и јавља вам да ће се игре покренути.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS поново проверава и јавља вам да ће се игре покренути.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Wild OS ово ради редоследом који чува исправан екран. Рачунар ће се два пута поново покренути и после сваког пута вас враћа овде.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Loomra OS ово ради редоследом који чува исправан екран. Рачунар ће се два пута поново покренути и после сваког пута вас враћа овде.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Wild OS ово ради редоследом који чува исправан екран. Рачунар ће се једном поново покренути и после тога вас враћа овде.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Loomra OS ово ради редоследом који чува исправан екран. Рачунар ће се једном поново покренути и после тога вас враћа овде.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1673,12 +1673,12 @@
             <translation>Плави екран MOK</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Secure Boot учитава само драјвере којима верује. Wild OS може да потпише NVIDIA драјвер кључем направљеним за овај рачунар.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Secure Boot учитава само драјвере којима верује. Loomra OS може да потпише NVIDIA драјвер кључем направљеним за овај рачунар.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Secure Boot учитава само драјвере којима верује. Wild OS може да потпише драјвере направљене на овом рачунару кључем направљеним за њега.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Secure Boot учитава само драјвере којима верује. Loomra OS може да потпише драјвере направљене на овом рачунару кључем направљеним за њега.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1721,8 +1721,8 @@
             <translation>Запишите га или га фотографишите. Укуцаћете га на плавом екрану MOK, где се док куцате ништа не приказује.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>Ради једном. После поновног покретања Wild OS га заборавља.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>Ради једном. После поновног покретања Loomra OS га заборавља.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1757,32 +1757,32 @@
             <translation>Укуцајте свој код, %1, и притисните Enter. Док куцате, ништа се не приказује.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>Изаберите %1. Wild OS се затим покреће као и обично.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>Изаберите %1. Loomra OS се затим покреће као и обично.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>Користите тастере са стрелицама и Enter. Миш тамо не ради. Прво фотографишите ову страницу.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>Ако га пропустите, ништа се не квари. Wild OS се покреће нормално и можете поново да покушате одавде.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>Ако га пропустите, ништа се не квари. Loomra OS се покреће нормално и можете поново да покушате одавде.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>Поново покрени касније</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Овај рачунар има TPM 2.0 чип, али је искључен у фирмверу, екрану са подешавањима који долази пре Wild OS-а. Wild OS може да се поново покрене право у њега.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Овај рачунар има TPM 2.0 чип, али је искључен у фирмверу, екрану са подешавањима који долази пре Loomra OS-а. Loomra OS може да се поново покрене право у њега.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU је прекидач у фирмверу рачунара, екрану са подешавањима који долази пре Wild OS-а. Wild OS може да се поново покрене право у њега.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU је прекидач у фирмверу рачунара, екрану са подешавањима који долази пре Loomra OS-а. Loomra OS може да се поново покрене право у њега.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Secure Boot је прекидач у фирмверу рачунара, екрану са подешавањима који долази пре Wild OS-а. Wild OS може да се поново покрене право у њега.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Secure Boot је прекидач у фирмверу рачунара, екрану са подешавањима који долази пре Loomra OS-а. Loomra OS може да се поново покрене право у њега.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1913,8 +1913,8 @@
             <translation>Поново покрени у подешавања фирмвера</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>Ови драјвери нису потписани и нису дошли уз Wild OS. Игре са Easy Anti-Cheat се неће покренути док је било који од њих учитан.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>Ови драјвери нису потписани и нису дошли уз Loomra OS. Игре са Easy Anti-Cheat се неће покренути док је било који од њих учитан.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1945,8 +1945,8 @@
             <translation>Како уклонити</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS не може да их потпише уместо вас. Уклоните оне који вам нису потребни или затражите потписану верзију од онога ко их прави.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS не може да их потпише уместо вас. Уклоните оне који вам нису потребни или затражите потписану верзију од онога ко их прави.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1973,8 +1973,8 @@
             <translation>Затвори</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>Ако видите %1 или %2, и то поставите на %3. Wild OS-у је то потребно за покретање.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>Ако видите %1 или %2, и то поставите на %3. Loomra OS-у је то потребно за покретање.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2009,8 +2009,8 @@
             <translation>Подешено. Поново покрените рачунар да бисте завршили.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS спречава програме да гледају један други, а анти-чит мора да гледа игру. Ово дозвољава програму да гледа оне које је сам покренуо, као што то раде Debian и Ubuntu.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS спречава програме да гледају један други, а анти-чит мора да гледа игру. Ово дозвољава програму да гледа оне које је сам покренуо, као што то раде Debian и Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2021,12 +2021,12 @@
             <translation>Инсталирано од Epic-а, за сваку игру која га користи.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>Инсталирано, али ваш налог још нема дозволу да га користи. Wild OS то може да среди.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>Инсталирано, али ваш налог још нема дозволу да га користи. Loomra OS то може да среди.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>Игре ово инсталирају од Epic-а при првом покретању. Без тога се заустављају уз неочекивану грешку. Wild OS може сада да га инсталира.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>Игре ово инсталирају од Epic-а при првом покретању. Без тога се заустављају уз неочекивану грешку. Loomra OS може сада да га инсталира.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2045,8 +2045,8 @@
             <translation>Подешавања покретања</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>Wild OS ово подешава када се заврши све изнад.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>Loomra OS ово подешава када се заврши све изнад.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2061,24 +2061,24 @@
             <translation>Поново покрените рачунар да бисте завршили подешавање.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS може да промени ово подешавање уместо вас. Потребно је поновно покретање.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS може да промени ово подешавање уместо вас. Потребно је поновно покретање.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>Једна је сама услуга Easy Anti-Cheat, коју Wild OS може да инсталира уместо вас. Остале су испод.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>Једна је сама услуга Easy Anti-Cheat, коју Loomra OS може да инсталира уместо вас. Остале су испод.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Недостаје сама услуга Easy Anti-Cheat. Wild OS може да је инсталира уместо вас од Epic-а.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Недостаје сама услуга Easy Anti-Cheat. Loomra OS може да је инсталира уместо вас од Epic-а.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>Подешавања покретања су подешена. Поново покрените рачунар да бисте завршили.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS може да промени подешавања покретања уместо вас. Потребно је поновно покретање.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS може да промени подешавања покретања уместо вас. Потребно је поновно покретање.</translation>
         </message>
     </context>
     <context>
@@ -2771,8 +2771,8 @@
             <translation>Windows режим није одговорио. Поново покрените рачунар и покушајте опет.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Верзију за Wild OS није било могуће уклонити.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Верзију за Loomra OS није било могуће уклонити.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3460,16 +3460,16 @@
             <translation>Ништа није промењено. За ово је потребна администраторска лозинка.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS није могао да промени одакле се сат подешава. Покушајте поново за тренутак.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS није могао да промени одакле се сат подешава. Покушајте поново за тренутак.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS није могао да промени сат. Покушајте поново за тренутак.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS није могао да промени сат. Покушајте поново за тренутак.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>То није датум и време које Wild OS може да постави.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>То није датум и време које Loomra OS може да постави.</translation>
         </message>
     </context>
     <context>
@@ -3631,8 +3631,8 @@
             <translation>Подеси време аутоматски</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Wild OS одржава тачан сат питајући више сајтова преко Tor-а, па ниједан не види вашу адресу</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Loomra OS одржава тачан сат питајући више сајтова преко Tor-а, па ниједан не види вашу адресу</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4091,8 +4091,8 @@
             <translation>Дозволи</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Wild OS још нема драјвер за овај читач.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Loomra OS још нема драјвер за овај читач.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4459,8 +4459,8 @@
             <translation>Зашто је искључено</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS држи његов драјвер, %1, искљученим: ретко је потребан и користио се за нападе на рачунаре.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS држи његов драјвер, %1, искљученим: ретко је потребан и користио се за нападе на рачунаре.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4487,12 +4487,12 @@
             <translation>Ниједан драјвер га не покреће.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS нема драјвер за њега, па екран ради на основној замени.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS нема драјвер за њега, па екран ради на основној замени.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS још нема драјвер за њега.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS још нема драјвер за њега.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4515,8 +4515,8 @@
             <translation>Њен драјвер је инсталиран и покреће се после поновног покретања.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux нема драјвер за њу. Wild OS може да га преузме, заједно са Apple софтвером саме камере.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux нема драјвер за њу. Loomra OS може да га преузме, заједно са Apple софтвером саме камере.</translation>
         </message>
     </context>
     <context>
@@ -4789,8 +4789,8 @@
             <translation>Подешавања екрана нису доступна</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS није могао да прочита екране из услуге за екран.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS није могао да прочита екране из услуге за екран.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4943,8 +4943,8 @@
             <translation>Стил</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>Картице стоје на подлози као остатак система Wild OS; голи виџети стоје директно на позадини</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>Картице стоје на подлози као остатак система Loomra OS; голи виџети стоје директно на позадини</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4971,8 +4971,8 @@
             <translation>Прозори се заустављају код њих</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>Очитавања долазе са овог рачунара и из Wild OS апликација. Само Време иде на интернет, да преузме прогнозу за место које унесете.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>Очитавања долазе са овог рачунара и из Loomra OS апликација. Само Време иде на интернет, да преузме прогнозу за место које унесете.</translation>
         </message>
     </context>
     <context>
@@ -5021,8 +5021,8 @@
             <translation>Још један корак при следећем поновном покретању</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot је укључен, па ваш Mac мора да верује кључу којим је потписан драјвер камере. Када се поново покрене, пре система Wild OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot је укључен, па ваш Mac мора да верује кључу којим је потписан драјвер камере. Када се поново покрене, пре система Loomra OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5114,12 +5114,12 @@
             <translation>Нешто друго користи читач отисака прстију. Покушајте поново за тренутак.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>Wild OS треба вашу лозинку да уклони отисак прста.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>Loomra OS треба вашу лозинку да уклони отисак прста.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>Wild OS треба вашу лозинку да дода отисак прста.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>Loomra OS треба вашу лозинку да дода отисак прста.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5142,8 +5142,8 @@
             <translation>Та лозинка није тачна.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS није могао да провери вашу лозинку. Покушајте поново.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS није могао да провери вашу лозинку. Покушајте поново.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5170,16 +5170,16 @@
             <translation>За ову измену је потребна администраторска лозинка.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS није могао да направи измену.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS није могао да направи измену.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>Овај читач још садржи кључ из Windows Hello, па га Wild OS не може користити. Wild OS никада не мења тај кључ, јер би грешка трајно покварила читач. Ако је Windows још на овом рачунару, његов кључ може да се пренесе: погледајте help.wildos.io/security/fingerprint-dell-xps/. До тада се пријављујте лозинком.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>Овај читач још садржи кључ из Windows Hello, па га Loomra OS не може користити. Loomra OS никада не мења тај кључ, јер би грешка трајно покварила читач. Ако је Windows још на овом рачунару, његов кључ може да се пренесе: погледајте help.wildos.io/security/fingerprint-dell-xps/. До тада се пријављујте лозинком.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Wild OS није могао да провери који су прсти већ подешени. Покушајте поново.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Loomra OS није могао да провери који су прсти већ подешени. Покушајте поново.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5865,8 +5865,8 @@
             <translation>Windows режим</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>Разговара само са овим рачунаром и никада са вашом мрежом. Управља њиме Wild OS.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>Разговара само са овим рачунаром и никада са вашом мрежом. Управља њиме Loomra OS.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5950,8 +5950,8 @@
             <translation>Фонтови</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Подразумевано у Wild OS-у</translation>
+            <source>Loomra OS default</source>
+            <translation>Подразумевано у Loomra OS-у</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5970,8 +5970,8 @@
             <translation>Откажи</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Менији, прозори и текст у Wild OS-у и вашим другим апликацијама користе овај фонт. Величина текста остаје иста.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Менији, прозори и текст у Loomra OS-у и вашим другим апликацијама користе овај фонт. Величина текста остаје иста.</translation>
         </message>
     </context>
     <context>
@@ -6132,12 +6132,12 @@
             <translation>Чини текст већим у свакој апликацији</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Врати подразумевани фонт Wild OS-а</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Врати подразумевани фонт Loomra OS-а</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Вратите се на %1, фонт у ком је дизајниран Wild OS</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Вратите се на %1, фонт у ком је дизајниран Loomra OS</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6581,8 +6581,8 @@
             <translation>Када је слободно мање од 10% диска, чисти означене ставке. Бићете обавештени шта је уклоњено.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>На систему Wild OS нема регистра за чишћење ни шта да се дефрагментише. Ова страница служи само за враћање простора.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>На систему Loomra OS нема регистра за чишћење ни шта да се дефрагментише. Ова страница служи само за враћање простора.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7166,8 +7166,8 @@
             <translation>NVIDIA драјвер се није покренуо на овом рачунару</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>Радна површина се са њим никада није појавила, па је Wild OS вратио отворени драјвер. Оно што је рачунар радио у том тренутку сачувано је у /var/log/wildos/graphics-driver.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>Радна површина се са њим никада није појавила, па је Loomra OS вратио отворени драјвер. Оно што је рачунар радио у том тренутку сачувано је у /var/log/wildos/graphics-driver.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7190,8 +7190,8 @@
             <translation>Отворени драјвер (уграђен)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Долази са системом Wild OS и ради на свакој NVIDIA картици. Добар за свакодневну употребу, спорији у играма и 3D-у.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Долази са системом Loomra OS и ради на свакој NVIDIA картици. Добар за свакодневну употребу, спорији у играма и 3D-у.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7202,20 +7202,20 @@
             <translation>Још један корак при следећем поновном покретању</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot је укључен, па ваш рачунар мора да верује кључу којим је потписан NVIDIA драјвер. Када се поново покрене, пре система Wild OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot је укључен, па ваш рачунар мора да верује кључу којим је потписан NVIDIA драјвер. Када се поново покрене, пре система Loomra OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>Ништа се не појављује на екрану док га куцате. Ако плави екран прође, Wild OS се покреће са основном графиком док се кључ не упише. Инсталирајте поново одавде да добијете нови код.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>Ништа се не појављује на екрану док га куцате. Ако плави екран прође, Loomra OS се покреће са основном графиком док се кључ не упише. Инсталирајте поново одавде да добијете нови код.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>Поново покрени ради завршетка</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>Поново покрените сада: апликације се можда неће отварати док то не урадите. Ако се радна површина не појави са NVIDIA драјвером, оставите рачунар укљученим. Wild OS враћа отворени драјвер и сам се поново покреће у року од неколико минута.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>Поново покрените сада: апликације се можда неће отварати док то не урадите. Ако се радна површина не појави са NVIDIA драјвером, оставите рачунар укљученим. Loomra OS враћа отворени драјвер и сам се поново покреће у року од неколико минута.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7294,16 +7294,16 @@
             <translation>Препоручено</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>Инсталирано сада. Верзија 550 каква долази уз Debian, коју Wild OS више не нуди за ову картицу: има више грешака, нарочито са VSync. Са искљученим VSync игре могу да трепере и да имају цепање слике, а игре које раде преко Xwayland, као Minecraft Java Edition, могу да се сруше у режиму целог екрана. Верзија коју прави сама NVIDIA изнад то решава.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>Инсталирано сада. Верзија 550 каква долази уз Debian, коју Loomra OS више не нуди за ову картицу: има више грешака, нарочито са VSync. Са искљученим VSync игре могу да трепере и да имају цепање слике, а игре које раде преко Xwayland, као Minecraft Java Edition, могу да се сруше у режиму целог екрана. Верзија коју прави сама NVIDIA изнад то решава.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>Бржи у играма и 3D-у од отвореног драјвера. Верзија 550 каква долази уз Debian, једини NVIDIA драјвер који је доступан за ову картицу. Има више грешака од верзије коју прави сама NVIDIA, нарочито са VSync: са искљученим VSync игре могу да трепере и да имају цепање слике, а игре које раде преко Xwayland, као Minecraft Java Edition, могу да се сруше у режиму целог екрана. Укључивање VSync у подешавањима игре спречава већину тога.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Ниједна од верзија које Wild OS нуди не подржава ову картицу, па је не може користити.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Ниједна од верзија које Loomra OS нуди не подржава ову картицу, па је не може користити.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7318,15 +7318,15 @@
             <translation>Инсталирај Debian NVIDIA драјвер</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>NVIDIA драјвери директно од NVIDIA. Изаберите верзију испод, наведене су само оне које подржавају ову картицу. Ажурирања унутар ње стижу уз Wild OS ажурирања.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>NVIDIA драјвери директно од NVIDIA. Изаберите верзију испод, наведене су само оне које подржавају ову картицу. Ажурирања унутар ње стижу уз Loomra OS ажурирања.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>Део система Wild OS који чува историју није инсталиран.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>Део система Loomra OS који чува историју није инсталиран.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7345,8 +7345,8 @@
             <translation>%1 није могло да се прочита управо сада.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>Део система Wild OS који чува ову листу није одговорио.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>Део система Loomra OS који чува ову листу није одговорио.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7360,8 +7360,8 @@
             <translation>Шта се догодило</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Шта је Wild OS урадио</translation>
+            <source>What Loomra OS did</source>
+            <translation>Шта је Loomra OS урадио</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7471,8 +7471,8 @@
             <translation>Камера и микрофон</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Историја система Wild OS: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Историја система Loomra OS: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7726,8 +7726,8 @@
             <translation>Ништа, осим ако се стално понавља. Ако се понавља, пошаљите извештај да се поправи.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>Део система Wild OS се неочекивано зауставио</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>Део система Loomra OS се неочекивано зауставио</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8166,12 +8166,12 @@
             <translation>Тачка враћања је сачувана</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS може да се врати на њу.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS може да се врати на њу.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>Копија сопствених датотека система Wild OS је сачувана у %1, па овај рачунар може да се врати на стање од тада.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>Копија сопствених датотека система Loomra OS је сачувана у %1, па овај рачунар може да се врати на стање од тада.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8270,8 +8270,8 @@
             <translation>%1 из %2.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>Мање од 10% диска је било слободно у %1, па је Wild OS очистио ставке означене у Ослободи простор.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>Мање од 10% диска је било слободно у %1, па је Loomra OS очистио ставке означене у Ослободи простор.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8482,8 +8482,8 @@
             <translation>Покренуо се.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>Откључао је диск вашом лозинком и покренуо Wild OS.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>Откључао је диск вашом лозинком и покренуо Loomra OS.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8510,8 +8510,8 @@
             <translation>неко се пријавио</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>од стране система Wild OS или администратора</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>од стране система Loomra OS или администратора</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8574,16 +8574,16 @@
             <translation>Изгубио је напајање или је престао да реагује.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Последње што је Wild OS забележио било је %1. После тога је стао без искључивања, док је спавао: батерија се испразнила, напајање је прекинуто, дугме за напајање је држано или је престао да реагује.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Последње што је Loomra OS забележио било је %1. После тога је стао без искључивања, док је спавао: батерија се испразнила, напајање је прекинуто, дугме за напајање је држано или је престао да реагује.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Последње што је Wild OS забележио било је %1. После тога је стао без искључивања, са поклопцем затвореним од %2: батерија се испразнила, напајање је прекинуто, дугме за напајање је држано или је престао да реагује.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Последње што је Loomra OS забележио било је %1. После тога је стао без искључивања, са поклопцем затвореним од %2: батерија се испразнила, напајање је прекинуто, дугме за напајање је држано или је престао да реагује.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Последње што је Wild OS забележио било је %1. После тога је стао без искључивања: батерија се испразнила, напајање је прекинуто, дугме за напајање је држано или је престао да реагује.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Последње што је Loomra OS забележио било је %1. После тога је стао без искључивања: батерија се испразнила, напајање је прекинуто, дугме за напајање је држано или је престао да реагује.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8610,8 +8610,8 @@
             <translation>неко</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>када је Wild OS то затражио</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>када је Loomra OS то затражио</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8734,8 +8734,8 @@
             <translation>Није забележено зашто.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1 је затражио од система Wild OS да то не ради док је радио.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1 је затражио од система Loomra OS да то не ради док је радио.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8754,8 +8754,8 @@
             <translation>Повезан је још један екран, а затварање поклопца је тада подешено да не ради ништа.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>Затварање поклопца је подешено на искључивање и оно је почело: Wild OS је започео одјаву. Отворена апликација га је задржала, обично питајући да ли да сачува ваш рад, а нико није могао да одговори са затвореним поклопцем. Када апликација упита, искључивање се отказује, па рачунар остаје укључен док се не искључи на други начин.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>Затварање поклопца је подешено на искључивање и оно је почело: Loomra OS је започео одјаву. Отворена апликација га је задржала, обично питајући да ли да сачува ваш рад, а нико није могао да одговори са затвореним поклопцем. Када апликација упита, искључивање се отказује, па рачунар остаје укључен док се не искључи на други начин.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9130,8 +9130,8 @@
             <translation>%1 у %2.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>Од стране система Wild OS.</translation>
+            <source>By Loomra OS.</source>
+            <translation>Од стране система Loomra OS.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9158,20 +9158,20 @@
             <translation>Повратак на тачку враћања %1 је подешен у %2, да се деси при следећем покретању.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Сопствене датотеке система Wild OS вратиле су се на тачку враћања %1 (%2) у %3, из опоравка при покретању.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Сопствене датотеке система Loomra OS вратиле су се на тачку враћања %1 (%2) у %3, из опоравка при покретању.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Сопствене датотеке система Wild OS вратиле су се на тачку враћања %1 (%2) у %3.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Сопствене датотеке система Loomra OS вратиле су се на тачку враћања %1 (%2) у %3.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Сопствене датотеке система Wild OS вратиле су се на тачку враћања %1 у %2, из опоравка при покретању.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Сопствене датотеке система Loomra OS вратиле су се на тачку враћања %1 у %2, из опоравка при покретању.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Сопствене датотеке система Wild OS вратиле су се на тачку враћања %1 у %2.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Сопствене датотеке система Loomra OS вратиле су се на тачку враћања %1 у %2.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9210,24 +9210,24 @@
             <translation>Да то поништите, вратите се на „Пре повратка на ранију верзију“ у Систем &gt; Опоравак.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Wild OS је ресетован</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Loomra OS је ресетован</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>Ваше датотеке су задржане. Прво је сачувана тачка враћања.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Ресетовање система Wild OS је почело у %1, из опоравка при покретању, уз задржавање ваших датотека.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Ресетовање система Loomra OS је почело у %1, из опоравка при покретању, уз задржавање ваших датотека.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>Сачувана је тачка враћања, а затим су сопствене датотеке система Wild OS враћене на копију сачувану на овом рачунару. Ваше датотеке и налози су задржани.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>Сачувана је тачка враћања, а затим су сопствене датотеке система Loomra OS враћене на копију сачувану на овом рачунару. Ваше датотеке и налози су задржани.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>Поново инсталирајте из продавнице Store апликације које вам недостају. Ако је нешто погрешно, вратите се на „Пре ресетовања система Wild OS“ у Систем &gt; Опоравак.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>Поново инсталирајте из продавнице Store апликације које вам недостају. Ако је нешто погрешно, вратите се на „Пре ресетовања система Loomra OS“ у Систем &gt; Опоравак.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9250,8 +9250,8 @@
             <translation>Шта се догодило</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Шта је Wild OS урадио</translation>
+            <source>What Loomra OS did</source>
+            <translation>Шта је Loomra OS урадио</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9702,8 +9702,8 @@
             <translation>Недавно инсталирано или ажурирано</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1 је део система Wild OS, па не може да се деинсталира.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1 је део система Loomra OS, па не може да се деинсталира.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9766,8 +9766,8 @@
             <translation>Инсталирана апликација</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Део система Wild OS</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Део система Loomra OS</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9814,8 +9814,8 @@
             <translation>Верзија са Flathub-а, инсталирана за све на овом рачунару</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Верзија за Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Верзија за Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9836,12 +9836,12 @@
             <translation>Ово подешавање није доступно</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS није могао да га отвори. Поновно покретање Подешавања може помоћи.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS није могао да га отвори. Поновно покретање Подешавања може помоћи.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>Део система Wild OS који га обезбеђује није инсталиран на овом рачунару.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>Део система Loomra OS који га обезбеђује није инсталиран на овом рачунару.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10297,8 +10297,8 @@
             <translation>Ово траје око минут.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS једном преузима метод уноса, а затим Windows тастер + Space прелази на њега.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS једном преузима метод уноса, а затим Windows тастер + Space прелази на њега.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10837,8 +10837,8 @@
             <translation>Прво повежите још један рачунар</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>Пресликане фасцикле раде између рачунара са системом Wild OS који су повезани у Повезаним уређајима. Повезани рачунар се појављује овде када је на истој мрежи.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Пресликане фасцикле раде између рачунара са системом Loomra OS који су повезани у Повезаним уређајима. Повезани рачунар се појављује овде када је на истој мрежи.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11854,8 +11854,8 @@
             <translation>Лозинка није унета.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS није могао да је промени. Покушајте поново.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS није могао да је промени. Покушајте поново.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11882,8 +11882,8 @@
             <translation>VPN није додат</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS није могао да запише његове детаље. Покушајте поново.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS није могао да запише његове детаље. Покушајте поново.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12347,8 +12347,8 @@
             <translation>Људи које додате појављују се овде и на екрану за пријаву.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>Ви сте стандардни корисник, па ће Wild OS тражити администраторску лозинку пре промене других налога.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>Ви сте стандардни корисник, па ће Loomra OS тражити администраторску лозинку пре промене других налога.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12442,8 +12442,8 @@
             <translation>Ова страница није могла да се отвори</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>Нешто што је овој страници потребно недостаје или је покварено. Ажурирање система Wild OS то обично решава. Ако не, реците нам шта сте радили.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>Нешто што је овој страници потребно недостаје или је покварено. Ажурирање система Loomra OS то обично решава. Ако не, реците нам шта сте радили.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12505,8 +12505,8 @@
             <translation>Обавештења</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>Упозорења из апликација и система Wild OS, не узнемиравај</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>Упозорења из апликација и система Loomra OS, не узнемиравај</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12525,8 +12525,8 @@
             <translation>Ослободи простор</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Обришите оно што Wild OS и ваше апликације више не требају</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Обришите оно што Loomra OS и ваше апликације више не требају</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13232,8 +13232,8 @@
             <translation>Рачунари у близини</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>На другом Wild OS рачунару на овој мрежи отворите Подешавања &gt; Повезани уређаји и изаберите Повежи уређај. Појавиће се овде. Оба рачунара морају да имају мрежу означену као Кућна.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>На другом Loomra OS рачунару на овој мрежи отворите Подешавања &gt; Повезани уређаји и изаберите Повежи уређај. Појавиће се овде. Оба рачунара морају да имају мрежу означену као Кућна.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13569,8 +13569,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13689,12 +13689,12 @@
             <translation>Повежите телефон или други рачунар</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>Овде видите обавештења, поруке и позиве са телефона, делите привремену меморију и датотеке и користите га као хотспот. Повежите други Wild OS рачунар да бисте копирали на једном и налепили на другом и слали датотеке између њих. Ради директно између њих двоје, без налога.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Овде видите обавештења, поруке и позиве са телефона, делите привремену меморију и датотеке и користите га као хотспот. Повежите други Loomra OS рачунар да бисте копирали на једном и налепили на другом и слали датотеке између њих. Ради директно између њих двоје, без налога.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Повезани уређаји су експериментална функција. Телефонима је потребан Wild OS Mobile, а рачунари морају да буду на мрежи означеној као Кућна.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Повезани уређаји су експериментална функција. Телефонима је потребан Loomra OS Mobile, а рачунари морају да буду на мрежи означеној као Кућна.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13709,8 +13709,8 @@
             <translation>Приказано испод</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13783,12 +13783,12 @@
             <translation>Та лозинка није тачна.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS није могао да сачува ПИН. Покушајте поново за тренутак.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS није могао да сачува ПИН. Покушајте поново за тренутак.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS није могао да уклони ПИН. Покушајте поново за тренутак.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS није могао да уклони ПИН. Покушајте поново за тренутак.</translation>
         </message>
     </context>
     <context>
@@ -13942,8 +13942,8 @@
             <translation>Критичан ниво батерије</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>Испод овога Wild OS делује пре него што се батерија испразни</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>Испод овога Loomra OS делује пре него што се батерија испразни</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14456,12 +14456,12 @@
             <translation>Драјвер није инсталиран</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS није могао да га преузме. Проверите да ли сте на мрежи, па покушајте поново.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS није могао да га преузме. Проверите да ли сте на мрежи, па покушајте поново.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS није могао да преузме његов управљачки програм. Проверите да ли сте на мрежи, па покушајте поново.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS није могао да преузме његов управљачки програм. Проверите да ли сте на мрежи, па покушајте поново.</translation>
         </message>
     </context>
     <context>
@@ -14643,16 +14643,16 @@
             <translation>Набавите драјвер</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Wild OS још нема драјвер за овај штампач. Преузима се са интернета.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Loomra OS још нема драјвер за овај штампач. Преузима се са интернета.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>Набавите драјвер</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>Wild OS преузима овај управљачки програм када додате штампач</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>Loomra OS преузима овај управљачки програм када додате штампач</translation>
         </message>
     </context>
     <context>
@@ -15454,8 +15454,8 @@
             <translation>Провера</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>NVIDIA драјверу је потребан кључ система Wild OS у фирмверу пре укључивања Secure Boot-а</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>NVIDIA драјверу је потребан кључ система Loomra OS у фирмверу пре укључивања Secure Boot-а</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15728,8 +15728,8 @@
             <translation>Шифровање диска</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>Темељ на коме се гради све остало. Ваш диск је шифрован приликом инсталирања система Wild OS.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>Темељ на коме се гради све остало. Ваш диск је шифрован приликом инсталирања система Loomra OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15752,16 +15752,16 @@
             <translation>Шифровање постојећег диска још није доступно</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Свако ко узме овај рачунар може да прочита шта је на њему. Следећи кораци и даље помажу док је укључен, а поновна инсталација система Wild OS са укљученим шифровањем га потпуно штити.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>Свако ко узме овај рачунар може да прочита шта је на њему. Следећи кораци и даље помажу док је укључен, а поновна инсталација система Loomra OS са укљученим шифровањем га потпуно штити.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>Стање</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>Укључено, за Wild OS и све што сачувате</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>Укључено, за Loomra OS и све што сачувате</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15847,8 +15847,8 @@
             <translation>Закључани екран, лозинку и пријаву отиском прста</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>Тастер за панику, заштитни зид и све остало у систему Wild OS</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>Тастер за панику, заштитни зид и све остало у систему Loomra OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16389,8 +16389,8 @@
             <translation>Проверите да ли још имате кључ за опоравак</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>Пут назад ако се све остало изгуби. Wild OS га је направио при инсталацији и приказао једном. Не чува се нигде на овом рачунару, па важи само ваша копија.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>Пут назад ако се све остало изгуби. Loomra OS га је направио при инсталацији и приказао једном. Не чува се нигде на овом рачунару, па важи само ваша копија.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16465,8 +16465,8 @@
             <translation>Штампај</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Wild OS кључ за опоравак</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Loomra OS кључ за опоравак</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16568,8 +16568,8 @@
             <translation>Укључи Secure Boot</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Обезбеђује да могу да се покрећу само датотеке за покретање система Wild OS, тако да нико не може тихо да их замени док сте одсутни.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Обезбеђује да могу да се покрећу само датотеке за покретање система Loomra OS, тако да нико не може тихо да их замени док сте одсутни.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16588,16 +16588,16 @@
             <translation>Урађено уместо вас</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Датотеке за покретање система Wild OS су потписане</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Датотеке за покретање система Loomra OS су потписане</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>Готово</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>Кључ система Wild OS је додат на листу у фирмверу овог рачунара</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>Кључ система Loomra OS је додат на листу у фирмверу овог рачунара</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16652,8 +16652,8 @@
             <translation>Неко ко промени датотеке за покретање док рачунар није на вашем видику, па када следећи пут унесете лозинку, добије њену копију</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Злонамерни софтвер који се крије испод система Wild OS и учитава се пре њега</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Злонамерни софтвер који се крије испод система Loomra OS и учитава се пре њега</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17381,12 +17381,12 @@
             <translation>Диск је шифрован. Без лозинке диска нико не може да прочита ваше датотеке, чак ни када се диск извади из овог рачунара.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>Wild OS покрећете са инсталационог медија, па на овом рачунару још ништа није сачувано. Шифровање се нуди при инсталацији.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>Loomra OS покрећете са инсталационог медија, па на овом рачунару још ништа није сачувано. Шифровање се нуди при инсталацији.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Ваше датотеке нису шифроване, па свако ко има диск овог рачунара може да их прочита. Шифровање се може подесити само док је Wild OS инсталиран: да бисте га укључили, направите резервну копију датотека и поново инсталирајте Wild OS са означеном опцијом „Шифруј Wild OS“.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>Ваше датотеке нису шифроване, па свако ко има диск овог рачунара може да их прочита. Шифровање се може подесити само док је Loomra OS инсталиран: да бисте га укључили, направите резервну копију датотека и поново инсталирајте Loomra OS са означеном опцијом „Шифруј Loomra OS“.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17401,16 +17401,16 @@
             <translation>1 безбедносно ажурирање је спремно за инсталацију. Оно поправља проблеме због којих би неко могао да уђе у овај рачунар.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS још није проверио ажурирања, па не може да каже да ли неко чека.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS још није проверио ажурирања, па не може да каже да ли неко чека.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS више од недељу дана није могао да провери ажурирања, па не може да каже да ли неко чека.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS више од недељу дана није могао да провери ажурирања, па не може да каже да ли неко чека.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>Ажурирања се инсталирају када Wild OS буде на овом рачунару.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>Ажурирања се инсталирају када Loomra OS буде на овом рачунару.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17437,16 +17437,16 @@
             <translation>Све што прикључите на USB порт ради одмах, укључујући уређаје направљене за напад на рачунар. Укључите ово да бисте задржали нове уређаје који нису обични дискови, тастатуре, мишеви, веб камере или аудио уређаји док их не дозволите.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>Рачунар проверава да ли је неко мењао Wild OS пре него што се покрене.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>Рачунар проверава да ли је неко мењао Loomra OS пре него што се покрене.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>Фирмвер овог рачунара не нуди Secure Boot, па нема шта да се укључи.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Secure Boot проверава да ли је неко мењао Wild OS пре него што се покрене. Укључује се у подешавањима фирмвера рачунара, а не у систему Wild OS.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Secure Boot проверава да ли је неко мењао Loomra OS пре него што се покрене. Укључује се у подешавањима фирмвера рачунара, а не у систему Loomra OS.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17461,24 +17461,24 @@
             <translation>Ништа на овом рачунару не прихвата везе са других рачунара.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>Услуга које прихватају везе са других рачунара: %1. Wild OS сам не отвара ниједну, па ју је покренула апликација коју сте инсталирали или функција дељења коју сте укључили. Уклоните или искључите апликацију којој је потребна ако је не користите.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>Услуга које прихватају везе са других рачунара: %1. Loomra OS сам не отвара ниједну, па ју је покренула апликација коју сте инсталирали или функција дељења коју сте укључили. Уклоните или искључите апликацију којој је потребна ако је не користите.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 услуга прихвата везе са других рачунара. Wild OS сам не отвара ниједну, па ју је покренула апликација коју сте инсталирали или функција дељења коју сте укључили. Уклоните или искључите апликацију којој је потребна ако је не користите.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 услуга прихвата везе са других рачунара. Loomra OS сам не отвара ниједну, па ју је покренула апликација коју сте инсталирали или функција дељења коју сте укључили. Уклоните или искључите апликацију којој је потребна ако је не користите.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Steam и 32-битне апликације су укључени, па могу да раде 32-битни програми као што су Steam и старије игре. Да би их покренуо, систем задржава део који Wild OS обично изоставља, а тај део је током година имао озбиљне безбедносне мане. Апликације које покренете могу да направе и виртуелну тастатуру или контролер за игре, што Steam-у треба за контролере. Искључите то када вам више не треба. Потребно је поновно покретање.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Steam и 32-битне апликације су укључени, па могу да раде 32-битни програми као што су Steam и старије игре. Да би их покренуо, систем задржава део који Loomra OS обично изоставља, а тај део је током година имао озбиљне безбедносне мане. Апликације које покренете могу да направе и виртуелну тастатуру или контролер за игре, што Steam-у треба за контролере. Искључите то када вам више не треба. Потребно је поновно покретање.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 и %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS није могао да провери вашу заштиту</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS није могао да провери вашу заштиту</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17513,16 +17513,16 @@
             <translation>Провера заштите није инсталирана на овом рачунару.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>32-битне апликације су укључене, што задржава део система који је имао озбиљне безбедносне мане. Све остало што Wild OS проверава је у реду.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>32-битне апликације су укључене, што задржава део система који је имао озбиљне безбедносне мане. Све остало што Loomra OS проверава је у реду.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1 су сви укључени.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Све што Wild OS проверава је у реду.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Све што Loomra OS проверава је у реду.</translation>
         </message>
     </context>
     <context>
@@ -17698,8 +17698,8 @@
             <translation>Ако нешто крене по злу</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Ресетуј Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Ресетуј Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17718,8 +17718,8 @@
             <translation>Ранија издања, безбедни режим и алатке за поправку. Или држите Shift док се рачунар покреће.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>Ранија издања, безбедни режим и алатке за поправку. Доступно када копија система Wild OS буде на овом рачунару.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>Ранија издања, безбедни режим и алатке за поправку. Доступно када копија система Loomra OS буде на овом рачунару.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17781,8 +17781,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Ресетуј Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Ресетуј Loomra OS</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17805,8 +17805,8 @@
             <translation>Брише цео диск и поново подешава шифровање са новим кључем. За продају или поклањање рачунара.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Потребно је најмање 4 GB меморије, јер Wild OS ради из меморије док се диск брише.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Потребно је најмање 4 GB меморије, јер Loomra OS ради из меморије док се диск брише.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17873,24 +17873,24 @@
             <translation>Уклонити све?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Траје око 15 минута и рачунар се једном поново покреће. Користи копију система Wild OS сачувану на овом рачунару, па ради и без интернета.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Траје око 15 минута и рачунар се једном поново покреће. Користи копију система Loomra OS сачувану на овом рачунару, па ради и без интернета.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>Свака датотека на овом рачунару се трајно брише, а затим се Wild OS поново подешава из копије сачуване на овом рачунару. Бирате нову лозинку диска и добијате нови кључ за опоравак.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>Свака датотека на овом рачунару се трајно брише, а затим се Loomra OS поново подешава из копије сачуване на овом рачунару. Бирате нову лозинку диска и добијате нови кључ за опоравак.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>Разумем да ће моје датотеке бити избрисане</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Копија система Wild OS још није на овом рачунару. Стиже уз следеће издање система Wild OS.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Копија система Loomra OS још није на овом рачунару. Стиже уз следеће издање система Loomra OS.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>Копија система Wild OS на овом рачунару није прошла проверу, па не може да се користи. Нова стиже уз следеће издање.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>Копија система Loomra OS на овом рачунару није прошла проверу, па не може да се користи. Нова стиже уз следеће издање.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18050,8 +18050,8 @@
             <translation>Прати тему</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18070,8 +18070,8 @@
             <translation>Слике</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>Све Wild OS позадине</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>Све Loomra OS позадине</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18447,8 +18447,8 @@
             <translation>Резултати ће се овде приказати за тренутак</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS није могао да прочита вашу заштиту</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS није могао да прочита вашу заштиту</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18482,8 +18482,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS није могао да промени ваше безбедносне кључеве.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS није могао да промени ваше безбедносне кључеве.</translation>
         </message>
     </context>
     <context>
@@ -18888,8 +18888,8 @@
             <translation>Вратити све пречице?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Пречице система Wild OS се враћају на тастере са којима су дошле. Ваше пречице остају.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Пречице система Loomra OS се враћају на тастере са којима су дошле. Ваше пречице остају.</translation>
         </message>
     </context>
     <context>
@@ -18964,12 +18964,12 @@
             <translation>Последња промена: %1 %2</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>Читач отисака прстију на овом рачунару још не ради са системом Wild OS</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>Читач отисака прстију на овом рачунару још не ради са системом Loomra OS</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>Овај читач још држи кључ из Windows Hello, па га Wild OS не може користити</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>Овај читач још држи кључ из Windows Hello, па га Loomra OS не може користити</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19144,8 +19144,8 @@
             <translation>Отвори сачуване лозинке</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>Ваше сачуване лозинке користе другу лозинку од лозинке вашег налога. Унесите обе, а Wild OS ће их пребацити на лозинку вашег налога да би се отварале када се пријавите.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>Ваше сачуване лозинке користе другу лозинку од лозинке вашег налога. Унесите обе, а Loomra OS ће их пребацити на лозинку вашег налога да би се отварале када се пријавите.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19176,12 +19176,12 @@
             <translation>Пријави ме аутоматски</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Свако ко прође лозинку диска када се овај рачунар покрене доћи ће до ваших датотека и сачуваних лозинки, без лозинке вашег налога. Унесите лозинку да би Wild OS могао да отвори ваше сачуване лозинке.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Свако ко прође лозинку диска када се овај рачунар покрене доћи ће до ваших датотека и сачуваних лозинки, без лозинке вашег налога. Унесите лозинку да би Loomra OS могао да отвори ваше сачуване лозинке.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Свако ко укључи овај рачунар доћи ће до ваших датотека и сачуваних лозинки, без лозинке. Унесите лозинку да би Wild OS могао да отвори ваше сачуване лозинке.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Свако ко укључи овај рачунар доћи ће до ваших датотека и сачуваних лозинки, без лозинке. Унесите лозинку да би Loomra OS могао да отвори ваше сачуване лозинке.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19240,8 +19240,8 @@
             <translation>Промени лозинку</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Унесите тренутну лозинку, па нову два пута. Сам диск се и даље откључава лозинком која му је задата при инсталацији система Wild OS.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>Унесите тренутну лозинку, па нову два пута. Сам диск се и даље откључава лозинком која му је задата при инсталацији система Loomra OS.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19546,8 +19546,8 @@
             <translation>Без звукова</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Пусти звук када се Wild OS покрене</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Пусти звук када се Loomra OS покрене</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19562,12 +19562,12 @@
             <translation>Искључено</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Пусти звук када се Wild OS искључи</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Пусти звук када се Loomra OS искључи</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>Када се одјавите, поново покренете или искључите рачунар. Wild OS чека да се заврши, што додаје око 3 секунде.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>Када се одјавите, поново покренете или искључите рачунар. Loomra OS чека да се заврши, што додаје око 3 секунде.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19686,8 +19686,8 @@
             <translation>На овом рачунару нема природних гласова</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Гласови система Wild OS нису инсталирани, па наглас чита роботски глас.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Гласови система Loomra OS нису инсталирани, па наглас чита роботски глас.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19747,7 +19747,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>Стандардни глас</translation>
         </message>
     </context>
@@ -19873,8 +19873,8 @@
             <translation>Нуди тачке враћања ту</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Вратите се на раније стање без претходног покретања система Wild OS.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Вратите се на раније стање без претходног покретања система Loomra OS.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19948,8 +19948,8 @@
             <translation>Уклони %1</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Апликације које нуде да се покрећу са системом Wild OS појављују се овде, свака са прекидачем. Додајте апликацију да бисте је сами покретали.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Апликације које нуде да се покрећу са системом Loomra OS појављују се овде, свака са прекидачем. Додајте апликацију да бисте је сами покретали.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20132,8 +20132,8 @@
             <translation>Ништа овде није могло да се прегледа</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Датотеке које Wild OS не може да прегледа</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Датотеке које Loomra OS не може да прегледа</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20148,8 +20148,8 @@
             <translation>Само власник може да отвори ову фасциклу, па није пребројана. Њен простор је део категорије Остало.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 пакета, укључујући и сам Wild OS</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 пакета, укључујући и сам Loomra OS</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20318,8 +20318,8 @@
             <translation>Апликације и функције</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS и апликације инсталиране уз њега, Flatpak апликације, игре и Windows режим</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS и апликације инсталиране уз њега, Flatpak апликације, игре и Windows режим</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20390,8 +20390,8 @@
             <translation>Систем и резервисано</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Оно што је потребно за рад система Wild OS: његова подешавања и подаци, тачке враћања, датотека за размену и резервисани простор</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Оно што је потребно за рад система Loomra OS: његова подешавања и подаци, тачке враћања, датотека за размену и резервисани простор</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20402,8 +20402,8 @@
             <translation>Датотеке и фасцикле које не спадају у остале категорије</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS и апликације из пакета</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS и апликације из пакета</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20434,8 +20434,8 @@
             <translation>Системске датотеке</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>Подешавања и подаци система Wild OS ван ваше матичне фасцикле</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>Подешавања и подаци система Loomra OS ван ваше матичне фасцикле</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20743,8 +20743,8 @@
             <translation>Мрежа апликација</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Логотип система Wild OS</translation>
+            <source>Loomra OS logo</source>
+            <translation>Логотип система Loomra OS</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21680,8 +21680,8 @@
             <translation>Ово траје минут.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS је преузима једном, а затим Windows тастер + Space прелази на њу.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS је преузима једном, а затим Windows тастер + Space прелази на њу.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21854,8 +21854,8 @@
             <translation>Системске алатке</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Ажурирање система Wild OS</translation>
+            <source>Loomra OS update</source>
+            <translation>Ажурирање система Loomra OS</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -22002,8 +22002,8 @@
             <translation>Ажурирања нису инсталирана</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS није могао да провери ажурирања</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS није могао да провери ажурирања</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -22018,8 +22018,8 @@
             <translation>Сат на овом рачунару касни најмање %1.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS га подешава преко Tor-а, што може потрајати неколико минута после покретања, и поново проверава чим се то заврши.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS га подешава преко Tor-а, што може потрајати неколико минута после покретања, и поново проверава чим се то заврши.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22050,8 +22050,8 @@
             <translation>Инсталирајте их сада да бисте остали заштићени.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>Wild OS ће се поново покренути %1, како сте изабрали.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>Loomra OS ће се поново покренути %1, како сте изабрали.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22118,8 +22118,8 @@
             <translation>Спремно за инсталацију</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS верзија %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS верзија %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22158,8 +22158,8 @@
             <translation>Када је потребно поновно покретање</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Wild OS се никада неће поново покренути усред вашег посла</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Loomra OS се никада неће поново покренути усред вашег посла</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22194,8 +22194,8 @@
             <translation>Шта је ново</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Шта је ново у систему Wild OS</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Шта је ново у систему Loomra OS</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22274,8 +22274,8 @@
             <translation>Аутоматски инсталирај ажурирања</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS проналази ажурирања и чека да их ви инсталирате.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS проналази ажурирања и чека да их ви инсталирате.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22286,8 +22286,8 @@
             <translation>Подешено према томе када користите овај рачунар.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Ово се мења када Wild OS научи када користите овај рачунар.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Ово се мења када Loomra OS научи када користите овај рачунар.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22322,12 +22322,12 @@
             <translation>Поново покрени када нико не користи рачунар</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>Ажурирања се и даље инсталирају, али Wild OS се због њих неће поново покренути између %1 и %2.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>Ажурирања се и даље инсталирају, али Loomra OS се због њих неће поново покренути између %1 и %2.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS проверава ажурирања на сваких неколико сати и инсталира их у позадини у било које доба дана. Само поновно покретање чека вас.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS проверава ажурирања на сваких неколико сати и инсталира их у позадини у било које доба дана. Само поновно покретање чека вас.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22381,16 +22381,16 @@
             <translation>Сат на овом рачунару касни најмање %1, па ажурирања изгледају као да су потписана у будућности.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Wild OS подешава сат преко Tor-а после покретања и то још није успео. Подесите датум и време у Подешавања &gt; Датум и време, па покушајте поново.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Loomra OS подешава сат преко Tor-а после покретања и то још није успео. Подесите датум и време у Подешавања &gt; Датум и време, па покушајте поново.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>Подесите датум и време у Подешавања &gt; Датум и време, па покушајте поново.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Сервер за ажурирање система Wild OS није могао да се достигне.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Сервер за ажурирање система Loomra OS није могао да се достигне.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22417,8 +22417,8 @@
             <translation>Нешто је пошло по злу током провере. Покушајте поново за неколико минута.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS није могао да прочита листу ажурирања.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS није могао да прочита листу ажурирања.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22429,8 +22429,8 @@
             <translation>Ажурирања нису могла да се инсталирају.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS није могао да достигне сервере за ажурирање. Проверите интернет везу и покушајте поново.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS није могао да достигне сервере за ажурирање. Проверите интернет везу и покушајте поново.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22496,28 +22496,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS није могао да промени лозинку.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS није могао да промени лозинку.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS није имао дозволу да је промени.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS није имао дозволу да је промени.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS није могао да сачува промену.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS није могао да сачува промену.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>Назив не може бити празан нити садржати двотачку или зарез.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Та датотека није слика коју Wild OS може да отвори.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Та датотека није слика коју Loomra OS може да отвори.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS није могао да сачува слику.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS није могао да сачува слику.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22532,8 +22532,8 @@
             <translation>Та лозинка није тачна.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS није могао да провери вашу лозинку.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS није могао да провери вашу лозинку.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22544,8 +22544,8 @@
             <translation>То није лозинка коју користе ваше сачуване лозинке.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS није могао да отвори ваше сачуване лозинке.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS није могао да отвори ваше сачуване лозинке.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22560,8 +22560,8 @@
             <translation>За ово је потребна лозинка администратора.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS није могао да направи измену.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS није могао да направи измену.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22603,16 +22603,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Имате Wild OS верзију %1. Овде је приказано шта су променила последња ажурирања, од најновијег. Тамо где је ажурирање додало подешавање, веза вас води до њега.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Имате Loomra OS верзију %1. Овде је приказано шта су променила последња ажурирања, од најновијег. Тамо где је ажурирање додало подешавање, веза вас води до њега.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>Још нема шта да се прикаже</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>Белешке долазе са Wild OS сајта за ажурирања и појављују се када Подешавања допру до њега.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>Белешке долазе са Loomra OS сајта за ажурирања и појављују се када Подешавања допру до њега.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22665,8 +22665,8 @@
             <translation>Ово траје минут или два.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1 захтева сопствени Broadcom драјвер, који Wild OS може да преузме за вас. Прво се повежите на интернет мрежним кабловом или USB интернетом са телефона.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1 захтева сопствени Broadcom драјвер, који Loomra OS може да преузме за вас. Прво се повежите на интернет мрежним кабловом или USB интернетом са телефона.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22677,8 +22677,8 @@
             <translation>Још један корак при следећем поновном покретању</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot је укључен, па ваш рачунар мора да верује кључу којим је потписан Wi-Fi драјвер. Када се поново покрене, пре система Wild OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot је укључен, па ваш рачунар мора да верује кључу којим је потписан Wi-Fi драјвер. Када се поново покрене, пре система Loomra OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22735,8 +22735,8 @@
             <translation>Покреће Windows апликације у пешчанику. Искључите да бисте блокирали сваку Windows апликацију.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Део система Wild OS који покреће Windows апликације још није инсталиран на овом рачунару.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Део система Loomra OS који покреће Windows апликације још није инсталиран на овом рачунару.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22787,8 +22787,8 @@
             <translation>Још нема Windows апликација</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Отворите Windows инсталер, .exe или .msi датотеку, и Wild OS нуди да је овде подеси.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Отворите Windows инсталер, .exe или .msi датотеку, и Loomra OS нуди да је овде подеси.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22850,12 +22850,12 @@
             <translation>Прво инсталирајте Steam из продавнице Store и једном га отворите.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>Преузимање се није поклопило са оним што Wild OS очекује, па није коришћено. Покушајте поново касније.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>Преузимање се није поклопило са оним што Loomra OS очекује, па није коришћено. Покушајте поново касније.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Wild OS Proton није могао да се преузме. Проверите да ли сте на интернету и покушајте поново.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Loomra OS Proton није могао да се преузме. Проверите да ли сте на интернету и покушајте поново.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22885,8 +22885,8 @@
             <translation>Windows игре</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22925,8 +22925,8 @@
             <translation>Steam ово преузима када га затворите.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>Steam покреће сваку Windows игру помоћу Wild OS Proton осим ако не изаберете други у својствима игре.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>Steam покреће сваку Windows игру помоћу Loomra OS Proton осим ако не изаберете други у својствима игре.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22937,8 +22937,8 @@
             <translation>Искључено</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>Користи Wild OS Proton за сваку Windows игру</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>Користи Loomra OS Proton за сваку Windows игру</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23239,12 +23239,12 @@
             <translation>Меморија коју Windows режим може да користи</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Windows добија %1 GB када се следећи пут покрене. Wild OS га сам поново покреће када ниједна Windows апликација није отворена.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Windows добија %1 GB када се следећи пут покрене. Loomra OS га сам поново покреће када ниједна Windows апликација није отворена.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>Неискоришћена меморија се враћа систему Wild OS. Промена ступа на снагу када ниједна Windows апликација није отворена, када се Windows поново покрене.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>Неискоришћена меморија се враћа систему Loomra OS. Промена ступа на снагу када ниједна Windows апликација није отворена, када се Windows поново покрене.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23367,16 +23367,16 @@
             <translation>Блокирано USB заштитом. Дозволите преко штита на траци задатака.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Њим куцате у систему Wild OS, па остаје овде</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Њим куцате у систему Loomra OS, па остаје овде</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Њим померате показивач у систему Wild OS, па остаје овде</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Њим померате показивач у систему Loomra OS, па остаје овде</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS ради са овог диска, па остаје овде</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS ради са овог диска, па остаје овде</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23399,20 +23399,20 @@
             <translation>Иде у Windows када се отвори Windows апликација</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Користи га Wild OS. Избаците га у Датотекама пре него што га Windows може добити.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Користи га Loomra OS. Избаците га у Датотекама пре него што га Windows може добити.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Користи га Wild OS</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Користи га Loomra OS</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>USB уређаји</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>За уређај који ради само са системом Windows, као што су лиценцни кључ, штампач налепница или скенер. Wild OS га добија назад када га искључите или Windows стане.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>За уређај који ради само са системом Windows, као што су лиценцни кључ, штампач налепница или скенер. Loomra OS га добија назад када га искључите или Windows стане.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23703,8 +23703,8 @@
             <translation>Windows има део уграђене графике.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>Windows има %1. Wild OS не може да га користи у међувремену, а Windows се искључује уместо да се сачува на диск.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>Windows има %1. Loomra OS не може да га користи у међувремену, а Windows се искључује уместо да се сачува на диск.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23747,8 +23747,8 @@
             <translation>Рачунар се покреће помоћу њега.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Потребан је Wild OS-у, јер овај рачунар нема другу графику.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Потребан је Loomra OS-у, јер овај рачунар нема другу графику.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23763,8 +23763,8 @@
             <translation>IOMMU је искључен у подешавањима фирмвера овог рачунара.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Ова генерација Intel графике не може да држи део одвојен од Wild OS-а.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Ова генерација Intel графике не може да држи део одвојен од Loomra OS-а.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23783,8 +23783,8 @@
             <translation>Intel графика прелази на свој новији драјвер.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS укључује уграђену графику у IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS укључује уграђену графику у IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23931,20 +23931,20 @@
             <translation>Windows није могао да се покрене јер виртуелизација није доступна</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Део система Wild OS који покреће Windows није одговорио</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Део система Loomra OS који покреће Windows није одговорио</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Windows није могао да се покрене јер је Wild OS користио његов диск</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Windows није могао да се покрене јер је Loomra OS користио његов диск</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows се покренуо, али је престао да одговара</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows се покренуо, али није дозволио Wild OS-у да се повеже</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows се покренуо, али није дозволио Loomra OS-у да се повеже</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23967,12 +23967,12 @@
             <translation>Windows није прихватио пријаву Windows режима</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS се није могао повезати са Windows-ом</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS се није могао повезати са Windows-ом</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Wild OS није могао да отвори прозор за %1</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Loomra OS није могао да отвори прозор за %1</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24111,8 +24111,8 @@
             <translation>Ово траје минут или два.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS може да га преузме за вас. Адаптеру је потребан и сопствени софтвер, који долази од компаније Microsoft.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS може да га преузме за вас. Адаптеру је потребан и сопствени софтвер, који долази од компаније Microsoft.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24123,8 +24123,8 @@
             <translation>Још један корак при следећем поновном покретању</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot је укључен, па ваш рачунар мора да верује кључу којим је потписан драјвер адаптера. Када се поново покрене, пре система Wild OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot је укључен, па ваш рачунар мора да верује кључу којим је потписан драјвер адаптера. Када се поново покрене, пре система Loomra OS појављује се плави екран. Притисните тастер да наставите, затим изаберите Enroll MOK, Continue и Yes, унесите овај код и притисните Enter, затим изаберите Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24210,8 +24210,8 @@
             <translation>Прегледај датотеке</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Користи слику система Wild OS</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Користи слику система Loomra OS</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

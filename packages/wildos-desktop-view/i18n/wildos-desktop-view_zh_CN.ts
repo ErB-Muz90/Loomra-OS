@@ -115,8 +115,8 @@
             <translation>要运行 %1 吗？</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>此快捷方式会启动一个程序，该程序并非来自 Wild OS 或 Store。仅当你知道它的来源时才运行。</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>此快捷方式会启动一个程序，该程序并非来自 Loomra OS 或 Store。仅当你知道它的来源时才运行。</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 是为另一种处理器制作的，因此无法在这台电脑上运行。请下载标有 x86_64 或 amd64 的版本。</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>这是一个并非来自 Wild OS 或 Store 的程序，且未经任何检查。它可以打开和更改你的任何文件。仅当你信任它的来源时才运行。</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>这是一个并非来自 Loomra OS 或 Store 的程序，且未经任何检查。它可以打开和更改你的任何文件。仅当你信任它的来源时才运行。</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>创建文件夹</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS 无法打开此项。</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS 无法打开此项。</translation>
         </message>
     </context>
     <context>
@@ -619,12 +619,12 @@
             <translation>请输入快捷方式要指向的位置。</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS 找不到“%1”。请检查拼写后重试。</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS 找不到“%1”。请检查拼写后重试。</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS 不认识这个位置。请输入文件夹或文件，例如 ~/Documents，或输入网址。</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS 不认识这个位置。请输入文件夹或文件，例如 ~/Documents，或输入网址。</translation>
         </message>
         <message>
             <source>make a file</source>

@@ -9,7 +9,7 @@ Description: Tables' cell cursor glides from cell to cell
  instant, or Accessibility's "Allow other animations").
  The state lives beside ScGridWindow in gridwin.cxx so gridwin.hxx, which most
  of sc includes, is untouched.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/sc/source/ui/view/gridwin.cxx

@@ -25,7 +25,7 @@ PlasmaCore.ToolTipArea {
     location: Plasmoid.location
     active: plasmoidItem ? !plasmoidItem.expanded : false
     textFormat: plasmoidItem ? plasmoidItem.toolTipTextFormat : 0
-    // Wild OS: every taskbar item's hover label is the same plain 12 px
+    // Loomra OS: every taskbar item's hover label is the same plain 12 px
     // text, as the app icons in the corner show, in place of Plasma's bold
     // heading over a second line. An item with nothing to say gets no label.
     mainItem: plasmoidItem && plasmoidItem.toolTipItem ? plasmoidItem.toolTipItem
@@ -77,7 +77,7 @@ PlasmaCore.ToolTipArea {
         maybeWarmUp();
     }
 
-    // Wild OS: an applet that preloads (Start) also draws its pop-up once
+    // Loomra OS: an applet that preloads (Start) also draws its pop-up once
     // while the sign-in splash still covers the screen, and the splash waits
     // for that (wildos-wait-desktop). Preloading only builds the contents;
     // the window and every image in it were still made on the first click,
@@ -154,7 +154,7 @@ PlasmaCore.ToolTipArea {
             // (wildos-shell's org.wildos.unseendraw effect), and it opens
             // and closes without KWin's slide (#267).
             dialog.shownTitle = dialog.title;
-            dialog.title = "Wild OS unseen draw";
+            dialog.title = "Loomra OS unseen draw";
             dialog.slides = dialog.animated;
             dialog.animated = false;
             root.warming = true;
@@ -297,7 +297,7 @@ PlasmaCore.ToolTipArea {
         function onContextualActionsAboutToShow() { root.hideImmediately() }
     }
 
-    // Wild OS: Plasma leaves a pop-up open while any menu has the keyboard,
+    // Loomra OS: Plasma leaves a pop-up open while any menu has the keyboard,
     // and it never hears about the keyboard leaving again once that menu
     // closes, so a right click on the taskbar left Start open until its
     // button was clicked. As on Windows, a press anywhere outside the pop-up
@@ -334,7 +334,7 @@ PlasmaCore.ToolTipArea {
                 return Qt.TopEdge
             }
         }
-        // Wild OS: pop-ups from the taskbar sit 14 px above the pills and
+        // Loomra OS: pop-ups from the taskbar sit 14 px above the pills and
         // 14 px in from the screen edge, as every flyout in the design does
         // (bottom 90 px over a 62 px bar that is 14 px off the edge). The
         // same beside the taskbar standing on the left or right; the top

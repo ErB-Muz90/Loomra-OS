@@ -308,8 +308,8 @@
             <translation>సిఫార్సు చేసినవి</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>మీ శీర్షిక మరియు వివరణ నింపిన Wild OS సమస్య పేజీని తెరుస్తుంది. నివేదిక డౌన్‌లోడ్‌లకు సేవ్ చేయబడి, లాగడానికి సిద్ధంగా ఉంటుంది. ఉచిత GitHub ఖాతా అవసరం.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>మీ శీర్షిక మరియు వివరణ నింపిన Loomra OS సమస్య పేజీని తెరుస్తుంది. నివేదిక డౌన్‌లోడ్‌లకు సేవ్ చేయబడి, లాగడానికి సిద్ధంగా ఉంటుంది. ఉచిత GitHub ఖాతా అవసరం.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>వివరణను మాత్రమే కాపీ చేయి</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>మీ మాటలు మరియు Wild OS వెర్షన్ మాత్రమే. ఈ PC గురించి లాగ్‌లు లేదా వివరాలు ఉండవు.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>మీ మాటలు మరియు Loomra OS వెర్షన్ మాత్రమే. ఈ PC గురించి లాగ్‌లు లేదా వివరాలు ఉండవు.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>ఏం జరిగింది?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OSలో ఏ భాగం?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OSలో ఏ భాగం?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>ఈ PC గురించి</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS వెర్షన్, PC మోడల్, గ్రాఫిక్స్ మరియు మెమరీ</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS వెర్షన్, PC మోడల్, గ్రాఫిక్స్ మరియు మెమరీ</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, PC మోడల్, గ్రాఫిక్స్ మరియు మెమరీ</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, PC మోడల్, గ్రాఫిక్స్ మరియు మెమరీ</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

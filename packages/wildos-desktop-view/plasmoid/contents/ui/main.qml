@@ -5,9 +5,9 @@ import org.kde.kirigami as Kirigami
 import org.kde.plasma.private.containmentlayoutmanager as ContainmentLayoutManager
 import WildOS.Desktop as Desktop
 
-// The Wild OS desktop containment. Plasma draws the wallpaper behind it
+// The Loomra OS desktop containment. Plasma draws the wallpaper behind it
 // (the org.kde.image plugin set by the look-and-feel layout); everything in
-// front, icons and menus, is Wild OS's own (WildOS.Desktop).
+// front, icons and menus, is Loomra OS's own (WildOS.Desktop).
 //
 // Plasma widgets can sit on it too, once they are allowed in Settings >
 // Personalisation. They are off by default, but never blocked outright:
@@ -112,7 +112,7 @@ ContainmentItem {
     }
 
     // Anything that still asks Plasma to configure the desktop (its
-    // Alt+D, Alt+S shortcut, scripts) lands on Personalisation in Wild OS
+    // Alt+D, Alt+S shortcut, scripts) lands on Personalisation in Loomra OS
     // Settings instead of Plasma's Desktop and Wallpaper dialog.
     PlasmaCore.Action {
         id: configureAction

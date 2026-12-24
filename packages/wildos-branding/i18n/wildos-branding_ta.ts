@@ -1275,8 +1275,8 @@
             <translation>உருளும் பட்டை</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Wild OS க்கு வரவேற்கிறோம். இந்த நகல் உருவாக்கப்பட்ட பிறகு புதுப்பிப்புகள் வெளிவந்துள்ளன, எனவே அவற்றை இப்போதே நிறுவுவது நல்லது. பின்னர் இந்த ஐகானிலிருந்தும் இதைச் செய்யலாம்.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Loomra OS க்கு வரவேற்கிறோம். இந்த நகல் உருவாக்கப்பட்ட பிறகு புதுப்பிப்புகள் வெளிவந்துள்ளன, எனவே அவற்றை இப்போதே நிறுவுவது நல்லது. பின்னர் இந்த ஐகானிலிருந்தும் இதைச் செய்யலாம்.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%2 இல் %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>பயன்படுத்தப்படாத நினைவகம் Wild OS க்குத் திரும்பும்</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>பயன்படுத்தப்படாத நினைவகம் Loomra OS க்குத் திரும்பும்</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Windows ஐத் தயார்செய்கிறது. தயாரானவுடன் உங்கள் பயன்பாடு திறக்கும்.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS சோதித்த Windows மற்றும் Office புதுப்பிப்புகளை நிறுவுகிறது. முடிந்ததும் உங்கள் பயன்பாடுகள் வழக்கம்போல் திறக்கும்.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS சோதித்த Windows மற்றும் Office புதுப்பிப்புகளை நிறுவுகிறது. முடிந்ததும் உங்கள் பயன்பாடுகள் வழக்கம்போல் திறக்கும்.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>தடுக்கப்பட்ட USB சாதனங்கள்</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>புதிய USB சாதனங்கள் சரி என்று நீங்கள் சொல்லும் வரை Wild OS அவற்றைத் தடுத்து வைக்கிறது. உங்களுக்குத் தெரிந்த சாதனங்களை மட்டும் அனுமதிக்கவும்.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>புதிய USB சாதனங்கள் சரி என்று நீங்கள் சொல்லும் வரை Loomra OS அவற்றைத் தடுத்து வைக்கிறது. உங்களுக்குத் தெரிந்த சாதனங்களை மட்டும் அனுமதிக்கவும்.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>நீங்கள் புதுப்பித்த நிலையில் உள்ளீர்கள்</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Wild OS நிறுவப்பட்டவுடன் புதுப்பிப்புகள் தொடங்கும்</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Loomra OS நிறுவப்பட்டவுடன் புதுப்பிப்புகள் தொடங்கும்</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4581,8 +4581,8 @@
             <translation>புதுப்பிப்பை முடிக்க மறுதொடக்கம் செய்யவும்</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS புதுப்பித்த நிலையில் உள்ளது</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS புதுப்பித்த நிலையில் உள்ளது</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4593,8 +4593,8 @@
             <translation>புதுப்பிப்புகள் இன்னும் சரிபார்க்கப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS உங்கள் கணினியில் வந்தவுடன் தன்னைத் தானே புதுப்பித்துக்கொள்ளும்.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS உங்கள் கணினியில் வந்தவுடன் தன்னைத் தானே புதுப்பித்துக்கொள்ளும்.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>புதுப்பிப்புகள் இடைநிறுத்தப்பட்டுள்ளன</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS புதுப்பிப்புகள் தானாக நிறுவப்படும். நீங்கள் தொடர்ந்து வேலை செய்யலாம்.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS புதுப்பிப்புகள் தானாக நிறுவப்படும். நீங்கள் தொடர்ந்து வேலை செய்யலாம்.</translation>
         </message>
         <message>
             <source>Main and side</source>

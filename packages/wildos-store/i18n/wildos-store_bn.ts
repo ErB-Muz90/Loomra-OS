@@ -170,8 +170,8 @@
             <translation>স্যান্ডবক্স ছাড়া চলে</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 আপনার কম্পিউটারের যেকোনো প্রোগ্রামের মতো চলে, তাই এটি আপনার যেকোনো ফাইল খুলতে পারে। Wild OS-এর বাকি অংশের সঙ্গে এটিও আপডেট হয়।</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 আপনার কম্পিউটারের যেকোনো প্রোগ্রামের মতো চলে, তাই এটি আপনার যেকোনো ফাইল খুলতে পারে। Loomra OS-এর বাকি অংশের সঙ্গে এটিও আপডেট হয়।</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>Flathub থেকে স্যান্ডবক্সে চলা সংস্করণ ইনস্টল হচ্ছে</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Debian থেকে Wild OS সংস্করণ ইনস্টল হচ্ছে</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Debian থেকে Loomra OS সংস্করণ ইনস্টল হচ্ছে</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>সাধারণত সবচেয়ে নতুন রিলিজ। এটি স্যান্ডবক্সে চলে, তাই শুধু আপনার অনুমতি দেওয়া জিনিসে পৌঁছাতে পারে। এটি Wild OS থেকে আলাদা হয়ে নিজে নিজেই আপডেট হয়।</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>সাধারণত সবচেয়ে নতুন রিলিজ। এটি স্যান্ডবক্সে চলে, তাই শুধু আপনার অনুমতি দেওয়া জিনিসে পৌঁছাতে পারে। এটি Loomra OS থেকে আলাদা হয়ে নিজে নিজেই আপডেট হয়।</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Wild OS-এ পরীক্ষিত এবং আপনার সিস্টেমের বাকি অংশের সঙ্গে আপডেট হয়। এটি স্যান্ডবক্সে নেই, তাই আপনার অ্যাকাউন্ট যা পায় সবকিছুতে পৌঁছাতে পারে। প্রায়ই পুরনো রিলিজ।</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Loomra OS-এ পরীক্ষিত এবং আপনার সিস্টেমের বাকি অংশের সঙ্গে আপডেট হয়। এটি স্যান্ডবক্সে নেই, তাই আপনার অ্যাকাউন্ট যা পায় সবকিছুতে পৌঁছাতে পারে। প্রায়ই পুরনো রিলিজ।</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>এর বদলে Wild OS সংস্করণ ইনস্টল করুন</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>এর বদলে Loomra OS সংস্করণ ইনস্টল করুন</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>একাধিকবার ইনস্টল করা আছে</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 এই পিসিতে Wild OS সংস্করণ এবং Flathub সংস্করণ, দুইভাবেই আছে। আনইনস্টল করুন থেকে কোনটি সরাবেন বেছে নিতে পারবেন।</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 এই পিসিতে Loomra OS সংস্করণ এবং Flathub সংস্করণ, দুইভাবেই আছে। আনইনস্টল করুন থেকে কোনটি সরাবেন বেছে নিতে পারবেন।</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Keep everything you do.</source>
             <translation>Store-এ দেখুন</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Wild OS-এর নয়, এবং যাচাই করা নয়</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Loomra OS-এর নয়, এবং যাচাই করা নয়</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Store-এর নয়, এবং যাচাই করা নয়</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>এই প্যাকেজ Wild OS বানায়নি এবং কেউ এটি যাচাই করেনি। এটি ইনস্টল করলে আপনার কম্পিউটারে পূর্ণ অধিকার নিয়ে এর নিজস্ব সেটআপ চলে, আর ইনস্টল হওয়া অ্যাপ আপনার যেকোনো ফাইল খুলতে পারে। প্যাকেজ নিজের আপডেটের সোর্স না যোগ করলে Wild OS এটি আপডেট করবে না। কোথা থেকে এসেছে তা বিশ্বাস করলেই শুধু ইনস্টল করুন।</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>এই প্যাকেজ Loomra OS বানায়নি এবং কেউ এটি যাচাই করেনি। এটি ইনস্টল করলে আপনার কম্পিউটারে পূর্ণ অধিকার নিয়ে এর নিজস্ব সেটআপ চলে, আর ইনস্টল হওয়া অ্যাপ আপনার যেকোনো ফাইল খুলতে পারে। প্যাকেজ নিজের আপডেটের সোর্স না যোগ করলে Loomra OS এটি আপডেট করবে না। কোথা থেকে এসেছে তা বিশ্বাস করলেই শুধু ইনস্টল করুন।</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Keep everything you do.</source>
             <translation>যেসব অংশ দরকার</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Wild OS থেকে 1টি অংশও ইনস্টল করে</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Loomra OS থেকে 1টি অংশও ইনস্টল করে</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Wild OS থেকে %1টি অংশও ইনস্টল করে</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Loomra OS থেকে %1টি অংশও ইনস্টল করে</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Keep everything you do.</source>
             <translation>অ্যাপের স্বাক্ষর মেলেনি, তাই কিছু ইনস্টল হয়নি। ফাইলটি ক্ষতিগ্রস্ত বা বদলানো হতে পারে।</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>এই অ্যাপের এমন একটি অংশ দরকার যা Wild OS Flathub-এ খুঁজে পায় না, তাই এটি ইনস্টল করা যায় না।</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>এই অ্যাপের এমন একটি অংশ দরকার যা Loomra OS Flathub-এ খুঁজে পায় না, তাই এটি ইনস্টল করা যায় না।</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Keep everything you do.</source>
             <translation>এই ফাইল পড়া যায় না। এটি ক্ষতিগ্রস্ত বা আংশিক ডাউনলোড হতে পারে।</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>এটি সম্ভবত Ubuntu বা অন্য কোনো সিস্টেমের জন্য বানানো, Wild OS যে Debian-এর উপর তৈরি তার জন্য নয়। Store-এ অ্যাপটি খুঁজুন, অথবা এই ফাইল যেখান থেকে পেয়েছেন সেখানে Flatpak বা Debian সংস্করণ খুঁজুন।</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>এটি সম্ভবত Ubuntu বা অন্য কোনো সিস্টেমের জন্য বানানো, Loomra OS যে Debian-এর উপর তৈরি তার জন্য নয়। Store-এ অ্যাপটি খুঁজুন, অথবা এই ফাইল যেখান থেকে পেয়েছেন সেখানে Flatpak বা Debian সংস্করণ খুঁজুন।</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Keep everything you do.</source>
             <translation>%1 এবং %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>এর এমন অংশ দরকার যা Wild OS-এ নেই। %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>এর এমন অংশ দরকার যা Loomra OS-এ নেই। %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>এর %1 দরকার, যা Wild OS-এ নেই। %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>এর %1 দরকার, যা Loomra OS-এ নেই। %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>এই প্যাকেজ অন্য ধরনের কম্পিউটারের জন্য বানানো, তাই এটি এই কম্পিউটারে চলবে না।</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>এটি Wild OS-এর অন্য অংশের ফাইল ওভাররাইট করত, তাই ইনস্টল হয়নি।</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>এটি Loomra OS-এর অন্য অংশের ফাইল ওভাররাইট করত, তাই ইনস্টল হয়নি।</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>প্যাকেজের নিজস্ব সেটআপ ব্যর্থ হয়েছে, তাই এটি হয়তো আংশিক ইনস্টল হয়েছে। এর নির্মাতার কাছে নতুন সংস্করণ থাকতে পারে।</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>এই ফাইল এমন একটি অংশের জন্য যার উপর অ্যাপ চলে, কোনো অ্যাপের জন্য নয়। অ্যাপের দরকার হলে Wild OS নিজেই সেগুলো আনে।</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>এই ফাইল এমন একটি অংশের জন্য যার উপর অ্যাপ চলে, কোনো অ্যাপের জন্য নয়। অ্যাপের দরকার হলে Loomra OS নিজেই সেগুলো আনে।</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Keep everything you do.</source>
             <translation>এই ফাইল আর নেই। এটি সরানো বা মুছে ফেলা হয়ে থাকতে পারে।</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Wild OS-এর যে অংশ প্যাকেজ ইনস্টল করে তা চলছে না। কম্পিউটার রিস্টার্ট করে আবার চেষ্টা করুন।</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Loomra OS-এর যে অংশ প্যাকেজ ইনস্টল করে তা চলছে না। কম্পিউটার রিস্টার্ট করে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>কিছু ভুল হয়েছে। কয়েক মিনিট পরে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>এটি Wild OS-এর এমন একটি অংশ প্রতিস্থাপন করবে যা অন্য অংশের লাগে, তাই এটি ইনস্টল করা যাবে না। এর বদলে Store-এ অ্যাপটি খুঁজুন।</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>এটি Loomra OS-এর এমন একটি অংশ প্রতিস্থাপন করবে যা অন্য অংশের লাগে, তাই এটি ইনস্টল করা যাবে না। এর বদলে Store-এ অ্যাপটি খুঁজুন।</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>এটি %1 প্রতিস্থাপন করবে, যা Wild OS-এর এমন একটি অংশ যা অন্য অংশের লাগে, তাই এটি ইনস্টল করা যাবে না। এর বদলে Store-এ অ্যাপটি খুঁজুন।</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>এটি %1 প্রতিস্থাপন করবে, যা Loomra OS-এর এমন একটি অংশ যা অন্য অংশের লাগে, তাই এটি ইনস্টল করা যাবে না। এর বদলে Store-এ অ্যাপটি খুঁজুন।</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Keep everything you do.</source>
             <translation>আপনার ফাইল যেখানে আছে সেখানেই থাকে। এর সেটিংসও থাকে, যদি আবার ইনস্টল করেন।</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>আপনার ফাইল যেখানে আছে সেখানেই থাকে। Wild OS অ্যাডমিনিস্ট্রেটরের পাসওয়ার্ড চাইবে।</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>আপনার ফাইল যেখানে আছে সেখানেই থাকে। Loomra OS অ্যাডমিনিস্ট্রেটরের পাসওয়ার্ড চাইবে।</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Keep everything you do.</source>
             <translation>Flathub সংস্করণ, এই পিসির সবার জন্য ইনস্টল করা</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS সংস্করণ</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS সংস্করণ</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 একাধিকবার ইনস্টল করা আছে। কোনটি আনইনস্টল করবেন বেছে নিন। আপনার ফাইলগুলো যেখানে আছে সেখানেই থাকবে।</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS প্রশাসকের পাসওয়ার্ড চাইবে।</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS প্রশাসকের পাসওয়ার্ড চাইবে।</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Keep everything you do.</source>
             <translation>কিছু ভুল হয়েছে। কয়েক মিনিট পরে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS অ্যাপ সার্ভারে পৌঁছাতে পারেনি। আপনার ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS অ্যাপ সার্ভারে পৌঁছাতে পারেনি। আপনার ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Keep everything you do.</source>
             <translation>বাতিল করা হয়েছে।</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Wild OS-এর অন্য অংশের এই অ্যাপ লাগে, তাই এটি থাকতেই হবে।</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Loomra OS-এর অন্য অংশের এই অ্যাপ লাগে, তাই এটি থাকতেই হবে।</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>এই অ্যাপের এমন অংশ দরকার যা Wild OS এখন দিতে পারছে না। পরের আপডেটের পর আবার চেষ্টা করুন।</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>এই অ্যাপের এমন অংশ দরকার যা Loomra OS এখন দিতে পারছে না। পরের আপডেটের পর আবার চেষ্টা করুন।</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>এই অ্যাপ ইনস্টল করলে Wild OS-এর এমন একটি অংশ সরে যেত যা অন্য অংশের লাগে, তাই এটি ইনস্টল করা হয়নি।</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>এই অ্যাপ ইনস্টল করলে Loomra OS-এর এমন একটি অংশ সরে যেত যা অন্য অংশের লাগে, তাই এটি ইনস্টল করা হয়নি।</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Keep everything you do.</source>
             <translation>%1 খুঁজছেন?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>এই বিনামূল্যের অ্যাপগুলো Wild OS-এ একই কাজ করে।</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>এই বিনামূল্যের অ্যাপগুলো Loomra OS-এ একই কাজ করে।</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Keep everything you do.</source>
             <translation>%1 ইনস্টল করা</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Wild OS দ্বারা পরিচালিত</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Loomra OS দ্বারা পরিচালিত</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Keep everything you do.</source>
             <translation>Flathub Beta যোগ করুন</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>PPA-এর মতো প্যাকেজ রিপোজিটরি এখানে যোগ করা যায় না। এগুলো Wild OS-এর আপডেট আটকে দিতে পারে।</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>PPA-এর মতো প্যাকেজ রিপোজিটরি এখানে যোগ করা যায় না। এগুলো Loomra OS-এর আপডেট আটকে দিতে পারে।</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Keep everything you do.</source>
             <translation>এর সাইনিং কী বিশ্বাস করা হবে, তাই এখান থেকে অ্যাপ আর জিজ্ঞাসা ছাড়াই ইনস্টল হবে।</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>এখানকার অ্যাপ Wild OS যাচাই করে না। শুধু বিশ্বস্ত উৎস যোগ করুন।</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>এখানকার অ্যাপ Loomra OS যাচাই করে না। শুধু বিশ্বস্ত উৎস যোগ করুন।</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Keep everything you do.</source>
             <translation>নির্মাতা ও কমিউনিটির অ্যাপ, Flathub যাচাই করেছে এবং স্যান্ডবক্সে চলে</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Wild OS নিজে, আমাদের তৈরি অ্যাপ এবং সেগুলোর আপডেট</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Loomra OS নিজে, আমাদের তৈরি অ্যাপ এবং সেগুলোর আপডেট</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>যে সিস্টেমের ওপর Wild OS তৈরি, এবং এর সাথে পরীক্ষা করা হাজার হাজার অ্যাপ</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>যে সিস্টেমের ওপর Loomra OS তৈরি, এবং এর সাথে পরীক্ষা করা হাজার হাজার অ্যাপ</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Keep everything you do.</source>
             <translation>%1 নিরাপদ সংযোগ ব্যবহার করে না, তাই এটি যোগ করা যাবে না।</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 তার অ্যাপে সই করে না, তাই এটি যোগ করা যাবে না। Wild OS শুধু সই করা উৎসই যোগ করে।</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 তার অ্যাপে সই করে না, তাই এটি যোগ করা যাবে না। Loomra OS শুধু সই করা উৎসই যোগ করে।</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Keep everything you do.</source>
             <translation>Steam ইতিমধ্যে ইনস্টল হচ্ছে।</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>Steam ইনস্টল করতে নতুন Wild OS দরকার। সেটিংস &gt; আপডেটে আপডেট করে আবার চেষ্টা করুন।</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam ইনস্টল করতে নতুন Loomra OS দরকার। সেটিংস &gt; আপডেটে আপডেট করে আবার চেষ্টা করুন।</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Keep everything you do.</source>
             <translation>আপনার পিসি প্লাগ ইন থাকলে অ্যাপ রাতারাতি আপডেট হয়। খোলা অ্যাপ আপনি বন্ধ না করা পর্যন্ত অপেক্ষা করে।</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Wild OS আপডেট</translation>
+            <source>Loomra OS updates</source>
+            <translation>Loomra OS আপডেট</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>আমাদের বানানো অ্যাপ। এগুলো Wild OS-এর সঙ্গে আসে।</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>আমাদের বানানো অ্যাপ। এগুলো Loomra OS-এর সঙ্গে আসে।</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Keep everything you do.</source>
             <translation>Windows অ্যাপ</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>এখানে যেসব প্রোগ্রামের বিকল্প নেই, সেগুলোর জন্য Wild OS Windows সংস্করণ চালাতে পারে।</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>এখানে যেসব প্রোগ্রামের বিকল্প নেই, সেগুলোর জন্য Loomra OS Windows সংস্করণ চালাতে পারে।</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Keep everything you do.</source>
             <translation>Windows অ্যাপটিই কি দরকার?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS অনেক Windows প্রোগ্রাম স্যান্ডবক্সে চালাতে পারে। ফাইল থেকে .exe ফাইলটি খুলুন, Wild OS ইনস্টলের প্রস্তাব দেবে।</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS অনেক Windows প্রোগ্রাম স্যান্ডবক্সে চালাতে পারে। ফাইল থেকে .exe ফাইলটি খুলুন, Loomra OS ইনস্টলের প্রস্তাব দেবে।</translation>
         </message>
         <message>
             <source>Windows app settings</source>

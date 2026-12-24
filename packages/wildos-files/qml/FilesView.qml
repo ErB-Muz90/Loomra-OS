@@ -353,7 +353,7 @@ Item {
 
     function formatDrive(udi, name) {
         if (!DriveFormat.canFormat(udi)) {
-            showError(qsTr("Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from."));
+            showError(qsTr("Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from."));
             return;
         }
         // A blank drive is named for what it needs; the dialog says it.
@@ -2242,7 +2242,7 @@ Item {
         property string kind
         readonly property string lower: /^(USB|SD) /.test(kind) ? kind : kind.charAt(0).toLowerCase() + kind.slice(1)
         title: qsTr("Format this %1?").arg(lower)
-        text: qsTr("This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.").arg(lower)
+        text: qsTr("This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.").arg(lower)
         onClosed: root.focusContent()
         buttons: [
             UI.Button {

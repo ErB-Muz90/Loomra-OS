@@ -8,7 +8,7 @@ if [ "$1" = "configure" ]; then
     # now (debian/links), so the leftover goes.
     rm -f /etc/xdg/taskmanagerrulesrc.dpkg-dist /etc/xdg/taskmanagerrulesrc.dpkg-new
 
-    # Select the Wild OS boot screen with Plymouth's own tool: the initramfs
+    # Select the Loomra OS boot screen with Plymouth's own tool: the initramfs
     # helper only honours a theme set this way, and silently fell back to
     # Debian's when the line was edited in by hand. The initramfs itself is
     # rebuilt by the image build and by the installer, which pick up the

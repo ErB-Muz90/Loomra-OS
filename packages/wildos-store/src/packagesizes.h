@@ -6,7 +6,7 @@
 
 class QProcess;
 
-// How much room the Wild OS section's apps take, read from dpkg and apt
+// How much room the Loomra OS section's apps take, read from dpkg and apt
 // rather than any list of our own. An installed package counts with what
 // only it needs, the parts apt would take away with it. A removed one
 // counts with everything putting it back would install. Both are what an

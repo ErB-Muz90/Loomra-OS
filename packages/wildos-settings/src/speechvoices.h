@@ -25,7 +25,7 @@ class SpeechVoices : public QObject
     // False until the model has been downloaded; eSpeak speaks meanwhile.
     Q_PROPERTY(bool ready READ ready NOTIFY changed)
     // [{ value, text, natural }]: every language with a voice to pick, the
-    // one Wild OS is in first. natural is false where only eSpeak speaks.
+    // one Loomra OS is in first. natural is false where only eSpeak speaks.
     Q_PROPERTY(QVariantList languages READ languages NOTIFY changed)
     // [{ name, group, language, label, natural, gender }]
     Q_PROPERTY(QVariantList voices READ voices NOTIFY changed)

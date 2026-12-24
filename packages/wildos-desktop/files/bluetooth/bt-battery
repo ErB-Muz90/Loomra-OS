@@ -84,7 +84,7 @@ class Battery(dbus.service.Object):
         self.props = {
             "Device": dbus.ObjectPath(device),
             "Percentage": dbus.Byte(level),
-            "Source": dbus.String("Wild OS"),
+            "Source": dbus.String("Loomra OS"),
         }
 
     def set_level(self, level):

@@ -272,7 +272,7 @@ bool Recordings::restore(const QString &path)
 
 void Recordings::showInFiles(const QString &path) const
 {
-    // Wild OS Files selects the recording in its folder. Not through
+    // Loomra OS Files selects the recording in its folder. Not through
     // org.freedesktop.FileManager1: Kicksecure's fm-shim-backend holds that
     // name and shows nothing.
     const QString files = QStandardPaths::findExecutable(QStringLiteral("wildos-files"));

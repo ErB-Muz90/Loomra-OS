@@ -1,4 +1,4 @@
-# Lock screen (kscreenlocker) authentication for Wild OS. Takes precedence over
+# Lock screen (kscreenlocker) authentication for Loomra OS. Takes precedence over
 # /usr/lib/pam.d/kde.
 #
 # The stock file includes common-auth, where Kicksecure adds pam_faillock to

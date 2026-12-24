@@ -38,7 +38,7 @@ public:
     QVariantMap results() const { return m_results; }
 
     // Measures the drive mounted at mount, unless a breakdown of it is
-    // recent enough (or again is set). systemDrive: the drive Wild OS is
+    // recent enough (or again is set). systemDrive: the drive Loomra OS is
     // on, which gets apps, temporary files and system files.
     Q_INVOKABLE void scan(const QString &mount, bool systemDrive, bool again = false);
     Q_INVOKABLE void stop();

@@ -74,7 +74,7 @@ case "${1:-}" in
             ours && exit 0
             fail "An account called guest already exists, so the guest session can't use that name."
         fi
-        getent group console >/dev/null || fail "Wild OS is missing the console group, so a guest could not sign in."
+        getent group console >/dev/null || fail "Loomra OS is missing the console group, so a guest could not sign in."
         groups=""
         for g in $GROUPS_WANTED; do
             if getent group "$g" >/dev/null; then groups="$groups,$g"; fi

@@ -60,7 +60,7 @@ esac
 
 mkdir -p /etc/wildos
 {
-    echo "# Written by Wild OS Settings > Updates."
+    echo "# Written by Loomra OS Settings > Updates."
     echo "[Updates]"
     [ -z "$paused" ] || echo "PausedUntil=$paused"
     [ -z "$active" ] || echo "ActiveHours=$active"

@@ -126,9 +126,9 @@ void WindowsGames::install()
         if (code == 3) {
             Q_EMIT failed(tr("Install Steam from the Store and open it once first."));
         } else if (code == 5) {
-            Q_EMIT failed(tr("The download did not match what Wild OS expects, so it was not used. Try again later."));
+            Q_EMIT failed(tr("The download did not match what Loomra OS expects, so it was not used. Try again later."));
         } else if (code != 0) {
-            Q_EMIT failed(tr("Wild OS Proton could not be downloaded. Check you're online and try again."));
+            Q_EMIT failed(tr("Loomra OS Proton could not be downloaded. Check you're online and try again."));
         }
         refresh();
     });

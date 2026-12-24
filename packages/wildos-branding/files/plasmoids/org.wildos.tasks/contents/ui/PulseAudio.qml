@@ -3,7 +3,7 @@
 
     SPDX-License-Identifier: GPL-2.0-or-later
 
-    Wild OS fork of the Plasma 6.3.6 task manager's PulseAudio.qml, changed
+    Loomra OS fork of the Plasma 6.3.6 task manager's PulseAudio.qml, changed
     to take the task manager backend as a property, to expose each stream's
     name and to say when a stream starts playing.
 */

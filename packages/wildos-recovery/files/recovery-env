@@ -372,7 +372,7 @@ def write_app_lists(r, home_root):
         flatpaks = sorted(os.listdir(fp))
     if not apt_apps and not flatpaks:
         return
-    text = ["Apps on this PC before Wild OS was reset on " + time.strftime("%-d %B %Y") + ".",
+    text = ["Apps on this PC before Loomra OS was reset on " + time.strftime("%-d %B %Y") + ".",
             "Install them again from the Store.", ""]
     if flatpaks:
         text += ["From the Store:"] + ["  " + a for a in flatpaks] + [""]
@@ -397,13 +397,13 @@ def reset_keep():
     rd = reset_dir()
     r = subprocess.run([RESET_COPY, "verify", rd], capture_output=True, text=True)
     if r.returncode != 0:
-        answer(ok=False, why="The copy of Wild OS on this PC didn't pass its check (" + r.stdout.strip() + ").")
+        answer(ok=False, why="The copy of Loomra OS on this PC didn't pass its check (" + r.stdout.strip() + ").")
         return
     t = top()
     target = root()
 
     # A restore point first, so even a reset can be undone.
-    cmd = [RP, "create", "--label", "Before resetting Wild OS", "--kind", "manual", "--boot", BOOT]
+    cmd = [RP, "create", "--label", "Before resetting Loomra OS", "--kind", "manual", "--boot", BOOT]
     cmd += ["--top", t] if t else ["--target", target]
     run(cmd, check=False)
 
@@ -464,10 +464,10 @@ def reset_keep():
         menu = c.run(["update-grub"], check=False)
     grubenv("unset", "wildos_tries")
     if not started:
-        answer(ok=False, why="Wild OS was reset, but its start-up files could not be made. Choose Start the earlier version to go back to before the reset.")
+        answer(ok=False, why="Loomra OS was reset, but its start-up files could not be made. Choose Start the earlier version to go back to before the reset.")
         return
     if menu.returncode != 0:
-        answer(ok=False, why="Wild OS was reset, but the start-up menu could not be written. Use Repair tools > Repair start-up.")
+        answer(ok=False, why="Loomra OS was reset, but the start-up menu could not be written. Use Repair tools > Repair start-up.")
         return
     answer(ok=True)
 
@@ -512,7 +512,7 @@ def unmount_everywhere(name):
 def prepare_wipe():
     """The image runs from memory: close the disk and hand it to the installer."""
     if not in_ram():
-        answer(ok=False, why="The copy of Wild OS is not in memory.")
+        answer(ok=False, why="The copy of Loomra OS is not in memory.")
         return
     _, name = luks_device()
     # The installer takes the new system's reset copy from where it started

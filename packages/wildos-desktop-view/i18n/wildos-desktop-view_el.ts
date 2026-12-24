@@ -115,8 +115,8 @@
             <translation>Να εκτελεστεί το %1;</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Αυτή η συντόμευση ξεκινά ένα πρόγραμμα που δεν συνοδεύει το Wild OS ή το Store. Εκτελέστε την μόνο αν γνωρίζετε από πού προήλθε.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Αυτή η συντόμευση ξεκινά ένα πρόγραμμα που δεν συνοδεύει το Loomra OS ή το Store. Εκτελέστε την μόνο αν γνωρίζετε από πού προήλθε.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>Το %1 έχει κατασκευαστεί για διαφορετικό τύπο επεξεργαστή, επομένως δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή. Κάντε λήψη της έκδοσης που φέρει την ένδειξη x86_64 ή amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Αυτό είναι ένα πρόγραμμα που δεν συνοδεύει το Wild OS ή το Store και δεν έχει ελεγχθεί από κανέναν. Μπορεί να ανοίξει και να αλλάξει οποιοδήποτε από τα αρχεία σας. Εκτελέστε το μόνο αν εμπιστεύεστε από πού προήλθε.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Αυτό είναι ένα πρόγραμμα που δεν συνοδεύει το Loomra OS ή το Store και δεν έχει ελεγχθεί από κανέναν. Μπορεί να ανοίξει και να αλλάξει οποιοδήποτε από τα αρχεία σας. Εκτελέστε το μόνο αν εμπιστεύεστε από πού προήλθε.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>δημιουργία φακέλου</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Το Wild OS δεν μπόρεσε να το ανοίξει.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να το ανοίξει.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Πληκτρολογήστε πού πρέπει να οδηγεί η συντόμευση.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Το Wild OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Το Loomra OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Αυτή δεν είναι τοποθεσία που γνωρίζει το Wild OS. Πληκτρολογήστε έναν φάκελο ή αρχείο όπως ~/Documents ή μια διεύθυνση web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Αυτή δεν είναι τοποθεσία που γνωρίζει το Loomra OS. Πληκτρολογήστε έναν φάκελο ή αρχείο όπως ~/Documents ή μια διεύθυνση web.</translation>
         </message>
         <message>
             <source>make a file</source>

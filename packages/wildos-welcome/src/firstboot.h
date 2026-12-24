@@ -44,7 +44,7 @@ class FirstBoot : public QObject
     // every network the computer joins sees it.
     Q_PROPERTY(QString suggestedComputerName READ suggestedComputerName CONSTANT)
     Q_PROPERTY(bool encrypted READ encrypted CONSTANT)
-    // The pictures an account can start with: Wild OS's own, then the
+    // The pictures an account can start with: Loomra OS's own, then the
     // photos that come with the desktop.
     Q_PROPERTY(QStringList pictures READ pictures CONSTANT)
 

@@ -8,7 +8,7 @@
 
 // Touchpad gestures, kept in wildosrc [Gestures]. KWin's wildos_gestures
 // effect reads the three and four-finger swipes and taps and three-finger
-// drag, and Wild OS apps read the two-finger swipe between pages, each the
+// drag, and Loomra OS apps read the two-finger swipe between pages, each the
 // moment it changes.
 class Gestures : public QObject
 {

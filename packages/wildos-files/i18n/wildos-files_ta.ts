@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>டிரைவ் இப்போது இணைக்கப்படவில்லை.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>கோப்புகள் நீக்கக்கூடிய டிரைவ்களை மட்டுமே வடிவமைக்கும், Wild OS இயங்கும் டிரைவை ஒருபோதும் வடிவமைக்காது.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>கோப்புகள் நீக்கக்கூடிய டிரைவ்களை மட்டுமே வடிவமைக்கும், Loomra OS இயங்கும் டிரைவை ஒருபோதும் வடிவமைக்காது.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>இந்த வட்டுப் படிமத்தைத் திறக்க முடியவில்லை. அதைப் படிக்க உங்களுக்கு அனுமதி உள்ளதா எனச் சரிபார்த்து, மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>இந்த வட்டுப் படிமத்தைத் திறக்க முடியவில்லை. அது சேதமடைந்திருக்கலாம், அல்லது Wild OS படிக்கக்கூடிய வட்டுப் படிம வகையாக இல்லாமல் இருக்கலாம்.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>இந்த வட்டுப் படிமத்தைத் திறக்க முடியவில்லை. அது சேதமடைந்திருக்கலாம், அல்லது Loomra OS படிக்கக்கூடிய வட்டுப் படிம வகையாக இல்லாமல் இருக்கலாம்.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 இல் %2 என்ற பகிர்ந்த கோப்புறை இல்லை. பெயரைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 கோப்புகளை SMB1 மூலம் மட்டுமே பகிர்கிறது. இது இனி பாதுகாப்பற்ற பழைய முறை என்பதால் Wild OS இதைப் பயன்படுத்துவதில்லை. அதன் அமைப்புகளில் SMB2 அல்லது SMB3 ஐ இயக்கி மீண்டும் முயலவும்.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 கோப்புகளை SMB1 மூலம் மட்டுமே பகிர்கிறது. இது இனி பாதுகாப்பற்ற பழைய முறை என்பதால் Loomra OS இதைப் பயன்படுத்துவதில்லை. அதன் அமைப்புகளில் SMB2 அல்லது SMB3 ஐ இயக்கி மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>%1 ஐ இயக்கவா?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>இந்தச் சுருக்குவழி ஒரு நிரலைத் தொடங்குகிறது, அது Wild OS உடனோ Store உடனோ வரவில்லை. அது எங்கிருந்து வந்தது என்று தெரிந்தால் மட்டுமே இயக்கவும்.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>இந்தச் சுருக்குவழி ஒரு நிரலைத் தொடங்குகிறது, அது Loomra OS உடனோ Store உடனோ வரவில்லை. அது எங்கிருந்து வந்தது என்று தெரிந்தால் மட்டுமே இயக்கவும்.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>அந்த உருப்படி இப்போது இல்லை. அது நகர்த்தப்பட்டிருக்கலாம் அல்லது நீக்கப்பட்டிருக்கலாம்.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS ஆல் %1 முடியவில்லை.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS ஆல் %1 முடியவில்லை.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 வேறு வகைச் செயலிக்காக உருவாக்கப்பட்டது, அதனால் இந்தக் கணினியில் இயங்காது. அதற்குப் பதிலாக x86_64 அல்லது amd64 எனக் குறிக்கப்பட்ட பதிப்பைப் பதிவிறக்கவும்.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>இது Wild OS உடனோ Store உடனோ வராத ஒரு நிரல், அதை யாரும் சரிபார்க்கவில்லை. இது உங்கள் எந்தக் கோப்பையும் திறந்து மாற்றலாம். அது எங்கிருந்து வந்தது என்று நம்பினால் மட்டுமே இயக்கவும்.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>இது Loomra OS உடனோ Store உடனோ வராத ஒரு நிரல், அதை யாரும் சரிபார்க்கவில்லை. இது உங்கள் எந்தக் கோப்பையும் திறந்து மாற்றலாம். அது எங்கிருந்து வந்தது என்று நம்பினால் மட்டுமே இயக்கவும்.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>நீக்கப்பட்ட உருப்படிகள் இப்போது மறுசுழற்சி தொட்டியில் இல்லை, அதனால் அவற்றைத் திரும்ப வைக்க முடியாது.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ஆல் இதைத் திறக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ஆல் இதைத் திறக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>சுருக்குவழி எங்கே செல்ல வேண்டும் என்பதைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ஆல் “%1” ஐக் கண்டுபிடிக்க முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>அது Wild OS க்குத் தெரிந்த இடம் அல்ல. ~/Documents போன்ற ஒரு கோப்புறை அல்லது கோப்பை, அல்லது ஒரு இணைய முகவரியைத் தட்டச்சு செய்யவும்.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>அது Loomra OS க்குத் தெரிந்த இடம் அல்ல. ~/Documents போன்ற ஒரு கோப்புறை அல்லது கோப்பை, அல்லது ஒரு இணைய முகவரியைத் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>பாதுகாப்புப் பெட்டியில் திறக்கவா?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 உங்கள் கோப்புகள் மற்றும் நெட்வொர்க்கிலிருந்து தனிமைப்படுத்தப்படுகிறது, ஒலி அல்லது கேமரா இல்லாமல். அது சேமிக்கும் எதுவும் மூடப்பட்டதும் போய்விடும். இது பெரும்பாலான தீங்குகளைத் தடுக்கும், ஆனால் Wild OS ஐயே தாக்க உருவாக்கப்பட்ட நிரல் இன்னும் வெளியேறக்கூடும்.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 உங்கள் கோப்புகள் மற்றும் நெட்வொர்க்கிலிருந்து தனிமைப்படுத்தப்படுகிறது, ஒலி அல்லது கேமரா இல்லாமல். அது சேமிக்கும் எதுவும் மூடப்பட்டதும் போய்விடும். இது பெரும்பாலான தீங்குகளைத் தடுக்கும், ஆனால் Loomra OS ஐயே தாக்க உருவாக்கப்பட்ட நிரல் இன்னும் வெளியேறக்கூடும்.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>கோப்புகள்</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>கோப்புகள் USB ஸ்டிக்குகள் மற்றும் SD அட்டைகள் போன்ற நீக்கக்கூடிய டிரைவ்களை மட்டுமே வடிவமைக்கும், Wild OS இயங்கும் டிரைவை ஒருபோதும் வடிவமைக்காது.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>கோப்புகள் USB ஸ்டிக்குகள் மற்றும் SD அட்டைகள் போன்ற நீக்கக்கூடிய டிரைவ்களை மட்டுமே வடிவமைக்கும், Loomra OS இயங்கும் டிரைவை ஒருபோதும் வடிவமைக்காது.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>இந்த %1 ஐ வடிவமைக்கவா?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>இந்த %1 இல் Wild OS படிக்கக்கூடியது எதுவும் இல்லை, அதனால் பயன்படுத்துவதற்கு முன் அதை வடிவமைக்க வேண்டும். வடிவமைத்தால் அதிலுள்ள அனைத்தும் அழிக்கப்படும்.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>இந்த %1 இல் Loomra OS படிக்கக்கூடியது எதுவும் இல்லை, அதனால் பயன்படுத்துவதற்கு முன் அதை வடிவமைக்க வேண்டும். வடிவமைத்தால் அதிலுள்ள அனைத்தும் அழிக்கப்படும்.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>இந்தக் கோப்புறை நீங்கள் துண்டிக்கக்கூடிய டிரைவில் உள்ளது. அதை வேறொரு கணினியில் இணைக்கும் எவரும் இந்தக் கோப்புகளைத் திறக்கலாம்.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>இந்தக் கோப்புறைகள் Wild OS க்குச் சொந்தமானவை. நீங்கள் சுற்றிப் பார்க்கலாம், ஆனால் நிர்வாகி மட்டுமே இவற்றை மாற்ற முடியும்.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>இந்தக் கோப்புறைகள் Loomra OS க்குச் சொந்தமானவை. நீங்கள் சுற்றிப் பார்க்கலாம், ஆனால் நிர்வாகி மட்டுமே இவற்றை மாற்ற முடியும்.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>இது ஒரு கோப்பு, கோப்புறை அல்ல.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS ஆல் இந்தக் கோப்புறையைத் திறக்க முடியவில்லை.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS ஆல் இந்தக் கோப்புறையைத் திறக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>நிர்வாகி</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>இந்தக் கோப்புறையை நிர்வாகியாகத் திறந்துள்ளீர்கள். இங்கே நீங்கள் மாற்றும் எதுவும் Wild OS ஐயே மாற்றும், எனவே கவனமாக இருக்கவும்.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>இந்தக் கோப்புறையை நிர்வாகியாகத் திறந்துள்ளீர்கள். இங்கே நீங்கள் மாற்றும் எதுவும் Loomra OS ஐயே மாற்றும், எனவே கவனமாக இருக்கவும்.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>அருகிலுள்ள கணினிக்கு அனுப்பு</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>இந்த நெட்வொர்க்கில் உள்ள, இந்தக் கணினியுடன் இணைக்கப்படாத Wild OS கணினிகள். எதுவும் வருவதற்கு முன் மற்றக் கணினி கேட்கும்.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>இந்த நெட்வொர்க்கில் உள்ள, இந்தக் கணினியுடன் இணைக்கப்படாத Loomra OS கணினிகள். எதுவும் வருவதற்கு முன் மற்றக் கணினி கேட்கும்.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>அருகிலுள்ள கணினிகளைத் தேடுகிறது. அவற்றுக்கு Wild OS தேவை, மேலும் இரண்டிலும் இந்த நெட்வொர்க் தனிப்பட்ட எனக் குறிக்கப்பட்டிருக்க வேண்டும்.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>அருகிலுள்ள கணினிகளைத் தேடுகிறது. அவற்றுக்கு Loomra OS தேவை, மேலும் இரண்டிலும் இந்த நெட்வொர்க் தனிப்பட்ட எனக் குறிக்கப்பட்டிருக்க வேண்டும்.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>இந்த டிஜிட்டல் கையொப்பம் சரியாக உள்ளது.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>இந்த டிஜிட்டல் கையொப்பம் செல்லுபடியாகாது. கையொப்பமிட்ட பிறகு கோப்பு மாற்றப்பட்டிருக்கலாம், அல்லது கையொப்பமிட்டவர் Wild OS நம்பும் ஒருவர் அல்ல.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>இந்த டிஜிட்டல் கையொப்பம் செல்லுபடியாகாது. கையொப்பமிட்ட பிறகு கோப்பு மாற்றப்பட்டிருக்கலாம், அல்லது கையொப்பமிட்டவர் Loomra OS நம்பும் ஒருவர் அல்ல.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>கையொப்பமிட்ட நேரம்</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>ஆன்லைனுக்குச் செல்லாமல் Wild OS நம்பும் சான்றிதழ் அதிகார அமைப்புகளுடன் சரிபார்க்கப்பட்டது, எனவே பின்னர் திரும்பப் பெறப்பட்ட சான்றிதழ் கண்டறியப்படாது.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>ஆன்லைனுக்குச் செல்லாமல் Loomra OS நம்பும் சான்றிதழ் அதிகார அமைப்புகளுடன் சரிபார்க்கப்பட்டது, எனவே பின்னர் திரும்பப் பெறப்பட்ட சான்றிதழ் கண்டறியப்படாது.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>இதற்கு</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS ஆல் இங்கே %1 ஐ உருவாக்க முடியவில்லை. இடம் உள்ளதா, இந்தக் கோப்புறையில் சேமிக்க முடியுமா எனச் சரிபார்க்கவும்.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS ஆல் இங்கே %1 ஐ உருவாக்க முடியவில்லை. இடம் உள்ளதா, இந்தக் கோப்புறையில் சேமிக்க முடியுமா எனச் சரிபார்க்கவும்.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

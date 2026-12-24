@@ -72,7 +72,7 @@ void notify(const QString &summary, const QString &body, const QString &icon)
 {
     auto message = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.Notifications"), QStringLiteral("/org/freedesktop/Notifications"),
                                                   QStringLiteral("org.freedesktop.Notifications"), QStringLiteral("Notify"));
-    message << QStringLiteral("Wild OS") << uint(0) << icon << summary << body << QStringList() << QVariantMap() << int(-1);
+    message << QStringLiteral("Loomra OS") << uint(0) << icon << summary << body << QStringList() << QVariantMap() << int(-1);
     QDBusConnection::sessionBus().call(message, QDBus::Block, 5000);
 }
 

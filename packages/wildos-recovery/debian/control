@@ -1,7 +1,7 @@
 Source: wildos-recovery
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -36,10 +36,10 @@ Depends:
  qml6-module-qtquick-shapes,
  qml6-module-qtquick-window,
  qml6-module-qtqml-workerscript,
-Description: Wild OS restore points and start-up recovery
+Description: Loomra OS restore points and start-up recovery
  Restore points before every update and driver install, going back to one
  from Settings or at start-up, start-up recovery after two failed starts or
- with Shift held, and Reset Wild OS from a signed copy of the release kept
+ with Shift held, and Reset Loomra OS from a signed copy of the release kept
  on the PC.
  .
  On a Btrfs system a restore point is a read-only snapshot of the system

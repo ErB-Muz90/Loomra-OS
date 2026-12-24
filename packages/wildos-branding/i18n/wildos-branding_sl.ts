@@ -1275,8 +1275,8 @@
             <translation>Drsni trak</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Dobrodošli v Wild OS. Po izdelavi te kopije so izšle posodobitve, zato jih je vredno namestiti zdaj. To lahko storite tudi pozneje prek te ikone.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Dobrodošli v Loomra OS. Po izdelavi te kopije so izšle posodobitve, zato jih je vredno namestiti zdaj. To lahko storite tudi pozneje prek te ikone.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2917,8 +2917,8 @@
             <translation>%1 od %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Neuporabljen pomnilnik se vrne sistemu Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Neuporabljen pomnilnik se vrne sistemu Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2929,8 +2929,8 @@
             <translation>Priprava sistema Windows. Vaša aplikacija se odpre takoj, ko bo pripravljen.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Nameščanje posodobitev za Windows in Office, ki jih je Wild OS preizkusil. Ko bo končano, se vaše aplikacije odprejo kot običajno.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Nameščanje posodobitev za Windows in Office, ki jih je Loomra OS preizkusil. Ko bo končano, se vaše aplikacije odprejo kot običajno.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3261,8 +3261,8 @@
             <translation>Blokirane naprave USB</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS zadrži nove naprave USB, dokler ne potrdite, da so v redu. Dovolite samo naprave, ki jih prepoznate.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS zadrži nove naprave USB, dokler ne potrdite, da so v redu. Dovolite samo naprave, ki jih prepoznate.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4216,8 +4216,8 @@
             <translation>Vse je posodobljeno</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Posodobitve se začnejo, ko je Wild OS nameščen</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Posodobitve se začnejo, ko je Loomra OS nameščen</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4585,8 +4585,8 @@
             <translation>Znova zaženite, da dokončate posodabljanje</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS je posodobljen</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS je posodobljen</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4597,8 +4597,8 @@
             <translation>Posodobitve še niso bile preverjene</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS se posodablja sam, ko je nameščen v vašem računalniku.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS se posodablja sam, ko je nameščen v vašem računalniku.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5009,8 +5009,8 @@
             <translation>Posodobitve so začasno ustavljene</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Posodobitve sistema Wild OS se namestijo same. Lahko nadaljujete z delom.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Posodobitve sistema Loomra OS se namestijo same. Lahko nadaljujete z delom.</translation>
         </message>
         <message>
             <source>Main and side</source>

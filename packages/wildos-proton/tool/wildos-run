@@ -225,7 +225,7 @@ def vc_runtime(env, prefix):
 
 def windows_profile(install_path):
     """The Windows user folder whose settings and saves this game should use,
-    when the game itself lives on a Windows drive Wild OS set up."""
+    when the game itself lives on a Windows drive Loomra OS set up."""
     try:
         with open(os.path.join(CONFIG, "windows-games.json")) as f:
             drives = json.load(f).get("drives", [])
@@ -285,7 +285,7 @@ def write_log(appid):
 
 
 def windows_out_of_the_way():
-    """Before the game starts, Wild OS's game mode helper shuts Windows mode
+    """Before the game starts, Loomra OS's game mode helper shuts Windows mode
     down if it is running or paused, so the game gets the memory it holds.
     The helper runs outside Steam's container; the two meet through a file
     in the home folder both can see. It takes the file within moments, as
@@ -318,7 +318,7 @@ def windows_out_of_the_way():
 
 def main():
     if len(sys.argv) < 2 or not os.path.exists(PROTON):
-        sys.stderr.write("wildos-run: Wild OS Proton is not fully installed\n")
+        sys.stderr.write("wildos-run: Loomra OS Proton is not fully installed\n")
         return 1
     verb, args = sys.argv[1], sys.argv[2:]
     env = os.environ

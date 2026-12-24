@@ -44,7 +44,7 @@ PageScroll {
     }
 
     readonly property bool active: settings.active
-    // KWin spells the schedule by name; older Wild OS wrote its number.
+    // KWin spells the schedule by name; older Loomra OS wrote its number.
     readonly property var modeNames: ["Automatic", "Location", "Times", "Constant"]
     readonly property int mode: {
         const stored = String(settings.mode);

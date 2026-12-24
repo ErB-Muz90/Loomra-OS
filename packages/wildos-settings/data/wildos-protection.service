@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS protection level
+Description=Loomra OS protection level
 Documentation=file:///usr/libexec/wildos/settings-protection
 # The firewall goes up before any network does.
 DefaultDependencies=no

@@ -108,8 +108,8 @@
             <translation>சேமி</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Wild OS இல் எவை வேலை செய்கின்றன</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Loomra OS இல் எவை வேலை செய்கின்றன</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>கிடைக்கவில்லை</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler திரையுடன் கூடிய NZXT Kraken கூலர்களுடன் வேலை செய்கிறது.&lt;/b&gt; மற்றத் தயாரிப்புகளுக்கு இன்னும் ஆதரவு இல்லை. இது Wild OS இன் ஒரு பகுதி, திறந்த மூல இயக்கிகளின் மேல் கட்டப்பட்டது, NZXT ஆல் தயாரிக்கப்படவோ ஆதரிக்கப்படவோ இல்லை. Kraken என்பது NZXT இன் வர்த்தகக் குறி.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler திரையுடன் கூடிய NZXT Kraken கூலர்களுடன் வேலை செய்கிறது.&lt;/b&gt; மற்றத் தயாரிப்புகளுக்கு இன்னும் ஆதரவு இல்லை. இது Loomra OS இன் ஒரு பகுதி, திறந்த மூல இயக்கிகளின் மேல் கட்டப்பட்டது, NZXT ஆல் தயாரிக்கப்படவோ ஆதரிக்கப்படவோ இல்லை. Kraken என்பது NZXT இன் வர்த்தகக் குறி.</translation>
         </message>
     </context>
     <context>
@@ -944,8 +944,8 @@
             <translation>இந்தக் கணினியில் உள்ள ஒவ்வொரு விளக்கும், இப்போது இருக்கும்படி. ஒரு விளைவு அனைத்திலும் இயங்கும்.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Wild OS ஆல் பார்க்க முடிந்த ஆனால் கட்டுப்படுத்த முடியாத ஒரு பாகம். அதன் விளக்குகள் இருப்பதுபோலவே விடப்படுகின்றன.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Loomra OS ஆல் பார்க்க முடிந்த ஆனால் கட்டுப்படுத்த முடியாத ஒரு பாகம். அதன் விளக்குகள் இருப்பதுபோலவே விடப்படுகின்றன.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -984,16 +984,16 @@
             <translation>இதற்குச் சில வினாடிகள் ஆகும்.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>Wild OS விளக்குகளை அமைக்கப் பயன்படுத்தும் OpenRGB தொடங்கவில்லை. அமைப்புகளில் ஒளியமைப்பை அணைத்து மீண்டும் இயக்கவும்.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>Loomra OS விளக்குகளை அமைக்கப் பயன்படுத்தும் OpenRGB தொடங்கவில்லை. அமைப்புகளில் ஒளியமைப்பை அணைத்து மீண்டும் இயக்கவும்.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS விளக்குகளை OpenRGB மூலம் அமைக்கிறது, அது இந்தக் கணினியில் நிறுவப்படவில்லை அல்லது இயங்கவில்லை. அது இல்லாமல் Cooler எந்த விளக்கையும் தொடாது.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS விளக்குகளை OpenRGB மூலம் அமைக்கிறது, அது இந்தக் கணினியில் நிறுவப்படவில்லை அல்லது இயங்கவில்லை. அது இல்லாமல் Cooler எந்த விளக்கையும் தொடாது.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Wild OS பாதுகாப்பாகக் கட்டுப்படுத்தக்கூடிய இந்தக் கணினியின் எந்தப் பாகத்திலும் விளக்குகள் இல்லை. நினைவகம் மற்றும் பெரும்பாலான கிராபிக்ஸ் அட்டைகளின் விளக்குகள் வேண்டுமென்றே தொடப்படுவதில்லை: அவை கணினிக்குள் உள்ள ஒரு இணைப்பு வழியாக அணுகப்படுகின்றன, அங்கே தவறான செய்தி வன்பொருளைச் சேதப்படுத்தலாம்.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Loomra OS பாதுகாப்பாகக் கட்டுப்படுத்தக்கூடிய இந்தக் கணினியின் எந்தப் பாகத்திலும் விளக்குகள் இல்லை. நினைவகம் மற்றும் பெரும்பாலான கிராபிக்ஸ் அட்டைகளின் விளக்குகள் வேண்டுமென்றே தொடப்படுவதில்லை: அவை கணினிக்குள் உள்ள ஒரு இணைப்பு வழியாக அணுகப்படுகின்றன, அங்கே தவறான செய்தி வன்பொருளைச் சேதப்படுத்தலாம்.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1008,8 +1008,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>ஒவ்வொரு பாகமும் தனக்கு எந்த மண்டலங்கள் உள்ளன, ஒவ்வொன்றிலும் எத்தனை விளக்குகள் என்பதை Wild OS க்குச் சொல்கிறது. அவை இங்கே பட்டைகள், வளையங்கள் மற்றும் தனி விளக்குகளாக வரையப்படுகின்றன, அவை இருக்கும் இடத்தின் வரைபடமாக அல்ல.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>ஒவ்வொரு பாகமும் தனக்கு எந்த மண்டலங்கள் உள்ளன, ஒவ்வொன்றிலும் எத்தனை விளக்குகள் என்பதை Loomra OS க்குச் சொல்கிறது. அவை இங்கே பட்டைகள், வளையங்கள் மற்றும் தனி விளக்குகளாக வரையப்படுகின்றன, அவை இருக்கும் இடத்தின் வரைபடமாக அல்ல.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1188,12 +1188,12 @@
             <translation>பார்க்கப்பட்டது, கட்டுப்படுத்தப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>இந்தப் பாகம் இங்கே இருப்பதை Wild OS பார்க்கிறது, ஆனால் அதன் விளக்குகளைக் கட்டுப்படுத்தாது. அவை கணினிக்குள் உள்ள ஒரு இணைப்பு வழியாக அணுகப்படுகின்றன, அங்கே தவறான செய்தி வன்பொருளைச் சேதப்படுத்தலாம், அதனால் Cooler அதை ஒருபோதும் பயன்படுத்தாது, இந்த விளக்குகளை இருப்பதுபோலவே விட்டுவிடும்.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>இந்தப் பாகம் இங்கே இருப்பதை Loomra OS பார்க்கிறது, ஆனால் அதன் விளக்குகளைக் கட்டுப்படுத்தாது. அவை கணினிக்குள் உள்ள ஒரு இணைப்பு வழியாக அணுகப்படுகின்றன, அங்கே தவறான செய்தி வன்பொருளைச் சேதப்படுத்தலாம், அதனால் Cooler அதை ஒருபோதும் பயன்படுத்தாது, இந்த விளக்குகளை இருப்பதுபோலவே விட்டுவிடும்.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>இந்தப் பாகம் இங்கே இருப்பதை Wild OS பார்க்கிறது, ஆனால் அதன் விளக்குகளை அமைக்கப் பாதுகாப்பான வழி இல்லை, அதனால் Cooler அவற்றை இருப்பதுபோலவே விட்டுவிடும்.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>இந்தப் பாகம் இங்கே இருப்பதை Loomra OS பார்க்கிறது, ஆனால் அதன் விளக்குகளை அமைக்கப் பாதுகாப்பான வழி இல்லை, அதனால் Cooler அவற்றை இருப்பதுபோலவே விட்டுவிடும்.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1340,8 +1340,8 @@
             <translation>கூலருக்கு அனுப்ப ஒன்றைக் கிளிக் செய்யவும்</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Wild OS குறியைக் காட்டு</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Loomra OS குறியைக் காட்டு</translation>
         </message>
         <message>
             <source>A small W on the face</source>

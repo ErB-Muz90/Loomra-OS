@@ -33,7 +33,7 @@ Theme=org.wildos.desktop
 [Wallpaper]
 Image=WildOS
 
-# The desktop itself is Wild OS's own containment (wildos-desktop-view):
+# The desktop itself is Loomra OS's own containment (wildos-desktop-view):
 # Plasma creates each screen's desktop from this when an account first
 # logs in, before the layout script sets the wallpaper on it.
 [Desktop][org.kde.plasma.desktop]

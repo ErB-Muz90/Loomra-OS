@@ -115,8 +115,8 @@
             <translation>Да се стартира ли %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Този пряк път стартира програма, която не е дошла с Wild OS или Store. Стартирайте я само ако знаете откъде е.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Този пряк път стартира програма, която не е дошла с Loomra OS или Store. Стартирайте я само ако знаете откъде е.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 е направено за друг тип процесор, затова не може да работи на този компютър. Изтеглете версията, отбелязана с x86_64 или amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Това е програма, която не е дошла с Wild OS или Store и никой не я е проверил. Тя може да отваря и променя всичките ви файлове. Стартирайте я само ако се доверявате на източника ѝ.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Това е програма, която не е дошла с Loomra OS или Store и никой не я е проверил. Тя може да отваря и променя всичките ви файлове. Стартирайте я само ако се доверявате на източника ѝ.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>създаване на папка</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS не можа да отвори това.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS не можа да отвори това.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Въведете къде да води прякият път.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не може да намери „%1“. Проверете правописа и опитайте отново.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не може да намери „%1“. Проверете правописа и опитайте отново.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Това не е място, което Wild OS познава. Въведете папка или файл, например ~/Documents, или уеб адрес.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Това не е място, което Loomra OS познава. Въведете папка или файл, например ~/Documents, или уеб адрес.</translation>
         </message>
         <message>
             <source>make a file</source>

@@ -1,5 +1,5 @@
 #!/usr/bin/python3 -I
-"""Wild OS's firewall, for Settings > Privacy and security > Firewall.
+"""Loomra OS's firewall, for Settings > Privacy and security > Firewall.
 
 Runs as root: through pkexec (org.wildos.settings.policy) for the choices
 made in Settings, from settings-protection when the protection level
@@ -97,7 +97,7 @@ SERVICES = {
 }
 
 PHONE_LINK = "/usr/libexec/wildos/wildos-link"
-# 1716 sessions, 1717 pairing, and UDP 1718 for finding Wild OS PCs on
+# 1716 sessions, 1717 pairing, and UDP 1718 for finding Loomra OS PCs on
 # the network (Link a device, Send to > Nearby, and a linked PC whose
 # address changed). Opening 1718 only where 1716 is open is what keeps
 # that discovery to Home networks: elsewhere neither the queries nor the
@@ -112,14 +112,14 @@ MIRROR_PORTS = (("tcp", 1719),)
 
 def usb_link(dev):
     """A network over a USB cable: a phone sharing its connection, or the
-    link Wild OS Mobile makes when plugged in."""
+    link Loomra OS Mobile makes when plugged in."""
     try:
         return "/usb" in os.path.realpath("/sys/class/net/%s/device" % dev)
     except OSError:
         return False
 
 
-# mDNS, as Wild OS has always let in: how printers, Chromecasts and AirPlay
+# mDNS, as Loomra OS has always let in: how printers, Chromecasts and AirPlay
 # speakers are found and announce themselves. SSDP and WS-Discovery replies
 # come back to a temporary port that no rule here can open, and Windows PCs
 # find this one through File sharing's own wsdd2 port.

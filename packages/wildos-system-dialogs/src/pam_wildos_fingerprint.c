@@ -2,7 +2,7 @@
 // an approval on the linked phone, whichever comes first, from one prompt.
 //
 // pam_fprintd can only wait for the finger or let the password through, one
-// after the other, so Wild OS's common-auth asks for an empty password to mean
+// after the other, so Loomra OS's common-auth asks for an empty password to mean
 // "use my finger" (fingerprint-turn). Here the reader listens while the
 // password is typed: fprintd's own fprintd-verify runs in a child process,
 // and the terminal and the child's output are watched together with poll().

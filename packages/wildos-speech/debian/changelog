@@ -4,29 +4,29 @@ wildos-speech (0.1.3) trixie; urgency=medium
     way eSpeak NG voices do, so an app's own volume slider works across
     its whole range.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:06:14 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:06:14 +0000
 
 wildos-speech (0.1.2) trixie; urgency=medium
 
   * Speaks in the voice and at the speed picked in Settings > Accessibility >
-    Voice, for every language: Wild OS's voices now handle all speech and
+    Voice, for every language: Loomra OS's voices now handle all speech and
     pass languages without natural voices to eSpeak NG with the picked
     standard voice and speed. Apps that choose a voice from the list find
     the picked one first.
   * Natural voices for Spanish, French, Hindi and Brazilian Portuguese, and
     ten more American English voices.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
 
 wildos-speech (0.1.1) trixie; urgency=medium
 
   * Italian speaks in Kokoro voices too, Sara and Nicola.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 16:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 16:45:00 +0000
 
 wildos-speech (0.1.0) trixie; urgency=medium
 
   * Kokoro voices for English: Brave's web speech, screen readers and apps
     speak in natural voices, British by default, instead of eSpeak.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 17:35:02 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 17:35:02 +0000

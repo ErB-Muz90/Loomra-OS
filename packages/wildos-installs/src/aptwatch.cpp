@@ -22,7 +22,7 @@ const QString termLog = QStringLiteral("/var/log/apt/term.log");
 const QString listDir = QStringLiteral("/run/wildos-installs");
 
 // Runs that are updates, not installs: the automatic security updates and
-// Wild OS's own background updates.
+// Loomra OS's own background updates.
 const QStringList updaters = {QStringLiteral("unattended-upgr"), QStringLiteral("apt.systemd.dai"), QStringLiteral("updates-backgro")};
 const QStringList aptFrontends = {QStringLiteral("apt"), QStringLiteral("apt-get"), QStringLiteral("aptitude"), QStringLiteral("nala")};
 

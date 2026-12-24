@@ -541,8 +541,8 @@
             <translation>acum %1 zile</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Actualizările încep după instalarea Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Actualizările încep după instalarea Loomra OS</translation>
         </message>
         <message>
             <source>Updates not checked since %1</source>

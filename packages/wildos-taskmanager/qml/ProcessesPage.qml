@@ -5,8 +5,8 @@ import WildOS.UI as UI
 
 // Processes (TaskManager.dc): "Run new task" and "End task" in the header,
 // then the table, its column headings carrying the whole computer's use
-// (CPU, memory, the Wild OS disk's active time, the network's share of the
-// connection), grouped into Apps, Background processes and Wild OS
+// (CPU, memory, the Loomra OS disk's active time, the network's share of the
+// connection), grouped into Apps, Background processes and Loomra OS
 // processes. Select a row and press End task or Delete; right-click for
 // the rest.
 Item {
@@ -33,7 +33,7 @@ Item {
         if (!info.key || !info.canEnd) {
             return;
         }
-        // The system's own processes can take part of Wild OS with them.
+        // The system's own processes can take part of Loomra OS with them.
         if (info.group === 2) {
             confirm.key = key;
             confirm.tree = tree;
@@ -268,7 +268,7 @@ Item {
         id: confirm
         property string key
         property bool tree: false
-        text: qsTr("Wild OS uses this to run. Ending it can make part of the system stop working until you restart.")
+        text: qsTr("Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.")
 
         buttons: [
             UI.Button {

@@ -16,12 +16,12 @@
             <translation>여유 공간이 부족합니다. %1 MB가 필요합니다.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS가 홈 폴더의 Applications 폴더에 쓸 수 없습니다.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS가 홈 폴더의 Applications 폴더에 쓸 수 없습니다.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS가 시작에 추가하지 못했습니다.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS가 시작에 추가하지 못했습니다.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>이 파일은 Windows 프로그램이 아니거나 손상되었습니다. 파일을 받은 곳을 확인하고 다시 다운로드하세요.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>이 PC는 Windows 11 Home이라 아직 Wild OS에서 Windows 앱을 실행할 수 없습니다. Microsoft의 Windows 11 Pro 업그레이드는 이 PC의 라이선스를 사용합니다. 아니면 Wild OS 버전이나 웹용 Office를 사용하세요.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>이 PC는 Windows 11 Home이라 아직 Loomra OS에서 Windows 앱을 실행할 수 없습니다. Microsoft의 Windows 11 Pro 업그레이드는 이 PC의 라이선스를 사용합니다. 아니면 Loomra OS 버전이나 웹용 Office를 사용하세요.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>완벽하게 실행되지 않을 수 있습니다</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OS에서 실행되지 않습니다</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OS에서 실행되지 않습니다</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>아직 테스트하지 않음</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS에서 테스트한 앱입니다</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS에서 테스트한 앱입니다</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>이 PC에서는 실행할 수 없습니다</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS에서 아직 테스트하지 않은 앱입니다</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS에서 아직 테스트하지 않은 앱입니다</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>신뢰하는 앱만 설치하세요</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1은(는) Wild OS 앱으로 쓸 때 가장 좋습니다. 통화, 화면 공유, 알림이 기본으로 작동하고 Windows 모드 없이 바로 시작됩니다.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1은(는) Loomra OS 앱으로 쓸 때 가장 좋습니다. 통화, 화면 공유, 알림이 기본으로 작동하고 Windows 모드 없이 바로 시작됩니다.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1을(를) Wild OS 앱으로 설치(권장)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1을(를) Loomra OS 앱으로 설치(권장)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1은(는) 다른 종류의 프로세서용이라 이 PC에서 실행할 수 없습니다. 대신 x86_64 또는 amd64로 표시된 버전을 다운로드하세요.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>이 PC는 보안 설정에 따라 홈 폴더에서 프로그램을 실행할 수 없도록 되어 있습니다. Wild OS는 이 설정을 우회하지 않습니다. Store에서 앱을 설치하거나 이 PC 관리자에게 문의하세요.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>이 PC는 보안 설정에 따라 홈 폴더에서 프로그램을 실행할 수 없도록 되어 있습니다. Loomra OS는 이 설정을 우회하지 않습니다. Store에서 앱을 설치하거나 이 PC 관리자에게 문의하세요.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

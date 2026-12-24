@@ -54,7 +54,7 @@ set(LO ${CMAKE_INSTALL_PREFIX}/lib/libreoffice)
 # LibreOffice does not start if a layer names a part that is not installed.
 install(FILES lo/registry/wildos.xcd lo/registry/wildos-write.xcd lo/registry/wildos-tables.xcd lo/registry/wildos-slides.xcd
     DESTINATION ${LO}/share/registry)
-# The Wild OS ribbons sit beside LibreOffice's own under new names, so
+# The Loomra OS ribbons sit beside LibreOffice's own under new names, so
 # LibreOffice updates never overwrite them.
 install(FILES lo/ui/swriter/notebookbar_wildos.ui DESTINATION ${LO}/share/config/soffice.cfg/modules/swriter/ui)
 install(FILES lo/ui/scalc/notebookbar_wildos.ui DESTINATION ${LO}/share/config/soffice.cfg/modules/scalc/ui)
@@ -80,7 +80,7 @@ endforeach()
 # package diverts LibreOffice's copy (debian/preinst, debian/postrm).
 install(FILES lo/ui/vcl/printdialog.ui DESTINATION ${LO}/share/config/soffice.cfg/vcl/ui)
 
-# The Wild OS icon themes, built from the line icons in lo/icons. LibreOffice
+# The Loomra OS icon themes, built from the line icons in lo/icons. LibreOffice
 # finds icon themes as images_*.zip in share/config; wildos.xcd selects one.
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
 file(GLOB ICON_SOURCES CONFIGURE_DEPENDS lo/icons/svg/*.svg lo/icons/lucide/*.svg)

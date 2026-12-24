@@ -6,7 +6,7 @@ import QtQuick.Layouts
 import WildOS.Archive
 import WildOS.UI as UI
 
-// Wild OS Archive (AppArchive.dc): the title bar with the archive's name,
+// Loomra OS Archive (AppArchive.dc): the title bar with the archive's name,
 // the toolbar, the path inside the archive, the read only note, the table
 // of what is in it, the extract pane at the right and the status bar.
 // With no archive open it shows the start view instead.

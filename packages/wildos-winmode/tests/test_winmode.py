@@ -318,7 +318,7 @@ NL = chr(10)
 
 
 class NativeClient(unittest.TestCase):
-    """wildos-rdp, Wild OS's own RemoteApp client, and its fallback."""
+    """wildos-rdp, Loomra OS's own RemoteApp client, and its fallback."""
 
     def setUp(self):
         self.dir = tempfile.mkdtemp()
@@ -786,7 +786,7 @@ class SharedFolders(unittest.TestCase):
 class RecycleBinOnShare(unittest.TestCase):
     """Windows' recycle bin on the shared Desktop was "corrupted" at every
     sign-in and kept Calculator from opening (issue 233). Windows no longer
-    keeps one there, and what an old one held goes to Wild OS's Trash."""
+    keeps one there, and what an old one held goes to Loomra OS's Trash."""
 
     def info(self, path, original, version=2):
         filetime = 133000000000000000

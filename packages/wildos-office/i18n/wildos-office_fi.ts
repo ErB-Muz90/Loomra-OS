@@ -67,8 +67,8 @@
             <translation>Tyhjä laajakuvadia, valmis otsikkoa varten.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Tyhjä A4-sivu Wild OS -tyyleillä.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Tyhjä A4-sivu Loomra OS -tyyleillä.</translation>
         </message>
         <message>
             <source>Home</source>

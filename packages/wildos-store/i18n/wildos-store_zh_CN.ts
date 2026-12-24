@@ -170,8 +170,8 @@
             <translation>不使用沙盒运行</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 像你电脑上的任何程序一样运行，因此可以打开你的任何文件。它会随 Wild OS 的其余部分一起更新。</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 像你电脑上的任何程序一样运行，因此可以打开你的任何文件。它会随 Loomra OS 的其余部分一起更新。</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>正在安装沙盒版本，来自 Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>正在安装 Wild OS 版本，来自 Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>正在安装 Loomra OS 版本，来自 Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>通常是最新版本。它在沙盒中运行，因此只能访问你允许的内容。它会自行更新，与 Wild OS 无关。</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>通常是最新版本。它在沙盒中运行，因此只能访问你允许的内容。它会自行更新，与 Loomra OS 无关。</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>已在 Wild OS 上测试，并随系统其余部分一起更新。它不使用沙盒，因此可以访问你的账户能访问的所有内容。通常是较旧的版本。</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>已在 Loomra OS 上测试，并随系统其余部分一起更新。它不使用沙盒，因此可以访问你的账户能访问的所有内容。通常是较旧的版本。</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>改为安装 Wild OS 版本</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>改为安装 Loomra OS 版本</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>安装了不止一份</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 在这台电脑上既有 Wild OS 版本，也有 Flathub 版本。在“卸载”中可以选择删除哪一个。</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 在这台电脑上既有 Loomra OS 版本，也有 Flathub 版本。在“卸载”中可以选择删除哪一个。</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Keep everything you do.</source>
             <translation>在 Store 中查看</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>不是来自 Wild OS，也未经检查</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>不是来自 Loomra OS，也未经检查</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>不是来自 Store，也未经检查</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>此软件包不是 Wild OS 制作的，也未经任何检查。安装它会运行它自带的安装程序，并拥有对你电脑的完全访问权限，它安装的应用可以打开你的任何文件。Wild OS 不会更新它，除非该软件包自带更新源。请仅在你信任其来源时才安装。</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>此软件包不是 Loomra OS 制作的，也未经任何检查。安装它会运行它自带的安装程序，并拥有对你电脑的完全访问权限，它安装的应用可以打开你的任何文件。Loomra OS 不会更新它，除非该软件包自带更新源。请仅在你信任其来源时才安装。</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Keep everything you do.</source>
             <translation>它需要的组件</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>还会从 Wild OS 安装 1 个组件</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>还会从 Loomra OS 安装 1 个组件</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>还会从 Wild OS 安装 %1 个组件</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>还会从 Loomra OS 安装 %1 个组件</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Keep everything you do.</source>
             <translation>应用的签名不匹配，因此未安装任何内容。文件可能已损坏或被更改。</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>此应用需要 Wild OS 在 Flathub 上找不到的组件，因此无法安装。</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>此应用需要 Loomra OS 在 Flathub 上找不到的组件，因此无法安装。</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Keep everything you do.</source>
             <translation>无法读取此文件。它可能已损坏或只下载了一部分。</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>它可能是为 Ubuntu 或其他系统制作的，而不是 Wild OS 所基于的 Debian。请在 Store 中查找该应用，或在你获取此文件的地方查找 Flatpak 或 Debian 版本。</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>它可能是为 Ubuntu 或其他系统制作的，而不是 Loomra OS 所基于的 Debian。请在 Store 中查找该应用，或在你获取此文件的地方查找 Flatpak 或 Debian 版本。</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Keep everything you do.</source>
             <translation>%1和%2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>它需要 Wild OS 没有的组件。%1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>它需要 Loomra OS 没有的组件。%1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>它需要 %1，而 Wild OS 没有它。%2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>它需要 %1，而 Loomra OS 没有它。%2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>此软件包是为另一种电脑制作的，因此无法在这台电脑上运行。</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>它会覆盖属于 Wild OS 其他部分的文件，因此未安装。</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>它会覆盖属于 Loomra OS 其他部分的文件，因此未安装。</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>软件包自带的安装程序失败，因此可能只安装了一部分。其开发者可能有更新的版本。</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>此文件用于应用运行所依赖的组件，而不是应用。应用需要时，Wild OS 会自行获取这些组件。</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>此文件用于应用运行所依赖的组件，而不是应用。应用需要时，Loomra OS 会自行获取这些组件。</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Keep everything you do.</source>
             <translation>此文件已不存在。它可能已被移动或删除。</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Wild OS 中安装软件包的组件没有运行。请重启电脑后重试。</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Loomra OS 中安装软件包的组件没有运行。请重启电脑后重试。</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>出错了。请几分钟后重试。</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>它会替换 Wild OS 中其他部分所需的一个部分，因此无法安装。请改为在 Store 中查找该应用。</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>它会替换 Loomra OS 中其他部分所需的一个部分，因此无法安装。请改为在 Store 中查找该应用。</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>它会替换 Wild OS 中其他部分所需的 %1，因此无法安装。请改为在 Store 中查找该应用。</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>它会替换 Loomra OS 中其他部分所需的 %1，因此无法安装。请改为在 Store 中查找该应用。</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Keep everything you do.</source>
             <translation>你的文件会保留在原处。它的设置也会保留，以备你再次安装。</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>你的文件会保留在原处。Wild OS 会要求输入管理员密码。</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>你的文件会保留在原处。Loomra OS 会要求输入管理员密码。</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Keep everything you do.</source>
             <translation>Flathub 版本，为这台电脑上的所有人安装</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS 版本</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS 版本</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 安装了不止一份。选择要卸载的版本。你的文件会留在原处。</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS 会要求输入管理员密码。</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS 会要求输入管理员密码。</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Keep everything you do.</source>
             <translation>出错了。请几分钟后重试。</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS 无法连接到应用服务器。请检查你的 Internet 连接，然后重试。</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS 无法连接到应用服务器。请检查你的 Internet 连接，然后重试。</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Keep everything you do.</source>
             <translation>已取消。</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Wild OS 的其他部分需要此应用，因此必须保留。</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Loomra OS 的其他部分需要此应用，因此必须保留。</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>此应用需要 Wild OS 目前无法提供的组件。请在下次更新后重试。</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>此应用需要 Loomra OS 目前无法提供的组件。请在下次更新后重试。</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>安装此应用会删除 Wild OS 中其他部分所需的一个部分，因此未安装。</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>安装此应用会删除 Loomra OS 中其他部分所需的一个部分，因此未安装。</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Keep everything you do.</source>
             <translation>在找 %1？</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>这些免费应用在 Wild OS 上可完成同样的工作。</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>这些免费应用在 Loomra OS 上可完成同样的工作。</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Keep everything you do.</source>
             <translation>已安装 %1</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>由 Wild OS 管理</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>由 Loomra OS 管理</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Keep everything you do.</source>
             <translation>添加 Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>无法在此处添加 PPA 等软件包存储库。它们可能导致 Wild OS 无法更新。</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>无法在此处添加 PPA 等软件包存储库。它们可能导致 Loomra OS 无法更新。</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Keep everything you do.</source>
             <translation>将信任其签名密钥，因此来自它的应用无需再次询问即可安装。</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>来自这里的应用不会经过 Wild OS 检查。请仅添加你信任的来源。</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>来自这里的应用不会经过 Loomra OS 检查。请仅添加你信任的来源。</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Keep everything you do.</source>
             <translation>来自开发者和社区的应用，由 Flathub 检查并在沙盒中运行</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Wild OS 本身、我们制作的应用及其更新</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Loomra OS 本身、我们制作的应用及其更新</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Wild OS 所基于的系统，以及与之一同测试的数千个应用</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Loomra OS 所基于的系统，以及与之一同测试的数千个应用</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Keep everything you do.</source>
             <translation>%1 未使用安全连接，因此无法添加。</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 未对其应用签名，因此无法添加。Wild OS 只添加会签名的来源。</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 未对其应用签名，因此无法添加。Loomra OS 只添加会签名的来源。</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Keep everything you do.</source>
             <translation>Steam 正在安装中。</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>安装 Steam 需要更新版本的 Wild OS。请在“设置 &gt; 更新”中更新，然后重试。</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>安装 Steam 需要更新版本的 Loomra OS。请在“设置 &gt; 更新”中更新，然后重试。</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Keep everything you do.</source>
             <translation>应用会在电脑接通电源时于夜间更新。已打开的应用会等到你关闭后再更新。</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Wild OS 更新</translation>
+            <source>Loomra OS updates</source>
+            <translation>Loomra OS 更新</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>我们制作的应用。它们随 Wild OS 提供。</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>我们制作的应用。它们随 Loomra OS 提供。</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Keep everything you do.</source>
             <translation>Windows 应用</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>对于这里没有替代品的程序，Wild OS 可以运行其 Windows 版本。</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>对于这里没有替代品的程序，Loomra OS 可以运行其 Windows 版本。</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Keep everything you do.</source>
             <translation>需要 Windows 应用本身？</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS 可在沙盒中运行许多 Windows 程序。在“文件”中打开 .exe 文件，Wild OS 会提示你安装。</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS 可在沙盒中运行许多 Windows 程序。在“文件”中打开 .exe 文件，Loomra OS 会提示你安装。</translation>
         </message>
         <message>
             <source>Windows app settings</source>

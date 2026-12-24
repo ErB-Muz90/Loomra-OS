@@ -261,7 +261,7 @@ Target resolve(const QString &typed)
     if (QDir::isAbsolutePath(text) || asUrl.isLocalFile()) {
         const QFileInfo info(asUrl.isLocalFile() ? asUrl.toLocalFile() : text);
         if (!info.exists()) {
-            target.error = QCoreApplication::translate("NewItems", "Wild OS cannot find “%1”. Check the spelling and try again.").arg(typed.trimmed());
+            target.error = QCoreApplication::translate("NewItems", "Loomra OS cannot find “%1”. Check the spelling and try again.").arg(typed.trimmed());
             return target;
         }
         target.url = QUrl::fromLocalFile(info.absoluteFilePath());
@@ -283,7 +283,7 @@ Target resolve(const QString &typed)
         }
     }
     if (!url.isValid() || url.scheme().isEmpty() || (url.host().isEmpty() && url.scheme() != QLatin1String("mailto"))) {
-        target.error = QCoreApplication::translate("NewItems", "That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.");
+        target.error = QCoreApplication::translate("NewItems", "That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.");
         return target;
     }
     target.url = url;

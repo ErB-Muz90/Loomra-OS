@@ -102,7 +102,7 @@ bool Service::denyUnlessRoot()
     if (callerUid() == 0) {
         return false;
     }
-    sendErrorReply(QDBusError::AccessDenied, QStringLiteral("Only Wild OS's own helpers report installs"));
+    sendErrorReply(QDBusError::AccessDenied, QStringLiteral("Only Loomra OS's own helpers report installs"));
     return true;
 }
 

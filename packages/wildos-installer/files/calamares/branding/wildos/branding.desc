@@ -1,5 +1,5 @@
 ---
-# Wild OS installer branding. The look follows the Wild OS Design System:
+# Loomra OS installer branding. The look follows the Loomra OS Design System:
 # a dark glass window, Albert Sans, one accent (Glacier). Colours live in the QML
 # files and stylesheet.qss, because the QML sidebar and navigation draw
 # everything themselves.
@@ -9,7 +9,7 @@ welcomeStyleCalamares: false
 welcomeExpandingLogo: false
 # The installer is a 1040 by 720 glass sheet over the dimmed wallpaper,
 # covering the whole screen. Fullscreen plus a productWallpaper turns on
-# that sheet mode in Wild OS's Calamares (wildos-installer-sheet.patch);
+# that sheet mode in Loomra OS's Calamares (wildos-installer-sheet.patch);
 # windowSize is then the size of the sheet.
 windowExpanding: fullscreen
 windowSize: 1040px,720px
@@ -21,8 +21,8 @@ navigation: qml
 strings:
   productName: Loomra OS
   shortProductName: Loomra OS
-  version: 0.1
-  shortVersion: 0.1
+  version: 2.0
+  shortVersion: 2.0
   versionedName: Loomra OS 0.1
   shortVersionedName: Loomra OS 0.1
   bootloaderEntryName: wildos

@@ -96,16 +96,16 @@
             <translation>Sentuh kunci keselamatan anda.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS tidak dapat menyemak kata laluan sebentar tadi. Pilih Ya untuk mencuba lagi.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS tidak dapat menyemak kata laluan sebentar tadi. Pilih Ya untuk mencuba lagi.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Permintaan ini tidak boleh diluluskan lagi, walau apa pun kata laluannya. Pilih Tidak, kemudian cuba lagi dalam apl yang meminta.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS tidak dapat menyemak kata laluan itu, jadi ia tidak dikira sebagai salah. Cuba lagi.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS tidak dapat menyemak kata laluan itu, jadi ia tidak dikira sebagai salah. Cuba lagi.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Ini ialah apl 32-bit, dan perlindungan Ketat dan Maksimum mengekalkan apl 32-bit dimatikan. Untuk menggunakannya, pilih perlindungan Standard dalam Tetapan &gt; Privasi dan keselamatan dahulu.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 ialah apl 32-bit, dan Wild OS mengekalkannya dimatikan demi keselamatan. Menghidupkannya membolehkan ia berjalan, tetapi menambah satu bahagian sistem yang mempunyai kelemahan keselamatan yang serius. Memerlukan mula semula.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 ialah apl 32-bit, dan Loomra OS mengekalkannya dimatikan demi keselamatan. Menghidupkannya membolehkan ia berjalan, tetapi menambah satu bahagian sistem yang mempunyai kelemahan keselamatan yang serius. Memerlukan mula semula.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Ini ialah apl 32-bit, dan Wild OS mengekalkannya dimatikan demi keselamatan. Menghidupkannya membolehkan ia berjalan, tetapi menambah satu bahagian sistem yang mempunyai kelemahan keselamatan yang serius. Memerlukan mula semula.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Ini ialah apl 32-bit, dan Loomra OS mengekalkannya dimatikan demi keselamatan. Menghidupkannya membolehkan ia berjalan, tetapi menambah satu bahagian sistem yang mempunyai kelemahan keselamatan yang serius. Memerlukan mula semula.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 mungkin tidak berfungsi</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS tidak dapat mencari pemacu peranti untuknya.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS tidak dapat mencari pemacu peranti untuknya.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>%1 tidak dapat disediakan</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS tidak dapat memuat turun pemacu perantinya. Pastikan anda dalam talian, kemudian cabut pencetak dan palamkan semula.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS tidak dapat memuat turun pemacu perantinya. Pastikan anda dalam talian, kemudian cabut pencetak dan palamkan semula.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Ciri-ciri ini mula berfungsi selepas dimulakan semula. Apl yang terbuka akan diminta menyimpan dahulu.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Kami perasan anda telah memasang %1. Banyak permainan memerlukan dua perkara di bawah, yang dimatikan oleh Wild OS demi keselamatan. Menghidupkannya akan mengurangkan sedikit perlindungan anda.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Kami perasan anda telah memasang %1. Banyak permainan memerlukan dua perkara di bawah, yang dimatikan oleh Loomra OS demi keselamatan. Menghidupkannya akan mengurangkan sedikit perlindungan anda.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Banyak permainan memerlukan dua perkara di bawah, yang dimatikan oleh Wild OS demi keselamatan. Menghidupkannya akan mengurangkan sedikit perlindungan anda.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Banyak permainan memerlukan dua perkara di bawah, yang dimatikan oleh Loomra OS demi keselamatan. Menghidupkannya akan mengurangkan sedikit perlindungan anda.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Membolehkan permainan dalam talian yang menggunakan Easy Anti-Cheat bermula. Sesetengahnya juga memerlukan langkah dalam perisian tegar PC anda, yang ditunjukkan oleh Tetapan.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Menghidupkan ciri-ciri ini memerlukan mula semula. Wild OS akan bertanya sebelum memulakan semula, jadi anda boleh menyelesaikan kerja anda dahulu.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Menghidupkan ciri-ciri ini memerlukan mula semula. Loomra OS akan bertanya sebelum memulakan semula, jadi anda boleh menyelesaikan kerja anda dahulu.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Menghidupkan ciri ini memerlukan mula semula. Wild OS akan bertanya sebelum memulakan semula, jadi anda boleh menyelesaikan kerja anda dahulu.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Menghidupkan ciri ini memerlukan mula semula. Loomra OS akan bertanya sebelum memulakan semula, jadi anda boleh menyelesaikan kerja anda dahulu.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>Anda boleh menunggu ia bertindak balas, atau menutupnya. Jika anda menutupnya, kerja yang belum disimpan mungkin hilang.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>Ia berjalan pada komputer lain, jadi Wild OS hanya boleh menunggu ia bertindak balas.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>Ia berjalan pada komputer lain, jadi Loomra OS hanya boleh menunggu ia bertindak balas.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Keselamatan Wild OS</translation>
+            <source>Loomra OS security</source>
+            <translation>Keselamatan Loomra OS</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>Apl</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Disahkan: sebahagian daripada Wild OS</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Disahkan: sebahagian daripada Loomra OS</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>Tiada apa-apa yang dapat dihidupkan. Cuba lagi dalam Tetapan &gt; Permainan.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS akan dimulakan semula pada %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS akan dimulakan semula pada %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>Untuk menyelesaikan kemas kini, pada masa yang anda pilih. Simpan kerja anda sebelum itu.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS akan dimulakan semula dalam %1 minit</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS akan dimulakan semula dalam %1 minit</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>Mulakan semula untuk menyelesaikan pengemaskinian</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS akan dimulakan semula dalam 1 saat, pada masa yang anda pilih. Apl dan tetingkap anda akan dibuka semula di tempat anda tinggalkan.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS akan dimulakan semula dalam 1 saat, pada masa yang anda pilih. Apl dan tetingkap anda akan dibuka semula di tempat anda tinggalkan.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS akan dimulakan semula dalam %1 saat, pada masa yang anda pilih. Apl dan tetingkap anda akan dibuka semula di tempat anda tinggalkan.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS akan dimulakan semula dalam %1 saat, pada masa yang anda pilih. Apl dan tetingkap anda akan dibuka semula di tempat anda tinggalkan.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>Mulakan semula sekarang</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS akan dimulakan semula dalam 1 saat, kerana tiada sesiapa menggunakan PC. Apl yang ada kerja belum disimpan akan meminta untuk menyimpannya dahulu.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS akan dimulakan semula dalam 1 saat, kerana tiada sesiapa menggunakan PC. Apl yang ada kerja belum disimpan akan meminta untuk menyimpannya dahulu.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS akan dimulakan semula dalam %1 saat, kerana tiada sesiapa menggunakan PC. Apl yang ada kerja belum disimpan akan meminta untuk menyimpannya dahulu.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS akan dimulakan semula dalam %1 saat, kerana tiada sesiapa menggunakan PC. Apl yang ada kerja belum disimpan akan meminta untuk menyimpannya dahulu.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>Permintaan itu bukan sebahagian daripada Wild OS.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>Permintaan itu bukan sebahagian daripada Loomra OS.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>Program itu bukan sebahagian daripada Wild OS.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>Program itu bukan sebahagian daripada Loomra OS.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>Apl itu bukan sebahagian daripada Wild OS.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>Apl itu bukan sebahagian daripada Loomra OS.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>Skrip itu bukan sebahagian daripada Wild OS.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>Skrip itu bukan sebahagian daripada Loomra OS.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>Skrip itu diubah selepas dipasang.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>Permintaan itu datang dari luar Wild OS.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>Permintaan itu datang dari luar Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>Program itu datang dari luar Wild OS.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>Program itu datang dari luar Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>Apl itu datang dari luar Wild OS.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>Apl itu datang dari luar Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>Skrip itu datang dari luar Wild OS.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>Skrip itu datang dari luar Loomra OS.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>Permintaan itu datang daripada %1, bukan daripada Wild OS.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>Permintaan itu datang daripada %1, bukan daripada Loomra OS.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>Program itu datang daripada %1, bukan daripada Wild OS.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>Program itu datang daripada %1, bukan daripada Loomra OS.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>Apl itu datang daripada %1, bukan daripada Wild OS.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>Apl itu datang daripada %1, bukan daripada Loomra OS.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>Skrip itu datang daripada %1, bukan daripada Wild OS.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>Skrip itu datang daripada %1, bukan daripada Loomra OS.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>Mahu membatalkan kemas kini yang menunggu mula semula.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>Mahu menaik taraf Wild OS pada kali seterusnya komputer dimulakan semula.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>Mahu menaik taraf Loomra OS pada kali seterusnya komputer dimulakan semula.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Mahu menaik taraf Wild OS kepada versi baharu.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Mahu menaik taraf Loomra OS kepada versi baharu.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>Apl Windows</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Mahu membenarkan peranti USB yang disekat oleh Wild OS, sehingga anda mencabutnya.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Mahu membenarkan peranti USB yang disekat oleh Loomra OS, sehingga anda mencabutnya.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>Mahu menukar cara komputer ini menyemak kemas kini.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Mahu menukar cara Wild OS memasang kemas kini.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Mahu menukar cara Loomra OS memasang kemas kini.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>%1 walaupun apl meminta ia ditangguhkan.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS tidak mengenali permintaan ini.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS tidak mengenali permintaan ini.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>Apl dipasang daripada sumber apl luar.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Ia memasang pakej daripada fail, dari luar Wild OS, dan tiada apa-apa yang menyemaknya.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Ia memasang pakej daripada fail, dari luar Loomra OS, dan tiada apa-apa yang menyemaknya.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>Berjalan dalam Mod Windows</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Apl Windows menggunakan kamera, mikrofon dan pembesar suara yang sama seperti Wild OS yang lain. Lampu di sebelah kamera anda dan ikon dulang menunjukkan apabila ia digunakan.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Apl Windows menggunakan kamera, mikrofon dan pembesar suara yang sama seperti Loomra OS yang lain. Lampu di sebelah kamera anda dan ikon dulang menunjukkan apabila ia digunakan.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>Mematikan Windows menutupnya, dan perubahan yang tidak disimpan akan hilang. Simpan kerja anda di dalamnya dahulu, atau simpan Mod Windows ke cakera sebagai ganti, yang mengekalkan segala-galanya seperti sedia ada.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>Tiada apa-apa yang akan hilang. Wild OS boleh mengekalkannya betul-betul seperti sedia ada, termasuk perubahan yang tidak disimpan, dan membukanya semula pada kali seterusnya anda daftar masuk.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>Tiada apa-apa yang akan hilang. Loomra OS boleh mengekalkannya betul-betul seperti sedia ada, termasuk perubahan yang tidak disimpan, dan membukanya semula pada kali seterusnya anda daftar masuk.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>Tiada apa-apa yang akan hilang. Wild OS boleh mengekalkannya betul-betul seperti sedia ada, termasuk perubahan yang tidak disimpan, dan membukanya semula pada kali seterusnya anda menghidupkan komputer.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>Tiada apa-apa yang akan hilang. Loomra OS boleh mengekalkannya betul-betul seperti sedia ada, termasuk perubahan yang tidak disimpan, dan membukanya semula pada kali seterusnya anda menghidupkan komputer.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>Buka</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Jika anda tidak memilih, Wild OS menyimpan kerja anda dalam 1 saat.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Jika anda tidak memilih, Loomra OS menyimpan kerja anda dalam 1 saat.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Jika anda tidak memilih, Wild OS menyimpan kerja anda dalam %1 saat.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Jika anda tidak memilih, Loomra OS menyimpan kerja anda dalam %1 saat.</translation>
         </message>
         <message>
             <source>Go back</source>

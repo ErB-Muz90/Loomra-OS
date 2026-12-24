@@ -18,12 +18,12 @@
      card shown when a game launcher is installed, which runs
      settings-32bit and settings-anticheat behind one password. -->
 <policyconfig>
-  <vendor>Wild OS</vendor>
-  <vendor_url>https://wildos.io</vendor_url>
+  <vendor>Loomra OS</vendor>
+  <vendor_url>https://github.com/ErB-Muz90/Loomra-OS</vendor_url>
 
   <action id="org.wildos.settings.update-policy">
     <description>Change how updates are installed</description>
-    <message>Change how Wild OS installs updates?</message>
+    <message>Change how Loomra OS installs updates?</message>
     <icon_name>preferences-system</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -38,7 +38,7 @@
        only move when a restart may happen. -->
   <action id="org.wildos.settings.update-schedule">
     <description>Pause updates or change active hours</description>
-    <message>Change when Wild OS updates?</message>
+    <message>Change when Loomra OS updates?</message>
     <icon_name>preferences-system</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -50,7 +50,7 @@
 
   <action id="org.wildos.settings.time-source">
     <description>Change where the clock is set from</description>
-    <message>Change where Wild OS sets the clock from?</message>
+    <message>Change where Loomra OS sets the clock from?</message>
     <icon_name>preferences-system-time</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -62,7 +62,7 @@
 
   <action id="org.wildos.settings.protection">
     <description>Change the protection level</description>
-    <message>Change how strongly Wild OS protects this computer?</message>
+    <message>Change how strongly Loomra OS protects this computer?</message>
     <icon_name>security-high</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -290,7 +290,7 @@
 
   <action id="org.wildos.settings.advanced">
     <description>Change Advanced protection</description>
-    <message>Change Wild OS's advanced protection?</message>
+    <message>Change Loomra OS's advanced protection?</message>
     <icon_name>security-high</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -302,7 +302,7 @@
 
   <action id="org.wildos.settings.network">
     <description>Turn the VPN kill switch on or off</description>
-    <message>Change whether Wild OS blocks the internet when a VPN drops?</message>
+    <message>Change whether Loomra OS blocks the internet when a VPN drops?</message>
     <icon_name>network-vpn</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -318,7 +318,7 @@
        settings-free-space does runs under it. -->
   <action id="org.wildos.settings.free-space.measure">
     <description>Measure what Free up space could remove</description>
-    <message>Measure what Wild OS can clear to free up space?</message>
+    <message>Measure what Loomra OS can clear to free up space?</message>
     <icon_name>drive-harddisk</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -333,7 +333,7 @@
        kernels, removed packages' settings and Windows mode's TRIM. -->
   <action id="org.wildos.settings.free-space.clean">
     <description>Free up space</description>
-    <message>Free up space by removing what Wild OS no longer needs?</message>
+    <message>Free up space by removing what Loomra OS no longer needs?</message>
     <icon_name>drive-harddisk</icon_name>
     <defaults>
       <allow_any>no</allow_any>
@@ -347,7 +347,7 @@
   <!-- Choosing what Tidy up automatically may clear takes the password. -->
   <action id="org.wildos.settings.free-space.set-auto">
     <description>Change what Free up space clears by itself</description>
-    <message>Let Wild OS free up space by itself when the disk is nearly full?</message>
+    <message>Let Loomra OS free up space by itself when the disk is nearly full?</message>
     <icon_name>drive-harddisk</icon_name>
     <defaults>
       <allow_any>no</allow_any>

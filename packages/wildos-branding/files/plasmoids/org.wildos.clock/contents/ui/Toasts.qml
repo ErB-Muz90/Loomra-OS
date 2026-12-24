@@ -83,7 +83,7 @@ Item {
     // Overlays.dc puts the second toast's top 130px below the first's.
     readonly property int gap: 24
 
-    // Wild OS shows toasts for 6 seconds. Plasma's own default is 5, so a
+    // Loomra OS shows toasts for 6 seconds. Plasma's own default is 5, so a
     // timeout still at that default means nobody chose one.
     readonly property int defaultTimeout: settings.popupTimeout === 5000 ? 6000 : settings.popupTimeout
 

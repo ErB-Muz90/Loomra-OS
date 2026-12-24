@@ -116,8 +116,8 @@
             <translation>Ellenőrizze a nevet, és próbálja újra.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>A Wild OS nem találja a következőt: „%1”. Ellenőrizze a nevet, és próbálja újra.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>A Loomra OS nem találja a következőt: „%1”. Ellenőrizze a nevet, és próbálja újra.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS asztal</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS asztal</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Háttérfolyamatok</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Wild OS-folyamatok</translation>
+            <source>Loomra OS processes</source>
+            <translation>Loomra OS-folyamatok</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Egyetlen futó folyamat sem felel meg a(z) „%1” keresésnek.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>A Wild OS ezt használja a működéséhez. A befejezése miatt a rendszer egy része újraindításig leállhat.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>A Loomra OS ezt használja a működéséhez. A befejezése miatt a rendszer egy része újraindításig leállhat.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Új feladat létrehozása</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Írja be egy program nevét, és a Wild OS megnyitja.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Írja be egy program nevét, és a Loomra OS megnyitja.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Rendszerfigyelő szolgáltatás</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Wild OS asztal</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Loomra OS asztal</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>Rendszer</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>A Wild OS-nek rendszergazdai engedélyre van szüksége a szolgáltatás módosításához.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>A Loomra OS-nek rendszergazdai engedélyre van szüksége a szolgáltatás módosításához.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Egyetlen szolgáltatás sem felel meg a(z) „%1” keresésnek.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>A Wild OS nem tudta beolvasni a szolgáltatások listáját.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>A Loomra OS nem tudta beolvasni a szolgáltatások listáját.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Milyen gyakran változnak a számok és a grafikonok</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Wild OS-folyamatok megjelenítése</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Loomra OS-folyamatok megjelenítése</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Egyetlen indítási alkalmazás sem felel meg a(z) „%1” keresésnek.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Bejelentkezéskor egy alkalmazás sem indul el. A Wild OS-szel együtt indulni beállított alkalmazások itt jelennek meg.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Bejelentkezéskor egy alkalmazás sem indul el. A Loomra OS-szel együtt indulni beállított alkalmazások itt jelennek meg.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Lemez (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Lemez (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Nem</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Megnyitás a Wild OS-ben</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Megnyitás a Loomra OS-ben</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>Rendszer</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>A Wild OS saját magja és illesztőprogramjai</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>A Loomra OS saját magja és illesztőprogramjai</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

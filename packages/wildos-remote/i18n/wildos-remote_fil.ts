@@ -1433,8 +1433,8 @@
             <translation>Pangalan</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS laptop</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS laptop</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>I-save sa aking keyring</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Naka-lock ang iyong keyring gamit ang iyong Wild OS password, kaya nababasa lang ang mga naka-save na password habang naka-sign in ka. Walang ise-save hangga't hindi ito tinatanggap ng Windows.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Naka-lock ang iyong keyring gamit ang iyong Loomra OS password, kaya nababasa lang ang mga naka-save na password habang naka-sign in ka. Walang ise-save hangga't hindi ito tinatanggap ng Windows.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>I-save sa aking keyring</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Naka-lock ang iyong keyring gamit ang iyong Wild OS password, kaya nababasa lang ang mga naka-save na password habang naka-sign in ka. Walang ise-save hangga't hindi ito tinatanggap ng server.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Naka-lock ang iyong keyring gamit ang iyong Loomra OS password, kaya nababasa lang ang mga naka-save na password habang naka-sign in ka. Walang ise-save hangga't hindi ito tinatanggap ng server.</translation>
         </message>
         <message>
             <source>Cancel</source>

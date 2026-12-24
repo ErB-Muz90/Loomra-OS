@@ -18,7 +18,7 @@ UI.Dialog {
     }
 
     title: qsTr("Create new task")
-    text: qsTr("Type the name of a program and Wild OS will open it for you.")
+    text: qsTr("Type the name of a program and Loomra OS will open it for you.")
     onOpened: {
         field.text = "";
         errorLabel.text = "";

@@ -89,7 +89,7 @@ Item {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.")
+                text: qsTr("Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.")
                 size: 13
                 color: UI.Style.inkAlpha(0.82, 0.76)
                 wrapMode: Text.Wrap

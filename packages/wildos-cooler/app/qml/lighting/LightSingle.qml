@@ -3,7 +3,7 @@ import WildOS.Cooler
 
 // A zone drawn as one light (10.11 "Top light", 10.16): its colour in the
 // middle with two rings of glow. `known` false draws only an outline, for
-// a light Wild OS can see is there but cannot read or set.
+// a light Loomra OS can see is there but cannot read or set.
 Item {
     id: single
 

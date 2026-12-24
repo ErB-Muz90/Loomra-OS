@@ -1,7 +1,7 @@
 Source: wildos-cooler
 Section: utils
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -47,7 +47,7 @@ Depends:
  polkitd,
  udev,
  libkf6service-bin,
-Description: Wild OS Cooler
+Description: Loomra OS Cooler
  Cooler looks after a liquid cooler that has a screen (NZXT Kraken): it
  chooses the face shown on the cooler's screen, sets how fast the pump and
  fans run, and shows the temperatures and speeds as they change. Settings

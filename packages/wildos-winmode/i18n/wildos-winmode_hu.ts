@@ -180,8 +180,8 @@
             <translation>Meglévő Windows 11-fájl használata</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>A Wild OS virtuális gépen fut, így a Windows egy második virtuális gépen belül futna, és nagyon lassú lenne</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>A Loomra OS virtuális gépen fut, így a Windows egy második virtuális gépen belül futna, és nagyon lassú lenne</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>A számítógépen lévő Windows egy Windows Home, amely itt nem tudja megjeleníteni az alkalmazásait. Egy új példány igen.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Az alkalmazásai, fájljai és beállításai, úgy, ahogy vannak. A meghajtója a Windowsé, amíg a Windows fut, és leállításkor visszakerül a Wild OS-hez.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Az alkalmazásai, fájljai és beállításai, úgy, ahogy vannak. A meghajtója a Windowsé, amíg a Windows fut, és leállításkor visszakerül a Loomra OS-hez.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>A Windows a processzorral rajzol, mintha nem lenne grafikus eszköz.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Gyorsabb 3D- és tervezőalkalmazásokhoz. A Wild OS nem használhatja ezt a grafikus eszközt, amíg a Windowsnál van, és a Windows lemezre mentés helyett leáll.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Gyorsabb 3D- és tervezőalkalmazásokhoz. A Loomra OS nem használhatja ezt a grafikus eszközt, amíg a Windowsnál van, és a Windows lemezre mentés helyett leáll.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>A Windows a beépített grafikus vezérlő egy részét kapja, így az alkalmazások gördülékenyebbek, a Wild OS-t pedig szinte nem terheli.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>A Windows a beépített grafikus vezérlő egy részét kapja, így az alkalmazások gördülékenyebbek, a Loomra OS-t pedig szinte nem terheli.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Erről indul a számítógép.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>A Wild OS-nek szüksége van rá, mert a számítógépnek nincs más grafikus vezérlője.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>A Loomra OS-nek szüksége van rá, mert a számítógépnek nincs más grafikus vezérlője.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>Az IOMMU ki van kapcsolva a számítógép firmware-beállításaiban.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Az Intel grafikus vezérlők e generációja nem tud egy részt elkülöníteni a Wild OS-től.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Az Intel grafikus vezérlők e generációja nem tud egy részt elkülöníteni a Loomra OS-től.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Az Intel grafikus vezérlő az újabb illesztőprogramjára vált.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>A Wild OS felveszi a beépített grafikus vezérlőt az IOMMU-ba.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>A Loomra OS felveszi a beépített grafikus vezérlőt az IOMMU-ba.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Beállítás mégis</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Virtuális gépen a beállítás órákig tarthat, és a Windows-alkalmazások nagyon lassúak. A Windows-mód a közvetlenül a számítógépre telepített Wild OS-hez készült.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Virtuális gépen a beállítás órákig tarthat, és a Windows-alkalmazások nagyon lassúak. A Windows-mód a közvetlenül a számítógépre telepített Loomra OS-hez készült.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>A Windows-mód a közvetlenül a számítógépre telepített Wild OS-hez készült, nem virtuális géphez.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>A Windows-mód a közvetlenül a számítógépre telepített Loomra OS-hez készült, nem virtuális géphez.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Folytatás, amíg dolgozik</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Zárja be ezt az ablakot, és a Wild OS szól, ha kész. A beállítás csak a szabad kapacitást használja.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Zárja be ezt az ablakot, és a Loomra OS szól, ha kész. A beállítás csak a szabad kapacitást használja.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Az illesztőprogramok letöltése nem az illesztőprogramokat adta vissza. Próbálja újra egy idő után.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>A Wild OS frissítéseket telepít. Próbálja újra, ha befejeződtek.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>A Loomra OS frissítéseket telepít. Próbálja újra, ha befejeződtek.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>A termékkulcs nem olvasható. Kezdje elölről, és írja be újra.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Ez a licenc Windows 11 Home rendszerhez tartozik, amely nem tud Windows-alkalmazásokat megjeleníteni a Wild OS-en.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Ez a licenc Windows 11 Home rendszerhez tartozik, amely nem tud Windows-alkalmazásokat megjeleníteni a Loomra OS-en.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

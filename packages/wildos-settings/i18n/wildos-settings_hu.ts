@@ -68,8 +68,8 @@
             <translation>Eszközadatok</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>A Wild OS adatai</translation>
+            <source>Loomra OS specifications</source>
+            <translation>A Loomra OS adatai</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>%1. verzió</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>A Wild OS ingyenes és nyílt forráskódú. Licencei feltételei szerint szabadon használhatja, megoszthatja és módosíthatja.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>A Loomra OS ingyenes és nyílt forráskódú. Licencei feltételei szerint szabadon használhatja, megoszthatja és módosíthatja.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>Segítség kérése</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Útmutatók a Wild OS használatához és javításához a help.wildos.io oldalon</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>Útmutatók a Loomra OS használatához és javításához a help.wildos.io oldalon</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>Írja meg, mi romlott el, hogy javítani lehessen</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>A Wild OS webhelye</translation>
+            <source>Loomra OS website</source>
+            <translation>A Loomra OS webhelye</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>A Wild OS nem tudta menteni az egérmutatót. Ellenőrizze, hogy van-e szabad hely a lemezen.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>A Loomra OS nem tudta menteni az egérmutatót. Ellenőrizze, hogy van-e szabad hely a lemezen.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Ez a fájl nem használható egérmutatóként a Wild OS-ben.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Ez a fájl nem használható egérmutatóként a Loomra OS-ben.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>Erősebb szöveg az átlátszó felületeken</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>Tömör háttér és fényesebb szöveg a tálcán, a Startban, a felugró ablakokban és a Wild OS alkalmazásaiban</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>Tömör háttér és fényesebb szöveg a tálcán, a Startban, a felugró ablakokban és a Loomra OS alkalmazásaiban</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>Visszaállítja a speciális védelmet?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>Az oldal minden beállítása visszatér a Wild OS alapállapotába, az itt végzett módosítások elvesznek. A szigorú és a maximális védelem újra bekapcsolja a hozzájuk tartozó beállításokat.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>Az oldal minden beállítása visszatér a Loomra OS alapállapotába, az itt végzett módosítások elvesznek. A szigorú és a maximális védelem újra bekapcsolja a hozzájuk tartozó beállításokat.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>A számítógép nem indult újra</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>A Wild OS legacy BIOS módban lett telepítve, amelyben nincs biztonságos rendszerindítás. Maga a számítógép támogatja.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>A Loomra OS legacy BIOS módban lett telepítve, amelyben nincs biztonságos rendszerindítás. Maga a számítógép támogatja.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>Ez a processzor még az IOMMU megjelenése előtt készült. Csak egy újabb processzorban van meg.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>A Wild OS ezen a számítógépen kikapcsolva tartja, mert ez a modell bekapcsolt IOMMU mellett nem ébred fel alvó állapotból.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>A Loomra OS ezen a számítógépen kikapcsolva tartja, mert ez a modell bekapcsolt IOMMU mellett nem ébred fel alvó állapotból.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1497,8 +1497,8 @@
             <translation>Ez a számítógép nem tud Easy Anti-Cheatet használó játékokat futtatni</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>A Wild OS-t újra kellene telepíteni ezeknek a játékoknak a futtatásához</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>A Loomra OS-t újra kellene telepíteni ezeknek a játékoknak a futtatásához</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1509,16 +1509,16 @@
             <translation>Mind az öt ellenőrzés sikeres. Nincs más teendő.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>Indításkor megjelenik egy kék képernyő. Válassza az Enroll MOK lehetőséget, és írja be a kódját. Utána a Wild OS a szokásos módon elindul.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>Indításkor megjelenik egy kék képernyő. Válassza az Enroll MOK lehetőséget, és írja be a kódját. Utána a Loomra OS a szokásos módon elindul.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>Hiányzik belőle olyan hardver, amelyre ezeknek a játékoknak szükségük van. Ezen semmilyen beállítás nem változtat.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>A számítógépe alkalmas rá. A Wild OS a régebbi módon, úgynevezett legacy BIOS módban lett telepítve, és abban nincs biztonságos rendszerindítás.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>A számítógépe alkalmas rá. A Loomra OS a régebbi módon, úgynevezett legacy BIOS módban lett telepítve, és abban nincs biztonságos rendszerindítás.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1561,20 +1561,20 @@
             <translation>A számítógép firmware-beállításaiban állítsa a rendszerindítási módot erre: %1, és kapcsolja ki ezt: %2 vagy %3.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>Telepítse újra a Wild OS-t az USB-meghajtóról, majd térjen vissza erre az oldalra.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>Telepítse újra a Loomra OS-t az USB-meghajtóról, majd térjen vissza erre az oldalra.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>A Wild OS-ben semmi másnak nincs erre szüksége. Csak ezekhez a játékokhoz kell.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>A Loomra OS-ben semmi másnak nincs erre szüksége. Csak ezekhez a játékokhoz kell.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>Biztonsági mentés megnyitása</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>Ez az anti-cheat szabálya, nem a Wild OS-é. Minden más a megszokott módon működik, és azok a játékok is, amelyek más anti-cheatet használnak, vagy egyet sem.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>Ez az anti-cheat szabálya, nem a Loomra OS-é. Minden más a megszokott módon működik, és azok a játékok is, amelyek más anti-cheatet használnak, vagy egyet sem.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1629,16 +1629,16 @@
             <translation>Ellenőrzés</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>A Wild OS újra megnézi, és jelzi, hogy a játékok elindulnak.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>A Loomra OS újra megnézi, és jelzi, hogy a játékok elindulnak.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>A Wild OS ezeket olyan sorrendben végzi el, hogy a kijelzője működőképes maradjon. Két újraindítás lesz, és mindegyik után visszahozza ide.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>A Loomra OS ezeket olyan sorrendben végzi el, hogy a kijelzője működőképes maradjon. Két újraindítás lesz, és mindegyik után visszahozza ide.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>A Wild OS ezt olyan sorrendben végzi el, hogy a kijelzője működőképes maradjon. Egy újraindítás lesz, és utána visszahozza ide.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>A Loomra OS ezt olyan sorrendben végzi el, hogy a kijelzője működőképes maradjon. Egy újraindítás lesz, és utána visszahozza ide.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1669,12 +1669,12 @@
             <translation>A kék indítóképernyő</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>A biztonságos rendszerindítás csak megbízható illesztőprogramokat tölt be. A Wild OS alá tudja írni az NVIDIA illesztőprogramot egy ehhez a számítógéphez készített kulccsal.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>A biztonságos rendszerindítás csak megbízható illesztőprogramokat tölt be. A Loomra OS alá tudja írni az NVIDIA illesztőprogramot egy ehhez a számítógéphez készített kulccsal.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>A biztonságos rendszerindítás csak megbízható illesztőprogramokat tölt be. A Wild OS alá tudja írni a számítógépen készült illesztőprogramokat egy kifejezetten ehhez a géphez készített kulccsal.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>A biztonságos rendszerindítás csak megbízható illesztőprogramokat tölt be. A Loomra OS alá tudja írni a számítógépen készült illesztőprogramokat egy kifejezetten ehhez a géphez készített kulccsal.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1717,8 +1717,8 @@
             <translation>Írja fel, vagy fényképezze le. A kék képernyőn fogja beírni, ahol gépelés közben semmi sem látszik.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>Egyszer működik. Az újraindítás után a Wild OS elfelejti.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>Egyszer működik. Az újraindítás után a Loomra OS elfelejti.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1753,32 +1753,32 @@
             <translation>Írja be a kódját (%1), és nyomja meg az Entert. Gépelés közben semmi sem látszik.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>Válassza ezt: %1. A Wild OS ezután a szokásos módon elindul.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>Válassza ezt: %1. A Loomra OS ezután a szokásos módon elindul.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>Használja a nyílbillentyűket és az Entert. Az egér ott nem működik. Előbb fényképezze le ezt az oldalt.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>Ha lemarad róla, semmi baj. A Wild OS a megszokott módon elindul, és innen újra megpróbálhatja.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>Ha lemarad róla, semmi baj. A Loomra OS a megszokott módon elindul, és innen újra megpróbálhatja.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>Újraindítás később</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Ebben a számítógépben van TPM 2.0 chip, de ki van kapcsolva a firmware-ben, abban a beállítóképernyőben, amely a Wild OS előtt jelenik meg. A Wild OS egyenesen oda tud újraindulni.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Ebben a számítógépben van TPM 2.0 chip, de ki van kapcsolva a firmware-ben, abban a beállítóképernyőben, amely a Loomra OS előtt jelenik meg. A Loomra OS egyenesen oda tud újraindulni.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Az IOMMU egy kapcsoló a számítógép firmware-ében, abban a beállítóképernyőben, amely a Wild OS előtt jelenik meg. A Wild OS egyenesen oda tud újraindulni.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Az IOMMU egy kapcsoló a számítógép firmware-ében, abban a beállítóképernyőben, amely a Loomra OS előtt jelenik meg. A Loomra OS egyenesen oda tud újraindulni.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>A biztonságos rendszerindítás egy kapcsoló a számítógép firmware-ében, abban a beállítóképernyőben, amely a Wild OS előtt jelenik meg. A Wild OS egyenesen oda tud újraindulni.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>A biztonságos rendszerindítás egy kapcsoló a számítógép firmware-ében, abban a beállítóképernyőben, amely a Loomra OS előtt jelenik meg. A Loomra OS egyenesen oda tud újraindulni.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1909,8 +1909,8 @@
             <translation>Újraindítás a firmware-beállításokba</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>Ezek az illesztőprogramok nincsenek aláírva, és nem a Wild OS része. Az Easy Anti-Cheatet használó játékok nem indulnak el, amíg bármelyikük be van töltve.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>Ezek az illesztőprogramok nincsenek aláírva, és nem a Loomra OS része. Az Easy Anti-Cheatet használó játékok nem indulnak el, amíg bármelyikük be van töltve.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1941,8 +1941,8 @@
             <translation>Eltávolítás módja</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>A Wild OS nem tudja aláírni ezeket. Távolítsa el, amelyekre nincs szüksége, vagy kérjen aláírt változatot a készítőjüktől.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>A Loomra OS nem tudja aláírni ezeket. Távolítsa el, amelyekre nincs szüksége, vagy kérjen aláírt változatot a készítőjüktől.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1969,8 +1969,8 @@
             <translation>Bezárás</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>Ha a(z) %1 vagy a(z) %2 beállítást látja, azt is állítsa erre: %3. A Wild OS-nek szüksége van rá az induláshoz.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>Ha a(z) %1 vagy a(z) %2 beállítást látja, azt is állítsa erre: %3. A Loomra OS-nek szüksége van rá az induláshoz.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2005,8 +2005,8 @@
             <translation>Beállítva. A befejezéshez indítsa újra a számítógépet.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>A Wild OS megakadályozza, hogy a programok egymást vizsgálják, az anti-cheatnek viszont vizsgálnia kell a játékot. Ez lehetővé teszi, hogy egy program vizsgálja az általa indított programokat, ahogy a Debian és az Ubuntu is teszi.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>A Loomra OS megakadályozza, hogy a programok egymást vizsgálják, az anti-cheatnek viszont vizsgálnia kell a játékot. Ez lehetővé teszi, hogy egy program vizsgálja az általa indított programokat, ahogy a Debian és az Ubuntu is teszi.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2017,12 +2017,12 @@
             <translation>Az Epictől telepítve, minden játékhoz, amely használja.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>Telepítve, de a fiókja még nem használhatja. A Wild OS ezt elrendezheti.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>Telepítve, de a fiókja még nem használhatja. A Loomra OS ezt elrendezheti.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>A játékok az első indításkor telepítik ezt az Epictől. Nélküle váratlan hibával leállnak. A Wild OS most telepítheti.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>A játékok az első indításkor telepítik ezt az Epictől. Nélküle váratlan hibával leállnak. A Loomra OS most telepítheti.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2041,8 +2041,8 @@
             <translation>Indítási beállítások</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>A Wild OS ezeket akkor állítja be, ha minden fenti lépés kész.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>A Loomra OS ezeket akkor állítja be, ha minden fenti lépés kész.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2057,24 +2057,24 @@
             <translation>A beállítás befejezéséhez indítsa újra a számítógépet.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>A Wild OS módosíthatja Ön helyett ezt a beállítást. Újraindítás szükséges hozzá.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>A Loomra OS módosíthatja Ön helyett ezt a beállítást. Újraindítás szükséges hozzá.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>Az egyik az Easy Anti-Cheat saját szolgáltatása, amelyet a Wild OS telepíthet Ön helyett. A többi lent látható.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>Az egyik az Easy Anti-Cheat saját szolgáltatása, amelyet a Loomra OS telepíthet Ön helyett. A többi lent látható.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Az Easy Anti-Cheat saját szolgáltatása hiányzik. A Wild OS telepítheti Ön helyett az Epictől.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Az Easy Anti-Cheat saját szolgáltatása hiányzik. A Loomra OS telepítheti Ön helyett az Epictől.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>Az indítási beállítások készen vannak. A befejezéshez indítsa újra a számítógépet.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>A Wild OS módosíthatja Ön helyett az indítási beállításokat. Újraindítás szükséges hozzá.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>A Loomra OS módosíthatja Ön helyett az indítási beállításokat. Újraindítás szükséges hozzá.</translation>
         </message>
     </context>
     <context>
@@ -2767,8 +2767,8 @@
             <translation>A Windows-mód nem válaszolt. Indítsa újra a számítógépet, majd próbálja meg újra.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>A Wild OS-verziót nem sikerült eltávolítani.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>A Loomra OS-verziót nem sikerült eltávolítani.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3454,16 +3454,16 @@
             <translation>Semmi nem változott. Ehhez rendszergazdai jelszó szükséges.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>A Wild OS nem tudta módosítani az óra beállításának forrását. Próbálja újra egy pillanat múlva.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>A Loomra OS nem tudta módosítani az óra beállításának forrását. Próbálja újra egy pillanat múlva.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>A Wild OS nem tudta módosítani az órát. Próbálja újra egy pillanat múlva.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>A Loomra OS nem tudta módosítani az órát. Próbálja újra egy pillanat múlva.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>Ez nem olyan dátum és idő, amelyet a Wild OS be tudna állítani.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>Ez nem olyan dátum és idő, amelyet a Loomra OS be tudna állítani.</translation>
         </message>
     </context>
     <context>
@@ -3625,8 +3625,8 @@
             <translation>Idő automatikus beállítása</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>A Wild OS több webhelytől kérdezve, a Toron keresztül tartja pontosan az órát, így egyik sem látja a címét</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>A Loomra OS több webhelytől kérdezve, a Toron keresztül tartja pontosan az órát, így egyik sem látja a címét</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4085,8 +4085,8 @@
             <translation>Engedélyezés</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>A Wild OS-hez még nincs illesztőprogram ehhez az olvasóhoz.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>A Loomra OS-hez még nincs illesztőprogram ehhez az olvasóhoz.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4453,8 +4453,8 @@
             <translation>Miért van kikapcsolva</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>A Wild OS kikapcsolva tartja az illesztőprogramját (%1): ritkán van rá szükség, és számítógépek megtámadására használták.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>A Loomra OS kikapcsolva tartja az illesztőprogramját (%1): ritkán van rá szükség, és számítógépek megtámadására használták.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4481,12 +4481,12 @@
             <translation>Nincs illesztőprogram, amely működtetné.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>A Wild OS-hez nincs hozzá illesztőprogram, ezért a képernyő egy alapszintű pótmegoldással fut.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>A Loomra OS-hez nincs hozzá illesztőprogram, ezért a képernyő egy alapszintű pótmegoldással fut.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>A Wild OS-hez még nincs hozzá illesztőprogram.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>A Loomra OS-hez még nincs hozzá illesztőprogram.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4509,8 +4509,8 @@
             <translation>Az illesztőprogramja telepítve van, és újraindítás után indul el.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>A Linuxhoz nincs hozzá illesztőprogram. A Wild OS letölthet egyet a kamera saját, Apple-től származó szoftverével együtt.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>A Linuxhoz nincs hozzá illesztőprogram. A Loomra OS letölthet egyet a kamera saját, Apple-től származó szoftverével együtt.</translation>
         </message>
     </context>
     <context>
@@ -4783,8 +4783,8 @@
             <translation>A képernyőbeállítások nem érhetők el</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>A Wild OS nem tudta beolvasni a képernyőket a kijelzőszolgáltatástól.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>A Loomra OS nem tudta beolvasni a képernyőket a kijelzőszolgáltatástól.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4937,8 +4937,8 @@
             <translation>Stílus</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>A kártyák egy háttérlapon ülnek, mint a Wild OS többi része; a csupasz widgetek közvetlenül a háttérképen vannak</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>A kártyák egy háttérlapon ülnek, mint a Loomra OS többi része; a csupasz widgetek közvetlenül a háttérképen vannak</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4965,8 +4965,8 @@
             <translation>Az ablakok megállnak előttük</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>A mérések ebből a számítógépből és a Wild OS saját alkalmazásaiból származnak. Csak az Időjárás csatlakozik az internethez, hogy lekérje a megadott hely előrejelzését.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>A mérések ebből a számítógépből és a Loomra OS saját alkalmazásaiból származnak. Csak az Időjárás csatlakozik az internethez, hogy lekérje a megadott hely előrejelzését.</translation>
         </message>
     </context>
     <context>
@@ -5015,8 +5015,8 @@
             <translation>Még egy lépés a következő újraindításkor</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a Macnek meg kell bíznia a kamera illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Wild OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a Macnek meg kell bíznia a kamera illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Loomra OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5108,12 +5108,12 @@
             <translation>Valami más használja az ujjlenyomat-olvasót. Próbálja újra egy pillanat múlva.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>A Wild OS-nek szüksége van a jelszóra az ujjlenyomat eltávolításához.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>A Loomra OS-nek szüksége van a jelszóra az ujjlenyomat eltávolításához.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>A Wild OS-nek szüksége van a jelszóra az ujjlenyomat hozzáadásához.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>A Loomra OS-nek szüksége van a jelszóra az ujjlenyomat hozzáadásához.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5136,8 +5136,8 @@
             <translation>Ez a jelszó nem megfelelő.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>A Wild OS nem tudta ellenőrizni a jelszót. Próbálja újra.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>A Loomra OS nem tudta ellenőrizni a jelszót. Próbálja újra.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5164,16 +5164,16 @@
             <translation>A módosításhoz rendszergazdai jelszó szükséges.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>A Wild OS nem tudta elvégezni a módosítást.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>A Loomra OS nem tudta elvégezni a módosítást.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>Ez az olvasó még tartalmaz egy Windows Hello-kulcsot, ezért a Wild OS nem tudja használni. A Wild OS soha nem módosítja ezt a kulcsot, mert egy hiba végleg tönkretenné az olvasót. Ha a Windows még a számítógépen van, a kulcs átvihető: lásd help.wildos.io/security/fingerprint-dell-xps/. Addig jelentkezzen be a jelszavával.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>Ez az olvasó még tartalmaz egy Windows Hello-kulcsot, ezért a Loomra OS nem tudja használni. A Loomra OS soha nem módosítja ezt a kulcsot, mert egy hiba végleg tönkretenné az olvasót. Ha a Windows még a számítógépen van, a kulcs átvihető: lásd help.wildos.io/security/fingerprint-dell-xps/. Addig jelentkezzen be a jelszavával.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>A Wild OS nem tudta ellenőrizni, mely ujjak vannak már beállítva. Próbálja újra.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>A Loomra OS nem tudta ellenőrizni, mely ujjak vannak már beállítva. Próbálja újra.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5859,8 +5859,8 @@
             <translation>Windows-mód</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>Csak ezzel a számítógéppel kommunikál, a hálózattal soha. A Wild OS kezeli.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>Csak ezzel a számítógéppel kommunikál, a hálózattal soha. A Loomra OS kezeli.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5944,8 +5944,8 @@
             <translation>Betűtípusok</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Wild OS alapértelmezett</translation>
+            <source>Loomra OS default</source>
+            <translation>Loomra OS alapértelmezett</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5964,8 +5964,8 @@
             <translation>Mégse</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>A Wild OS és a többi alkalmazás menüi, ablakai és szövegei ezt a betűtípust használják. A szövegméret nem változik.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>A Loomra OS és a többi alkalmazás menüi, ablakai és szövegei ezt a betűtípust használják. A szövegméret nem változik.</translation>
         </message>
     </context>
     <context>
@@ -6126,12 +6126,12 @@
             <translation>Minden alkalmazásban nagyobb szöveg</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Visszaállítás a Wild OS alapértelmezettre</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Visszaállítás a Loomra OS alapértelmezettre</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Vissza a(z) %1 betűtípusra, amellyel a Wild OS készült</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Vissza a(z) %1 betűtípusra, amellyel a Loomra OS készült</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6575,8 +6575,8 @@
             <translation>Ha a lemez kevesebb mint 10%-a szabad, a bejelölt elemek törlődnek. A rendszer jelzi, mi lett eltávolítva.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>A Wild OS-ben nincs eltakarítandó beállításjegyzék, és semmit nem kell töredezettség-mentesíteni. Ez az oldal csak a hely visszaszerzéséről szól.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>A Loomra OS-ben nincs eltakarítandó beállításjegyzék, és semmit nem kell töredezettség-mentesíteni. Ez az oldal csak a hely visszaszerzéséről szól.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7158,8 +7158,8 @@
             <translation>Az NVIDIA illesztőprogramja nem indult el ezen a számítógépen</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>Az asztal nem jelent meg vele, ezért a Wild OS visszaállította a nyílt illesztőprogramot. A számítógép akkori állapota a /var/log/wildos/graphics-driver helyen van mentve.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>Az asztal nem jelent meg vele, ezért a Loomra OS visszaállította a nyílt illesztőprogramot. A számítógép akkori állapota a /var/log/wildos/graphics-driver helyen van mentve.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7182,8 +7182,8 @@
             <translation>Nyílt illesztőprogram (beépített)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>A Wild OS-szel érkezik, és minden NVIDIA-kártyán működik. Mindennapi használatra megfelelő, játékokban és 3D-ben lassabb.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>A Loomra OS-szel érkezik, és minden NVIDIA-kártyán működik. Mindennapi használatra megfelelő, játékokban és 3D-ben lassabb.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7194,20 +7194,20 @@
             <translation>Még egy lépés a következő újraindításkor</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a számítógépnek meg kell bíznia az NVIDIA illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Wild OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a számítógépnek meg kell bíznia az NVIDIA illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Loomra OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>Gépelés közben semmi nem jelenik meg a képernyőn. Ha a kék képernyő elmarad, a Wild OS alapszintű grafikával indul, amíg a kulcs nincs beállítva. Az új kódhoz telepítsen újra innen.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>Gépelés közben semmi nem jelenik meg a képernyőn. Ha a kék képernyő elmarad, a Loomra OS alapszintű grafikával indul, amíg a kulcs nincs beállítva. Az új kódhoz telepítsen újra innen.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>Újraindítás a befejezéshez</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>Újraindítás most: az alkalmazások addig talán nem nyílnak meg. Ha az asztal nem jelenik meg az NVIDIA illesztőprogramjával, hagyja bekapcsolva a számítógépet. A Wild OS visszaállítja a nyílt illesztőprogramot, és néhány percen belül magától újraindul.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>Újraindítás most: az alkalmazások addig talán nem nyílnak meg. Ha az asztal nem jelenik meg az NVIDIA illesztőprogramjával, hagyja bekapcsolva a számítógépet. A Loomra OS visszaállítja a nyílt illesztőprogramot, és néhány percen belül magától újraindul.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7286,16 +7286,16 @@
             <translation>Ajánlott</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>Jelenleg telepítve. A Debian által szállított 550-es verzió, amelyet a Wild OS már nem kínál ehhez a kártyához, mert hibásabb, különösen VSync mellett. Kikapcsolt VSync esetén a játékok villoghatnak és szakadhatnak, az Xwayland alatt futó játékok, például a Minecraft Java Edition, pedig összeomolhatnak teljes képernyőn. A fent látható, NVIDIA-féle build ezt javítja.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>Jelenleg telepítve. A Debian által szállított 550-es verzió, amelyet a Loomra OS már nem kínál ehhez a kártyához, mert hibásabb, különösen VSync mellett. Kikapcsolt VSync esetén a játékok villoghatnak és szakadhatnak, az Xwayland alatt futó játékok, például a Minecraft Java Edition, pedig összeomolhatnak teljes képernyőn. A fent látható, NVIDIA-féle build ezt javítja.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>Gyorsabb játékokban és 3D-ben, mint a nyílt illesztőprogram. A Debian által szállított 550-es verzió, az egyetlen NVIDIA-illesztőprogram, amely ehhez a kártyához elérhető. Hibásabb az NVIDIA saját buildjénél, különösen VSync mellett: kikapcsolt VSync esetén a játékok villoghatnak és szakadhatnak, az Xwayland alatt futó játékok, például a Minecraft Java Edition, pedig összeomolhatnak teljes képernyőn. A játék beállításaiban a VSync bekapcsolása a legtöbb problémát megoldja.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>A Wild OS által kínált verziók egyike sem támogatja ezt a kártyát, ezért nem használható.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>A Loomra OS által kínált verziók egyike sem támogatja ezt a kártyát, ezért nem használható.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7310,15 +7310,15 @@
             <translation>A Debian NVIDIA-illesztőprogramjának telepítése</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>Az NVIDIA illesztőprogramjai közvetlenül az NVIDIA-tól. Válassza ki lent a verziót, csak a kártyát támogatók szerepelnek a listán. A frissítések ezen belül a Wild OS frissítéseivel érkeznek.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>Az NVIDIA illesztőprogramjai közvetlenül az NVIDIA-tól. Válassza ki lent a verziót, csak a kártyát támogatók szerepelnek a listán. A frissítések ezen belül a Loomra OS frissítéseivel érkeznek.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>A Wild OS előzményeket vezető része nincs telepítve.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>A Loomra OS előzményeket vezető része nincs telepítve.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7337,8 +7337,8 @@
             <translation>A(z) %1 most nem olvasható.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>A Wild OS ezt a listát vezető része nem válaszolt.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>A Loomra OS ezt a listát vezető része nem válaszolt.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7352,8 +7352,8 @@
             <translation>Mi történt</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Mit tett a Wild OS</translation>
+            <source>What Loomra OS did</source>
+            <translation>Mit tett a Loomra OS</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7463,8 +7463,8 @@
             <translation>Kamera és mikrofon</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Wild OS-előzmények: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Loomra OS-előzmények: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7714,8 +7714,8 @@
             <translation>Semmi, kivéve ha ismétlődik. Ha igen, küldjön jelentést, hogy javítani lehessen.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>A Wild OS egyik része váratlanul leállt</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>A Loomra OS egyik része váratlanul leállt</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8154,12 +8154,12 @@
             <translation>Visszaállítási pont lett mentve</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>A Wild OS visszatérhet hozzá.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>A Loomra OS visszatérhet hozzá.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>A Wild OS saját fájljairól másolat lett mentve ekkor: %1, így a számítógép visszatérhet az akkori állapotába.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>A Loomra OS saját fájljairól másolat lett mentve ekkor: %1, így a számítógép visszatérhet az akkori állapotába.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8258,8 +8258,8 @@
             <translation>%1 innen: %2.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>A lemez kevesebb mint 10%-a volt szabad ekkor: %1, ezért a Wild OS törölte a Hely felszabadítása oldalon bejelölt elemeket.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>A lemez kevesebb mint 10%-a volt szabad ekkor: %1, ezért a Loomra OS törölte a Hely felszabadítása oldalon bejelölt elemeket.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8468,8 +8468,8 @@
             <translation>Elindult.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>Feloldotta a lemezt a jelszóval, és elindította a Wild OS-t.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>Feloldotta a lemezt a jelszóval, és elindította a Loomra OS-t.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8496,8 +8496,8 @@
             <translation>valaki bejelentkezett</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>a Wild OS vagy egy rendszergazda által</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>a Loomra OS vagy egy rendszergazda által</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8560,16 +8560,16 @@
             <translation>Elveszett a tápellátás, vagy nem válaszolt.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>A Wild OS utolsó rögzített bejegyzése ez volt: %1. Ezután szabályos leállás nélkül leállt, alvó állapotban: az akkumulátor lemerült, megszakadt a tápellátás, hosszan nyomták a bekapcsológombot, vagy nem válaszolt.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>A Loomra OS utolsó rögzített bejegyzése ez volt: %1. Ezután szabályos leállás nélkül leállt, alvó állapotban: az akkumulátor lemerült, megszakadt a tápellátás, hosszan nyomták a bekapcsológombot, vagy nem válaszolt.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>A Wild OS utolsó rögzített bejegyzése ez volt: %1. Ezután szabályos leállás nélkül leállt, a fedél ekkor óta le volt csukva: %2. Az akkumulátor lemerült, megszakadt a tápellátás, hosszan nyomták a bekapcsológombot, vagy nem válaszolt.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>A Loomra OS utolsó rögzített bejegyzése ez volt: %1. Ezután szabályos leállás nélkül leállt, a fedél ekkor óta le volt csukva: %2. Az akkumulátor lemerült, megszakadt a tápellátás, hosszan nyomták a bekapcsológombot, vagy nem válaszolt.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>A Wild OS utolsó rögzített bejegyzése ez volt: %1. Ezután szabályos leállás nélkül leállt: az akkumulátor lemerült, megszakadt a tápellátás, hosszan nyomták a bekapcsológombot, vagy nem válaszolt.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>A Loomra OS utolsó rögzített bejegyzése ez volt: %1. Ezután szabályos leállás nélkül leállt: az akkumulátor lemerült, megszakadt a tápellátás, hosszan nyomták a bekapcsológombot, vagy nem válaszolt.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8596,8 +8596,8 @@
             <translation>valaki</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>amikor a Wild OS kérte</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>amikor a Loomra OS kérte</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8720,8 +8720,8 @@
             <translation>Semmi nem rögzítette, miért.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>A(z) %1 megkérte a Wild OS-t, hogy ne tegye, amíg dolgozik.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>A(z) %1 megkérte a Loomra OS-t, hogy ne tegye, amíg dolgozik.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8740,8 +8740,8 @@
             <translation>Másik képernyő volt csatlakoztatva, és ilyenkor a fedél lecsukása nem csinál semmit.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>A fedél lecsukása leállításra van állítva, és el is kezdett leállni: a Wild OS megkezdte a kijelentkezést. Egy nyitott alkalmazás feltartotta, általában azzal, hogy rákérdezett a munka mentésére, és lecsukott fedéllel senki nem tudott válaszolni. Ha egy alkalmazás rákérdezett, a leállás megszakad, ezért a számítógép bekapcsolva marad, amíg másképp nem állítják le.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>A fedél lecsukása leállításra van állítva, és el is kezdett leállni: a Loomra OS megkezdte a kijelentkezést. Egy nyitott alkalmazás feltartotta, általában azzal, hogy rákérdezett a munka mentésére, és lecsukott fedéllel senki nem tudott válaszolni. Ha egy alkalmazás rákérdezett, a leállás megszakad, ezért a számítógép bekapcsolva marad, amíg másképp nem állítják le.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9114,8 +9114,8 @@
             <translation>%1, ekkor: %2.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>A Wild OS által.</translation>
+            <source>By Loomra OS.</source>
+            <translation>A Loomra OS által.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9142,20 +9142,20 @@
             <translation>A visszatérés a(z) %1 visszaállítási pontra be lett állítva ekkor: %2, és a következő indításkor megtörténik.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>A Wild OS saját fájljai visszatértek a(z) %1 visszaállítási pontra (%2) ekkor: %3, az indítási helyreállításból.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>A Loomra OS saját fájljai visszatértek a(z) %1 visszaállítási pontra (%2) ekkor: %3, az indítási helyreállításból.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>A Wild OS saját fájljai visszatértek a(z) %1 visszaállítási pontra (%2) ekkor: %3.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>A Loomra OS saját fájljai visszatértek a(z) %1 visszaállítási pontra (%2) ekkor: %3.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>A Wild OS saját fájljai visszatértek a(z) %1 visszaállítási pontra ekkor: %2, az indítási helyreállításból.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>A Loomra OS saját fájljai visszatértek a(z) %1 visszaállítási pontra ekkor: %2, az indítási helyreállításból.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>A Wild OS saját fájljai visszatértek a(z) %1 visszaállítási pontra ekkor: %2.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>A Loomra OS saját fájljai visszatértek a(z) %1 visszaállítási pontra ekkor: %2.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9194,24 +9194,24 @@
             <translation>A visszavonáshoz térjen vissza a „Before going back to an earlier version” ponthoz a Rendszer &gt; Helyreállítás részben.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>A Wild OS alaphelyzetbe lett állítva</translation>
+            <source>Loomra OS was reset</source>
+            <translation>A Loomra OS alaphelyzetbe lett állítva</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>A fájlok megtartásával. Előbb visszaállítási pont lett mentve.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>A Wild OS alaphelyzetbe állítása elindult ekkor: %1, az indítási helyreállításból, a fájlok megtartásával.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>A Loomra OS alaphelyzetbe állítása elindult ekkor: %1, az indítási helyreállításból, a fájlok megtartásával.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>Mentett egy visszaállítási pontot, majd visszaállította a Wild OS saját fájljait a számítógépen tárolt másolatra. A fájlok és fiókok megmaradtak.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>Mentett egy visszaállítási pontot, majd visszaállította a Loomra OS saját fájljait a számítógépen tárolt másolatra. A fájlok és fiókok megmaradtak.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>Telepítse újra a hiányzó alkalmazásokat a Store-ból. Ha valami nincs rendben, térjen vissza a „Before resetting Wild OS” ponthoz a Rendszer &gt; Helyreállítás részben.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>Telepítse újra a hiányzó alkalmazásokat a Store-ból. Ha valami nincs rendben, térjen vissza a „Before resetting Loomra OS” ponthoz a Rendszer &gt; Helyreállítás részben.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9234,8 +9234,8 @@
             <translation>Mi történt</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Mit tett a Wild OS</translation>
+            <source>What Loomra OS did</source>
+            <translation>Mit tett a Loomra OS</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9686,8 +9686,8 @@
             <translation>Nemrég telepített vagy frissített</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>A(z) %1 a Wild OS része, ezért nem távolítható el.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>A(z) %1 a Loomra OS része, ezért nem távolítható el.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9750,8 +9750,8 @@
             <translation>Telepített alkalmazás</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>A Wild OS része</translation>
+            <source>Part of Loomra OS</source>
+            <translation>A Loomra OS része</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9798,8 +9798,8 @@
             <translation>A Flathub-verzió, mindenkinek telepítve ezen a gépen</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>A Wild OS-verzió</translation>
+            <source>The Loomra OS version</source>
+            <translation>A Loomra OS-verzió</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9820,12 +9820,12 @@
             <translation>Ez a beállítás nem érhető el</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>A Wild OS nem tudta megnyitni. A Beállítások újraindítása segíthet.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>A Loomra OS nem tudta megnyitni. A Beállítások újraindítása segíthet.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>A Wild OS azon része, amely ezt biztosítja, nincs telepítve ezen a számítógépen.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>A Loomra OS azon része, amely ezt biztosítja, nincs telepítve ezen a számítógépen.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10281,8 +10281,8 @@
             <translation>Ez egy percig tart.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>A Wild OS egyszer letölti a beviteli módot, utána a Windows billentyű + Szóköz billentyűkombinációval válthat rá.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>A Loomra OS egyszer letölti a beviteli módot, utána a Windows billentyű + Szóköz billentyűkombinációval válthat rá.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10821,8 +10821,8 @@
             <translation>Előbb társítson egy másik számítógépet</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>A Tükrözött mappák a Wild OS-t futtató, a Társított eszközökben összekapcsolt számítógépek között működik. Egy társított számítógép akkor jelenik meg itt, ha ugyanazon a hálózaton van.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>A Tükrözött mappák a Loomra OS-t futtató, a Társított eszközökben összekapcsolt számítógépek között működik. Egy társított számítógép akkor jelenik meg itt, ha ugyanazon a hálózaton van.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11838,8 +11838,8 @@
             <translation>A jelszó nem lett megadva.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>A Wild OS nem tudta módosítani. Próbálja újra.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>A Loomra OS nem tudta módosítani. Próbálja újra.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11866,8 +11866,8 @@
             <translation>A VPN nem lett hozzáadva</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>A Wild OS nem tudta rögzíteni az adatait. Próbálja újra.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>A Loomra OS nem tudta rögzíteni az adatait. Próbálja újra.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12331,8 +12331,8 @@
             <translation>A hozzáadott személyek itt és a bejelentkezési képernyőn jelennek meg.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>Ön normál felhasználó, ezért a Wild OS rendszergazdai jelszót kér más fiókok módosítása előtt.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>Ön normál felhasználó, ezért a Loomra OS rendszergazdai jelszót kér más fiókok módosítása előtt.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12426,8 +12426,8 @@
             <translation>Ez az oldal nem nyílt meg</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>Az oldalnak szükséges valami hiányzik vagy sérült. A Wild OS frissítése általában megoldja. Ha nem, kérjük, írja le, mit csinált.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>Az oldalnak szükséges valami hiányzik vagy sérült. A Loomra OS frissítése általában megoldja. Ha nem, kérjük, írja le, mit csinált.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12489,8 +12489,8 @@
             <translation>Értesítések</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>Az alkalmazások és a Wild OS figyelmeztetései, Ne zavarjanak</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>Az alkalmazások és a Loomra OS figyelmeztetései, Ne zavarjanak</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12509,8 +12509,8 @@
             <translation>Hely felszabadítása</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Amire a Wild OS-nek és az alkalmazásoknak már nincs szüksége, törlése</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Amire a Loomra OS-nek és az alkalmazásoknak már nincs szüksége, törlése</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13216,8 +13216,8 @@
             <translation>Közeli számítógépek</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>Egy másik, ezen a hálózaton lévő Wild OS-es számítógépen nyissa meg a Beállítások &gt; Társított eszközök részt, és válassza az Eszköz társítása lehetőséget. Itt fog megjelenni. Mindkét számítógépen Otthoni jelölésű hálózat kell.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Egy másik, ezen a hálózaton lévő Loomra OS-es számítógépen nyissa meg a Beállítások &gt; Társított eszközök részt, és válassza az Eszköz társítása lehetőséget. Itt fog megjelenni. Mindkét számítógépen Otthoni jelölésű hálózat kell.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13553,8 +13553,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13673,12 +13673,12 @@
             <translation>Telefon vagy másik számítógép társítása</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>Itt láthatja telefonja értesítéseit, üzeneteit és hívásait, megoszthatja a vágólapot és a fájlokat, és hotspotként használhatja. Társítson egy másik Wild OS-es számítógépet, hogy az egyiken másoljon és a másikon illesszen be, és fájlokat küldjön közöttük. Közvetlenül a kettő között működik, fiók nélkül.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Itt láthatja telefonja értesítéseit, üzeneteit és hívásait, megoszthatja a vágólapot és a fájlokat, és hotspotként használhatja. Társítson egy másik Loomra OS-es számítógépet, hogy az egyiken másoljon és a másikon illesszen be, és fájlokat küldjön közöttük. Közvetlenül a kettő között működik, fiók nélkül.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>A Társított eszközök kísérleti funkció. A telefonokhoz Wild OS Mobile kell, a számítógépeknek pedig Otthoni jelölésű hálózaton kell lenniük.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>A Társított eszközök kísérleti funkció. A telefonokhoz Loomra OS Mobile kell, a számítógépeknek pedig Otthoni jelölésű hálózaton kell lenniük.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13693,8 +13693,8 @@
             <translation>Lent látható</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13767,12 +13767,12 @@
             <translation>Ez a jelszó nem megfelelő.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>A Wild OS nem tudta menteni a PIN-kódot. Próbálja újra egy pillanat múlva.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>A Loomra OS nem tudta menteni a PIN-kódot. Próbálja újra egy pillanat múlva.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>A Wild OS nem tudta eltávolítani a PIN-kódot. Próbálja újra egy pillanat múlva.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>A Loomra OS nem tudta eltávolítani a PIN-kódot. Próbálja újra egy pillanat múlva.</translation>
         </message>
     </context>
     <context>
@@ -13922,8 +13922,8 @@
             <translation>Kritikus akkumulátorszint</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>Ez alatt a Wild OS cselekszik, mielőtt az akkumulátor lemerülne</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>Ez alatt a Loomra OS cselekszik, mielőtt az akkumulátor lemerülne</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14432,12 +14432,12 @@
             <translation>Az illesztőprogram nem települt</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>A Wild OS nem tudta letölteni. Ellenőrizze, hogy online van-e, majd próbálja újra.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>A Loomra OS nem tudta letölteni. Ellenőrizze, hogy online van-e, majd próbálja újra.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>A Wild OS nem tudta letölteni az illesztőprogramját. Ellenőrizze, hogy van-e internetkapcsolat, majd próbálja újra.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>A Loomra OS nem tudta letölteni az illesztőprogramját. Ellenőrizze, hogy van-e internetkapcsolat, majd próbálja újra.</translation>
         </message>
     </context>
     <context>
@@ -14619,16 +14619,16 @@
             <translation>Illesztőprogram beszerzése</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>A Wild OS még nem rendelkezik ennek a nyomtatónak az illesztőprogramjával. Az internetről töltődik le.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>A Loomra OS még nem rendelkezik ennek a nyomtatónak az illesztőprogramjával. Az internetről töltődik le.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>Illesztőprogram beszerzése</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>A Wild OS a nyomtató hozzáadásakor tölti le ezt az illesztőprogramot</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>A Loomra OS a nyomtató hozzáadásakor tölti le ezt az illesztőprogramot</translation>
         </message>
     </context>
     <context>
@@ -15430,8 +15430,8 @@
             <translation>Ellenőrzés</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>Az NVIDIA saját illesztőprogramjához a Wild OS kulcsának a firmware-ben kell lennie, mielőtt a Biztonságos rendszerindítás bekapcsol</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>Az NVIDIA saját illesztőprogramjához a Loomra OS kulcsának a firmware-ben kell lennie, mielőtt a Biztonságos rendszerindítás bekapcsol</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15702,8 +15702,8 @@
             <translation>Lemeztitkosítás</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>Az alap, amelyre minden más épül. A lemeze a Wild OS telepítésekor titkosítva lett.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>Az alap, amelyre minden más épül. A lemeze a Loomra OS telepítésekor titkosítva lett.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15726,16 +15726,16 @@
             <translation>Egy lemez helyben titkosítása még nem érhető el</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Bárki, aki elviszi a számítógépet, elolvashatja, ami rajta van. A következő lépések bekapcsolt állapotban így is segítenek, és a Wild OS titkosítással való újratelepítése teljes védelmet ad.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>Bárki, aki elviszi a számítógépet, elolvashatja, ami rajta van. A következő lépések bekapcsolt állapotban így is segítenek, és a Loomra OS titkosítással való újratelepítése teljes védelmet ad.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>Állapot</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>Be, a Wild OS-hez és mindenhez, amit ment</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>Be, a Loomra OS-hez és mindenhez, amit ment</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15821,8 +15821,8 @@
             <translation>Zárolási képernyő, jelszavas és ujjlenyomatos bejelentkezés</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>Pánikgomb, tűzfal és minden más a Wild OS-ben</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>Pánikgomb, tűzfal és minden más a Loomra OS-ben</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16363,8 +16363,8 @@
             <translation>Ellenőrizze, hogy megvan-e még a helyreállítási kulcsa</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>A visszaút, ha minden más elveszett. A Wild OS a telepítéskor hozta létre, és egyszer megmutatta. A számítógépen sehol nincs tárolva, így csak az Ön példánya számít.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>A visszaút, ha minden más elveszett. A Loomra OS a telepítéskor hozta létre, és egyszer megmutatta. A számítógépen sehol nincs tárolva, így csak az Ön példánya számít.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16439,8 +16439,8 @@
             <translation>Nyomtatás</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Wild OS helyreállítási kulcs</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Loomra OS helyreállítási kulcs</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16542,8 +16542,8 @@
             <translation>A biztonságos rendszerindítás bekapcsolása</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Biztosítja, hogy csak a Wild OS saját indítófájljai futhassanak, így távollétében senki nem cserélheti ki őket csendben.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Biztosítja, hogy csak a Loomra OS saját indítófájljai futhassanak, így távollétében senki nem cserélheti ki őket csendben.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16562,16 +16562,16 @@
             <translation>Elvégezve Ön helyett</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>A Wild OS indítófájljai alá vannak írva</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>A Loomra OS indítófájljai alá vannak írva</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>Kész</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>A Wild OS kulcsa hozzáadva a számítógép firmware-listájához</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>A Loomra OS kulcsa hozzáadva a számítógép firmware-listájához</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16626,8 +16626,8 @@
             <translation>Valaki módosítja az indítófájlokat, amíg a számítógép nincs a szeme előtt, így amikor legközelebb beírja a jelszavát, ő is megkapja</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>A Wild OS alatt megbúvó és előtte betöltődő kártevő</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>A Loomra OS alatt megbúvó és előtte betöltődő kártevő</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17355,12 +17355,12 @@
             <translation>A lemez titkosítva van. A lemezjelszó nélkül senki nem olvashatja a fájlokat, még akkor sem, ha a meghajtót kiveszik a számítógépből.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>A Wild OS a telepítőmédiáról fut, ezért a számítógépen még semmi sincs tárolva. A titkosítást a telepítéskor kínálja fel a rendszer.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>A Loomra OS a telepítőmédiáról fut, ezért a számítógépen még semmi sincs tárolva. A titkosítást a telepítéskor kínálja fel a rendszer.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>A fájlok nincsenek titkosítva, ezért bárki elolvashatja őket, akinél ennek a számítógépnek a meghajtója van. A titkosítás csak a Wild OS telepítésekor állítható be: a bekapcsoláshoz készítsen biztonsági mentést a fájlokról, majd telepítse újra a Wild OS rendszert a „Rendszer titkosítása” bejelölésével.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>A fájlok nincsenek titkosítva, ezért bárki elolvashatja őket, akinél ennek a számítógépnek a meghajtója van. A titkosítás csak a Loomra OS telepítésekor állítható be: a bekapcsoláshoz készítsen biztonsági mentést a fájlokról, majd telepítse újra a Loomra OS rendszert a „Rendszer titkosítása” bejelölésével.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17375,16 +17375,16 @@
             <translation>1 biztonsági frissítés telepíthető. Ezek olyan hibákat javítanak, amelyek lehetővé tehetik, hogy illetéktelen jusson be a számítógépre.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>A Wild OS még nem ellenőrizte a frissítéseket, ezért nem tudja megmondani, van-e várakozó frissítés.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>A Loomra OS még nem ellenőrizte a frissítéseket, ezért nem tudja megmondani, van-e várakozó frissítés.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>A Wild OS több mint egy hete nem tudta ellenőrizni a frissítéseket, ezért nem tudja megmondani, van-e várakozó frissítés.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>A Loomra OS több mint egy hete nem tudta ellenőrizni a frissítéseket, ezért nem tudja megmondani, van-e várakozó frissítés.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>A frissítések telepítése azután történik, hogy a Wild OS a számítógépre kerül.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>A frissítések telepítése azután történik, hogy a Loomra OS a számítógépre kerül.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17411,16 +17411,16 @@
             <translation>Az USB-portba csatlakoztatott bármi azonnal működik, a számítógép megtámadására készült eszközök is. Kapcsolja be, hogy az új, nem hétköznapi meghajtó, billentyűzet, egér, webkamera vagy hangeszköz típusú eszközök visszatartva maradjanak, amíg nem engedélyezi őket.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>A számítógép az indítás előtt ellenőrzi, hogy senki nem módosította-e a Wild OS rendszert.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>A számítógép az indítás előtt ellenőrzi, hogy senki nem módosította-e a Loomra OS rendszert.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>Ennek a számítógépnek a firmware-e nem kínál Secure Boot funkciót, így nincs mit bekapcsolni.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>A Secure Boot ellenőrzi, hogy senki nem módosította-e a Wild OS rendszert az indítás előtt. A számítógép firmware-beállításaiban kapcsolható be, nem a Wild OS-ben.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>A Secure Boot ellenőrzi, hogy senki nem módosította-e a Loomra OS rendszert az indítás előtt. A számítógép firmware-beállításaiban kapcsolható be, nem a Loomra OS-ben.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17435,24 +17435,24 @@
             <translation>A számítógépen semmi sem fogad kapcsolatokat más számítógépekről.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>%1 szolgáltatás fogad kapcsolatokat más számítógépekről. A Wild OS magától egyet sem nyit meg, ezért egy telepített alkalmazás vagy egy bekapcsolt megosztási funkció indította el. Ha nem használja, távolítsa el vagy kapcsolja ki a hozzá tartozó alkalmazást.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>%1 szolgáltatás fogad kapcsolatokat más számítógépekről. A Loomra OS magától egyet sem nyit meg, ezért egy telepített alkalmazás vagy egy bekapcsolt megosztási funkció indította el. Ha nem használja, távolítsa el vagy kapcsolja ki a hozzá tartozó alkalmazást.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 szolgáltatás fogad kapcsolatokat más számítógépekről. A Wild OS magától egyet sem nyit meg, ezért egy telepített alkalmazás vagy egy bekapcsolt megosztási funkció indította el. Ha nem használja, távolítsa el vagy kapcsolja ki a hozzá tartozó alkalmazást.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 szolgáltatás fogad kapcsolatokat más számítógépekről. A Loomra OS magától egyet sem nyit meg, ezért egy telepített alkalmazás vagy egy bekapcsolt megosztási funkció indította el. Ha nem használja, távolítsa el vagy kapcsolja ki a hozzá tartozó alkalmazást.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>A Steam és a 32 bites alkalmazások támogatása be van kapcsolva, így a 32 bites programok, például a Steam és a régebbi játékok futhatnak. Ehhez a rendszer megtart egy részt, amelyet a Wild OS egyébként kihagy, és ez a rész az évek során súlyos biztonsági hibákat mutatott. Az Ön által futtatott alkalmazások virtuális billentyűzetet vagy játékvezérlőt is létrehozhatnak, amelyre a Steamnek szüksége van a vezérlőkhöz. Kapcsolja ki, ha már nincs rá szüksége. Újraindítás szükséges.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>A Steam és a 32 bites alkalmazások támogatása be van kapcsolva, így a 32 bites programok, például a Steam és a régebbi játékok futhatnak. Ehhez a rendszer megtart egy részt, amelyet a Loomra OS egyébként kihagy, és ez a rész az évek során súlyos biztonsági hibákat mutatott. Az Ön által futtatott alkalmazások virtuális billentyűzetet vagy játékvezérlőt is létrehozhatnak, amelyre a Steamnek szüksége van a vezérlőkhöz. Kapcsolja ki, ha már nincs rá szüksége. Újraindítás szükséges.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 és %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>A Wild OS nem tudta ellenőrizni a védelmet</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>A Loomra OS nem tudta ellenőrizni a védelmet</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17487,16 +17487,16 @@
             <translation>A védelmi ellenőrzés nincs telepítve ezen a számítógépen.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>A 32 bites alkalmazások be vannak kapcsolva, ami megtartja a rendszer egy olyan részét, amely súlyos biztonsági hibákat mutatott. Minden más, amit a Wild OS ellenőriz, rendben van.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>A 32 bites alkalmazások be vannak kapcsolva, ami megtartja a rendszer egy olyan részét, amely súlyos biztonsági hibákat mutatott. Minden más, amit a Loomra OS ellenőriz, rendben van.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1: mind be van kapcsolva.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Minden rendben van, amit a Wild OS ellenőriz.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Minden rendben van, amit a Loomra OS ellenőriz.</translation>
         </message>
     </context>
     <context>
@@ -17672,8 +17672,8 @@
             <translation>Ha valami nem sikerül</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>A Wild OS alaphelyzetbe állítása</translation>
+            <source>Reset Loomra OS</source>
+            <translation>A Loomra OS alaphelyzetbe állítása</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17692,8 +17692,8 @@
             <translation>Korábbi verziók, csökkentett mód és javítóeszközök. Vagy tartsa lenyomva a Shiftet a számítógép indításakor.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>Korábbi verziók, csökkentett mód és javítóeszközök. Akkor érhető el, ha a Wild OS másolata már a számítógépen van.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>Korábbi verziók, csökkentett mód és javítóeszközök. Akkor érhető el, ha a Loomra OS másolata már a számítógépen van.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17755,8 +17755,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>A Wild OS alaphelyzetbe állítása</translation>
+            <source>Reset Loomra OS</source>
+            <translation>A Loomra OS alaphelyzetbe állítása</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17779,8 +17779,8 @@
             <translation>Törli a teljes lemezt, és új kulccsal újra beállítja a titkosítást. Eladáshoz vagy a számítógép továbbadásához.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Legalább 4 GB memória szükséges, mert a Wild OS a memóriából fut, miközben a lemez törlődik.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Legalább 4 GB memória szükséges, mert a Loomra OS a memóriából fut, miközben a lemez törlődik.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17847,24 +17847,24 @@
             <translation>Minden eltávolítása?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Körülbelül 15 percig tart, és a számítógép egyszer újraindul. A számítógépen tárolt Wild OS-másolatot használja, így internet nélkül is működik.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Körülbelül 15 percig tart, és a számítógép egyszer újraindul. A számítógépen tárolt Loomra OS-másolatot használja, így internet nélkül is működik.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>A számítógép minden fájlja véglegesen törlődik, majd a Wild OS a számítógépen tárolt másolatból újra beállításra kerül. Új lemezjelszót választ, és új helyreállítási kulcsot kap.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>A számítógép minden fájlja véglegesen törlődik, majd a Loomra OS a számítógépen tárolt másolatból újra beállításra kerül. Új lemezjelszót választ, és új helyreállítási kulcsot kap.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>Tudomásul veszem, hogy a fájljaim törlődnek</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>A Wild OS másolata még nincs a számítógépen. A Wild OS következő kiadásával érkezik.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>A Loomra OS másolata még nincs a számítógépen. A Loomra OS következő kiadásával érkezik.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>A számítógépen lévő Wild OS-másolat nem felelt meg az ellenőrzésen, ezért nem használható. A következő kiadással új érkezik.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>A számítógépen lévő Loomra OS-másolat nem felelt meg az ellenőrzésen, ezért nem használható. A következő kiadással új érkezik.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18024,8 +18024,8 @@
             <translation>A téma szerint</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18044,8 +18044,8 @@
             <translation>Képek</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>Az összes Wild OS-háttérkép</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>Az összes Loomra OS-háttérkép</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18421,8 +18421,8 @@
             <translation>Az eredmények hamarosan megjelennek itt</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>A Wild OS nem tudta beolvasni a védelmet</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>A Loomra OS nem tudta beolvasni a védelmet</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18456,8 +18456,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>A Wild OS nem tudta módosítani a biztonsági kulcsait.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>A Loomra OS nem tudta módosítani a biztonsági kulcsait.</translation>
         </message>
     </context>
     <context>
@@ -18862,8 +18862,8 @@
             <translation>Visszaállítja az összes billentyűparancsot?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>A Wild OS billentyűparancsai visszaállnak az eredeti billentyűkre. A saját billentyűparancsok megmaradnak.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>A Loomra OS billentyűparancsai visszaállnak az eredeti billentyűkre. A saját billentyűparancsok megmaradnak.</translation>
         </message>
     </context>
     <context>
@@ -18938,12 +18938,12 @@
             <translation>Utolsó módosítás: %2. %1</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>Ennek a számítógépnek az ujjlenyomat-olvasója még nem működik a Wild OS-szel</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>Ennek a számítógépnek az ujjlenyomat-olvasója még nem működik a Loomra OS-szel</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>Ez az olvasó még a Windows Hello egyik kulcsát tárolja, ezért a Wild OS nem tudja használni</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>Ez az olvasó még a Windows Hello egyik kulcsát tárolja, ezért a Loomra OS nem tudja használni</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19118,8 +19118,8 @@
             <translation>A mentett jelszavak megnyitása</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>A mentett jelszavak a fiókétól eltérő jelszót használnak. Írja be mindkettőt, és a Wild OS áthelyezi őket a fiók jelszavára, hogy bejelentkezéskor megnyíljanak.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>A mentett jelszavak a fiókétól eltérő jelszót használnak. Írja be mindkettőt, és a Loomra OS áthelyezi őket a fiók jelszavára, hogy bejelentkezéskor megnyíljanak.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19150,12 +19150,12 @@
             <translation>Automatikus bejelentkezés</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Bárki, aki az indításkor túljut a lemezjelszón, a fiók jelszava nélkül hozzáfér a fájlokhoz és a mentett jelszavakhoz. Írja be a jelszót, hogy a Wild OS megnyithassa a mentett jelszavakat.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Bárki, aki az indításkor túljut a lemezjelszón, a fiók jelszava nélkül hozzáfér a fájlokhoz és a mentett jelszavakhoz. Írja be a jelszót, hogy a Loomra OS megnyithassa a mentett jelszavakat.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Bárki, aki bekapcsolja ezt a számítógépet, jelszó nélkül hozzáfér a fájlokhoz és a mentett jelszavakhoz. Írja be a jelszót, hogy a Wild OS megnyithassa a mentett jelszavakat.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Bárki, aki bekapcsolja ezt a számítógépet, jelszó nélkül hozzáfér a fájlokhoz és a mentett jelszavakhoz. Írja be a jelszót, hogy a Loomra OS megnyithassa a mentett jelszavakat.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19214,8 +19214,8 @@
             <translation>Jelszó módosítása</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Írja be a jelenlegi jelszót, majd az újat kétszer. A lemez továbbra is a Wild OS telepítésekor megadott jelszóval oldódik fel.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>Írja be a jelenlegi jelszót, majd az újat kétszer. A lemez továbbra is a Loomra OS telepítésekor megadott jelszóval oldódik fel.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19520,8 +19520,8 @@
             <translation>Nincs hang</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Hang lejátszása a Wild OS indításakor</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Hang lejátszása a Loomra OS indításakor</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19536,12 +19536,12 @@
             <translation>Ki</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Hang lejátszása a Wild OS leállításakor</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Hang lejátszása a Loomra OS leállításakor</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>Kijelentkezéskor, újraindításkor vagy leállításkor. A Wild OS megvárja, amíg befejeződik, ami körülbelül 3 másodperccel hosszabbítja meg.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>Kijelentkezéskor, újraindításkor vagy leállításkor. A Loomra OS megvárja, amíg befejeződik, ami körülbelül 3 másodperccel hosszabbítja meg.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19660,8 +19660,8 @@
             <translation>Ezen a számítógépen nincsenek természetes hangok</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>A Wild OS hangjai nincsenek telepítve, ezért egy gépies hang olvas fel.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>A Loomra OS hangjai nincsenek telepítve, ezért egy gépies hang olvas fel.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19721,7 +19721,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>Normál hang</translation>
         </message>
     </context>
@@ -19847,8 +19847,8 @@
             <translation>Visszaállítási pontok felkínálása itt</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Visszalépés egy korábbi napra a Wild OS elindítása nélkül.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Visszalépés egy korábbi napra a Loomra OS elindítása nélkül.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19922,8 +19922,8 @@
             <translation>%1 eltávolítása</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>A Wild OS-sel együtt indulni kívánó alkalmazások itt jelennek meg, mindegyik egy kapcsolóval. Adjon hozzá egy alkalmazást, ha saját maga szeretne elindítani egyet.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>A Loomra OS-sel együtt indulni kívánó alkalmazások itt jelennek meg, mindegyik egy kapcsolóval. Adjon hozzá egy alkalmazást, ha saját maga szeretne elindítani egyet.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20106,8 +20106,8 @@
             <translation>Itt semmit nem sikerült megvizsgálni</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Fájlok, amelyekbe a Wild OS nem lát bele</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Fájlok, amelyekbe a Loomra OS nem lát bele</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20122,8 +20122,8 @@
             <translation>Ezt a mappát csak a tulajdonosa nyithatja meg, ezért nincs felmérve. Az általa foglalt hely az Egyéb része.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 csomag, magát a Wild OS-t is beleértve</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 csomag, magát a Loomra OS-t is beleértve</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20292,8 +20292,8 @@
             <translation>Alkalmazások és funkciók</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>A Wild OS és a vele telepített alkalmazások, Flatpak-alkalmazások, játékok és a Windows-mód</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>A Loomra OS és a vele telepített alkalmazások, Flatpak-alkalmazások, játékok és a Windows-mód</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20364,8 +20364,8 @@
             <translation>Rendszer és fenntartott</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Ami a Wild OS működéséhez kell: beállításai és adatai, a visszaállítási pontok, a lapozófájl és a fenntartott terület</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ami a Loomra OS működéséhez kell: beállításai és adatai, a visszaállítási pontok, a lapozófájl és a fenntartott terület</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20376,8 +20376,8 @@
             <translation>Fájlok és mappák, amelyek nem illenek a többi kategóriába</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>A Wild OS és a csomagokból telepített alkalmazások</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>A Loomra OS és a csomagokból telepített alkalmazások</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20408,8 +20408,8 @@
             <translation>Rendszerfájlok</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>A Wild OS beállításai és adatai a saját mappán kívül</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>A Loomra OS beállításai és adatai a saját mappán kívül</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20717,8 +20717,8 @@
             <translation>Alkalmazásrács</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Wild OS-logó</translation>
+            <source>Loomra OS logo</source>
+            <translation>Loomra OS-logó</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21654,8 +21654,8 @@
             <translation>Ez egy percig tart.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>A Wild OS egyszer letölti, utána a Windows-billentyű + Szóköz átvált rá.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>A Loomra OS egyszer letölti, utána a Windows-billentyű + Szóköz átvált rá.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21828,8 +21828,8 @@
             <translation>Rendszereszközök</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Wild OS-frissítés</translation>
+            <source>Loomra OS update</source>
+            <translation>Loomra OS-frissítés</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21976,8 +21976,8 @@
             <translation>A frissítések nem lettek telepítve</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>A Wild OS nem tudta ellenőrizni a frissítéseket</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>A Loomra OS nem tudta ellenőrizni a frissítéseket</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -21992,8 +21992,8 @@
             <translation>A számítógép órája legalább %1 késik.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>A Wild OS a Toron keresztül állítja be, ami indítás után pár percig eltarthat, és amint sikerült, újra ellenőriz.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>A Loomra OS a Toron keresztül állítja be, ami indítás után pár percig eltarthat, és amint sikerült, újra ellenőriz.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22024,8 +22024,8 @@
             <translation>Telepítse őket most, hogy védett maradjon.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>A Wild OS újraindul %1, ahogyan kérte.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>A Loomra OS újraindul %1, ahogyan kérte.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22092,8 +22092,8 @@
             <translation>Telepítésre kész</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS %1. összeállítás</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS %1. összeállítás</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22132,8 +22132,8 @@
             <translation>Ha újraindítás szükséges</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>A Wild OS soha nem indul újra a munka közben</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>A Loomra OS soha nem indul újra a munka közben</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22168,8 +22168,8 @@
             <translation>Újdonságok</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>A Wild OS újdonságai</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>A Loomra OS újdonságai</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22246,8 +22246,8 @@
             <translation>Frissítések automatikus telepítése</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>A Wild OS megkeresi a frissítéseket, és megvárja, hogy telepítse őket.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>A Loomra OS megkeresi a frissítéseket, és megvárja, hogy telepítse őket.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22258,8 +22258,8 @@
             <translation>Aszerint beállítva, mikor használja ezt a számítógépet.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Ezek megváltoznak, amint a Wild OS megtanulja, mikor használja ezt a számítógépet.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Ezek megváltoznak, amint a Loomra OS megtanulja, mikor használja ezt a számítógépet.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22294,12 +22294,12 @@
             <translation>Újraindítás, amikor senki sem használja a gépet</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>A frissítések továbbra is települnek, de a Wild OS %1 és %2 között nem indul újra miattuk.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>A frissítések továbbra is települnek, de a Loomra OS %1 és %2 között nem indul újra miattuk.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>A Wild OS néhány óránként frissítéseket keres, és a háttérben, a nap bármely szakában telepíti őket. Csak az újraindítás vár Önre.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>A Loomra OS néhány óránként frissítéseket keres, és a háttérben, a nap bármely szakában telepíti őket. Csak az újraindítás vár Önre.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22349,16 +22349,16 @@
             <translation>A számítógép órája legalább %1 késik, ezért a frissítések úgy látszanak, mintha a jövőben lettek volna aláírva.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>A Wild OS indítás után a Toron keresztül állítja be az órát, de ez még nem sikerült. Állítsa be a dátumot és az időt a Beállítások &gt; Dátum és idő alatt, majd próbálja újra.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>A Loomra OS indítás után a Toron keresztül állítja be az órát, de ez még nem sikerült. Állítsa be a dátumot és az időt a Beállítások &gt; Dátum és idő alatt, majd próbálja újra.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>Állítsa be a dátumot és az időt a Beállítások &gt; Dátum és idő alatt, majd próbálja újra.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>A Wild OS frissítési kiszolgálója nem érhető el.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>A Loomra OS frissítési kiszolgálója nem érhető el.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22385,8 +22385,8 @@
             <translation>Hiba történt az ellenőrzés közben. Próbálja újra néhány perc múlva.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>A Wild OS nem tudta beolvasni a frissítések listáját.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>A Loomra OS nem tudta beolvasni a frissítések listáját.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22397,8 +22397,8 @@
             <translation>A frissítések nem telepíthetők.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>A Wild OS nem érte el a frissítési kiszolgálókat. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>A Loomra OS nem érte el a frissítési kiszolgálókat. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22468,28 +22468,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>A Wild OS nem tudta módosítani a jelszót.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>A Loomra OS nem tudta módosítani a jelszót.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>A Wild OS nem kapott engedélyt a módosításra.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>A Loomra OS nem kapott engedélyt a módosításra.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>A Wild OS nem tudta menteni a módosítást.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>A Loomra OS nem tudta menteni a módosítást.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>A név nem lehet üres, és nem tartalmazhat kettőspontot vagy vesszőt.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Ez a fájl nem olyan kép, amelyet a Wild OS meg tudna nyitni.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Ez a fájl nem olyan kép, amelyet a Loomra OS meg tudna nyitni.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>A Wild OS nem tudta menteni a képet.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>A Loomra OS nem tudta menteni a képet.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22504,8 +22504,8 @@
             <translation>Ez a jelszó nem megfelelő.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>A Wild OS nem tudta ellenőrizni a jelszót.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>A Loomra OS nem tudta ellenőrizni a jelszót.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22516,8 +22516,8 @@
             <translation>Ez nem az a jelszó, amelyet a mentett jelszavak használnak.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>A Wild OS nem tudta megnyitni a mentett jelszavakat.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>A Loomra OS nem tudta megnyitni a mentett jelszavakat.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22532,8 +22532,8 @@
             <translation>Ehhez rendszergazdai jelszó szükséges.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>A Wild OS nem tudta elvégezni a módosítást.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>A Loomra OS nem tudta elvégezni a módosítást.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22575,16 +22575,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>A Wild OS %1. buildjét használja. Itt látható, mit változtattak a legutóbbi frissítések, a legújabbal kezdve. Ha egy frissítés új beállítást adott hozzá, a hivatkozása oda vezet.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>A Loomra OS %1. buildjét használja. Itt látható, mit változtattak a legutóbbi frissítések, a legújabbal kezdve. Ha egy frissítés új beállítást adott hozzá, a hivatkozása oda vezet.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>Még nincs mit megjeleníteni</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>A jegyzetek a Wild OS frissítési webhelyéről érkeznek, és akkor jelennek meg, ha a Beállítások elérte azt.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>A jegyzetek a Loomra OS frissítési webhelyéről érkeznek, és akkor jelennek meg, ha a Beállítások elérte azt.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22637,8 +22637,8 @@
             <translation>Ez egy-két percig tart.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>A(z) %1 a Broadcom saját illesztőprogramját igényli, amelyet a Wild OS letölthet Önnek. Előbb csatlakozzon az internetre hálózati kábellel vagy a telefonja USB-s internetével.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>A(z) %1 a Broadcom saját illesztőprogramját igényli, amelyet a Loomra OS letölthet Önnek. Előbb csatlakozzon az internetre hálózati kábellel vagy a telefonja USB-s internetével.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22649,8 +22649,8 @@
             <translation>Még egy lépés a következő újraindításkor</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a számítógépnek meg kell bíznia a Wi-Fi illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Wild OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a számítógépnek meg kell bíznia a Wi-Fi illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Loomra OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22707,8 +22707,8 @@
             <translation>Védett környezetben futtatja a Windows-alkalmazásokat. Kapcsolja ki az összes Windows-alkalmazás letiltásához.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>A Wild OS Windows-alkalmazásokat futtató része még nincs telepítve ezen a számítógépen.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>A Loomra OS Windows-alkalmazásokat futtató része még nincs telepítve ezen a számítógépen.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22759,8 +22759,8 @@
             <translation>Még nincs Windows-alkalmazás</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Nyisson meg egy Windows-telepítőt, egy .exe vagy .msi fájlt, és a Wild OS felkínálja a beállítását itt.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Nyisson meg egy Windows-telepítőt, egy .exe vagy .msi fájlt, és a Loomra OS felkínálja a beállítását itt.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22822,12 +22822,12 @@
             <translation>Előbb telepítse a Steamet a Store-ból, és nyissa meg egyszer.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>A letöltés nem egyezett azzal, amit a Wild OS vár, ezért nem lett felhasználva. Próbálja újra később.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>A letöltés nem egyezett azzal, amit a Loomra OS vár, ezért nem lett felhasználva. Próbálja újra később.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>A Wild OS Protont nem sikerült letölteni. Ellenőrizze, hogy van-e internetkapcsolat, és próbálja újra.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>A Loomra OS Protont nem sikerült letölteni. Ellenőrizze, hogy van-e internetkapcsolat, és próbálja újra.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22857,8 +22857,8 @@
             <translation>Windows-játékok</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22897,8 +22897,8 @@
             <translation>A Steam a bezárása után érzékeli ezt.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>A Steam minden Windows-játékot a Wild OS Protonnal futtat, hacsak nem választ másikat a játék Tulajdonságaiban.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>A Steam minden Windows-játékot a Loomra OS Protonnal futtat, hacsak nem választ másikat a játék Tulajdonságaiban.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22909,8 +22909,8 @@
             <translation>Ki</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>A Wild OS Proton használata minden Windows-játékhoz</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>A Loomra OS Proton használata minden Windows-játékhoz</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23209,12 +23209,12 @@
             <translation>A Windows-mód által használható memória</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>A Windows a következő indításkor %1 GB-ot kap. A Wild OS magától újraindítja, amint nincs megnyitva Windows-alkalmazás.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>A Windows a következő indításkor %1 GB-ot kap. A Loomra OS magától újraindítja, amint nincs megnyitva Windows-alkalmazás.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>A fel nem használt memória visszakerül a Wild OS-hez. A módosítás akkor lép érvénybe, amikor a Windows újraindul, miután nincs megnyitva Windows-alkalmazás.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>A fel nem használt memória visszakerül a Loomra OS-hez. A módosítás akkor lép érvénybe, amikor a Windows újraindul, miután nincs megnyitva Windows-alkalmazás.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23337,16 +23337,16 @@
             <translation>Az USB-védelem blokkolja. Engedélyezze a tálcán lévő pajzsról.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Ezzel gépel a Wild OS-ben, ezért itt marad</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Ezzel gépel a Loomra OS-ben, ezért itt marad</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Ezzel mozgatja a mutatót a Wild OS-ben, ezért itt marad</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Ezzel mozgatja a mutatót a Loomra OS-ben, ezért itt marad</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>A Wild OS erről a meghajtóról fut, ezért itt marad</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>A Loomra OS erről a meghajtóról fut, ezért itt marad</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23369,20 +23369,20 @@
             <translation>A Windowshoz kerül, amikor egy Windows-alkalmazás megnyílik</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>A Wild OS használja. Adja ki a Fájlokban, mielőtt a Windows megkaphatná.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>A Loomra OS használja. Adja ki a Fájlokban, mielőtt a Windows megkaphatná.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>A Wild OS használja</translation>
+            <source>Used by Loomra OS</source>
+            <translation>A Loomra OS használja</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>USB-eszközök</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>Olyan eszközhöz, amely csak Windowsszal működik, például licencfeloldóhoz, címkenyomtatóhoz vagy szkennerhez. A Wild OS visszakapja, ha kikapcsolja, vagy a Windows leáll.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>Olyan eszközhöz, amely csak Windowsszal működik, például licencfeloldóhoz, címkenyomtatóhoz vagy szkennerhez. A Loomra OS visszakapja, ha kikapcsolja, vagy a Windows leáll.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23673,8 +23673,8 @@
             <translation>A Windows a beépített grafikus vezérlő egy részét kapja.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>A Windows megkapta ezt: %1. A Wild OS addig nem használhatja, és a Windows lemezre mentés helyett leáll.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>A Windows megkapta ezt: %1. A Loomra OS addig nem használhatja, és a Windows lemezre mentés helyett leáll.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23717,8 +23717,8 @@
             <translation>Erről indul a számítógép.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>A Wild OS-nek szüksége van rá, mert a számítógépnek nincs más grafikus vezérlője.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>A Loomra OS-nek szüksége van rá, mert a számítógépnek nincs más grafikus vezérlője.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23733,8 +23733,8 @@
             <translation>Az IOMMU ki van kapcsolva a számítógép firmware-beállításaiban.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Az Intel grafikus vezérlők e generációja nem tud egy részt elkülöníteni a Wild OS-től.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Az Intel grafikus vezérlők e generációja nem tud egy részt elkülöníteni a Loomra OS-től.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23753,8 +23753,8 @@
             <translation>Az Intel grafikus vezérlő az újabb illesztőprogramjára vált.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>A Wild OS felveszi a beépített grafikus vezérlőt az IOMMU-ba.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>A Loomra OS felveszi a beépített grafikus vezérlőt az IOMMU-ba.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23899,20 +23899,20 @@
             <translation>A Windows nem tudott elindulni, mert a virtualizáció nem érhető el</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>A Wild OS Windowst futtató része nem válaszolt</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>A Loomra OS Windowst futtató része nem válaszolt</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>A Windows nem tudott elindulni, mert a Wild OS használta a meghajtóját</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>A Windows nem tudott elindulni, mert a Loomra OS használta a meghajtóját</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>A Windows elindult, de nem válaszolt tovább</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>A Windows elindult, de nem engedte a Wild OS csatlakozását</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>A Windows elindult, de nem engedte a Loomra OS csatlakozását</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23935,12 +23935,12 @@
             <translation>A Windows nem fogadta el a Windows-mód bejelentkezését</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>A Wild OS nem tudott csatlakozni a Windowshoz</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>A Loomra OS nem tudott csatlakozni a Windowshoz</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>A Wild OS nem tudta megnyitni az ablakot ehhez: %1</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>A Loomra OS nem tudta megnyitni az ablakot ehhez: %1</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24079,8 +24079,8 @@
             <translation>Ez egy-két percig tart.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>A Wild OS letöltheti Önnek. Az adapternek saját szoftver is kell, amely a Microsofttól származik.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>A Loomra OS letöltheti Önnek. Az adapternek saját szoftver is kell, amely a Microsofttól származik.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24091,8 +24091,8 @@
             <translation>Még egy lépés a következő újraindításkor</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a számítógépnek meg kell bíznia az adapter illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Wild OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a számítógépnek meg kell bíznia az adapter illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Loomra OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24178,8 +24178,8 @@
             <translation>Fájlok tallózása</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>A Wild OS képének használata</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>A Loomra OS képének használata</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

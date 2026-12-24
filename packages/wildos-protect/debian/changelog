@@ -4,7 +4,7 @@ wildos-protect (0.1.3) trixie; urgency=medium
     the disk, at waking and at start-up, until the lockdown password is
     typed: the PIN, a YubiKey and the disk password wait until then.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 15:06:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 15:06:35 +0000
 
 wildos-protect (0.1.2) trixie; urgency=medium
 
@@ -12,7 +12,7 @@ wildos-protect (0.1.2) trixie; urgency=medium
     firmware: it is read into memory before the disk is locked, as the
     kernel reads it again on the way to sleep.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:47:14 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:47:14 +0000
 
 wildos-protect (0.1.1) trixie; urgency=medium
 
@@ -21,7 +21,7 @@ wildos-protect (0.1.1) trixie; urgency=medium
   * The lockdown password can't be the same as a sign-in password, the disk
     password or the recovery key.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:52:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:52:48 +0000
 
 wildos-protect (0.1.0) trixie; urgency=medium
 
@@ -29,4 +29,4 @@ wildos-protect (0.1.0) trixie; urgency=medium
     recovery key check and replacement, Lockdown and sleep that turns
     cold, with the disk's key wiped from memory.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000

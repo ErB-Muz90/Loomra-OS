@@ -96,16 +96,16 @@
             <translation>請觸碰您的安全性金鑰。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS 目前無法檢查密碼。請選擇「是」再試一次。</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS 目前無法檢查密碼。請選擇「是」再試一次。</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>無論密碼為何，此要求都已無法核准。請選擇「否」，然後在提出要求的應用程式中再試一次。</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS 無法檢查該密碼，因此不會將其計為錯誤。請再試一次。</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS 無法檢查該密碼，因此不會將其計為錯誤。請再試一次。</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>這是 32 位元應用程式，而「嚴格」和「最高」保護等級會讓 32 位元應用程式保持關閉。若要使用，請先在「設定」&gt;「隱私權與安全性」中選擇「標準」保護等級。</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 是 32 位元應用程式，而 Wild OS 為了安全而將它們關閉。開啟後它就能執行，但會加入系統中曾有嚴重安全性漏洞的一個部分。需要重新啟動。</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 是 32 位元應用程式，而 Loomra OS 為了安全而將它們關閉。開啟後它就能執行，但會加入系統中曾有嚴重安全性漏洞的一個部分。需要重新啟動。</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>這是 32 位元應用程式，而 Wild OS 為了安全而將它們關閉。開啟後它就能執行，但會加入系統中曾有嚴重安全性漏洞的一個部分。需要重新啟動。</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>這是 32 位元應用程式，而 Loomra OS 為了安全而將它們關閉。開啟後它就能執行，但會加入系統中曾有嚴重安全性漏洞的一個部分。需要重新啟動。</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 可能無法正常運作</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS 找不到適用的驅動程式。</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS 找不到適用的驅動程式。</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>無法設定 %1</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS 無法下載驅動程式。請確認您已連上網路，然後拔除印表機並重新插入。</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS 無法下載驅動程式。請確認您已連上網路，然後拔除印表機並重新插入。</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>這些功能會在重新啟動後生效。系統會先提示開啟中的應用程式儲存內容。</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>我們注意到您安裝了 %1。許多遊戲需要下列兩項功能，基於安全考量，Wild OS 預設會將其關閉。開啟這些功能會稍微降低您的保護。</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>我們注意到您安裝了 %1。許多遊戲需要下列兩項功能，基於安全考量，Loomra OS 預設會將其關閉。開啟這些功能會稍微降低您的保護。</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>許多遊戲需要下列兩項功能，基於安全考量，Wild OS 預設會將其關閉。開啟這些功能會稍微降低您的保護。</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>許多遊戲需要下列兩項功能，基於安全考量，Loomra OS 預設會將其關閉。開啟這些功能會稍微降低您的保護。</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>讓使用 Easy Anti-Cheat 的線上遊戲可以啟動。部分遊戲還需要在電腦韌體中完成一些步驟，「設定」會告訴您如何操作。</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>開啟這些功能需要重新啟動。Wild OS 會在重新啟動前詢問您，因此您可以先完成手邊的工作。</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>開啟這些功能需要重新啟動。Loomra OS 會在重新啟動前詢問您，因此您可以先完成手邊的工作。</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>開啟此功能需要重新啟動。Wild OS 會在重新啟動前詢問您，因此您可以先完成手邊的工作。</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>開啟此功能需要重新啟動。Loomra OS 會在重新啟動前詢問您，因此您可以先完成手邊的工作。</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>您可以等待它回應，或將它關閉。如果關閉，未儲存的工作可能會遺失。</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>它正在另一部電腦上執行，因此 Wild OS 只能等待它回應。</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>它正在另一部電腦上執行，因此 Loomra OS 只能等待它回應。</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Wild OS 安全性</translation>
+            <source>Loomra OS security</source>
+            <translation>Loomra OS 安全性</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>應用程式</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>已驗證：屬於 Wild OS</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>已驗證：屬於 Loomra OS</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>無法開啟任何功能。請在「設定 &gt; 遊戲」中重試。</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS 將在 %1 重新啟動</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS 將在 %1 重新啟動</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>為了完成更新，於您選擇的時間進行。請在那之前儲存您的工作。</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS 將在 %1 分鐘後重新啟動</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS 將在 %1 分鐘後重新啟動</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>重新啟動以完成更新</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS 將在 1 秒後，於您選擇的時間重新啟動。您的應用程式和視窗會在您離開的位置重新開啟。</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS 將在 1 秒後，於您選擇的時間重新啟動。您的應用程式和視窗會在您離開的位置重新開啟。</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS 將在 %1 秒後，於您選擇的時間重新啟動。您的應用程式和視窗會在您離開的位置重新開啟。</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS 將在 %1 秒後，於您選擇的時間重新啟動。您的應用程式和視窗會在您離開的位置重新開啟。</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>立即重新啟動</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>由於沒有人使用電腦，Wild OS 將在 1 秒後重新啟動。有未儲存工作的應用程式會先請您儲存。</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>由於沒有人使用電腦，Loomra OS 將在 1 秒後重新啟動。有未儲存工作的應用程式會先請您儲存。</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>由於沒有人使用電腦，Wild OS 將在 %1 秒後重新啟動。有未儲存工作的應用程式會先請您儲存。</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>由於沒有人使用電腦，Loomra OS 將在 %1 秒後重新啟動。有未儲存工作的應用程式會先請您儲存。</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>這個要求不屬於 Wild OS。</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>這個要求不屬於 Loomra OS。</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>這個程式不屬於 Wild OS。</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>這個程式不屬於 Loomra OS。</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>這個應用程式不屬於 Wild OS。</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>這個應用程式不屬於 Loomra OS。</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>這個指令碼不屬於 Wild OS。</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>這個指令碼不屬於 Loomra OS。</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>這個指令碼在安裝後被變更過。</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>這個要求來自 Wild OS 之外。</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>這個要求來自 Loomra OS 之外。</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>這個程式來自 Wild OS 之外。</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>這個程式來自 Loomra OS 之外。</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>這個應用程式來自 Wild OS 之外。</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>這個應用程式來自 Loomra OS 之外。</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>這個指令碼來自 Wild OS 之外。</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>這個指令碼來自 Loomra OS 之外。</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>這個要求來自 %1，不是來自 Wild OS。</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>這個要求來自 %1，不是來自 Loomra OS。</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>這個程式來自 %1，不是來自 Wild OS。</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>這個程式來自 %1，不是來自 Loomra OS。</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>這個應用程式來自 %1，不是來自 Wild OS。</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>這個應用程式來自 %1，不是來自 Loomra OS。</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>這個指令碼來自 %1，不是來自 Wild OS。</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>這個指令碼來自 %1，不是來自 Loomra OS。</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>想要取消等待重新啟動的更新。</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>想要在電腦下次重新啟動時升級 Wild OS。</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>想要在電腦下次重新啟動時升級 Loomra OS。</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>想要將 Wild OS 升級到新版本。</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>想要將 Loomra OS 升級到新版本。</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>Windows 應用程式</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>想要允許 Wild OS 封鎖的 USB 裝置，直到您拔除為止。</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>想要允許 Loomra OS 封鎖的 USB 裝置，直到您拔除為止。</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>想要變更這部電腦檢查更新的方式。</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>想要變更 Wild OS 安裝更新的方式。</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>想要變更 Loomra OS 安裝更新的方式。</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>%1，即使應用程式要求暫緩。</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS 無法辨識這個要求。</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS 無法辨識這個要求。</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>這個應用程式是從外部應用程式來源安裝的。</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>它會從檔案安裝套件，該檔案來自 Wild OS 之外，且沒有任何人檢查過。</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>它會從檔案安裝套件，該檔案來自 Loomra OS 之外，且沒有任何人檢查過。</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>在 Windows 模式中執行</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Windows 應用程式使用與 Wild OS 其他部分相同的相機、麥克風和喇叭。使用時，相機旁的指示燈和系統匣圖示會亮起。</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Windows 應用程式使用與 Loomra OS 其他部分相同的相機、麥克風和喇叭。使用時，相機旁的指示燈和系統匣圖示會亮起。</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>關閉 Windows 會關閉它們，未儲存的變更會遺失。請先儲存其中的工作，或改為將 Windows 模式儲存到磁碟，這會讓一切保持原狀。</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>不會遺失任何內容。Wild OS 可以讓它們維持原狀（包括未儲存的變更），並在您下次登入時重新開啟。</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>不會遺失任何內容。Loomra OS 可以讓它們維持原狀（包括未儲存的變更），並在您下次登入時重新開啟。</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>不會遺失任何內容。Wild OS 可以讓它們維持原狀（包括未儲存的變更），並在您下次開機時重新開啟。</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>不會遺失任何內容。Loomra OS 可以讓它們維持原狀（包括未儲存的變更），並在您下次開機時重新開啟。</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>開放</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>如果您不選擇，Wild OS 會在 1 秒後保留您的工作。</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>如果您不選擇，Loomra OS 會在 1 秒後保留您的工作。</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>如果您不選擇，Wild OS 會在 %1 秒後保留您的工作。</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>如果您不選擇，Loomra OS 會在 %1 秒後保留您的工作。</translation>
         </message>
         <message>
             <source>Go back</source>

@@ -4,7 +4,7 @@ import QtQuick.Layouts
 import WildOS.Music
 import WildOS.UI as UI
 
-// Wild OS Music (AppMusic.dc): the title bar, the sidebar, the page it
+// Loomra OS Music (AppMusic.dc): the title bar, the sidebar, the page it
 // picks, the queue or lyrics when they are open, and the player bar along
 // the foot of the window.
 UI.AppWindow {

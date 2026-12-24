@@ -6,7 +6,7 @@ namespace Plan
 {
 namespace
 {
-// Glacier, as everywhere in Wild OS before an accent is picked.
+// Glacier, as everywhere in Loomra OS before an accent is picked.
 const QColor glacier(0x8f, 0xb4, 0xff);
 
 QString hex(const QColor &c)

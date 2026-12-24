@@ -104,8 +104,8 @@
             <translation>நீங்கள் உள்நுழைய காத்திருக்கிறது</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google இன் பக்கம் Evolution என்று குறிப்பிடுகிறது: Wild OS Mail கட்டப்பட்டுள்ள அஞ்சல் இயந்திரம் அதுவே. அஞ்சல் உங்கள் அஞ்சலையும் நாட்காட்டியையும் கேட்கிறது, அதன் அணுகலை உங்கள் Google கணக்கில் திரும்பப் பெறலாம்.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google இன் பக்கம் Evolution என்று குறிப்பிடுகிறது: Loomra OS Mail கட்டப்பட்டுள்ள அஞ்சல் இயந்திரம் அதுவே. அஞ்சல் உங்கள் அஞ்சலையும் நாட்காட்டியையும் கேட்கிறது, அதன் அணுகலை உங்கள் Google கணக்கில் திரும்பப் பெறலாம்.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>உங்கள் உலாவியில் Microsoft இன் உள்நுழைவுப் பக்கத்தைத் திறந்துள்ளோம். அங்கே உள்நுழைந்து, அணுகலை அனுமதித்து, பிறகு இங்கே திரும்பவும்.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>அஞ்சல் உங்கள் அஞ்சல், நாட்காட்டிகள், தொடர்புகள் மற்றும் பணிகளைக் கேட்கிறது. Wild OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது, அஞ்சலின் அணுகலை உங்கள் Microsoft கணக்கில் திரும்பப் பெறலாம்.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>அஞ்சல் உங்கள் அஞ்சல், நாட்காட்டிகள், தொடர்புகள் மற்றும் பணிகளைக் கேட்கிறது. Loomra OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது, அஞ்சலின் அணுகலை உங்கள் Microsoft கணக்கில் திரும்பப் பெறலாம்.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>%1 இலிருந்து எங்களால் கண்டறிய முடியவில்லை, எனவே ஒன்றைத் தேர்ந்தெடுக்கவும். நாங்கள் அடையாளம் காணும் முகவரிகள் இந்தப் படியைத் தவிர்த்து நேரடியாக உள்நுழைவுக்குச் செல்லும்.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>பாதுகாப்பான சாளரத்தில் உங்கள் வழங்குநரின் சொந்தப் பக்கத்தில் உள்நுழைகிறீர்கள், எனவே Wild OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது. எப்போது வேண்டுமானாலும் அணுகலை அகற்றலாம்.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>பாதுகாப்பான சாளரத்தில் உங்கள் வழங்குநரின் சொந்தப் பக்கத்தில் உள்நுழைகிறீர்கள், எனவே Loomra OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது. எப்போது வேண்டுமானாலும் அணுகலை அகற்றலாம்.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>உங்கள் உலாவியில் Google இன் உள்நுழைவுப் பக்கத்தைத் திறந்துள்ளோம். அங்கே உள்நுழைந்து, உங்கள் நாட்காட்டிகள் மற்றும் தொடர்புகளுக்கான அணுகலை அனுமதித்து, பிறகு இங்கே திரும்பவும்.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>உங்கள் Google முகவரி. உள்நுழைய Google இன் சொந்தப் பக்கம் உங்கள் உலாவியில் திறக்கும்; Wild OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>உங்கள் Google முகவரி. உள்நுழைய Google இன் சொந்தப் பக்கம் உங்கள் உலாவியில் திறக்கும்; Loomra OS உங்கள் கடவுச்சொல்லை ஒருபோதும் பார்க்காது.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>அஞ்சலால் இந்தக் கணக்கைத் தொடங்க முடியவில்லை. அஞ்சலை மூடி மீண்டும் திறக்கவும்.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS Mail க்கு மீண்டும் உங்கள் கடவுச்சொல் தேவை.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS Mail க்கு மீண்டும் உங்கள் கடவுச்சொல் தேவை.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>வெளிச்செல்லும் பெட்டியில் சேமிக்கப்பட்டது. நீங்கள் மீண்டும் ஆன்லைனில் வந்ததும் அது செல்லும்.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>உங்கள் அஞ்சலை Wild OS க்குக் கொண்டுவரவும்</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>உங்கள் அஞ்சலை Loomra OS க்குக் கொண்டுவரவும்</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ was read on %4.</source>
             <translation>ஒவ்வொரு கணக்கிற்குமான கையொப்பங்கள், புதிய செய்திகள் எப்படித் தொடங்குகின்றன</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>அஞ்சல், தொடர்புகள் மற்றும் நாட்காட்டிகளை Wild OS க்குள்ளும் வெளியேயும் நகர்த்தவும்</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>அஞ்சல், தொடர்புகள் மற்றும் நாட்காட்டிகளை Loomra OS க்குள்ளும் வெளியேயும் நகர்த்தவும்</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ was read on %4.</source>
             <translation>தீம்</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Wild OS எதைப் பயன்படுத்தினாலும் அஞ்சல் வெளிர் அல்லது இருண்டதாக இருக்கலாம்.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Loomra OS எதைப் பயன்படுத்தினாலும் அஞ்சல் வெளிர் அல்லது இருண்டதாக இருக்கலாம்.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Wild OS ஐப் பின்பற்று</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Loomra OS ஐப் பின்பற்று</translation>
         </message>
         <message>
             <source>Light</source>

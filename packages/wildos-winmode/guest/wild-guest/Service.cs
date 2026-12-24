@@ -13,14 +13,14 @@ using System.Threading;
 namespace WildOS.Guest
 {
     // The wild-guest Windows service. It runs as LocalSystem in session 0
-    // and owns the virtio-serial port org.wildos.guest.0 to Wild OS. Work
+    // and owns the virtio-serial port org.wildos.guest.0 to Loomra OS. Work
     // that has to happen inside the person's own session (their windows,
     // starting programs, their colours) goes to the session helper, a copy
     // of this program started in each session of the Windows mode account,
     // over the pipe \\.\pipe\wildos-guest.
     //
     // The protocol, one JSON object per line, is described in
-    // winmode/guestlink.py on the Wild OS side.
+    // winmode/guestlink.py on the Loomra OS side.
     sealed class GuestService : ServiceBase
     {
         public const string Version = "1";
@@ -94,7 +94,7 @@ namespace WildOS.Guest
             }
         }
 
-        // Control code 128, sent by Wild OS through the guest agent right
+        // Control code 128, sent by Loomra OS through the guest agent right
         // after Windows is restored from disk: the channel's other end is a
         // new one, which a read already waiting would never hear from.
         public const int ReopenPort = 128;
@@ -148,9 +148,9 @@ namespace WildOS.Guest
                     current = port;
                     var lines = new Lines(port);
                     host.SetTarget(lines, port);
-                    // When Wild OS's end of the channel closes and opens again,
+                    // When Loomra OS's end of the channel closes and opens again,
                     // a read already waiting never sees what it sends next.
-                    // Wild OS pings every 20 seconds, so a port that has been
+                    // Loomra OS pings every 20 seconds, so a port that has been
                     // silent for longer is opened afresh.
                     DateTime opened = DateTime.UtcNow;
                     var watchdog = new Timer(delegate
@@ -218,7 +218,7 @@ namespace WildOS.Guest
         }
 
         // A request that fails answers with its error. Thrown out of here it
-        // would end the read loop and drop the channel to Wild OS.
+        // would end the read loop and drop the channel to Loomra OS.
         void HandleHost(Dictionary<string, object> m)
         {
             object id;
@@ -376,8 +376,8 @@ namespace WildOS.Guest
         int asking;
 
         // A request of the service's own to a session helper. Its id is a
-        // string, which Wild OS's never are, so FromSession can tell the
-        // reply from one meant for Wild OS.
+        // string, which Loomra OS's never are, so FromSession can tell the
+        // reply from one meant for Loomra OS.
         Dictionary<string, object> Ask(SessionClient client, Dictionary<string, object> m, int timeoutMs)
         {
             string id = "service-" + Interlocked.Increment(ref asking);
@@ -572,7 +572,7 @@ namespace WildOS.Guest
 
         // Any signed-in account can open the pipe. Only this program, in a
         // session of the Windows mode account, is a session helper: anything
-        // else would be handed the programs Wild OS starts and could answer
+        // else would be handed the programs Loomra OS starts and could answer
         // for the session.
         bool IsHelper(NamedPipeServerStream pipe, uint session)
         {

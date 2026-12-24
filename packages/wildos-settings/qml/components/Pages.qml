@@ -4,7 +4,7 @@ import QtQuick
 import WildOS.Settings
 
 // Every page Settings can show, under the names Windows 11 uses. A page is
-// either a Wild OS page ("component"), a KDE module shown inside the window
+// either a Loomra OS page ("component"), a KDE module shown inside the window
 // ("kcm") or a KDE module that is still built from widgets and opens in a
 // window of its own ("window"). KDE-only modules such as Plasma Search,
 // User Feedback or Desktop Effects are deliberately absent, so neither the
@@ -40,7 +40,7 @@ QtObject {
             description: QT_TR_NOOP("Volume, output and input devices"),
             keywords: "volume audio speaker speakers headphones headset earphones microphone mic input output device mute unmute loud quiet balance left channel right channel left right input volume microphone volume mic volume mic level recording level mixer volume mixer app volume per app system sounds notification sounds windows apps hdmi bluetooth sound scheme sound theme startup sound start-up sound login sound beeps test" },
         "notifications": { title: QT_TR_NOOP("Notifications"), parent: "system", icon: "bell", component: "NotificationsPage", fallback: "kcm_notifications",
-            description: QT_TR_NOOP("Alerts from apps and Wild OS, do not disturb"),
+            description: QT_TR_NOOP("Alerts from apps and Loomra OS, do not disturb"),
             keywords: "alerts do not disturb dnd focus focus assist quiet hours urgent banners popups toasts badges notification centre notification sounds how long" },
         "power": { title: QT_TR_NOOP("Power and battery"), parent: "system", icon: "battery", component: "PowerPage", fallback: "kcm_powerdevilprofilesconfig",
             description: QT_TR_NOOP("Sleep, screen off and battery saving"),
@@ -49,7 +49,7 @@ QtObject {
             description: QT_TR_NOOP("What is using space on each drive"),
             keywords: "disk disks space drive drives free space free up space full bin trash recycle recycle bin empty hard drive hard disk ssd clean up cleanup disk cleanup storage sense volumes partitions usage what is taking up space taking up space using space breakdown categories apps and features apps games temporary files temp files documents pictures videos music downloads desktop other people system and reserved reserved storage swap file other biggest folders largest files other drives" },
         "freespace": { title: QT_TR_NOOP("Free up space"), parent: "storage", icon: "storage", component: "FreeSpacePage",
-            description: QT_TR_NOOP("Clear what Wild OS and your apps no longer need"),
+            description: QT_TR_NOOP("Clear what Loomra OS and your apps no longer need"),
             keywords: "free up space clean up cleanup disk cleanup storage sense disk full low disk space cache caches app caches temporary files temp files thumbnails recycle bin trash old restore points update files downloaded updates apt cache old kernels flatpak unused runtimes leftovers removed apps windows mode disk compact shrink large files downloads tidy up automatically" },
         "backuprewind": { title: QT_TR_NOOP("Backup and Rewind"), parent: "system", icon: "undo", component: "BackupRewindPage",
             description: QT_TR_NOOP("Earlier versions of your files, on this PC and your backup drive"),
@@ -153,7 +153,7 @@ QtObject {
             fallback: "kcm_networkmanagement",
             description: QT_TR_NOOP("VPN, proxy, IP addresses and saved networks"),
             keywords: "vpn wireguard openvpn kill switch proxy dns encrypted dns over tls quad9 cloudflare mullvad ip address ipv4 ipv6 static ip gateway subnet mask mac address hardware address random private metered advanced connections saved networks saved wifi wi-fi forget adapter" },
-        // KDE's editor for what Wild OS has no page for: work Wi-Fi that
+        // KDE's editor for what Loomra OS has no page for: work Wi-Fi that
         // signs in with a username (802.1X), other kinds of VPN, bridges.
         // Search finds it.
         "networkconnections": { title: QT_TR_NOOP("All connection settings"), parent: "networkadvanced", icon: "globe", window: "kcm_networkmanagement",
@@ -430,7 +430,7 @@ QtObject {
         if (aliases[id]) {
             return aliases[id];
         }
-        // A module Wild OS has its own page for opens that page.
+        // A module Loomra OS has its own page for opens that page.
         for (const key in all) {
             if (all[key].fallback === id) {
                 return key;

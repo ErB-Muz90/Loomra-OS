@@ -1,7 +1,7 @@
 Source: wildos-welcome
 Section: misc
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -46,7 +46,7 @@ Recommends:
  flatpak,
  brave-browser,
  wildos-winmode,
-Description: Wild OS first run
+Description: Loomra OS first run
  The seven first run steps. In the first boot setup session (wildos-setup)
  it sets the region and language, joins Wi-Fi and makes the account, then
  plans the rest for that account: taskbar layout and accent colour, copying

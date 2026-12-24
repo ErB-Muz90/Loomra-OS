@@ -5,7 +5,7 @@ import WildOS.UI as UI
 // Start's plain area button: the account pill, the section pills and the
 // command rows beside a search result, which hold their own content rather
 // than one label. Hover and press come from WildOS.UI; the focus ring shows
-// for keyboard focus only, as everywhere in Wild OS.
+// for keyboard focus only, as everywhere in Loomra OS.
 T.AbstractButton {
     id: button
 

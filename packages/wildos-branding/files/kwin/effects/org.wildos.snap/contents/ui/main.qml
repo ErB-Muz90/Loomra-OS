@@ -4,7 +4,7 @@ import org.kde.kwin as KWin
 
 import "layouts.js" as Layouts
 
-// Wild OS snap layouts for KWin 6.3, which has quick tiling and a tile editor
+// Loomra OS snap layouts for KWin 6.3, which has quick tiling and a tile editor
 // but no layout picker. Three ways in, one picker:
 //
 //  - Hover the maximise button for a moment: the picker drops down under it.
@@ -60,7 +60,7 @@ KWin.SceneEffect {
         return KWin.Workspace.clientArea(maximizeArea, output, KWin.Workspace.currentDesktop);
     }
 
-    // Wild OS apps that draw their own title bar, so tabs (Files) or search
+    // Loomra OS apps that draw their own title bar, so tabs (Files) or search
     // (Store) can sit in it. Each has 46 px window buttons with close at the
     // right edge and maximise beside it; the value is the title bar height.
     readonly property var wildosTitleBars: ({
@@ -72,7 +72,7 @@ KWin.SceneEffect {
     })
 
     // The maximise button of a window with a server-drawn title bar or a
-    // known Wild OS one, or an empty rect for other windows that draw their
+    // known Loomra OS one, or an empty rect for other windows that draw their
     // own (their buttons are unknown).
     function anchorRectFor(window: var): rect {
         if (!eligible(window)) {
@@ -231,7 +231,7 @@ KWin.SceneEffect {
     }
 
     KWin.ShortcutHandler {
-        name: "Wild OS snap layouts"
+        name: "Loomra OS snap layouts"
         text: qsTr("Show snap layouts for the active window")
         sequence: "Meta+Z"
         onActivated: effect.visible ? effect.close() : effect.open()

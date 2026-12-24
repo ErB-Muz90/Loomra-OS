@@ -12,7 +12,7 @@
 //
 // In the session service (watch()):
 //   battery   while running on battery, as Windows warns: at the battery
-//             saver level powerdevil uses (20% on Wild OS), with battery
+//             saver level powerdevil uses (20% on Loomra OS), with battery
 //             saver (the power-saver profile) when the computer has one,
 //             then low at 10% and reserve at 7%, each with a sound, each
 //             once per discharge. powerdevil's own critical warning (5%
@@ -132,7 +132,7 @@ public:
     // The device went before anything was chosen.
     void cancelAutoPlay(int token);
 
-    // Where Settings reads the restart Wild OS will make, if one is set.
+    // Where Settings reads the restart Loomra OS will make, if one is set.
     static QString configFile() { return QStringLiteral("wildos-restartrc"); }
 
 private Q_SLOTS:
@@ -214,7 +214,7 @@ private:
     QString m_windowsId;
     QString m_windowsTarget;
     QDBusMessage m_shutdownReply;
-    // shutdown, restart or signout (Wild OS ending the session), or
+    // shutdown, restart or signout (Loomra OS ending the session), or
     // windows-shutdown or windows-restart (Windows alone, from the panel).
     QString m_shutdownAction;
     QString safeShutdownAnswer() const;

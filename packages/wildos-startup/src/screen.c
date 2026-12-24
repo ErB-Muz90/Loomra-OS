@@ -10,7 +10,7 @@
  * through a mapping are only noticed by some drivers.
  *
  * NVIDIA's own driver gives no framebuffer (its console crashes the kernel,
- * so Wild OS turns it off), and the firmware's picture can be the wrong
+ * so Loomra OS turns it off), and the firmware's picture can be the wrong
  * shape: an RTX 3090 offers a 3840x1080 screen nothing wider than 1024x768,
  * which the screen stretches. When /dev/fb0 is only the firmware's picture
  * and a graphics driver is there, the manager sets the screen's own mode

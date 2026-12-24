@@ -487,7 +487,7 @@ static void tiles_view(cairo_t *cr, const struct sm_ui *ui, double top)
         else if (ui->focus == F_SHUTDOWN)
             snprintf(sub, sizeof sub, "%s", tr("Turn this PC off."));
         else if (sel->kind == K_RESTORE)
-            snprintf(sub, sizeof sub, "%s", tr("Start Wild OS as it was on an earlier day."));
+            snprintf(sub, sizeof sub, "%s", tr("Start Loomra OS as it was on an earlier day."));
         else if (ui->selected == ui->default_index)
             snprintf(sub, sizeof sub, tr("This PC starts %s by default."), sel->name);
         else
@@ -591,7 +591,7 @@ static void tiles_view(cairo_t *cr, const struct sm_ui *ui, double top)
 static void points_view(cairo_t *cr, const struct sm_ui *ui, double top)
 {
     header(cr, ui, top + px(96), tr("Restore points"),
-           tr("Start Wild OS as it was then, to look. Nothing on the disk changes."));
+           tr("Start Loomra OS as it was then, to look. Nothing on the disk changes."));
     double w = px(560), rh = px(52), x = (ui->w - w) / 2, y = top + px(300);
     int rows = (int)((ui->h - px(150) - y) / rh);
     if (rows > ui->point_count)

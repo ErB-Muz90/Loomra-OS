@@ -116,8 +116,8 @@
             <translation>Verificați numele și încercați din nou.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the name and try again.</source>
-            <translation>Wild OS nu găsește „%1”. Verificați numele și încercați din nou.</translation>
+            <source>Loomra OS cannot find “%1”. Check the name and try again.</source>
+            <translation>Loomra OS nu găsește „%1”. Verificați numele și încercați din nou.</translation>
         </message>
         <message>
             <source>That could not be started.</source>
@@ -154,8 +154,8 @@
     <context>
         <name>Processes</name>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Desktop Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Desktop Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -514,8 +514,8 @@
             <translation>Procese în fundal</translation>
         </message>
         <message>
-            <source>Wild OS processes</source>
-            <translation>Procese Wild OS</translation>
+            <source>Loomra OS processes</source>
+            <translation>Procese Loomra OS</translation>
         </message>
     </context>
     <context>
@@ -613,8 +613,8 @@
             <translation>Nimic care rulează nu se potrivește cu „%1”.</translation>
         </message>
         <message>
-            <source>Wild OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
-            <translation>Wild OS folosește aceasta pentru a funcționa. Încheierea ei poate face o parte a sistemului să nu mai funcționeze până la repornire.</translation>
+            <source>Loomra OS uses this to run. Ending it can make part of the system stop working until you restart.</source>
+            <translation>Loomra OS folosește aceasta pentru a funcționa. Încheierea ei poate face o parte a sistemului să nu mai funcționeze până la repornire.</translation>
         </message>
         <message>
             <source>End process</source>
@@ -632,8 +632,8 @@
             <translation>Creare activitate nouă</translation>
         </message>
         <message>
-            <source>Type the name of a program and Wild OS will open it for you.</source>
-            <translation>Tastați numele unui program și Wild OS îl deschide pentru dvs.</translation>
+            <source>Type the name of a program and Loomra OS will open it for you.</source>
+            <translation>Tastați numele unui program și Loomra OS îl deschide pentru dvs.</translation>
         </message>
         <message>
             <source>For example, wildos-files</source>
@@ -791,8 +791,8 @@
             <translation>Serviciu monitor de sistem</translation>
         </message>
         <message>
-            <source>Wild OS desktop</source>
-            <translation>Desktop Wild OS</translation>
+            <source>Loomra OS desktop</source>
+            <translation>Desktop Loomra OS</translation>
         </message>
         <message>
             <source>Window manager</source>
@@ -851,8 +851,8 @@
             <translation>Sistem</translation>
         </message>
         <message>
-            <source>Wild OS needs an administrator's permission to change this service.</source>
-            <translation>Wild OS are nevoie de permisiunea unui administrator pentru a schimba acest serviciu.</translation>
+            <source>Loomra OS needs an administrator's permission to change this service.</source>
+            <translation>Loomra OS are nevoie de permisiunea unui administrator pentru a schimba acest serviciu.</translation>
         </message>
         <message>
             <source>The service could not be changed. %1</source>
@@ -930,8 +930,8 @@
             <translation>Niciun serviciu nu se potrivește cu „%1”.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of services.</source>
-            <translation>Wild OS nu a putut citi lista de servicii.</translation>
+            <source>Loomra OS could not read the list of services.</source>
+            <translation>Loomra OS nu a putut citi lista de servicii.</translation>
         </message>
     </context>
     <context>
@@ -993,8 +993,8 @@
             <translation>Cât de des se schimbă numerele și graficele</translation>
         </message>
         <message>
-            <source>Show Wild OS processes</source>
-            <translation>Afișare procese Wild OS</translation>
+            <source>Show Loomra OS processes</source>
+            <translation>Afișare procese Loomra OS</translation>
         </message>
         <message>
             <source>List what the system runs for itself under Processes</source>
@@ -1040,8 +1040,8 @@
             <translation>Nicio aplicație de pornire nu se potrivește cu „%1”.</translation>
         </message>
         <message>
-            <source>No apps start when you sign in. Apps you set to start with Wild OS show here.</source>
-            <translation>Nicio aplicație nu pornește la conectare. Aplicațiile setate să pornească odată cu Wild OS apar aici.</translation>
+            <source>No apps start when you sign in. Apps you set to start with Loomra OS show here.</source>
+            <translation>Nicio aplicație nu pornește la conectare. Aplicațiile setate să pornească odată cu Loomra OS apar aici.</translation>
         </message>
     </context>
     <context>
@@ -1099,8 +1099,8 @@
             <translation>L%1 %2 MB</translation>
         </message>
         <message>
-            <source>Disk (Wild OS)</source>
-            <translation>Disc (Wild OS)</translation>
+            <source>Disk (Loomra OS)</source>
+            <translation>Disc (Loomra OS)</translation>
         </message>
         <message>
             <source>Disk (Windows C:)</source>
@@ -1311,8 +1311,8 @@
             <translation>Nu</translation>
         </message>
         <message>
-            <source>Open in Wild OS</source>
-            <translation>Deschis în Wild OS</translation>
+            <source>Open in Loomra OS</source>
+            <translation>Deschis în Loomra OS</translation>
         </message>
         <message>
             <source>Using the disk most</source>
@@ -1475,8 +1475,8 @@
             <translation>Sistem</translation>
         </message>
         <message>
-            <source>Wild OS's own core and drivers</source>
-            <translation>Nucleul și driverele proprii ale Wild OS</translation>
+            <source>Loomra OS's own core and drivers</source>
+            <translation>Nucleul și driverele proprii ale Loomra OS</translation>
         </message>
         <message>
             <source>Files kept in memory to open faster, handed back as soon as an app needs it</source>

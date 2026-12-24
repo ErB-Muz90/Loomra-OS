@@ -180,8 +180,8 @@
             <translation>Een Windows 11-bestand gebruiken dat je hebt</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS draait in een virtuele machine, dus Windows zou in een tweede draaien en erg traag zijn</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS draait in een virtuele machine, dus Windows zou in een tweede draaien en erg traag zijn</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>De Windows op deze pc is Windows Home, dat zijn apps hier niet kan tonen. Een nieuwe kopie kan dat wel.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Je apps, bestanden en instellingen, zoals ze zijn. De schijf is van Windows zolang Windows draait, en gaat terug naar Wild OS als het wordt afgesloten.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Je apps, bestanden en instellingen, zoals ze zijn. De schijf is van Windows zolang Windows draait, en gaat terug naar Loomra OS als het wordt afgesloten.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows tekent op de processor, zoals zonder grafisch apparaat.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Sneller voor 3D- en ontwerpapps. Wild OS kan dat grafische apparaat niet gebruiken zolang Windows het heeft, en Windows wordt afgesloten in plaats van op schijf op te slaan.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Sneller voor 3D- en ontwerpapps. Loomra OS kan dat grafische apparaat niet gebruiken zolang Windows het heeft, en Windows wordt afgesloten in plaats van op schijf op te slaan.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows krijgt een deel van de ingebouwde graphics, voor soepelere apps vrijwel zonder kosten voor Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows krijgt een deel van de ingebouwde graphics, voor soepelere apps vrijwel zonder kosten voor Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Deze pc start ermee op.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS heeft het nodig, omdat deze pc geen andere graphics heeft.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS heeft het nodig, omdat deze pc geen andere graphics heeft.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU staat uit in de firmware-instellingen van deze pc.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Deze generatie Intel-graphics kan een deel niet gescheiden houden van Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Deze generatie Intel-graphics kan een deel niet gescheiden houden van Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Intel-graphics schakelt over op het nieuwere stuurprogramma.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS neemt de ingebouwde graphics op in de IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS neemt de ingebouwde graphics op in de IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Toch instellen</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>In een virtuele machine kan het instellen uren duren en zijn Windows-apps erg traag. Windows-modus is gemaakt voor Wild OS dat op de pc zelf is geïnstalleerd.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>In een virtuele machine kan het instellen uren duren en zijn Windows-apps erg traag. Windows-modus is gemaakt voor Loomra OS dat op de pc zelf is geïnstalleerd.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Windows-modus is gemaakt voor Wild OS dat op de pc zelf is geïnstalleerd, niet in een virtuele machine.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Windows-modus is gemaakt voor Loomra OS dat op de pc zelf is geïnstalleerd, niet in een virtuele machine.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Doorgaan terwijl het bezig is</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Sluit dit venster en Wild OS laat het je weten wanneer het klaar is. Het instellen gebruikt alleen overtollige capaciteit.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Sluit dit venster en Loomra OS laat het je weten wanneer het klaar is. Het instellen gebruikt alleen overtollige capaciteit.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>De download van de stuurprogramma's bleek iets anders dan de stuurprogramma's te zijn. Probeer het over een tijdje opnieuw.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS installeert updates. Probeer het opnieuw wanneer die klaar zijn.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS installeert updates. Probeer het opnieuw wanneer die klaar zijn.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>De productsleutel kon niet worden gelezen. Begin opnieuw en typ hem opnieuw in.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Deze licentie is voor Windows 11 Home, dat geen Windows-apps kan tonen op Wild OS.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Deze licentie is voor Windows 11 Home, dat geen Windows-apps kan tonen op Loomra OS.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

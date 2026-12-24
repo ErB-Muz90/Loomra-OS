@@ -1433,8 +1433,8 @@
             <translation>名称</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS 笔记本电脑</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS 笔记本电脑</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>保存到我的密钥环</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>你的密钥环由你的 Wild OS 密码锁定，因此已保存的密码只有在你登录期间才可读取。在 Windows 接受之前不会保存任何内容。</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>你的密钥环由你的 Loomra OS 密码锁定，因此已保存的密码只有在你登录期间才可读取。在 Windows 接受之前不会保存任何内容。</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>保存到我的密钥环</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>你的密钥环由你的 Wild OS 密码锁定，因此已保存的密码只有在你登录期间才可读取。在服务器接受之前不会保存任何内容。</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>你的密钥环由你的 Loomra OS 密码锁定，因此已保存的密码只有在你登录期间才可读取。在服务器接受之前不会保存任何内容。</translation>
         </message>
         <message>
             <source>Cancel</source>

@@ -148,8 +148,8 @@
             <translation>అది పని చేయలేదు. ఏదీ మార్చబడలేదు.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS సరిగ్గా ప్రారంభం కాలేదు</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS సరిగ్గా ప్రారంభం కాలేదు</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>ప్రారంభమయ్యే సమయంలో ఇది రెండుసార్లు ఆగిపోయింది, అంటే సాధారణంగా చివరి నవీకరణ ఈ PCతో సరిపోలేదు. మీ ఫైళ్లు సురక్షితంగా ఉన్నాయి.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Wild OS ఎలా ప్రారంభం కావాలో ఎంచుకోండి. మీ ఫైళ్లు సురక్షితంగా ఉన్నాయి.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Loomra OS ఎలా ప్రారంభం కావాలో ఎంచుకోండి. మీ ఫైళ్లు సురక్షితంగా ఉన్నాయి.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>మరిన్ని ఎంపికలు</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>సేఫ్ మోడ్, Wild OSని రీసెట్ చేయి, రిపేర్ సాధనాలు, సమస్యను నివేదించండి</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>సేఫ్ మోడ్, Loomra OSని రీసెట్ చేయి, రిపేర్ సాధనాలు, సమస్యను నివేదించండి</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -242,8 +242,8 @@
             <translation>సేఫ్ మోడ్‌లో ప్రారంభిస్తోంది</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OSని రీసెట్ చేయి</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OSని రీసెట్ చేయి</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -358,12 +358,12 @@
             <translation>తీసివేయబడేవి: ఈ PCలోని ప్రతిదీ, మీ ఫైళ్లు, యాప్‌లు, ఖాతాలు మరియు Windows మోడ్. మీరు కొత్త డిస్క్ పాస్‌వర్డ్‌ను ఎంచుకుంటారు మరియు కొత్త రికవరీ కీని పొందుతారు.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>సుమారు 15 నిమిషాలు పడుతుంది మరియు PC ఒకసారి పునఃప్రారంభమవుతుంది. ఇది ఈ PCలో ఉంచిన Wild OS కాపీని ఉపయోగిస్తుంది, కాబట్టి ఇంటర్నెట్ లేకుండా పని చేస్తుంది.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>సుమారు 15 నిమిషాలు పడుతుంది మరియు PC ఒకసారి పునఃప్రారంభమవుతుంది. ఇది ఈ PCలో ఉంచిన Loomra OS కాపీని ఉపయోగిస్తుంది, కాబట్టి ఇంటర్నెట్ లేకుండా పని చేస్తుంది.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>ఈ PCలోని ప్రతి ఫైల్ శాశ్వతంగా తొలగించబడుతుంది. PC పునఃప్రారంభమవుతుంది, ఆపై Wild OS ఈ PCలో ఉంచిన కాపీ నుండి మళ్ళీ సెటప్ అవుతుంది.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>ఈ PCలోని ప్రతి ఫైల్ శాశ్వతంగా తొలగించబడుతుంది. PC పునఃప్రారంభమవుతుంది, ఆపై Loomra OS ఈ PCలో ఉంచిన కాపీ నుండి మళ్ళీ సెటప్ అవుతుంది.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -382,8 +382,8 @@
             <translation>మొత్తం డిస్క్‌ను తుడిచి, కొత్త కీతో ఎన్‌క్రిప్షన్‌ను మళ్ళీ సెటప్ చేస్తుంది. PCని అమ్మడానికి లేదా ఇవ్వడానికి.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>కనీసం 4 GB మెమరీ అవసరం, ఎందుకంటే డిస్క్ తుడిచేటప్పుడు Wild OS మెమరీ నుండి నడుస్తుంది.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>కనీసం 4 GB మెమరీ అవసరం, ఎందుకంటే డిస్క్ తుడిచేటప్పుడు Loomra OS మెమరీ నుండి నడుస్తుంది.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -394,12 +394,12 @@
             <translation>రీసెట్ చేయి</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>Wild OSని రీసెట్ చేయడానికి</translation>
+            <source>to reset Loomra OS</source>
+            <translation>Loomra OSని రీసెట్ చేయడానికి</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Wild OSని రీసెట్ చేస్తోంది. దీనికి సుమారు 15 నిమిషాలు పడుతుంది.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Loomra OSని రీసెట్ చేస్తోంది. దీనికి సుమారు 15 నిమిషాలు పడుతుంది.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -422,12 +422,12 @@
             <translation>ప్రారంభ ఎంపికలకు తిరిగి</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS మెమరీ నుండి నడుస్తోంది, కాబట్టి డిస్క్‌ను తుడవవచ్చు. తర్వాత ఇన్‌స్టాలర్ తెరుచుకుంటుంది: డిస్క్‌ను ఎంచుకోండి, కొత్త డిస్క్ పాస్‌వర్డ్‌ను సెట్ చేయండి మరియు కొత్త రికవరీ కీని రాసి పెట్టుకోండి. ఈ PCలోని ప్రతి ఫైల్ తొలగించబడుతుంది.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS మెమరీ నుండి నడుస్తోంది, కాబట్టి డిస్క్‌ను తుడవవచ్చు. తర్వాత ఇన్‌స్టాలర్ తెరుచుకుంటుంది: డిస్క్‌ను ఎంచుకోండి, కొత్త డిస్క్ పాస్‌వర్డ్‌ను సెట్ చేయండి మరియు కొత్త రికవరీ కీని రాసి పెట్టుకోండి. ఈ PCలోని ప్రతి ఫైల్ తొలగించబడుతుంది.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>డిస్క్‌ను తుడిచి Wild OSని సెటప్ చేయి</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>డిస్క్‌ను తుడిచి Loomra OSని సెటప్ చేయి</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -446,8 +446,8 @@
             <translation>ఏదీ తీసివేయవద్దు</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>పునఃప్రారంభించి Wild OSను ఉన్నట్లే ప్రారంభించు</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>పునఃప్రారంభించి Loomra OSను ఉన్నట్లే ప్రారంభించు</translation>
         </message>
         <message>
             <source>English (UK)</source>

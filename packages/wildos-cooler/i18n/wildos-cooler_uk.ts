@@ -108,8 +108,8 @@
             <translation>Зберегти</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Що працює у Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Що працює у Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Недоступно</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler працює з охолоджувачами NZXT Kraken, що мають екран.&lt;/b&gt; Інші виробники поки не підтримуються. Він є частиною Wild OS, створений на основі відкритих драйверів, і не виготовлений та не схвалений NZXT. Kraken є торговою маркою NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler працює з охолоджувачами NZXT Kraken, що мають екран.&lt;/b&gt; Інші виробники поки не підтримуються. Він є частиною Loomra OS, створений на основі відкритих драйверів, і не виготовлений та не схвалений NZXT. Kraken є торговою маркою NZXT.</translation>
         </message>
     </context>
     <context>
@@ -946,8 +946,8 @@
             <translation>Усе підсвічування в цьому ПК так, як воно виглядає зараз. Один ефект працює на всьому.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Компонент, який Wild OS бачить, але не керує ним. Його підсвічування залишається без змін.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Компонент, який Loomra OS бачить, але не керує ним. Його підсвічування залишається без змін.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -986,16 +986,16 @@
             <translation>Це займе кілька секунд.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, через який Wild OS налаштовує підсвічування, не запустився. Вимкніть і знову ввімкніть підсвічування в параметрах.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, через який Loomra OS налаштовує підсвічування, не запустився. Вимкніть і знову ввімкніть підсвічування в параметрах.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS налаштовує підсвічування через OpenRGB, який не встановлено або не запущено на цьому ПК. Без нього Cooler не торкається жодного підсвічування.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS налаштовує підсвічування через OpenRGB, який не встановлено або не запущено на цьому ПК. Без нього Cooler не торкається жодного підсвічування.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Жоден компонент цього ПК, яким Wild OS може безпечно керувати, не має підсвічування. Підсвічування пам'яті та більшості відеокарт навмисно не чіпають: до нього звертаються через з'єднання всередині ПК, де неправильне повідомлення може пошкодити обладнання.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Жоден компонент цього ПК, яким Loomra OS може безпечно керувати, не має підсвічування. Підсвічування пам'яті та більшості відеокарт навмисно не чіпають: до нього звертаються через з'єднання всередині ПК, де неправильне повідомлення може пошкодити обладнання.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1010,8 +1010,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Кожен компонент повідомляє Wild OS, які в нього зони й скільки світлодіодів у кожній. Тут їх показано як стрічки, кільця й окремі світлодіоди, а не як схему їхнього розташування.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Кожен компонент повідомляє Loomra OS, які в нього зони й скільки світлодіодів у кожній. Тут їх показано як стрічки, кільця й окремі світлодіоди, а не як схему їхнього розташування.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1190,12 +1190,12 @@
             <translation>Видно, не керується</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS бачить, що цей компонент є, але не керує його підсвічуванням. До нього звертаються через з'єднання всередині ПК, де неправильне повідомлення може пошкодити обладнання, тому Cooler його ніколи не використовує й залишає це підсвічування без змін.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS бачить, що цей компонент є, але не керує його підсвічуванням. До нього звертаються через з'єднання всередині ПК, де неправильне повідомлення може пошкодити обладнання, тому Cooler його ніколи не використовує й залишає це підсвічування без змін.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS бачить, що цей компонент є, але не має безпечного способу налаштувати його підсвічування, тому Cooler залишає його без змін.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS бачить, що цей компонент є, але не має безпечного способу налаштувати його підсвічування, тому Cooler залишає його без змін.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1342,8 +1342,8 @@
             <translation>Клацніть один, щоб надіслати його на охолоджувач</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Показувати знак Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Показувати знак Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

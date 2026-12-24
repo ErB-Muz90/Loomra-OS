@@ -5,7 +5,7 @@ import QtQuick.Layouts
 import WildOS.PDF
 import WildOS.UI as UI
 
-// Wild OS PDF (AppPdf.dc): the title bar with the file's name, the toolbar
+// Loomra OS PDF (AppPdf.dc): the title bar with the file's name, the toolbar
 // (pages, zoom, page number; Select, Highlight, Draw, Text, Sign and Fill
 // in; find, print, share and more), the page thumbnails, the pages, and the
 // Sign pane while signing.

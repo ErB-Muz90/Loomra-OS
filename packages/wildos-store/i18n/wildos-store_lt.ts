@@ -170,8 +170,8 @@
             <translation>Veikia be izoliacijos</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 veikia kaip bet kuri jūsų kompiuterio programa, todėl gali atidaryti bet kurį jūsų failą. Ji naujinama kartu su likusia Wild OS.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 veikia kaip bet kuri jūsų kompiuterio programa, todėl gali atidaryti bet kurį jūsų failą. Ji naujinama kartu su likusia Loomra OS.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>Diegiama izoliuota versija iš Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Diegiama Wild OS versija iš Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Diegiama Loomra OS versija iš Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>Dažniausiai naujausias leidimas. Veikia izoliuotai, todėl pasiekia tik tai, ką leidžiate. Naujinama pati, atskirai nuo Wild OS.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>Dažniausiai naujausias leidimas. Veikia izoliuotai, todėl pasiekia tik tai, ką leidžiate. Naujinama pati, atskirai nuo Loomra OS.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Išbandyta su Wild OS ir naujinama kartu su likusia sistema. Ji neizoliuota, todėl gali pasiekti viską, ką gali jūsų paskyra. Dažnai senesnis leidimas.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Išbandyta su Loomra OS ir naujinama kartu su likusia sistema. Ji neizoliuota, todėl gali pasiekti viską, ką gali jūsų paskyra. Dažnai senesnis leidimas.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>Vietoj to įdiegti Wild OS versiją</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>Vietoj to įdiegti Loomra OS versiją</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>Įdiegta daugiau nei kartą</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 šiame kompiuteryje yra ir kaip Wild OS versija, ir kaip Flathub versija. Skiltyje Pašalinti galite pasirinkti, kurią šalinti.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 šiame kompiuteryje yra ir kaip Loomra OS versija, ir kaip Flathub versija. Skiltyje Pašalinti galite pasirinkti, kurią šalinti.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Žiūrėti Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Ne iš Wild OS ir nepatikrinta</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Ne iš Loomra OS ir nepatikrinta</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Ne iš Store ir nepatikrinta</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS šio paketo nekūrė ir niekas jo netikrino. Diegiant vykdoma jo paties sąranka su visa prieiga prie jūsų kompiuterio, o įdiegta programa gali atidaryti bet kurį jūsų failą. Wild OS jo nenaujins, nebent paketas prideda savo naujinimų šaltinį. Diekite tik jei pasitikite jo kilme.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS šio paketo nekūrė ir niekas jo netikrino. Diegiant vykdoma jo paties sąranka su visa prieiga prie jūsų kompiuterio, o įdiegta programa gali atidaryti bet kurį jūsų failą. Loomra OS jo nenaujins, nebent paketas prideda savo naujinimų šaltinį. Diekite tik jei pasitikite jo kilme.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Dalys, kurių jai reikia</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Taip pat įdiegia 1 dalį iš Wild OS</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Taip pat įdiegia 1 dalį iš Loomra OS</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Taip pat įdiegia dalių iš Wild OS: %1</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Taip pat įdiegia dalių iš Loomra OS: %1</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Programos parašas nesutapo, todėl nieko neįdiegta. Failas gali būti sugadintas arba pakeistas.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>Šiai programai reikia dalies, kurios Wild OS nerado Flathub, todėl jos įdiegti negalima.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>Šiai programai reikia dalies, kurios Loomra OS nerado Flathub, todėl jos įdiegti negalima.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Šio failo nepavyksta perskaityti. Jis gali būti sugadintas arba atsisiųstas tik iš dalies.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>Tikriausiai ji sukurta Ubuntu ar kitai sistemai, o ne Debian, ant kurios sukurta Wild OS. Ieškokite programos Store arba Flatpak ar Debian versijos ten, kur gavote šį failą.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>Tikriausiai ji sukurta Ubuntu ar kitai sistemai, o ne Debian, ant kurios sukurta Loomra OS. Ieškokite programos Store arba Flatpak ar Debian versijos ten, kur gavote šį failą.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>%1 ir %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>Jai reikia dalių, kurių Wild OS neturi. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>Jai reikia dalių, kurių Loomra OS neturi. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>Jai reikia %1, kurio Wild OS neturi. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>Jai reikia %1, kurio Loomra OS neturi. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>Šis paketas sukurtas kito tipo kompiuteriui, todėl šiame veikti negali.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>Jis perrašytų failus, priklausančius kitai Wild OS daliai, todėl neįdiegtas.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>Jis perrašytų failus, priklausančius kitai Loomra OS daliai, todėl neįdiegtas.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>Paties paketo sąranka nepavyko, todėl jis gali būti įdiegtas tik iš dalies. Jo kūrėjas gali turėti naujesnę versiją.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>Šis failas skirtas daliai, ant kurios veikia programos, o ne programai. Wild OS jas gauna pati, kai programai reikia.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>Šis failas skirtas daliai, ant kurios veikia programos, o ne programai. Loomra OS jas gauna pati, kai programai reikia.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Šio failo nebėra. Jis gali būti perkeltas arba ištrintas.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Wild OS dalis, diegianti paketus, neveikia. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Loomra OS dalis, diegianti paketus, neveikia. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Kažkas nepavyko. Bandykite dar kartą po kelių minučių.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Ji pakeistų Wild OS dalį, kurios reikia kitoms dalims, todėl jos įdiegti negalima. Programos ieškokite Store.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Ji pakeistų Loomra OS dalį, kurios reikia kitoms dalims, todėl jos įdiegti negalima. Programos ieškokite Store.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Ji pakeistų %1, Wild OS dalį, kurios reikia kitoms dalims, todėl jos įdiegti negalima. Programos ieškokite Store.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Ji pakeistų %1, Loomra OS dalį, kurios reikia kitoms dalims, todėl jos įdiegti negalima. Programos ieškokite Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Jūsų failai lieka, kur buvo. Jos nustatymai taip pat lieka, jei įdiegtumėte ją iš naujo.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>Jūsų failai lieka, kur buvo. Wild OS paprašys administratoriaus slaptažodžio.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>Jūsų failai lieka, kur buvo. Loomra OS paprašys administratoriaus slaptažodžio.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Flathub versija, įdiegta visiems šiame kompiuteryje</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS versija</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS versija</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 įdiegta daugiau nei kartą. Pasirinkite, ką pašalinti. Jūsų failai lieka savo vietose.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS paprašys administratoriaus slaptažodžio.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS paprašys administratoriaus slaptažodžio.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Kažkas nepavyko. Bandykite dar kartą po kelių minučių.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS nepavyko pasiekti programų serverių. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS nepavyko pasiekti programų serverių. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Atšaukta.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Kitoms Wild OS dalims reikia šios programos, todėl ji turi likti.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Kitoms Loomra OS dalims reikia šios programos, todėl ji turi likti.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>Šiai programai reikia dalių, kurių Wild OS šiuo metu negali pateikti. Pabandykite dar kartą po kito naujinimo.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>Šiai programai reikia dalių, kurių Loomra OS šiuo metu negali pateikti. Pabandykite dar kartą po kito naujinimo.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>Įdiegus šią programą būtų pašalinta Wild OS dalis, kurios reikia kitoms dalims, todėl ji nebuvo įdiegta.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>Įdiegus šią programą būtų pašalinta Loomra OS dalis, kurios reikia kitoms dalims, todėl ji nebuvo įdiegta.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Ieškote %1?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>Šios nemokamos programos Wild OS atlieka tą patį darbą.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>Šios nemokamos programos Loomra OS atlieka tą patį darbą.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Įdiegta: %1</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Tvarko Wild OS</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Tvarko Loomra OS</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Pridėti Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>Paketų saugyklų, pavyzdžiui, PPA, čia pridėti negalima. Jos gali neleisti Wild OS atsinaujinti.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>Paketų saugyklų, pavyzdžiui, PPA, čia pridėti negalima. Jos gali neleisti Loomra OS atsinaujinti.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Jo pasirašymo raktu bus pasitikima, todėl iš jo gautos programos diegiamos nebeklausiant.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Wild OS netikrina iš čia gautų programų. Pridėkite tik šaltinius, kuriais pasitikite.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Loomra OS netikrina iš čia gautų programų. Pridėkite tik šaltinius, kuriais pasitikite.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Programos iš jų kūrėjų ir bendruomenės, Flathub patikrintos ir veikiančios izoliuotai</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Pati Wild OS, mūsų kuriamos programos ir jų naujinimai</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Pati Loomra OS, mūsų kuriamos programos ir jų naujinimai</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Sistema, ant kurios sukurta Wild OS, ir tūkstančiai su ja išbandytų programų</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Sistema, ant kurios sukurta Loomra OS, ir tūkstančiai su ja išbandytų programų</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>%1 nenaudoja saugaus ryšio, todėl jo pridėti negalima.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 nepasirašo savo programų, todėl jo pridėti negalima. Wild OS prideda tik tokius šaltinius, kurie pasirašo.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 nepasirašo savo programų, todėl jo pridėti negalima. Loomra OS prideda tik tokius šaltinius, kurie pasirašo.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Steam jau diegiama.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>Norint įdiegti Steam, reikia naujesnės Wild OS. Atnaujinkite srityje Nustatymai &gt; Naujinimai ir bandykite dar kartą.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Norint įdiegti Steam, reikia naujesnės Loomra OS. Atnaujinkite srityje Nustatymai &gt; Naujinimai ir bandykite dar kartą.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Programos naujinamos naktį, kol kompiuteris prijungtas prie maitinimo. Atidaryta programa laukia, kol ją uždarysite.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Wild OS naujinimai</translation>
+            <source>Loomra OS updates</source>
+            <translation>Loomra OS naujinimai</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Pasilaikykite viską, ką darote.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Mūsų kuriamos programos. Jos pateikiamos kartu su Wild OS.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>Mūsų kuriamos programos. Jos pateikiamos kartu su Loomra OS.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>„Windows“ programos</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>Programoms, kurių čia niekas nepakeičia, Wild OS gali paleisti „Windows“ versiją.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>Programoms, kurių čia niekas nepakeičia, Loomra OS gali paleisti „Windows“ versiją.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Pasilaikykite viską, ką darote.</translation>
             <translation>Reikia pačios „Windows“ programos?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS gali paleisti daug „Windows“ programų smėlio dėžėje. Atidarykite .exe failą programoje Failai, ir Wild OS pasiūlys jį įdiegti.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS gali paleisti daug „Windows“ programų smėlio dėžėje. Atidarykite .exe failą programoje Failai, ir Loomra OS pasiūlys jį įdiegti.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

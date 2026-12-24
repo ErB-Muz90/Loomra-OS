@@ -5,7 +5,7 @@
 #include <QUrl>
 
 // "image://theme/name" draws an icon from the current icon theme, so apps
-// that Wild OS has its own icons for look the same here as in Start.
+// that Loomra OS has its own icons for look the same here as in Start.
 class ThemeIconProvider : public QQuickImageProvider
 {
 public:

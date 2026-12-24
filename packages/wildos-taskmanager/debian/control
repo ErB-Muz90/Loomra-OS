@@ -1,7 +1,7 @@
 Source: wildos-taskmanager
 Section: admin
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -36,7 +36,7 @@ Depends:
  systemd,
 Recommends:
  kde-cli-tools,
-Description: Wild OS Task Manager
+Description: Loomra OS Task Manager
  Task Manager shows what is running and how hard the computer is working,
  laid out the way Windows 11 Task Manager is: apps and background
  processes with End task, live performance graphs for the processor,

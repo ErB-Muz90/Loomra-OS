@@ -67,8 +67,8 @@
             <translation>En tom bildruta i bredbild, redo för en rubrik.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>En tom A4-sida med Wild OS-formatmallar.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>En tom A4-sida med Loomra OS-formatmallar.</translation>
         </message>
         <message>
             <source>Home</source>

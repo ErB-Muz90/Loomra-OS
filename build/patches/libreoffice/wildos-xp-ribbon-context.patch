@@ -5,7 +5,7 @@ Description: Contextual ribbon tabs as Office has them, and Save, Undo and Redo 
  takes you to its tab. LibreOffice switched to a contextual tab every time
  its context came up, picking the last matching tab (Table Layout rather
  than Table Design), and went to Home when it went.
- In the Wild OS ribbon a tab whose page has contexts of its own (no "any" or
+ In the Loomra OS ribbon a tab whose page has contexts of its own (no "any" or
  "default") is labelled in the accent colour. A context change shows and
  hides tabs; it opens the first matching contextual tab only when the Insert
  tab is current (an object just inserted from it), and when the current tab
@@ -14,7 +14,7 @@ Description: Contextual ribbon tabs as Office has them, and Save, Undo and Redo 
  commands of Office's Quick Access Toolbar, as LibreOffice's own shortcuts
  toolbox (with its controllers, so Undo greys out and has its list), filled
  with those three rather than from notebookbarshortcuts.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/vcl/source/control/tabctrl.cxx
@@ -25,7 +25,7 @@ Forwarded: not-needed
  
 +namespace
 +{
-+// Wild OS: a contextual tab (Table Design, Picture Format...) is one that only
++// Loomra OS: a contextual tab (Table Design, Picture Format...) is one that only
 +// shows for some selections.
 +bool lcl_wildosContextual(const TabPage* pPage)
 +{
@@ -188,7 +188,7 @@ Forwarded: not-needed
 +// Save, Undo and Redo sit in the tab row next to File, the commands Office
 +// keeps in its Quick Access Toolbar. Fixed rather than read from
 +// notebookbarshortcuts, which also lists the menu bar, Open and Print. The
-+// row can be set up before the .ui turns the Wild OS look on, filling
++// row can be set up before the .ui turns the Loomra OS look on, filling
 +// LibreOffice's own list, so that is replaced.
 +void NotebookbarTabControl::WildOSQuickAccess(SfxViewFrame* pViewFrm)
 +{

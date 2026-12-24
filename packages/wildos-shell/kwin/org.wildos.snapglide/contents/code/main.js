@@ -49,7 +49,7 @@ function onGeometry(w, old) {
         delete w.wildosGlide;
     }
     // Scripted effects take only Qt's named curves; OutQuint is the nearest to
-    // Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1).
+    // Loomra OS's one ease out, cubic-bezier(.22, 1, .3, 1).
     w.wildosGlide = animate({
         window: w,
         duration: duration,

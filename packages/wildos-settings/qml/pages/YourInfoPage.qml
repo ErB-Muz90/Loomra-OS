@@ -114,7 +114,7 @@ PageScroll {
                 UI.SettingRow {
                     visible: (Users.me.icon || "").length > 0
                     iconName: "restore"
-                    title: qsTr("Use the Wild OS picture")
+                    title: qsTr("Use the Loomra OS picture")
                     description: qsTr("Go back to the picture every new account starts with")
 
                     UI.Button {

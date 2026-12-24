@@ -1,6 +1,6 @@
 [Icon Theme]
-Name=Wild OS dark
-Comment=Wild OS app, document and interface icons on the Fluent icon theme
+Name=Loomra OS dark
+Comment=Loomra OS app, document and interface icons on the Fluent icon theme
 Inherits=Fluent-yellow-dark,breeze-dark,hicolor
 Example=folder
 DisplayDepth=32

@@ -1,4 +1,4 @@
-"""Where Wild OS speech keeps its files, what it downloads and which voices it offers."""
+"""Where Loomra OS speech keeps its files, what it downloads and which voices it offers."""
 
 import json
 import os
@@ -44,7 +44,7 @@ READY = os.path.join(DATA, 'ready-' + ORT_VERSION)
 
 # Name shown to apps, Kokoro voice, language, gender. The language is also
 # the eSpeak NG voice that turns text into phonemes for it, which is what
-# Kokoro was trained on for every language here. British first: Wild OS's
+# Kokoro was trained on for every language here. British first: Loomra OS's
 # default English is en-GB. Names are unique, as apps pick voices by name;
 # a name Kokoro uses in two languages gets the country after it.
 # Japanese and Mandarin are in the voice file too but are left out: Kokoro
@@ -113,7 +113,7 @@ DEFAULTS = {
     ('pt-br', 'male'): 'Alex (Brasil)',
 }
 
-# Languages Settings offers eSpeak NG's own voices for: those Wild OS is
+# Languages Settings offers eSpeak NG's own voices for: those Loomra OS is
 # translated into that Kokoro does not speak. Portugal's Portuguese stays
 # here rather than with the Brazilian voices, whose accent and spelling
 # rules are Brazil's.

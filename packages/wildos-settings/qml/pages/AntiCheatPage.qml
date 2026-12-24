@@ -7,13 +7,13 @@ import WildOS.UI as UI
 
 // Gaming > Anti-cheat (the Ac*.dc boards): whether this PC passes what Easy
 // Anti-Cheat for Linux, version 2, checks before a game may start, and help
-// with each thing that does not. Wild OS signs the drivers built here
+// with each thing that does not. Loomra OS signs the drivers built here
 // itself; Secure Boot, IOMMU and the TPM are switches in the firmware, so
 // for those the page shows what to look for and restarts straight into it.
 //
 // Every step opens inside this page and stacks in the breadcrumb, as
 // Printers does: "guided" (Turn on for anti-cheat), "sign" (three steps),
-// "secureboot", "iommu", "tpm" and "other" (drivers Wild OS can't sign).
+// "secureboot", "iommu", "tpm" and "other" (drivers Loomra OS can't sign).
 PageScroll {
     id: page
 
@@ -165,7 +165,7 @@ PageScroll {
                 id: id,
                 title: qsTr("Secure Boot"),
                 description: secureBoot === "legacy"
-                    ? qsTr("Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.")
+                    ? qsTr("Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.")
                     : qsTr("Only lets trusted software start the PC."),
                 kind: checking ? "checking" : secureBoot === "on" ? "ok" : secureBoot === "legacy" ? "missing" : "fix",
                 status: checking ? qsTr("Checking") : secureBoot === "on" ? qsTr("On") : secureBoot === "legacy" ? qsTr("Not with this install") : qsTr("Off"),
@@ -194,7 +194,7 @@ PageScroll {
                 id: id,
                 title: qsTr("IOMMU"),
                 description: iommu === "missing" ? qsTr("This processor was made before IOMMU existed. Only a newer processor has it.")
-                    : iommu === "kept_off" ? qsTr("Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.")
+                    : iommu === "kept_off" ? qsTr("Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.")
                     : qsTr("Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD."),
                 kind: checking ? "checking" : iommu === "on" ? "ok" : iommu === "missing" ? "missing" : "fix",
                 status: checking ? qsTr("Checking") : iommu === "on" ? qsTr("On") : iommu === "missing" ? qsTr("Not in this PC") : qsTr("Off"),
@@ -224,7 +224,7 @@ PageScroll {
                 title: qsTr("Game checks"),
                 description: watching === "on" ? qsTr("Anti-cheat can look at the game it protects.")
                     : watching === "restart" ? qsTr("Set up. Restart the PC to finish.")
-                    : qsTr("Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do."),
+                    : qsTr("Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do."),
                 kind: checking ? "checking" : watching === "on" ? "ok" : watching === "restart" ? "waiting" : "fix",
                 status: checking ? qsTr("Checking") : watching === "on" ? qsTr("On") : watching === "restart" ? qsTr("After restart") : qsTr("Off"),
                 accent: watching === "restart",
@@ -237,8 +237,8 @@ PageScroll {
                 id: id,
                 title: qsTr("Easy Anti-Cheat service"),
                 description: service === "installed" ? qsTr("Installed from Epic, for every game that uses it.")
-                    : service === "not_authorized" ? qsTr("Installed, but your account is not allowed to use it yet. Wild OS can sort that.")
-                    : qsTr("Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now."),
+                    : service === "not_authorized" ? qsTr("Installed, but your account is not allowed to use it yet. Loomra OS can sort that.")
+                    : qsTr("Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now."),
                 kind: checking ? "checking" : service === "installed" ? "ok" : "fix",
                 status: checking ? qsTr("Checking") : service === "installed" ? qsTr("Installed") : service === "not_authorized" ? qsTr("Not allowed yet") : qsTr("Not installed"),
                 fixable: !checking && serviceNeeded && !AntiCheat.busy,
@@ -251,7 +251,7 @@ PageScroll {
             return {
                 id: id,
                 title: qsTr("Start-up settings"),
-                description: later ? qsTr("Wild OS sets these up once everything above is done.")
+                description: later ? qsTr("Loomra OS sets these up once everything above is done.")
                     : startup === "restart" ? qsTr("Set up. Restart the PC to finish.")
                     : qsTr("The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian."),
                 kind: checking ? "checking" : startup === "on" ? "ok" : later ? "follows" : startup === "restart" ? "waiting" : "fix",
@@ -346,19 +346,19 @@ PageScroll {
         const watchNeeded = watching.length > 0 && watching !== "on";
         if (watchNeeded && !serviceNeeded && !driver && firmware === 0) {
             return watching === "restart" ? qsTr("Restart the PC to finish setting it up.")
-                : qsTr("Wild OS can change this setting for you. It takes a restart.");
+                : qsTr("Loomra OS can change this setting for you. It takes a restart.");
         }
         if (serviceNeeded && (driver || firmware > 0)) {
-            return qsTr("One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.");
+            return qsTr("One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.");
         }
         if (serviceNeeded) {
-            return qsTr("Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.");
+            return qsTr("Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.");
         }
         if (!driver && firmware === 0 && startup === "restart") {
             return qsTr("The start-up settings are set up. Restart the PC to finish.");
         }
         if (!driver && firmware === 0 && startup === "off") {
-            return qsTr("Wild OS can change the start-up settings for you. It takes a restart.");
+            return qsTr("Loomra OS can change the start-up settings for you. It takes a restart.");
         }
         if (driver && firmware === 2) {
             return graphics ? qsTr("One is the graphics driver. Two are switches in your PC's firmware.")
@@ -436,13 +436,13 @@ PageScroll {
                 : page.acState === "ready" ? qsTr("Your PC can run games with Easy Anti-Cheat")
                 : page.acState === "waiting" ? (page.nvidia ? qsTr("Restart to finish signing the graphics driver") : qsTr("Restart to finish signing the drivers built on this PC"))
                 : page.acState === "cant" ? qsTr("This PC can't run games with Easy Anti-Cheat")
-                : page.acState === "legacy" ? qsTr("Wild OS would need installing again to run these games")
+                : page.acState === "legacy" ? qsTr("Loomra OS would need installing again to run these games")
                 : page.bannerTitle()
             description: page.acState === "checking" ? qsTr("Looking at how this PC starts up. This takes a few seconds.")
                 : page.acState === "ready" ? qsTr("All five checks pass. There is nothing else to do.")
-                : page.acState === "waiting" ? qsTr("A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.")
+                : page.acState === "waiting" ? qsTr("A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.")
                 : page.acState === "cant" ? qsTr("It is missing hardware these games need. Nothing in settings can change that.")
-                : page.acState === "legacy" ? qsTr("Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.")
+                : page.acState === "legacy" ? qsTr("Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.")
                 : page.bannerDescription()
 
             UI.Button {
@@ -578,7 +578,7 @@ PageScroll {
                     lines: [
                         qsTr("Back up your files. Backup can do this to another drive."),
                         qsTr("In your PC's firmware settings, set the boot mode to %1 and turn %2 or %3 off.").arg(page.bold("UEFI")).arg(page.bold("CSM")).arg(page.bold("Legacy boot")),
-                        qsTr("Install Wild OS again from the USB stick, then come back to this page.")
+                        qsTr("Install Loomra OS again from the USB stick, then come back to this page.")
                     ]
                 }
 
@@ -587,7 +587,7 @@ PageScroll {
                     spacing: 10
 
                     AcInfoLine {
-                        text: qsTr("Nothing else about Wild OS needs this. It is only for these games.")
+                        text: qsTr("Nothing else about Loomra OS needs this. It is only for these games.")
                     }
 
                     UI.Button {
@@ -602,7 +602,7 @@ PageScroll {
         AcInfoLine {
             visible: page.acState !== "legacy"
             text: page.acState === "cant"
-                ? qsTr("This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.")
+                ? qsTr("This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.")
                 : page.acState === "waiting" && page.secureBootOff && page.iommu === "off" ? qsTr("Secure Boot and IOMMU are next, once the driver is signed.")
                 : page.acState === "waiting" && page.secureBootOff ? qsTr("Secure Boot is next, once the driver is signed.")
                 : page.acState === "waiting" && page.iommu === "off" ? qsTr("IOMMU is next, once the driver is signed.")
@@ -635,7 +635,7 @@ PageScroll {
             for (let i = 0; i < out.length; ++i) {
                 out[i].restart = i === 0 ? qsTr("First restart") : qsTr("Second restart");
             }
-            out.push({ id: "check", title: qsTr("Check"), description: qsTr("Wild OS looks again and tells you the games will start."), restart: "" });
+            out.push({ id: "check", title: qsTr("Check"), description: qsTr("Loomra OS looks again and tells you the games will start."), restart: "" });
             return out;
         }
         readonly property int firmwareStep: steps.findIndex(s => s.id === "firmware") + 1
@@ -649,8 +649,8 @@ PageScroll {
             Layout.fillWidth: true
             Layout.maximumWidth: 640
             text: guided.steps.length > 2
-                ? qsTr("Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.")
-                : qsTr("Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.")
+                ? qsTr("Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.")
+                : qsTr("Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.")
             size: 13.5
             lineHeight: 1.2
             color: UI.Style.inkMuted
@@ -773,8 +773,8 @@ PageScroll {
                 UI.Label {
                     Layout.fillWidth: true
                     Layout.maximumWidth: 640
-                    text: page.nvidia ? qsTr("Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.")
-                        : qsTr("Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.")
+                    text: page.nvidia ? qsTr("Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.")
+                        : qsTr("Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.")
                     size: 14
                     lineHeight: 1.2
                     wrapMode: Text.Wrap
@@ -925,7 +925,7 @@ PageScroll {
                 UI.Label {
                     Layout.fillWidth: true
                     Layout.maximumWidth: 640
-                    text: qsTr("It works once. After the restart Wild OS forgets it.")
+                    text: qsTr("It works once. After the restart Loomra OS forgets it.")
                     size: 13
                     lineHeight: 1.2
                     color: UI.Style.inkMuted
@@ -1014,7 +1014,7 @@ PageScroll {
                         qsTr("When the blue screen appears, %1. It waits 10 seconds, then carries on without you.").arg(page.bold(qsTr("press any key"))),
                         qsTr("Choose %1, then %2, then %3.").arg(page.bold("Enroll MOK")).arg(page.bold("Continue")).arg(page.bold("Yes")),
                         qsTr("Type your code, %1, and press Enter. Nothing shows as you type.").arg(page.bold(page.pageCodeText)),
-                        qsTr("Choose %1. Wild OS then starts as usual.").arg(page.bold("Reboot"))
+                        qsTr("Choose %1. Loomra OS then starts as usual.").arg(page.bold("Reboot"))
                     ]
                     note: qsTr("Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.")
                 }
@@ -1026,7 +1026,7 @@ PageScroll {
         AcNotice {
             visible: page.signStep === 3
             tone: "info"
-            text: qsTr("If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.")
+            text: qsTr("If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.")
         }
 
         RowLayout {
@@ -1077,9 +1077,9 @@ PageScroll {
         UI.Label {
             Layout.fillWidth: true
             Layout.maximumWidth: 640
-            text: page.view === "tpm" ? qsTr("This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.")
-                : page.view === "iommu" ? qsTr("IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.")
-                : qsTr("Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.")
+            text: page.view === "tpm" ? qsTr("This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.")
+                : page.view === "iommu" ? qsTr("IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.")
+                : qsTr("Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.")
             size: 13.5
             lineHeight: 1.2
             color: UI.Style.inkMuted
@@ -1116,7 +1116,7 @@ PageScroll {
                         qsTr("Open the %1 or %2 tab.").arg(page.bold("Boot")).arg(page.bold("Security")),
                         qsTr("Find %1 and set it to %2.").arg(page.bold("Secure Boot")).arg(page.bold("Enabled")),
                         qsTr("If it asks, choose %1.").arg(page.bold("Restore factory keys")),
-                        qsTr("If you see %1 or %2, set it to %3 too. Wild OS needs it to start.").arg(page.bold("Microsoft UEFI CA")).arg(page.bold("Third Party CA")).arg(page.bold("Enabled")),
+                        qsTr("If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.").arg(page.bold("Microsoft UEFI CA")).arg(page.bold("Third Party CA")).arg(page.bold("Enabled")),
                         qsTr("%1. On most PCs that is F10.").arg(page.bold("Save and exit"))
                     ]
                     note: qsTr("Every make of PC words this a little differently. Take a photo of these steps before you restart.")
@@ -1290,7 +1290,7 @@ PageScroll {
         UI.Label {
             Layout.fillWidth: true
             Layout.maximumWidth: 640
-            text: qsTr("These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.")
+            text: qsTr("These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.")
             size: 13.5
             lineHeight: 1.2
             color: UI.Style.inkMuted
@@ -1351,7 +1351,7 @@ PageScroll {
         AcNotice {
             tone: "info"
             text: page.others.length > 0
-                ? qsTr("Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.")
+                ? qsTr("Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.")
                 : qsTr("Every driver loaded now is signed.")
         }
 

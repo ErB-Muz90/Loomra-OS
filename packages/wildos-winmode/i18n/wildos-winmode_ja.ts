@@ -180,8 +180,8 @@
             <translation>お持ちの Windows 11 ファイルを使う</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS が仮想マシンで動作しているため、Windows はその中の 2 つ目の仮想マシンで動作することになり、非常に遅くなります</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS が仮想マシンで動作しているため、Windows はその中の 2 つ目の仮想マシンで動作することになり、非常に遅くなります</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>この PC の Windows は Windows Home のため、ここにアプリを表示できません。新しいコピーなら表示できます。</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>アプリ、ファイル、設定をそのまま使えます。Windows の実行中はそのドライブを Windows が使い、シャットダウンすると Wild OS に戻ります。</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>アプリ、ファイル、設定をそのまま使えます。Windows の実行中はそのドライブを Windows が使い、シャットダウンすると Loomra OS に戻ります。</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>グラフィックス デバイスがない場合と同じように、Windows はプロセッサで描画します。</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>3D やデザインのアプリが速くなります。Windows がそのグラフィックス デバイスを使っている間は Wild OS で使えず、Windows はディスクに保存せずにシャットダウンします。</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>3D やデザインのアプリが速くなります。Windows がそのグラフィックス デバイスを使っている間は Loomra OS で使えず、Windows はディスクに保存せずにシャットダウンします。</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>内蔵グラフィックスの一部が Windows に割り当てられます。Wild OS への負担はほとんどなく、アプリがなめらかに動きます。</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>内蔵グラフィックスの一部が Windows に割り当てられます。Loomra OS への負担はほとんどなく、アプリがなめらかに動きます。</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>この PC はこれを使って起動します。</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>この PC にはほかのグラフィックスがないため、Wild OS に必要です。</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>この PC にはほかのグラフィックスがないため、Loomra OS に必要です。</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>この PC のファームウェア設定で IOMMU がオフになっています。</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>この世代の Intel グラフィックスでは、一部を Wild OS から切り離しておけません。</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>この世代の Intel グラフィックスでは、一部を Loomra OS から切り離しておけません。</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Intel グラフィックスが新しいドライバーに切り替わります。</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS が内蔵グラフィックスを IOMMU に含めます。</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS が内蔵グラフィックスを IOMMU に含めます。</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>このままセットアップ</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>仮想マシンでは、セットアップに数時間かかることがあり、Windows アプリの動作も非常に遅くなります。Windows モードは、PC 自体にインストールされた Wild OS 向けです。</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>仮想マシンでは、セットアップに数時間かかることがあり、Windows アプリの動作も非常に遅くなります。Windows モードは、PC 自体にインストールされた Loomra OS 向けです。</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Windows モードは、仮想マシンではなく、PC 自体にインストールされた Wild OS 向けです。</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Windows モードは、仮想マシンではなく、PC 自体にインストールされた Loomra OS 向けです。</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>処理中も続行</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>このウィンドウを閉じると、準備ができたときに Wild OS がお知らせします。セットアップは空いている処理能力のみを使います。</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>このウィンドウを閉じると、準備ができたときに Loomra OS がお知らせします。セットアップは空いている処理能力のみを使います。</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>ドライバーのダウンロードで、ドライバー以外のものが返されました。しばらくしてからもう一度お試しください。</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS が更新プログラムをインストールしています。完了してからもう一度お試しください。</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS が更新プログラムをインストールしています。完了してからもう一度お試しください。</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>プロダクト キーを読み取れませんでした。最初からやり直して、もう一度入力してください。</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>このライセンスは Windows 11 Home 用で、Wild OS で Windows アプリを表示できません。</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>このライセンスは Windows 11 Home 用で、Loomra OS で Windows アプリを表示できません。</translation>
         </message>
         <message>
             <source>The download stopped.</source>

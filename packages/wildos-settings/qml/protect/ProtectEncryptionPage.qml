@@ -16,7 +16,7 @@ ProtectPage {
     readonly property string kdf: wizard.kdfName()
 
     heading: qsTr("Disk encryption")
-    intro: wizard.encrypted ? qsTr("The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.")
+    intro: wizard.encrypted ? qsTr("The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.")
                             : qsTr("The foundation everything else builds on. This PC's disk isn't encrypted.")
 
     onPrimaryClicked: {
@@ -74,7 +74,7 @@ ProtectPage {
                 UI.Label {
                     visible: !page.wizard.encrypted
                     Layout.fillWidth: true
-                    text: qsTr("Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.")
+                    text: qsTr("Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.")
                     size: 13
                     lineHeight: 1.4
                     wrapMode: Text.Wrap
@@ -85,7 +85,7 @@ ProtectPage {
                     visible: page.wizard.encrypted
                     Layout.fillWidth: true
                     label: qsTr("Status")
-                    value: qsTr("On, for Wild OS and everything you save")
+                    value: qsTr("On, for Loomra OS and everything you save")
                 }
 
                 ProtectFact {

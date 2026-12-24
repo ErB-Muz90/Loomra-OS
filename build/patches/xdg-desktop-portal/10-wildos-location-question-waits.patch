@@ -2,7 +2,7 @@ Description: The location question waits for an answer
  Without a timeout of its own, the Access dialog call for location used
  GDBus's 25 seconds; the camera and background portals already set
  G_MAXINT.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/src/location.c	2026-12-16 21:23:00.474369912 +0000

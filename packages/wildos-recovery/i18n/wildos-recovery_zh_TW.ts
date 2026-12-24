@@ -148,8 +148,8 @@
             <translation>操作失敗。沒有變更任何內容。</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS 未正常啟動</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS 未正常啟動</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>開機時已中斷兩次，這通常表示上次的更新與這部電腦不相容。您的檔案很安全。</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>選擇 Wild OS 的啟動方式。您的檔案很安全。</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>選擇 Loomra OS 的啟動方式。您的檔案很安全。</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>更多選項</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>安全模式、重設 Wild OS、修復工具、回報問題</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>安全模式、重設 Loomra OS、修復工具、回報問題</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>正在以安全模式啟動</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>重設 Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>重設 Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>移除：這部電腦上的所有內容，包括您的檔案、應用程式、帳戶和 Windows 模式。您需要選擇新的磁碟密碼，並取得新的修復金鑰。</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>大約需要 15 分鐘，電腦會重新啟動一次。它會使用這部電腦上保存的 Wild OS 複本，因此不需要網際網路。</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>大約需要 15 分鐘，電腦會重新啟動一次。它會使用這部電腦上保存的 Loomra OS 複本，因此不需要網際網路。</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>這部電腦上的每個檔案都會被永久刪除。電腦會重新啟動，然後從這部電腦上保存的複本重新設定 Wild OS。</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>這部電腦上的每個檔案都會被永久刪除。電腦會重新啟動，然後從這部電腦上保存的複本重新設定 Loomra OS。</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>清除整個磁碟，並以新的金鑰重新設定加密。適用於出售或轉送這部電腦。</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>至少需要 4 GB 記憶體，因為清除磁碟時 Wild OS 會從記憶體執行。</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>至少需要 4 GB 記憶體，因為清除磁碟時 Loomra OS 會從記憶體執行。</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>重設</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>重設 Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>重設 Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>正在重設 Wild OS。這大約需要 15 分鐘。</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>正在重設 Loomra OS。這大約需要 15 分鐘。</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>返回開機選項</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS 正從記憶體執行，因此可以清除磁碟。接下來會開啟安裝程式：選擇磁碟、設定新的磁碟密碼，並記下新的修復金鑰。這部電腦上的每個檔案都會被刪除。</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS 正從記憶體執行，因此可以清除磁碟。接下來會開啟安裝程式：選擇磁碟、設定新的磁碟密碼，並記下新的修復金鑰。這部電腦上的每個檔案都會被刪除。</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>清除磁碟並設定 Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>清除磁碟並設定 Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>不要移除任何內容</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>重新啟動，並以目前的狀態啟動 Wild OS</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>重新啟動，並以目前的狀態啟動 Loomra OS</translation>
         </message>
         <message>
             <source>English (UK)</source>

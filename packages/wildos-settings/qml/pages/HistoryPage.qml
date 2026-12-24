@@ -70,7 +70,7 @@ PageScroll {
     }
 
     function exportText() {
-        const head = qsTr("Wild OS history: %1, %2").arg(filterName()).arg(page.periodSpan) + "\n"
+        const head = qsTr("Loomra OS history: %1, %2").arg(filterName()).arg(page.periodSpan) + "\n"
             + qsTr("Saved %1 at %2 from Settings > System > History").arg(Format.longDate(new Date())).arg(Format.time(new Date())) + "\n";
         const body = page.shown.map(x => HistoryWords.fullText(x.event, History.events)).join("\n----------------------------------------\n\n");
         return head + "\n" + (body.length > 0 ? body : emptyText() + "\n");

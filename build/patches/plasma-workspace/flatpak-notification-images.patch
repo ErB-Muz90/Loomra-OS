@@ -4,7 +4,7 @@ Description: Notification pictures from Flatpak apps
  picture there and send its path as the sandbox sees it, which does not exist
  outside, so the banner showed no picture. A /tmp path that is missing is
  looked for in each Flatpak app's /tmp.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/libnotificationmanager/notification.cpp

@@ -3,10 +3,10 @@ Description: Four-finger holds start as quickly as one and two-finger holds
  four-finger tap, which libinput's tap code doesn't take, left no trace at
  all. Starting it after the 40 ms that one and two-finger holds already use
  lets the compositor see a four-finger tap as a hold that ends, not
- cancelled, moments after it began; Wild OS opens notifications and the
+ cancelled, moments after it began; Loomra OS opens notifications and the
  calendar on one, as Windows does, when that is switched on in Settings.
  Swipes and pinches still cancel the hold as before.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 ---
 diff --git a/src/evdev-mt-touchpad-gestures.c b/src/evdev-mt-touchpad-gestures.c

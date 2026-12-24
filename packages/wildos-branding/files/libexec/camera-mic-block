@@ -13,7 +13,7 @@
 #   block camera        The same for cameras, and the USB camera driver
 #                       (uvcvideo) is taken out and kept out, which also
 #                       cuts off an app that already has the camera open.
-#   unblock DEVICE      Back as Wild OS ships it.
+#   unblock DEVICE      Back as Loomra OS ships it.
 #   release camera      The Stop button for an app that opened a USB camera
 #                       itself: the camera is unplugged in software and
 #                       plugged back, which closes it for whoever has it.
@@ -46,7 +46,7 @@ lock() {
 }
 
 # Switched on: owner, group, mode and the signed-in person's access list
-# come back from the rules as Wild OS ships them. udev only sets the owner
+# come back from the rules as Loomra OS ships them. udev only sets the owner
 # and group of a device it is adding, so it is found again here too.
 unlock() {
     lock "$@"

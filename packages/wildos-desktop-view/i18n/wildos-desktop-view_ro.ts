@@ -115,8 +115,8 @@
             <translation>Executați %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Această comandă rapidă pornește un program care nu a venit cu Wild OS sau Store. Executați-o doar dacă știți de unde provine.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Această comandă rapidă pornește un program care nu a venit cu Loomra OS sau Store. Executați-o doar dacă știți de unde provine.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 este făcut pentru alt tip de procesor, deci nu poate rula pe acest PC. Descărcați în schimb versiunea marcată x86_64 sau amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Acesta este un program care nu a venit cu Wild OS sau Store și nu a fost verificat de nimeni. Poate deschide și modifica orice fișier al dvs. Executați-l doar dacă aveți încredere în sursa lui.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Acesta este un program care nu a venit cu Loomra OS sau Store și nu a fost verificat de nimeni. Poate deschide și modifica orice fișier al dvs. Executați-l doar dacă aveți încredere în sursa lui.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>crea un folder</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS nu a putut deschide acest element.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS nu a putut deschide acest element.</translation>
         </message>
     </context>
     <context>
@@ -625,12 +625,12 @@
             <translation>Tastați unde ar trebui să ducă comanda rapidă.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nu poate găsi „%1”. Verificați ortografia și încercați din nou.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nu poate găsi „%1”. Verificați ortografia și încercați din nou.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Aceasta nu este o locație cunoscută de Wild OS. Tastați un folder sau un fișier, de exemplu ~/Documents, sau o adresă web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Aceasta nu este o locație cunoscută de Loomra OS. Tastați un folder sau un fișier, de exemplu ~/Documents, sau o adresă web.</translation>
         </message>
         <message>
             <source>make a file</source>

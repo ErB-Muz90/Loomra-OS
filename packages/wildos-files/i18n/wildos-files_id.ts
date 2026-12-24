@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS tidak dapat menemukan “%1”. Periksa ejaannya lalu coba lagi.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS tidak dapat menemukan “%1”. Periksa ejaannya lalu coba lagi.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Drive sudah tidak tersambung.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Berkas hanya memformat drive yang dapat dilepas, tidak pernah drive tempat Wild OS berjalan.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Berkas hanya memformat drive yang dapat dilepas, tidak pernah drive tempat Loomra OS berjalan.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Image disk ini tidak dapat dibuka. Pastikan Anda dapat membacanya, lalu coba lagi.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Image disk ini tidak dapat dibuka. Mungkin rusak, atau bukan jenis image disk yang dapat dibaca Wild OS.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Image disk ini tidak dapat dibuka. Mungkin rusak, atau bukan jenis image disk yang dapat dibaca Loomra OS.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 tidak memiliki folder bersama bernama %2. Periksa namanya lalu coba lagi.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 hanya berbagi file melalui SMB1, cara lama yang tidak aman lagi, jadi Wild OS tidak menggunakannya. Aktifkan SMB2 atau SMB3 di pengaturannya, lalu coba lagi.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 hanya berbagi file melalui SMB1, cara lama yang tidak aman lagi, jadi Loomra OS tidak menggunakannya. Aktifkan SMB2 atau SMB3 di pengaturannya, lalu coba lagi.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Jalankan %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Pintasan ini menjalankan program yang tidak disertakan dengan Wild OS atau Store. Jalankan hanya jika Anda tahu dari mana asalnya.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Pintasan ini menjalankan program yang tidak disertakan dengan Loomra OS atau Store. Jalankan hanya jika Anda tahu dari mana asalnya.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Item tidak ada lagi. Mungkin sudah dipindahkan atau dihapus.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS tidak dapat %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS tidak dapat %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 dibuat untuk jenis prosesor yang berbeda, sehingga tidak dapat berjalan di PC ini. Unduh versi yang bertanda x86_64 atau amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Ini adalah program yang tidak disertakan dengan Wild OS atau Store, dan belum diperiksa. Program ini dapat membuka dan mengubah berkas Anda mana pun. Jalankan hanya jika Anda memercayai asalnya.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Ini adalah program yang tidak disertakan dengan Loomra OS atau Store, dan belum diperiksa. Program ini dapat membuka dan mengubah berkas Anda mana pun. Jalankan hanya jika Anda memercayai asalnya.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Item yang dihapus sudah tidak ada di Keranjang Sampah, sehingga tidak dapat dikembalikan.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS tidak dapat membuka ini.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS tidak dapat membuka ini.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Ketik ke mana pintasan harus menuju.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS tidak dapat menemukan “%1”. Periksa ejaannya lalu coba lagi.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS tidak dapat menemukan “%1”. Periksa ejaannya lalu coba lagi.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Itu bukan tempat yang dikenal Wild OS. Ketik folder atau berkas seperti ~/Documents, atau alamat web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Itu bukan tempat yang dikenal Loomra OS. Ketik folder atau berkas seperti ~/Documents, atau alamat web.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Buka di kotak aman?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 terisolasi dari berkas dan jaringan Anda, tanpa suara atau kamera. Apa pun yang disimpannya hilang saat ditutup. Ini menghentikan sebagian besar bahaya, tetapi program yang dibuat untuk menyerang Wild OS itu sendiri masih dapat lolos.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 terisolasi dari berkas dan jaringan Anda, tanpa suara atau kamera. Apa pun yang disimpannya hilang saat ditutup. Ini menghentikan sebagian besar bahaya, tetapi program yang dibuat untuk menyerang Loomra OS itu sendiri masih dapat lolos.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>Berkas</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Berkas hanya memformat drive yang dapat dilepas, seperti flash disk USB dan kartu SD, tidak pernah drive tempat Wild OS berjalan.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Berkas hanya memformat drive yang dapat dilepas, seperti flash disk USB dan kartu SD, tidak pernah drive tempat Loomra OS berjalan.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>Format %1 ini?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Pada %1 ini tidak ada yang dapat dibaca Wild OS, sehingga perlu diformat sebelum dapat digunakan. Pemformatan menghapus semua yang ada di dalamnya.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Pada %1 ini tidak ada yang dapat dibaca Loomra OS, sehingga perlu diformat sebelum dapat digunakan. Pemformatan menghapus semua yang ada di dalamnya.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>Folder ini berada di drive yang dapat Anda cabut. Siapa pun yang menyambungkannya ke komputer lain dapat membuka berkas ini.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Folder ini milik Wild OS. Anda dapat melihat-lihat, tetapi hanya administrator yang dapat mengubahnya.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Folder ini milik Loomra OS. Anda dapat melihat-lihat, tetapi hanya administrator yang dapat mengubahnya.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>Ini berkas, bukan folder.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS tidak dapat membuka folder ini.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS tidak dapat membuka folder ini.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Administrator</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Anda membuka folder ini sebagai administrator. Apa pun yang Anda ubah di sini akan mengubah Wild OS itu sendiri, jadi berhati-hatilah.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Anda membuka folder ini sebagai administrator. Apa pun yang Anda ubah di sini akan mengubah Loomra OS itu sendiri, jadi berhati-hatilah.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>Kirim ke PC di sekitar</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>PC Wild OS di jaringan ini yang tidak tertaut ke PC ini. PC lain akan bertanya sebelum ada yang masuk.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>PC Loomra OS di jaringan ini yang tidak tertaut ke PC ini. PC lain akan bertanya sebelum ada yang masuk.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Mencari PC di sekitar. PC tersebut memerlukan Wild OS, dan jaringan ini ditandai Rumah di keduanya.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Mencari PC di sekitar. PC tersebut memerlukan Loomra OS, dan jaringan ini ditandai Rumah di keduanya.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>Tanda tangan digital ini OK.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Tanda tangan digital ini tidak valid. Berkas mungkin telah diubah sejak ditandatangani, atau penanda tangan bukan pihak yang dipercaya Wild OS.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Tanda tangan digital ini tidak valid. Berkas mungkin telah diubah sejak ditandatangani, atau penanda tangan bukan pihak yang dipercaya Loomra OS.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>Waktu penandatanganan</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Diperiksa terhadap otoritas sertifikat yang dipercaya Wild OS, tanpa online, sehingga sertifikat yang dicabut setelahnya tidak terdeteksi.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Diperiksa terhadap otoritas sertifikat yang dipercaya Loomra OS, tanpa online, sehingga sertifikat yang dicabut setelahnya tidak terdeteksi.</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>Ke</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS tidak dapat membuat %1 di sini. Periksa apakah ada ruang dan Anda dapat menyimpan di folder ini.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS tidak dapat membuat %1 di sini. Periksa apakah ada ruang dan Anda dapat menyimpan di folder ini.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

@@ -128,12 +128,12 @@ void Privacy::setUpdateChecks(bool on)
             m_updateChecks = on;
         } else {
             m_error = exitCode == 126 || exitCode == 127 ? tr("Changing this needs the administrator password, and it was not given.")
-                                                         : tr("Wild OS couldn't change this. Try again in Settings.");
+                                                         : tr("Loomra OS couldn't change this. Try again in Settings.");
         }
         Q_EMIT changed();
         Q_EMIT busyChanged();
     });
-    // Wild OS's own helper switches the update timers and nothing else, so
+    // Loomra OS's own helper switches the update timers and nothing else, so
     // the password prompt names that one change (polkit action
     // org.wildos.update-checks) rather than a general systemctl call.
     process->start(QStringLiteral("pkexec"), {QStringLiteral("/usr/libexec/wildos/update-checks"), on ? QStringLiteral("on") : QStringLiteral("off")});

@@ -1,6 +1,6 @@
-// Loads the translations every Wild OS package installs into
+// Loads the translations every Loomra OS package installs into
 // /usr/share/wildos/translations as <package>_<language>.qm, for the
-// language chosen in Settings. Every Wild OS app, the taskbar and Start
+// language chosen in Settings. Every Loomra OS app, the taskbar and Start
 // import WildOS.UI, so loading them here covers all of them without each
 // app's main() having to do it.
 

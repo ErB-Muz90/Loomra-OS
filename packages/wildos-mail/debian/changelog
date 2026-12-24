@@ -10,13 +10,13 @@ wildos-mail (0.2.47) trixie; urgency=medium
   * People, address books, task lists and task titles sort in the order
     of the regional format chosen in Settings.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-mail (0.2.46) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
 
 wildos-mail (0.2.45) trixie; urgency=medium
 
@@ -30,7 +30,7 @@ wildos-mail (0.2.45) trixie; urgency=medium
     is turned off. What is sent waits in the Outbox. It is kept across
     restarts.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:43:03 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:43:03 +0000
 
 wildos-mail (0.2.44) trixie; urgency=medium
 
@@ -38,14 +38,14 @@ wildos-mail (0.2.44) trixie; urgency=medium
     the ring the taskbar's Updates icon draws, and closes into a tick for
     a moment when the sync finishes.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:58:53 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:58:53 +0000
 
 wildos-mail (0.2.43) trixie; urgency=medium
 
   * Selected text in a subject, a recipient and a message's source shows
     clearly in dark mode and stays readable.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
 
 wildos-mail (0.2.42) trixie; urgency=medium
 
@@ -53,13 +53,13 @@ wildos-mail (0.2.42) trixie; urgency=medium
     panes on the grey window, the same side column on every page, and a
     white new message that stands out from the window around it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:30:00 +0000
 
 wildos-mail (0.2.41) trixie; urgency=medium
 
   * The ribbon in Calendar, People and Tasks is the same colour as Mail's.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:10:00 +0000
 
 wildos-mail (0.2.40) trixie; urgency=medium
 
@@ -68,14 +68,14 @@ wildos-mail (0.2.40) trixie; urgency=medium
     account there to sync, and says so when pointed at, instead of
     spinning with nothing to check.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 12:02:13 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 12:02:13 +0000
 
 wildos-mail (0.2.39) trixie; urgency=medium
 
   * Calendar and People name their Sync button too, as Mail does, so the
     button to check for changes reads the same in every part of the app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:30:00 +0000
 
 wildos-mail (0.2.38) trixie; urgency=medium
 
@@ -84,7 +84,7 @@ wildos-mail (0.2.38) trixie; urgency=medium
     pushing it off the end. Clicking "Updated ... ago" checks for mail too,
     and Ctrl+M and F9 check as F5 does.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:13:56 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:13:56 +0000
 
 wildos-mail (0.2.37) trixie; urgency=medium
 
@@ -94,7 +94,7 @@ wildos-mail (0.2.37) trixie; urgency=medium
     message text search is instant from a local index.
   * Designed mail in dark mode opens dark and readable, as in Outlook.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:08:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:08:11 +0000
 
 wildos-mail (0.2.36) trixie; urgency=medium
 
@@ -106,7 +106,7 @@ wildos-mail (0.2.36) trixie; urgency=medium
   * Drafts keep what you typed; Mail opens instantly after closing; read
     other mail while replying; resizable panes; search suggestions.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-mail (0.2.35) trixie; urgency=medium
 
@@ -114,14 +114,14 @@ wildos-mail (0.2.35) trixie; urgency=medium
     left shrink to fit their button instead of running into the next
     panel, as Contactpersonen did in Dutch. Dutch now says Contacten there.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
 
 wildos-mail (0.2.34) trixie; urgency=medium
 
   * The compose menu draws its shadow directly instead of keeping blurred
     copies in graphics memory. It looks the same.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-mail (0.2.33) trixie; urgency=medium
 
@@ -129,7 +129,7 @@ wildos-mail (0.2.33) trixie; urgency=medium
     and no reminders set. Adding an event, task or calendar starts them
     straight away, so no reminder is missed.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 12:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 12:30:00 +0000
 
 wildos-mail (0.2.32) trixie; urgency=medium
 
@@ -140,7 +140,7 @@ wildos-mail (0.2.32) trixie; urgency=medium
   * Selecting text in a message by dragging past the top or bottom of the
     reading pane scrolls it, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 16:00:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 08 Dec 2026 16:00:55 +0000
 
 wildos-mail (0.2.31) trixie; urgency=medium
 
@@ -150,14 +150,14 @@ wildos-mail (0.2.31) trixie; urgency=medium
   * Calendar's own copy for these questions never moves the days the
     Calendar window is showing.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 19:23:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 19:23:15 +0000
 
 wildos-mail (0.2.30) trixie; urgency=medium
 
   * Mail shows the folders and the mail kept on this PC the moment it opens,
     instead of waiting for the first sync with the server.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 13:23:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 13:23:25 +0000
 
 wildos-mail (0.2.29) trixie; urgency=medium
 
@@ -166,21 +166,21 @@ wildos-mail (0.2.29) trixie; urgency=medium
   * Dialog buttons follow Windows 11's order, with Cancel last.
   * Mail fits half a small screen: the folder pane folds behind a menu button, the ribbon shows its icons, and a narrow window shows the list or the open message, with a back arrow to the list. Calendar folds its small month away and picks its view from one button.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-mail (0.2.28) trixie; urgency=medium
 
   * Bullets and numbering go on the line the cursor is on, or the lines
     selected, instead of every line of a reply, draft or pasted text.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 10:30:00 +0000
 
 wildos-mail (0.2.27) trixie; urgency=medium
 
   * Reply and message windows no longer vanish a few seconds after they
     open: nothing held on to them, so they were cleared away as unused.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:38:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:38:08 +0000
 
 wildos-mail (0.2.26) trixie; urgency=medium
 
@@ -191,13 +191,13 @@ wildos-mail (0.2.26) trixie; urgency=medium
   * A reply nobody wrote in is no longer saved to Drafts, and a draft
     still being saved when a reply window sends is deleted when it lands.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:22:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:22:48 +0000
 
 wildos-mail (0.2.25) trixie; urgency=medium
 
   * Mail's page in the Store has a description and screenshots.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-mail (0.2.24) trixie; urgency=medium
 
@@ -205,20 +205,20 @@ wildos-mail (0.2.24) trixie; urgency=medium
     replying from an opened message writes the reply in its own window
     instead of the main one, so the message stays on screen.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:30:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:30:48 +0000
 
 wildos-mail (0.2.23) trixie; urgency=medium
 
   * Mail opens again. The last update stopped its window from loading.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 16:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 16:20:00 +0000
 
 wildos-mail (0.2.22) trixie; urgency=medium
 
   * The rule editor and quick steps windows are wide enough for their
     contents in every language, instead of spilling past their edge.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 15:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 15:10:00 +0000
 
 wildos-mail (0.2.21) trixie; urgency=medium
 
@@ -261,7 +261,7 @@ wildos-mail (0.2.21) trixie; urgency=medium
   * Settings > Layout chooses when a message counts as read and what opens
     after deleting or archiving, as in Outlook.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:00:00 +0000
 
 wildos-mail (0.2.20) trixie; urgency=medium
 
@@ -270,7 +270,7 @@ wildos-mail (0.2.20) trixie; urgency=medium
   * How far back each account keeps mail on this PC is an Outlook-style
     slider, from 3 days to all mail.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 15:30:00 +0000
 
 wildos-mail (0.2.19) trixie; urgency=medium
 
@@ -278,14 +278,14 @@ wildos-mail (0.2.19) trixie; urgency=medium
     mailbox syncs, and the message list redraws only the rows that
     changed.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:40:00 +0000
 
 wildos-mail (0.2.18) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-mail (0.2.17) trixie; urgency=medium
 
@@ -295,7 +295,7 @@ wildos-mail (0.2.17) trixie; urgency=medium
     repeats where mail is kept.
   * Search results no longer end with Searched on this PC.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-mail (0.2.16) trixie; urgency=medium
 
@@ -306,7 +306,7 @@ wildos-mail (0.2.16) trixie; urgency=medium
     message, also after its pop-up timed out or Mail's window opened since,
     and Mail's window comes to the front.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
 
 wildos-mail (0.2.15) trixie; urgency=medium
 
@@ -314,28 +314,28 @@ wildos-mail (0.2.15) trixie; urgency=medium
     It used to open where it couldn't be seen, and Mail then wouldn't open
     from Start until the next sign-in.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
 
 wildos-mail (0.2.14) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-mail (0.2.13) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-mail (0.2.12) trixie; urgency=medium
 
   * Outlook.com, Hotmail and Microsoft 365 accounts sign in with Microsoft,
     and bring their calendars, contacts and task lists with them.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 09:09:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 09:09:38 +0000
 
 wildos-mail (0.2.11) trixie; urgency=medium
 
@@ -343,7 +343,7 @@ wildos-mail (0.2.11) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-mail (0.2.10) trixie; urgency=medium
 
@@ -351,7 +351,7 @@ wildos-mail (0.2.10) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-mail (0.2.9) trixie; urgency=medium
 
@@ -359,7 +359,7 @@ wildos-mail (0.2.9) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-mail (0.2.8) trixie; urgency=medium
 
@@ -367,21 +367,21 @@ wildos-mail (0.2.8) trixie; urgency=medium
     servers) list their calendars straight after being added, instead of
     only after the next sign-in.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:50:00 +0000
 
 wildos-mail (0.2.7) trixie; urgency=medium
 
   * The eye button on password boxes shows the password again.
   * French: clearer wording when a calendar account is added or removed.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:15:00 +0000
 
 wildos-mail (0.2.6) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-mail (0.2.5) trixie; urgency=medium
 
@@ -391,21 +391,21 @@ wildos-mail (0.2.5) trixie; urgency=medium
     notes. The Menu key and Shift+F10 open it too. Opening it in an
     account's name boxes no longer saves and closes the box early.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-mail (0.2.4) trixie; urgency=medium
 
   * Report a problem on the Help tab opens Report a problem with Mail chosen,
     or Calendar in Calendar.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:10:00 +0000
 
 wildos-mail (0.2.3) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-mail (0.2.2) trixie; urgency=medium
 
@@ -413,14 +413,14 @@ wildos-mail (0.2.2) trixie; urgency=medium
     follow the 12-hour or 24-hour clock chosen in Settings > Date and
     time.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-mail (0.2.1) trixie; urgency=medium
 
   * Calendar is a tab of Mail's window; Open in new window on the rail.
   * Gmail accounts bring their calendar.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 23:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 23:10:00 +0000
 
 wildos-mail (0.2.0) trixie; urgency=medium
 
@@ -432,26 +432,26 @@ wildos-mail (0.2.0) trixie; urgency=medium
     event is on beside them.
   * Mail and Calendar share the app rail.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 22:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 22:20:00 +0000
 
 wildos-mail (0.1.2) trixie; urgency=medium
 
   * Camel's IMAP and SMTP modules come from evolution-data-server-camel-providers,
-    split out of Wild OS's rebuild of evolution-data-server, instead of copies
+    split out of Loomra OS's rebuild of evolution-data-server, instead of copies
     carried by Mail, so they get Debian's fixes.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 21:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 21:10:00 +0000
 
 wildos-mail (0.1.1) trixie; urgency=medium
 
   * Carry Camel's IMAP and SMTP modules, copied at build time from
-    evolution-data-server, which Wild OS doesn't install. Temporary until a
+    evolution-data-server, which Loomra OS doesn't install. Temporary until a
     split evolution-data-server-camel-providers package exists.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 20:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 20:40:00 +0000
 
 wildos-mail (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 09 Nov 2026 18:00:00 +0000

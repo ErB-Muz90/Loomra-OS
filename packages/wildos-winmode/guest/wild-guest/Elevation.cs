@@ -161,7 +161,7 @@ namespace WildOS.Guest
 
         // Windows takes a network share it doesn't know for the internet,
         // so every program started from Z: first got "Open File - Security
-        // Warning". The shared folders are the user's own Wild OS files:
+        // Warning". The shared folders are the user's own Loomra OS files:
         // listed as Local intranet, they open like files on C:.
         static void TrustShare()
         {

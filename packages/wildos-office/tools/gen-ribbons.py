@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the Wild OS ribbons for Write, Tables and Slides.
+"""Writes the Loomra OS ribbons for Write, Tables and Slides.
 
     tools/gen-ribbons.py            regenerate lo/ui/{swriter,scalc,simpress}/notebookbar_wildos.ui
                                     and lo/popupmenu/{swriter,scalc,simpress}/wildosfile.xml
@@ -12,7 +12,7 @@ are long and repetitive, so the ribbon is described here as data and the
 files are generated; edit this script, not the .ui files.
 
 Button text on a ribbon comes from each command's label in LibreOffice's
-registry, never from the .ui file, so the short Wild OS names ("Picture",
+registry, never from the .ui file, so the short Loomra OS names ("Picture",
 "Replace", "Font colour") need registry overrides. --label-files writes them,
 one file per command table, into the bundled extension: LibreOffice reads an
 extension after its language packs, which would otherwise put their own
@@ -1319,7 +1319,7 @@ class Writer:
         if large:
             p.append(("icon_size", "3"))
         elif style != "icons":
-            # Stacked rows are 24 px tall on the boards (the Wild OS
+            # Stacked rows are 24 px tall on the boards (the Loomra OS
             # LibreOffice reads this; otherwise every row keeps room for a
             # drop-down box).
             p.append(("wildos-row-height", "24"))
@@ -1505,7 +1505,7 @@ class Writer:
             # this id; under any other the contextual tabs never hide.
             self.w(d, '<object class="sfxlo-NotebookbarTabControl" id="ContextContainer">')
             # File before the tabs and the search field after them are drawn
-            # by the Wild OS LibreOffice (build/patches/libreoffice), which
+            # by the Loomra OS LibreOffice (build/patches/libreoffice), which
             # reads these properties.
             # A tab control asks for the width of its widest page, which
             # would hold the window wider than a small screen; with a fixed
@@ -1540,7 +1540,7 @@ def commands(tabs):
 
 
 def labels():
-    """Registry overrides that give ribbon buttons their Wild OS names.
+    """Registry overrides that give ribbon buttons their Loomra OS names.
 
     A toolbar shows a command's Label; menus and tooltips prefer its
     ContextLabel. So the short name goes in Label and LibreOffice's original
@@ -1573,7 +1573,7 @@ def labels():
             | {c for menus in POPUPS.values() for m in menus.values() for c in popup_commands(m)})
     # LibreOffice gives a button an icon only if its command is marked as
     # having one (bit 1 of Properties). Some commands the ribbons use are
-    # not, having no icon in LibreOffice's own themes; the ones the Wild OS
+    # not, having no icon in LibreOffice's own themes; the ones the Loomra OS
     # theme draws (lo/icons/icons.txt) are marked here.
     drawn = set()
     with open(os.path.join(HERE, "..", "lo", "icons", "icons.txt"), encoding="utf-8") as f:
@@ -1619,7 +1619,7 @@ def labels():
         for cmd, (label, menu) in sorted(wanted.items()):
             orig = table[cmd]
             # The File and right-click menus are ours, so their items show
-            # the Wild OS name too: a menu reads PopupLabel, then
+            # the Loomra OS name too: a menu reads PopupLabel, then
             # ContextLabel, before Label.
             in_menu = menu is not None
             menu_props = [k for k in ("PopupLabel", "ContextLabel")

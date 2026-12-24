@@ -115,8 +115,8 @@
             <translation>Chạy %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Lối tắt này khởi động một chương trình và không đi kèm Wild OS hay Store. Chỉ chạy nếu bạn biết nó đến từ đâu.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Lối tắt này khởi động một chương trình và không đi kèm Loomra OS hay Store. Chỉ chạy nếu bạn biết nó đến từ đâu.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 được tạo cho loại bộ xử lý khác nên không thể chạy trên PC này. Hãy tải xuống phiên bản được đánh dấu x86_64 hoặc amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Đây là chương trình không đi kèm Wild OS hay Store, và chưa được kiểm tra. Nó có thể mở và thay đổi bất kỳ tệp nào của bạn. Chỉ chạy nếu bạn tin cậy nguồn gốc của nó.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Đây là chương trình không đi kèm Loomra OS hay Store, và chưa được kiểm tra. Nó có thể mở và thay đổi bất kỳ tệp nào của bạn. Chỉ chạy nếu bạn tin cậy nguồn gốc của nó.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>tạo thư mục</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS không thể mở mục này.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS không thể mở mục này.</translation>
         </message>
     </context>
     <context>
@@ -619,12 +619,12 @@
             <translation>Hãy nhập nơi lối tắt sẽ trỏ đến.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS không tìm thấy “%1”. Hãy kiểm tra chính tả và thử lại.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS không tìm thấy “%1”. Hãy kiểm tra chính tả và thử lại.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Đó không phải nơi Wild OS biết. Hãy nhập một thư mục hoặc tệp như ~/Documents, hoặc một địa chỉ web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Đó không phải nơi Loomra OS biết. Hãy nhập một thư mục hoặc tệp như ~/Documents, hoặc một địa chỉ web.</translation>
         </message>
         <message>
             <source>make a file</source>

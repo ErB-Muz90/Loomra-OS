@@ -1433,8 +1433,8 @@
             <translation>Naam</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS-laptop</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS-laptop</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1964,8 +1964,8 @@
             <translation>Opslaan in mijn sleutelhanger</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Je sleutelhanger is vergrendeld met je Wild OS-wachtwoord, dus opgeslagen wachtwoorden zijn alleen leesbaar terwijl je bent aangemeld. Er wordt niets opgeslagen totdat Windows het accepteert.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Je sleutelhanger is vergrendeld met je Loomra OS-wachtwoord, dus opgeslagen wachtwoorden zijn alleen leesbaar terwijl je bent aangemeld. Er wordt niets opgeslagen totdat Windows het accepteert.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Opslaan in mijn sleutelhanger</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Je sleutelhanger is vergrendeld met je Wild OS-wachtwoord, dus opgeslagen wachtwoorden zijn alleen leesbaar terwijl je bent aangemeld. Er wordt niets opgeslagen totdat de server het accepteert.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Je sleutelhanger is vergrendeld met je Loomra OS-wachtwoord, dus opgeslagen wachtwoorden zijn alleen leesbaar terwijl je bent aangemeld. Er wordt niets opgeslagen totdat de server het accepteert.</translation>
         </message>
         <message>
             <source>Cancel</source>

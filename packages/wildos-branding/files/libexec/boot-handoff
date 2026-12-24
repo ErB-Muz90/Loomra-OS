@@ -37,7 +37,7 @@ else
 fi
 
 # The disk was unlocked at the boot screen when there is an encrypted one:
-# Wild OS always unlocks with a password, and Plymouth's loop then runs where
+# Loomra OS always unlocks with a password, and Plymouth's loop then runs where
 # the W landed after gliding out of the unlock screen.
 unlocked=
 grep -qs "^CRYPT-" /sys/block/dm-*/dm/uuid && unlocked=unlocked

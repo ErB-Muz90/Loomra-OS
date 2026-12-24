@@ -141,7 +141,7 @@ Rectangle {
                 bar.editing = false;
                 bar.done();
             } else {
-                bar.folder.failed(qsTr("Wild OS cannot find \"%1\". Check the spelling and try again.").arg(text));
+                bar.folder.failed(qsTr("Loomra OS cannot find \"%1\". Check the spelling and try again.").arg(text));
             }
         }
         // The text menu holds focus while it is open; the location is still

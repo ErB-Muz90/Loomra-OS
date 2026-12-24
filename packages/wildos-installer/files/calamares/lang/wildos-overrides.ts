@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
 <!--
-  Wild OS wording for Calamares' own strings, merged over Calamares' own
+  Loomra OS wording for Calamares' own strings, merged over Calamares' own
   catalogue because Calamares asks its own translations before any branding
   one. Rebuild after editing (overrides first, so they win):
     lrelease wildos-overrides.ts <calamares-3.3.14>/lang/calamares_en_GB.ts -qm calamares_en_GB.qm
@@ -25,12 +25,12 @@
     <message>
         <source>This storage device has one of its partitions &lt;strong&gt;mounted&lt;/strong&gt;.</source>
         <comment>@info</comment>
-        <translation>&lt;span style=&quot;font-size:14px; color:#c9cdd8;&quot;&gt;Part of this disk is in use by the live session, so Wild OS cannot change it. Pick another disk.&lt;/span&gt;</translation>
+        <translation>&lt;span style=&quot;font-size:14px; color:#c9cdd8;&quot;&gt;Part of this disk is in use by the live session, so Loomra OS cannot change it. Pick another disk.&lt;/span&gt;</translation>
     </message>
     <message>
         <source>This storage device is a part of an &lt;strong&gt;inactive RAID&lt;/strong&gt; device.</source>
         <comment>@info</comment>
-        <translation>&lt;span style=&quot;font-size:14px; color:#c9cdd8;&quot;&gt;This disk belongs to a RAID set that is not running, so Wild OS cannot change it. Pick another disk.&lt;/span&gt;</translation>
+        <translation>&lt;span style=&quot;font-size:14px; color:#c9cdd8;&quot;&gt;This disk belongs to a RAID set that is not running, so Loomra OS cannot change it. Pick another disk.&lt;/span&gt;</translation>
     </message>
     <message>
         <source>No swap</source>
@@ -52,7 +52,7 @@
     <name>EncryptWidget</name>
     <message>
         <source>En&amp;crypt system</source>
-        <translation>&amp;Encrypt Wild OS</translation>
+        <translation>&amp;Encrypt Loomra OS</translation>
     </message>
     <message>
         <source>Your system does not seem to support encryption well enough to encrypt the entire system. You may enable encryption, but performance may suffer.</source>
@@ -136,7 +136,7 @@
     </message>
     <message>
         <source>There are no partitions to install on.</source>
-        <translation>There is no disk Wild OS can be installed on.</translation>
+        <translation>There is no disk Loomra OS can be installed on.</translation>
     </message>
 </context>
 <context>
@@ -144,7 +144,7 @@
     <message>
         <source>Continue with Installation?</source>
         <comment>@title</comment>
-        <translation>Install Wild OS now?</translation>
+        <translation>Install Loomra OS now?</translation>
     </message>
     <message>
         <source>The %1 installer is about to make changes to your disk in order to install %2.&lt;br/&gt;&lt;strong&gt;You will not be able to undo these changes.&lt;/strong&gt;</source>

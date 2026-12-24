@@ -3,7 +3,7 @@ import QtQuick.Templates as T
 import WildOS.Settings
 import WildOS.UI as UI
 
-// The six Wild OS accents as Personalisation.dc.html draws them: 32px
+// The six Loomra OS accents as Personalisation.dc.html draws them: 32px
 // discs 12px apart, the chosen one ringed in its own colour with a gap of
 // window between. Home, Personalisation and Colours all use this one picker.
 // Picking writes kdeglobals through System.setAccent, so every app follows.

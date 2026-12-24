@@ -1,5 +1,5 @@
 #!/bin/bash
-# Builds the Wild OS ISO into ./out using the builder container.
+# Builds the Loomra OS ISO into ./out using the builder container.
 # --incremental reuses the last build (see build/incremental.sh).
 # WILDOS_CACHE names the volume or directory kept between builds.
 # WILDOS_WORK names the scratch volume: one per worktree, so a build never
@@ -44,7 +44,7 @@ if [ "${1:-}" = --packages ] && [ -z "${WILDOS_ONLY+set}" ] && [ "${WILDOS_ALL:-
     WILDOS_ONLY=${WILDOS_ONLY% }
     export WILDOS_ONLY
     if [ -z "$WILDOS_ONLY" ]; then
-        echo "No Wild OS package differs from main here, so there is nothing to build."
+        echo "No Loomra OS package differs from main here, so there is nothing to build."
         echo "Name packages with WILDOS_ONLY=\"wildos-mail ...\", or set WILDOS_ALL=1 for every package."
         exit 0
     fi
@@ -52,7 +52,7 @@ if [ "${1:-}" = --packages ] && [ -z "${WILDOS_ONLY+set}" ] && [ "${WILDOS_ALL:-
 fi
 if [ "${WILDOS_ALL:-}" = 1 ]; then unset WILDOS_ONLY; fi
 
-# One cache for every build on this PC: the Debian packages Wild OS patches
+# One cache for every build on this PC: the Debian packages Loomra OS patches
 # (Calamares, KDE libraries) take many minutes to compile and are kept there by
 # recipe, so a cache per worktree compiled them again for every agent. A path
 # (CI's directory) is still honoured.
@@ -65,7 +65,7 @@ esac
 docker build -t wildos-builder build
 mkdir -p out
 
-# How many commits changed each set of patches Wild OS applies to a Debian
+# How many commits changed each set of patches Loomra OS applies to a Debian
 # package, for the +wildosN version of the rebuild (wildos_suffix in
 # build/build.sh). Counted here because the builder has no git.
 patch_counts=

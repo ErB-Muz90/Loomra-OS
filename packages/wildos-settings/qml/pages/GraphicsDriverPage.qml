@@ -5,11 +5,11 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Display > Graphics driver, shown on PCs with an NVIDIA card: the open
-// driver Wild OS ships, or NVIDIA's driver as NVIDIA builds it in a series
+// driver Loomra OS ships, or NVIDIA's driver as NVIDIA builds it in a series
 // of the person's choosing that drives the card (Graphics,
 // settings-graphics-driver). Debian's build (550) only where no such series
 // exists, or where it is installed already. Everything happens here; with Secure Boot on,
-// the one step outside Wild OS is typing a code into the firmware's own blue
+// the one step outside Loomra OS is typing a code into the firmware's own blue
 // screen at the next restart, so the page shows that code and what to press.
 PageScroll {
     id: page
@@ -38,7 +38,7 @@ PageScroll {
         Layout.fillWidth: true
         title: qsTr("NVIDIA's driver, built by Debian")
         description: Graphics.canUseNvidiaBuild
-            ? qsTr("Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.")
+            ? qsTr("Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.")
             : qsTr("Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.")
         showIndicator: true
         checkable: false
@@ -84,7 +84,7 @@ PageScroll {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.")
+                text: qsTr("The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.")
                 color: UI.Style.inkMuted
                 wrapMode: Text.WordWrap
             }
@@ -121,7 +121,7 @@ PageScroll {
         UI.ChoiceCard {
             Layout.fillWidth: true
             title: qsTr("Open driver (built in)")
-            description: qsTr("Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.")
+            description: qsTr("Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.")
             showIndicator: true
             checkable: false
             checked: page.choice === "open"
@@ -135,8 +135,8 @@ PageScroll {
             title: qsTr("NVIDIA's driver, built by NVIDIA")
             note: Graphics.canUseNvidiaBuild ? qsTr("Recommended") : ""
             description: Graphics.canUseNvidiaBuild
-                ? qsTr("NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.")
-                : qsTr("None of the versions Wild OS offers support this card, so it can't use it.")
+                ? qsTr("NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.")
+                : qsTr("None of the versions Loomra OS offers support this card, so it can't use it.")
             showIndicator: true
             checkable: false
             checked: page.choice === "nvidia-own"
@@ -422,7 +422,7 @@ PageScroll {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
+                text: qsTr("Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.")
                 wrapMode: Text.WordWrap
                 color: UI.Style.inkMuted
             }
@@ -436,7 +436,7 @@ PageScroll {
 
             UI.Label {
                 Layout.fillWidth: true
-                text: qsTr("Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.")
+                text: qsTr("Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.")
                 size: 13
                 color: UI.Style.inkMuted
                 wrapMode: Text.WordWrap
@@ -455,7 +455,7 @@ PageScroll {
                 iconName: "restart"
                 title: qsTr("Restart to finish")
                 description: Graphics.nvidiaInstalled
-                    ? qsTr("Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.")
+                    ? qsTr("Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.")
                     : qsTr("Restart now: apps may not open until you do. The PC starts with the open driver.")
 
                 UI.Button {

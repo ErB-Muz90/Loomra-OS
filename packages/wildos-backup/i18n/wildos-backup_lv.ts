@@ -225,8 +225,8 @@
             <translation>Ārējais disks</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Šī ir Wild OS instalēšanas atmiņas karte, tāpēc tajā nevar glabāt dublējumus.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Šī ir Loomra OS instalēšanas atmiņas karte, tāpēc tajā nevar glabāt dublējumus.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Jūsu dublēšanas parole</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Jūsu dublējumi ir šifrēti ar šo paroli. Tā ir saglabāta jūsu atslēgu piekariņā, tāpēc Dublēšana to nekad nejautā. Taču, ja atslēgu piekariņš tiek zaudēts, piemēram, pārejot uz jaunu datoru vai pārinstalējot sistēmu, šī parole būs vajadzīga, lai atgūtu failus. Bez tās neviens nevar atvērt jūsu dublējumus, pat Wild OS ne.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Jūsu dublējumi ir šifrēti ar šo paroli. Tā ir saglabāta jūsu atslēgu piekariņā, tāpēc Dublēšana to nekad nejautā. Taču, ja atslēgu piekariņš tiek zaudēts, piemēram, pārejot uz jaunu datoru vai pārinstalējot sistēmu, šī parole būs vajadzīga, lai atgūtu failus. Bez tās neviens nevar atvērt jūsu dublējumus, pat Loomra OS ne.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Dublēšana tika apturēta.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Neizdevās palaist Wild OS komplektā iekļauto dublēšanas rīku. Var palīdzēt jaunāko atjauninājumu instalēšana.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Neizdevās palaist Loomra OS komplektā iekļauto dublēšanas rīku. Var palīdzēt jaunāko atjauninājumu instalēšana.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Tiek pieprasīta Dublēšanas mapes izveide diskā</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS nevar ierakstīt šajā diskā. Izmantojiet disku, kas formatēts sistēmai Windows vai Mac (exFAT), vai atļaujiet Dublēšanai izveidot savu mapi.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS nevar ierakstīt šajā diskā. Izmantojiet disku, kas formatēts sistēmai Windows vai Mac (exFAT), vai atļaujiet Dublēšanai izveidot savu mapi.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

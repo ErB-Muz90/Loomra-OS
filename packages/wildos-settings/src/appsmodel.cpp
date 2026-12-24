@@ -152,11 +152,11 @@ QDateTime flatpakChanged(const QString &launcher)
 }
 
 // Packages that make up the desktop itself. Removing any of them would take
-// Wild OS apart, whatever the dependency tree allows.
+// Loomra OS apart, whatever the dependency tree allows.
 const QStringList coreMetapackages = {QStringLiteral("wildos-desktop"), QStringLiteral("wildos-base"), QStringLiteral("wildos-branding")};
 
 // The Store and Settings are how people add, remove and fix everything else,
-// so they stay even though Wild OS only recommends the Store.
+// so they stay even though Loomra OS only recommends the Store.
 const QStringList managementPackages = {QStringLiteral("plasma-discover"), QStringLiteral("systemsettings"), QStringLiteral("wildos-settings"),
                                         QStringLiteral("kinfocenter")};
 
@@ -285,7 +285,7 @@ AppsModel::AppsModel(QObject *parent)
 QHash<QString, QString> AppsModel::desktopOwners() const
 {
     QHash<QString, QString> owners;
-    // A Wild OS package that ships a launcher whole under a stock app's id
+    // A Loomra OS package that ships a launcher whole under a stock app's id
     // (Write is libreoffice-writer.desktop) owns that app, not the stock
     // package whose launcher it stands in for.
     QHash<QString, QString> shipped;
@@ -350,12 +350,12 @@ void AppsModel::reload()
         app.flatpak = service->property<QString>(QStringLiteral("X-Flatpak"));
         app.userFlatpak = service->entryPath().contains(QLatin1String("/.local/share/flatpak/"));
         app.package = owners.value(QFileInfo(service->entryPath()).fileName());
-        // Wild OS's own apps are only recommended by the desktop, so they
+        // Loomra OS's own apps are only recommended by the desktop, so they
         // can go; what the desktop depends on cannot.
         app.protectedApp = app.flatpak.isEmpty() && (app.package.isEmpty() || core.contains(app.package));
         app.packageRemovable = !app.package.isEmpty() && !core.contains(app.package);
         // The launcher shown is only the first copy's: the other Flatpak
-        // installation, or Flathub behind a Wild OS launcher of the same ID,
+        // installation, or Flathub behind a Loomra OS launcher of the same ID,
         // can hold the app too.
         app.flatpakId = app.flatpak.isEmpty() ? id : app.flatpak;
         app.flatpakUser = (!app.flatpak.isEmpty() && app.userFlatpak)
@@ -619,7 +619,7 @@ void AppsModel::applyFilter()
         std::reverse(m_shown.begin(), m_shown.end());
     } else if (m_sort == QLatin1String("date")) {
         // Apps with no date to go by come last, and apps that arrived
-        // together (everything Wild OS came with) stay in name order.
+        // together (everything Loomra OS came with) stay in name order.
         std::stable_sort(m_shown.begin(), m_shown.end(), [](const App &a, const App &b) {
             if (a.changed.isValid() != b.changed.isValid()) {
                 return a.changed.isValid();
@@ -744,7 +744,7 @@ void AppsModel::uninstallCopies(const App &app, QStringList left, QStringList fa
     auto next = [this, app, left, failures, copy, several](bool ok, const QString &reason) mutable {
         if (!ok) {
             if (copy == QLatin1String("apt")) {
-                failures << (reason.isEmpty() && several ? tr("The Wild OS version couldn't be removed.") : reason);
+                failures << (reason.isEmpty() && several ? tr("The Loomra OS version couldn't be removed.") : reason);
             } else if (copy == QLatin1String("system")) {
                 failures << tr("The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.");
             } else {

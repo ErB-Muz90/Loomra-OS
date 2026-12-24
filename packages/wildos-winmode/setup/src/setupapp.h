@@ -33,7 +33,7 @@ class SetupApp : public QObject
     // ok, off, unsupported or noaccess
     Q_PROPERTY(QString virtualisation READ virtualisation NOTIFY checksChanged)
     Q_PROPERTY(QString technology READ technology NOTIFY checksChanged)
-    // Wild OS is in a virtual machine: a warning that can be chosen past,
+    // Loomra OS is in a virtual machine: a warning that can be chosen past,
     // like a small processor.
     Q_PROPERTY(bool nested READ nested NOTIFY checksChanged)
     Q_PROPERTY(int cores READ cores NOTIFY checksChanged)
@@ -95,7 +95,7 @@ class SetupApp : public QObject
     // Windows (winmode/gpu.py).
     Q_PROPERTY(QString graphics MEMBER m_graphics NOTIFY optionsChanged)
     Q_PROPERTY(QStringList folders READ folders NOTIFY optionsChanged)
-    // Hyper-threading is off in Wild OS; choosing it here turns it on from the
+    // Hyper-threading is off in Loomra OS; choosing it here turns it on from the
     // next start-up through Settings' helper, which asks for the password.
     Q_PROPERTY(bool hyperThreading MEMBER m_hyperThreading NOTIFY optionsChanged)
     Q_PROPERTY(bool hyperThreadingAvailable READ hyperThreadingAvailable NOTIFY checksChanged)

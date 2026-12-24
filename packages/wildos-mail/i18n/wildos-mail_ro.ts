@@ -104,8 +104,8 @@
             <translation>Se așteaptă conectarea dvs.</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Pagina Google menționează Evolution: este motorul de poștă pe care este construită aplicația Poștă din Wild OS. Poștă solicită poșta și calendarul dvs., iar accesul îl puteți retrage din contul Google.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Pagina Google menționează Evolution: este motorul de poștă pe care este construită aplicația Poștă din Loomra OS. Poștă solicită poșta și calendarul dvs., iar accesul îl puteți retrage din contul Google.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Am deschis pagina de conectare Microsoft în browser. Conectați-vă acolo și permiteți accesul, apoi reveniți aici.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Poștă solicită poșta, calendarele, contactele și sarcinile dvs. Wild OS nu vă vede niciodată parola, iar accesul aplicației Poștă îl puteți retrage din contul Microsoft.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Poștă solicită poșta, calendarele, contactele și sarcinile dvs. Loomra OS nu vă vede niciodată parola, iar accesul aplicației Poștă îl puteți retrage din contul Microsoft.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Nu ne-am dat seama din %1, așa că alegeți unul. Adresele pe care le recunoaștem sar peste acest pas și merg direct la conectare.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Vă conectați pe pagina proprie a furnizorului, într-o fereastră securizată, așa că Wild OS nu vă vede niciodată parola. Puteți elimina accesul oricând.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Vă conectați pe pagina proprie a furnizorului, într-o fereastră securizată, așa că Loomra OS nu vă vede niciodată parola. Puteți elimina accesul oricând.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Am deschis pagina de conectare Google în browser. Conectați-vă acolo și permiteți accesul la calendare și contacte, apoi reveniți aici.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Adresa dvs. Google. Pagina Google se deschide în browser pentru conectare; Wild OS nu vă vede niciodată parola.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Adresa dvs. Google. Pagina Google se deschide în browser pentru conectare; Loomra OS nu vă vede niciodată parola.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2420,8 +2420,8 @@
             <translation>Poștă nu a putut porni acest cont. Închideți Poștă și deschideți-o din nou.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Poștă din Wild OS are din nou nevoie de parola dvs.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Poștă din Loomra OS are din nou nevoie de parola dvs.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3045,8 +3045,8 @@
             <translation>Salvat în Outbox. Pleacă când reveniți online.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Aduceți-vă poșta în Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Aduceți-vă poșta în Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5529,8 +5529,8 @@ a fost citit la %4.</translation>
             <translation>Semnături pentru fiecare cont și cum încep mesajele noi</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Mutați mesaje, contacte și calendare în și din Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Mutați mesaje, contacte și calendare în și din Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5661,12 +5661,12 @@ a fost citit la %4.</translation>
             <translation>Temă</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Mail poate rămâne luminos sau întunecat, indiferent ce folosește Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Mail poate rămâne luminos sau întunecat, indiferent ce folosește Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Urmărire Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Urmărire Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

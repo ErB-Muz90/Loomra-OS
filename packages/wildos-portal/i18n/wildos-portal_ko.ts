@@ -530,8 +530,8 @@
             <translation>위치</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS에서 "%1"을(를) 찾을 수 없습니다. 철자를 확인하고 다시 시도하세요.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS에서 "%1"을(를) 찾을 수 없습니다. 철자를 확인하고 다시 시도하세요.</translation>
         </message>
     </context>
     <context>

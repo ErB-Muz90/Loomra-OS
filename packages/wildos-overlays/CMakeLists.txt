@@ -117,7 +117,7 @@ install(FILES
     DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/klipperrc DESTINATION ${CMAKE_INSTALL_SYSCONFDIR}/xdg)
 # Plasma reads the on-screen display from its shell package only; this shim
-# there loads the Wild OS one from the look-and-feel package.
+# there loads the Loomra OS one from the look-and-feel package.
 install(FILES shell-osd/Osd.qml DESTINATION ${CMAKE_INSTALL_DATADIR}/plasma/shells/org.kde.plasma.desktop/contents/osd)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by

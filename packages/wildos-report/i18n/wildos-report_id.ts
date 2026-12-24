@@ -308,8 +308,8 @@
             <translation>Direkomendasikan</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Membuka halaman isu Wild OS dengan judul dan deskripsi Anda sudah terisi. Laporan disimpan ke Unduhan, siap diseret. Memerlukan akun GitHub gratis.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Membuka halaman isu Loomra OS dengan judul dan deskripsi Anda sudah terisi. Laporan disimpan ke Unduhan, siap diseret. Memerlukan akun GitHub gratis.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Salin deskripsi saja</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Hanya kata-kata Anda dan versi Wild OS. Tanpa log atau detail tentang PC ini.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Hanya kata-kata Anda dan versi Loomra OS. Tanpa log atau detail tentang PC ini.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Apa yang terjadi?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Bagian Wild OS yang mana?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Bagian Loomra OS yang mana?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Tentang PC ini</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Versi Wild OS, model PC, grafis, dan memori</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Versi Loomra OS, model PC, grafis, dan memori</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, model PC, grafis, dan memori</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, model PC, grafis, dan memori</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

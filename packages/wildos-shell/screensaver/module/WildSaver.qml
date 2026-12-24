@@ -1,6 +1,6 @@
 import QtQuick
 
-// Wild OS: the W in glass standing on a grid that runs to the horizon, with
+// Loomra OS: the W in glass standing on a grid that runs to the horizon, with
 // its reflection on the floor. Points of light lap its outline, and every so
 // often the whole mark lights up. Laid out as the board does, in fractions of
 // the screen's height.

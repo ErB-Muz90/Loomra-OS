@@ -47,7 +47,7 @@ public:
         QString kind; // "USB drive", "SD card", "external drive"
         qint64 size = 0;
     };
-    // Removable drives with nothing on them Wild OS can read: no file
+    // Removable drives with nothing on them Loomra OS can read: no file
     // system, no encryption, not even a partition with something in it.
     // A new stick, or one a format left half done. Only drives Files may
     // format; a drive being formatted right now is left out.

@@ -7,7 +7,7 @@
 #include <QString>
 
 // The regional formats chosen in Settings > Time and language > Language and
-// region, part by part, for every Wild OS date, time, number and reading
+// region, part by part, for every Loomra OS date, time, number and reading
 // drawn in QML. Qt.locale() takes them from the environment the session got
 // at sign-in, so a change in Settings reached the taskbar clock and the
 // Weather only after signing out and back in. These follow it as it

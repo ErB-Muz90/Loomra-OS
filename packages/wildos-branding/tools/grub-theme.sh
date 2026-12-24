@@ -1,5 +1,5 @@
 #!/bin/bash
-# Renders the Wild OS GRUB themes: the start menu of the USB stick and the
+# Renders the Loomra OS GRUB themes: the start menu of the USB stick and the
 # start-up menu of an installed system, which share one look.
 #
 #   grub-theme.sh usb <theme dir> <logo svg> <version>
@@ -79,16 +79,16 @@ text() {
 
 # The logo tile and the wordmark, 16px apart, as one centred row.
 rsvg-convert -w 56 -h 56 "$logo" -o "$work/logo.png"
-svg "$work/word.png" 114 56 "<text x='0' y='39' font-family='Albert Sans' font-size='30' font-weight='550' letter-spacing='-0.3' fill='#eef1f8'>Wild OS</text>"
+svg "$work/word.png" 114 56 "<text x='0' y='39' font-family='Albert Sans' font-size='30' font-weight='550' letter-spacing='-0.3' fill='#eef1f8'>Loomra OS</text>"
 magick -size 186x56 xc:none "$work/logo.png" -geometry +0+0 -composite \
     "$work/word.png" -geometry +72+0 -composite "PNG32:$out/header.png"
 
 # An installed system updates without a new menu being drawn, so its footer
 # leaves the version out rather than show one that has gone stale.
 if [ "$mode" = usb ]; then
-    footer="Wild OS $version · Free and open source · wildos.io"
+    footer="Loomra OS $version · Free and open source · github.com/ErB-Muz90/Loomra-OS"
 else
-    footer="Wild OS · Free and open source · wildos.io"
+    footer="Loomra OS · Free and open source · github.com/ErB-Muz90/Loomra-OS"
 fi
 svg "$out/footer.png" 480 16 "$(text 240 12 12 400 0.55 middle "$footer")"
 
@@ -103,8 +103,8 @@ item() {
 # GRUB cannot swap an icon when the selection moves, so the weights are the
 # artboard's: semibold for the default action, medium for the rest.
 if [ "$mode" = usb ]; then
-    item wildos-install 550 "Install Wild OS" "Set up Wild OS on this computer"
-    item wildos-try 480 "Try Wild OS" "Use it from the USB stick. Nothing on your computer changes."
+    item wildos-install 550 "Install Loomra OS" "Set up Loomra OS on this computer"
+    item wildos-try 480 "Try Loomra OS" "Use it from the USB stick. Nothing on your computer changes."
     item wildos-check 480 "Check this USB stick" "Looks for download or copying errors first"
     # The Language entry names the language in use, so there is one picture
     # per language; each language in the list is named in itself.
@@ -116,15 +116,15 @@ if [ "$mode" = usb ]; then
     item wildos-advanced 480 "Advanced" "Safe graphics, other options"
     item wildos-install-safe 480 "Install with safe graphics" "Use this if the screen stays black or garbled"
     item wildos-try-safe 480 "Try with safe graphics" "The same fix, without installing anything"
-    item wildos-messages 480 "Show start-up messages" "Starts Wild OS with text instead of the logo"
+    item wildos-messages 480 "Show start-up messages" "Starts Loomra OS with text instead of the logo"
     item wildos-firmware 480 "Firmware settings" "Restart into this computer's UEFI settings"
 else
     # The classes are the ones wildos-base's /etc/grub.d scripts give their
     # entries. "windows" is also the class of the installer's Windows entry
     # and of os-prober's, so every copy of Windows gets this picture.
-    item wildos 550 "Wild OS" "Start as usual"
-    item wildos-safe-graphics 480 "Wild OS (safe graphics)" "Use this if the screen stays black or garbled"
-    item wildos-previous 480 "Wild OS (previous version)" "Use this if Wild OS stopped starting after an update"
+    item wildos 550 "Loomra OS" "Start as usual"
+    item wildos-safe-graphics 480 "Loomra OS (safe graphics)" "Use this if the screen stays black or garbled"
+    item wildos-previous 480 "Loomra OS (previous version)" "Use this if Loomra OS stopped starting after an update"
     item windows 480 "Windows" "Start Windows on this computer"
     # wildos-startup's entries: its picture menu, and the other system it
     # or Settings chose to start.
@@ -163,7 +163,7 @@ hint_w=600
 svg "$out/hint.png" $hint_w 16 "$(text 300 13 13 400 0.7 middle "Use ↑ and ↓ to choose, then press Enter.")"
 
 # The console GRUB falls back to (the editor, errors) and the screen behind
-# GRUB's text while it loads Wild OS.
+# GRUB's text while it loads Loomra OS.
 for part in n s e w ne nw se sw c; do
     magick -size 1x1 xc:"$bg" "PNG32:$out/terminal_$part.png"
 done
@@ -218,7 +218,7 @@ if [ "$mode" = installed ]; then
     # The hint sits above the footer rather than under the menu: how many
     # entries there are (Windows, firmware settings) is only known once GRUB
     # runs, and one fixed place keeps it clear of a menu of any length. The
-    # menu has room for six entries, more than Wild OS ever lists itself.
+    # menu has room for six entries, more than Loomra OS ever lists itself.
     {
         header "installed system"
         cat <<EOF
@@ -240,7 +240,7 @@ EOF
     exit 0
 fi
 
-# The hint line under the menu, counting down to "Install Wild OS".
+# The hint line under the menu, counting down to "Install Loomra OS".
 #
 # GRUB's own countdown label needs a font, so the number is drawn by progress
 # bars, which GRUB updates every second (theme id "__timeout__"). The bottom
@@ -256,7 +256,7 @@ fi
 # centred line puts it. GRUB makes a progress bar at least 28px tall, so the
 # frames are 28px with the 16px line in their middle.
 countdown=8
-prefix='Use ↑ and ↓ to choose, then press Enter. Starting "Install Wild OS" in '
+prefix='Use ↑ and ↓ to choose, then press Enter. Starting "Install Loomra OS" in '
 
 # advance STRING: how far 13px Albert Sans moves the pen, measured from where a
 # marker drawn after the string lands.

@@ -11,7 +11,7 @@
 
 namespace
 {
-// Extractors name things in title case ("Image Width"); Wild OS writes
+// Extractors name things in title case ("Image Width"); Loomra OS writes
 // sentence case. Words in capitals (ISO, GPS) stay as they are.
 QString sentenceCase(const QString &label)
 {

@@ -16,12 +16,12 @@
             <translation>Không đủ dung lượng trống. Cần %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS không thể ghi vào thư mục Applications trong Thư mục cá nhân của bạn.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS không thể ghi vào thư mục Applications trong Thư mục cá nhân của bạn.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS không thể thêm ứng dụng vào Bắt đầu.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS không thể thêm ứng dụng vào Bắt đầu.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Tệp này không phải chương trình Windows hoặc đã bị hỏng. Hãy kiểm tra nguồn của tệp và tải xuống lại.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>PC này đang dùng Windows 11 Home, chưa thể chạy ứng dụng Windows trên Wild OS. Bản nâng cấp lên Windows 11 Pro của Microsoft dùng giấy phép của PC này, hoặc hãy dùng phiên bản Wild OS hay Office trên web.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>PC này đang dùng Windows 11 Home, chưa thể chạy ứng dụng Windows trên Loomra OS. Bản nâng cấp lên Windows 11 Pro của Microsoft dùng giấy phép của PC này, hoặc hãy dùng phiên bản Loomra OS hay Office trên web.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Có thể không chạy hoàn hảo</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Không chạy được trên Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Không chạy được trên Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Chưa được kiểm tra</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS đã kiểm tra ứng dụng này</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS đã kiểm tra ứng dụng này</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Không thể chạy trên PC này</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS chưa kiểm tra ứng dụng này</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS chưa kiểm tra ứng dụng này</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Chỉ cài đặt ứng dụng mà bạn tin cậy</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 hoạt động tốt nhất khi là ứng dụng Wild OS. Cuộc gọi, chia sẻ màn hình và thông báo hoạt động trực tiếp, và ứng dụng khởi động ngay mà không cần chế độ Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 hoạt động tốt nhất khi là ứng dụng Loomra OS. Cuộc gọi, chia sẻ màn hình và thông báo hoạt động trực tiếp, và ứng dụng khởi động ngay mà không cần chế độ Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Cài đặt %1 làm ứng dụng Wild OS (khuyến nghị)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Cài đặt %1 làm ứng dụng Loomra OS (khuyến nghị)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 được tạo cho loại bộ xử lý khác nên không thể chạy trên PC này. Hãy tải xuống phiên bản có ghi x86_64 hoặc amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>PC này được thiết lập để chương trình không thể chạy từ Thư mục cá nhân, theo một cài đặt bảo mật. Wild OS sẽ không lách qua cài đặt này. Hãy cài ứng dụng từ Store, hoặc hỏi người quản lý PC này.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>PC này được thiết lập để chương trình không thể chạy từ Thư mục cá nhân, theo một cài đặt bảo mật. Loomra OS sẽ không lách qua cài đặt này. Hãy cài ứng dụng từ Store, hoặc hỏi người quản lý PC này.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

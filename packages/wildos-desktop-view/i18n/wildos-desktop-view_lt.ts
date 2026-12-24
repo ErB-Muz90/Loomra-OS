@@ -115,8 +115,8 @@
             <translation>Vykdyti %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ši nuoroda paleidžia programą, kuri nebuvo pateikta su Wild OS ar Store. Vykdykite tik jei žinote, iš kur ji.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ši nuoroda paleidžia programą, kuri nebuvo pateikta su Loomra OS ar Store. Vykdykite tik jei žinote, iš kur ji.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 sukurta kitokio tipo procesoriui, todėl šiame kompiuteryje negali veikti. Vietoj to atsisiųskite versiją, pažymėtą x86_64 arba amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Tai programa, kuri nebuvo pateikta su Wild OS ar Store ir kurios niekas netikrino. Ji gali atidaryti ir keisti bet kuriuos jūsų failus. Vykdykite tik jei pasitikite jos kilme.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Tai programa, kuri nebuvo pateikta su Loomra OS ar Store ir kurios niekas netikrino. Ji gali atidaryti ir keisti bet kuriuos jūsų failus. Vykdykite tik jei pasitikite jos kilme.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>sukurti aplanką</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS šio atidaryti nepavyko.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS šio atidaryti nepavyko.</translation>
         </message>
     </context>
     <context>
@@ -625,12 +625,12 @@
             <translation>Įveskite, kur turėtų vesti nuoroda.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nerado „%1“. Patikrinkite rašybą ir bandykite dar kartą.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nerado „%1“. Patikrinkite rašybą ir bandykite dar kartą.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS tokios vietos nežino. Įveskite aplanką ar failą, pavyzdžiui, ~/Documents, arba žiniatinklio adresą.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS tokios vietos nežino. Įveskite aplanką ar failą, pavyzdžiui, ~/Documents, arba žiniatinklio adresą.</translation>
         </message>
         <message>
             <source>make a file</source>

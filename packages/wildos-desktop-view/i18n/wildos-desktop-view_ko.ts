@@ -115,8 +115,8 @@
             <translation>%1을(를) 실행하시겠습니까?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>이 바로 가기는 Wild OS나 Store에 포함되지 않은 프로그램을 시작합니다. 출처를 아는 경우에만 실행하세요.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>이 바로 가기는 Loomra OS나 Store에 포함되지 않은 프로그램을 시작합니다. 출처를 아는 경우에만 실행하세요.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1은(는) 다른 종류의 프로세서용이라 이 PC에서 실행할 수 없습니다. x86_64 또는 amd64로 표시된 버전을 다운로드하세요.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Wild OS나 Store에 포함되지 않은 프로그램이며 확인된 적이 없습니다. 모든 파일을 열고 변경할 수 있습니다. 출처를 신뢰하는 경우에만 실행하세요.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Loomra OS나 Store에 포함되지 않은 프로그램이며 확인된 적이 없습니다. 모든 파일을 열고 변경할 수 있습니다. 출처를 신뢰하는 경우에만 실행하세요.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>폴더 만들기</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS에서 이 항목을 열 수 없었습니다.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS에서 이 항목을 열 수 없었습니다.</translation>
         </message>
     </context>
     <context>
@@ -619,12 +619,12 @@
             <translation>바로 가기가 연결될 위치를 입력하세요.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS에서 “%1”을(를) 찾을 수 없습니다. 철자를 확인한 다음 다시 시도하세요.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS에서 “%1”을(를) 찾을 수 없습니다. 철자를 확인한 다음 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS에서 아는 위치가 아닙니다. ~/Documents 같은 폴더나 파일 또는 웹 주소를 입력하세요.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS에서 아는 위치가 아닙니다. ~/Documents 같은 폴더나 파일 또는 웹 주소를 입력하세요.</translation>
         </message>
         <message>
             <source>make a file</source>

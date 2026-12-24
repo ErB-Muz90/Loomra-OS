@@ -170,8 +170,8 @@
             <translation>Работи без изолирана среда</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 работи като всяка програма на компютъра ви, така че може да отваря всеки от файловете ви. Актуализира се заедно с останалата част от Wild OS.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 работи като всяка програма на компютъра ви, така че може да отваря всеки от файловете ви. Актуализира се заедно с останалата част от Loomra OS.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>Инсталиране на изолираната версия от Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Инсталиране на версията за Wild OS от Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Инсталиране на версията за Loomra OS от Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>Обикновено най-новото издание. Работи в изолирана среда, така че достига само до това, което разрешите. Актуализира се самостоятелно, отделно от Wild OS.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>Обикновено най-новото издание. Работи в изолирана среда, така че достига само до това, което разрешите. Актуализира се самостоятелно, отделно от Loomra OS.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Тествана с Wild OS и актуализирана заедно с останалата част от системата. Не е изолирана, така че може да достига всичко, до което достига вашият акаунт. Често по-старо издание.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Тествана с Loomra OS и актуализирана заедно с останалата част от системата. Не е изолирана, така че може да достига всичко, до което достига вашият акаунт. Често по-старо издание.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>Инсталиране на версията за Wild OS вместо това</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>Инсталиране на версията за Loomra OS вместо това</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>Инсталирано повече от веднъж</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 е на този компютър и като версията за Wild OS, и като версията от Flathub. Деинсталиране ви позволява да изберете коя да премахнете.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 е на този компютър и като версията за Loomra OS, и като версията от Flathub. Деинсталиране ви позволява да изберете коя да премахнете.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Keep everything you do.</source>
             <translation>Вижте го в Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Не е от Wild OS и не е проверено</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Не е от Loomra OS и не е проверено</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Не е от Store и не е проверено</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS не е направила този пакет и нищо не го е проверило. Инсталирането му изпълнява собствена настройка с пълен достъп до компютъра ви, а инсталираното приложение може да отваря всеки от файловете ви. Wild OS няма да го актуализира, освен ако пакетът не добави собствен източник на актуализации. Инсталирайте го само ако имате доверие на източника му.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS не е направила този пакет и нищо не го е проверило. Инсталирането му изпълнява собствена настройка с пълен достъп до компютъра ви, а инсталираното приложение може да отваря всеки от файловете ви. Loomra OS няма да го актуализира, освен ако пакетът не добави собствен източник на актуализации. Инсталирайте го само ако имате доверие на източника му.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Keep everything you do.</source>
             <translation>Части, от които се нуждае</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Инсталира и 1 част от Wild OS</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Инсталира и 1 част от Loomra OS</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Инсталира и %1 части от Wild OS</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Инсталира и %1 части от Loomra OS</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Keep everything you do.</source>
             <translation>Подписът на приложението не съвпадна, затова нищо не беше инсталирано. Файлът може да е повреден или променен.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>Това приложение се нуждае от част, която Wild OS не може да намери във Flathub, затова не може да бъде инсталирано.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>Това приложение се нуждае от част, която Loomra OS не може да намери във Flathub, затова не може да бъде инсталирано.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Keep everything you do.</source>
             <translation>Този файл не може да бъде прочетен. Може да е повреден или изтеглен само отчасти.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>Вероятно е направен за Ubuntu или друга система, а не за Debian, на която е изградена Wild OS. Потърсете приложението в Store или версия за Flatpak или Debian там, откъдето сте взели този файл.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>Вероятно е направен за Ubuntu или друга система, а не за Debian, на която е изградена Loomra OS. Потърсете приложението в Store или версия за Flatpak или Debian там, откъдето сте взели този файл.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Keep everything you do.</source>
             <translation>%1 и %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>Нуждае се от части, които Wild OS няма. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>Нуждае се от части, които Loomra OS няма. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>Нуждае се от %1, което Wild OS няма. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>Нуждае се от %1, което Loomra OS няма. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>Този пакет е направен за друг вид компютър, така че не може да работи на този.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>Би презаписал файлове, които принадлежат на друга част от Wild OS, затова не беше инсталиран.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>Би презаписал файлове, които принадлежат на друга част от Loomra OS, затова не беше инсталиран.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>Собствената настройка на пакета се провали, така че може да е инсталиран само отчасти. Създателят му може да има по-нова версия.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>Този файл е за част, върху която работят приложенията, а не за приложение. Wild OS ги взима сама, когато приложение се нуждае от такава.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>Този файл е за част, върху която работят приложенията, а не за приложение. Loomra OS ги взима сама, когато приложение се нуждае от такава.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Keep everything you do.</source>
             <translation>Този файл вече го няма. Може да е преместен или изтрит.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Частта от Wild OS, която инсталира пакети, не работи. Рестартирайте компютъра и опитайте отново.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Частта от Loomra OS, която инсталира пакети, не работи. Рестартирайте компютъра и опитайте отново.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Нещо се обърка. Опитайте отново след няколко минути.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Това би заменило част от Wild OS, от която зависят други части, затова не може да се инсталира. Потърсете приложението в Store.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Това би заменило част от Loomra OS, от която зависят други части, затова не може да се инсталира. Потърсете приложението в Store.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Това би заменило %1, част от Wild OS, от която зависят други части, затова не може да се инсталира. Потърсете приложението в Store.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Това би заменило %1, част от Loomra OS, от която зависят други части, затова не може да се инсталира. Потърсете приложението в Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Keep everything you do.</source>
             <translation>Файловете ви остават където са. Настройките му също остават, в случай че го инсталирате отново.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>Файловете ви остават където са. Wild OS ще поиска паролата на администратора.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>Файловете ви остават където са. Loomra OS ще поиска паролата на администратора.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Keep everything you do.</source>
             <translation>Версията от Flathub, инсталирана за всички на този компютър</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Версията за Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Версията за Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 е инсталирано повече от веднъж. Изберете какво да деинсталирате. Файловете ви остават там, където са.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS ще поиска паролата на администратора.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS ще поиска паролата на администратора.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Keep everything you do.</source>
             <translation>Нещо се обърка. Опитайте отново след няколко минути.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS не можа да достигне сървърите за приложения. Проверете интернет връзката си и опитайте отново.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS не можа да достигне сървърите за приложения. Проверете интернет връзката си и опитайте отново.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Keep everything you do.</source>
             <translation>Отказано.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Други части на Wild OS се нуждаят от това приложение, затова то трябва да остане.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Други части на Loomra OS се нуждаят от това приложение, затова то трябва да остане.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>Това приложение се нуждае от части, които Wild OS не може да предостави в момента. Опитайте отново след следващата актуализация.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>Това приложение се нуждае от части, които Loomra OS не може да предостави в момента. Опитайте отново след следващата актуализация.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>Инсталирането на това приложение би премахнало част от Wild OS, от която зависят други части, затова не беше инсталирано.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>Инсталирането на това приложение би премахнало част от Loomra OS, от която зависят други части, затова не беше инсталирано.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Keep everything you do.</source>
             <translation>Търсите %1?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>Тези безплатни приложения вършат същата работа на Wild OS.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>Тези безплатни приложения вършат същата работа на Loomra OS.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Keep everything you do.</source>
             <translation>Инсталирани: %1</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Управлява се от Wild OS</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Управлява се от Loomra OS</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Keep everything you do.</source>
             <translation>Добавяне на Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>Хранилища на пакети, като PPA, не могат да се добавят тук. Те могат да попречат на Wild OS да се актуализира.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>Хранилища на пакети, като PPA, не могат да се добавят тук. Те могат да попречат на Loomra OS да се актуализира.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Keep everything you do.</source>
             <translation>Ключът му за подписване ще бъде доверен, така че приложенията от него се инсталират без повторно питане.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Приложенията оттук не се проверяват от Wild OS. Добавяйте само източници, на които се доверявате.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Приложенията оттук не се проверяват от Loomra OS. Добавяйте само източници, на които се доверявате.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Keep everything you do.</source>
             <translation>Приложения от техните създатели и общността, проверени от Flathub и изпълнявани в изолирана среда</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Самата система Wild OS, приложенията, които правим, и техните актуализации</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Самата система Loomra OS, приложенията, които правим, и техните актуализации</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Системата, върху която е изграден Wild OS, и хиляди приложения, тествани с нея</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Системата, върху която е изграден Loomra OS, и хиляди приложения, тествани с нея</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Keep everything you do.</source>
             <translation>%1 не използва защитена връзка, затова не може да бъде добавен.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 не подписва приложенията си, затова не може да бъде добавен. Wild OS добавя само източници, които го правят.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 не подписва приложенията си, затова не може да бъде добавен. Loomra OS добавя само източници, които го правят.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Keep everything you do.</source>
             <translation>Steam вече се инсталира.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>Инсталирането на Steam изисква по-нов Wild OS. Актуализирайте в Настройки &gt; Актуализации и опитайте отново.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Инсталирането на Steam изисква по-нов Loomra OS. Актуализирайте в Настройки &gt; Актуализации и опитайте отново.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Keep everything you do.</source>
             <translation>Приложенията се актуализират през нощта, докато компютърът ви е включен в захранването. Отворено приложение изчаква, докато го затворите.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Актуализации на Wild OS</translation>
+            <source>Loomra OS updates</source>
+            <translation>Актуализации на Loomra OS</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Keep everything you do.</source>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Приложенията, които правим ние. Идват с Wild OS.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>Приложенията, които правим ние. Идват с Loomra OS.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Keep everything you do.</source>
             <translation>Приложения за Windows</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>За програмите, които нищо тук не замества, Wild OS може да изпълни версията за Windows.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>За програмите, които нищо тук не замества, Loomra OS може да изпълни версията за Windows.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Keep everything you do.</source>
             <translation>Нужно ви е самото приложение за Windows?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS може да изпълнява много програми за Windows в изолирана среда. Отворете файла .exe от Файлове и Wild OS ще предложи да го инсталира.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS може да изпълнява много програми за Windows в изолирана среда. Отворете файла .exe от Файлове и Loomra OS ще предложи да го инсталира.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

@@ -6,7 +6,7 @@ import WildOS.UI as UI
 //
 // A part with colour (10.15) lists each zone with its name, shape, count
 // and Flash. A part whose lights can only do white (10.16) shows them
-// large, with only the effects it can show. A part Wild OS can see but
+// large, with only the effects it can show. A part Loomra OS can see but
 // does not control says so plainly and offers nothing to change.
 //
 // Under the zones: whether the part follows the whole PC's effect or has
@@ -207,8 +207,8 @@ Column {
         iconName: "eye"
         title: qsTr("Seen, not controlled")
         text: view.part.why === "bus"
-            ? qsTr("Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.")
-            : qsTr("Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.")
+            ? qsTr("Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.")
+            : qsTr("Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.")
     }
 
     SyncCard {

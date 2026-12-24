@@ -1,4 +1,4 @@
-Description: Wild OS light and dark mode in Kvantum
+Description: Loomra OS light and dark mode in Kvantum
  The WildOS Kvantum theme has a dark variant (WildOS) and a light one
  (WildOSLight). Either name in kvantum.kvconfig now means the variant that
  matches the colour scheme applied, judged by its window colour as the Wild
@@ -6,7 +6,7 @@ Description: Wild OS light and dark mode in Kvantum
  light and dark mode switch or the accent changes, so apps that are open
  follow at sunrise and sunset instead of keeping the theme they started
  with. The Qt 5 style, a separate copy of the code, gets the same.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
@@ -26,8 +26,8 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
      }
    }
  
-+  /* Wild OS: WildOS is the dark theme and WildOSLight the light one.
-+     Either name in kvantum.kvconfig means "the Wild OS theme", in whichever
++  /* Loomra OS: WildOS is the dark theme and WildOSLight the light one.
++     Either name in kvantum.kvconfig means "the Loomra OS theme", in whichever
 +     variant matches the colour scheme applied now. */
 +  if (theme == KL1("WildOS") || theme == KL1("WildOSLight"))
 +  {
@@ -43,9 +43,9 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
    return QColor();
  }
  
-+/* Wild OS: which variant of the WildOS theme the colour scheme calls for.
++/* Loomra OS: which variant of the WildOS theme the colour scheme calls for.
 +   It goes by the window colour of the scheme actually applied, the same rule
-+   the Wild OS apps use, rather than by the scheme's name: the name is only
++   the Loomra OS apps use, rather than by the scheme's name: the name is only
 +   a label, and a scheme picked elsewhere (Breeze, say) is judged correctly
 +   too. */
 +static QString wildosSchemeVariant()
@@ -76,7 +76,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
 +  return scheme.contains(QLatin1String("Light")) ? QStringLiteral("WildOSLight") : QStringLiteral("WildOS");
 +}
 +
-+/* Wild OS: light and dark mode switch at sunrise and sunset with apps open,
++/* Loomra OS: light and dark mode switch at sunrise and sunset with apps open,
 +   and the accent can change any time. Kvantum reads its theme once, so the
 +   style watches kdeglobals and, when the variant or the accent changes,
 +   has the app load the style again, which repaints every window. */
@@ -128,7 +128,7 @@ diff -ru a/Kvantum/style/Kvantum.h b/Kvantum/style/Kvantum.h
  
      QString xdg_config_home;
  
-+    /* Wild OS: the light or dark WildOS theme in use and the accent it was
++    /* Loomra OS: the light or dark WildOS theme in use and the accent it was
 +       drawn with, and the watch on kdeglobals that reloads the style when
 +       either changes. */
 +    void wildosFollowScheme();
@@ -153,9 +153,9 @@ diff -ru a/Kvantum/style/qt5/Kvantum5.cpp b/Kvantum/style/qt5/Kvantum5.cpp
    return colName;
  }
  
-+/* Wild OS: which variant of the WildOS theme the colour scheme calls for,
++/* Loomra OS: which variant of the WildOS theme the colour scheme calls for,
 +   judged by the window colour of the scheme applied, as in the Qt 6 style
-+   and the Wild OS apps. */
++   and the Loomra OS apps. */
 +static QString wildosSchemeVariant()
 +{
 +  QString home = QString::fromLocal8Bit(qgetenv("XDG_CONFIG_HOME"));
@@ -245,7 +245,7 @@ diff -ru a/Kvantum/style/qt5/Kvantum5.h b/Kvantum/style/qt5/Kvantum5.h
  
      QString xdg_config_home;
  
-+    /* Wild OS: the light or dark WildOS theme in use, and the watch on
++    /* Loomra OS: the light or dark WildOS theme in use, and the watch on
 +       kdeglobals that reloads the style when light and dark mode switch. */
 +    void wildosFollowScheme();
 +    QString wildosVariant_;

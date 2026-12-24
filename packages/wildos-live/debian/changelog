@@ -3,7 +3,7 @@ wildos-live (0.1.2) trixie; urgency=medium
   * The live desktop follows the keyboard layout picked in the installer,
     so the layout indicator and every window switch with it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 12:00:00 +0000
 
 wildos-live (0.1.1) trixie; urgency=medium
 
@@ -11,10 +11,10 @@ wildos-live (0.1.1) trixie; urgency=medium
     the image shows only the recovery screens, with that PC's keyboard
     layout.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
 
 wildos-live (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000

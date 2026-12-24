@@ -31,7 +31,7 @@ PageScroll {
         { value: "slow", text: qsTr("Slow") }, { value: "normal", text: qsTr("Normal") }, { value: "fast", text: qsTr("Fast") }
     ]
     readonly property var colourSets: [
-        { value: "theme", text: qsTr("Follow the theme") }, { value: "wildos", text: qsTr("Wild OS") },
+        { value: "theme", text: qsTr("Follow the theme") }, { value: "wildos", text: qsTr("Loomra OS") },
         { value: "sunset", text: qsTr("Sunset") }, { value: "ocean", text: qsTr("Ocean") }, { value: "forest", text: qsTr("Forest") }
     ]
 
@@ -39,7 +39,7 @@ PageScroll {
     readonly property var specs: ({
         wallpapers: [
             { key: "pictures", type: "choice", fallback: "all", title: qsTr("Pictures"),
-              choices: [{ value: "all", text: qsTr("All Wild OS wallpapers") }, { value: "current", text: qsTr("Only the one in use") }] },
+              choices: [{ value: "all", text: qsTr("All Loomra OS wallpapers") }, { value: "current", text: qsTr("Only the one in use") }] },
             { key: "interval", type: "choice", fallback: 60, title: qsTr("Change every"), choices: intervals },
             { key: "clock", type: "toggle", fallback: true, title: qsTr("Clock") }
         ],

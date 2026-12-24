@@ -16,12 +16,12 @@
             <translation>Nu există suficient spațiu liber. Sunt necesari %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS nu a putut scrie în folderul Applications din folderul personal.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS nu a putut scrie în folderul Applications din folderul personal.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS nu a putut să o adauge în Start.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS nu a putut să o adauge în Start.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Acest fișier nu este un program Windows sau este deteriorat. Verificați de unde provine și descărcați-l din nou.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Acest PC are Windows 11 Home, care nu poate rula încă aplicații Windows pe Wild OS. Actualizarea Microsoft la Windows 11 Pro folosește licența acestui PC, sau puteți folosi versiunea Wild OS sau Office pe web.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Acest PC are Windows 11 Home, care nu poate rula încă aplicații Windows pe Loomra OS. Actualizarea Microsoft la Windows 11 Pro folosește licența acestui PC, sau puteți folosi versiunea Loomra OS sau Office pe web.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Este posibil să nu ruleze perfect</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Nu va rula pe Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Nu va rula pe Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Netestată încă</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS a testat această aplicație</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS a testat această aplicație</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Nu poate rula pe acest PC</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS nu a testat încă această aplicație</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS nu a testat încă această aplicație</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Instalați doar aplicații în care aveți încredere</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 funcționează cel mai bine ca aplicație Wild OS. Apelurile, partajarea ecranului și notificările funcționează nativ, iar aplicația pornește instantaneu, fără modul Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 funcționează cel mai bine ca aplicație Loomra OS. Apelurile, partajarea ecranului și notificările funcționează nativ, iar aplicația pornește instantaneu, fără modul Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Instalați %1 ca aplicație Wild OS (recomandat)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Instalați %1 ca aplicație Loomra OS (recomandat)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 este făcut pentru un alt tip de procesor, deci nu poate rula pe acest PC. Descărcați în schimb versiunea marcată x86_64 sau amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Din motive de securitate, acest PC este configurat astfel încât programele să nu poată rula din Folder personal. Wild OS nu va ocoli această setare. Instalați aplicații din Store sau întrebați persoana care administrează acest PC.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Din motive de securitate, acest PC este configurat astfel încât programele să nu poată rula din Folder personal. Loomra OS nu va ocoli această setare. Instalați aplicații din Store sau întrebați persoana care administrează acest PC.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

@@ -104,8 +104,8 @@
             <translation>మీరు సైన్ ఇన్ చేయడం కోసం వేచి ఉంది</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google పేజీ Evolutionని పేర్కొంటుంది: అది Wild OS మెయిల్ నిర్మించబడిన మెయిల్ ఇంజిన్. మెయిల్ మీ మెయిల్ మరియు మీ క్యాలెండర్‌ను అడుగుతుంది, మరియు మీరు దాని యాక్సెస్‌ను మీ Google ఖాతాలో వెనక్కి తీసుకోవచ్చు.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google పేజీ Evolutionని పేర్కొంటుంది: అది Loomra OS మెయిల్ నిర్మించబడిన మెయిల్ ఇంజిన్. మెయిల్ మీ మెయిల్ మరియు మీ క్యాలెండర్‌ను అడుగుతుంది, మరియు మీరు దాని యాక్సెస్‌ను మీ Google ఖాతాలో వెనక్కి తీసుకోవచ్చు.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>మేము మీ బ్రౌజర్‌లో Microsoft సైన్-ఇన్ పేజీని తెరిచాము. అక్కడ సైన్ ఇన్ చేసి, యాక్సెస్‌ను అనుమతించి, ఆపై ఇక్కడికి తిరిగి రండి.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>మెయిల్ మీ మెయిల్, క్యాలెండర్‌లు, కాంటాక్ట్‌లు మరియు టాస్క్‌లను అడుగుతుంది. Wild OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు, మరియు మీరు మెయిల్ యాక్సెస్‌ను మీ Microsoft ఖాతాలో వెనక్కి తీసుకోవచ్చు.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>మెయిల్ మీ మెయిల్, క్యాలెండర్‌లు, కాంటాక్ట్‌లు మరియు టాస్క్‌లను అడుగుతుంది. Loomra OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు, మరియు మీరు మెయిల్ యాక్సెస్‌ను మీ Microsoft ఖాతాలో వెనక్కి తీసుకోవచ్చు.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>%1 నుండి మేము గుర్తించలేకపోయాము, కాబట్టి ఒకదాన్ని ఎంచుకోండి. మేము గుర్తించే చిరునామాలు ఈ దశను దాటవేసి నేరుగా సైన్ ఇన్‌కు వెళ్తాయి.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>మీరు సురక్షిత విండోలో మీ ప్రొవైడర్ సొంత పేజీలో సైన్ ఇన్ చేస్తారు, కాబట్టి Wild OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు. మీరు ఎప్పుడైనా యాక్సెస్‌ను తీసివేయవచ్చు.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>మీరు సురక్షిత విండోలో మీ ప్రొవైడర్ సొంత పేజీలో సైన్ ఇన్ చేస్తారు, కాబట్టి Loomra OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు. మీరు ఎప్పుడైనా యాక్సెస్‌ను తీసివేయవచ్చు.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>మేము మీ బ్రౌజర్‌లో Google సైన్-ఇన్ పేజీని తెరిచాము. అక్కడ సైన్ ఇన్ చేసి, మీ క్యాలెండర్‌లు మరియు కాంటాక్ట్‌లకు యాక్సెస్‌ను అనుమతించి, ఆపై ఇక్కడికి తిరిగి రండి.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>మీ Google చిరునామా. సైన్ ఇన్ చేయడానికి Google సొంత పేజీ మీ బ్రౌజర్‌లో తెరుచుకుంటుంది; Wild OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>మీ Google చిరునామా. సైన్ ఇన్ చేయడానికి Google సొంత పేజీ మీ బ్రౌజర్‌లో తెరుచుకుంటుంది; Loomra OS మీ పాస్‌వర్డ్‌ను ఎప్పుడూ చూడదు.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>మెయిల్ ఈ ఖాతాను ప్రారంభించలేకపోయింది. మెయిల్‌ను మూసివేసి మళ్లీ తెరవండి.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS మెయిల్‌కు మీ పాస్‌వర్డ్ మళ్లీ అవసరం.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS మెయిల్‌కు మీ పాస్‌వర్డ్ మళ్లీ అవసరం.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>అవుట్‌బాక్స్‌లో సేవ్ చేయబడింది. మీరు తిరిగి ఆన్‌లైన్‌లోకి వచ్చినప్పుడు వెళ్తుంది.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>మీ మెయిల్‌ను Wild OSకి తీసుకురండి</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>మీ మెయిల్‌ను Loomra OSకి తీసుకురండి</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ was read on %4.</source>
             <translation>ప్రతి ఖాతాకు సంతకాలు, మరియు కొత్త సందేశాలు ఎలా ప్రారంభమవుతాయి</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>మెయిల్, కాంటాక్ట్‌లు మరియు క్యాలెండర్‌లను Wild OSలోకి మరియు బయటకు తరలించండి</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>మెయిల్, కాంటాక్ట్‌లు మరియు క్యాలెండర్‌లను Loomra OSలోకి మరియు బయటకు తరలించండి</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ was read on %4.</source>
             <translation>థీమ్</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Wild OS ఏది వాడినా, మెయిల్ లైట్ లేదా డార్క్‌గా ఉండవచ్చు.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Loomra OS ఏది వాడినా, మెయిల్ లైట్ లేదా డార్క్‌గా ఉండవచ్చు.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Wild OSను అనుసరించు</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Loomra OSను అనుసరించు</translation>
         </message>
         <message>
             <source>Light</source>

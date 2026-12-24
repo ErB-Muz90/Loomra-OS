@@ -11,8 +11,8 @@ AVATAR_DIR := debian/wildos-branding/usr/share/wildos
 # The wallpaper ships at the sizes Plasma picks from, generated from the one
 # original so a new photo is a one-file change.
 execute_after_dh_install:
-	# Translations for Start, the taskbar applets and the other Wild OS QML
-	# here, loaded by WildOS.UI like every Wild OS package's (docs/i18n.md).
+	# Translations for Start, the taskbar applets and the other Loomra OS QML
+	# here, loaded by WildOS.UI like every Loomra OS package's (docs/i18n.md).
 	install -d debian/wildos-branding/usr/share/wildos/translations
 	for ts in i18n/*.ts; do \
 		[ -e "$$ts" ] || continue; \

@@ -530,8 +530,8 @@
             <translation>Speicherort</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS kann „%1“ nicht finden. Prüfen Sie die Schreibweise und versuchen Sie es erneut.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS kann „%1“ nicht finden. Prüfen Sie die Schreibweise und versuchen Sie es erneut.</translation>
         </message>
     </context>
     <context>

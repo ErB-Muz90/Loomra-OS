@@ -226,7 +226,7 @@ namespace WildOS.Guest
 
         // Not while the session has just started or someone has just opened
         // something: a warm app must never slow down a real launch. Nor in a
-        // session nobody has used yet (Wild OS signs in ahead of time, and
+        // session nobody has used yet (Loomra OS signs in ahead of time, and
         // the first app the person asks for must have Windows to itself):
         // only once one of their apps is on screen.
         void Refill()

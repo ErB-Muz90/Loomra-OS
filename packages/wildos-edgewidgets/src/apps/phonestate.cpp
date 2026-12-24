@@ -289,7 +289,7 @@ void PhoneScreen::request(const QString &deviceId)
     m_lastRequest = now;
     QDBusMessage call = QDBusMessage::createMethodCall(Service, Path, Service, QStringLiteral("Send"));
     call << deviceId << QStringLiteral("wildos.screen.request") << QStringLiteral("{}");
-    // A phone that does not offer pictures (an older Wild OS Mobile, or its
+    // A phone that does not offer pictures (an older Loomra OS Mobile, or its
     // switch is off) answers FeatureOff; the frame keeps the accent.
     QDBusConnection::sessionBus().asyncCall(call);
 }

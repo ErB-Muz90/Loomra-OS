@@ -1,4 +1,4 @@
-Description: Wild OS controls in Kvantum
+Description: Loomra OS controls in Kvantum
  Four changes so the WildOS Kvantum theme can draw the design's controls.
  .
  Default buttons: a theme can draw the default (primary) button per state
@@ -17,7 +17,7 @@ Description: Wild OS controls in Kvantum
  Accent: a theme can list the colours it draws its accent with
  ([General] accent_colors); they are swapped for the accent picked in the
  system settings (kdeglobals [General] AccentColor) when the SVG loads.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
@@ -35,14 +35,14 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
    defaultRndr_->load(KSL(":/Kvantum/default.svg"));
  }
  
-+/* Wild OS: a theme can follow the accent colour picked in the system
++/* Loomra OS: a theme can follow the accent colour picked in the system
 +   settings (kdeglobals, [General] AccentColor). Its kvconfig names the
 +   colours it draws the accent with in [General] accent_colors: the accent,
 +   its hover shade and its pressed shade. Those exact colours are swapped in
 +   the SVG before it is loaded. The theme is drawn for the default accent
 +   (Glacier, #8fb4ff), so with that accent nothing changes. In a light theme
 +   the accent is deepened until white text on it reads, the same rule the
-+   Wild OS apps use. */
++   Loomra OS apps use. */
 +static QColor wildosColour(const QVariant &value)
 +{
 +  const QStringList parts = value.toStringList();
@@ -241,7 +241,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
 -        fspec.right = qMin(fspec.right,2);
 -        fspec.top = qMin(fspec.top,2);
 -        fspec.bottom = qMin(fspec.bottom,2);
-+        /* Wild OS: up to 6 px so the ring can keep its rounded corners */
++        /* Loomra OS: up to 6 px so the ring can keep its rounded corners */
 +        fspec.left = qMin(fspec.left,6);
 +        fspec.right = qMin(fspec.right,6);
 +        fspec.top = qMin(fspec.top,6);
@@ -254,7 +254,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
        fspec.top = fspec.bottom = pixelMetric(PM_MenuVMargin,option,widget);
  
 +      if (tspec_.menu_padding >= 0)
-+      { // Wild OS: the frame keeps its own size; the items overlap it
++      { // Loomra OS: the frame keeps its own size; the items overlap it
 +        const frame_spec real = getFrameSpec(group);
 +        fspec.left += qMax(real.left - tspec_.menu_padding, 0);
 +        fspec.right += qMax(real.right - tspec_.menu_padding, 0);
@@ -270,7 +270,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
            }
  
 +          if (tspec_.menu_padding >= 0)
-+          { // Wild OS: the frame keeps its own size; the items overlap it
++          { // Loomra OS: the frame keeps its own size; the items overlap it
 +            const frame_spec real = getFrameSpec(group);
 +            fspec.left += qMax(real.left - tspec_.menu_padding, 0);
 +            fspec.right += qMax(real.right - tspec_.menu_padding, 0);
@@ -285,7 +285,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
            painter->setFont(f);
          }
  
-+        /* Wild OS: a solid default button (drawn per state as
++        /* Loomra OS: a solid default button (drawn per state as
 +           "<button>-default-normal" and so on) has its label in the
 +           highlighted-text colour, like selected text on the accent. */
 +        QPalette::ColorRole labelRole = QPalette::ButtonText;
@@ -315,7 +315,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
            {
 -            renderFrame(painter,option->rect,fspec,fspec.element+"-default");
 -            renderInterior(painter,option->rect,fspec,ispec,ispec.element+"-default");
-+            /* Wild OS: use the per-state default button when the theme has one */
++            /* Loomra OS: use the per-state default button when the theme has one */
 +            QString defFrame = fspec.element+"-default";
 +            QString defInterior = ispec.element+"-default";
 +            const QString st = status.section(QLatin1Char('-'), 0, 0);
@@ -333,7 +333,7 @@ diff -ru a/Kvantum/style/Kvantum.cpp b/Kvantum/style/Kvantum.cpp
        const frame_spec fspec = getFrameSpec(KSL("Menu"));
        int v = qMax(fspec.top,fspec.bottom);
        int h = 0;
-+      /* Wild OS: see getMenuMargin() */
++      /* Loomra OS: see getMenuMargin() */
 +      const int padding = tspec_.menu_padding;
 +      if (padding >= 0)
 +        v = qMin(v, padding);
@@ -375,7 +375,7 @@ diff -ru a/Kvantum/style/themeconfig/specs.h b/Kvantum/style/themeconfig/specs.h
    int menu_separator_height;
    /* the corner radius for blurring menus */
    int menu_blur_radius;
-+  /* Wild OS: space between a menu's edge and its items when it is smaller
++  /* Loomra OS: space between a menu's edge and its items when it is smaller
 +     than the menu frame, so a wide rounded corner does not push the items
 +     inwards (-1 means the frame size) */
 +  int menu_padding;

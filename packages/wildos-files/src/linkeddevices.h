@@ -20,7 +20,7 @@ class LinkedDevices : public QObject
     QML_ELEMENT
     QML_SINGLETON
 
-    // Unlinked Wild OS PCs that answered, while looking: id, name, address.
+    // Unlinked Loomra OS PCs that answered, while looking: id, name, address.
     Q_PROPERTY(QVariantList nearby READ nearby NOTIFY nearbyChanged)
     Q_PROPERTY(bool looking READ looking NOTIFY lookingChanged)
 

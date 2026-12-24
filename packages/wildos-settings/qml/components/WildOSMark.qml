@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Shapes
 
-// The Wild OS mark on its own, in the logo's blue to rose, at any size:
+// The Loomra OS mark on its own, in the logo's blue to rose, at any size:
 // About's top card. The path is the logo's, drawn in its 150 unit box.
 Item {
     id: mark

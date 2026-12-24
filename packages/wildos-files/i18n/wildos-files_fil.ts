@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Hindi mahanap ng Wild OS ang “%1”. Suriin ang spelling at subukan ulit.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Hindi mahanap ng Loomra OS ang “%1”. Suriin ang spelling at subukan ulit.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Hindi na nakasaksak ang drive.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Mga removable drive lang ang ine-format ng Mga File, hindi kailanman ang pinagmumulan ng Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Mga removable drive lang ang ine-format ng Mga File, hindi kailanman ang pinagmumulan ng Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Hindi mabuksan ang disc image na ito. Tiyaking nababasa mo ito, pagkatapos ay subukan ulit.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Hindi mabuksan ang disc image na ito. Maaaring sira ito, o hindi ito uri ng disc image na nababasa ng Wild OS.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Hindi mabuksan ang disc image na ito. Maaaring sira ito, o hindi ito uri ng disc image na nababasa ng Loomra OS.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>Walang nakabahaging folder na %2 ang %1. Suriin ang pangalan at subukang muli.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>Nagbabahagi lang ng mga file ang %1 sa pamamagitan ng SMB1, isang lumang paraan na hindi na ligtas, kaya hindi ito ginagamit ng Wild OS. I-on ang SMB2 o SMB3 sa mga setting nito, pagkatapos ay subukang muli.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Nagbabahagi lang ng mga file ang %1 sa pamamagitan ng SMB1, isang lumang paraan na hindi na ligtas, kaya hindi ito ginagamit ng Loomra OS. I-on ang SMB2 o SMB3 sa mga setting nito, pagkatapos ay subukang muli.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Patakbuhin ang %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Nagsisimula ng program ang shortcut na ito at hindi ito kasama ng Wild OS o ng Store. Patakbuhin lang ito kung alam mo kung saan ito galing.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Nagsisimula ng program ang shortcut na ito at hindi ito kasama ng Loomra OS o ng Store. Patakbuhin lang ito kung alam mo kung saan ito galing.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Wala na ang item. Maaaring inilipat o tinanggal ito.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Hindi nagawa ng Wild OS na %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Hindi nagawa ng Loomra OS na %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>Ginawa ang %1 para sa ibang uri ng processor, kaya hindi ito tatakbo sa PC na ito. I-download na lang ang bersyong may markang x86_64 o amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Program ito na hindi kasama ng Wild OS o ng Store, at wala pang sumuri rito. Maaari nitong buksan at baguhin ang alinman sa mga file mo. Patakbuhin lang ito kung pinagkakatiwalaan mo kung saan ito galing.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Program ito na hindi kasama ng Loomra OS o ng Store, at wala pang sumuri rito. Maaari nitong buksan at baguhin ang alinman sa mga file mo. Patakbuhin lang ito kung pinagkakatiwalaan mo kung saan ito galing.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Wala na sa Recycle Bin ang mga tinanggal na item, kaya hindi na maibabalik ang mga ito.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Hindi ito mabuksan ng Wild OS.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Hindi ito mabuksan ng Loomra OS.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>I-type kung saan dapat pumunta ang shortcut.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Hindi mahanap ng Wild OS ang “%1”. Suriin ang spelling at subukan ulit.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Hindi mahanap ng Loomra OS ang “%1”. Suriin ang spelling at subukan ulit.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Hindi iyan lugar na kilala ng Wild OS. Mag-type ng folder o file tulad ng ~/Documents, o web address.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Hindi iyan lugar na kilala ng Loomra OS. Mag-type ng folder o file tulad ng ~/Documents, o web address.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Buksan sa safe box?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>Nakahiwalay ang %1 sa mga file at network mo, walang tunog o camera. Mawawala ang anumang sine-save nito kapag isinara ito. Napipigilan nito ang karamihan ng pinsala, pero maaari pa ring makalabas ang program na ginawa para atakihin mismo ang Wild OS.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>Nakahiwalay ang %1 sa mga file at network mo, walang tunog o camera. Mawawala ang anumang sine-save nito kapag isinara ito. Napipigilan nito ang karamihan ng pinsala, pero maaari pa ring makalabas ang program na ginawa para atakihin mismo ang Loomra OS.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>Mga File</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Mga removable drive lang ang ine-format ng Mga File, tulad ng mga USB stick at SD card, at hindi kailanman ang drive na pinagmumulan ng Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Mga removable drive lang ang ine-format ng Mga File, tulad ng mga USB stick at SD card, at hindi kailanman ang drive na pinagmumulan ng Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>I-format ang %1 na ito?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Walang laman ang %1 na ito na mababasa ng Wild OS, kaya kailangan itong i-format bago magamit. Binubura ng pag-format ang lahat ng nasa loob nito.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Walang laman ang %1 na ito na mababasa ng Loomra OS, kaya kailangan itong i-format bago magamit. Binubura ng pag-format ang lahat ng nasa loob nito.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>Nasa drive na maaaring hugutin ang folder na ito. Sinumang magsaksak nito sa ibang computer ay makakapagbukas ng mga file na ito.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Pag-aari ng Wild OS ang mga folder na ito. Maaari kang tumingin-tingin, pero administrator lang ang makakapagbago ng mga ito.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Pag-aari ng Loomra OS ang mga folder na ito. Maaari kang tumingin-tingin, pero administrator lang ang makakapagbago ng mga ito.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>File ito, hindi folder.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Hindi mabuksan ng Wild OS ang folder na ito.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Hindi mabuksan ng Loomra OS ang folder na ito.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Administrator</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Binuksan mo ang folder na ito bilang administrator. Ang anumang babaguhin mo rito ay babago sa mismong Wild OS, kaya mag-ingat.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Binuksan mo ang folder na ito bilang administrator. Ang anumang babaguhin mo rito ay babago sa mismong Loomra OS, kaya mag-ingat.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>Ipadala sa isang PC sa malapit</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Mga Wild OS PC sa network na ito na hindi naka-link sa PC na ito. Nagtatanong muna ang kabilang PC bago may dumating.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Mga Loomra OS PC sa network na ito na hindi naka-link sa PC na ito. Nagtatanong muna ang kabilang PC bago may dumating.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Naghahanap ng mga PC sa malapit. Kailangan nila ng Wild OS, at naka-mark na Home ang network na ito sa pareho.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Naghahanap ng mga PC sa malapit. Kailangan nila ng Loomra OS, at naka-mark na Home ang network na ito sa pareho.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>OK ang digital signature na ito.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Hindi valid ang digital signature na ito. Maaaring binago ang file mula nang i-sign ito, o hindi pinagkakatiwalaan ng Wild OS ang signer.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Hindi valid ang digital signature na ito. Maaaring binago ang file mula nang i-sign ito, o hindi pinagkakatiwalaan ng Loomra OS ang signer.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>Oras ng pag-sign</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Sinuri laban sa mga certificate authority na pinagkakatiwalaan ng Wild OS, nang hindi nag-o-online, kaya hindi nahuhuli ang certificate na binawi pagkatapos.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Sinuri laban sa mga certificate authority na pinagkakatiwalaan ng Loomra OS, nang hindi nag-o-online, kaya hindi nahuhuli ang certificate na binawi pagkatapos.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>Sa</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Hindi nagawa ng Wild OS ang %1 dito. Tiyaking may espasyo at puwede kang mag-save sa folder na ito.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Hindi nagawa ng Loomra OS ang %1 dito. Tiyaking may espasyo at puwede kang mag-save sa folder na ito.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

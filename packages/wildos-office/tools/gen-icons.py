@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the Wild OS icon themes for Write, Tables and Slides.
+"""Builds the Loomra OS icon themes for Write, Tables and Slides.
 
     tools/gen-icons.py OUTDIR      write images_wildos_svg.zip and
                                    images_wildos_dark_svg.zip into OUTDIR
@@ -10,7 +10,7 @@
                                    theme such as images_colibre_svg.zip
 
 The sources are line icons on a 24 pixel grid in lo/icons: svg/ holds the
-ones drawn on the Wild OS design boards and our own, lucide/ the Lucide
+ones drawn on the Loomra OS design boards and our own, lucide/ the Lucide
 icons we adapted (see lo/icons/CREDITS). lo/icons/icons.txt says which
 icon each command or LibreOffice image uses, and in which tone.
 
@@ -314,7 +314,7 @@ def coverage(config_tree, stock_zip, ui_files):
             scan("sidebar", path)
     with_icon = {c for c in places if "cmd/sc_" + c.lower() in stock or "cmd/lc_" + c.lower() in stock}
     missing = sorted(c for c in with_icon if c.lower() not in mapped)
-    print("%d commands with a stock icon, %d drawn for Wild OS, %d left to LibreOffice"
+    print("%d commands with a stock icon, %d drawn for Loomra OS, %d left to LibreOffice"
           % (len(with_icon), len(with_icon) - len(missing), len(missing)))
     for command in missing:
         print("  %s (%s)" % (command, ", ".join(sorted(places[command]))))

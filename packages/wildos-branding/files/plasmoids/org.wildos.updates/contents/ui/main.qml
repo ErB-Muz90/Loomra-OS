@@ -147,13 +147,13 @@ PlasmoidItem {
         }
         switch (phase) {
         case "loading": return qsTr("Updates");
-        case "na": return status.why === "live" ? qsTr("Updates start once Wild OS is installed") : qsTr("Updates are not available");
+        case "na": return status.why === "live" ? qsTr("Updates start once Loomra OS is installed") : qsTr("Updates are not available");
         case "installing": return byAuto ? qsTr("Installing security updates") : qsTr("Installing updates");
         case "checking": return qsTr("Checking for updates");
         case "error": return qsTr("Couldn't check for updates");
         case "available": return plural(count, qsTr("1 update ready"), qsTr("%1 updates ready"));
         case "unchecked": return number(status.checked) > 0 ? qsTr("Updates not checked lately") : qsTr("Updates not checked yet");
-        default: return restartNeeded ? qsTr("Restart to finish updating") : qsTr("Wild OS is up to date");
+        default: return restartNeeded ? qsTr("Restart to finish updating") : qsTr("Loomra OS is up to date");
         }
     }
 
@@ -163,7 +163,7 @@ PlasmoidItem {
         }
         switch (phase) {
         case "loading": return qsTr("Updates");
-        case "na": return status.why === "live" ? qsTr("Updates start once Wild OS is installed") : qsTr("Updates are not available");
+        case "na": return status.why === "live" ? qsTr("Updates start once Loomra OS is installed") : qsTr("Updates are not available");
         case "installing": return byAuto ? qsTr("Installing security updates") : qsTr("Installing updates");
         case "checking": return qsTr("Checking for updates");
         case "error": return qsTr("Couldn't check for updates");
@@ -179,9 +179,9 @@ PlasmoidItem {
         }
         switch (phase) {
         case "loading": return "";
-        case "na": return status.why === "live" ? qsTr("Wild OS keeps itself up to date once it is on your computer.") : qsTr("The update service is not installed on this computer.");
+        case "na": return status.why === "live" ? qsTr("Loomra OS keeps itself up to date once it is on your computer.") : qsTr("The update service is not installed on this computer.");
         case "installing": return byAuto ? qsTr("Small fixes install by themselves. You can keep working.")
-            : byBackground ? qsTr("Wild OS updates install by themselves. You can keep working.")
+            : byBackground ? qsTr("Loomra OS updates install by themselves. You can keep working.")
             : qsTr("You can keep working while they install.");
         case "checking": return qsTr("This can take a minute on a slow connection.");
         case "error": return status.error || qsTr("Try again in a few minutes.");
@@ -354,12 +354,12 @@ PlasmoidItem {
         run(libexec + "update-status check");
     }
 
-    // Settings ships with Wild OS, but if it has gone the click still says
+    // Settings ships with Loomra OS, but if it has gone the click still says
     // something rather than doing nothing.
     function openSettings(page: string): void {
         const quoted = text => "'" + text.replace(/'/g, "'\\''") + "'";
         run("if command -v wildos-settings >/dev/null; then setsid -f wildos-settings --page " + page + " >/dev/null 2>&1; "
-            + "else notify-send -a 'Wild OS' -i preferences-system " + quoted(qsTr("Settings is missing")) + " "
+            + "else notify-send -a 'Loomra OS' -i preferences-system " + quoted(qsTr("Settings is missing")) + " "
             + quoted(qsTr("Reinstall it from the Store to change this.")) + "; fi");
         expanded = false;
     }

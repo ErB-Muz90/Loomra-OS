@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS first boot setup, when the computer has not been set up
+Description=Loomra OS first boot setup, when the computer has not been set up
 Before=display-manager.service sddm.service
 After=local-fs.target systemd-sysusers.service systemd-tmpfiles-setup.service
 

@@ -118,8 +118,8 @@ QString Bridge::windowsModeReason() const
         return {};
     }
     if (m_windowsAction == QLatin1String("home")) {
-        return tr("This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. "
-                  "Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.");
+        return tr("This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. "
+                  "Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.");
     }
     if (m_windowsAction == QLatin1String("cannot") && !m_windowsReason.isEmpty()) {
         return m_windowsReason;
@@ -188,7 +188,7 @@ void Bridge::installNative()
         openStore();
         return;
     }
-    // A window of its own in the browser Wild OS ships, with a Start entry
+    // A window of its own in the browser Loomra OS ships, with a Start entry
     // that groups on the taskbar like any app.
     const QString id = WinApps::makeId(m_appName);
     const QString dir = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/applications");

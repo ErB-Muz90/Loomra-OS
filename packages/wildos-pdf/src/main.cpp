@@ -1,4 +1,4 @@
-// wildos-pdf: PDF, Wild OS's app for PDF files. Pages are drawn by Poppler;
+// wildos-pdf: PDF, Loomra OS's app for PDF files. Pages are drawn by Poppler;
 // notes, form filling and signatures are written back with Poppler too.
 // Nothing goes online.
 //
@@ -82,7 +82,7 @@ QObject *makeSplash(QQmlEngine *engine, const QString &fileName)
 int main(int argc, char *argv[])
 {
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand open and save dialogs to the Wild OS file dialog,
+    // platform theme hand open and save dialogs to the Loomra OS file dialog,
     // and the print dialog is a widget.
     QApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-pdf"));
@@ -93,7 +93,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-pdf")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS PDF"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS PDF"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("file"), QStringLiteral("A PDF to open."));

@@ -107,7 +107,7 @@ private Q_SLOTS:
         const QList<DriveInfo> rows = rig.shown();
         QCOMPARE(rows.size(), 1);
         QCOMPARE(rows[0].reason, QStringLiteral("installer"));
-        QCOMPARE(rows[0].reasonText, QStringLiteral("This is a Wild OS installer stick, so it can't hold backups."));
+        QCOMPARE(rows[0].reasonText, QStringLiteral("This is a Loomra OS installer stick, so it can't hold backups."));
         QCOMPARE(rows[0].device, QStringLiteral("/dev/sdb"));
         QCOMPARE(rows[0].name, QStringLiteral("WILDOS"));
         QVERIFY(!rows[0].usable);

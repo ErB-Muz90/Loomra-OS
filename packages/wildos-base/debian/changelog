@@ -1,10 +1,10 @@
-wildos-base (0.1.34) trixie; urgency=medium
+wildos-base (2.0) trixie; urgency=medium
 
   * SSH signs in with RSA keys again. The hardening only allowed ed25519
     keys, so an RSA key was never sent and the server refused the login.
     RSA keys now work with SHA-2 signatures; the old SHA-1 kind stays off.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 20:23:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 20:23:48 +0000
 
 wildos-base (0.1.33) trixie; urgency=medium
 
@@ -14,28 +14,28 @@ wildos-base (0.1.33) trixie; urgency=medium
     once it is complete. The menu before it is kept, and GRUB opens that
     one if the current menu is ever missing or empty.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 12:00:00 +0000
 
 wildos-base (0.1.32) trixie; urgency=medium
 
   * Intel graphics skip IOMMU translation only on Intel processors, and not
     once anti-cheat is set up, as Easy Anti-Cheat refuses that setting.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:45:00 +0000
 
 wildos-base (0.1.31) trixie; urgency=medium
 
-  * Starting the PC shows only the maker's logo and then the Wild OS boot
+  * Starting the PC shows only the maker's logo and then the Loomra OS boot
     screen: no text line or black console flashes up in between.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 10:38:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 10:38:00 +0000
 
 wildos-base (0.1.30) trixie; urgency=medium
 
   * Compressed memory can hold as much as the PC's RAM, up to 8 GB, instead
     of half, so PCs with 8 GB or less swap to the disk later.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 09:44:27 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 09:44:27 +0000
 
 wildos-base (0.1.29) trixie; urgency=medium
 
@@ -45,42 +45,42 @@ wildos-base (0.1.29) trixie; urgency=medium
   * The hard-lockup watchdog is off, freeing a performance counter on
     every core.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 09:34:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 09:34:21 +0000
 
 wildos-base (0.1.28) trixie; urgency=medium
 
-  * The Wild OS update source reads the repository's 32-bit packages too, so
+  * The Loomra OS update source reads the repository's 32-bit packages too, so
     32-bit games can have the performance overlay.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 22:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 22:30:00 +0000
 
 wildos-base (0.1.27) trixie; urgency=medium
 
   * The firmware update service stops when it has nothing to do instead of
     staying in memory all session.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:32:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:32:05 +0000
 
 wildos-base (0.1.26) trixie; urgency=medium
 
   * Apps that don't close when asked no longer hold shut down and sign out
     for 90 seconds: they get 10, then are closed.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 10:30:00 +0000
 
 wildos-base (0.1.25) trixie; urgency=medium
 
-  * Wild OS starts in the screen mode that wildos-branding chooses for a
+  * Loomra OS starts in the screen mode that wildos-branding chooses for a
     screen the firmware would stretch.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
 
 wildos-base (0.1.24) trixie; urgency=medium
 
   * The EFI partition is mounted with nofail, so a PC whose EFI partition got
     a new ID (a Windows partition app, a firmware update) still starts.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:06:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:06:15 +0000
 
 wildos-base (0.1.23) trixie; urgency=medium
 
@@ -89,28 +89,28 @@ wildos-base (0.1.23) trixie; urgency=medium
   * Huge pages only for apps that ask for them, and for everything in the
     Best performance power mode, so less memory is in use.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 10:09:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 10:09:11 +0000
 
 wildos-base (0.1.22) trixie; urgency=medium
 
   * The start-up menu passes on whether Num Lock should be on at the disk
     unlock prompt.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 11:40:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 11:40:46 +0000
 
 wildos-base (0.1.21) trixie; urgency=medium
 
   * ThinkPad T460s laptops wake from sleep: the IOMMU, which this model's
     firmware can't bring back after deep sleep, is off on them.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 09:56:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 09:56:24 +0000
 
 wildos-base (0.1.20) trixie; urgency=medium
 
-  * Brave's repository is set up with Wild OS's own copy of its key, so
+  * Brave's repository is set up with Loomra OS's own copy of its key, so
     Brave gets its updates and can be installed again after removing it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 21:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 21:40:00 +0000
 
 wildos-base (0.1.19) trixie; urgency=medium
 
@@ -118,7 +118,7 @@ wildos-base (0.1.19) trixie; urgency=medium
     protection. It was switched off on them, which crashed some apps and
     slowed video.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 13:54:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 13:54:37 +0000
 
 wildos-base (0.1.18) trixie; urgency=medium
 
@@ -126,7 +126,7 @@ wildos-base (0.1.18) trixie; urgency=medium
     branch, the only version that builds for this kernel (see Settings >
     Network and internet).
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 16:30:00 +0000
 
 wildos-base (0.1.17) trixie; urgency=medium
 
@@ -134,34 +134,34 @@ wildos-base (0.1.17) trixie; urgency=medium
     processors where Linux used to switch half of them off. Settings >
     System > Power and battery still turns them off. From the next restart.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 12:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 12:30:00 +0000
 
 wildos-base (0.1.16) trixie; urgency=medium
 
   * The start-up menu has an entry for the start-up manager, which Space
     held while the PC starts picks.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 16:00:00 +0000
 
 wildos-base (0.1.15) trixie; urgency=medium
 
-  * The Store can offer Wild OS apps that do not come with Wild OS, such
+  * The Store can offer Loomra OS apps that do not come with Loomra OS, such
     as Ganger. Nothing is installed until you choose it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 14:00:00 +0000
 
 wildos-base (0.1.14) trixie; urgency=medium
 
   * NVIDIA's driver downloads straight from Debian, not through Tor.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 18:30:00 +0000
 
 wildos-base (0.1.13) trixie; urgency=medium
 
   * No firmware messages on the start-up screen: only emergencies reach
     the screen during start-up. Every message is still in the journal.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 17:30:00 +0000
 
 wildos-base (0.1.12) trixie; urgency=medium
 
@@ -169,7 +169,7 @@ wildos-base (0.1.12) trixie; urgency=medium
     setting that keeps file systems from pausing moved off the kernel's
     command line into systemd's own settings.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
 
 wildos-base (0.1.11) trixie; urgency=medium
 
@@ -178,7 +178,7 @@ wildos-base (0.1.11) trixie; urgency=medium
     the LVM check, the virtual machine shared folder and the live mode
     AppArmor fix only run where they have something to do.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 12:00:00 +0000
 
 wildos-base (0.1.10) trixie; urgency=medium
 
@@ -187,7 +187,7 @@ wildos-base (0.1.10) trixie; urgency=medium
     default, so no time server sees this computer's address unless one is
     chosen. Only one of the two ever runs.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 09:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 09:00:00 +0000
 
 wildos-base (0.1.9) trixie; urgency=medium
 
@@ -199,14 +199,14 @@ wildos-base (0.1.9) trixie; urgency=medium
     mode, share folders or install anything for the whole PC. Turning it
     off removes the account.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
 
 wildos-base (0.1.8) trixie; urgency=medium
 
-  * Wild OS calls this release 0.1 Beta 2, and its support and problem
+  * Loomra OS calls this release 2.0, and its support and problem
     report links go to the right place on GitHub.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:53:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:53:57 +0000
 
 wildos-base (0.1.7) trixie; urgency=medium
 
@@ -215,27 +215,27 @@ wildos-base (0.1.7) trixie; urgency=medium
     and saving many files slower. Processors with the flaw still get it,
     and Extra processor protection, Strict and Maximum still force it.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:17:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:17:55 +0000
 
 wildos-base (0.1.6) trixie; urgency=medium
 
   * On a PC that also starts Windows (the installer wrote its start-up
     menu entry), the hardware clock is kept in local time as Windows keeps
     it, so the clock no longer starts hours off after using Windows and
-    Windows' clock is no longer put off by Wild OS. Done once, at the next
+    Windows' clock is no longer put off by Loomra OS. Done once, at the next
     start-up.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:45:00 +0000
 
 wildos-base (0.1.5) trixie; urgency=medium
 
   * Linux 7.2 and Mesa 26.1: newer kernel and graphics, for speed, newer
     hardware and games. The previous kernel stays in the start-up menu.
   * NVIDIA's driver gets the version that builds for Linux 7.2.
-  * "Wild OS (previous version)" in the start-up menu starts the last
+  * "Loomra OS (previous version)" in the start-up menu starts the last
     kernel that reached the desktop.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:47:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:47:33 +0000
 
 wildos-base (0.1.4) trixie; urgency=medium
 
@@ -247,7 +247,7 @@ wildos-base (0.1.4) trixie; urgency=medium
     encryption works without an extra queue.
   * The start-up image unpacks faster.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 17:15:00 +0000
 
 wildos-base (0.1.3) trixie; urgency=medium
 
@@ -257,24 +257,24 @@ wildos-base (0.1.3) trixie; urgency=medium
     Settings, and Strict and Maximum, keep the full set. Takes effect
     after a restart.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:30:00 +0000
 
 wildos-base (0.1.2) trixie; urgency=medium
 
   * A Btrfs system starts from its @ subvolume, and the safe graphics
     entry takes start-up recovery's safe mode.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
 
 wildos-base (0.1.1) trixie; urgency=medium
 
   * Settings and the rest of the system call this release 0.1 Alpha 2,
     not 0.1 (Alpha).
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 12:00:00 +0000
 
 wildos-base (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 06 Nov 2026 12:00:00 +0000

@@ -244,7 +244,7 @@
         },
         {
             "key": "epic-games",
-            "advice": "Wild OS recommends getting the Epic Games Launcher straight from Epic. The Flathub version isn't made by Epic and runs in a sandbox, which can stop games finding their install folder and stops games with anti-cheat, such as Fortnite, from starting. Download it from Epic's site and open it.",
+            "advice": "Loomra OS recommends getting the Epic Games Launcher straight from Epic. The Flathub version isn't made by Epic and runs in a sandbox, which can stop games finding their install folder and stops games with anti-cheat, such as Fortnite, from starting. Download it from Epic's site and open it.",
             "adviceLink": "https://launcher.epicgames.com/",
             "adviceLinkText": "Get the Epic Games Launcher from Epic",
             "vendorOnly": true,
@@ -266,7 +266,7 @@
         },
         {
             "key": "steam",
-            "advice": "Wild OS recommends Valve's own Steam. This Flathub version runs games in a sandbox, which can stop controllers, overlays and games with anti-cheat from working. Uninstall it, and Get installs Valve's.",
+            "advice": "Loomra OS recommends Valve's own Steam. This Flathub version runs games in a sandbox, which can stop controllers, overlays and games with anti-cheat from working. Uninstall it, and Get installs Valve's.",
             "installer": "steam",
             "ids": [
                 "com.valvesoftware.Steam",
@@ -293,7 +293,7 @@
             "chip": "Plays Windows games",
             "swapTitle": "Your Steam library comes with you",
             "swapText": "Sign in and most of your Windows games install and play as they did before.",
-            "description": "Steam on Wild OS runs most Windows games through Proton, which is built in. Sign in and your library is there, with saves synced through Steam Cloud.",
+            "description": "Steam on Loomra OS runs most Windows games through Proton, which is built in. Sign in and your library is there, with saves synced through Steam Cloud.",
             "icon": "steam"
         },
         {

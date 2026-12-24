@@ -68,8 +68,8 @@
             <translation>Thông số thiết bị</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Thông số Wild OS</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Thông số Loomra OS</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>Phiên bản %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS miễn phí và mã nguồn mở. Bạn được tự do sử dụng, chia sẻ và thay đổi theo các điều khoản giấy phép của nó.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS miễn phí và mã nguồn mở. Bạn được tự do sử dụng, chia sẻ và thay đổi theo các điều khoản giấy phép của nó.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>Nhận trợ giúp</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Hướng dẫn dùng và sửa lỗi Wild OS tại help.wildos.io</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>Hướng dẫn dùng và sửa lỗi Loomra OS tại help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>Cho chúng tôi biết điều gì không ổn để có thể sửa</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Trang web Wild OS</translation>
+            <source>Loomra OS website</source>
+            <translation>Trang web Loomra OS</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS không thể lưu con trỏ. Hãy kiểm tra ổ đĩa còn dung lượng trống.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS không thể lưu con trỏ. Hãy kiểm tra ổ đĩa còn dung lượng trống.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Tệp đó không phải con trỏ mà Wild OS dùng được.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Tệp đó không phải con trỏ mà Loomra OS dùng được.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>Chữ nổi hơn trên nền kính</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>Nền đặc và chữ sáng hơn trên thanh tác vụ, Bắt đầu, bảng bật lên và các ứng dụng Wild OS</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>Nền đặc và chữ sáng hơn trên thanh tác vụ, Bắt đầu, bảng bật lên và các ứng dụng Loomra OS</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>Đặt lại bảo vệ nâng cao?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>Mọi thứ trên trang này trở về như khi Wild OS được cung cấp, và những gì bạn đã thay đổi ở đây sẽ bị quên. Chế độ bảo vệ Nghiêm ngặt và Tối đa bật lại các tùy chọn của chúng.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>Mọi thứ trên trang này trở về như khi Loomra OS được cung cấp, và những gì bạn đã thay đổi ở đây sẽ bị quên. Chế độ bảo vệ Nghiêm ngặt và Tối đa bật lại các tùy chọn của chúng.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>PC chưa khởi động lại</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS được cài ở chế độ BIOS cũ (legacy BIOS), không có Secure Boot. Bản thân PC có hỗ trợ.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS được cài ở chế độ BIOS cũ (legacy BIOS), không có Secure Boot. Bản thân PC có hỗ trợ.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>Bộ xử lý này ra đời trước khi có IOMMU. Chỉ bộ xử lý mới hơn mới có.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Wild OS để tắt trên PC này, vì mẫu máy này không thức dậy từ chế độ ngủ khi bật nó.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Loomra OS để tắt trên PC này, vì mẫu máy này không thức dậy từ chế độ ngủ khi bật nó.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1497,8 +1497,8 @@
             <translation>PC này không chạy được trò chơi dùng Easy Anti-Cheat</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>Cần cài lại Wild OS để chạy các trò chơi này</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>Cần cài lại Loomra OS để chạy các trò chơi này</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1509,16 +1509,16 @@
             <translation>Cả năm mục kiểm tra đều đạt. Không cần làm gì thêm.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>Một màn hình xanh hiện ra khi khởi động. Chọn Enroll MOK và nhập mã của bạn. Sau đó Wild OS khởi động như bình thường.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>Một màn hình xanh hiện ra khi khởi động. Chọn Enroll MOK và nhập mã của bạn. Sau đó Loomra OS khởi động như bình thường.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>PC thiếu phần cứng mà các trò chơi này cần. Không cài đặt nào thay đổi được điều đó.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>PC của bạn đủ khả năng. Wild OS được cài theo cách cũ, gọi là legacy BIOS, và cách đó không có Secure Boot.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>PC của bạn đủ khả năng. Loomra OS được cài theo cách cũ, gọi là legacy BIOS, và cách đó không có Secure Boot.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1561,20 +1561,20 @@
             <translation>Trong cài đặt firmware của PC, đặt chế độ khởi động thành %1 và tắt %2 hoặc %3.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>Cài lại Wild OS từ USB, rồi quay lại trang này.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>Cài lại Loomra OS từ USB, rồi quay lại trang này.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Không phần nào khác của Wild OS cần điều này. Nó chỉ dành cho các trò chơi này.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Không phần nào khác của Loomra OS cần điều này. Nó chỉ dành cho các trò chơi này.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>Mở Sao lưu</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>Đây là quy định của phần mềm chống gian lận, không phải của Wild OS. Mọi thứ khác vẫn hoạt động bình thường, các trò chơi dùng phần mềm chống gian lận khác hoặc không dùng cũng vậy.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>Đây là quy định của phần mềm chống gian lận, không phải của Loomra OS. Mọi thứ khác vẫn hoạt động bình thường, các trò chơi dùng phần mềm chống gian lận khác hoặc không dùng cũng vậy.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1629,16 +1629,16 @@
             <translation>Kiểm tra</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS kiểm tra lại và cho bạn biết các trò chơi sẽ chạy được.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS kiểm tra lại và cho bạn biết các trò chơi sẽ chạy được.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Wild OS làm các việc này theo thứ tự giữ cho màn hình của bạn vẫn hoạt động. Có hai lần khởi động lại, và sau mỗi lần bạn sẽ được đưa về đây.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Loomra OS làm các việc này theo thứ tự giữ cho màn hình của bạn vẫn hoạt động. Có hai lần khởi động lại, và sau mỗi lần bạn sẽ được đưa về đây.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Wild OS làm việc này theo thứ tự giữ cho màn hình của bạn vẫn hoạt động. Có một lần khởi động lại, và sau đó bạn sẽ được đưa về đây.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Loomra OS làm việc này theo thứ tự giữ cho màn hình của bạn vẫn hoạt động. Có một lần khởi động lại, và sau đó bạn sẽ được đưa về đây.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1669,12 +1669,12 @@
             <translation>Màn hình xanh</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Secure Boot chỉ tải các trình điều khiển mà nó tin cậy. Wild OS có thể ký trình điều khiển NVIDIA bằng một khóa tạo riêng cho PC này.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Secure Boot chỉ tải các trình điều khiển mà nó tin cậy. Loomra OS có thể ký trình điều khiển NVIDIA bằng một khóa tạo riêng cho PC này.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Secure Boot chỉ tải các trình điều khiển mà nó tin cậy. Wild OS có thể ký các trình điều khiển được dựng trên PC này bằng một khóa tạo riêng cho nó.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Secure Boot chỉ tải các trình điều khiển mà nó tin cậy. Loomra OS có thể ký các trình điều khiển được dựng trên PC này bằng một khóa tạo riêng cho nó.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1717,8 +1717,8 @@
             <translation>Hãy ghi lại hoặc chụp ảnh. Bạn sẽ nhập nó trên màn hình xanh, nơi không hiện gì khi bạn gõ.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>Mã chỉ dùng được một lần. Sau khi khởi động lại, Wild OS sẽ quên nó.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>Mã chỉ dùng được một lần. Sau khi khởi động lại, Loomra OS sẽ quên nó.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1753,32 +1753,32 @@
             <translation>Nhập mã của bạn, %1, và nhấn Enter. Không hiện gì khi bạn gõ.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>Chọn %1. Sau đó Wild OS khởi động như bình thường.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>Chọn %1. Sau đó Loomra OS khởi động như bình thường.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>Dùng các phím mũi tên và Enter. Chuột không hoạt động ở đó. Hãy chụp ảnh trang này trước.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>Nếu bạn lỡ, không có gì hỏng cả. Wild OS khởi động bình thường và bạn có thể thử lại từ đây.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>Nếu bạn lỡ, không có gì hỏng cả. Loomra OS khởi động bình thường và bạn có thể thử lại từ đây.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>Khởi động lại sau</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>PC này có chip TPM 2.0, nhưng nó đang bị tắt trong firmware, tức màn hình cài đặt xuất hiện trước Wild OS. Wild OS có thể khởi động lại thẳng vào đó.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>PC này có chip TPM 2.0, nhưng nó đang bị tắt trong firmware, tức màn hình cài đặt xuất hiện trước Loomra OS. Loomra OS có thể khởi động lại thẳng vào đó.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU là một công tắc trong firmware của PC, tức màn hình cài đặt xuất hiện trước Wild OS. Wild OS có thể khởi động lại thẳng vào đó.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU là một công tắc trong firmware của PC, tức màn hình cài đặt xuất hiện trước Loomra OS. Loomra OS có thể khởi động lại thẳng vào đó.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Secure Boot là một công tắc trong firmware của PC, tức màn hình cài đặt xuất hiện trước Wild OS. Wild OS có thể khởi động lại thẳng vào đó.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Secure Boot là một công tắc trong firmware của PC, tức màn hình cài đặt xuất hiện trước Loomra OS. Loomra OS có thể khởi động lại thẳng vào đó.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1909,8 +1909,8 @@
             <translation>Khởi động lại vào cài đặt firmware</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>Các trình điều khiển này chưa được ký, và không đi kèm Wild OS. Trò chơi dùng Easy Anti-Cheat sẽ không chạy khi bất kỳ cái nào trong số đó đang được tải.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>Các trình điều khiển này chưa được ký, và không đi kèm Loomra OS. Trò chơi dùng Easy Anti-Cheat sẽ không chạy khi bất kỳ cái nào trong số đó đang được tải.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1941,8 +1941,8 @@
             <translation>Cách gỡ bỏ</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS không thể ký các trình điều khiển này cho bạn. Hãy gỡ những cái bạn không cần, hoặc xin nhà sản xuất một bản đã ký.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS không thể ký các trình điều khiển này cho bạn. Hãy gỡ những cái bạn không cần, hoặc xin nhà sản xuất một bản đã ký.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1969,8 +1969,8 @@
             <translation>Đóng</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>Nếu bạn thấy %1 hoặc %2, cũng hãy đặt thành %3. Wild OS cần nó để khởi động.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>Nếu bạn thấy %1 hoặc %2, cũng hãy đặt thành %3. Loomra OS cần nó để khởi động.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2005,8 +2005,8 @@
             <translation>Đã thiết lập. Hãy khởi động lại PC để hoàn tất.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS ngăn các chương trình xem lẫn nhau, còn chống gian lận phải xem được trò chơi. Tùy chọn này cho phép một chương trình xem các chương trình do nó khởi chạy, giống Debian và Ubuntu.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS ngăn các chương trình xem lẫn nhau, còn chống gian lận phải xem được trò chơi. Tùy chọn này cho phép một chương trình xem các chương trình do nó khởi chạy, giống Debian và Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2017,12 +2017,12 @@
             <translation>Được cài từ Epic, cho mọi trò chơi sử dụng nó.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>Đã cài đặt, nhưng tài khoản của bạn chưa được phép dùng. Wild OS có thể xử lý việc đó.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>Đã cài đặt, nhưng tài khoản của bạn chưa được phép dùng. Loomra OS có thể xử lý việc đó.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>Trò chơi cài thành phần này từ Epic vào lần đầu khởi động. Không có nó, trò chơi sẽ dừng với một lỗi bất ngờ. Wild OS có thể cài nó ngay bây giờ.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>Trò chơi cài thành phần này từ Epic vào lần đầu khởi động. Không có nó, trò chơi sẽ dừng với một lỗi bất ngờ. Loomra OS có thể cài nó ngay bây giờ.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2041,8 +2041,8 @@
             <translation>Cài đặt khởi động</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>Wild OS thiết lập các mục này khi mọi thứ ở trên đã xong.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>Loomra OS thiết lập các mục này khi mọi thứ ở trên đã xong.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2057,24 +2057,24 @@
             <translation>Hãy khởi động lại PC để hoàn tất thiết lập.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS có thể thay đổi cài đặt này cho bạn. Cần khởi động lại.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS có thể thay đổi cài đặt này cho bạn. Cần khởi động lại.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>Một là dịch vụ riêng của Easy Anti-Cheat, Wild OS có thể cài cho bạn. Các mục còn lại ở bên dưới.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>Một là dịch vụ riêng của Easy Anti-Cheat, Loomra OS có thể cài cho bạn. Các mục còn lại ở bên dưới.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Thiếu dịch vụ riêng của Easy Anti-Cheat. Wild OS có thể cài nó cho bạn từ Epic.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Thiếu dịch vụ riêng của Easy Anti-Cheat. Loomra OS có thể cài nó cho bạn từ Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>Đã thiết lập cài đặt khởi động. Hãy khởi động lại PC để hoàn tất.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS có thể thay đổi cài đặt khởi động cho bạn. Cần khởi động lại.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS có thể thay đổi cài đặt khởi động cho bạn. Cần khởi động lại.</translation>
         </message>
     </context>
     <context>
@@ -2767,8 +2767,8 @@
             <translation>Chế độ Windows không phản hồi. Hãy khởi động lại PC, rồi thử lại.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Không gỡ được phiên bản Wild OS.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Không gỡ được phiên bản Loomra OS.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3454,16 +3454,16 @@
             <translation>Chưa có gì thay đổi. Cần mật khẩu quản trị viên để thực hiện.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS không thể thay đổi nguồn đặt đồng hồ. Hãy thử lại sau giây lát.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS không thể thay đổi nguồn đặt đồng hồ. Hãy thử lại sau giây lát.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS không thể thay đổi đồng hồ. Hãy thử lại sau giây lát.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS không thể thay đổi đồng hồ. Hãy thử lại sau giây lát.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>Đó không phải ngày giờ mà Wild OS đặt được.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>Đó không phải ngày giờ mà Loomra OS đặt được.</translation>
         </message>
     </context>
     <context>
@@ -3625,8 +3625,8 @@
             <translation>Đặt thời gian tự động</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Wild OS giữ đồng hồ chính xác bằng cách hỏi nhiều trang qua Tor, nên không trang nào thấy địa chỉ của bạn</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Loomra OS giữ đồng hồ chính xác bằng cách hỏi nhiều trang qua Tor, nên không trang nào thấy địa chỉ của bạn</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4085,8 +4085,8 @@
             <translation>Cho phép</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Wild OS chưa có trình điều khiển cho đầu đọc này.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Loomra OS chưa có trình điều khiển cho đầu đọc này.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4453,8 +4453,8 @@
             <translation>Lý do đã tắt</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS giữ trình điều khiển của nó, %1, ở trạng thái tắt: hiếm khi cần đến và từng bị dùng để tấn công PC.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS giữ trình điều khiển của nó, %1, ở trạng thái tắt: hiếm khi cần đến và từng bị dùng để tấn công PC.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4481,12 +4481,12 @@
             <translation>Không có trình điều khiển nào chạy nó.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS không có trình điều khiển cho nó, nên màn hình dùng trình điều khiển thay thế cơ bản.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS không có trình điều khiển cho nó, nên màn hình dùng trình điều khiển thay thế cơ bản.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS chưa có trình điều khiển cho nó.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS chưa có trình điều khiển cho nó.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4509,8 +4509,8 @@
             <translation>Trình điều khiển đã được cài đặt và sẽ chạy sau khi khởi động lại.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux không có trình điều khiển cho thiết bị này. Wild OS có thể tải xuống một trình điều khiển, kèm phần mềm camera của chính Apple.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux không có trình điều khiển cho thiết bị này. Loomra OS có thể tải xuống một trình điều khiển, kèm phần mềm camera của chính Apple.</translation>
         </message>
     </context>
     <context>
@@ -4783,8 +4783,8 @@
             <translation>Không có cài đặt màn hình</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS không thể đọc thông tin màn hình từ dịch vụ hiển thị.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS không thể đọc thông tin màn hình từ dịch vụ hiển thị.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4937,8 +4937,8 @@
             <translation>Kiểu</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>Thẻ nằm trên một tấm nền như phần còn lại của Wild OS; tiện ích trần nằm thẳng trên hình nền</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>Thẻ nằm trên một tấm nền như phần còn lại của Loomra OS; tiện ích trần nằm thẳng trên hình nền</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4965,8 +4965,8 @@
             <translation>Cửa sổ dừng ở tiện ích</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>Số đo lấy từ PC này và các ứng dụng riêng của Wild OS. Chỉ Thời tiết kết nối mạng, để lấy dự báo cho nơi bạn nhập.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>Số đo lấy từ PC này và các ứng dụng riêng của Loomra OS. Chỉ Thời tiết kết nối mạng, để lấy dự báo cho nơi bạn nhập.</translation>
         </message>
     </context>
     <context>
@@ -5015,8 +5015,8 @@
             <translation>Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot đang bật, nên máy Mac của bạn cần tin cậy khóa đã ký trình điều khiển camera. Khi khởi động lại, một màn hình xanh xuất hiện trước Wild OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot đang bật, nên máy Mac của bạn cần tin cậy khóa đã ký trình điều khiển camera. Khi khởi động lại, một màn hình xanh xuất hiện trước Loomra OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5108,12 +5108,12 @@
             <translation>Có thứ khác đang dùng đầu đọc dấu vân tay. Hãy thử lại sau giây lát.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>Wild OS cần mật khẩu của bạn để xóa dấu vân tay.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>Loomra OS cần mật khẩu của bạn để xóa dấu vân tay.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>Wild OS cần mật khẩu của bạn để thêm dấu vân tay.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>Loomra OS cần mật khẩu của bạn để thêm dấu vân tay.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5136,8 +5136,8 @@
             <translation>Mật khẩu không đúng.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS không thể kiểm tra mật khẩu của bạn. Hãy thử lại.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS không thể kiểm tra mật khẩu của bạn. Hãy thử lại.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5164,16 +5164,16 @@
             <translation>Cần mật khẩu quản trị viên để thay đổi điều này.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS không thể thực hiện thay đổi.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS không thể thực hiện thay đổi.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>Đầu đọc này vẫn giữ một khóa từ Windows Hello, nên Wild OS không dùng được. Wild OS không bao giờ thay đổi khóa đó, vì một sai sót sẽ làm hỏng đầu đọc vĩnh viễn. Nếu Windows vẫn còn trên PC này, có thể chuyển khóa sang: xem help.wildos.io/security/fingerprint-dell-xps/. Cho đến lúc đó, hãy đăng nhập bằng mật khẩu.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>Đầu đọc này vẫn giữ một khóa từ Windows Hello, nên Loomra OS không dùng được. Loomra OS không bao giờ thay đổi khóa đó, vì một sai sót sẽ làm hỏng đầu đọc vĩnh viễn. Nếu Windows vẫn còn trên PC này, có thể chuyển khóa sang: xem help.wildos.io/security/fingerprint-dell-xps/. Cho đến lúc đó, hãy đăng nhập bằng mật khẩu.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Wild OS không kiểm tra được những ngón tay nào đã được thiết lập. Hãy thử lại.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Loomra OS không kiểm tra được những ngón tay nào đã được thiết lập. Hãy thử lại.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5859,8 +5859,8 @@
             <translation>Chế độ Windows</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>Chỉ giao tiếp với PC này và không bao giờ với mạng của bạn. Do Wild OS quản lý.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>Chỉ giao tiếp với PC này và không bao giờ với mạng của bạn. Do Loomra OS quản lý.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5944,8 +5944,8 @@
             <translation>Phông chữ</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Mặc định của Wild OS</translation>
+            <source>Loomra OS default</source>
+            <translation>Mặc định của Loomra OS</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5964,8 +5964,8 @@
             <translation>Hủy</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Menu, cửa sổ và văn bản trong Wild OS và các ứng dụng khác của bạn dùng phông chữ này. Cỡ chữ vẫn giữ nguyên.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menu, cửa sổ và văn bản trong Loomra OS và các ứng dụng khác của bạn dùng phông chữ này. Cỡ chữ vẫn giữ nguyên.</translation>
         </message>
     </context>
     <context>
@@ -6126,12 +6126,12 @@
             <translation>Làm chữ lớn hơn trong mọi ứng dụng</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Đặt lại về mặc định của Wild OS</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Đặt lại về mặc định của Loomra OS</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Quay lại %1, phông chữ dùng để thiết kế Wild OS</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Quay lại %1, phông chữ dùng để thiết kế Loomra OS</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6575,8 +6575,8 @@
             <translation>Khi dung lượng trống của ổ đĩa dưới 10%, các mục được chọn sẽ bị xóa. Bạn sẽ được cho biết những gì đã xóa.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>Wild OS không có registry để dọn và không cần chống phân mảnh. Trang này chỉ nhằm lấy lại dung lượng.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>Loomra OS không có registry để dọn và không cần chống phân mảnh. Trang này chỉ nhằm lấy lại dung lượng.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7158,8 +7158,8 @@
             <translation>Trình điều khiển của NVIDIA không khởi động được trên PC này</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>Màn hình nền không bao giờ xuất hiện với nó, nên Wild OS đã khôi phục trình điều khiển mã nguồn mở. Những gì PC đã làm lúc đó được lưu trong /var/log/wildos/graphics-driver.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>Màn hình nền không bao giờ xuất hiện với nó, nên Loomra OS đã khôi phục trình điều khiển mã nguồn mở. Những gì PC đã làm lúc đó được lưu trong /var/log/wildos/graphics-driver.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7182,8 +7182,8 @@
             <translation>Trình điều khiển mã nguồn mở (tích hợp sẵn)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Đi kèm Wild OS và dùng được với mọi card NVIDIA. Tốt cho việc hằng ngày, chậm hơn trong game và 3D.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Đi kèm Loomra OS và dùng được với mọi card NVIDIA. Tốt cho việc hằng ngày, chậm hơn trong game và 3D.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7194,20 +7194,20 @@
             <translation>Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển của NVIDIA. Khi khởi động lại, một màn hình xanh xuất hiện trước Wild OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển của NVIDIA. Khi khởi động lại, một màn hình xanh xuất hiện trước Loomra OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>Không có gì hiện trên màn hình khi bạn nhập. Nếu màn hình xanh trôi qua, Wild OS khởi động với đồ họa cơ bản cho đến khi khóa được đăng ký. Hãy cài lại từ đây để nhận mã mới.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>Không có gì hiện trên màn hình khi bạn nhập. Nếu màn hình xanh trôi qua, Loomra OS khởi động với đồ họa cơ bản cho đến khi khóa được đăng ký. Hãy cài lại từ đây để nhận mã mới.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>Khởi động lại để hoàn tất</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>Khởi động lại ngay: các ứng dụng có thể không mở được cho đến khi bạn làm vậy. Nếu màn hình nền không xuất hiện với trình điều khiển của NVIDIA, hãy để PC bật. Wild OS sẽ khôi phục trình điều khiển mã nguồn mở và tự khởi động lại trong vài phút.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>Khởi động lại ngay: các ứng dụng có thể không mở được cho đến khi bạn làm vậy. Nếu màn hình nền không xuất hiện với trình điều khiển của NVIDIA, hãy để PC bật. Loomra OS sẽ khôi phục trình điều khiển mã nguồn mở và tự khởi động lại trong vài phút.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7286,16 +7286,16 @@
             <translation>Đề xuất</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>Đang dùng. Phiên bản 550 do Debian cung cấp, Wild OS không còn đề xuất cho card này: bản này nhiều lỗi hơn, nhất là với VSync. Khi tắt VSync, trò chơi có thể bị nhấp nháy và xé hình, còn các trò chơi chạy qua Xwayland, như Minecraft Java Edition, có thể bị treo ở chế độ toàn màn hình. Bản của chính NVIDIA ở trên khắc phục được điều này.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>Đang dùng. Phiên bản 550 do Debian cung cấp, Loomra OS không còn đề xuất cho card này: bản này nhiều lỗi hơn, nhất là với VSync. Khi tắt VSync, trò chơi có thể bị nhấp nháy và xé hình, còn các trò chơi chạy qua Xwayland, như Minecraft Java Edition, có thể bị treo ở chế độ toàn màn hình. Bản của chính NVIDIA ở trên khắc phục được điều này.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>Nhanh hơn trình điều khiển mã nguồn mở trong trò chơi và đồ họa 3D. Phiên bản 550 do Debian cung cấp, là trình điều khiển NVIDIA duy nhất có cho card này. Bản này nhiều lỗi hơn bản của chính NVIDIA, nhất là với VSync: khi tắt VSync, trò chơi có thể bị nhấp nháy và xé hình, còn các trò chơi chạy qua Xwayland, như Minecraft Java Edition, có thể bị treo ở chế độ toàn màn hình. Bật VSync trong cài đặt của trò chơi sẽ tránh được phần lớn sự cố này.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Không phiên bản nào mà Wild OS cung cấp hỗ trợ card này, nên card không thể dùng trình điều khiển này.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Không phiên bản nào mà Loomra OS cung cấp hỗ trợ card này, nên card không thể dùng trình điều khiển này.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7310,15 +7310,15 @@
             <translation>Cài đặt trình điều khiển NVIDIA của Debian</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>Trình điều khiển của NVIDIA, tải trực tiếp từ NVIDIA. Chọn phiên bản bên dưới: chỉ liệt kê những phiên bản hỗ trợ card này. Các bản cập nhật trong phiên bản đó đi kèm với bản cập nhật của Wild OS.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>Trình điều khiển của NVIDIA, tải trực tiếp từ NVIDIA. Chọn phiên bản bên dưới: chỉ liệt kê những phiên bản hỗ trợ card này. Các bản cập nhật trong phiên bản đó đi kèm với bản cập nhật của Loomra OS.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>Thành phần của Wild OS lưu lịch sử chưa được cài đặt.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>Thành phần của Loomra OS lưu lịch sử chưa được cài đặt.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7337,8 +7337,8 @@
             <translation>Không thể đọc %1 lúc này.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>Thành phần của Wild OS lưu danh sách này không phản hồi.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>Thành phần của Loomra OS lưu danh sách này không phản hồi.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7352,8 +7352,8 @@
             <translation>Đã xảy ra chuyện gì</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS đã làm gì</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS đã làm gì</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7463,8 +7463,8 @@
             <translation>Camera và micrô</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Lịch sử Wild OS: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Lịch sử Loomra OS: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7714,8 +7714,8 @@
             <translation>Không cần làm gì, trừ khi nó cứ lặp lại. Nếu vậy, hãy gửi báo cáo để được sửa.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>Một thành phần của Wild OS đã dừng đột ngột</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>Một thành phần của Loomra OS đã dừng đột ngột</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8154,12 +8154,12 @@
             <translation>Một điểm khôi phục đã được lưu</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS có thể quay lại điểm này.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS có thể quay lại điểm này.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>Một bản sao các tệp riêng của Wild OS đã được lưu lúc %1, để PC này có thể quay về trạng thái lúc đó.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>Một bản sao các tệp riêng của Loomra OS đã được lưu lúc %1, để PC này có thể quay về trạng thái lúc đó.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8258,8 +8258,8 @@
             <translation>%1 từ %2.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>Dưới 10% ổ đĩa còn trống lúc %1, nên Wild OS đã xóa các mục được chọn trong Giải phóng dung lượng.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>Dưới 10% ổ đĩa còn trống lúc %1, nên Loomra OS đã xóa các mục được chọn trong Giải phóng dung lượng.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8468,8 +8468,8 @@
             <translation>Đã khởi động.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>Đã mở khóa ổ đĩa bằng mật khẩu của bạn và khởi động Wild OS.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>Đã mở khóa ổ đĩa bằng mật khẩu của bạn và khởi động Loomra OS.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8496,8 +8496,8 @@
             <translation>có người đã đăng nhập</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>bởi Wild OS hoặc quản trị viên</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>bởi Loomra OS hoặc quản trị viên</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8560,16 +8560,16 @@
             <translation>Máy mất điện hoặc ngừng phản hồi.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Thứ cuối cùng Wild OS ghi lại là %1. Sau đó máy dừng mà không tắt đúng cách, khi đang ngủ: pin hết, nguồn bị ngắt, nút nguồn bị giữ hoặc máy ngừng phản hồi.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Thứ cuối cùng Loomra OS ghi lại là %1. Sau đó máy dừng mà không tắt đúng cách, khi đang ngủ: pin hết, nguồn bị ngắt, nút nguồn bị giữ hoặc máy ngừng phản hồi.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Thứ cuối cùng Wild OS ghi lại là %1. Sau đó máy dừng mà không tắt đúng cách, với nắp máy đóng từ %2: pin hết, nguồn bị ngắt, nút nguồn bị giữ hoặc máy ngừng phản hồi.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Thứ cuối cùng Loomra OS ghi lại là %1. Sau đó máy dừng mà không tắt đúng cách, với nắp máy đóng từ %2: pin hết, nguồn bị ngắt, nút nguồn bị giữ hoặc máy ngừng phản hồi.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Thứ cuối cùng Wild OS ghi lại là %1. Sau đó máy dừng mà không tắt đúng cách: pin hết, nguồn bị ngắt, nút nguồn bị giữ hoặc máy ngừng phản hồi.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Thứ cuối cùng Loomra OS ghi lại là %1. Sau đó máy dừng mà không tắt đúng cách: pin hết, nguồn bị ngắt, nút nguồn bị giữ hoặc máy ngừng phản hồi.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8596,8 +8596,8 @@
             <translation>ai đó</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>khi Wild OS yêu cầu</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>khi Loomra OS yêu cầu</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8720,8 +8720,8 @@
             <translation>Không có ghi nhận nào về lý do.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1 đã yêu cầu Wild OS không làm vậy, trong lúc nó hoạt động.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1 đã yêu cầu Loomra OS không làm vậy, trong lúc nó hoạt động.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8740,8 +8740,8 @@
             <translation>Một màn hình khác đã được kết nối, và khi đó đóng nắp máy được đặt là không làm gì.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>Đóng nắp máy được đặt là tắt máy, và máy đã bắt đầu tắt: Wild OS bắt đầu đăng xuất. Một ứng dụng đang mở đã giữ lại, thường là hỏi có lưu công việc không, và không ai trả lời được khi nắp máy đóng. Khi ứng dụng đã hỏi, việc tắt máy bị hủy, nên PC vẫn bật cho đến khi được tắt theo cách khác.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>Đóng nắp máy được đặt là tắt máy, và máy đã bắt đầu tắt: Loomra OS bắt đầu đăng xuất. Một ứng dụng đang mở đã giữ lại, thường là hỏi có lưu công việc không, và không ai trả lời được khi nắp máy đóng. Khi ứng dụng đã hỏi, việc tắt máy bị hủy, nên PC vẫn bật cho đến khi được tắt theo cách khác.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9114,8 +9114,8 @@
             <translation>%1 lúc %2.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>Bởi Wild OS.</translation>
+            <source>By Loomra OS.</source>
+            <translation>Bởi Loomra OS.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9142,20 +9142,20 @@
             <translation>Việc quay lại điểm khôi phục %1 đã được thiết lập lúc %2, sẽ xảy ra ở lần khởi động tiếp theo.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Các tệp riêng của Wild OS đã quay lại điểm khôi phục %1 (%2) lúc %3, từ khôi phục khởi động.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Các tệp riêng của Loomra OS đã quay lại điểm khôi phục %1 (%2) lúc %3, từ khôi phục khởi động.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Các tệp riêng của Wild OS đã quay lại điểm khôi phục %1 (%2) lúc %3.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Các tệp riêng của Loomra OS đã quay lại điểm khôi phục %1 (%2) lúc %3.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Các tệp riêng của Wild OS đã quay lại điểm khôi phục %1 lúc %2, từ khôi phục khởi động.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Các tệp riêng của Loomra OS đã quay lại điểm khôi phục %1 lúc %2, từ khôi phục khởi động.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Các tệp riêng của Wild OS đã quay lại điểm khôi phục %1 lúc %2.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Các tệp riêng của Loomra OS đã quay lại điểm khôi phục %1 lúc %2.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9194,24 +9194,24 @@
             <translation>Để hoàn tác, hãy quay lại "Trước khi quay lại phiên bản trước" trong Hệ thống &gt; Khôi phục.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Wild OS đã được đặt lại</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Loomra OS đã được đặt lại</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>Giữ tệp của bạn. Một điểm khôi phục đã được lưu trước.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Đặt lại Wild OS bắt đầu lúc %1, từ khôi phục khởi động, giữ tệp của bạn.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Đặt lại Loomra OS bắt đầu lúc %1, từ khôi phục khởi động, giữ tệp của bạn.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>Đã lưu một điểm khôi phục, rồi đưa các tệp riêng của Wild OS về bản sao lưu trên PC này. Tệp và tài khoản của bạn được giữ lại.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>Đã lưu một điểm khôi phục, rồi đưa các tệp riêng của Loomra OS về bản sao lưu trên PC này. Tệp và tài khoản của bạn được giữ lại.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>Hãy cài lại các ứng dụng bạn cần từ Store. Nếu có gì không ổn, hãy quay lại "Trước khi đặt lại Wild OS" trong Hệ thống &gt; Khôi phục.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>Hãy cài lại các ứng dụng bạn cần từ Store. Nếu có gì không ổn, hãy quay lại "Trước khi đặt lại Loomra OS" trong Hệ thống &gt; Khôi phục.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9234,8 +9234,8 @@
             <translation>Đã xảy ra chuyện gì</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS đã làm gì</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS đã làm gì</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9686,8 +9686,8 @@
             <translation>Mới cài đặt hoặc mới cập nhật</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1 là một phần của Wild OS, nên không thể gỡ cài đặt.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1 là một phần của Loomra OS, nên không thể gỡ cài đặt.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9750,8 +9750,8 @@
             <translation>Ứng dụng đã cài đặt</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Một phần của Wild OS</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Một phần của Loomra OS</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9798,8 +9798,8 @@
             <translation>Phiên bản Flathub, cài cho mọi người trên PC này</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Phiên bản Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Phiên bản Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9820,12 +9820,12 @@
             <translation>Cài đặt này không khả dụng</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS không thể mở nó. Khởi động lại Cài đặt có thể giúp ích.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS không thể mở nó. Khởi động lại Cài đặt có thể giúp ích.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>Thành phần của Wild OS cung cấp nó chưa được cài đặt trên máy tính này.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>Thành phần của Loomra OS cung cấp nó chưa được cài đặt trên máy tính này.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10281,8 +10281,8 @@
             <translation>Việc này mất khoảng một phút.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS chỉ tải kiểu gõ một lần, sau đó bạn nhấn phím Windows + Space để chuyển sang kiểu gõ này.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS chỉ tải kiểu gõ một lần, sau đó bạn nhấn phím Windows + Space để chuyển sang kiểu gõ này.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10821,8 +10821,8 @@
             <translation>Hãy liên kết một PC khác trước</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>Thư mục phản chiếu hoạt động giữa các PC chạy Wild OS được liên kết trong Thiết bị đã liên kết. PC đã liên kết sẽ hiện ở đây khi ở cùng mạng.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Thư mục phản chiếu hoạt động giữa các PC chạy Loomra OS được liên kết trong Thiết bị đã liên kết. PC đã liên kết sẽ hiện ở đây khi ở cùng mạng.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11838,8 +11838,8 @@
             <translation>Chưa nhập mật khẩu.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS không thể thay đổi. Hãy thử lại.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS không thể thay đổi. Hãy thử lại.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11866,8 +11866,8 @@
             <translation>VPN chưa được thêm</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS không thể ghi lại thông tin của nó. Hãy thử lại.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS không thể ghi lại thông tin của nó. Hãy thử lại.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12331,8 +12331,8 @@
             <translation>Những người bạn thêm sẽ xuất hiện ở đây, và trên màn hình đăng nhập.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>Bạn là người dùng chuẩn, nên Wild OS sẽ hỏi mật khẩu quản trị viên trước khi thay đổi tài khoản khác.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>Bạn là người dùng chuẩn, nên Loomra OS sẽ hỏi mật khẩu quản trị viên trước khi thay đổi tài khoản khác.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12426,8 +12426,8 @@
             <translation>Không thể mở trang này</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>Có thứ trang này cần bị thiếu hoặc hỏng. Cập nhật Wild OS thường khắc phục được. Nếu không, hãy cho chúng tôi biết bạn đang làm gì.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>Có thứ trang này cần bị thiếu hoặc hỏng. Cập nhật Loomra OS thường khắc phục được. Nếu không, hãy cho chúng tôi biết bạn đang làm gì.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12489,8 +12489,8 @@
             <translation>Thông báo</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>Cảnh báo từ ứng dụng và Wild OS, không làm phiền</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>Cảnh báo từ ứng dụng và Loomra OS, không làm phiền</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12509,8 +12509,8 @@
             <translation>Giải phóng dung lượng</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Xóa những gì Wild OS và ứng dụng của bạn không còn cần</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Xóa những gì Loomra OS và ứng dụng của bạn không còn cần</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13216,8 +13216,8 @@
             <translation>PC ở gần</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>Trên một PC Wild OS khác trong mạng này, mở Cài đặt &gt; Thiết bị đã liên kết và chọn Liên kết thiết bị. PC đó sẽ hiện ở đây. Cả hai PC cần đánh dấu mạng là Riêng tư.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Trên một PC Loomra OS khác trong mạng này, mở Cài đặt &gt; Thiết bị đã liên kết và chọn Liên kết thiết bị. PC đó sẽ hiện ở đây. Cả hai PC cần đánh dấu mạng là Riêng tư.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13553,8 +13553,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13673,12 +13673,12 @@
             <translation>Liên kết điện thoại hoặc PC khác</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>Xem thông báo, tin nhắn và cuộc gọi của điện thoại ở đây, chia sẻ bảng nhớ tạm và tệp, và dùng điện thoại làm điểm phát sóng. Liên kết một PC Wild OS khác để sao chép trên máy này và dán trên máy kia, và gửi tệp giữa hai máy. Hoạt động trực tiếp giữa hai thiết bị, không cần tài khoản.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Xem thông báo, tin nhắn và cuộc gọi của điện thoại ở đây, chia sẻ bảng nhớ tạm và tệp, và dùng điện thoại làm điểm phát sóng. Liên kết một PC Loomra OS khác để sao chép trên máy này và dán trên máy kia, và gửi tệp giữa hai máy. Hoạt động trực tiếp giữa hai thiết bị, không cần tài khoản.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Thiết bị đã liên kết đang ở giai đoạn thử nghiệm. Điện thoại cần Wild OS Mobile, còn PC cần ở trên mạng được đánh dấu Riêng tư.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Thiết bị đã liên kết đang ở giai đoạn thử nghiệm. Điện thoại cần Loomra OS Mobile, còn PC cần ở trên mạng được đánh dấu Riêng tư.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13693,8 +13693,8 @@
             <translation>Hiện bên dưới</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13767,12 +13767,12 @@
             <translation>Mật khẩu không đúng.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS không thể lưu mã PIN. Hãy thử lại sau giây lát.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS không thể lưu mã PIN. Hãy thử lại sau giây lát.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS không thể xóa mã PIN. Hãy thử lại sau giây lát.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS không thể xóa mã PIN. Hãy thử lại sau giây lát.</translation>
         </message>
     </context>
     <context>
@@ -13922,8 +13922,8 @@
             <translation>Mức pin nguy kịch</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>Dưới mức này, Wild OS hành động trước khi pin hết</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>Dưới mức này, Loomra OS hành động trước khi pin hết</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14432,12 +14432,12 @@
             <translation>Chưa cài đặt trình điều khiển</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS không tải xuống được. Hãy kiểm tra bạn đang trực tuyến, rồi thử lại.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS không tải xuống được. Hãy kiểm tra bạn đang trực tuyến, rồi thử lại.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS không tải được trình điều khiển của máy in. Hãy kiểm tra kết nối mạng rồi thử lại.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS không tải được trình điều khiển của máy in. Hãy kiểm tra kết nối mạng rồi thử lại.</translation>
         </message>
     </context>
     <context>
@@ -14619,16 +14619,16 @@
             <translation>Lấy trình điều khiển</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Wild OS chưa có trình điều khiển cho máy in này. Trình điều khiển được tải xuống từ internet.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Loomra OS chưa có trình điều khiển cho máy in này. Trình điều khiển được tải xuống từ internet.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>Lấy trình điều khiển</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>Wild OS tải trình điều khiển này về khi bạn thêm máy in</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>Loomra OS tải trình điều khiển này về khi bạn thêm máy in</translation>
         </message>
     </context>
     <context>
@@ -15430,8 +15430,8 @@
             <translation>Kiểm tra</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>Trình điều khiển riêng của NVIDIA cần khóa của Wild OS trong firmware trước khi bật Secure Boot</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>Trình điều khiển riêng của NVIDIA cần khóa của Loomra OS trong firmware trước khi bật Secure Boot</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15702,8 +15702,8 @@
             <translation>Mã hóa đĩa</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>Nền tảng cho mọi thứ khác. Ổ đĩa của bạn đã được mã hóa khi cài Wild OS.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>Nền tảng cho mọi thứ khác. Ổ đĩa của bạn đã được mã hóa khi cài Loomra OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15726,16 +15726,16 @@
             <translation>Chưa hỗ trợ mã hóa ổ đĩa tại chỗ</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Bất kỳ ai lấy PC này đều đọc được dữ liệu trên đó. Các bước tiếp theo vẫn giúp ích khi máy đang bật, và cài lại Wild OS với mã hóa được bật sẽ bảo vệ hoàn toàn.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>Bất kỳ ai lấy PC này đều đọc được dữ liệu trên đó. Các bước tiếp theo vẫn giúp ích khi máy đang bật, và cài lại Loomra OS với mã hóa được bật sẽ bảo vệ hoàn toàn.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>Trạng thái</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>Bật, cho Wild OS và mọi thứ bạn lưu</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>Bật, cho Loomra OS và mọi thứ bạn lưu</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15821,8 +15821,8 @@
             <translation>Màn hình khóa, đăng nhập bằng mật khẩu và vân tay</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>Phím khẩn cấp, tường lửa và mọi thứ khác trong Wild OS</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>Phím khẩn cấp, tường lửa và mọi thứ khác trong Loomra OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16363,8 +16363,8 @@
             <translation>Kiểm tra bạn vẫn còn khóa khôi phục</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>Cách vào lại nếu mất mọi thứ khác. Wild OS đã tạo nó khi cài đặt và hiển thị một lần. Nó không được lưu ở đâu trên PC này, nên chỉ bản của bạn là có giá trị.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>Cách vào lại nếu mất mọi thứ khác. Loomra OS đã tạo nó khi cài đặt và hiển thị một lần. Nó không được lưu ở đâu trên PC này, nên chỉ bản của bạn là có giá trị.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16439,8 +16439,8 @@
             <translation>In</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Khóa khôi phục Wild OS</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Khóa khôi phục Loomra OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16542,8 +16542,8 @@
             <translation>Bật Secure Boot</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Đảm bảo chỉ tệp khởi động của chính Wild OS mới chạy được, để không ai lặng lẽ tráo chúng khi bạn vắng mặt.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Đảm bảo chỉ tệp khởi động của chính Loomra OS mới chạy được, để không ai lặng lẽ tráo chúng khi bạn vắng mặt.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16562,16 +16562,16 @@
             <translation>Đã làm cho bạn</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Tệp khởi động Wild OS đã được ký</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Tệp khởi động Loomra OS đã được ký</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>Xong</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>Đã thêm khóa Wild OS vào danh sách firmware của PC này</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>Đã thêm khóa Loomra OS vào danh sách firmware của PC này</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16626,8 +16626,8 @@
             <translation>Ai đó thay đổi tệp khởi động khi PC khuất tầm mắt bạn, để lần tới bạn nhập mật khẩu, họ có được một bản sao</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Phần mềm độc hại ẩn bên dưới Wild OS và tải trước nó</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Phần mềm độc hại ẩn bên dưới Loomra OS và tải trước nó</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17355,12 +17355,12 @@
             <translation>Ổ đĩa đã được mã hóa. Nếu không có mật khẩu ổ đĩa, không ai đọc được tệp của bạn, kể cả khi tháo ổ ra khỏi máy tính này.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>Bạn đang chạy Wild OS từ phương tiện cài đặt, nên chưa có gì được lưu trên máy tính này. Tùy chọn mã hóa sẽ có khi bạn cài đặt.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>Bạn đang chạy Loomra OS từ phương tiện cài đặt, nên chưa có gì được lưu trên máy tính này. Tùy chọn mã hóa sẽ có khi bạn cài đặt.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Tệp của bạn chưa được mã hóa, nên bất kỳ ai có ổ đĩa của máy tính này đều có thể đọc chúng. Chỉ có thể thiết lập mã hóa khi cài đặt Wild OS: để bật, hãy sao lưu tệp và cài lại Wild OS với tùy chọn "Encrypt Wild OS" được chọn.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>Tệp của bạn chưa được mã hóa, nên bất kỳ ai có ổ đĩa của máy tính này đều có thể đọc chúng. Chỉ có thể thiết lập mã hóa khi cài đặt Loomra OS: để bật, hãy sao lưu tệp và cài lại Loomra OS với tùy chọn "Encrypt Loomra OS" được chọn.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17375,16 +17375,16 @@
             <translation>1 bản cập nhật bảo mật sẵn sàng để cài đặt. Bản cập nhật này sửa các lỗi có thể cho phép người khác xâm nhập vào máy tính này.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS chưa kiểm tra bản cập nhật, nên chưa biết có bản nào đang chờ hay không.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS chưa kiểm tra bản cập nhật, nên chưa biết có bản nào đang chờ hay không.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS không kiểm tra được bản cập nhật trong hơn một tuần, nên chưa biết có bản nào đang chờ hay không.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS không kiểm tra được bản cập nhật trong hơn một tuần, nên chưa biết có bản nào đang chờ hay không.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>Bản cập nhật sẽ được cài đặt khi Wild OS có trên máy tính này.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>Bản cập nhật sẽ được cài đặt khi Loomra OS có trên máy tính này.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17411,16 +17411,16 @@
             <translation>Mọi thứ cắm vào cổng USB đều hoạt động ngay, kể cả thiết bị được chế tạo để tấn công máy tính. Hãy bật tính năng này để chặn các thiết bị mới không phải ổ đĩa, bàn phím, chuột, webcam hoặc thiết bị âm thanh thông thường cho đến khi bạn cho phép.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>Máy tính kiểm tra xem có ai can thiệp vào Wild OS hay không trước khi khởi động.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>Máy tính kiểm tra xem có ai can thiệp vào Loomra OS hay không trước khi khởi động.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>Chương trình cơ sở của máy tính này không hỗ trợ Secure Boot, nên không có gì để bật.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Secure Boot kiểm tra xem có ai can thiệp vào Wild OS hay không trước khi khởi động. Tính năng này được bật trong cài đặt chương trình cơ sở của máy tính, không phải trong Wild OS.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Secure Boot kiểm tra xem có ai can thiệp vào Loomra OS hay không trước khi khởi động. Tính năng này được bật trong cài đặt chương trình cơ sở của máy tính, không phải trong Loomra OS.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17435,24 +17435,24 @@
             <translation>Không có gì trên máy tính này chấp nhận kết nối từ máy tính khác.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>%1 dịch vụ chấp nhận kết nối từ máy tính khác. Wild OS không tự mở dịch vụ nào, nên có ứng dụng bạn đã cài hoặc tính năng chia sẻ bạn đã bật đã khởi động chúng. Hãy gỡ hoặc tắt ứng dụng cần đến chúng nếu bạn không dùng.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>%1 dịch vụ chấp nhận kết nối từ máy tính khác. Loomra OS không tự mở dịch vụ nào, nên có ứng dụng bạn đã cài hoặc tính năng chia sẻ bạn đã bật đã khởi động chúng. Hãy gỡ hoặc tắt ứng dụng cần đến chúng nếu bạn không dùng.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 dịch vụ chấp nhận kết nối từ máy tính khác. Wild OS không tự mở dịch vụ nào, nên có ứng dụng bạn đã cài hoặc tính năng chia sẻ bạn đã bật đã khởi động dịch vụ này. Hãy gỡ hoặc tắt ứng dụng cần đến dịch vụ này nếu bạn không dùng.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 dịch vụ chấp nhận kết nối từ máy tính khác. Loomra OS không tự mở dịch vụ nào, nên có ứng dụng bạn đã cài hoặc tính năng chia sẻ bạn đã bật đã khởi động dịch vụ này. Hãy gỡ hoặc tắt ứng dụng cần đến dịch vụ này nếu bạn không dùng.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Steam và ứng dụng 32 bit đang bật, nên các chương trình 32 bit như Steam và trò chơi cũ có thể chạy. Để chạy chúng, hệ thống giữ lại một phần mà Wild OS thường không đưa vào, và phần đó đã có nhiều lỗ hổng bảo mật nghiêm trọng qua các năm. Ứng dụng bạn chạy cũng có thể tạo bàn phím hoặc tay cầm chơi game ảo, thứ mà Steam cần cho tay cầm. Hãy tắt khi bạn không còn cần. Cần khởi động lại.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Steam và ứng dụng 32 bit đang bật, nên các chương trình 32 bit như Steam và trò chơi cũ có thể chạy. Để chạy chúng, hệ thống giữ lại một phần mà Loomra OS thường không đưa vào, và phần đó đã có nhiều lỗ hổng bảo mật nghiêm trọng qua các năm. Ứng dụng bạn chạy cũng có thể tạo bàn phím hoặc tay cầm chơi game ảo, thứ mà Steam cần cho tay cầm. Hãy tắt khi bạn không còn cần. Cần khởi động lại.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 và %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS không kiểm tra được mức bảo vệ của bạn</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS không kiểm tra được mức bảo vệ của bạn</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17487,16 +17487,16 @@
             <translation>Tính năng kiểm tra bảo vệ chưa được cài trên máy tính này.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>Ứng dụng 32 bit đang bật, nên hệ thống giữ lại một phần đã có nhiều lỗ hổng bảo mật nghiêm trọng. Mọi thứ khác mà Wild OS kiểm tra đều ổn.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>Ứng dụng 32 bit đang bật, nên hệ thống giữ lại một phần đã có nhiều lỗ hổng bảo mật nghiêm trọng. Mọi thứ khác mà Loomra OS kiểm tra đều ổn.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1 đều đang bật.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Mọi thứ mà Wild OS kiểm tra đều ổn.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Mọi thứ mà Loomra OS kiểm tra đều ổn.</translation>
         </message>
     </context>
     <context>
@@ -17672,8 +17672,8 @@
             <translation>Nếu có sự cố</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Đặt lại Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Đặt lại Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17692,8 +17692,8 @@
             <translation>Phiên bản trước đó, chế độ an toàn và công cụ sửa chữa. Hoặc giữ Shift trong khi PC khởi động.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>Phiên bản trước đó, chế độ an toàn và công cụ sửa chữa. Có sẵn khi bản sao Wild OS đã có trên PC này.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>Phiên bản trước đó, chế độ an toàn và công cụ sửa chữa. Có sẵn khi bản sao Loomra OS đã có trên PC này.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17755,8 +17755,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Đặt lại Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Đặt lại Loomra OS</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17779,8 +17779,8 @@
             <translation>Xóa sạch toàn bộ ổ đĩa và thiết lập lại mã hóa bằng khóa mới. Dành cho việc bán hoặc tặng PC.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Cần ít nhất 4 GB bộ nhớ, vì Wild OS chạy từ bộ nhớ trong khi ổ đĩa được xóa sạch.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Cần ít nhất 4 GB bộ nhớ, vì Loomra OS chạy từ bộ nhớ trong khi ổ đĩa được xóa sạch.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17847,24 +17847,24 @@
             <translation>Xóa mọi thứ?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Mất khoảng 15 phút và PC khởi động lại một lần. Quá trình dùng bản sao Wild OS được giữ trên PC này, nên hoạt động được mà không cần internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Mất khoảng 15 phút và PC khởi động lại một lần. Quá trình dùng bản sao Loomra OS được giữ trên PC này, nên hoạt động được mà không cần internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>Mọi tệp trên PC này bị xóa vĩnh viễn, rồi Wild OS được thiết lập lại từ bản sao giữ trên PC này. Bạn chọn mật khẩu ổ đĩa mới và nhận khóa khôi phục mới.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>Mọi tệp trên PC này bị xóa vĩnh viễn, rồi Loomra OS được thiết lập lại từ bản sao giữ trên PC này. Bạn chọn mật khẩu ổ đĩa mới và nhận khóa khôi phục mới.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>Tôi hiểu rằng tệp của tôi sẽ bị xóa</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Bản sao Wild OS chưa có trên PC này. Bản sao sẽ có cùng bản phát hành Wild OS tiếp theo.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Bản sao Loomra OS chưa có trên PC này. Bản sao sẽ có cùng bản phát hành Loomra OS tiếp theo.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>Bản sao Wild OS trên PC này không vượt qua bước kiểm tra nên không thể dùng. Bản mới sẽ có cùng bản phát hành tiếp theo.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>Bản sao Loomra OS trên PC này không vượt qua bước kiểm tra nên không thể dùng. Bản mới sẽ có cùng bản phát hành tiếp theo.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18024,8 +18024,8 @@
             <translation>Theo chủ đề</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18044,8 +18044,8 @@
             <translation>Ảnh</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>Mọi hình nền Wild OS</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>Mọi hình nền Loomra OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18421,8 +18421,8 @@
             <translation>Kết quả sẽ hiện ở đây trong giây lát</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS không đọc được mức bảo vệ của bạn</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS không đọc được mức bảo vệ của bạn</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18456,8 +18456,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS không thể thay đổi khóa bảo mật của bạn.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS không thể thay đổi khóa bảo mật của bạn.</translation>
         </message>
     </context>
     <context>
@@ -18862,8 +18862,8 @@
             <translation>Khôi phục mọi phím tắt?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Phím tắt của Wild OS trở về các phím ban đầu. Phím tắt của riêng bạn được giữ nguyên.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Phím tắt của Loomra OS trở về các phím ban đầu. Phím tắt của riêng bạn được giữ nguyên.</translation>
         </message>
     </context>
     <context>
@@ -18938,12 +18938,12 @@
             <translation>Đổi lần cuối vào %1 %2</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>Đầu đọc dấu vân tay của PC này chưa hoạt động với Wild OS</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>Đầu đọc dấu vân tay của PC này chưa hoạt động với Loomra OS</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>Đầu đọc này vẫn giữ một khóa từ Windows Hello nên Wild OS không dùng được</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>Đầu đọc này vẫn giữ một khóa từ Windows Hello nên Loomra OS không dùng được</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19118,8 +19118,8 @@
             <translation>Mở mật khẩu đã lưu của bạn</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>Mật khẩu đã lưu của bạn dùng mật khẩu khác với tài khoản. Hãy nhập cả hai, và Wild OS sẽ chuyển chúng sang mật khẩu tài khoản để chúng mở khi bạn đăng nhập.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>Mật khẩu đã lưu của bạn dùng mật khẩu khác với tài khoản. Hãy nhập cả hai, và Loomra OS sẽ chuyển chúng sang mật khẩu tài khoản để chúng mở khi bạn đăng nhập.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19150,12 +19150,12 @@
             <translation>Đăng nhập tự động</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Bất kỳ ai vượt qua mật khẩu ổ đĩa khi máy tính này khởi động sẽ vào được tệp và mật khẩu đã lưu của bạn, mà không cần mật khẩu tài khoản. Hãy nhập mật khẩu để Wild OS mở mật khẩu đã lưu giúp bạn.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Bất kỳ ai vượt qua mật khẩu ổ đĩa khi máy tính này khởi động sẽ vào được tệp và mật khẩu đã lưu của bạn, mà không cần mật khẩu tài khoản. Hãy nhập mật khẩu để Loomra OS mở mật khẩu đã lưu giúp bạn.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Bất kỳ ai bật máy tính này sẽ vào được tệp và mật khẩu đã lưu của bạn, mà không cần mật khẩu. Hãy nhập mật khẩu để Wild OS mở mật khẩu đã lưu giúp bạn.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Bất kỳ ai bật máy tính này sẽ vào được tệp và mật khẩu đã lưu của bạn, mà không cần mật khẩu. Hãy nhập mật khẩu để Loomra OS mở mật khẩu đã lưu giúp bạn.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19214,8 +19214,8 @@
             <translation>Đổi mật khẩu</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Nhập mật khẩu hiện tại, rồi nhập mật khẩu mới hai lần. Bản thân ổ đĩa vẫn mở khóa bằng mật khẩu được đặt khi cài đặt Wild OS.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>Nhập mật khẩu hiện tại, rồi nhập mật khẩu mới hai lần. Bản thân ổ đĩa vẫn mở khóa bằng mật khẩu được đặt khi cài đặt Loomra OS.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19520,8 +19520,8 @@
             <translation>Không có âm thanh</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Phát âm thanh khi Wild OS khởi động</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Phát âm thanh khi Loomra OS khởi động</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19536,12 +19536,12 @@
             <translation>Tắt</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Phát âm thanh khi Wild OS tắt</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Phát âm thanh khi Loomra OS tắt</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>Khi bạn đăng xuất, khởi động lại hoặc tắt máy. Wild OS chờ âm thanh phát xong, việc này thêm khoảng 3 giây.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>Khi bạn đăng xuất, khởi động lại hoặc tắt máy. Loomra OS chờ âm thanh phát xong, việc này thêm khoảng 3 giây.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19660,8 +19660,8 @@
             <translation>Máy tính này không có giọng tự nhiên</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Giọng đọc của Wild OS chưa được cài đặt, nên một giọng máy sẽ đọc to.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Giọng đọc của Loomra OS chưa được cài đặt, nên một giọng máy sẽ đọc to.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19721,7 +19721,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>Giọng chuẩn</translation>
         </message>
     </context>
@@ -19847,8 +19847,8 @@
             <translation>Cung cấp điểm khôi phục ở đó</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Quay lại một ngày trước đó mà không cần khởi động Wild OS trước.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Quay lại một ngày trước đó mà không cần khởi động Loomra OS trước.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19922,8 +19922,8 @@
             <translation>Xóa %1</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Các ứng dụng đề nghị khởi động cùng Wild OS sẽ hiện ở đây, mỗi ứng dụng có một công tắc. Thêm ứng dụng để tự đặt khởi động.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Các ứng dụng đề nghị khởi động cùng Loomra OS sẽ hiện ở đây, mỗi ứng dụng có một công tắc. Thêm ứng dụng để tự đặt khởi động.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20106,8 +20106,8 @@
             <translation>Không xem được gì ở đây</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Tệp mà Wild OS không thể xem bên trong</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Tệp mà Loomra OS không thể xem bên trong</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20122,8 +20122,8 @@
             <translation>Chỉ chủ sở hữu mới mở được thư mục này nên nó không được tính. Dung lượng của nó thuộc mục Khác.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 gói, bao gồm cả Wild OS</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 gói, bao gồm cả Loomra OS</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20292,8 +20292,8 @@
             <translation>Ứng dụng và tính năng</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS và các ứng dụng cài kèm, ứng dụng Flatpak, trò chơi và Chế độ Windows</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS và các ứng dụng cài kèm, ứng dụng Flatpak, trò chơi và Chế độ Windows</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20364,8 +20364,8 @@
             <translation>Hệ thống và dành riêng</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Những gì Wild OS cần để chạy: cài đặt và dữ liệu của nó, điểm khôi phục, tệp hoán đổi và dung lượng dành riêng</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Những gì Loomra OS cần để chạy: cài đặt và dữ liệu của nó, điểm khôi phục, tệp hoán đổi và dung lượng dành riêng</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20376,8 +20376,8 @@
             <translation>Tệp và thư mục không thuộc các danh mục khác</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS và ứng dụng từ gói</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS và ứng dụng từ gói</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20408,8 +20408,8 @@
             <translation>Tệp hệ thống</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>Cài đặt và dữ liệu của Wild OS bên ngoài thư mục chính của bạn</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>Cài đặt và dữ liệu của Loomra OS bên ngoài thư mục chính của bạn</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20717,8 +20717,8 @@
             <translation>Lưới ứng dụng</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Logo Wild OS</translation>
+            <source>Loomra OS logo</source>
+            <translation>Logo Loomra OS</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21654,8 +21654,8 @@
             <translation>Việc này mất khoảng một phút.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS tải xuống một lần, sau đó phím Windows + Space sẽ chuyển sang kiểu gõ này.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS tải xuống một lần, sau đó phím Windows + Space sẽ chuyển sang kiểu gõ này.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21828,8 +21828,8 @@
             <translation>Công cụ hệ thống</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Bản cập nhật Wild OS</translation>
+            <source>Loomra OS update</source>
+            <translation>Bản cập nhật Loomra OS</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21976,8 +21976,8 @@
             <translation>Chưa cài đặt được các bản cập nhật</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS không kiểm tra được bản cập nhật</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS không kiểm tra được bản cập nhật</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -21992,8 +21992,8 @@
             <translation>Đồng hồ trên máy tính này chậm ít nhất %1.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS đang đặt đồng hồ qua Tor, việc này có thể mất vài phút sau khi khởi động, và sẽ kiểm tra lại ngay khi xong.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS đang đặt đồng hồ qua Tor, việc này có thể mất vài phút sau khi khởi động, và sẽ kiểm tra lại ngay khi xong.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22024,8 +22024,8 @@
             <translation>Hãy cài đặt ngay để luôn được bảo vệ.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>Wild OS sẽ khởi động lại %1, như bạn đã chọn.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>Loomra OS sẽ khởi động lại %1, như bạn đã chọn.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22092,8 +22092,8 @@
             <translation>Sẵn sàng cài đặt</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Bản dựng Wild OS %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Bản dựng Loomra OS %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22132,8 +22132,8 @@
             <translation>Khi cần khởi động lại</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Wild OS không bao giờ khởi động lại giữa lúc bạn đang làm việc</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Loomra OS không bao giờ khởi động lại giữa lúc bạn đang làm việc</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22168,8 +22168,8 @@
             <translation>Có gì mới</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Có gì mới trong Wild OS</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Có gì mới trong Loomra OS</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22246,8 +22246,8 @@
             <translation>Tự động cài đặt bản cập nhật</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS tìm bản cập nhật và chờ bạn cài đặt.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS tìm bản cập nhật và chờ bạn cài đặt.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22258,8 +22258,8 @@
             <translation>Đặt theo thời gian bạn dùng PC này.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Các giờ này sẽ thay đổi khi Wild OS biết bạn dùng PC này lúc nào.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Các giờ này sẽ thay đổi khi Loomra OS biết bạn dùng PC này lúc nào.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22294,12 +22294,12 @@
             <translation>Khởi động lại khi không ai dùng PC</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>Bản cập nhật vẫn được cài đặt, nhưng Wild OS sẽ không khởi động lại để cập nhật trong khoảng từ %1 đến %2.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>Bản cập nhật vẫn được cài đặt, nhưng Loomra OS sẽ không khởi động lại để cập nhật trong khoảng từ %1 đến %2.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS kiểm tra bản cập nhật vài giờ một lần và cài đặt trong nền, vào bất kỳ lúc nào trong ngày. Chỉ việc khởi động lại là chờ bạn.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS kiểm tra bản cập nhật vài giờ một lần và cài đặt trong nền, vào bất kỳ lúc nào trong ngày. Chỉ việc khởi động lại là chờ bạn.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22349,16 +22349,16 @@
             <translation>Đồng hồ trên máy tính này chậm ít nhất %1, nên các bản cập nhật có vẻ như được ký vào tương lai.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Wild OS đặt đồng hồ qua Tor sau khi khởi động và chưa làm được. Hãy đặt ngày và giờ trong Cài đặt &gt; Ngày và giờ, rồi thử lại.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Loomra OS đặt đồng hồ qua Tor sau khi khởi động và chưa làm được. Hãy đặt ngày và giờ trong Cài đặt &gt; Ngày và giờ, rồi thử lại.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>Hãy đặt ngày và giờ trong Cài đặt &gt; Ngày và giờ, rồi thử lại.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Không thể kết nối đến máy chủ cập nhật của Wild OS.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Không thể kết nối đến máy chủ cập nhật của Loomra OS.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22385,8 +22385,8 @@
             <translation>Đã xảy ra sự cố khi kiểm tra. Hãy thử lại sau vài phút.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS không đọc được danh sách bản cập nhật.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS không đọc được danh sách bản cập nhật.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22397,8 +22397,8 @@
             <translation>Không thể cài đặt các bản cập nhật.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS không kết nối được đến máy chủ cập nhật. Hãy kiểm tra kết nối internet và thử lại.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS không kết nối được đến máy chủ cập nhật. Hãy kiểm tra kết nối internet và thử lại.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22468,28 +22468,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS không thể đổi mật khẩu.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS không thể đổi mật khẩu.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS không được phép thay đổi.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS không được phép thay đổi.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS không thể lưu thay đổi.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS không thể lưu thay đổi.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>Tên không được để trống hoặc chứa dấu hai chấm hay dấu phẩy.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Tệp đó không phải là ảnh mà Wild OS có thể mở.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Tệp đó không phải là ảnh mà Loomra OS có thể mở.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS không thể lưu ảnh.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS không thể lưu ảnh.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22504,8 +22504,8 @@
             <translation>Mật khẩu không đúng.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS không thể kiểm tra mật khẩu của bạn.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS không thể kiểm tra mật khẩu của bạn.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22516,8 +22516,8 @@
             <translation>Đó không phải là mật khẩu mà mật khẩu đã lưu của bạn đang dùng.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS không thể mở mật khẩu đã lưu của bạn.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS không thể mở mật khẩu đã lưu của bạn.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22532,8 +22532,8 @@
             <translation>Cần mật khẩu của quản trị viên để thực hiện việc này.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS không thể thực hiện thay đổi.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS không thể thực hiện thay đổi.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22575,16 +22575,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Wild OS của bạn đang ở bản dựng %1. Đây là những thay đổi trong các bản cập nhật mới nhất, mới nhất ở trên cùng. Nếu một bản cập nhật có thêm cài đặt, liên kết của nó sẽ đưa bạn đến đó.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Loomra OS của bạn đang ở bản dựng %1. Đây là những thay đổi trong các bản cập nhật mới nhất, mới nhất ở trên cùng. Nếu một bản cập nhật có thêm cài đặt, liên kết của nó sẽ đưa bạn đến đó.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>Chưa có gì để hiển thị</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>Ghi chú được lấy từ trang cập nhật của Wild OS và sẽ xuất hiện khi Cài đặt kết nối được tới trang đó.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>Ghi chú được lấy từ trang cập nhật của Loomra OS và sẽ xuất hiện khi Cài đặt kết nối được tới trang đó.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22637,8 +22637,8 @@
             <translation>Việc này mất khoảng một hai phút.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1 cần trình điều khiển riêng của Broadcom, và Wild OS có thể tải xuống giúp bạn. Hãy kết nối internet trước bằng cáp mạng hoặc internet USB từ điện thoại.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1 cần trình điều khiển riêng của Broadcom, và Loomra OS có thể tải xuống giúp bạn. Hãy kết nối internet trước bằng cáp mạng hoặc internet USB từ điện thoại.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22649,8 +22649,8 @@
             <translation>Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển Wi-Fi. Khi khởi động lại, một màn hình xanh xuất hiện trước Wild OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển Wi-Fi. Khi khởi động lại, một màn hình xanh xuất hiện trước Loomra OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22707,8 +22707,8 @@
             <translation>Chạy ứng dụng Windows trong sandbox. Tắt để chặn mọi ứng dụng Windows.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Thành phần của Wild OS dùng để chạy ứng dụng Windows chưa được cài trên máy tính này.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Thành phần của Loomra OS dùng để chạy ứng dụng Windows chưa được cài trên máy tính này.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22759,8 +22759,8 @@
             <translation>Chưa có ứng dụng Windows nào</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Hãy mở một trình cài đặt Windows, tệp .exe hoặc .msi, và Wild OS sẽ đề nghị thiết lập tại đây.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Hãy mở một trình cài đặt Windows, tệp .exe hoặc .msi, và Loomra OS sẽ đề nghị thiết lập tại đây.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22822,12 +22822,12 @@
             <translation>Hãy cài Steam từ Store và mở nó một lần trước.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>Bản tải xuống không khớp với những gì Wild OS mong đợi, nên chưa được dùng. Hãy thử lại sau.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>Bản tải xuống không khớp với những gì Loomra OS mong đợi, nên chưa được dùng. Hãy thử lại sau.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Không thể tải Wild OS Proton. Hãy kiểm tra bạn đang trực tuyến và thử lại.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Không thể tải Loomra OS Proton. Hãy kiểm tra bạn đang trực tuyến và thử lại.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22857,8 +22857,8 @@
             <translation>Trò chơi Windows</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22897,8 +22897,8 @@
             <translation>Steam sẽ nhận thay đổi này khi bạn đóng nó.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>Steam chạy mọi trò chơi Windows bằng Wild OS Proton trừ khi bạn chọn bản khác trong Thuộc tính của trò chơi.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>Steam chạy mọi trò chơi Windows bằng Loomra OS Proton trừ khi bạn chọn bản khác trong Thuộc tính của trò chơi.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22909,8 +22909,8 @@
             <translation>Tắt</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>Dùng Wild OS Proton cho mọi trò chơi Windows</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>Dùng Loomra OS Proton cho mọi trò chơi Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23209,12 +23209,12 @@
             <translation>Bộ nhớ mà chế độ Windows có thể dùng</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Windows nhận %1 GB khi khởi động lần tới. Wild OS tự khởi động lại Windows khi không còn ứng dụng Windows nào đang mở.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Windows nhận %1 GB khi khởi động lần tới. Loomra OS tự khởi động lại Windows khi không còn ứng dụng Windows nào đang mở.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>Bộ nhớ không dùng được trả lại cho Wild OS. Thay đổi có hiệu lực khi không còn ứng dụng Windows nào đang mở, lúc Windows khởi động lại.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>Bộ nhớ không dùng được trả lại cho Loomra OS. Thay đổi có hiệu lực khi không còn ứng dụng Windows nào đang mở, lúc Windows khởi động lại.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23337,16 +23337,16 @@
             <translation>Bị bảo vệ USB chặn. Hãy cho phép từ biểu tượng khiên trên thanh tác vụ.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Bạn gõ vào Wild OS bằng thiết bị này, nên nó ở lại đây</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Bạn gõ vào Loomra OS bằng thiết bị này, nên nó ở lại đây</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Bạn di chuyển con trỏ trong Wild OS bằng thiết bị này, nên nó ở lại đây</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Bạn di chuyển con trỏ trong Loomra OS bằng thiết bị này, nên nó ở lại đây</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS chạy từ ổ đĩa này, nên nó ở lại đây</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS chạy từ ổ đĩa này, nên nó ở lại đây</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23369,20 +23369,20 @@
             <translation>Chuyển sang Windows khi một ứng dụng Windows mở</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Đang được Wild OS sử dụng. Hãy đẩy ra trong Tệp trước khi Windows có thể dùng.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Đang được Loomra OS sử dụng. Hãy đẩy ra trong Tệp trước khi Windows có thể dùng.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Được Wild OS sử dụng</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Được Loomra OS sử dụng</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>Thiết bị USB</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>Dành cho thiết bị chỉ hoạt động với Windows, như khóa cứng bản quyền, máy in nhãn hoặc máy quét. Wild OS nhận lại thiết bị khi bạn tắt hoặc khi Windows dừng.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>Dành cho thiết bị chỉ hoạt động với Windows, như khóa cứng bản quyền, máy in nhãn hoặc máy quét. Loomra OS nhận lại thiết bị khi bạn tắt hoặc khi Windows dừng.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23673,8 +23673,8 @@
             <translation>Windows được chia một phần đồ họa tích hợp.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>Windows đang giữ %1. Trong lúc đó Wild OS không dùng được nó, và Windows sẽ tắt thay vì lưu vào ổ đĩa.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>Windows đang giữ %1. Trong lúc đó Loomra OS không dùng được nó, và Windows sẽ tắt thay vì lưu vào ổ đĩa.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23717,8 +23717,8 @@
             <translation>PC này khởi động bằng thiết bị này.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS cần thiết bị này, vì PC này không có đồ họa nào khác.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS cần thiết bị này, vì PC này không có đồ họa nào khác.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23733,8 +23733,8 @@
             <translation>IOMMU đang tắt trong cài đặt firmware của PC này.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Đồ họa Intel thế hệ này không thể giữ một phần tách biệt khỏi Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Đồ họa Intel thế hệ này không thể giữ một phần tách biệt khỏi Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23753,8 +23753,8 @@
             <translation>Đồ họa Intel chuyển sang trình điều khiển mới hơn.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS đưa đồ họa tích hợp vào IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS đưa đồ họa tích hợp vào IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23899,20 +23899,20 @@
             <translation>Windows không khởi động được vì không có tính năng ảo hóa</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Phần của Wild OS chạy Windows không phản hồi</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Phần của Loomra OS chạy Windows không phản hồi</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Windows không khởi động được vì Wild OS đang dùng ổ đĩa của nó</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Windows không khởi động được vì Loomra OS đang dùng ổ đĩa của nó</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows đã khởi động nhưng ngừng phản hồi</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows đã khởi động nhưng không cho Wild OS kết nối</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows đã khởi động nhưng không cho Loomra OS kết nối</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23935,12 +23935,12 @@
             <translation>Windows không chấp nhận việc đăng nhập của chế độ Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS không kết nối được với Windows</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS không kết nối được với Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Wild OS không mở được cửa sổ cho %1</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Loomra OS không mở được cửa sổ cho %1</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24079,8 +24079,8 @@
             <translation>Việc này mất khoảng một hai phút.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS có thể tải xuống giúp bạn. Bộ điều hợp cũng cần phần mềm riêng do Microsoft cung cấp.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS có thể tải xuống giúp bạn. Bộ điều hợp cũng cần phần mềm riêng do Microsoft cung cấp.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24091,8 +24091,8 @@
             <translation>Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển của bộ điều hợp. Khi khởi động lại, một màn hình xanh xuất hiện trước Wild OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển của bộ điều hợp. Khi khởi động lại, một màn hình xanh xuất hiện trước Loomra OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24178,8 +24178,8 @@
             <translation>Duyệt tệp</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Dùng ảnh của Wild OS</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Dùng ảnh của Loomra OS</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

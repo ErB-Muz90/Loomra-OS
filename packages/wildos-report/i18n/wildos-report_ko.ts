@@ -308,8 +308,8 @@
             <translation>추천</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>제목과 설명이 채워진 Wild OS 이슈 페이지를 엽니다. 보고서는 끌어다 놓을 수 있도록 다운로드 폴더에 저장됩니다. 무료 GitHub 계정이 필요합니다.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>제목과 설명이 채워진 Loomra OS 이슈 페이지를 엽니다. 보고서는 끌어다 놓을 수 있도록 다운로드 폴더에 저장됩니다. 무료 GitHub 계정이 필요합니다.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>설명만 복사</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>내가 쓴 내용과 Wild OS 버전만 포함됩니다. 로그나 이 PC에 대한 세부 정보는 포함되지 않습니다.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>내가 쓴 내용과 Loomra OS 버전만 포함됩니다. 로그나 이 PC에 대한 세부 정보는 포함되지 않습니다.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>무슨 일이 있었습니까?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Wild OS의 어느 부분입니까?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Loomra OS의 어느 부분입니까?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>이 PC 정보</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS 버전, PC 모델, 그래픽 및 메모리</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS 버전, PC 모델, 그래픽 및 메모리</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, PC 모델, 그래픽 및 메모리</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, PC 모델, 그래픽 및 메모리</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

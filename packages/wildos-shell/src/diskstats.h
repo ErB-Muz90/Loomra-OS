@@ -8,7 +8,7 @@
 // The system drive's space and the physical disks' activity, for the top
 // bar. ksystemstats' "all disks" figures come out empty when the system is
 // on an encrypted drive (it does not see the unlocked device as the one
-// mounted), which is how Wild OS installs by default. Space is the file
+// mounted), which is how Loomra OS installs by default. Space is the file
 // system the system runs from; activity is read and written bytes a second
 // across whole disks (/proc/diskstats), not counting partitions, the
 // encryption layer, loop devices or zram, so nothing is counted twice.

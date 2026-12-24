@@ -126,7 +126,7 @@ private:
 // The terminal window: tabs of hosts in the title bar, the terminals
 // (widgets) below, and everything else (tab bar, snippets, the status bar,
 // files, menus and dialogs) as QML in a transparent layer over them, as in
-// Wild OS Terminal. The layer takes the pointer only where it draws.
+// Loomra OS Terminal. The layer takes the pointer only where it draws.
 class SessionWindow : public QWidget
 {
     Q_OBJECT

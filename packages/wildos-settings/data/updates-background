@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""What updates do while nobody is looking: pausing, installing Wild OS
+"""What updates do while nobody is looking: pausing, installing Loomra OS
 updates by themselves, and restarting only outside active hours while
 nobody is using the PC, as chosen in Settings > Updates. Runs as root from
 systemd; changes only the files named below.
@@ -9,7 +9,7 @@ systemd; changes only the files named below.
                                   automatic security updates and the
                                   install below, so a pause stops all three
                                   and ends by itself on the date.
-  updates-background install      installs waiting Wild OS updates when
+  updates-background install      installs waiting Loomra OS updates when
                                   "Install updates automatically" is on,
                                   then asks for a restart if one is needed.
   updates-background learn        notes once an hour whether someone is
@@ -232,7 +232,7 @@ def install():
     # unattended-upgrades does the installing, with everything it already
     # does safely (conffile prompts, battery, metered connections, a
     # half-finished dpkg). Its origins come from apt's settings, so a
-    # configuration read last adds Wild OS's own, and keeps only that one
+    # configuration read last adds Loomra OS's own, and keeps only that one
     # while the automatic security updates are off, which this must not
     # turn on.
     security_on = apt_value("APT::Periodic::Unattended-Upgrade") == "1"
@@ -243,7 +243,7 @@ def install():
     if not security_on:
         lines.append("#clear Unattended-Upgrade::Origins-Pattern;")
         lines.append("#clear Unattended-Upgrade::Allowed-Origins;")
-    lines.append('Unattended-Upgrade::Origins-Pattern:: "origin=Wild OS";')
+    lines.append('Unattended-Upgrade::Origins-Pattern:: "origin=Loomra OS";')
     lines.append('Unattended-Upgrade::Automatic-Reboot "false";')
     write_file(main_conf, "\n".join(lines) + "\n")
     write_file(os.path.join(RUN_DIR, "apt.conf"), 'Dir::Etc::main "%s";\n' % main_conf)

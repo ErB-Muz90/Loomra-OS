@@ -6,7 +6,7 @@ REM the slide shown to the last). /usr/libexec/wildos/read-aloud speaks it
 REM through Speech Dispatcher in the voice chosen for the PC, and runs only
 REM while it reads. The words go to it in a file in the private run folder,
 REM not on its command line, so a long document is never cut short.
-REM LibreOffice has no read aloud of its own and Wild OS ships no Python
+REM LibreOffice has no read aloud of its own and Loomra OS ships no Python
 REM for its macros, so this stays in Basic like the rest of the library.
 
 Const HELPER = &quot;/usr/libexec/wildos/read-aloud&quot;

@@ -1,8 +1,8 @@
-/* Finds what this PC can start besides this copy of Wild OS.
+/* Finds what this PC can start besides this copy of Loomra OS.
  *
  * Every FAT partition on every disk is opened and looked through for a boot
  * loader, each time the manager or the Settings page asks. Nothing is kept
- * from the day Wild OS was installed, so Windows on a second disk, a system
+ * from the day Loomra OS was installed, so Windows on a second disk, a system
  * added later or a USB stick plugged in a minute ago are all found the same
  * way, whether or not the PC's firmware still lists them.
  */
@@ -168,7 +168,7 @@ static const char *linux_name(const char *dir)
         { "opensuse", "openSUSE" }, { "arch", "Arch Linux" }, { "manjaro", "Manjaro" },
         { "pop", "Pop!_OS" }, { "zorin", "Zorin OS" }, { "cachyos", "CachyOS" },
         { "endeavouros", "EndeavourOS" }, { "nixos", "NixOS" }, { "systemd", "Linux" },
-        { "kali", "Kali Linux" }, { "elementary", "elementary OS" }, { "wildos", "Wild OS" },
+        { "kali", "Kali Linux" }, { "elementary", "elementary OS" }, { "wildos", "Loomra OS" },
     };
     for (unsigned i = 0; i < sizeof known / sizeof *known; i++)
         if (!strncasecmp(dir, known[i].dir, strlen(known[i].dir)))
@@ -237,7 +237,7 @@ static void look_inside(const struct sm_host *host, const struct part *p, const 
 
     /* The fallback loader stands for a system only where nothing above
      * named one: a USB stick, or a disk whose system registers no folder
-     * of its own. On Wild OS's own partition it is Wild OS again. */
+     * of its own. On Loomra OS's own partition it is Loomra OS again. */
     if (!named && !ours && exists(root, "/EFI/BOOT/BOOTX64.EFI")
         && (t = add(out, n, max, p->removable ? K_USB : K_LINUX, p, "/EFI/BOOT/BOOTX64.EFI", "efi")))
         snprintf(t->name, sizeof t->name, "%s", p->removable ? tr("USB stick") : tr("Another system"));
@@ -267,7 +267,7 @@ int sm_scan(const struct sm_host *host, struct sm_target *out, int max)
     memset(&out[n], 0, sizeof out[n]);
     out[n].kind = K_WILDOS;
     out[n].boot_num = -1;
-    snprintf(out[n].name, sizeof out[n].name, "Wild OS");
+    snprintf(out[n].name, sizeof out[n].name, "Loomra OS");
     snprintf(out[n].id, sizeof out[n].id, "wildos");
     snprintf(out[n].disk, sizeof out[n].disk, "%s", main_disk);
     snprintf(out[n].where, sizeof out[n].where, "%s", ordinal(0));
@@ -305,7 +305,7 @@ int sm_scan(const struct sm_host *host, struct sm_target *out, int max)
             umount(MNT);
     }
 
-    /* Disks in a steady order, the one Wild OS starts from first. */
+    /* Disks in a steady order, the one Loomra OS starts from first. */
     char disks[8][32];
     int disk_count = 0;
     if (*main_disk)
@@ -338,7 +338,7 @@ int sm_scan(const struct sm_host *host, struct sm_target *out, int max)
                     && *parts[j].label)
                     label = parts[j].label;
             if (label && !strncasecmp(label, "WILDOS", 6))
-                snprintf(t->where, sizeof t->where, "%s", tr("Wild OS installer"));
+                snprintf(t->where, sizeof t->where, "%s", tr("Loomra OS installer"));
             else if (label)
                 snprintf(t->where, sizeof t->where, "%s", label);
             else

@@ -1,4 +1,4 @@
-//! Wild OS's game mode: while a Steam game runs, the processor stays on
+//! Loomra OS's game mode: while a Steam game runs, the processor stays on
 //! Performance and nothing pops up over the game, as Windows does.
 //!
 //! Windows gives a running game the processor's full speed; on Linux the
@@ -24,7 +24,7 @@
 //!
 //! When a game starts it also shuts Windows mode down if it is running or
 //! paused, so the game gets the memory Windows holds, unless wildosrc
-//! [Gaming] ShutDownWindowsMode is false. Wild OS Proton's launcher asks
+//! [Gaming] ShutDownWindowsMode is false. Loomra OS Proton's launcher asks
 //! first, before the game itself starts, by leaving game-starting in
 //! ~/.cache/wildos-proton, the one folder both sides of Steam's container
 //! see: this renames it game-starting.wait while Windows shuts down and
@@ -308,7 +308,7 @@ impl GameMode {
         }
     }
 
-    /// Wild OS Proton's launcher asking before a game starts: taken as
+    /// Loomra OS Proton's launcher asking before a game starts: taken as
     /// game-starting.wait while Windows shuts down, let go when it is done.
     fn launcher(&mut self) {
         if starting().exists() {

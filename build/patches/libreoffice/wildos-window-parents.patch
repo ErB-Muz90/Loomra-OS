@@ -13,7 +13,7 @@ Description: Dialogs that belong to no window yet sit on their app's taskbar pin
  Wayland an xdg-foreign handle. The window LibreOffice names for a picker
  can be a hidden one there (window ids mean nothing on Wayland), so the
  active window stands in for it.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/svx/source/dialog/docrecovery.cxx
@@ -35,7 +35,7 @@ Forwarded: not-needed
  
 +namespace
 +{
-+// Wild OS: these dialogs come up before any document window, so they had
++// Loomra OS: these dialogs come up before any document window, so they had
 +// LibreOffice's own icon and, on Wayland, its app_id: a plain taskbar button
 +// of their own. Give them the icon of the app whose documents they save or
 +// recover (Writer's when none is known), which also puts them on that app's
@@ -84,10 +84,10 @@ Forwarded: not-needed
 --- a/vcl/Library_vclplug_qt6.mk
 +++ b/vcl/Library_vclplug_qt6.mk
 @@ -39,6 +39,17 @@ $(eval $(call gb_Library_use_sdk_api,vclplug_qt6))
- # Wild OS: the file picker talks to the desktop portal.
+ # Loomra OS: the file picker talks to the desktop portal.
  $(eval $(call gb_Library_add_libs,vclplug_qt6,-lQt6DBus))
  
-+# Wild OS: and names its parent window there the way Qt's own portal dialogs
++# Loomra OS: and names its parent window there the way Qt's own portal dialogs
 +# do, through Qt's private platform services.
 +wildos_qt_gui := $(lastword $(wildcard /usr/include/*/qt6/QtGui/6.*))
 +wildos_qt_core := $(subst /QtGui/,/QtCore/,$(wildos_qt_gui))
@@ -135,7 +135,7 @@ Forwarded: not-needed
 +    return pFrame ? pFrame->asChild() : nullptr;
 +}
 +
-+// Wild OS: the portal's name for the window a dialog belongs to ("wayland:"
++// Loomra OS: the portal's name for the window a dialog belongs to ("wayland:"
 +// and an xdg-foreign handle, or "x11:" and its id), so the dialog opens
 +// attached to it, in front of it and without a taskbar button of its own.
 +// On Wayland the window LibreOffice names can be a hidden one (window ids

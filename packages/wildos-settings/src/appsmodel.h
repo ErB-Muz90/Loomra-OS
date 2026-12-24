@@ -56,7 +56,7 @@ public:
     Q_INVOKABLE void uninstall(const QString &id, bool withData = false, const QStringList &copies = {});
     // The copies of an app on this PC: "flatpak" (a Flathub copy installed
     // for this account), "system" (one installed for everyone) and "apt"
-    // (the Wild OS version). A Flathub app and its Wild OS package share a
+    // (the Loomra OS version). A Flathub app and its Loomra OS package share a
     // launcher, so the list shows one entry for both.
     Q_INVOKABLE QStringList copiesOf(const QString &id) const;
     // What Uninstall would move to the Trash for an app in the home folder,
@@ -88,10 +88,10 @@ private:
         bool userFlatpak = false;
         QString package;
         // The package can be removed (for a Flathub app whose launcher a
-        // Wild OS package also ships).
+        // Loomra OS package also ships).
         bool packageRemovable = false;
         // The Flathub copies, for this account and for everyone, and their
-        // app ID. A Wild OS package's renamed launcher in
+        // app ID. A Loomra OS package's renamed launcher in
         // /usr/share/wildos/applications comes first in the search path, so
         // a Flathub copy with the same ID hides behind it: this is how the
         // list still knows it is there.

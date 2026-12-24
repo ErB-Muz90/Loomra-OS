@@ -7,7 +7,7 @@ using Microsoft.Win32;
 
 namespace WildOS.Guest
 {
-    // Uninstalling a Windows app from Wild OS. A program from the Store is
+    // Uninstalling a Windows app from Loomra OS. A program from the Store is
     // removed here and now; any other program is removed by its own
     // uninstaller, the entry Windows' Installed apps lists for it, which Wild
     // OS opens in a window so the person sees it through.

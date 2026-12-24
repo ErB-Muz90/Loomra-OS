@@ -108,8 +108,8 @@
             <translation>সংরক্ষণ করুন</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Wild OS-এ যা কাজ করে</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Loomra OS-এ যা কাজ করে</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>উপলব্ধ নেই</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler স্ক্রিন সহ NZXT Kraken কুলারের সঙ্গে কাজ করে।&lt;/b&gt; অন্য ব্র্যান্ড এখনও সমর্থিত নয়। এটি Wild OS-এর অংশ, ওপেন-সোর্স ড্রাইভারের উপর তৈরি, এবং NZXT-র তৈরি বা অনুমোদিত নয়। Kraken NZXT-র ট্রেডমার্ক।</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler স্ক্রিন সহ NZXT Kraken কুলারের সঙ্গে কাজ করে।&lt;/b&gt; অন্য ব্র্যান্ড এখনও সমর্থিত নয়। এটি Loomra OS-এর অংশ, ওপেন-সোর্স ড্রাইভারের উপর তৈরি, এবং NZXT-র তৈরি বা অনুমোদিত নয়। Kraken NZXT-র ট্রেডমার্ক।</translation>
         </message>
     </context>
     <context>
@@ -944,8 +944,8 @@
             <translation>এই পিসির প্রতিটি আলো, এখন যেমন দেখা যাচ্ছে। একটি ইফেক্ট সবকিছুর উপর চলে।</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Wild OS যে অংশ দেখতে পায় কিন্তু নিয়ন্ত্রণ করে না। এর আলো যেমন আছে তেমনই থাকে।</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Loomra OS যে অংশ দেখতে পায় কিন্তু নিয়ন্ত্রণ করে না। এর আলো যেমন আছে তেমনই থাকে।</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -984,16 +984,16 @@
             <translation>এতে কয়েক সেকেন্ড লাগে।</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, যার মাধ্যমে Wild OS আলো ঠিক করে, চালু হয়নি। সেটিংসে আলো বন্ধ করে আবার চালু করুন।</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, যার মাধ্যমে Loomra OS আলো ঠিক করে, চালু হয়নি। সেটিংসে আলো বন্ধ করে আবার চালু করুন।</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS OpenRGB-র মাধ্যমে আলো ঠিক করে, যা এই পিসিতে ইনস্টল করা নেই বা চলছে না। এটি ছাড়া Cooler কোনো আলো ছোঁয় না।</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS OpenRGB-র মাধ্যমে আলো ঠিক করে, যা এই পিসিতে ইনস্টল করা নেই বা চলছে না। এটি ছাড়া Cooler কোনো আলো ছোঁয় না।</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>এই পিসির এমন কোনো অংশে আলো নেই যা Wild OS নিরাপদে নিয়ন্ত্রণ করতে পারে। মেমরি ও বেশিরভাগ গ্রাফিক্স কার্ডের আলো ইচ্ছে করেই ছোঁয়া হয় না: সেগুলোর নাগাল পাওয়া যায় পিসির ভেতরের এমন সংযোগে যেখানে ভুল বার্তা হার্ডওয়্যারের ক্ষতি করতে পারে।</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>এই পিসির এমন কোনো অংশে আলো নেই যা Loomra OS নিরাপদে নিয়ন্ত্রণ করতে পারে। মেমরি ও বেশিরভাগ গ্রাফিক্স কার্ডের আলো ইচ্ছে করেই ছোঁয়া হয় না: সেগুলোর নাগাল পাওয়া যায় পিসির ভেতরের এমন সংযোগে যেখানে ভুল বার্তা হার্ডওয়্যারের ক্ষতি করতে পারে।</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1008,8 +1008,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>প্রতিটি অংশ Wild OS-কে জানায় তার কোন কোন জোন আছে এবং প্রতিটিতে কয়টি আলো। এখানে সেগুলো স্ট্রিপ, রিং ও একক আলো হিসেবে আঁকা, কোথায় বসানো আছে তার মানচিত্র হিসেবে নয়।</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>প্রতিটি অংশ Loomra OS-কে জানায় তার কোন কোন জোন আছে এবং প্রতিটিতে কয়টি আলো। এখানে সেগুলো স্ট্রিপ, রিং ও একক আলো হিসেবে আঁকা, কোথায় বসানো আছে তার মানচিত্র হিসেবে নয়।</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1188,12 +1188,12 @@
             <translation>দেখা যায়, নিয়ন্ত্রিত নয়</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS দেখতে পায় যে এই অংশটি আছে, কিন্তু এর আলো নিয়ন্ত্রণ করে না। এর নাগাল পাওয়া যায় পিসির ভেতরের এমন সংযোগে যেখানে ভুল বার্তা হার্ডওয়্যারের ক্ষতি করতে পারে, তাই Cooler এটি কখনও ব্যবহার করে না এবং এই আলো ঠিক যেমন আছে তেমনই রাখে।</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS দেখতে পায় যে এই অংশটি আছে, কিন্তু এর আলো নিয়ন্ত্রণ করে না। এর নাগাল পাওয়া যায় পিসির ভেতরের এমন সংযোগে যেখানে ভুল বার্তা হার্ডওয়্যারের ক্ষতি করতে পারে, তাই Cooler এটি কখনও ব্যবহার করে না এবং এই আলো ঠিক যেমন আছে তেমনই রাখে।</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS দেখতে পায় যে এই অংশটি আছে, কিন্তু এর আলো ঠিক করার কোনো নিরাপদ উপায় নেই, তাই Cooler সেগুলো ঠিক যেমন আছে তেমনই রাখে।</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS দেখতে পায় যে এই অংশটি আছে, কিন্তু এর আলো ঠিক করার কোনো নিরাপদ উপায় নেই, তাই Cooler সেগুলো ঠিক যেমন আছে তেমনই রাখে।</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1340,8 +1340,8 @@
             <translation>কুলারে পাঠাতে একটিতে ক্লিক করুন</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Wild OS চিহ্ন দেখান</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Loomra OS চিহ্ন দেখান</translation>
         </message>
         <message>
             <source>A small W on the face</source>

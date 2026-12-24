@@ -4,7 +4,7 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // One event of System > History (HistoryDetail.dc): what happened, what
-// Wild OS did and what you can do, in plain words, then the lines it was
+// Loomra OS did and what you can do, in plain words, then the lines it was
 // made from, which Copy puts on the clipboard. Report a problem opens
 // wildos-report with the event attached.
 RecoveryDialog {
@@ -29,7 +29,7 @@ RecoveryDialog {
     Repeater {
         model: [
             { heading: qsTr("What happened"), text: dialog.words.happened || "" },
-            { heading: qsTr("What Wild OS did"), text: dialog.words.did || "" },
+            { heading: qsTr("What Loomra OS did"), text: dialog.words.did || "" },
             { heading: qsTr("What you can do"), text: dialog.words.todo || "" }
         ]
 

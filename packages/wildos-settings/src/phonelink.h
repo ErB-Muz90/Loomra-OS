@@ -28,7 +28,7 @@ class PhoneLink : public QObject
     Q_PROPERTY(QVariantList devices READ devices NOTIFY changed)
     // Paired phones only.
     Q_PROPERTY(QVariantList phones READ phones NOTIFY changed)
-    // Wild OS PCs on this network with Link a device open, while pairing,
+    // Loomra OS PCs on this network with Link a device open, while pairing,
     // as Nearby() gives them.
     Q_PROPERTY(QVariantList nearby READ nearby NOTIFY nearbyChanged)
     // The first of them, or empty.

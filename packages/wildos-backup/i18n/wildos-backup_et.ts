@@ -225,8 +225,8 @@
             <translation>Väline draiv</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>See on Wild OS-i installipulk, seega ei saa see varukoopiaid hoida.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>See on Loomra OS-i installipulk, seega ei saa see varukoopiaid hoida.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Sinu varundusparool</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Sinu varukoopiad on krüptitud selle parooliga. See on salvestatud sinu võtmehoidlasse, seega Varundus ei küsi seda kunagi. Aga kui su võtmehoidla läheb kaotsi, näiteks uuele arvutile üleminekul või uuesti installimisel, on see parool vajalik, et oma failid tagasi saada. Ilma selleta ei saa keegi su varukoopiaid avada, isegi mitte Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Sinu varukoopiad on krüptitud selle parooliga. See on salvestatud sinu võtmehoidlasse, seega Varundus ei küsi seda kunagi. Aga kui su võtmehoidla läheb kaotsi, näiteks uuele arvutile üleminekul või uuesti installimisel, on see parool vajalik, et oma failid tagasi saada. Ilma selleta ei saa keegi su varukoopiaid avada, isegi mitte Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Varundus peatati.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OS-iga kaasas olevat varundustööriista ei saanud käivitada. Uusimate värskenduste installimine võib asja korda teha.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OS-iga kaasas olevat varundustööriista ei saanud käivitada. Uusimate värskenduste installimine võib asja korda teha.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Varunduse kausta loomise taotlemine draivil</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ei saa sellele draivile kirjutada. Kasuta Windowsi või Maci jaoks vormindatud draivi (exFAT) või luba Varundusel oma kaust luua.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ei saa sellele draivile kirjutada. Kasuta Windowsi või Maci jaoks vormindatud draivi (exFAT) või luba Varundusel oma kaust luua.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

@@ -15,7 +15,7 @@ fixed=Hack,10,-1,5,50,0,0,0,0,0
 # Qt 5 apps have no Plasma integration on Debian trixie; Qt's own KDE theme
 # looks for the widget style here rather than under [KDE].
 widgetStyle=kvantum
-# "Open terminal here" in Files and other apps opens Wild OS Terminal.
+# "Open terminal here" in Files and other apps opens Loomra OS Terminal.
 TerminalApplication=wildos-terminal
 TerminalService=org.wildos.terminal.desktop
 
@@ -32,7 +32,7 @@ Theme=WildOS-dark
 
 [KDE]
 LookAndFeelPackage=org.wildos.desktop
-# Window, menu and Wild OS app animations run a quarter faster than KDE's,
+# Window, menu and Loomra OS app animations run a quarter faster than KDE's,
 # so the desktop feels quick without anything snapping. Reduce motion in
 # Settings still sets 0.
 AnimationDurationFactor=0.75
@@ -65,11 +65,11 @@ action/options_configure_notifications=false
 plasma/allow_configure_when_locked=false
 ghns=false
 
-# The usage statistics page asks people to send data to KDE; Wild OS sends
+# The usage statistics page asks people to send data to KDE; Loomra OS sends
 # nothing and has no such setting.
 [KDE Control Module Restrictions]
 kcm_feedback=false
 
-# Wild OS's own sounds (/usr/share/sounds/wildos), in place of KDE's Ocean.
+# Loomra OS's own sounds (/usr/share/sounds/wildos), in place of KDE's Ocean.
 [Sounds]
 Theme=wildos

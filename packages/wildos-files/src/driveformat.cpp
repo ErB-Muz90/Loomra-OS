@@ -266,7 +266,7 @@ Outcome run(const Request &request)
         return {false, QCoreApplication::translate("DriveFormat", "The drive isn't plugged in any more."), {}};
     }
     if (!allowed(objects, target)) {
-        return {false, QCoreApplication::translate("DriveFormat", "Files only formats removable drives, never the one Wild OS runs from."), {}};
+        return {false, QCoreApplication::translate("DriveFormat", "Files only formats removable drives, never the one Loomra OS runs from."), {}};
     }
     const InterfaceProps targetIfaces = objects.value(QDBusObjectPath(target));
     const QVariantMap block = targetIfaces.value(blockIface);

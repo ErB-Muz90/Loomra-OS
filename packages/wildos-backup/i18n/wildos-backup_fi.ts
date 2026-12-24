@@ -225,8 +225,8 @@
             <translation>Ulkoinen asema</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Tämä on Wild OS -asennustikku, joten siihen ei voi tallentaa varmuuskopioita.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Tämä on Loomra OS -asennustikku, joten siihen ei voi tallentaa varmuuskopioita.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Varmuuskopioinnin salasanasi</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Varmuuskopiosi on salattu tällä salasanalla. Se on tallennettu avainnippuusi, joten Varmuuskopiointi ei koskaan kysy sitä. Jos avainnippusi kuitenkin katoaa, esimerkiksi siirtyessäsi uuteen tietokoneeseen tai asentaessasi järjestelmän uudelleen, tarvitset tätä salasanaa saadaksesi tiedostosi takaisin. Kukaan ei voi avata varmuuskopioitasi ilman sitä, ei edes Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Varmuuskopiosi on salattu tällä salasanalla. Se on tallennettu avainnippuusi, joten Varmuuskopiointi ei koskaan kysy sitä. Jos avainnippusi kuitenkin katoaa, esimerkiksi siirtyessäsi uuteen tietokoneeseen tai asentaessasi järjestelmän uudelleen, tarvitset tätä salasanaa saadaksesi tiedostosi takaisin. Kukaan ei voi avata varmuuskopioitasi ilman sitä, ei edes Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Varmuuskopiointi pysäytettiin.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OS:n mukana tulevaa varmuuskopiointityökalua ei voitu käynnistää. Uusimpien päivitysten asentaminen voi korjata asian.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OS:n mukana tulevaa varmuuskopiointityökalua ei voitu käynnistää. Uusimpien päivitysten asentaminen voi korjata asian.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Pyydetään lupaa luoda Varmuuskopioinnin kansio asemalle</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ei voi kirjoittaa tälle asemalle. Käytä Windowsille tai Macille alustettua asemaa (exFAT) tai salli Varmuuskopioinnin luoda kansionsa.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ei voi kirjoittaa tälle asemalle. Käytä Windowsille tai Macille alustettua asemaa (exFAT) tai salli Varmuuskopioinnin luoda kansionsa.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

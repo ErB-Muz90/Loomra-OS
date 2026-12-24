@@ -1,7 +1,7 @@
 Description: Goodix 27c6:533c reader (Dell XPS 13 9300 and 9310)
  The goodix53x5 driver from seaweeduk/goodix53x5-libfprint pull request
  334, commit 52584a593d29e1cf8b317f53cb46c54396a3e4f1 (LGPL-2.1-or-later),
- with only its 533c (GM168SEC) family. Wild OS changes: the 5335/5385/5395
+ with only its 533c (GM168SEC) family. Loomra OS changes: the 5335/5385/5395
  family, which writes a PSK to the sensor, is left out with the PSK write
  command; the 533c family sends only an allow-list of read and RAM-only
  commands; firmware in its bootloader is refused; the update-result calls
@@ -12409,7 +12409,7 @@ index 0000000..04663dc
 +  GError                           *pending_enroll_error;
 +};
 +
-+/* Returns the sensor's family. Wild OS builds only the 533c (GM168SEC)
++/* Returns the sensor's family. Loomra OS builds only the 533c (GM168SEC)
 + * family: the HTSEC family provisions a PSK on 5335/5385/5395 sensors, and
 + * no code that writes a key to a sensor is built. */
 +static inline const GoodixFamily *
@@ -13172,7 +13172,7 @@ index 0000000..d9805ad
 +/* 533c returns no firmware in APP mode, so nothing could restore it: the
 + * driver never writes to the sensor.
 + *
-+ * Wild OS sends only the commands this driver's 533c path is known to use,
++ * Loomra OS sends only the commands this driver's 533c path is known to use,
 + * so a command outside the list fails before it reaches the USB endpoint,
 + * whatever it is. None of them changes what the sensor stores: the
 + * configuration download (9/0) and finger-detect arms live in the MCU's RAM

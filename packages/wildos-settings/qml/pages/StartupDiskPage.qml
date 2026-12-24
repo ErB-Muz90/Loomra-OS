@@ -285,7 +285,7 @@ PageScroll {
                         opacity: restoreRow.enabled ? 1 : UI.Style.disabledOpacity
                     }
                     title: qsTr("Offer restore points there")
-                    description: qsTr("Go back to an earlier day without starting Wild OS first.")
+                    description: qsTr("Go back to an earlier day without starting Loomra OS first.")
                     enabled: page.managerOn && StartupDisk.restoreAvailable
 
                     UI.Toggle {

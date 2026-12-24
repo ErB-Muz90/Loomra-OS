@@ -9,7 +9,7 @@
 #include <QQuickStyle>
 #include <QQuickWindow>
 
-// The clipboard on its own. In a Wild OS session wildos-session runs it as
+// The clipboard on its own. In a Loomra OS session wildos-session runs it as
 // a part and owns org.wildos.clipboard, so this hands its arguments (Win+V,
 // Win+full stop, --clear) to that one through KDBusService and ends.
 int main(int argc, char *argv[])

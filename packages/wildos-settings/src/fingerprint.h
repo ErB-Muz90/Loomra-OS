@@ -35,7 +35,7 @@ class Fingerprint : public QObject
     Q_PROPERTY(bool available READ available NOTIFY changed)
     // A reader is plugged in, but libfprint lists it as one it can't drive.
     Q_PROPERTY(bool unsupported READ unsupported NOTIFY changed)
-    // The reader holds a key Windows Hello set, so Wild OS refuses it.
+    // The reader holds a key Windows Hello set, so Loomra OS refuses it.
     Q_PROPERTY(bool windowsKey READ windowsKey NOTIFY changed)
     Q_PROPERTY(QString windowsKeyMessage READ windowsKeyMessage CONSTANT)
     // Where the reader is, as far as the PC says: "built into this PC",

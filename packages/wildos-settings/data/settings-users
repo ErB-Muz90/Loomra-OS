@@ -37,7 +37,7 @@ caller() {
 person() {
     entry=$(getent passwd "$1") || fail "There is no account called $1." 3
     uid=$(echo "$entry" | cut -d: -f3)
-    [ "$uid" -ge 1000 ] && [ "$uid" -lt 60000 ] || fail "That account belongs to Wild OS itself and can't be changed here." 4
+    [ "$uid" -ge 1000 ] && [ "$uid" -lt 60000 ] || fail "That account belongs to Loomra OS itself and can't be changed here." 4
 }
 
 existing() {
@@ -74,7 +74,7 @@ case "${1:-}" in
         if [ "$kind" = admin ]; then
             groups="$groups,$(existing "$ADMIN_GROUPS")"
         fi
-        getent group console >/dev/null || fail "Wild OS is missing the console group, so a new account could not sign in." 5
+        getent group console >/dev/null || fail "Loomra OS is missing the console group, so a new account could not sign in." 5
         useradd --create-home --shell /bin/bash --comment "$full" --groups "${groups%,}" "$name" ||
             fail "The account could not be created."
         if ! printf '%s:%s\n' "$name" "$password" | chpasswd; then
@@ -116,7 +116,7 @@ case "${1:-}" in
                 ;;
             off)
                 if id -nG "$name" | tr ' ' '\n' | grep -qx sudo && [ "$(admins)" -le 1 ]; then
-                    fail "Wild OS needs at least one administrator, so this account stays one." 4
+                    fail "Loomra OS needs at least one administrator, so this account stays one." 4
                 fi
                 for g in $(existing "$ADMIN_GROUPS" | tr ',' ' '); do
                     gpasswd --delete "$name" "$g" >/dev/null 2>&1 || true
@@ -149,7 +149,7 @@ case "${1:-}" in
                 exit 4
             fi
             install -d -m 755 /etc/sddm.conf.d
-            printf '# Written by Wild OS Settings > Accounts > Sign-in options.\n[Autologin]\nUser=%s\nSession=wildos\nRelogin=false\n' "$target" > "$AUTOLOGIN.new"
+            printf '# Written by Loomra OS Settings > Accounts > Sign-in options.\n[Autologin]\nUser=%s\nSession=wildos\nRelogin=false\n' "$target" > "$AUTOLOGIN.new"
             chmod 644 "$AUTOLOGIN.new"
             mv -f "$AUTOLOGIN.new" "$AUTOLOGIN"
             if [ -x "$KEYS" ]; then

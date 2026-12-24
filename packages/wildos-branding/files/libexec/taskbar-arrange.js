@@ -1,7 +1,7 @@
 // Puts the arrange button on a taskbar made before it existed, just before
 // Wi-Fi, sound and battery (quick settings), as ArrangeWindows.dc places it.
 // It takes no room until the desktop in use is arranged. New accounts get
-// it from the Wild OS layout; a taskbar that has it already, or has no quick
+// it from the Loomra OS layout; a taskbar that has it already, or has no quick
 // settings (the copies on other displays), is left alone. taskbar-items
 // runs this once per account, on a running shell.
 panels().forEach(function (p) {

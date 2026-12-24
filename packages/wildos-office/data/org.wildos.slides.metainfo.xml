@@ -15,7 +15,7 @@
       When you present, the presenter view shows your notes, a timer
       and the next slide on your own screen. PowerPoint files open in
       Slides and save back as .pptx unless you choose otherwise.
-      Slides is LibreOffice Impress with the Wild OS start screen,
+      Slides is LibreOffice Impress with the Loomra OS start screen,
       ribbon and defaults.
     </p>
   </description>
@@ -29,9 +29,9 @@
     <binary>wildos-slides</binary>
   </provides>
   <pkgname>wildos-slides</pkgname>
-  <url type="homepage">https://wildos.io</url>
+  <url type="homepage">https://github.com/ErB-Muz90/Loomra-OS</url>
   <developer id="io.wildos">
-    <name>Wild OS</name>
+    <name>Loomra OS</name>
   </developer>
   <screenshots>
     <screenshot type="default">

@@ -115,8 +115,8 @@
             <translation>Vols executar %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Aquesta drecera inicia un programa que no venia amb Wild OS ni amb Store. Executa'l només si saps d'on ve.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Aquesta drecera inicia un programa que no venia amb Loomra OS ni amb Store. Executa'l només si saps d'on ve.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 està fet per a un altre tipus de processador, per això no es pot executar en aquest PC. Baixa'n la versió marcada com a x86_64 o amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Aquest és un programa que no venia amb Wild OS ni amb Store, i ningú l'ha comprovat. Pot obrir i canviar qualsevol dels teus fitxers. Executa'l només si confies en d'on ve.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Aquest és un programa que no venia amb Loomra OS ni amb Store, i ningú l'ha comprovat. Pot obrir i canviar qualsevol dels teus fitxers. Executa'l només si confies en d'on ve.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>crear una carpeta</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS no ha pogut obrir això.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS no ha pogut obrir això.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Escriu on ha d'anar la drecera.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS no troba «%1». Comprova l'ortografia i torna-ho a provar.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS no troba «%1». Comprova l'ortografia i torna-ho a provar.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Aquest no és un lloc que conegui Wild OS. Escriu una carpeta o un fitxer com ~/Documents, o una adreça web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Aquest no és un lloc que conegui Loomra OS. Escriu una carpeta o un fitxer com ~/Documents, o una adreça web.</translation>
         </message>
         <message>
             <source>make a file</source>

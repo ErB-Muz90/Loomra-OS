@@ -14,7 +14,7 @@ import org.kde.plasma.plasmoid
 WallpaperItem {
     id: root
 
-    // Wild OS: the window's real scale, made here rather than declared so
+    // Loomra OS: the window's real scale, made here rather than declared so
     // the wallpaper still loads, at Plasma's size, if the running shell
     // has an older org.wildos.shell in memory after an update.
     readonly property QtObject pixels: {
@@ -89,7 +89,7 @@ WallpaperItem {
             }
             return root.configuration.Image;
         }
-        // Wild OS: sized with the window's real scale. Screen.devicePixelRatio
+        // Loomra OS: sized with the window's real scale. Screen.devicePixelRatio
         // is the whole-number Wayland scale (3 at 225%), which made the
         // picture 1.8 times the screen's pixels, held in memory and on the
         // graphics card.

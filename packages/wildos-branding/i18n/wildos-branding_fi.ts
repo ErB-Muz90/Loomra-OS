@@ -1275,8 +1275,8 @@
             <translation>Vierivä nauha</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Tervetuloa Wild OS:ään. Tämän kopion tekemisen jälkeen on julkaistu päivityksiä, joten ne kannattaa asentaa nyt. Voit tehdä sen myös myöhemmin tästä kuvakkeesta.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Tervetuloa Loomra OS:ään. Tämän kopion tekemisen jälkeen on julkaistu päivityksiä, joten ne kannattaa asentaa nyt. Voit tehdä sen myös myöhemmin tästä kuvakkeesta.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%1 / %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Käyttämätön muisti palautuu Wild OS:lle</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Käyttämätön muisti palautuu Loomra OS:lle</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Valmistellaan Windowsia. Sovelluksesi avautuu heti, kun se on valmis.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Asennetaan Wild OS:n testaamia Windows- ja Office-päivityksiä. Sovelluksesi avautuvat normaalisti, kun se on valmis.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Asennetaan Loomra OS:n testaamia Windows- ja Office-päivityksiä. Sovelluksesi avautuvat normaalisti, kun se on valmis.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>Estetyt USB-laitteet</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS pidättelee uusia USB-laitteita, kunnes hyväksyt ne. Salli vain tuntemasi laitteet.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS pidättelee uusia USB-laitteita, kunnes hyväksyt ne. Salli vain tuntemasi laitteet.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>Olet ajan tasalla</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Päivitykset alkavat, kun Wild OS on asennettu</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Päivitykset alkavat, kun Loomra OS on asennettu</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4581,8 +4581,8 @@
             <translation>Viimeistele päivitys käynnistämällä uudelleen</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS on ajan tasalla</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS on ajan tasalla</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4593,8 +4593,8 @@
             <translation>Päivityksiä ei ole vielä tarkistettu</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS pitää itsensä ajan tasalla, kun se on tietokoneellasi.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS pitää itsensä ajan tasalla, kun se on tietokoneellasi.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>Päivitykset on keskeytetty</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS -päivitykset asentuvat itsestään. Voit jatkaa työskentelyä.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS -päivitykset asentuvat itsestään. Voit jatkaa työskentelyä.</translation>
         </message>
         <message>
             <source>Main and side</source>

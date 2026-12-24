@@ -180,8 +180,8 @@
             <translation>Folosiți un fișier Windows 11 pe care îl aveți</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS rulează într-o mașină virtuală, așa că Windows ar rula într-o a doua și ar fi foarte lent</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS rulează într-o mașină virtuală, așa că Windows ar rula într-o a doua și ar fi foarte lent</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Windows de pe acest PC este Windows Home, care nu își poate afișa aplicațiile aici. O copie nouă poate.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Aplicațiile, fișierele și setările dvs., așa cum sunt. Unitatea sa aparține lui Windows cât timp rulează Windows și revine la Wild OS când acesta se închide.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Aplicațiile, fișierele și setările dvs., așa cum sunt. Unitatea sa aparține lui Windows cât timp rulează Windows și revine la Loomra OS când acesta se închide.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows desenează pe procesor, ca fără un dispozitiv grafic.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Mai rapid pentru aplicații 3D și de design. Wild OS nu poate folosi acel dispozitiv grafic cât timp îl are Windows, iar Windows se închide în loc să se salveze pe disc.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Mai rapid pentru aplicații 3D și de design. Loomra OS nu poate folosi acel dispozitiv grafic cât timp îl are Windows, iar Windows se închide în loc să se salveze pe disc.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows primește o parte din placa grafică integrată, pentru aplicații mai fluide aproape fără cost pentru Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows primește o parte din placa grafică integrată, pentru aplicații mai fluide aproape fără cost pentru Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Acest PC pornește folosindu-l.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Wild OS are nevoie de el, deoarece acest PC nu are altă grafică.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Loomra OS are nevoie de el, deoarece acest PC nu are altă grafică.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU este dezactivat în setările de firmware ale acestui PC.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Această generație de grafică Intel nu poate ține o parte separată de Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Această generație de grafică Intel nu poate ține o parte separată de Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Placa grafică Intel trece la driverul mai nou.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS include placa grafică integrată în IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS include placa grafică integrată în IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Configurează oricum</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Într-o mașină virtuală, configurarea poate dura ore întregi, iar aplicațiile Windows sunt foarte lente. Modul Windows este făcut pentru Wild OS instalat pe PC-ul însuși.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Într-o mașină virtuală, configurarea poate dura ore întregi, iar aplicațiile Windows sunt foarte lente. Modul Windows este făcut pentru Loomra OS instalat pe PC-ul însuși.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Modul Windows este făcut pentru Wild OS instalat pe PC-ul însuși, nu într-o mașină virtuală.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Modul Windows este făcut pentru Loomra OS instalat pe PC-ul însuși, nu într-o mașină virtuală.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Continuați cât lucrează</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Închideți această fereastră și Wild OS vă anunță când este gata. Configurarea folosește doar capacitatea liberă.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Închideți această fereastră și Loomra OS vă anunță când este gata. Configurarea folosește doar capacitatea liberă.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Descărcarea driverelor a returnat altceva decât driverele. Încercați din nou peste puțin timp.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS instalează actualizări. Încercați din nou când s-au terminat.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS instalează actualizări. Încercați din nou când s-au terminat.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Cheia de produs nu a putut fi citită. Reîncepeți și tastați-o din nou.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Această licență este pentru Windows 11 Home, care nu poate afișa aplicații Windows în Wild OS.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Această licență este pentru Windows 11 Home, care nu poate afișa aplicații Windows în Loomra OS.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

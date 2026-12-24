@@ -57,7 +57,7 @@ class StoreApp : public QObject
     Q_PROPERTY(bool installed READ isInstalled NOTIFY stateChanged)
     // The copies on this PC when there is more than one way to have the
     // app: "flatpak" (the person's own Flathub copy), "system" (a Flathub
-    // copy installed for everyone) and "apt" (the Wild OS version). They
+    // copy installed for everyone) and "apt" (the Loomra OS version). They
     // share one launcher, so Start shows only one of them.
     Q_PROPERTY(QStringList installedCopies READ installedCopies NOTIFY stateChanged)
     Q_PROPERTY(bool updateAvailable READ updateAvailable NOTIFY stateChanged)
@@ -100,7 +100,7 @@ class StoreApp : public QObject
     Q_PROPERTY(QString newVersion READ newVersion NOTIFY dataChanged)
     Q_PROPERTY(QString updatedText READ updatedText NOTIFY stateChanged)
     // Sandboxed is true of every Flathub app. Checked only when Flathub
-    // has verified who publishes it, or Wild OS picked it.
+    // has verified who publishes it, or Loomra OS picked it.
     Q_PROPERTY(bool sandboxed READ sandboxed NOTIFY stateChanged)
     Q_PROPERTY(bool checked READ isChecked NOTIFY dataChanged)
     // From the permissions in the app's Flatpak metadata, each entry an

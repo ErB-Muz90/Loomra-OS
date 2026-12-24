@@ -48,7 +48,7 @@ rm -rf "$staging"
 # Calamares' boot loader step runs this instead of grub-install (bootloader.conf).
 # Some firmware, HP laptops especially, refuses new boot entries or has no room
 # left for them, and grub-install then fails the whole install. Without the
-# entry the computer still starts Wild OS from the fallback path that
+# entry the computer still starts Loomra OS from the fallback path that
 # finalize-target installs. It lives here, not in this package, because the
 # packages step has already removed wildos-installer from the target; the
 # finalize step deletes it again.

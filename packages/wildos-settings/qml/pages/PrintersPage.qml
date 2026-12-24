@@ -321,7 +321,7 @@ PageScroll {
 
                     // Printing through Windows mode (board 6.24) waits on a
                     // test with real hardware. Until then this leads to the
-                    // drivers Wild OS has, where a model from the same
+                    // drivers Loomra OS has, where a model from the same
                     // series often prints.
                     UI.SettingRow {
                         title: qsTr("It only has a Windows driver")

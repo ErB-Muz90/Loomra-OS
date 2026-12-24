@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -110,7 +110,7 @@ GesturesEffect::GesturesEffect()
 
     // The same name the Show desktop KWin script used, so a key someone set
     // for it in Settings keeps working.
-    m_showDesktopAction->setObjectName(QStringLiteral("Wild OS show desktop"));
+    m_showDesktopAction->setObjectName(QStringLiteral("Loomra OS show desktop"));
     m_showDesktopAction->setText(QStringLiteral("Show the desktop (minimise every window)"));
     KGlobalAccel::self()->setDefaultShortcut(m_showDesktopAction.get(), {Qt::META | Qt::Key_D});
     KGlobalAccel::self()->setShortcut(m_showDesktopAction.get(), {Qt::META | Qt::Key_D});

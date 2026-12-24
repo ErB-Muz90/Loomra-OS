@@ -55,8 +55,8 @@
             <translation>Un classeur vide en Carlito 11, prêt pour tout.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Une page A4 vide avec les styles Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Une page A4 vide avec les styles Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

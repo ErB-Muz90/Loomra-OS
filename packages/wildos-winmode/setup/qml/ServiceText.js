@@ -50,7 +50,7 @@ const known = [
     QT_TRANSLATE_NOOP("WinmodeService", "Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right."),
     QT_TRANSLATE_NOOP("WinmodeService", "The driver download moved somewhere unexpected."),
     QT_TRANSLATE_NOOP("WinmodeService", "The drivers download came back as something other than the drivers. Try again in a while."),
-    QT_TRANSLATE_NOOP("WinmodeService", "Wild OS is installing updates. Try again when they've finished."),
+    QT_TRANSLATE_NOOP("WinmodeService", "Loomra OS is installing updates. Try again when they've finished."),
     QT_TRANSLATE_NOOP("WinmodeService", "An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right."),
     QT_TRANSLATE_NOOP("WinmodeService", "This PC's licence couldn't be read. Go back and add a product key instead."),
     QT_TRANSLATE_NOOP("WinmodeService", "Windows didn't finish installing. Try again, and if it happens twice, restart the PC first."),
@@ -65,7 +65,7 @@ const known = [
     QT_TRANSLATE_NOOP("WinmodeService", "Microsoft 365 didn't install. Add it later from Settings."),
     QT_TRANSLATE_NOOP("WinmodeService", "The download kept stopping, although this PC is online. The server may be busy."),
     QT_TRANSLATE_NOOP("WinmodeService", "The product key couldn't be read. Start over and type it again."),
-    QT_TRANSLATE_NOOP("WinmodeService", "This licence is for Windows 11 Home, which can't show Windows apps on Wild OS."),
+    QT_TRANSLATE_NOOP("WinmodeService", "This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS."),
     // These four come with the error's own words after them in brackets.
     QT_TRANSLATE_NOOP("WinmodeService", "The download stopped."),
     QT_TRANSLATE_NOOP("WinmodeService", "Microsoft didn't allow the download from here."),

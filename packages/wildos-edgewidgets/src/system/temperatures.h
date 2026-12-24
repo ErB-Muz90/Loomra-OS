@@ -6,7 +6,7 @@
 #include <QVariantList>
 
 // The temperatures worth watching, in one list: the processor, the
-// graphics card, the liquid of a cooler Wild OS drives, and drives that can
+// graphics card, the liquid of a cooler Loomra OS drives, and drives that can
 // be read without waking them.
 class Temperatures : public SystemReading
 {

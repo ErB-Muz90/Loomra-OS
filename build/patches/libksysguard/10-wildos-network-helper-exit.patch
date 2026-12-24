@@ -2,7 +2,7 @@ Description: The network helper exits at once on SIGTERM
  Its accumulator destructor joined a thread blocked until the next packet,
  so on a quiet network a SIGTERM left it hanging until systemd killed it
  90 seconds later, holding up restart and sign-out.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: no
 
 --- a/processcore/plugins/network/helper/main.cpp

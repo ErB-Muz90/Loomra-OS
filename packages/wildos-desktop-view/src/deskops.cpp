@@ -332,7 +332,7 @@ void DeskUntrustedAsker::showUntrustedProgramWarning(KJob *, const QString &prog
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("DeskOps", "Run %1?").arg(programName);
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("DeskOps", "This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.");
+    prompt[QStringLiteral("text")] = QCoreApplication::translate("DeskOps", "This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.");
     prompt[QStringLiteral("primary")] = QCoreApplication::translate("DeskOps", "Run");
     DeskOps::instance()->ask(prompt, [this](const QString &choice, bool) {
         Q_EMIT result(choice == QStringLiteral("primary"));
@@ -617,7 +617,7 @@ bool DeskOps::runLenientShortcut(const QUrl &url)
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("DeskOps", "Run %1?").arg(name.isEmpty() ? url.fileName() : name);
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("DeskOps", "This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.");
+    prompt[QStringLiteral("text")] = QCoreApplication::translate("DeskOps", "This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.");
     prompt[QStringLiteral("primary")] = QCoreApplication::translate("DeskOps", "Run");
     prompt[QStringLiteral("cancelDefault")] = true;
     ask(prompt, [path, start](const QString &choice, bool) {
@@ -659,7 +659,7 @@ void DeskOps::askToRun(const QUrl &url)
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("DeskOps", "Run %1?").arg(name);
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("DeskOps", "This is a program that did not come with Wild OS or the Store, and nothing has checked it. "
+    prompt[QStringLiteral("text")] = QCoreApplication::translate("DeskOps", "This is a program that did not come with Loomra OS or the Store, and nothing has checked it. "
                                                     "It can open and change any of your files. Only run it if you trust where it came from.");
     prompt[QStringLiteral("primary")] = QCoreApplication::translate("DeskOps", "Run");
     prompt[QStringLiteral("cancelDefault")] = true;
@@ -796,10 +796,10 @@ void DeskOps::openWith(const QList<QUrl> &urls, const QString &appId, bool makeD
 
 void DeskOps::openTerminal(const QUrl &folder)
 {
-    // The terminal chosen in kdeglobals: Wild OS sets its own, which is
+    // The terminal chosen in kdeglobals: Loomra OS sets its own, which is
     // started with --workdir. KTerminalLauncherJob only passes the folder to
     // Konsole, and falls back to Konsole whenever the TerminalService entry
-    // is not in the app cache yet, so Wild OS Terminal is started directly.
+    // is not in the app cache yet, so Loomra OS Terminal is started directly.
     const QString path = folder.toLocalFile();
     const KConfigGroup general(KSharedConfig::openConfig(QStringLiteral("kdeglobals")), QStringLiteral("General"));
     const bool ours = general.readEntry("TerminalService") == QLatin1String("org.wildos.terminal.desktop")
@@ -1272,7 +1272,7 @@ void DeskOps::reportLaunch(KJob *job)
         if (job->error() == KIO::ERR_DOES_NOT_EXIST) {
             message = QCoreApplication::translate("DeskOps", "The item is no longer there. It may have been moved or deleted.");
         } else if (message.isEmpty()) {
-            message = QCoreApplication::translate("DeskOps", "Wild OS could not open this.");
+            message = QCoreApplication::translate("DeskOps", "Loomra OS could not open this.");
         }
         Q_EMIT failed(message);
     });

@@ -8,8 +8,8 @@
             <translation>Hesabınızı oluşturun</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Bu hesap yalnızca bu bilgisayarda bulunur. Wild OS sizden asla çevrimiçi oturum açmanızı istemez.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Bu hesap yalnızca bu bilgisayarda bulunur. Loomra OS sizden asla çevrimiçi oturum açmanızı istemez.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Dosyalarınızı getirin</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Bu bilgisayarda Windows bulduk. Wild OS'a nelerin kopyalanacağını seçin. Windows'tan hiçbir şey kaldırılmaz.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Bu bilgisayarda Windows bulduk. Loomra OS'a nelerin kopyalanacağını seçin. Windows'tan hiçbir şey kaldırılmaz.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS kurulum hizmetine ulaşamadı. Yeniden denemek için bilgisayarı yeniden başlatın.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS kurulum hizmetine ulaşamadı. Yeniden denemek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metrik</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS saat dilimini ayarlayamadı. Bunu daha sonra Ayarlar &gt; Zaman ve dil bölümünden ayarlayabilirsiniz.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS saat dilimini ayarlayamadı. Bunu daha sonra Ayarlar &gt; Zaman ve dil bölümünden ayarlayabilirsiniz.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Dosyalarınız Windows'tan kopyalanmadı</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS Windows sürücüsünü yeniden açamadı. Bunun yerine Dosyalar ile kopyalayın; Windows'ta hiçbir şey değiştirilmedi.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS Windows sürücüsünü yeniden açamadı. Bunun yerine Dosyalar ile kopyalayın; Windows'ta hiçbir şey değiştirilmedi.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS onu nereden alacağını bilmiyor.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS onu nereden alacağını bilmiyor.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Windows 10 gibi</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS görev çubuğuna ulaşamadı, bu yüzden düzeni şu an değiştirilemiyor. Daha sonra Ayarlar &gt; Kişiselleştirme &gt; Görev çubuğu bölümünden değiştirebilirsiniz.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS görev çubuğuna ulaşamadı, bu yüzden düzeni şu an değiştirilemiyor. Daha sonra Ayarlar &gt; Kişiselleştirme &gt; Görev çubuğu bölümünden değiştirebilirsiniz.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Windows programlarınız</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS'a hoş geldiniz</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Loomra OS'a hoş geldiniz</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS kurulumu bitiremedi. Yeniden denemek için bilgisayarı yeniden başlatın.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS kurulumu bitiremedi. Yeniden denemek için bilgisayarı yeniden başlatın.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Bunu değiştirmek için yönetici parolası gerekir ve verilmedi.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS bunu değiştiremedi. Ayarlar'da yeniden deneyin.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS bunu değiştiremedi. Ayarlar'da yeniden deneyin.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Wi-Fi'ye bağlan</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS'un güvenlik güncelleştirmelerini getirmek ve Windows programlarını kurmak için internete ihtiyacı var.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS'un güvenlik güncelleştirmelerini getirmek ve Windows programlarını kurmak için internete ihtiyacı var.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Bu ağ artık menzil dışında.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS bu ağa bağlanamadı.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS bu ağa bağlanamadı.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Önerilen</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Yaklaşık %1. %2 içinde arka planda kendini kurar ve Wild OS'u hemen kullanabilirsiniz.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Yaklaşık %1. %2 içinde arka planda kendini kurar ve Loomra OS'u hemen kullanabilirsiniz.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Yerel disk</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Bu bilgisayardaki Windows BitLocker ile şifrelenmiş, bu yüzden Wild OS dosyalarınızı ondan okuyamaz. Bunun yerine Windows'tan bir USB sürücüye kopyalayın.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Bu bilgisayardaki Windows BitLocker ile şifrelenmiş, bu yüzden Loomra OS dosyalarınızı ondan okuyamaz. Bunun yerine Windows'tan bir USB sürücüye kopyalayın.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Yer imleriniz ve geçmişiniz birazdan Brave'de hazır olacak.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>%1, %2 kopyalanıyor. Bu sürerken Wild OS'u kullanmaya başlayabilirsiniz.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>%1, %2 kopyalanıyor. Bu sürerken Loomra OS'u kullanmaya başlayabilirsiniz.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Yapımcılarından yeni bir yükleyici, Windows uygulama desteğiyle kurulur</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Store'dan Wild OS sürümü</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Store'dan Loomra OS sürümü</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Zaten Wild OS'ta</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Zaten Loomra OS'ta</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Kurmak için Windows yükleyicisini Wild OS'ta açın</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Kurmak için Windows yükleyicisini Loomra OS'ta açın</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS bunu henüz denemedi</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS bunu henüz denemedi</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS bunu henüz denemedi</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS bunu henüz denemedi</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>Windows sürücünüzdeki %1 için %2 ile biten bir ürün anahtarı var. Windows modu onu kullanır ve kurulumu daha sonra arka planda bitirir. Microsoft lisansı Windows modu ilk başladığında onaylar.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows modu bir Windows lisansı gerektirir ve Wild OS bu bilgisayarda veya Windows sürücüsünde bir tane bulamadı. Hiçbir şey kurulmadı.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows modu bir Windows lisansı gerektirir ve Loomra OS bu bilgisayarda veya Windows sürücüsünde bir tane bulamadı. Hiçbir şey kurulmadı.</translation>
         </message>
     </context>
 </TS>

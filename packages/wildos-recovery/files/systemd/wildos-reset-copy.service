@@ -1,5 +1,5 @@
 [Unit]
-Description=Keep the reset copy at the newest Wild OS release
+Description=Keep the reset copy at the newest Loomra OS release
 After=network-online.target
 Wants=network-online.target
 ConditionPathExists=!/run/initramfs/live

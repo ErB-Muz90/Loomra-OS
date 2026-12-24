@@ -9,7 +9,7 @@
 #        lockdown (only the lockdown password's key slot, SLOT)
 #
 # The prompts use the same words systemd-cryptsetup uses at start-up, so
-# the Wild OS start-up screen shows the same PIN, key and password prompts
+# the Loomra OS start-up screen shows the same PIN, key and password prompts
 # on waking as it does when the PC is switched on.
 
 NAME=$1
@@ -80,7 +80,7 @@ while [ "$resumed" = no ]; do
                 tries=$((tries + 1))
             done ;;
         password)
-            pw=$(ask "Please enter passphrase for disk Wild OS:") || continue
+            pw=$(ask "Please enter passphrase for disk Loomra OS:") || continue
             printf '%s' "$pw" | cryptsetup luksResume "$NAME" --key-file - && resumed=yes ;;
         lockdown)
             pw=$(ask "Please enter lockdown password:") || continue

@@ -1433,8 +1433,8 @@
             <translation>Nazwa</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Laptop z Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Laptop z Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1964,8 +1964,8 @@
             <translation>Zapisz w moim pęku kluczy</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Pęk kluczy jest zablokowany Twoim hasłem do Wild OS, więc zapisane hasła są czytelne tylko wtedy, gdy jesteś zalogowany. Nic nie jest zapisywane, dopóki Windows tego nie zaakceptuje.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Pęk kluczy jest zablokowany Twoim hasłem do Loomra OS, więc zapisane hasła są czytelne tylko wtedy, gdy jesteś zalogowany. Nic nie jest zapisywane, dopóki Windows tego nie zaakceptuje.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Zapisz w moim pęku kluczy</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Pęk kluczy jest zablokowany Twoim hasłem do Wild OS, więc zapisane hasła są czytelne tylko wtedy, gdy jesteś zalogowany. Nic nie jest zapisywane, dopóki serwer tego nie zaakceptuje.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Pęk kluczy jest zablokowany Twoim hasłem do Loomra OS, więc zapisane hasła są czytelne tylko wtedy, gdy jesteś zalogowany. Nic nie jest zapisywane, dopóki serwer tego nie zaakceptuje.</translation>
         </message>
         <message>
             <source>Cancel</source>

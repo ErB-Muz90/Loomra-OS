@@ -4,7 +4,7 @@ import WildOS.UI as UI
 
 // The 44px round buttons at the bottom right of the Ctrl+Alt+Del screen
 // (network, accessibility, power), white 0.10 discs with an 18px icon.
-// Each opens a Wild OS menu above it; its name shows as a tooltip.
+// Each opens a Loomra OS menu above it; its name shows as a tooltip.
 T.AbstractButton {
     id: control
 

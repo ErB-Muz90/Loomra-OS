@@ -68,8 +68,8 @@
             <translation>Cihaz belirtimleri</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Wild OS belirtimleri</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Loomra OS belirtimleri</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>Sürüm %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS ücretsiz ve açık kaynaklıdır. Lisanslarının koşulları altında onu kullanmakta, paylaşmakta ve değiştirmekte özgürsünüz.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS ücretsiz ve açık kaynaklıdır. Lisanslarının koşulları altında onu kullanmakta, paylaşmakta ve değiştirmekte özgürsünüz.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>Yardım alın</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>help.wildos.io adresinde Wild OS'u kullanma ve sorunlarını giderme kılavuzları</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>help.wildos.io adresinde Loomra OS'u kullanma ve sorunlarını giderme kılavuzları</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>Düzeltilebilmesi için neyin yanlış gittiğini bize anlatın</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Wild OS web sitesi</translation>
+            <source>Loomra OS website</source>
+            <translation>Loomra OS web sitesi</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS işaretçiyi kaydedemedi. Diskte yer kaldığını denetleyin.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS işaretçiyi kaydedemedi. Diskte yer kaldığını denetleyin.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Bu dosya Wild OS'un kullanabileceği bir işaretçi değil.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Bu dosya Loomra OS'un kullanabileceği bir işaretçi değil.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>Camda daha güçlü metin</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>Görev çubuğunda, Başlat'ta, açılır pencerelerde ve Wild OS uygulamalarında dolu zemin ve daha parlak metin</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>Görev çubuğunda, Başlat'ta, açılır pencerelerde ve Loomra OS uygulamalarında dolu zemin ve daha parlak metin</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>Gelişmiş koruma sıfırlansın mı?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>Bu sayfadaki her şey Wild OS'un ilk gelişi haline döner ve burada değiştirdikleriniz unutulur. Sıkı ve Maksimum koruma seçeneklerini yeniden açar.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>Bu sayfadaki her şey Loomra OS'un ilk gelişi haline döner ve burada değiştirdikleriniz unutulur. Sıkı ve Maksimum koruma seçeneklerini yeniden açar.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>Bilgisayar yeniden başlamadı</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS, Güvenli Önyükleme bulunmayan legacy BIOS kipinde kuruldu. Bilgisayarın kendisi bunu destekliyor.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS, Güvenli Önyükleme bulunmayan legacy BIOS kipinde kuruldu. Bilgisayarın kendisi bunu destekliyor.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>Bu işlemci IOMMU ortaya çıkmadan önce üretildi. Yalnızca daha yeni bir işlemcide bulunur.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Wild OS bunu bu bilgisayarda kapalı tutuyor, çünkü bu model açıkken uykudan uyanmıyor.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Loomra OS bunu bu bilgisayarda kapalı tutuyor, çünkü bu model açıkken uykudan uyanmıyor.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1497,8 +1497,8 @@
             <translation>Bu bilgisayar Easy Anti-Cheat kullanan oyunları çalıştıramaz</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>Bu oyunları çalıştırmak için Wild OS'un yeniden kurulması gerekir</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>Bu oyunları çalıştırmak için Loomra OS'un yeniden kurulması gerekir</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1509,16 +1509,16 @@
             <translation>Beş denetimin beşi de geçti. Yapılacak başka bir şey yok.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>Başlangıçta mavi bir ekran açılır. Enroll MOK seçeneğini seçin ve kodunuzu yazın. Ardından Wild OS her zamanki gibi başlar.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>Başlangıçta mavi bir ekran açılır. Enroll MOK seçeneğini seçin ve kodunuzu yazın. Ardından Loomra OS her zamanki gibi başlar.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>Bu oyunların ihtiyaç duyduğu donanım eksik. Bunu hiçbir ayar değiştiremez.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>Bilgisayarınız buna hazır. Wild OS, legacy BIOS denen eski yöntemle kuruldu ve bu yöntemde Güvenli Önyükleme yok.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>Bilgisayarınız buna hazır. Loomra OS, legacy BIOS denen eski yöntemle kuruldu ve bu yöntemde Güvenli Önyükleme yok.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1561,20 +1561,20 @@
             <translation>Bilgisayarınızın üretici yazılımı ayarlarında önyükleme kipini %1 olarak ayarlayın ve %2 ya da %3 seçeneğini kapatın.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>Wild OS'u USB bellekten yeniden kurun, ardından bu sayfaya geri dönün.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>Loomra OS'u USB bellekten yeniden kurun, ardından bu sayfaya geri dönün.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Wild OS'ta başka hiçbir şeyin buna ihtiyacı yok. Yalnızca bu oyunlar için.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Loomra OS'ta başka hiçbir şeyin buna ihtiyacı yok. Yalnızca bu oyunlar için.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>Yedekleme'yi aç</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>Bu, Wild OS'un değil, hile önleme yazılımının kuralı. Diğer her şey normal çalışır, başka bir hile önleme kullanan ya da hiç kullanmayan oyunlar da öyle.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>Bu, Loomra OS'un değil, hile önleme yazılımının kuralı. Diğer her şey normal çalışır, başka bir hile önleme kullanan ya da hiç kullanmayan oyunlar da öyle.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1629,16 +1629,16 @@
             <translation>Denetle</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS yeniden bakar ve oyunların başlayacağını size söyler.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS yeniden bakar ve oyunların başlayacağını size söyler.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Wild OS bunları ekranınızın çalışmaya devam edeceği sırayla yapar. İki yeniden başlatma olur ve her birinden sonra sizi buraya geri getirir.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Loomra OS bunları ekranınızın çalışmaya devam edeceği sırayla yapar. İki yeniden başlatma olur ve her birinden sonra sizi buraya geri getirir.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Wild OS bunu ekranınızın çalışmaya devam edeceği sırayla yapar. Bir yeniden başlatma olur ve ardından sizi buraya geri getirir.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Loomra OS bunu ekranınızın çalışmaya devam edeceği sırayla yapar. Bir yeniden başlatma olur ve ardından sizi buraya geri getirir.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1669,12 +1669,12 @@
             <translation>Mavi başlangıç ekranı</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Güvenli Önyükleme yalnızca güvendiği sürücüleri yükler. Wild OS, NVIDIA sürücüsünü bu bilgisayar için oluşturulmuş bir anahtarla imzalayabilir.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Güvenli Önyükleme yalnızca güvendiği sürücüleri yükler. Loomra OS, NVIDIA sürücüsünü bu bilgisayar için oluşturulmuş bir anahtarla imzalayabilir.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Güvenli Önyükleme yalnızca güvendiği sürücüleri yükler. Wild OS, bu bilgisayarda derlenen sürücüleri bu bilgisayar için oluşturulmuş bir anahtarla imzalayabilir.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Güvenli Önyükleme yalnızca güvendiği sürücüleri yükler. Loomra OS, bu bilgisayarda derlenen sürücüleri bu bilgisayar için oluşturulmuş bir anahtarla imzalayabilir.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1717,8 +1717,8 @@
             <translation>Bir yere yazın ya da fotoğrafını çekin. Kodu, yazarken hiçbir şeyin görünmediği mavi ekranda yazacaksınız.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>Bir kez çalışır. Yeniden başlattıktan sonra Wild OS onu unutur.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>Bir kez çalışır. Yeniden başlattıktan sonra Loomra OS onu unutur.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1753,32 +1753,32 @@
             <translation>Kodunuzu (%1) yazın ve Enter tuşuna basın. Yazarken hiçbir şey görünmez.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>%1 seçeneğini seçin. Ardından Wild OS her zamanki gibi başlar.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>%1 seçeneğini seçin. Ardından Loomra OS her zamanki gibi başlar.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>Ok tuşlarını ve Enter tuşunu kullanın. Fare orada çalışmaz. Önce bu sayfanın fotoğrafını çekin.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>Kaçırırsanız hiçbir şey bozulmaz. Wild OS normal şekilde başlar ve buradan yeniden deneyebilirsiniz.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>Kaçırırsanız hiçbir şey bozulmaz. Loomra OS normal şekilde başlar ve buradan yeniden deneyebilirsiniz.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>Daha sonra yeniden başlat</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Bu bilgisayarda bir TPM 2.0 yongası var, ancak üretici yazılımında, yani Wild OS'tan önce gelen ayarlar ekranında kapalı. Wild OS doğrudan oraya yeniden başlayabilir.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Bu bilgisayarda bir TPM 2.0 yongası var, ancak üretici yazılımında, yani Loomra OS'tan önce gelen ayarlar ekranında kapalı. Loomra OS doğrudan oraya yeniden başlayabilir.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU, bilgisayarınızın üretici yazılımında, yani Wild OS'tan önce gelen ayarlar ekranında bir anahtardır. Wild OS doğrudan oraya yeniden başlayabilir.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU, bilgisayarınızın üretici yazılımında, yani Loomra OS'tan önce gelen ayarlar ekranında bir anahtardır. Loomra OS doğrudan oraya yeniden başlayabilir.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Güvenli Önyükleme, bilgisayarınızın üretici yazılımında, yani Wild OS'tan önce gelen ayarlar ekranında bir anahtardır. Wild OS doğrudan oraya yeniden başlayabilir.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Güvenli Önyükleme, bilgisayarınızın üretici yazılımında, yani Loomra OS'tan önce gelen ayarlar ekranında bir anahtardır. Loomra OS doğrudan oraya yeniden başlayabilir.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1909,8 +1909,8 @@
             <translation>Üretici yazılımı ayarlarına yeniden başlat</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>Bu sürücüler imzasız ve Wild OS ile gelmedi. Herhangi biri yüklüyken Easy Anti-Cheat kullanan oyunlar başlamaz.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>Bu sürücüler imzasız ve Loomra OS ile gelmedi. Herhangi biri yüklüyken Easy Anti-Cheat kullanan oyunlar başlamaz.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1941,8 +1941,8 @@
             <translation>Nasıl kaldırılır</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS bunları sizin için imzalayamaz. İhtiyacınız olmayanları kaldırın ya da yapımcısından imzalı bir sürüm isteyin.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS bunları sizin için imzalayamaz. İhtiyacınız olmayanları kaldırın ya da yapımcısından imzalı bir sürüm isteyin.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1969,8 +1969,8 @@
             <translation>Kapat</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>%1 veya %2 görürseniz onu da %3 olarak ayarlayın. Wild OS'un başlaması için gerekli.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>%1 veya %2 görürseniz onu da %3 olarak ayarlayın. Loomra OS'un başlaması için gerekli.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2005,8 +2005,8 @@
             <translation>Kuruldu. Bitirmek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS programların birbirine bakmasını engeller, hile önleyicinin ise oyuna bakması gerekir. Bu ayar, Debian ve Ubuntu'da olduğu gibi bir programın başlattığı programlara bakmasına izin verir.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS programların birbirine bakmasını engeller, hile önleyicinin ise oyuna bakması gerekir. Bu ayar, Debian ve Ubuntu'da olduğu gibi bir programın başlattığı programlara bakmasına izin verir.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2017,12 +2017,12 @@
             <translation>Onu kullanan her oyun için Epic'ten yüklendi.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>Yüklü, ancak hesabınızın onu kullanmasına henüz izin verilmiyor. Wild OS bunu halledebilir.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>Yüklü, ancak hesabınızın onu kullanmasına henüz izin verilmiyor. Loomra OS bunu halledebilir.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>Oyunlar bunu ilk başladıklarında Epic'ten yükler. Bu olmadan beklenmeyen bir hatayla dururlar. Wild OS bunu şimdi yükleyebilir.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>Oyunlar bunu ilk başladıklarında Epic'ten yükler. Bu olmadan beklenmeyen bir hatayla dururlar. Loomra OS bunu şimdi yükleyebilir.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2041,8 +2041,8 @@
             <translation>Başlangıç ayarları</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>Yukarıdakilerin tümü bittiğinde Wild OS bunları kurar.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>Yukarıdakilerin tümü bittiğinde Loomra OS bunları kurar.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2057,24 +2057,24 @@
             <translation>Kurulumu bitirmek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS bu ayarı sizin için değiştirebilir. Yeniden başlatma gerekir.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS bu ayarı sizin için değiştirebilir. Yeniden başlatma gerekir.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>Biri Easy Anti-Cheat'in kendi hizmetidir ve Wild OS onu sizin için yükleyebilir. Diğerleri aşağıda.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>Biri Easy Anti-Cheat'in kendi hizmetidir ve Loomra OS onu sizin için yükleyebilir. Diğerleri aşağıda.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Easy Anti-Cheat'in kendi hizmeti eksik. Wild OS onu sizin için Epic'ten yükleyebilir.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Easy Anti-Cheat'in kendi hizmeti eksik. Loomra OS onu sizin için Epic'ten yükleyebilir.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>Başlangıç ayarları kuruldu. Bitirmek için bilgisayarı yeniden başlatın.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS başlangıç ayarlarını sizin için değiştirebilir. Yeniden başlatma gerekir.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS başlangıç ayarlarını sizin için değiştirebilir. Yeniden başlatma gerekir.</translation>
         </message>
     </context>
     <context>
@@ -2767,8 +2767,8 @@
             <translation>Windows modu yanıt vermedi. Bilgisayarı yeniden başlatıp tekrar deneyin.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Wild OS sürümü kaldırılamadı.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Loomra OS sürümü kaldırılamadı.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3454,16 +3454,16 @@
             <translation>Hiçbir şey değiştirilmedi. Bunun için yönetici parolası gerekir.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS saatin nereden ayarlanacağını değiştiremedi. Biraz sonra yeniden deneyin.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS saatin nereden ayarlanacağını değiştiremedi. Biraz sonra yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS saati değiştiremedi. Biraz sonra yeniden deneyin.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS saati değiştiremedi. Biraz sonra yeniden deneyin.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>Bu, Wild OS'un ayarlayabileceği bir tarih ve saat değil.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>Bu, Loomra OS'un ayarlayabileceği bir tarih ve saat değil.</translation>
         </message>
     </context>
     <context>
@@ -3625,8 +3625,8 @@
             <translation>Saati otomatik ayarla</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Wild OS, hiçbirinin adresinizi görmemesi için Tor üzerinden birkaç siteye sorarak saati doğru tutar</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Loomra OS, hiçbirinin adresinizi görmemesi için Tor üzerinden birkaç siteye sorarak saati doğru tutar</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4085,8 +4085,8 @@
             <translation>İzin ver</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Wild OS'un bu okuyucu için henüz sürücüsü yok.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Loomra OS'un bu okuyucu için henüz sürücüsü yok.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4453,8 +4453,8 @@
             <translation>Neden kapalı</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS sürücüsünü, %1, kapalı tutar: nadiren gerekir ve bilgisayarlara saldırmak için kullanılmıştır.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS sürücüsünü, %1, kapalı tutar: nadiren gerekir ve bilgisayarlara saldırmak için kullanılmıştır.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4481,12 +4481,12 @@
             <translation>Onu çalıştıran sürücü yok.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS'un bunun için sürücüsü yok, bu yüzden ekran temel bir yedekle çalışıyor.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS'un bunun için sürücüsü yok, bu yüzden ekran temel bir yedekle çalışıyor.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS'un bunun için henüz sürücüsü yok.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS'un bunun için henüz sürücüsü yok.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4509,8 +4509,8 @@
             <translation>Sürücüsü yüklendi ve yeniden başlatmadan sonra çalışmaya başlar.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux'ta bunun için sürücü yok. Wild OS, kameranın Apple'dan gelen kendi yazılımıyla birlikte bir sürücü indirebilir.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux'ta bunun için sürücü yok. Loomra OS, kameranın Apple'dan gelen kendi yazılımıyla birlikte bir sürücü indirebilir.</translation>
         </message>
     </context>
     <context>
@@ -4783,8 +4783,8 @@
             <translation>Ekran ayarları kullanılamıyor</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS ekranları ekran hizmetinden okuyamadı.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS ekranları ekran hizmetinden okuyamadı.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4937,8 +4937,8 @@
             <translation>Stil</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>Kartlar, Wild OS'un geri kalanı gibi bir arka plakanın üzerinde durur; yalın pencere öğeleri doğrudan duvar kağıdının üzerinde durur</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>Kartlar, Loomra OS'un geri kalanı gibi bir arka plakanın üzerinde durur; yalın pencere öğeleri doğrudan duvar kağıdının üzerinde durur</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4965,8 +4965,8 @@
             <translation>Pencereler onlarda durur</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>Ölçümler bu bilgisayardan ve Wild OS'un kendi uygulamalarından gelir. Yalnızca Hava Durumu, yazdığınız yerin tahminini almak için internete bağlanır.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>Ölçümler bu bilgisayardan ve Loomra OS'un kendi uygulamalarından gelir. Yalnızca Hava Durumu, yazdığınız yerin tahminini almak için internete bağlanır.</translation>
         </message>
     </context>
     <context>
@@ -5015,8 +5015,8 @@
             <translation>Bir sonraki yeniden başlatmada bir adım daha</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Güvenli Önyükleme açık, bu yüzden Mac'inizin kamera sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Wild OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Güvenli Önyükleme açık, bu yüzden Mac'inizin kamera sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Loomra OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5108,12 +5108,12 @@
             <translation>Parmak izi okuyucuyu başka bir şey kullanıyor. Biraz sonra yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>Wild OS'un bir parmak izini kaldırmak için parolanıza ihtiyacı var.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>Loomra OS'un bir parmak izini kaldırmak için parolanıza ihtiyacı var.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>Wild OS'un bir parmak izi eklemek için parolanıza ihtiyacı var.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>Loomra OS'un bir parmak izi eklemek için parolanıza ihtiyacı var.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5136,8 +5136,8 @@
             <translation>Bu parola doğru değil.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS parolanızı denetleyemedi. Yeniden deneyin.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS parolanızı denetleyemedi. Yeniden deneyin.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5164,16 +5164,16 @@
             <translation>Bunu değiştirmek için yönetici parolası gerekir.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS değişikliği yapamadı.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS değişikliği yapamadı.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>Bu okuyucu hâlâ Windows Hello'dan bir anahtar tutuyor, bu yüzden Wild OS onu kullanamaz. Wild OS bu anahtarı asla değiştirmez, çünkü bir hata okuyucuyu kalıcı olarak bozar. Windows hâlâ bu bilgisayardaysa anahtarı aktarılabilir: help.wildos.io/security/fingerprint-dell-xps/ adresine bakın. O zamana kadar parolanızla oturum açın.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>Bu okuyucu hâlâ Windows Hello'dan bir anahtar tutuyor, bu yüzden Loomra OS onu kullanamaz. Loomra OS bu anahtarı asla değiştirmez, çünkü bir hata okuyucuyu kalıcı olarak bozar. Windows hâlâ bu bilgisayardaysa anahtarı aktarılabilir: help.wildos.io/security/fingerprint-dell-xps/ adresine bakın. O zamana kadar parolanızla oturum açın.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Wild OS hangi parmakların zaten ayarlı olduğunu denetleyemedi. Yeniden deneyin.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Loomra OS hangi parmakların zaten ayarlı olduğunu denetleyemedi. Yeniden deneyin.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5859,8 +5859,8 @@
             <translation>Windows modu</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>Yalnızca bu bilgisayarla konuşur, ağınızla asla. Wild OS tarafından yönetilir.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>Yalnızca bu bilgisayarla konuşur, ağınızla asla. Loomra OS tarafından yönetilir.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5944,8 +5944,8 @@
             <translation>Yazı tipleri</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Wild OS varsayılanı</translation>
+            <source>Loomra OS default</source>
+            <translation>Loomra OS varsayılanı</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5964,8 +5964,8 @@
             <translation>İptal</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Wild OS ve diğer uygulamalarınızdaki menüler, pencereler ve metin bu yazı tipini kullanır. Metin boyutu değişmez.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Loomra OS ve diğer uygulamalarınızdaki menüler, pencereler ve metin bu yazı tipini kullanır. Metin boyutu değişmez.</translation>
         </message>
     </context>
     <context>
@@ -6126,12 +6126,12 @@
             <translation>Metni her uygulamada büyütür</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Wild OS varsayılanına sıfırla</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Loomra OS varsayılanına sıfırla</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Wild OS'un tasarlandığı yazı tipi olan %1 yazı tipine geri dönün</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Loomra OS'un tasarlandığı yazı tipi olan %1 yazı tipine geri dönün</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6575,8 +6575,8 @@
             <translation>Diskin yüzde 10'undan azı boşken işaretli öğeleri temizler. Nelerin kaldırıldığı size bildirilir.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>Wild OS'ta temizlenecek kayıt defteri ve birleştirilecek bir şey yok. Bu sayfa yalnızca yer geri kazanmakla ilgilidir.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>Loomra OS'ta temizlenecek kayıt defteri ve birleştirilecek bir şey yok. Bu sayfa yalnızca yer geri kazanmakla ilgilidir.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7158,8 +7158,8 @@
             <translation>NVIDIA'nın sürücüsü bu bilgisayarda başlamadı</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>Masaüstü onunla hiç görünmedi, bu yüzden Wild OS açık sürücüyü geri koydu. Bilgisayarın o sırada ne yaptığı /var/log/wildos/graphics-driver içine kaydedildi.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>Masaüstü onunla hiç görünmedi, bu yüzden Loomra OS açık sürücüyü geri koydu. Bilgisayarın o sırada ne yaptığı /var/log/wildos/graphics-driver içine kaydedildi.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7182,8 +7182,8 @@
             <translation>Açık sürücü (yerleşik)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Wild OS ile gelir ve her NVIDIA kartında çalışır. Günlük kullanım için yeterli, oyunlarda ve 3B'de daha yavaş.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Loomra OS ile gelir ve her NVIDIA kartında çalışır. Günlük kullanım için yeterli, oyunlarda ve 3B'de daha yavaş.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7194,20 +7194,20 @@
             <translation>Bir sonraki yeniden başlatmada bir adım daha</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın NVIDIA sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Wild OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın NVIDIA sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Loomra OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>Yazarken ekranda hiçbir şey görünmez. Mavi ekran geçip giderse, anahtar kaydedilene kadar Wild OS temel grafiklerle başlar. Yeni bir kod almak için buradan yeniden yükleyin.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>Yazarken ekranda hiçbir şey görünmez. Mavi ekran geçip giderse, anahtar kaydedilene kadar Loomra OS temel grafiklerle başlar. Yeni bir kod almak için buradan yeniden yükleyin.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>Bitirmek için yeniden başlat</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>Şimdi yeniden başlatın: siz başlatana kadar uygulamalar açılmayabilir. Masaüstü NVIDIA'nın sürücüsüyle görünmezse bilgisayarı açık bırakın. Wild OS açık sürücüyü geri koyar ve birkaç dakika içinde kendiliğinden yeniden başlar.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>Şimdi yeniden başlatın: siz başlatana kadar uygulamalar açılmayabilir. Masaüstü NVIDIA'nın sürücüsüyle görünmezse bilgisayarı açık bırakın. Loomra OS açık sürücüyü geri koyar ve birkaç dakika içinde kendiliğinden yeniden başlar.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7286,16 +7286,16 @@
             <translation>Önerilen</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>Şu anda yüklü. Debian'ın sunduğu 550 sürümü. Wild OS artık bu kart için bu sürümü sunmuyor, çünkü daha hatalı, özellikle VSync ile. VSync kapalıyken oyunlarda titreme ve görüntü yırtılması olabilir, Xwayland üzerinden çalışan oyunlar, örneğin Minecraft Java Edition, tam ekranda çökebilir. Yukarıdaki NVIDIA'nın kendi sürümü bunu düzeltir.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>Şu anda yüklü. Debian'ın sunduğu 550 sürümü. Loomra OS artık bu kart için bu sürümü sunmuyor, çünkü daha hatalı, özellikle VSync ile. VSync kapalıyken oyunlarda titreme ve görüntü yırtılması olabilir, Xwayland üzerinden çalışan oyunlar, örneğin Minecraft Java Edition, tam ekranda çökebilir. Yukarıdaki NVIDIA'nın kendi sürümü bunu düzeltir.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>Oyunlarda ve 3B işlerde açık sürücüden daha hızlı. Debian'ın sunduğu 550 sürümü, bu kart için sunulan tek NVIDIA sürücüsü. NVIDIA'nın kendi sürümünden daha hatalı, özellikle VSync ile: VSync kapalıyken oyunlarda titreme ve görüntü yırtılması olabilir, Xwayland üzerinden çalışan oyunlar, örneğin Minecraft Java Edition, tam ekranda çökebilir. Oyunun ayarlarında VSync'i açmak sorunların çoğunu önler.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Wild OS'un sunduğu sürümlerin hiçbiri bu kartı desteklemiyor, bu yüzden kullanılamıyor.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Loomra OS'un sunduğu sürümlerin hiçbiri bu kartı desteklemiyor, bu yüzden kullanılamıyor.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7310,15 +7310,15 @@
             <translation>Debian'ın NVIDIA sürücüsünü yükle</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>NVIDIA'nın sürücüleri, doğrudan NVIDIA'dan. Aşağıdan sürümü seçin: yalnızca bu kartı destekleyenler listelenir. Bu sürümün güncellemeleri Wild OS'un güncellemeleriyle gelir.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>NVIDIA'nın sürücüleri, doğrudan NVIDIA'dan. Aşağıdan sürümü seçin: yalnızca bu kartı destekleyenler listelenir. Bu sürümün güncellemeleri Loomra OS'un güncellemeleriyle gelir.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>Wild OS'un geçmişi tutan bölümü yüklü değil.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>Loomra OS'un geçmişi tutan bölümü yüklü değil.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7337,8 +7337,8 @@
             <translation>%1 şu anda okunamadı.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>Wild OS'un bu listeyi tutan bölümü yanıt vermedi.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>Loomra OS'un bu listeyi tutan bölümü yanıt vermedi.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7352,8 +7352,8 @@
             <translation>Ne oldu</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS'un yaptıkları</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS'un yaptıkları</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7463,8 +7463,8 @@
             <translation>Kamera ve mikrofon</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Wild OS geçmişi: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Loomra OS geçmişi: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7714,8 +7714,8 @@
             <translation>Sürmediği sürece yapılacak bir şey yok. Sürerse, düzeltilebilmesi için bir rapor gönderin.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>Wild OS'un bir bölümü beklenmedik şekilde durdu</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>Loomra OS'un bir bölümü beklenmedik şekilde durdu</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8154,12 +8154,12 @@
             <translation>Bir geri yükleme noktası kaydedildi</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS ona geri dönebilir.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS ona geri dönebilir.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>Wild OS'un kendi dosyalarının bir kopyası %1 saatinde kaydedildi, böylece bu bilgisayar o zamanki haline dönebilir.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>Loomra OS'un kendi dosyalarının bir kopyası %1 saatinde kaydedildi, böylece bu bilgisayar o zamanki haline dönebilir.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8258,8 +8258,8 @@
             <translation>%2 içinden %1.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>Diskin yüzde 10'undan azı %1 saatinde boştu, bu yüzden Wild OS, Yer aç bölümünde işaretli öğeleri temizledi.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>Diskin yüzde 10'undan azı %1 saatinde boştu, bu yüzden Loomra OS, Yer aç bölümünde işaretli öğeleri temizledi.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8468,8 +8468,8 @@
             <translation>Başladı.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>Diskin kilidini parolanızla açtı ve Wild OS'u başlattı.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>Diskin kilidini parolanızla açtı ve Loomra OS'u başlattı.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8496,8 +8496,8 @@
             <translation>biri oturum açtı</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>Wild OS veya bir yönetici tarafından</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>Loomra OS veya bir yönetici tarafından</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8560,16 +8560,16 @@
             <translation>Gücü kesildi veya yanıt vermeyi bıraktı.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS'un kaydettiği son şey %1 idi. Ardından uyku sırasında kapanmadan durdu: pil bitti, güç kesildi, güç düğmesine basılı tutuldu veya yanıt vermeyi bıraktı.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS'un kaydettiği son şey %1 idi. Ardından uyku sırasında kapanmadan durdu: pil bitti, güç kesildi, güç düğmesine basılı tutuldu veya yanıt vermeyi bıraktı.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS'un kaydettiği son şey %1 idi. Ardından, %2 beri kapak kapalıyken kapanmadan durdu: pil bitti, güç kesildi, güç düğmesine basılı tutuldu veya yanıt vermeyi bıraktı.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS'un kaydettiği son şey %1 idi. Ardından, %2 beri kapak kapalıyken kapanmadan durdu: pil bitti, güç kesildi, güç düğmesine basılı tutuldu veya yanıt vermeyi bıraktı.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS'un kaydettiği son şey %1 idi. Ardından kapanmadan durdu: pil bitti, güç kesildi, güç düğmesine basılı tutuldu veya yanıt vermeyi bıraktı.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS'un kaydettiği son şey %1 idi. Ardından kapanmadan durdu: pil bitti, güç kesildi, güç düğmesine basılı tutuldu veya yanıt vermeyi bıraktı.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8596,8 +8596,8 @@
             <translation>birisi</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>Wild OS istediğinde</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>Loomra OS istediğinde</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8720,8 +8720,8 @@
             <translation>Nedeni kaydedilmedi.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1 çalışırken Wild OS'tan bunu yapmamasını istedi.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1 çalışırken Loomra OS'tan bunu yapmamasını istedi.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8740,8 +8740,8 @@
             <translation>Başka bir ekran bağlıydı ve bu durumda kapağı kapatma hiçbir şey yapmayacak şekilde ayarlı.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>Kapağı kapatma, kapat olarak ayarlı ve kapanmaya başladı: Wild OS oturumu kapatmaya başladı. Açık bir uygulama, genellikle çalışmanızı kaydetmek isteyip istemediğinizi sorarak bunu geciktirdi ve kapak kapalıyken kimse yanıtlayamadı. Bir uygulama sorduktan sonra kapatma iptal edilir, bu yüzden bilgisayar başka bir yolla kapatılana kadar açık kalır.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>Kapağı kapatma, kapat olarak ayarlı ve kapanmaya başladı: Loomra OS oturumu kapatmaya başladı. Açık bir uygulama, genellikle çalışmanızı kaydetmek isteyip istemediğinizi sorarak bunu geciktirdi ve kapak kapalıyken kimse yanıtlayamadı. Bir uygulama sorduktan sonra kapatma iptal edilir, bu yüzden bilgisayar başka bir yolla kapatılana kadar açık kalır.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9114,8 +9114,8 @@
             <translation>%1, %2 saatinde.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>Wild OS tarafından.</translation>
+            <source>By Loomra OS.</source>
+            <translation>Loomra OS tarafından.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9142,20 +9142,20 @@
             <translation>%2 saatinde, bir sonraki başlangıçta geri yükleme noktası %1 durumuna dönülmesi ayarlandı.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Wild OS'un kendi dosyaları, başlangıç kurtarmasından, %3 saatinde geri yükleme noktası %1 (%2) durumuna döndü.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Loomra OS'un kendi dosyaları, başlangıç kurtarmasından, %3 saatinde geri yükleme noktası %1 (%2) durumuna döndü.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Wild OS'un kendi dosyaları %3 saatinde geri yükleme noktası %1 (%2) durumuna döndü.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Loomra OS'un kendi dosyaları %3 saatinde geri yükleme noktası %1 (%2) durumuna döndü.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Wild OS'un kendi dosyaları, başlangıç kurtarmasından, %2 saatinde geri yükleme noktası %1 durumuna döndü.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Loomra OS'un kendi dosyaları, başlangıç kurtarmasından, %2 saatinde geri yükleme noktası %1 durumuna döndü.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Wild OS'un kendi dosyaları %2 saatinde geri yükleme noktası %1 durumuna döndü.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Loomra OS'un kendi dosyaları %2 saatinde geri yükleme noktası %1 durumuna döndü.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9194,24 +9194,24 @@
             <translation>Geri almak için Sistem &gt; Kurtarma bölümünde “Önceki bir sürüme dönmeden önce” noktasına dönün.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Wild OS sıfırlandı</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Loomra OS sıfırlandı</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>Dosyalarınız korunuyor. Önce bir geri yükleme noktası kaydedildi.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Wild OS'u sıfırlama, başlangıç kurtarmasından, dosyalarınız korunarak %1 saatinde başladı.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Loomra OS'u sıfırlama, başlangıç kurtarmasından, dosyalarınız korunarak %1 saatinde başladı.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>Bir geri yükleme noktası kaydetti, sonra Wild OS'un kendi dosyalarını bu bilgisayarda tutulan kopyaya geri koydu. Dosyalarınız ve hesaplarınız korundu.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>Bir geri yükleme noktası kaydetti, sonra Loomra OS'un kendi dosyalarını bu bilgisayarda tutulan kopyaya geri koydu. Dosyalarınız ve hesaplarınız korundu.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>Özlediğiniz uygulamaları Store'dan yeniden yükleyin. Bir sorun varsa Sistem &gt; Kurtarma bölümünde “Wild OS sıfırlanmadan önce” noktasına dönün.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>Özlediğiniz uygulamaları Store'dan yeniden yükleyin. Bir sorun varsa Sistem &gt; Kurtarma bölümünde “Loomra OS sıfırlanmadan önce” noktasına dönün.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9234,8 +9234,8 @@
             <translation>Ne oldu</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS'un yaptıkları</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS'un yaptıkları</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9686,8 +9686,8 @@
             <translation>Yakın zamanda yüklenen veya güncelleştirilen</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1, Wild OS'un parçası olduğu için kaldırılamaz.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1, Loomra OS'un parçası olduğu için kaldırılamaz.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9750,8 +9750,8 @@
             <translation>Yüklü uygulama</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Wild OS'un parçası</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Loomra OS'un parçası</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9798,8 +9798,8 @@
             <translation>Flathub sürümü, bu bilgisayardaki herkes için yüklü</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS sürümü</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS sürümü</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9820,12 +9820,12 @@
             <translation>Bu ayar kullanılamıyor</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS bunu açamadı. Ayarlar'ı yeniden başlatmak yardımcı olabilir.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS bunu açamadı. Ayarlar'ı yeniden başlatmak yardımcı olabilir.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>Bunu sağlayan Wild OS bölümü bu bilgisayarda yüklü değil.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>Bunu sağlayan Loomra OS bölümü bu bilgisayarda yüklü değil.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10281,8 +10281,8 @@
             <translation>Bu bir dakika sürer.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS yazma yöntemini bir kez indirir, ardından Windows tuşu + Boşluk ile ona geçersiniz.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS yazma yöntemini bir kez indirir, ardından Windows tuşu + Boşluk ile ona geçersiniz.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10821,8 +10821,8 @@
             <translation>Önce başka bir bilgisayar bağlayın</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>Yansıtılan klasörler, Bağlantılı cihazlar'da birbirine bağlanmış Wild OS çalıştıran bilgisayarlar arasında çalışır. Bağlantılı bir bilgisayar aynı ağdayken burada görünür.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Yansıtılan klasörler, Bağlantılı cihazlar'da birbirine bağlanmış Loomra OS çalıştıran bilgisayarlar arasında çalışır. Bağlantılı bir bilgisayar aynı ağdayken burada görünür.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11838,8 +11838,8 @@
             <translation>Parola verilmedi.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS bunu değiştiremedi. Yeniden deneyin.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS bunu değiştiremedi. Yeniden deneyin.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11866,8 +11866,8 @@
             <translation>VPN eklenmedi</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS ayrıntılarını yazamadı. Yeniden deneyin.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS ayrıntılarını yazamadı. Yeniden deneyin.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12331,8 +12331,8 @@
             <translation>Eklediğiniz kişiler burada ve oturum açma ekranında görünür.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>Standart kullanıcısınız, bu yüzden Wild OS diğer hesapları değiştirmeden önce yönetici parolasını isteyecek.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>Standart kullanıcısınız, bu yüzden Loomra OS diğer hesapları değiştirmeden önce yönetici parolasını isteyecek.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12426,8 +12426,8 @@
             <translation>Bu sayfa açılamadı</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>Bu sayfanın ihtiyaç duyduğu bir şey eksik veya bozuk. Wild OS'u güncelleştirmek genellikle bunu düzeltir. Düzeltmezse lütfen ne yaptığınızı bize bildirin.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>Bu sayfanın ihtiyaç duyduğu bir şey eksik veya bozuk. Loomra OS'u güncelleştirmek genellikle bunu düzeltir. Düzeltmezse lütfen ne yaptığınızı bize bildirin.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12489,8 +12489,8 @@
             <translation>Bildirimler</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>Uygulamalardan ve Wild OS'tan gelen uyarılar, rahatsız etmeyin</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>Uygulamalardan ve Loomra OS'tan gelen uyarılar, rahatsız etmeyin</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12509,8 +12509,8 @@
             <translation>Yer aç</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Wild OS ve uygulamalarınızın artık ihtiyaç duymadıklarını temizleyin</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Loomra OS ve uygulamalarınızın artık ihtiyaç duymadıklarını temizleyin</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13216,8 +13216,8 @@
             <translation>Yakındaki bilgisayarlar</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>Bu ağdaki başka bir Wild OS bilgisayarında Ayarlar &gt; Bağlantılı cihazlar'ı açın ve Cihaz bağla'yı seçin. Burada görünür. İki bilgisayarda da ağın Ev olarak işaretlenmesi gerekir.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Bu ağdaki başka bir Loomra OS bilgisayarında Ayarlar &gt; Bağlantılı cihazlar'ı açın ve Cihaz bağla'yı seçin. Burada görünür. İki bilgisayarda da ağın Ev olarak işaretlenmesi gerekir.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13553,8 +13553,8 @@
             <translation>%%1</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13673,12 +13673,12 @@
             <translation>Telefonunuzu veya başka bir bilgisayarı bağlayın</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>Telefonunuzun bildirimlerini, mesajlarını ve aramalarını burada görün, panoyu ve dosyaları paylaşın ve onu erişim noktası olarak kullanın. Birinde kopyalayıp diğerinde yapıştırmak ve aralarında dosya göndermek için başka bir Wild OS bilgisayarı bağlayın. Hesap gerekmeden doğrudan ikisi arasında çalışır.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Telefonunuzun bildirimlerini, mesajlarını ve aramalarını burada görün, panoyu ve dosyaları paylaşın ve onu erişim noktası olarak kullanın. Birinde kopyalayıp diğerinde yapıştırmak ve aralarında dosya göndermek için başka bir Loomra OS bilgisayarı bağlayın. Hesap gerekmeden doğrudan ikisi arasında çalışır.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Bağlantılı cihazlar deneyseldir. Telefonlarda Wild OS Mobile gerekir, bilgisayarların ise Ev olarak işaretlenmiş bir ağda olması gerekir.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Bağlantılı cihazlar deneyseldir. Telefonlarda Loomra OS Mobile gerekir, bilgisayarların ise Ev olarak işaretlenmiş bir ağda olması gerekir.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13693,8 +13693,8 @@
             <translation>Aşağıda gösteriliyor</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13767,12 +13767,12 @@
             <translation>Bu parola doğru değil.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS PIN'i kaydedemedi. Biraz sonra yeniden deneyin.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS PIN'i kaydedemedi. Biraz sonra yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS PIN'i kaldıramadı. Biraz sonra yeniden deneyin.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS PIN'i kaldıramadı. Biraz sonra yeniden deneyin.</translation>
         </message>
     </context>
     <context>
@@ -13922,8 +13922,8 @@
             <translation>Kritik pil düzeyi</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>Bunun altında Wild OS, pil bitmeden önce harekete geçer</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>Bunun altında Loomra OS, pil bitmeden önce harekete geçer</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14432,12 +14432,12 @@
             <translation>Sürücü yüklenmedi</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS sürücüyü indiremedi. Çevrimiçi olduğunuzu denetleyip yeniden deneyin.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS sürücüyü indiremedi. Çevrimiçi olduğunuzu denetleyip yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS sürücüsünü indiremedi. Çevrimiçi olduğunuzdan emin olun, sonra yeniden deneyin.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS sürücüsünü indiremedi. Çevrimiçi olduğunuzdan emin olun, sonra yeniden deneyin.</translation>
         </message>
     </context>
     <context>
@@ -14619,16 +14619,16 @@
             <translation>Sürücüsünü al</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Wild OS'ta bu yazıcının sürücüsü henüz yok. İnternetten indirilir.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Loomra OS'ta bu yazıcının sürücüsü henüz yok. İnternetten indirilir.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>Sürücüyü al</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>Wild OS, yazıcıyı eklediğinizde bu sürücüyü indirir</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>Loomra OS, yazıcıyı eklediğinizde bu sürücüyü indirir</translation>
         </message>
     </context>
     <context>
@@ -15430,8 +15430,8 @@
             <translation>Denetle</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>NVIDIA'nın kendi sürücüsü, Güvenli Önyükleme açılmadan önce Wild OS'un anahtarının üretici yazılımında olmasını gerektirir</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>NVIDIA'nın kendi sürücüsü, Güvenli Önyükleme açılmadan önce Loomra OS'un anahtarının üretici yazılımında olmasını gerektirir</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15702,8 +15702,8 @@
             <translation>Disk şifreleme</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>Diğer her şeyin üzerine kurulduğu temel. Diskiniz Wild OS yüklenirken şifrelendi.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>Diğer her şeyin üzerine kurulduğu temel. Diskiniz Loomra OS yüklenirken şifrelendi.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15726,16 +15726,16 @@
             <translation>Bir diski yerinde şifrelemek henüz kullanılamıyor</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Bu bilgisayarı alan herkes üzerindekileri okuyabilir. Sonraki adımlar bilgisayar açıkken yine yardımcı olur ve Wild OS'u şifreleme açık olarak yeniden yüklemek onu tamamen korur.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>Bu bilgisayarı alan herkes üzerindekileri okuyabilir. Sonraki adımlar bilgisayar açıkken yine yardımcı olur ve Loomra OS'u şifreleme açık olarak yeniden yüklemek onu tamamen korur.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>Durum</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>Açık, Wild OS ve kaydettiğiniz her şey için</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>Açık, Loomra OS ve kaydettiğiniz her şey için</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15821,8 +15821,8 @@
             <translation>Kilit ekranı, parola ve parmak iziyle oturum açma</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>Panik tuşu, güvenlik duvarı ve Wild OS'taki diğer her şey</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>Panik tuşu, güvenlik duvarı ve Loomra OS'taki diğer her şey</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16363,8 +16363,8 @@
             <translation>Kurtarma anahtarınızın hâlâ sizde olduğunu denetleyin</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>Diğer her şey kaybolursa geri dönüş yolu. Wild OS onu yüklenirken oluşturdu ve bir kez gösterdi. Bu bilgisayarda hiçbir yerde tutulmaz, bu yüzden yalnızca sizin kopyanız geçerlidir.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>Diğer her şey kaybolursa geri dönüş yolu. Loomra OS onu yüklenirken oluşturdu ve bir kez gösterdi. Bu bilgisayarda hiçbir yerde tutulmaz, bu yüzden yalnızca sizin kopyanız geçerlidir.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16439,8 +16439,8 @@
             <translation>Yazdır</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Wild OS kurtarma anahtarı</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Loomra OS kurtarma anahtarı</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16542,8 +16542,8 @@
             <translation>Güvenli Önyükleme'yi aç</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Yalnızca Wild OS'un kendi başlangıç dosyalarının çalışabilmesini sağlar, böylece siz yokken kimse onları sessizce değiştiremez.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Yalnızca Loomra OS'un kendi başlangıç dosyalarının çalışabilmesini sağlar, böylece siz yokken kimse onları sessizce değiştiremez.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16562,16 +16562,16 @@
             <translation>Sizin için yapıldı</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Wild OS başlangıç dosyaları imzalandı</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Loomra OS başlangıç dosyaları imzalandı</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>Bitti</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>Wild OS anahtarı bu bilgisayarın üretici yazılımı listesine eklendi</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>Loomra OS anahtarı bu bilgisayarın üretici yazılımı listesine eklendi</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16626,8 +16626,8 @@
             <translation>Bilgisayar gözünüzün önünde değilken başlangıç dosyalarını değiştiren biri, böylece parolanızı bir sonraki yazışınızda bir kopyasını alır</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Wild OS'un altına saklanıp ondan önce yüklenen kötü amaçlı yazılım</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Loomra OS'un altına saklanıp ondan önce yüklenen kötü amaçlı yazılım</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17355,12 +17355,12 @@
             <translation>Disk şifrelenmiş. Disk parolanız olmadan, sürücü bu bilgisayardan çıkarılsa bile kimse dosyalarınızı okuyamaz.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>Wild OS'u yükleme ortamından çalıştırıyorsunuz, bu yüzden bu bilgisayarda henüz hiçbir şey depolanmıyor. Şifreleme, yükleme sırasında sunulur.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>Loomra OS'u yükleme ortamından çalıştırıyorsunuz, bu yüzden bu bilgisayarda henüz hiçbir şey depolanmıyor. Şifreleme, yükleme sırasında sunulur.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Dosyalarınız şifrelenmemiş, bu yüzden bu bilgisayarın sürücüsüne sahip olan herkes bunları okuyabilir. Şifreleme yalnızca Wild OS yüklenirken ayarlanabilir: açmak için dosyalarınızı yedekleyin ve Wild OS'u “Wild OS'u şifrele” işaretli olarak yeniden yükleyin.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>Dosyalarınız şifrelenmemiş, bu yüzden bu bilgisayarın sürücüsüne sahip olan herkes bunları okuyabilir. Şifreleme yalnızca Loomra OS yüklenirken ayarlanabilir: açmak için dosyalarınızı yedekleyin ve Loomra OS'u “Loomra OS'u şifrele” işaretli olarak yeniden yükleyin.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17375,16 +17375,16 @@
             <translation>1 güvenlik güncelleştirmesi yüklenmeye hazır. Bunlar, birinin bu bilgisayara girmesine yol açabilecek sorunları düzeltir.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS henüz güncelleştirmeleri denetlemedi, bu yüzden bekleyen olup olmadığını söyleyemez.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS henüz güncelleştirmeleri denetlemedi, bu yüzden bekleyen olup olmadığını söyleyemez.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS bir haftadan uzun süredir güncelleştirmeleri denetleyemedi, bu yüzden bekleyen olup olmadığını söyleyemez.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS bir haftadan uzun süredir güncelleştirmeleri denetleyemedi, bu yüzden bekleyen olup olmadığını söyleyemez.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>Wild OS bu bilgisayara yüklendikten sonra güncelleştirmeler yüklenir.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>Loomra OS bu bilgisayara yüklendikten sonra güncelleştirmeler yüklenir.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17411,16 +17411,16 @@
             <translation>USB bağlantı noktasına takılan her şey, bilgisayara saldırmak için yapılmış cihazlar dahil, hemen çalışır. Sıradan sürücü, klavye, fare, web kamerası veya ses cihazı olmayan yeni cihazları siz izin verene kadar engellemek için bunu açın.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>Bilgisayar, başlamadan önce Wild OS'a kimsenin müdahale etmediğini denetler.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>Bilgisayar, başlamadan önce Loomra OS'a kimsenin müdahale etmediğini denetler.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>Bu bilgisayarın üretici yazılımı Güvenli Önyükleme sunmuyor, bu yüzden açılacak bir şey yok.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Güvenli Önyükleme, başlamadan önce Wild OS'a kimsenin müdahale etmediğini denetler. Wild OS'ta değil, bilgisayarın üretici yazılımı ayarlarında açılır.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Güvenli Önyükleme, başlamadan önce Loomra OS'a kimsenin müdahale etmediğini denetler. Loomra OS'ta değil, bilgisayarın üretici yazılımı ayarlarında açılır.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17435,24 +17435,24 @@
             <translation>Bu bilgisayarda diğer bilgisayarlardan gelen bağlantıları kabul eden hiçbir şey yok.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>%1 hizmet diğer bilgisayarlardan gelen bağlantıları kabul ediyor. Wild OS kendiliğinden hiçbirini açmaz, yani yüklediğiniz bir uygulama veya açtığınız bir paylaşım özelliği bunu başlattı. Kullanmıyorsanız buna ihtiyaç duyan uygulamayı kaldırın veya kapatın.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>%1 hizmet diğer bilgisayarlardan gelen bağlantıları kabul ediyor. Loomra OS kendiliğinden hiçbirini açmaz, yani yüklediğiniz bir uygulama veya açtığınız bir paylaşım özelliği bunu başlattı. Kullanmıyorsanız buna ihtiyaç duyan uygulamayı kaldırın veya kapatın.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 hizmet diğer bilgisayarlardan gelen bağlantıları kabul ediyor. Wild OS kendiliğinden hiçbirini açmaz, yani yüklediğiniz bir uygulama veya açtığınız bir paylaşım özelliği bunu başlattı. Kullanmıyorsanız buna ihtiyaç duyan uygulamayı kaldırın veya kapatın.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 hizmet diğer bilgisayarlardan gelen bağlantıları kabul ediyor. Loomra OS kendiliğinden hiçbirini açmaz, yani yüklediğiniz bir uygulama veya açtığınız bir paylaşım özelliği bunu başlattı. Kullanmıyorsanız buna ihtiyaç duyan uygulamayı kaldırın veya kapatın.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Steam ve 32 bit uygulamalar açık, bu yüzden Steam ve eski oyunlar gibi 32 bit programlar çalışabilir. Bunları çalıştırmak için sistem, Wild OS'un normalde dışarıda bıraktığı bir bölümü tutar ve bu bölümde yıllar içinde ciddi güvenlik açıkları görüldü. Çalıştırdığınız uygulamalar ayrıca sanal bir klavye veya oyun denetleyicisi oluşturabilir, Steam denetleyiciler için buna ihtiyaç duyar. Artık gerekmediğinde kapatın. Yeniden başlatma gerekir.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Steam ve 32 bit uygulamalar açık, bu yüzden Steam ve eski oyunlar gibi 32 bit programlar çalışabilir. Bunları çalıştırmak için sistem, Loomra OS'un normalde dışarıda bıraktığı bir bölümü tutar ve bu bölümde yıllar içinde ciddi güvenlik açıkları görüldü. Çalıştırdığınız uygulamalar ayrıca sanal bir klavye veya oyun denetleyicisi oluşturabilir, Steam denetleyiciler için buna ihtiyaç duyar. Artık gerekmediğinde kapatın. Yeniden başlatma gerekir.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 ve %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS korumanızı denetleyemedi</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS korumanızı denetleyemedi</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17487,16 +17487,16 @@
             <translation>Koruma denetimi bu bilgisayarda yüklü değil.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>32 bit uygulamalar açık, bu da sistemin ciddi güvenlik açıkları görülmüş bir bölümünü tutar. Wild OS'un denetlediği diğer her şey yolunda.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>32 bit uygulamalar açık, bu da sistemin ciddi güvenlik açıkları görülmüş bir bölümünü tutar. Loomra OS'un denetlediği diğer her şey yolunda.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1 hepsi açık.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Wild OS'un denetlediği her şey yolunda.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Loomra OS'un denetlediği her şey yolunda.</translation>
         </message>
     </context>
     <context>
@@ -17672,8 +17672,8 @@
             <translation>Bir şeyler ters giderse</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS'u sıfırla</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS'u sıfırla</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17692,8 +17692,8 @@
             <translation>Önceki sürümler, güvenli mod ve onarım araçları. Ya da bilgisayar başlarken Shift tuşunu basılı tutun.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>Önceki sürümler, güvenli mod ve onarım araçları. Wild OS kopyası bu bilgisayara yerleştirildiğinde kullanılabilir.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>Önceki sürümler, güvenli mod ve onarım araçları. Loomra OS kopyası bu bilgisayara yerleştirildiğinde kullanılabilir.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17755,8 +17755,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS'u sıfırla</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS'u sıfırla</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17779,8 +17779,8 @@
             <translation>Tüm diski siler ve şifrelemeyi yeni bir anahtarla yeniden kurar. Bilgisayarı satmak veya vermek için.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>En az 4 GB bellek gerekir, çünkü disk silinirken Wild OS bellekten çalışır.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>En az 4 GB bellek gerekir, çünkü disk silinirken Loomra OS bellekten çalışır.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17847,24 +17847,24 @@
             <translation>Her şey kaldırılsın mı?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Yaklaşık 15 dakika sürer ve bilgisayar bir kez yeniden başlar. Bu bilgisayarda tutulan Wild OS kopyasını kullanır, bu yüzden internet olmadan çalışır.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Yaklaşık 15 dakika sürer ve bilgisayar bir kez yeniden başlar. Bu bilgisayarda tutulan Loomra OS kopyasını kullanır, bu yüzden internet olmadan çalışır.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>Bu bilgisayardaki tüm dosyalar kalıcı olarak silinir, ardından Wild OS bu bilgisayarda tutulan kopyadan yeniden kurulur. Yeni bir disk parolası seçersiniz ve yeni bir kurtarma anahtarı alırsınız.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>Bu bilgisayardaki tüm dosyalar kalıcı olarak silinir, ardından Loomra OS bu bilgisayarda tutulan kopyadan yeniden kurulur. Yeni bir disk parolası seçersiniz ve yeni bir kurtarma anahtarı alırsınız.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>Dosyalarımın silineceğini anlıyorum</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Wild OS kopyası henüz bu bilgisayarda değil. Wild OS'un bir sonraki sürümüyle gelir.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Loomra OS kopyası henüz bu bilgisayarda değil. Loomra OS'un bir sonraki sürümüyle gelir.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>Bu bilgisayardaki Wild OS kopyası denetimden geçmedi, bu yüzden kullanılamaz. Yenisi bir sonraki sürümle gelir.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>Bu bilgisayardaki Loomra OS kopyası denetimden geçmedi, bu yüzden kullanılamaz. Yenisi bir sonraki sürümle gelir.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18024,8 +18024,8 @@
             <translation>Temayı izle</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18044,8 +18044,8 @@
             <translation>Resimler</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>Tüm Wild OS duvar kağıtları</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>Tüm Loomra OS duvar kağıtları</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18421,8 +18421,8 @@
             <translation>Sonuçlar birazdan burada görünür</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS korumanızı okuyamadı</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS korumanızı okuyamadı</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18456,8 +18456,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS güvenlik anahtarlarınızı değiştiremedi.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS güvenlik anahtarlarınızı değiştiremedi.</translation>
         </message>
     </context>
     <context>
@@ -18862,8 +18862,8 @@
             <translation>Tüm kısayollar geri konsun mu?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Wild OS'un kısayolları ilk geldikleri tuşlara döner. Kendi kısayollarınız kalır.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Loomra OS'un kısayolları ilk geldikleri tuşlara döner. Kendi kısayollarınız kalır.</translation>
         </message>
     </context>
     <context>
@@ -18938,12 +18938,12 @@
             <translation>Son değiştirme: %1 %2</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>Bu bilgisayarın parmak izi okuyucusu henüz Wild OS ile çalışmıyor</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>Bu bilgisayarın parmak izi okuyucusu henüz Loomra OS ile çalışmıyor</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>Bu okuyucu hâlâ Windows Hello'dan bir anahtar tutuyor, bu yüzden Wild OS onu kullanamıyor</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>Bu okuyucu hâlâ Windows Hello'dan bir anahtar tutuyor, bu yüzden Loomra OS onu kullanamıyor</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19118,8 +19118,8 @@
             <translation>Kayıtlı parolalarınızı açın</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>Kayıtlı parolalarınız hesabınızdan farklı bir parola kullanıyor. İkisini de yazın, Wild OS onları hesap parolanıza taşır, böylece oturum açtığınızda açılırlar.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>Kayıtlı parolalarınız hesabınızdan farklı bir parola kullanıyor. İkisini de yazın, Loomra OS onları hesap parolanıza taşır, böylece oturum açtığınızda açılırlar.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19150,12 +19150,12 @@
             <translation>Otomatik oturum aç</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Bu bilgisayar başladığında disk parolasını geçen herkes, hesap parolanız olmadan dosyalarınıza ve kayıtlı parolalarınıza ulaşır. Wild OS'un kayıtlı parolalarınızı sizin için açabilmesi için parolanızı yazın.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Bu bilgisayar başladığında disk parolasını geçen herkes, hesap parolanız olmadan dosyalarınıza ve kayıtlı parolalarınıza ulaşır. Loomra OS'un kayıtlı parolalarınızı sizin için açabilmesi için parolanızı yazın.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Bu bilgisayarı açan herkes, parola olmadan dosyalarınıza ve kayıtlı parolalarınıza ulaşır. Wild OS'un kayıtlı parolalarınızı sizin için açabilmesi için parolanızı yazın.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Bu bilgisayarı açan herkes, parola olmadan dosyalarınıza ve kayıtlı parolalarınıza ulaşır. Loomra OS'un kayıtlı parolalarınızı sizin için açabilmesi için parolanızı yazın.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19214,8 +19214,8 @@
             <translation>Parolanızı değiştirin</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Geçerli parolanızı, ardından yeni parolayı iki kez yazın. Diskin kendisi hâlâ Wild OS yüklenirken verilen parolayla açılır.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>Geçerli parolanızı, ardından yeni parolayı iki kez yazın. Diskin kendisi hâlâ Loomra OS yüklenirken verilen parolayla açılır.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19520,8 +19520,8 @@
             <translation>Ses yok</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Wild OS başlarken ses çal</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Loomra OS başlarken ses çal</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19536,12 +19536,12 @@
             <translation>Kapalı</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Wild OS kapanırken ses çal</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Loomra OS kapanırken ses çal</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>Oturumu kapattığınızda, yeniden başlattığınızda veya kapattığınızda. Wild OS bitmesini bekler, bu da yaklaşık 3 saniye ekler.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>Oturumu kapattığınızda, yeniden başlattığınızda veya kapattığınızda. Loomra OS bitmesini bekler, bu da yaklaşık 3 saniye ekler.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19660,8 +19660,8 @@
             <translation>Bu bilgisayarda doğal ses yok</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Wild OS sesleri yüklü değil, bu yüzden robotik bir ses okuyor.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Loomra OS sesleri yüklü değil, bu yüzden robotik bir ses okuyor.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19721,7 +19721,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>Standart ses</translation>
         </message>
     </context>
@@ -19847,8 +19847,8 @@
             <translation>Geri yükleme noktalarını orada sun</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Önce Wild OS'u başlatmadan daha önceki bir güne dönün.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Önce Loomra OS'u başlatmadan daha önceki bir güne dönün.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19922,8 +19922,8 @@
             <translation>%1 öğesini kaldır</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Wild OS ile başlamayı öneren uygulamalar her biri bir anahtarla burada görünür. Kendiniz başlatmak için bir uygulama ekleyin.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Loomra OS ile başlamayı öneren uygulamalar her biri bir anahtarla burada görünür. Kendiniz başlatmak için bir uygulama ekleyin.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20106,8 +20106,8 @@
             <translation>Burada hiçbir şeye bakılamadı</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Wild OS'in içine bakamadığı dosyalar</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Loomra OS'in içine bakamadığı dosyalar</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20122,8 +20122,8 @@
             <translation>Bu klasörü yalnızca sahibi açabilir, bu yüzden sayılmadı. Kapladığı alan Diğer'in parçası.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 paket, Wild OS'in kendisi dahil</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 paket, Loomra OS'in kendisi dahil</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20292,8 +20292,8 @@
             <translation>Uygulamalar ve özellikler</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS ve onunla yüklenen uygulamalar, Flatpak uygulamaları, oyunlar ve Windows modu</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS ve onunla yüklenen uygulamalar, Flatpak uygulamaları, oyunlar ve Windows modu</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20364,8 +20364,8 @@
             <translation>Sistem ve ayrılmış</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Wild OS'in çalışmak için ihtiyaç duyduğu şeyler: ayarları ve verileri, geri yükleme noktaları, takas dosyası ve ayrılmış alan</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Loomra OS'in çalışmak için ihtiyaç duyduğu şeyler: ayarları ve verileri, geri yükleme noktaları, takas dosyası ve ayrılmış alan</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20376,8 +20376,8 @@
             <translation>Diğer kategorilere uymayan dosyalar ve klasörler</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS ve paketlerden gelen uygulamalar</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS ve paketlerden gelen uygulamalar</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20408,8 +20408,8 @@
             <translation>Sistem dosyaları</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>Giriş klasörünüzün dışındaki Wild OS ayarları ve verileri</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>Giriş klasörünüzün dışındaki Loomra OS ayarları ve verileri</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20717,8 +20717,8 @@
             <translation>Uygulama ızgarası</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Wild OS logosu</translation>
+            <source>Loomra OS logo</source>
+            <translation>Loomra OS logosu</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21654,8 +21654,8 @@
             <translation>Bu bir dakika sürer.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS onu bir kez indirir, sonra Windows tuşu + Boşluk ona geçer.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS onu bir kez indirir, sonra Windows tuşu + Boşluk ona geçer.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21828,8 +21828,8 @@
             <translation>Sistem araçları</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Wild OS güncelleştirmesi</translation>
+            <source>Loomra OS update</source>
+            <translation>Loomra OS güncelleştirmesi</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21976,8 +21976,8 @@
             <translation>Güncelleştirmeler yüklenmedi</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS güncelleştirmeleri denetleyemedi</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS güncelleştirmeleri denetleyemedi</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -21992,8 +21992,8 @@
             <translation>Bu bilgisayarın saati en az %1 geride.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS bunu Tor üzerinden ayarlıyor, bu başlangıçtan sonra birkaç dakika sürebilir ve ayarlar ayarlamaz yeniden denetler.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS bunu Tor üzerinden ayarlıyor, bu başlangıçtan sonra birkaç dakika sürebilir ve ayarlar ayarlamaz yeniden denetler.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22024,8 +22024,8 @@
             <translation>Korunmak için bunları şimdi yükleyin.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>Wild OS, seçtiğiniz gibi %1 yeniden başlayacak.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>Loomra OS, seçtiğiniz gibi %1 yeniden başlayacak.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22092,8 +22092,8 @@
             <translation>Yüklemeye hazır</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS derlemesi %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS derlemesi %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22132,8 +22132,8 @@
             <translation>Yeniden başlatma gerektiğinde</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Wild OS çalışmanızın ortasında asla yeniden başlamaz</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Loomra OS çalışmanızın ortasında asla yeniden başlamaz</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22168,8 +22168,8 @@
             <translation>Yenilikler</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Wild OS'taki yenilikler</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Loomra OS'taki yenilikler</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22246,8 +22246,8 @@
             <translation>Güncelleştirmeleri otomatik olarak yükle</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS güncelleştirmeleri bulur ve yüklemeniz için sizi bekler.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS güncelleştirmeleri bulur ve yüklemeniz için sizi bekler.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22258,8 +22258,8 @@
             <translation>Bu bilgisayarı ne zaman kullandığınıza göre ayarlanır.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Wild OS bu bilgisayarı ne zaman kullandığınızı öğrendikçe bunlar değişir.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Loomra OS bu bilgisayarı ne zaman kullandığınızı öğrendikçe bunlar değişir.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22294,12 +22294,12 @@
             <translation>Bilgisayarı kimse kullanmıyorken yeniden başlat</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>Güncelleştirmeler yine yüklenir, ancak Wild OS %1 ile %2 arasında bunlar için yeniden başlamaz.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>Güncelleştirmeler yine yüklenir, ancak Loomra OS %1 ile %2 arasında bunlar için yeniden başlamaz.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS birkaç saatte bir güncelleştirmeleri denetler ve günün herhangi bir saatinde arka planda yükler. Yalnızca yeniden başlatma sizi bekler.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS birkaç saatte bir güncelleştirmeleri denetler ve günün herhangi bir saatinde arka planda yükler. Yalnızca yeniden başlatma sizi bekler.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22349,16 +22349,16 @@
             <translation>Bu bilgisayarın saati en az %1 geride, bu yüzden güncelleştirmeler gelecekte imzalanmış gibi görünüyor.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Wild OS saati başlangıçtan sonra Tor üzerinden ayarlar ve henüz başaramadı. Ayarlar &gt; Tarih ve saat bölümünden tarihi ve saati ayarlayıp yeniden deneyin.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Loomra OS saati başlangıçtan sonra Tor üzerinden ayarlar ve henüz başaramadı. Ayarlar &gt; Tarih ve saat bölümünden tarihi ve saati ayarlayıp yeniden deneyin.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>Ayarlar &gt; Tarih ve saat bölümünden tarihi ve saati ayarlayıp yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Wild OS'un güncelleştirme sunucusuna ulaşılamadı.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Loomra OS'un güncelleştirme sunucusuna ulaşılamadı.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22385,8 +22385,8 @@
             <translation>Denetlenirken bir şeyler ters gitti. Birkaç dakika sonra yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS güncelleştirme listesini okuyamadı.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS güncelleştirme listesini okuyamadı.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22397,8 +22397,8 @@
             <translation>Güncelleştirmeler yüklenemedi.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS güncelleştirme sunucularına ulaşamadı. İnternet bağlantınızı denetleyip yeniden deneyin.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS güncelleştirme sunucularına ulaşamadı. İnternet bağlantınızı denetleyip yeniden deneyin.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22468,28 +22468,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS parolayı değiştiremedi.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS parolayı değiştiremedi.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS'un bunu değiştirmesine izin verilmedi.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS'un bunu değiştirmesine izin verilmedi.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS değişikliği kaydedemedi.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS değişikliği kaydedemedi.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>Bir ad boş olamaz veya iki nokta üst üste ya da virgül içeremez.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Bu dosya, Wild OS'un açabileceği bir resim değil.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Bu dosya, Loomra OS'un açabileceği bir resim değil.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS resmi kaydedemedi.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS resmi kaydedemedi.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22504,8 +22504,8 @@
             <translation>Bu parola doğru değil.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS parolanızı denetleyemedi.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS parolanızı denetleyemedi.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22516,8 +22516,8 @@
             <translation>Bu, kayıtlı parolalarınızın kullandığı parola değil.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS kayıtlı parolalarınızı açamadı.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS kayıtlı parolalarınızı açamadı.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22532,8 +22532,8 @@
             <translation>Bunun için bir yöneticinin parolası gerekiyor.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS değişikliği yapamadı.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS değişikliği yapamadı.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22575,16 +22575,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Wild OS %1 numaralı yapıyı kullanıyorsunuz. Son güncelleştirmelerin neleri değiştirdiği, en yeniden başlayarak burada. Bir güncelleştirme ayar eklediyse, bağlantısı sizi oraya götürür.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Loomra OS %1 numaralı yapıyı kullanıyorsunuz. Son güncelleştirmelerin neleri değiştirdiği, en yeniden başlayarak burada. Bir güncelleştirme ayar eklediyse, bağlantısı sizi oraya götürür.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>Henüz gösterilecek bir şey yok</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>Notlar Wild OS güncelleştirme sitesinden gelir ve Ayarlar siteye ulaştığında görünür.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>Notlar Loomra OS güncelleştirme sitesinden gelir ve Ayarlar siteye ulaştığında görünür.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22637,8 +22637,8 @@
             <translation>Bu bir iki dakika sürer.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1 için Broadcom'un kendi sürücüsü gerekir, Wild OS bunu sizin için indirebilir. Önce ağ kablosuyla ya da telefonunuzun USB interneti ile çevrimiçi olun.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1 için Broadcom'un kendi sürücüsü gerekir, Loomra OS bunu sizin için indirebilir. Önce ağ kablosuyla ya da telefonunuzun USB interneti ile çevrimiçi olun.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22649,8 +22649,8 @@
             <translation>Bir sonraki yeniden başlatmada bir adım daha</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın Wi-Fi sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Wild OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın Wi-Fi sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Loomra OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22707,8 +22707,8 @@
             <translation>Windows uygulamalarını korumalı alanda çalıştırır. Her Windows uygulamasını engellemek için kapatın.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Wild OS'un Windows uygulamalarını çalıştıran bölümü bu bilgisayarda henüz yüklü değil.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Loomra OS'un Windows uygulamalarını çalıştıran bölümü bu bilgisayarda henüz yüklü değil.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22759,8 +22759,8 @@
             <translation>Henüz Windows uygulaması yok</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Bir Windows yükleyicisini, .exe veya .msi dosyasını açın, Wild OS burada kurmayı önerir.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Bir Windows yükleyicisini, .exe veya .msi dosyasını açın, Loomra OS burada kurmayı önerir.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22822,12 +22822,12 @@
             <translation>Önce Store'dan Steam'i yükleyin ve bir kez açın.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>İndirilen dosya Wild OS'un beklediğiyle eşleşmedi, bu yüzden kullanılmadı. Daha sonra tekrar deneyin.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>İndirilen dosya Loomra OS'un beklediğiyle eşleşmedi, bu yüzden kullanılmadı. Daha sonra tekrar deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Wild OS Proton indirilemedi. Çevrimiçi olduğunuzdan emin olup tekrar deneyin.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Loomra OS Proton indirilemedi. Çevrimiçi olduğunuzdan emin olup tekrar deneyin.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22857,8 +22857,8 @@
             <translation>Windows oyunları</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22897,8 +22897,8 @@
             <translation>Steam bunu, siz onu kapattığınızda algılar.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>Bir oyunun Özellikler'inde başka birini seçmediğiniz sürece Steam her Windows oyununu Wild OS Proton ile çalıştırır.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>Bir oyunun Özellikler'inde başka birini seçmediğiniz sürece Steam her Windows oyununu Loomra OS Proton ile çalıştırır.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22909,8 +22909,8 @@
             <translation>Kapalı</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>Her Windows oyunu için Wild OS Proton'u kullan</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>Her Windows oyunu için Loomra OS Proton'u kullan</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23209,12 +23209,12 @@
             <translation>Windows modunun kullanabileceği bellek</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Windows bir sonraki başlayışında %1 GB alır. Hiçbir Windows uygulaması açık kalmadığında Wild OS onu kendiliğinden yeniden başlatır.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Windows bir sonraki başlayışında %1 GB alır. Hiçbir Windows uygulaması açık kalmadığında Loomra OS onu kendiliğinden yeniden başlatır.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>Kullanılmayan bellek Wild OS'a geri verilir. Bir değişiklik, hiçbir Windows uygulaması açık olmadığında, Windows yeniden başladığında uygulanır.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>Kullanılmayan bellek Loomra OS'a geri verilir. Bir değişiklik, hiçbir Windows uygulaması açık olmadığında, Windows yeniden başladığında uygulanır.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23337,16 +23337,16 @@
             <translation>USB koruması tarafından engellendi. Görev çubuğundaki kalkandan izin verin.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Wild OS'a bununla yazıyorsunuz, bu yüzden burada kalır</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Loomra OS'a bununla yazıyorsunuz, bu yüzden burada kalır</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Wild OS'ta işaretçiyi bununla hareket ettiriyorsunuz, bu yüzden burada kalır</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Loomra OS'ta işaretçiyi bununla hareket ettiriyorsunuz, bu yüzden burada kalır</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS bu sürücüden çalışıyor, bu yüzden burada kalır</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS bu sürücüden çalışıyor, bu yüzden burada kalır</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23369,20 +23369,20 @@
             <translation>Bir Windows uygulaması açıldığında Windows'a gider</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Wild OS tarafından kullanılıyor. Windows'un alabilmesi için Dosyalar'da çıkarın.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Loomra OS tarafından kullanılıyor. Windows'un alabilmesi için Dosyalar'da çıkarın.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Wild OS tarafından kullanılıyor</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Loomra OS tarafından kullanılıyor</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>USB cihazları</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>Yalnızca Windows ile çalışan bir cihaz için, örneğin lisans donanım anahtarı, etiket yazıcısı veya tarayıcı. Kapattığınızda veya Windows durduğunda Wild OS onu geri alır.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>Yalnızca Windows ile çalışan bir cihaz için, örneğin lisans donanım anahtarı, etiket yazıcısı veya tarayıcı. Kapattığınızda veya Windows durduğunda Loomra OS onu geri alır.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23673,8 +23673,8 @@
             <translation>Windows'un yerleşik grafikten bir payı var.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>%1 Windows'ta. Bu sırada Wild OS onu kullanamaz ve Windows diske kaydetmek yerine kapanır.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>%1 Windows'ta. Bu sırada Loomra OS onu kullanamaz ve Windows diske kaydetmek yerine kapanır.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23717,8 +23717,8 @@
             <translation>Bu bilgisayar onunla açılıyor.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Bu bilgisayarda başka grafik olmadığı için Wild OS'un ona ihtiyacı var.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Bu bilgisayarda başka grafik olmadığı için Loomra OS'un ona ihtiyacı var.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23733,8 +23733,8 @@
             <translation>IOMMU, bu bilgisayarın üretici yazılımı ayarlarında kapalı.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Bu nesil Intel grafik, bir payı Wild OS'tan ayrı tutamaz.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Bu nesil Intel grafik, bir payı Loomra OS'tan ayrı tutamaz.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23753,8 +23753,8 @@
             <translation>Intel grafik daha yeni sürücüsüne geçer.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS, yerleşik grafiği IOMMU'ya dahil eder.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS, yerleşik grafiği IOMMU'ya dahil eder.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23899,20 +23899,20 @@
             <translation>Sanallaştırma kullanılamadığı için Windows başlatılamadı</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Wild OS'un Windows'u çalıştıran bölümü yanıt vermedi</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Loomra OS'un Windows'u çalıştıran bölümü yanıt vermedi</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Wild OS sürücüsünü kullandığı için Windows başlatılamadı</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Loomra OS sürücüsünü kullandığı için Windows başlatılamadı</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows başladı ama yanıt vermeyi bıraktı</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows başladı ama Wild OS'un bağlanmasına izin vermedi</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows başladı ama Loomra OS'un bağlanmasına izin vermedi</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23935,12 +23935,12 @@
             <translation>Windows, Windows modunun oturum açma isteğini kabul etmedi</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS Windows'a bağlanamadı</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS Windows'a bağlanamadı</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Wild OS, %1 için pencereyi açamadı</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Loomra OS, %1 için pencereyi açamadı</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24079,8 +24079,8 @@
             <translation>Bu bir iki dakika sürer.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS bunu sizin için indirebilir. Adaptörün ayrıca Microsoft'tan gelen kendi yazılımına ihtiyacı var.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS bunu sizin için indirebilir. Adaptörün ayrıca Microsoft'tan gelen kendi yazılımına ihtiyacı var.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24091,8 +24091,8 @@
             <translation>Bir sonraki yeniden başlatmada bir adım daha</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın adaptör sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Wild OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın adaptör sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Loomra OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24178,8 +24178,8 @@
             <translation>Dosyalara göz at</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Wild OS resmini kullan</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Loomra OS resmini kullan</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

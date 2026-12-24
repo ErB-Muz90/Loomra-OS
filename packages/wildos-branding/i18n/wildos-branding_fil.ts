@@ -1275,8 +1275,8 @@
             <translation>Scrolling strip</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Maligayang pagdating sa Wild OS. May mga lumabas na update pagkatapos gawin ang kopyang ito, kaya magandang i-install na ang mga ito ngayon. Puwede mo rin itong gawin mamaya mula sa icon na ito.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Maligayang pagdating sa Loomra OS. May mga lumabas na update pagkatapos gawin ang kopyang ito, kaya magandang i-install na ang mga ito ngayon. Puwede mo rin itong gawin mamaya mula sa icon na ito.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%1 sa %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Ibinabalik sa Wild OS ang hindi nagagamit na memory</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Ibinabalik sa Loomra OS ang hindi nagagamit na memory</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Inihahanda ang Windows. Magbubukas ang app mo pagkahanda nito.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Ini-install ang mga update ng Windows at Office na sinubukan ng Wild OS. Bubukas nang normal ang mga app mo kapag tapos na ito.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Ini-install ang mga update ng Windows at Office na sinubukan ng Loomra OS. Bubukas nang normal ang mga app mo kapag tapos na ito.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>Mga naka-block na USB device</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Pinipigilan ng Wild OS ang mga bagong USB device hanggang sabihin mong OK ang mga ito. Payagan lang ang mga device na kilala mo.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Pinipigilan ng Loomra OS ang mga bagong USB device hanggang sabihin mong OK ang mga ito. Payagan lang ang mga device na kilala mo.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>Updated ka na</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Magsisimula ang mga update kapag na-install na ang Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Magsisimula ang mga update kapag na-install na ang Loomra OS</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4581,8 +4581,8 @@
             <translation>I-restart para matapos ang pag-update</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Updated na ang Wild OS</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Updated na ang Loomra OS</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4593,8 +4593,8 @@
             <translation>Hindi pa nasusuri ang mga update</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Pinapanatiling updated ng Wild OS ang sarili nito kapag nasa computer mo na ito.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Pinapanatiling updated ng Loomra OS ang sarili nito kapag nasa computer mo na ito.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>Naka-pause ang mga update</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Kusang nag-i-install ang mga update ng Wild OS. Puwede kang magpatuloy sa pagtatrabaho.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Kusang nag-i-install ang mga update ng Loomra OS. Puwede kang magpatuloy sa pagtatrabaho.</translation>
         </message>
         <message>
             <source>Main and side</source>

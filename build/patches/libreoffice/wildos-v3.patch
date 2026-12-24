@@ -19,7 +19,7 @@
  // private function
 +namespace
 +{
-+// Wild OS: a recent file's folder and when it last changed, "Documents ·
++// Loomra OS: a recent file's folder and when it last changed, "Documents ·
 +// Today", shown at the right of its row as on the OfficeFileMenu board.
 +OUString lcl_wildosWhereAndWhen(const INetURLObject& rURL)
 +{
@@ -69,7 +69,7 @@
          for ( sal_uInt32 i = 0; i < nCount; i++ )
          {
  
-+            // Wild OS: the name alone, no number before it, as on the boards.
++            // Loomra OS: the name alone, no number before it, as on the boards.
              OUStringBuffer aMenuShortCut;
 -            if ( i <= 9 )
 -            {
@@ -113,7 +113,7 @@
 -        rPopupMenu->checkItem(sal_uInt16(nCount + 2), bShowCurrentModuleOnly);
 -        rPopupMenu->setCommand(sal_uInt16(nCount + 2), CMD_TOGGLE_CURRENTMODULE);
 -        rPopupMenu->setHelpText(sal_uInt16(nCount + 2), FwkResId(STR_TOGGLE_CURRENT_MODULE_HELP));
-+        // Wild OS: no "current module only" toggle; the list holds Write and
++        // Loomra OS: no "current module only" toggle; the list holds Write and
 +        // Tables files alike, each with its app's icon.
 +        (void)bShowCurrentModuleOnly;
  
@@ -156,7 +156,7 @@
      {
          case SID_STATUS_PAGESTYLE:  // click on StatusBar control
          case SID_FORMATPAGE:
-+        // Wild OS: the ribbon's Margins outside print preview, where Calc
++        // Loomra OS: the ribbon's Margins outside print preview, where Calc
 +        // has no margins command of its own; margins are on the Page tab.
 +        case SID_PREVIEW_MARGIN:
              {
@@ -197,7 +197,7 @@
                      rSet.DisableItem( nWhich );
                      break;
                  }
-+                // Wild OS: no label of its own here, so the File menu keeps
++                // Loomra OS: no label of its own here, so the File menu keeps
 +                // the command's label ("Save as...") from the registry.
                  if ( /*!pCombinedFilters ||*/ !GetMedium() )
                      rSet.DisableItem( nWhich );
@@ -210,7 +210,7 @@
                      rSet.DisableItem( nWhich );
                      break;
                  }
-+                // Wild OS: no label of its own here, so the File menu keeps
++                // Loomra OS: no label of its own here, so the File menu keeps
 +                // the command's label ("Save as...") from the registry.
                  if ( /*!pCombinedFilters ||*/ !GetMedium() )
                      rSet.DisableItem( nWhich );
@@ -225,7 +225,7 @@
  
  $(eval $(call gb_Library_use_sdk_api,vclplug_qt5))
  
-+# Wild OS: the file picker talks to the desktop portal.
++# Loomra OS: the file picker talks to the desktop portal.
 +$(eval $(call gb_Library_add_libs,vclplug_qt5,-lQt5DBus))
 +
  $(eval $(call gb_Library_use_libraries,vclplug_qt5,\
@@ -237,7 +237,7 @@
  
  $(eval $(call gb_Library_use_sdk_api,vclplug_qt6))
  
-+# Wild OS: the file picker talks to the desktop portal.
++# Loomra OS: the file picker talks to the desktop portal.
 +$(eval $(call gb_Library_add_libs,vclplug_qt6,-lQt6DBus))
 +
  $(eval $(call gb_Library_use_libraries,vclplug_qt6,\
@@ -258,7 +258,7 @@
  
      QWidget* m_pParentWidget;
  
-+    // Wild OS: the dialog runs through the desktop portal (the Wild OS
++    // Loomra OS: the dialog runs through the desktop portal (the Loomra OS
 +    // Open and Save dialog) when the session asks for portals.
 +    QString m_aDefaultName;
 +    bool m_bPortalUsed = false;
@@ -282,10 +282,10 @@
 --- a/vcl/inc/toolbox.h
 +++ b/vcl/inc/toolbox.h
 @@ -125,6 +125,10 @@ struct ImplToolBoxPrivateData
-     // Wild OS: the .ui's wildos-no-arrows. Items lose their drop-down
+     // Loomra OS: the .ui's wildos-no-arrows. Items lose their drop-down
      // arrows and menus, and a click runs the command itself.
      bool mbWildOSNoArrows = false;
-+    // Wild OS: the .ui's wildos-row-height (pixels at 100 %) and
++    // Loomra OS: the .ui's wildos-row-height (pixels at 100 %) and
 +    // wildos-checks (toggles drawn as a checkbox with their label).
 +    tools::Long mnWildOSRowHeight = 0;
 +    bool mbWildOSChecks = false;
@@ -314,9 +314,9 @@
          [this, &title]() { m_pFileDialog->setWindowTitle(toQString(title)); });
  }
  
-+// Wild OS: Open, Save as, Export and Insert picture use the Wild OS Open and
++// Loomra OS: Open, Save as, Export and Insert picture use the Loomra OS Open and
 +// Save dialog, the one every other app gets through the desktop portal
-+// (PLASMA_INTEGRATION_USE_PORTAL=1 in a Wild OS session). LibreOffice's own
++// (PLASMA_INTEGRATION_USE_PORTAL=1 in a Loomra OS session). LibreOffice's own
 +// options (Save with password, Edit filter settings, Insert as link, an
 +// image's anchor) travel as the portal's choices. Without a portal, or with
 +// a control the portal can't carry, LibreOffice's own dialog is used.
@@ -477,7 +477,7 @@
 +bool QtFilePicker::execPortal(int& rResult)
 +{
 +    using namespace wildosportal;
-+    // Wild OS: every Open and Save goes through the desktop portal, the one
++    // Loomra OS: every Open and Save goes through the desktop portal, the one
 +    // dialog all apps share, whenever the portal is running.
 +    m_bPortalUsed = false;
 +    if (m_bIsFolderPicker)
@@ -725,7 +725,7 @@
      QtInstance& rQtInstance = GetQtInstance();
      rQtInstance.RunInMainThread([&filter, this]() {
 -        filter = m_aTitleToFilterMap.key(m_pFileDialog->selectedNameFilter());
-+        // Wild OS: after the portal's dialog, the type chosen there; the
++        // Loomra OS: after the portal's dialog, the type chosen there; the
 +        // QFileDialog itself was never shown.
 +        filter = m_aTitleToFilterMap.key(m_bPortalUsed ? m_aCurrentFilter
 +                                                       : m_pFileDialog->selectedNameFilter());
@@ -738,7 +738,7 @@
          style.SetDefaultActionButtonPressedRolloverTextColor(aButn);
          style.SetActionButtonPressedRolloverTextColor(aButn);
          style.SetFlatButtonPressedRolloverTextColor(aButn);
-+        // Wild OS: the default button is filled with the accent by the style, so
++        // Loomra OS: the default button is filled with the accent by the style, so
 +        // its label takes the text-on-accent colour, as Kvantum's own does.
 +        style.SetDefaultButtonTextColor(aHighText);
 +        style.SetDefaultActionButtonTextColor(aHighText);
@@ -755,7 +755,7 @@
                      boundingRect.adjust(-size, -size, size, size);
                      retVal = true;
                  }
-+                // Wild OS: dialog buttons are 32 px tall (DialogKit).
++                // Loomra OS: dialog buttons are 32 px tall (DialogKit).
 +                const int nMinHeight = upscale(32, Round::Ceil);
 +                if (boundingRect.height() < nMinHeight)
 +                {
@@ -771,7 +771,7 @@
                  boundingRect.setHeight(boundingRect.height() + nDiff);
                  contentRect.setHeight(contentRect.height() + nDiff);
              }
-+            // Wild OS: single-line fields are 32 px tall (DialogKit), the
++            // Loomra OS: single-line fields are 32 px tall (DialogKit), the
 +            // extra split above and below the text.
 +            const int nWildOSField = upscale(32, Round::Ceil);
 +            if (type == ControlType::Editbox && boundingRect.height() < nWildOSField)
@@ -789,7 +789,7 @@
      pSVData->maNWFData.mbRolloverMenubar = true;
      pSVData->maNWFData.mbNoFocusRects = true;
      pSVData->maNWFData.mbNoFocusRectsForFlatButtons = true;
-+    // Wild OS: shortcut letters are underlined only while Alt is held.
++    // Loomra OS: shortcut letters are underlined only while Alt is held.
 +    pSVData->maNWFData.mbAutoAccel = true;
      QStyle* style = QApplication::style();
      pSVData->maNWFData.mnMenuFormatBorderX = style->pixelMetric(QStyle::PM_MenuPanelWidth)
@@ -1038,7 +1038,7 @@
                  aRequest = Size(aRequest.Width() * fScale, aRequest.Height() * fScale);
                  pToolBox->InsertItem(aCommand, m_xFrame, nBits, aRequest);
                  nItemId = pToolBox->GetItemId(aCommand);
-+                // Wild OS: a label in the .ui gives this button its own words
++                // Loomra OS: a label in the .ui gives this button its own words
 +                // where its command sits elsewhere under another name
 +                // (Comments pane on View, Show comments on Review).
 +                OUString sOwnLabel(extractLabel(rMap));
@@ -1056,7 +1056,7 @@
  
      if (pLabel && pLabel->IsVisible())
      {
-+        // Wild OS: the group's heading is regular weight in the muted ink.
++        // Loomra OS: the group's heading is regular weight in the muted ink.
 +        if (pLabel->IsControlFont() && pLabel->GetControlFont().GetWeight() > WEIGHT_NORMAL)
 +        {
 +            vcl::Font aFont(pLabel->GetControlFont());
@@ -1079,7 +1079,7 @@
              nMaxWidth = nFixedWidth;
      }
  
-+    // Wild OS ribbon rows: the board's height, and no room kept for a
++    // Loomra OS ribbon rows: the board's height, and no room kept for a
 +    // drop-down box when the row has none.
 +    if (mpData->mnWildOSRowHeight > 0 && mbHorz)
 +    {
@@ -1101,7 +1101,7 @@
                  nImageOffY += (nBtnHeight-aImageSize.Height())/2;
          }
 -        if ( nHighlight != 0 || (pItem->meState == TRISTATE_TRUE) )
-+        // Wild OS: in a toolbox with wildos-checks (View > Show) a toggle is
++        // Loomra OS: in a toolbox with wildos-checks (View > Show) a toggle is
 +        // a checkbox and its label, so its state shows in the box, not as a
 +        // pressed button.
 +        const bool bWildOSCheck = mpData->mbWildOSChecks;

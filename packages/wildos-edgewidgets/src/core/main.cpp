@@ -8,7 +8,7 @@
 
 #include <cstring>
 
-// The widgets on their own. In a Wild OS session wildos-session runs them
+// The widgets on their own. In a Loomra OS session wildos-session runs them
 // as a part; this stays for running them without it.
 int main(int argc, char *argv[])
 {

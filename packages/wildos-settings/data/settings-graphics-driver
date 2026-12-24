@@ -1,5 +1,5 @@
 #!/bin/sh
-# Switches an NVIDIA graphics card between the open driver Wild OS ships
+# Switches an NVIDIA graphics card between the open driver Loomra OS ships
 # (nouveau) and NVIDIA's own driver, for Settings > System > Display >
 # Graphics driver. Runs as root through pkexec
 # (org.wildos.settings.graphics-driver).
@@ -77,15 +77,15 @@ OWN_KEY=/usr/share/wildos/nvidia/nvidia-debian13.gpg
 OWN_SOURCES=/etc/apt/sources.list.d/wildos-nvidia-own.sources
 OWN_PREF=/etc/apt/preferences.d/wildos-nvidia-own.pref
 # The series offered, newest first: each one's newest release was built for
-# Wild OS's kernel before it was listed here, and Settings shows a card only
+# Loomra OS's kernel before it was listed here, and Settings shows a card only
 # those that drive it.
 BRANCHES="620 615 610 595 580"
 # Series for cards before Turing (GTX 900, GTX 10, Titan V), which NVIDIA's
 # open kernel module does not drive: the closed module. Of NVIDIA's own
 # repositories only the Debian 12 one carries 580, signed with a key bound
-# by SHA-1, which apt on Debian 13 refuses. Wild OS passes those packages
+# by SHA-1, which apt on Debian 13 refuses. Loomra OS passes those packages
 # on unchanged at dl.wildos.io/nvidia as suite nvidia-<series>, checked
-# against NVIDIA's signature and signed with Wild OS's update key
+# against NVIDIA's signature and signed with Loomra OS's update key
 # (tools/publish-nvidia.sh).
 CLOSED_BRANCHES="580"
 CLOSED_URL=https://dl.wildos.io/nvidia
@@ -93,7 +93,7 @@ CLOSED_KEY=/usr/share/keyrings/wildos-updates-keyring.asc
 # Which series drive which card, by PCI device ID (tools/drivers/make-tables.sh).
 SERIES_TABLE=/usr/share/wildos/nvidia-branches.tsv
 
-# Wild OS installs without Recommends, and the parts a Wayland desktop draws
+# Loomra OS installs without Recommends, and the parts a Wayland desktop draws
 # with are only Recommends of nvidia-driver: without the two GBM packages
 # the desktop is a pointer on a black screen. So every package is named.
 PACKAGES="nvidia-driver nvidia-kernel-dkms
@@ -462,12 +462,12 @@ own_repo() {
         own_repo_closed "$branch"
         return
     fi
-    printf '%s\n' '# Written by Wild OS Settings: NVIDIA'"'"'s own build of its driver.' \
+    printf '%s\n' '# Written by Loomra OS Settings: NVIDIA'"'"'s own build of its driver.' \
         'Types: deb' \
         "URIs: $OWN_URL" \
         'Suites: /' \
         "Signed-By: $OWN_KEY" > "$OWN_SOURCES"
-    printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
+    printf '%s\n' "# Written by Loomra OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
         'Package: src:nvidia-graphics-drivers src:nvidia-graphics-drivers:i386 src:nvidia-kmod-open src:nvidia-open src:nvidia-settings src:nvidia-xconfig src:nvidia-persistenced src:nvidia-modprobe' \
         "Pin: version $branch.*" \
         'Pin-Priority: 1001' \
@@ -488,14 +488,14 @@ own_repo() {
 # included, and going down from a newer series works.
 own_repo_closed() {
     branch=$1
-    printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series, from Wild OS's copy." \
+    printf '%s\n' "# Written by Loomra OS Settings: NVIDIA's driver from NVIDIA, the $branch series, from Loomra OS's copy." \
         'Types: deb' \
         "URIs: $CLOSED_URL" \
         "Suites: nvidia-$branch" \
         'Components: main' \
         'Architectures: amd64 i386' \
         "Signed-By: $CLOSED_KEY" > "$OWN_SOURCES"
-    printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
+    printf '%s\n' "# Written by Loomra OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
         'Package: src:nvidia-graphics-drivers src:nvidia-graphics-drivers:i386 src:nvidia-settings src:nvidia-xconfig src:nvidia-persistenced src:nvidia-modprobe' \
         "Pin: release n=nvidia-$branch" \
         'Pin-Priority: 1001' \
@@ -724,13 +724,13 @@ nvidia | nvidia-own)
     # on the firmware's screen, which the console would take away. Newer
     # drivers switch it on unless told not to, so it is said outright.
     mkdir -p /etc/modprobe.d
-    printf '%s\n' '# Written by Wild OS Settings: NVIDIA driver for the desktop (Wayland).' \
+    printf '%s\n' '# Written by Loomra OS Settings: NVIDIA driver for the desktop (Wayland).' \
         'options nvidia-drm modeset=1 fbdev=0' > "$MODPROBE"
 
     # The driver's device files. NVIDIA's libraries make them by running
-    # nvidia-modprobe as root, and Wild OS takes that program's setuid away,
+    # nvidia-modprobe as root, and Loomra OS takes that program's setuid away,
     # so the desktop would find none. Four cards' worth, made at start-up.
-    printf '%s\n' '# Written by Wild OS Settings: NVIDIA device files (nvidia-modprobe has no setuid here).' \
+    printf '%s\n' '# Written by Loomra OS Settings: NVIDIA device files (nvidia-modprobe has no setuid here).' \
         'c /dev/nvidiactl      0666 root root - 195:255' \
         'c /dev/nvidia0        0666 root root - 195:0' \
         'c /dev/nvidia1        0666 root root - 195:1' \
@@ -739,7 +739,7 @@ nvidia | nvidia-own)
         'c /dev/nvidia-modeset 0666 root root - 195:254' > "$TMPFILES"
     # The compute device (video encoding, CUDA) gets its number when its
     # module loads, so root makes that one then.
-    printf '%s\n' '# Written by Wild OS Settings: NVIDIA compute device file.' \
+    printf '%s\n' '# Written by Loomra OS Settings: NVIDIA compute device file.' \
         'ACTION=="add", SUBSYSTEM=="module", KERNEL=="nvidia_uvm", RUN+="/usr/bin/nvidia-modprobe -c 0 -u"' > "$UDEV"
 
     # NVIDIA's libraries also run nvidia-modprobe from inside every program
@@ -755,7 +755,7 @@ nvidia | nvidia-own)
     # package change and would put 744 back, so it is told in its own
     # words: not one of the setuid programs to lock, and mode 755.
     mkdir -p "$(dirname "$HARDEN")"
-    printf '%s\n' '## Written by Wild OS Settings: NVIDIA libraries hang the desktop if this cannot be run.' \
+    printf '%s\n' '## Written by Loomra OS Settings: NVIDIA libraries hang the desktop if this cannot be run.' \
         "$NVMODPROBE exactwhitelist" \
         "$NVMODPROBE 0755 root root" > "$HARDEN"
     if command -v permission-hardener >/dev/null 2>&1; then
@@ -774,7 +774,7 @@ nvidia | nvidia-own)
     # by name, before the sign-in screen. Without it the card has no screen
     # and the desktop starts on nothing.
     mkdir -p "$(dirname "$UNIT_WANTS")"
-    printf '%s\n' "# Written by Wild OS Settings: loads the display part of NVIDIA's driver." \
+    printf '%s\n' "# Written by Loomra OS Settings: loads the display part of NVIDIA's driver." \
         '[Unit]' \
         "Description=Load NVIDIA's display driver" \
         'DefaultDependencies=no' \
@@ -830,14 +830,14 @@ nvidia | nvidia-own)
     stage 4 done
 
     stage 5 active
-    # Wild OS lets nothing look inside another program, root included, and
+    # Loomra OS lets nothing look inside another program, root included, and
     # the kernel will not relax that once a start-up has set it, which the
     # start-up image does first. For the trial start-up alone root may, so
     # that a desktop that hangs can be recorded; graphics-driver-trial puts
     # the rule back the moment the desktop appears. Written before the
     # start-up image is rebuilt, so the image carries it.
     if [ "$(sysctl -n kernel.yama.ptrace_scope 2>/dev/null)" = 3 ] && [ ! -e "$SYSCTL" ]; then
-        printf '%s\n' '# Written by Wild OS Settings for the graphics driver trial; removed when it ends.' \
+        printf '%s\n' '# Written by Loomra OS Settings for the graphics driver trial; removed when it ends.' \
             'kernel.yama.ptrace_scope=2' > "$SYSCTL"
     fi
 

@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nu poate găsi „%1”. Verificați ortografia și încercați din nou.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nu poate găsi „%1”. Verificați ortografia și încercați din nou.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Unitatea nu mai este conectată.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Fișiere formatează doar unități amovibile, niciodată cea de pe care rulează Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Fișiere formatează doar unități amovibile, niciodată cea de pe care rulează Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Această imagine de disc nu a putut fi deschisă. Verificați dacă o puteți citi, apoi încercați din nou.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Această imagine de disc nu a putut fi deschisă. Poate fi deteriorată sau nu este un tip de imagine de disc pe care Wild OS îl poate citi.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Această imagine de disc nu a putut fi deschisă. Poate fi deteriorată sau nu este un tip de imagine de disc pe care Loomra OS îl poate citi.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 nu are niciun folder partajat numit %2. Verificați numele și încercați din nou.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 partajează fișiere doar prin SMB1, o metodă veche care nu mai este sigură, așa că Wild OS nu o folosește. Activați SMB2 sau SMB3 în setările dispozitivului, apoi încercați din nou.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 partajează fișiere doar prin SMB1, o metodă veche care nu mai este sigură, așa că Loomra OS nu o folosește. Activați SMB2 sau SMB3 în setările dispozitivului, apoi încercați din nou.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Executați %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Această comandă rapidă pornește un program care nu a venit cu Wild OS sau Store. Executați-o doar dacă știți de unde provine.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Această comandă rapidă pornește un program care nu a venit cu Loomra OS sau Store. Executați-o doar dacă știți de unde provine.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Elementul nu mai este acolo. Este posibil să fi fost mutat sau șters.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS nu a putut %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS nu a putut %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 este făcut pentru alt tip de procesor, deci nu poate rula pe acest PC. Descărcați în schimb versiunea marcată x86_64 sau amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Acesta este un program care nu a venit cu Wild OS sau Store și nu a fost verificat de nimeni. Poate deschide și modifica orice fișier al dvs. Executați-l doar dacă aveți încredere în sursa lui.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Acesta este un program care nu a venit cu Loomra OS sau Store și nu a fost verificat de nimeni. Poate deschide și modifica orice fișier al dvs. Executați-l doar dacă aveți încredere în sursa lui.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Elementele șterse nu mai sunt în Coșul de reciclare, deci nu pot fi puse la loc.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS nu a putut deschide acest element.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS nu a putut deschide acest element.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Tastați unde ar trebui să ducă comanda rapidă.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS nu poate găsi „%1”. Verificați ortografia și încercați din nou.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS nu poate găsi „%1”. Verificați ortografia și încercați din nou.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Aceasta nu este o locație cunoscută de Wild OS. Tastați un folder sau un fișier, de exemplu ~/Documents, sau o adresă web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Aceasta nu este o locație cunoscută de Loomra OS. Tastați un folder sau un fișier, de exemplu ~/Documents, sau o adresă web.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Deschideți în spațiu izolat?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 izolat de fișierele și de rețeaua dvs., fără sunet sau cameră. Tot ce salvează dispare la închidere. Aceasta oprește cea mai mare parte a daunelor, dar un program creat să atace chiar Wild OS ar putea totuși să iasă din izolare.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 izolat de fișierele și de rețeaua dvs., fără sunet sau cameră. Tot ce salvează dispare la închidere. Aceasta oprește cea mai mare parte a daunelor, dar un program creat să atace chiar Loomra OS ar putea totuși să iasă din izolare.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1177,8 +1177,8 @@
             <translation>Fișiere</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Fișiere formatează doar unități amovibile, precum stickurile USB și cardurile SD, niciodată unitatea de pe care rulează Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Fișiere formatează doar unități amovibile, precum stickurile USB și cardurile SD, niciodată unitatea de pe care rulează Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1469,8 +1469,8 @@
             <translation>Formatați unitatea (%1)?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Unitatea (%1) nu conține nimic ce Wild OS poate citi, deci trebuie formatată înainte de utilizare. Formatarea șterge tot ce se află pe ea.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Unitatea (%1) nu conține nimic ce Loomra OS poate citi, deci trebuie formatată înainte de utilizare. Formatarea șterge tot ce se află pe ea.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1947,8 +1947,8 @@
             <translation>Acest folder se află pe o unitate pe care o puteți deconecta. Oricine o conectează la alt computer poate deschide aceste fișiere.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Aceste foldere aparțin Wild OS. Vă puteți uita prin ele, dar doar un administrator le poate modifica.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Aceste foldere aparțin Loomra OS. Vă puteți uita prin ele, dar doar un administrator le poate modifica.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2035,16 +2035,16 @@
             <translation>Acesta este un fișier, nu un folder.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS nu a putut deschide acest folder.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS nu a putut deschide acest folder.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Administrator</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Ați deschis acest folder ca administrator. Orice modificați aici modifică Wild OS însuși, deci aveți grijă.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Ați deschis acest folder ca administrator. Orice modificați aici modifică Loomra OS însuși, deci aveți grijă.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2706,12 +2706,12 @@
             <translation>Trimitere la un PC din apropiere</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>PC-uri cu Wild OS din această rețea care nu sunt legate de acesta. Celălalt PC întreabă înainte să primească ceva.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>PC-uri cu Loomra OS din această rețea care nu sunt legate de acesta. Celălalt PC întreabă înainte să primească ceva.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Se caută PC-uri în apropiere. Au nevoie de Wild OS, iar această rețea trebuie marcată ca Privată pe ambele.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Se caută PC-uri în apropiere. Au nevoie de Loomra OS, iar această rețea trebuie marcată ca Privată pe ambele.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3579,8 +3579,8 @@
             <translation>Această semnătură digitală este în regulă.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Această semnătură digitală nu este validă. Este posibil ca fișierul să fi fost modificat după semnare sau ca Wild OS să nu aibă încredere în semnatar.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Această semnătură digitală nu este validă. Este posibil ca fișierul să fi fost modificat după semnare sau ca Loomra OS să nu aibă încredere în semnatar.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3595,8 +3595,8 @@
             <translation>Ora semnării</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Verificată față de autoritățile de certificare în care Wild OS are încredere, fără conectare online, deci un certificat retras între timp nu este detectat.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Verificată față de autoritățile de certificare în care Loomra OS are încredere, fără conectare online, deci un certificat retras între timp nu este detectat.</translation>
         </message>
     </context>
     <context>
@@ -3761,8 +3761,8 @@
             <translation>În</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS nu a putut crea %1 aici. Verificați dacă există spațiu și dacă puteți salva în acest folder.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS nu a putut crea %1 aici. Verificați dacă există spațiu și dacă puteți salva în acest folder.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

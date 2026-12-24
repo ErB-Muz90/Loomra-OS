@@ -89,7 +89,7 @@ QString filterLabel(const Portal::Filter &filter)
     }
     QString name = filter.name.trimmed();
     // Qt keeps the patterns in the name ("Text files (*.txt)"); they are
-    // written the Wild OS way below instead.
+    // written the Loomra OS way below instead.
     const int bracket = name.indexOf(QStringLiteral(" ("));
     if (bracket > 0 && name.endsWith(QLatin1Char(')'))) {
         name = name.left(bracket);

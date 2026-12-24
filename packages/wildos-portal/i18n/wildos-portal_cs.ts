@@ -530,8 +530,8 @@
             <translation>Umístění</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS nemůže najít „%1“. Zkontrolujte pravopis a zkuste to znovu.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS nemůže najít „%1“. Zkontrolujte pravopis a zkuste to znovu.</translation>
         </message>
     </context>
     <context>

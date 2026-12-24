@@ -148,8 +148,8 @@
             <translation>Không thành công. Chưa có gì bị thay đổi.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS không khởi động đúng cách</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS không khởi động đúng cách</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Hệ thống đã dừng hai lần khi khởi động, thường nghĩa là bản cập nhật gần nhất không phù hợp với PC này. Tệp của bạn vẫn an toàn.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Chọn cách Wild OS khởi động. Tệp của bạn vẫn an toàn.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Chọn cách Loomra OS khởi động. Tệp của bạn vẫn an toàn.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Tùy chọn khác</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Chế độ an toàn, đặt lại Wild OS, công cụ sửa chữa, báo cáo sự cố</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Chế độ an toàn, đặt lại Loomra OS, công cụ sửa chữa, báo cáo sự cố</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>Đang khởi động ở chế độ an toàn</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Đặt lại Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Đặt lại Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>Sẽ xóa: mọi thứ trên PC này, gồm tệp, ứng dụng, tài khoản và chế độ Windows. Bạn chọn mật khẩu ổ đĩa mới và nhận khóa khôi phục mới.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Mất khoảng 15 phút và PC khởi động lại một lần. Quá trình dùng bản sao Wild OS lưu trên PC này, nên không cần internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Mất khoảng 15 phút và PC khởi động lại một lần. Quá trình dùng bản sao Loomra OS lưu trên PC này, nên không cần internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Mọi tệp trên PC này sẽ bị xóa vĩnh viễn. PC khởi động lại, rồi Wild OS được thiết lập lại từ bản sao lưu trên PC này.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Mọi tệp trên PC này sẽ bị xóa vĩnh viễn. PC khởi động lại, rồi Loomra OS được thiết lập lại từ bản sao lưu trên PC này.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>Xóa sạch toàn bộ ổ đĩa và thiết lập lại mã hóa với khóa mới. Dùng khi bán hoặc tặng PC.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Cần ít nhất 4 GB bộ nhớ, vì Wild OS chạy từ bộ nhớ trong khi ổ đĩa bị xóa sạch.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Cần ít nhất 4 GB bộ nhớ, vì Loomra OS chạy từ bộ nhớ trong khi ổ đĩa bị xóa sạch.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>Đặt lại</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>để đặt lại Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>để đặt lại Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Đang đặt lại Wild OS. Việc này mất khoảng 15 phút.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Đang đặt lại Loomra OS. Việc này mất khoảng 15 phút.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>Quay lại tùy chọn khởi động</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS đang chạy từ bộ nhớ, nên ổ đĩa có thể bị xóa sạch. Trình cài đặt sẽ mở tiếp theo: chọn ổ đĩa, đặt mật khẩu ổ đĩa mới và ghi lại khóa khôi phục mới. Mọi tệp trên PC này sẽ bị xóa.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS đang chạy từ bộ nhớ, nên ổ đĩa có thể bị xóa sạch. Trình cài đặt sẽ mở tiếp theo: chọn ổ đĩa, đặt mật khẩu ổ đĩa mới và ghi lại khóa khôi phục mới. Mọi tệp trên PC này sẽ bị xóa.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Xóa sạch ổ đĩa và thiết lập Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Xóa sạch ổ đĩa và thiết lập Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>Không xóa gì cả</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Khởi động lại và chạy Wild OS như hiện tại</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Khởi động lại và chạy Loomra OS như hiện tại</translation>
         </message>
         <message>
             <source>English (UK)</source>

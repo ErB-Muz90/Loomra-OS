@@ -148,8 +148,8 @@
             <translation>То није успело. Ништа није промењено.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS се није исправно покренуо</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS се није исправно покренуо</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Заустављао се два пута при покретању, што обично значи да се последње ажурирање не слаже са овим рачунаром. Ваше датотеке су безбедне.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Изаберите како се Wild OS покреће. Ваше датотеке су безбедне.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Изаберите како се Loomra OS покреће. Ваше датотеке су безбедне.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Још опција</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Безбедни режим, ресетовање система Wild OS, алати за поправку, пријава проблема</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Безбедни режим, ресетовање система Loomra OS, алати за поправку, пријава проблема</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -244,8 +244,8 @@
             <translation>Покретање у безбедном режиму</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Ресетуј Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Ресетуј Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -360,12 +360,12 @@
             <translation>Уклања се: све на овом рачунару, ваше датотеке, апликације, налози и Windows режим. Бирате нову лозинку диска и добијате нови кључ за опоравак.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Траје око 15 минута и рачунар се једном поново покреће. Користи копију система Wild OS сачувану на овом рачунару, па ради без интернета.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Траје око 15 минута и рачунар се једном поново покреће. Користи копију система Loomra OS сачувану на овом рачунару, па ради без интернета.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Свака датотека на овом рачунару се трајно брише. Рачунар се поново покреће, а затим се Wild OS поново подешава из копије сачуване на овом рачунару.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Свака датотека на овом рачунару се трајно брише. Рачунар се поново покреће, а затим се Loomra OS поново подешава из копије сачуване на овом рачунару.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -384,8 +384,8 @@
             <translation>Брише цео диск и поново подешава шифровање са новим кључем. За продају или поклањање рачунара.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Потребно је најмање 4 GB меморије, јер Wild OS ради из меморије док се диск брише.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Потребно је најмање 4 GB меморије, јер Loomra OS ради из меморије док се диск брише.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -396,12 +396,12 @@
             <translation>Ресетуј</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>да ресетујете Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>да ресетујете Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Ресетовање система Wild OS. Ово траје око 15 минута.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Ресетовање система Loomra OS. Ово траје око 15 минута.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -424,12 +424,12 @@
             <translation>Назад на опције покретања</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS ради из меморије, па диск може да се обрише. Следи инсталер: изаберите диск, подесите нову лозинку диска и запишите нови кључ за опоравак. Свака датотека на овом рачунару се брише.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS ради из меморије, па диск може да се обрише. Следи инсталер: изаберите диск, подесите нову лозинку диска и запишите нови кључ за опоравак. Свака датотека на овом рачунару се брише.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Обриши диск и подеси Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Обриши диск и подеси Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -448,8 +448,8 @@
             <translation>Не уклањај ништа</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Поново покрени и покрени Wild OS какав јесте</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Поново покрени и покрени Loomra OS какав јесте</translation>
         </message>
         <message>
             <source>English (UK)</source>

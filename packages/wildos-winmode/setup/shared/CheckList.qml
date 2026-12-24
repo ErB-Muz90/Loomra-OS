@@ -75,7 +75,7 @@ ColumnLayout {
                 state: Setup.checking && Setup.technology.length === 0 ? "checking" : Setup.virtualisation === "ok" && !nested ? "ok" : "warning"
                 detail: {
                     if (nested) {
-                        return qsTr("Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow");
+                        return qsTr("Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow");
                     }
                     switch (Setup.virtualisation) {
                     case "ok": return qsTr("Switched on in this PC's firmware");

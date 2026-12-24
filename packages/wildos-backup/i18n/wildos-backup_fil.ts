@@ -225,8 +225,8 @@
             <translation>External drive</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Installer stick ito ng Wild OS, kaya hindi ito makakahawak ng mga backup.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Installer stick ito ng Loomra OS, kaya hindi ito makakahawak ng mga backup.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Ang password ng backup mo</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Naka-encrypt ang mga backup mo gamit ang password na ito. Naka-save ito sa keyring mo, kaya hindi ito hinihingi ng Backup. Pero kung mawala ang keyring mo, halimbawa kapag lumipat ka sa bagong PC o nag-reinstall, kakailanganin mo ang password na ito para maibalik ang mga file mo. Walang makakapagbukas ng mga backup mo kung wala ito, pati ang Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Naka-encrypt ang mga backup mo gamit ang password na ito. Naka-save ito sa keyring mo, kaya hindi ito hinihingi ng Backup. Pero kung mawala ang keyring mo, halimbawa kapag lumipat ka sa bagong PC o nag-reinstall, kakailanganin mo ang password na ito para maibalik ang mga file mo. Walang makakapagbukas ng mga backup mo kung wala ito, pati ang Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Itinigil ang backup.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Hindi masimulan ang backup tool na kasama ng Wild OS. Maaaring maayos ito ng pag-install ng mga pinakabagong update.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Hindi masimulan ang backup tool na kasama ng Loomra OS. Maaaring maayos ito ng pag-install ng mga pinakabagong update.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Humihiling na gawin ang folder ng Backup sa drive</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Hindi makapagsulat ang Wild OS sa drive na ito. Gumamit ng drive na naka-format para sa Windows o Mac (exFAT), o payagan ang Backup na gawin ang folder nito.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Hindi makapagsulat ang Loomra OS sa drive na ito. Gumamit ng drive na naka-format para sa Windows o Mac (exFAT), o payagan ang Backup na gawin ang folder nito.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

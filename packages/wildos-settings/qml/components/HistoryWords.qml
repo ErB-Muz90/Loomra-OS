@@ -6,9 +6,9 @@ import WildOS.UI as UI
 
 // The words for History (SettingsHistory.dc, HistoryDetail.dc): for each
 // kind of event settings-history records, a title, one line for the list,
-// and the three parts of Details (what happened, what Wild OS did, what you
+// and the three parts of Details (what happened, what Loomra OS did, what you
 // can do). One place, so the list, Details and Save as a file always say
-// the same thing. Every sentence is checked against what Wild OS really
+// the same thing. Every sentence is checked against what Loomra OS really
 // does; anything it can't know (which file was being copied) isn't said.
 //
 // Each sentence is one string to translate, with its variations spelt out
@@ -132,7 +132,7 @@ QtObject {
         }
         case "service-crash":
             return {
-                title: qsTr("A part of Wild OS stopped unexpectedly"),
+                title: qsTr("A part of Loomra OS stopped unexpectedly"),
                 detail: qsTr("%1, which runs in the background.").arg(d.program),
                 icon: "triangle-alert", tone: amber, problem: true, group: "other",
                 happened: sentences([qsTr("%1 stopped suddenly at %2. It runs in the background, so you may not have seen anything happen.").arg(d.program).arg(at(when)),
@@ -303,9 +303,9 @@ QtObject {
             const covers = d.summary && d.summary.length > 0 ? qsTr("It covers %1.").arg(d.summary.charAt(0).toLowerCase() + d.summary.slice(1).replace(/\.$/, "")) : "";
             return {
                 title: qsTr("A restore point was saved"),
-                detail: what.length > 0 ? what.replace(/\.$/, "") + "." : qsTr("Wild OS can go back to it."),
+                detail: what.length > 0 ? what.replace(/\.$/, "") + "." : qsTr("Loomra OS can go back to it."),
                 icon: "history", tone: green, problem: false, group: "updates",
-                happened: sentences([qsTr("A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.").arg(at(when)), covers]),
+                happened: sentences([qsTr("A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.").arg(at(when)), covers]),
                 did: qsTr("Kept it with the other restore points. Your own files aren't part of it and stay as they are."),
                 todo: qsTr("Nothing. To go back to it, open System > Recovery.")
             };
@@ -350,7 +350,7 @@ QtObject {
                 title: d.auto ? qsTr("Space was freed up automatically") : qsTr("Space was freed up"),
                 detail: qsTr("%1 from %2.").arg(size).arg(what),
                 icon: "hard-drive", tone: green, problem: false, group: "other",
-                happened: d.auto ? qsTr("Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.").arg(at(when))
+                happened: d.auto ? qsTr("Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.").arg(at(when))
                     : qsTr("You freed up space at %1.").arg(at(when)),
                 did: (items.leftovers > 0 ? qsTr("Cleared %1, %2 in all. Your documents, pictures and settings were not touched, apart from the settings of apps you had removed.")
                       : qsTr("Cleared %1, %2 in all. Your documents, pictures and settings were not touched.")).arg(what).arg(size),
@@ -440,7 +440,7 @@ QtObject {
                 detail: took.length > 0 ? qsTr("Started in %1.").arg(took) : qsTr("Started."),
                 icon: "power-round", tone: plain, problem: false, group: "other",
                 happened: ready,
-                did: qsTr("Unlocked the disk with your password and started Wild OS."),
+                did: qsTr("Unlocked the disk with your password and started Loomra OS."),
                 todo: qsTr("Nothing.")
             };
         }
@@ -452,7 +452,7 @@ QtObject {
                 : d.cause === "battery" ? qsTr("because the battery was nearly flat")
                 : d.cause === "updates" ? qsTr("to finish installing updates")
                 : d.cause === "person" ? qsTr("by %1").arg(d.user || qsTr("someone signed in"))
-                : d.cause === "system" ? qsTr("by Wild OS or an administrator") : "";
+                : d.cause === "system" ? qsTr("by Loomra OS or an administrator") : "";
             const happened = restart
                 ? (by.length > 0 ? qsTr("This PC restarted %1 at %2, and went through a normal shutdown.").arg(by).arg(at(when))
                    : qsTr("This PC restarted at %1, and went through a normal shutdown.").arg(at(when)))
@@ -477,9 +477,9 @@ QtObject {
                     : lid ? qsTr("The lid was closed at %1 and it stayed on until it stopped.").arg(Format.time(lid))
                     : qsTr("It lost power or stopped responding."),
                 icon: "triangle-alert", tone: amber, problem: true, group: "other",
-                happened: d.asleep ? qsTr("The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.").arg(dayAndTime(last))
-                    : lid ? qsTr("The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.").arg(dayAndTime(last)).arg(dayAndTime(lid))
-                    : qsTr("The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.").arg(dayAndTime(last)),
+                happened: d.asleep ? qsTr("The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.").arg(dayAndTime(last))
+                    : lid ? qsTr("The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.").arg(dayAndTime(last)).arg(dayAndTime(lid))
+                    : qsTr("The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.").arg(dayAndTime(last)),
                 did: qsTr("Started normally the next time. Anything open and not saved then may have lost its latest changes."),
                 todo: d.asleep ? qsTr("A PC that is asleep still uses a little battery, and stops like this when it runs out. To have it switch off instead, set what closing the lid does to Shut down in Settings > System > Power and battery > More power settings.")
                     : lid ? qsTr("Closing the lid didn't shut it down or put it to sleep. Check what closing the lid does in Settings > System > Power and battery > More power settings, and look for \"The lid was closed but the PC stayed on\" here.")
@@ -491,7 +491,7 @@ QtObject {
             const why = d.reason === "lid" ? qsTr("when the lid was closed")
                 : d.reason === "power" ? qsTr("with the power button")
                 : d.reason === "person" ? qsTr("when %1 chose Sleep or left it idle").arg(d.user || qsTr("someone"))
-                : d.reason === "system" ? qsTr("when Wild OS asked it to") : "";
+                : d.reason === "system" ? qsTr("when Loomra OS asked it to") : "";
             const woke = d.woke ? new Date(d.woke * 1000) : null;
             const went = hib
                 ? (why.length > 0 ? qsTr("This PC hibernated %1 at %2.").arg(why).arg(at(when)) : qsTr("This PC hibernated at %1.").arg(at(when)))
@@ -523,12 +523,12 @@ QtObject {
                 : d.reason === "not-done" ? qsTr("It was set to %1, but didn't.").arg(action)
                 : d.reason === "signin-setting" ? qsTr("At the sign-in screen, closing the lid is set to do nothing.")
                 : qsTr("Nothing recorded why.");
-            const because = d.reason === "app" ? qsTr("%1 asked Wild OS not to, while it worked.").arg(apps)
+            const because = d.reason === "app" ? qsTr("%1 asked Loomra OS not to, while it worked.").arg(apps)
                 : d.reason === "setting" ? (d.profile === "Battery" ? qsTr("That is what closing the lid is set to do on battery.")
                     : d.profile === "AC" ? qsTr("That is what closing the lid is set to do when plugged in.")
                     : qsTr("That is what closing the lid is set to do."))
                 : d.reason === "screen" ? qsTr("Another screen was connected, and closing the lid is set to do nothing then.")
-                : d.reason === "held-up" ? qsTr("Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.")
+                : d.reason === "held-up" ? qsTr("Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.")
                 : d.reason === "not-done" && d.action === "shutdown" ? qsTr("It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.")
                 : d.reason === "not-done" ? qsTr("It was set to %1, but that didn't happen.").arg(action)
                 : d.reason === "signin-setting" ? qsTr("Nobody was signed in, and at the sign-in screen closing the lid is set to do nothing.")
@@ -660,7 +660,7 @@ QtObject {
                 : (d.user ? qsTr("%1 at %2, by %3.").arg(title).arg(at(when)).arg(d.user) : qsTr("%1 at %2.").arg(title).arg(at(when)));
             return {
                 title: title,
-                detail: sentences([scope, d.user ? qsTr("By %1.").arg(d.user) : qsTr("By Wild OS.")]),
+                detail: sentences([scope, d.user ? qsTr("By %1.").arg(d.user) : qsTr("By Loomra OS.")]),
                 icon: "shield-round", tone: weaker ? amber : blue, problem: false, group: "security",
                 happened: happened,
                 did: d.what === "level" ? qsTr("Changed the firewall, USB and other protections to match.") : qsTr("Loaded the firewall's rules again to match."),
@@ -677,11 +677,11 @@ QtObject {
                 happened = label.length > 0 ? qsTr("Going back to restore point %1 (%2) was set up at %3, to happen at the next start-up.").arg(d.point).arg(label).arg(at(when))
                     : qsTr("Going back to restore point %1 was set up at %2, to happen at the next start-up.").arg(d.point).arg(at(when));
             } else if (label.length > 0) {
-                happened = (recovery ? qsTr("Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.")
-                    : qsTr("Wild OS's own files went back to restore point %1 (%2) at %3.")).arg(d.point).arg(label).arg(at(when));
+                happened = (recovery ? qsTr("Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.")
+                    : qsTr("Loomra OS's own files went back to restore point %1 (%2) at %3.")).arg(d.point).arg(label).arg(at(when));
             } else {
-                happened = (recovery ? qsTr("Wild OS's own files went back to restore point %1 at %2, from start-up recovery.")
-                    : qsTr("Wild OS's own files went back to restore point %1 at %2.")).arg(d.point).arg(at(when));
+                happened = (recovery ? qsTr("Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.")
+                    : qsTr("Loomra OS's own files went back to restore point %1 at %2.")).arg(d.point).arg(at(when));
             }
             return {
                 title: staged ? qsTr("Going back to an earlier version was set up") : qsTr("This PC went back to an earlier version"),
@@ -698,12 +698,12 @@ QtObject {
         }
         case "reset":
             return {
-                title: qsTr("Wild OS was reset"),
+                title: qsTr("Loomra OS was reset"),
                 detail: qsTr("Keeping your files. A restore point was saved first."),
                 icon: "rotate-ccw", tone: green, problem: false, group: "updates",
-                happened: qsTr("Reset Wild OS started at %1, from start-up recovery, keeping your files.").arg(at(when)),
-                did: qsTr("Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept."),
-                todo: qsTr("Reinstall any apps you miss from the Store. If something is wrong, go back to \"Before resetting Wild OS\" in System > Recovery.")
+                happened: qsTr("Reset Loomra OS started at %1, from start-up recovery, keeping your files.").arg(at(when)),
+                did: qsTr("Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept."),
+                todo: qsTr("Reinstall any apps you miss from the Store. If something is wrong, go back to \"Before resetting Loomra OS\" in System > Recovery.")
             };
         }
         return {
@@ -729,7 +729,7 @@ QtObject {
         const w = describe(e, all);
         return w.title + "\n" + qsTr("%1, %2").arg(Format.longDate(e.when)).arg(Qt.formatTime(e.when, "HH:mm:ss")) + "\n\n"
             + qsTr("What happened") + "\n" + w.happened + "\n\n"
-            + qsTr("What Wild OS did") + "\n" + w.did + "\n\n"
+            + qsTr("What Loomra OS did") + "\n" + w.did + "\n\n"
             + qsTr("What you can do") + "\n" + w.todo + "\n\n"
             + qsTr("Technical detail") + "\n" + techText(e, true) + "\n";
     }

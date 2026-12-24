@@ -84,7 +84,7 @@ ProtectPage {
         if (nv.present) {
             if (nv.driver_loaded && !wizard.secureBootOn) {
                 out.push({ icon: "bolt", title: qsTr("Graphics"), kind: "problem", status: qsTr("Check"),
-                           sub: qsTr("NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on") });
+                           sub: qsTr("NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on") });
             } else {
                 out.push({ icon: "bolt", title: qsTr("Graphics"), kind: "ready", status: qsTr("Ready"),
                            sub: nv.driver_loaded ? qsTr("NVIDIA, with its own driver running") : qsTr("NVIDIA, on the open driver") });

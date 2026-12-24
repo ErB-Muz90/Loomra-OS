@@ -1433,8 +1433,8 @@
             <translation>Ad</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS dizüstü</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS dizüstü</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Anahtarlığıma kaydet</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Anahtarlığınız Wild OS parolanızla kilitlidir, bu yüzden kaydedilen parolalar yalnızca oturum açıkken okunabilir. Windows kabul edene kadar hiçbir şey kaydedilmez.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Anahtarlığınız Loomra OS parolanızla kilitlidir, bu yüzden kaydedilen parolalar yalnızca oturum açıkken okunabilir. Windows kabul edene kadar hiçbir şey kaydedilmez.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Anahtarlığıma kaydet</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Anahtarlığınız Wild OS parolanızla kilitlidir, bu yüzden kaydedilen parolalar yalnızca oturum açıkken okunabilir. Sunucu kabul edene kadar hiçbir şey kaydedilmez.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Anahtarlığınız Loomra OS parolanızla kilitlidir, bu yüzden kaydedilen parolalar yalnızca oturum açıkken okunabilir. Sunucu kabul edene kadar hiçbir şey kaydedilmez.</translation>
         </message>
         <message>
             <source>Cancel</source>

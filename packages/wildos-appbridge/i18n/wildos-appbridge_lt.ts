@@ -16,12 +16,12 @@
             <translation>Nepakanka laisvos vietos. Reikia %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS nepavyko įrašyti į aplanką „Applications“ jūsų namų aplanke.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS nepavyko įrašyti į aplanką „Applications“ jūsų namų aplanke.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS nepavyko jos įtraukti į Pradžią.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS nepavyko jos įtraukti į Pradžią.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Šis failas nėra „Windows“ programa arba jis sugadintas. Patikrinkite, iš kur jį gavote, ir atsisiųskite iš naujo.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Šiame kompiuteryje įdiegta „Windows 11 Home“, kuri kol kas negali paleisti „Windows“ programų sistemoje Wild OS. Microsoft naujinimas į „Windows 11 Pro“ naudoja šio kompiuterio licenciją, arba naudokite Wild OS versiją ar Office internete.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Šiame kompiuteryje įdiegta „Windows 11 Home“, kuri kol kas negali paleisti „Windows“ programų sistemoje Loomra OS. Microsoft naujinimas į „Windows 11 Pro“ naudoja šio kompiuterio licenciją, arba naudokite Loomra OS versiją ar Office internete.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Gali veikti netobulai</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Sistemoje Wild OS neveiks</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Sistemoje Loomra OS neveiks</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Dar neišbandyta</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS šią programą išbandė</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS šią programą išbandė</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Šiame kompiuteryje ji negali veikti</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS šios programos dar neišbandė</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS šios programos dar neišbandė</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Diekite tik programas, kuriomis pasitikite</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 geriausiai veikia kaip Wild OS programa. Skambučiai, ekrano bendrinimas ir pranešimai veikia savaime, o paleidžiama iškart, be „Windows“ režimo.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 geriausiai veikia kaip Loomra OS programa. Skambučiai, ekrano bendrinimas ir pranešimai veikia savaime, o paleidžiama iškart, be „Windows“ režimo.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Įdiegti %1 kaip Wild OS programą (rekomenduojama)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Įdiegti %1 kaip Loomra OS programą (rekomenduojama)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 sukurta kitokio tipo procesoriui, todėl šiame kompiuteryje negali veikti. Vietoj jos atsisiųskite versiją, pažymėtą x86_64 arba amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Šis kompiuteris nustatytas taip, kad programos negalėtų veikti iš jūsų namų aplanko. Tai saugos nustatymas, ir Wild OS jo neapeis. Įdiekite programas iš Store arba kreipkitės į šio kompiuterio administratorių.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Šis kompiuteris nustatytas taip, kad programos negalėtų veikti iš jūsų namų aplanko. Tai saugos nustatymas, ir Loomra OS jo neapeis. Įdiekite programas iš Store arba kreipkitės į šio kompiuterio administratorių.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

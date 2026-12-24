@@ -3,7 +3,7 @@ set -e
 
 # Syncthing is only the engine behind Mirrored folders, so its own menu
 # entries (its web page and "Start Syncthing") are moved aside: someone
-# opening them would see folders and devices Wild OS manages, under
+# opening them would see folders and devices Loomra OS manages, under
 # another name.
 SYNCTHING_ENTRIES="syncthing-ui syncthing-start"
 

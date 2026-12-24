@@ -78,7 +78,7 @@ FocusScope {
                 visible: flyout.updates.offered
                 Layout.fillWidth: true
                 wrapMode: Text.WordWrap
-                text: qsTr("Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.")
+                text: qsTr("Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.")
                 size: 13
             }
 

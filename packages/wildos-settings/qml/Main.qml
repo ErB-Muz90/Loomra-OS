@@ -112,7 +112,7 @@ UI.AppWindow {
         currentId = id;
         pageLoader.sourceComponent = null;
         pageLoader.source = "";
-        // A Wild OS page that cannot load says so, rather than quietly
+        // A Loomra OS page that cannot load says so, rather than quietly
         // showing KDE's module for the same setting in its place.
         let page = p.component ? Qt.createComponent("WildOS.Settings", p.component) : null;
         pageError = "";
@@ -134,7 +134,7 @@ UI.AppWindow {
     }
 
     // KDE labels its actions in title case with a trailing ellipsis ("Add
-    // New..."); beside a Wild OS title they read as sentence case instead.
+    // New..."); beside a Loomra OS title they read as sentence case instead.
     // Words in capitals, such as VPN, keep them.
     function houseStyle(label) {
         const words = label.replace("&", "").replace(/(\.\.\.|…)$/, "").trim().split(" ");

@@ -1,5 +1,5 @@
 [Unit]
-Description=Install Wild OS updates in the background
+Description=Install Loomra OS updates in the background
 Documentation=file:///usr/libexec/wildos/updates-background
 ConditionPathExists=/etc/wildos/updates-auto-install
 ConditionKernelCommandLine=!wildos.mode=recovery

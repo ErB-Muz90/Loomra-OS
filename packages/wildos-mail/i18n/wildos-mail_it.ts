@@ -104,8 +104,8 @@
             <translation>In attesa del tuo accesso</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>La pagina di Google nomina Evolution: è il motore di posta su cui si basa Posta di Wild OS. Posta chiede accesso alla tua posta e al tuo calendario e puoi revocarlo nel tuo account Google.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>La pagina di Google nomina Evolution: è il motore di posta su cui si basa Posta di Loomra OS. Posta chiede accesso alla tua posta e al tuo calendario e puoi revocarlo nel tuo account Google.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Abbiamo aperto la pagina di accesso di Microsoft nel browser. Accedi lì e consenti l'accesso, poi torna qui.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Posta chiede accesso a posta, calendari, contatti e attività. Wild OS non vede mai la tua password e puoi revocare l'accesso di Posta nel tuo account Microsoft.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Posta chiede accesso a posta, calendari, contatti e attività. Loomra OS non vede mai la tua password e puoi revocare l'accesso di Posta nel tuo account Microsoft.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Non siamo riusciti a capirlo da %1, quindi scegline uno. Gli indirizzi che riconosciamo saltano questo passaggio e vanno direttamente all'accesso.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Accedi dalla pagina del tuo provider in una finestra sicura, così Wild OS non vede mai la tua password. Puoi revocare l'accesso in qualsiasi momento.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Accedi dalla pagina del tuo provider in una finestra sicura, così Loomra OS non vede mai la tua password. Puoi revocare l'accesso in qualsiasi momento.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Abbiamo aperto la pagina di accesso di Google nel browser. Accedi lì e consenti l'accesso a calendari e contatti, poi torna qui.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Il tuo indirizzo Google. Per accedere si apre la pagina di Google nel browser; Wild OS non vede mai la tua password.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Il tuo indirizzo Google. Per accedere si apre la pagina di Google nel browser; Loomra OS non vede mai la tua password.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>Posta non è riuscita ad avviare questo account. Chiudi Posta e riaprila.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Posta di Wild OS ha bisogno di nuovo della tua password.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Posta di Loomra OS ha bisogno di nuovo della tua password.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>Salvato in Posta in uscita. Verrà inviato quando sarai di nuovo online.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Porta la tua posta in Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Porta la tua posta in Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ Inviato: %3
             <translation>Firme per ogni account, e come iniziano i nuovi messaggi</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Porta posta, contatti e calendari dentro e fuori da Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Porta posta, contatti e calendari dentro e fuori da Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ Inviato: %3
             <translation>Tema</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Posta può restare chiara o scura a prescindere da Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Posta può restare chiara o scura a prescindere da Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Segui Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Segui Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

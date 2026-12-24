@@ -1,4 +1,4 @@
-/* Wild OS installer step list, the left side of the sheet.
+/* Loomra OS installer step list, the left side of the sheet.
  *
  * Calamares has one entry per module, more than people need to see, so
  * several modules share a step here. The ranges follow the sequence in

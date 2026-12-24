@@ -121,10 +121,10 @@ PageScroll {
 
     function fingerprintText() {
         if (!Fingerprint.available) {
-            return qsTr("This PC's fingerprint reader doesn't work with Wild OS yet");
+            return qsTr("This PC's fingerprint reader doesn't work with Loomra OS yet");
         }
         if (Fingerprint.windowsKey) {
-            return qsTr("This reader still holds a key from Windows Hello, so Wild OS can't use it");
+            return qsTr("This reader still holds a key from Windows Hello, so Loomra OS can't use it");
         }
         const count = Fingerprint.fingers.length;
         return (Fingerprint.place.length > 0 ? qsTr("Reader found: %1.").arg(Fingerprint.place) : qsTr("Reader found.")) + " "
@@ -639,7 +639,7 @@ PageScroll {
 
         title: qsTr("Open your saved passwords")
         text: needsOther
-            ? qsTr("Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.")
+            ? qsTr("Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.")
             : page.autoOn
                 ? qsTr("This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.")
                 : qsTr("Type your account password to open your saved passwords. They open by themselves whenever you sign in with your password.")
@@ -713,8 +713,8 @@ PageScroll {
 
         title: qsTr("Sign in automatically")
         text: Protection.status.encryption === "on"
-            ? qsTr("Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.")
-            : qsTr("Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.")
+            ? qsTr("Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.")
+            : qsTr("Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.")
         onAboutToShow: {
             error = "";
             autoPasswordField.text = "";
@@ -880,7 +880,7 @@ PageScroll {
 
         title: qsTr("Change your password")
         text: Protection.status.encryption === "on"
-            ? qsTr("Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.")
+            ? qsTr("Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.")
             : qsTr("Type your current password, then the new one twice.")
         onAboutToShow: {
             error = "";

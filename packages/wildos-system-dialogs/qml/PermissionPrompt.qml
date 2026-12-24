@@ -55,7 +55,7 @@ Window {
         height: implicitHeight
     }
 
-    // The dim and the card arrive as every Wild OS dialog does. The password
+    // The dim and the card arrive as every Loomra OS dialog does. The password
     // box has the keyboard from the first frame, so typing never waits.
     ParallelAnimation {
         id: arrive

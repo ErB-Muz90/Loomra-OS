@@ -10,7 +10,7 @@ struct zwp_keyboard_shortcuts_inhibitor_v1;
 
 // "Send all shortcuts there" (RemoteSession.dc): while on, the desktop's own
 // shortcuts (Alt+Tab, the Windows key, Ctrl+Alt+Del's neighbours) reach the
-// window instead of Wild OS, through Wayland's keyboard shortcuts inhibit
+// window instead of Loomra OS, through Wayland's keyboard shortcuts inhibit
 // protocol, which KWin offers. Only while the window has the keyboard.
 class ShortcutInhibitor : public QObject
 {

@@ -1,4 +1,4 @@
-# Wild OS's own boot, system and EFI partitions, and the unlocked encrypted
+# Loomra OS's own boot, system and EFI partitions, and the unlocked encrypted
 # system, are not drives anyone should open, eject or format from Files.
 # Partition names come from the installer's layout (wildos-installer
 # partition.conf).

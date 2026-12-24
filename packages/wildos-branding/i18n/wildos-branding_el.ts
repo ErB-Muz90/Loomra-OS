@@ -1275,8 +1275,8 @@
             <translation>Κυλιόμενη λωρίδα</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Καλώς ορίσατε στο Wild OS. Κυκλοφόρησαν ενημερώσεις μετά τη δημιουργία αυτού του αντιγράφου, οπότε αξίζει να τις εγκαταστήσετε τώρα. Μπορείτε να το κάνετε και αργότερα από αυτό το εικονίδιο.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Καλώς ορίσατε στο Loomra OS. Κυκλοφόρησαν ενημερώσεις μετά τη δημιουργία αυτού του αντιγράφου, οπότε αξίζει να τις εγκαταστήσετε τώρα. Μπορείτε να το κάνετε και αργότερα από αυτό το εικονίδιο.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2915,8 +2915,8 @@
             <translation>%1 από %2</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Η αχρησιμοποίητη μνήμη επιστρέφει στο Wild OS</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Η αχρησιμοποίητη μνήμη επιστρέφει στο Loomra OS</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2927,8 +2927,8 @@
             <translation>Προετοιμασία των Windows. Η εφαρμογή σας ανοίγει μόλις είναι έτοιμα.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Εγκατάσταση ενημερώσεων Windows και Office που έχει δοκιμάσει το Wild OS. Οι εφαρμογές σας ανοίγουν κανονικά μόλις ολοκληρωθεί.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Εγκατάσταση ενημερώσεων Windows και Office που έχει δοκιμάσει το Loomra OS. Οι εφαρμογές σας ανοίγουν κανονικά μόλις ολοκληρωθεί.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3257,8 +3257,8 @@
             <translation>Αποκλεισμένες συσκευές USB</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Το Wild OS κρατά πίσω τις νέες συσκευές USB μέχρι να πείτε ότι είναι εντάξει. Επιτρέψτε μόνο συσκευές που αναγνωρίζετε.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Το Loomra OS κρατά πίσω τις νέες συσκευές USB μέχρι να πείτε ότι είναι εντάξει. Επιτρέψτε μόνο συσκευές που αναγνωρίζετε.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4212,8 +4212,8 @@
             <translation>Είστε ενημερωμένοι</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Οι ενημερώσεις ξεκινούν μόλις εγκατασταθεί το Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Οι ενημερώσεις ξεκινούν μόλις εγκατασταθεί το Loomra OS</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4577,8 +4577,8 @@
             <translation>Κάντε επανεκκίνηση για να ολοκληρωθεί η ενημέρωση</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Το Wild OS είναι ενημερωμένο</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Το Loomra OS είναι ενημερωμένο</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4589,8 +4589,8 @@
             <translation>Δεν έχει γίνει ακόμη έλεγχος για ενημερώσεις</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Το Wild OS ενημερώνεται μόνο του μόλις βρεθεί στον υπολογιστή σας.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Το Loomra OS ενημερώνεται μόνο του μόλις βρεθεί στον υπολογιστή σας.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5005,8 +5005,8 @@
             <translation>Οι ενημερώσεις έχουν παυθεί</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Οι ενημερώσεις του Wild OS εγκαθίστανται μόνες τους. Μπορείτε να συνεχίσετε να εργάζεστε.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Οι ενημερώσεις του Loomra OS εγκαθίστανται μόνες τους. Μπορείτε να συνεχίσετε να εργάζεστε.</translation>
         </message>
         <message>
             <source>Main and side</source>

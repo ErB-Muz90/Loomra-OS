@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""Speech Dispatcher output module for Wild OS's voices.
+"""Speech Dispatcher output module for Loomra OS's voices.
 
 Speech Dispatcher finds this file by its sd_ name and talks to it on
 stdin/stdout (the output module protocol in its manual). It is the default
@@ -412,7 +412,7 @@ def main():
     if line != 'INIT\n':
         print('sd_wildos: server did not start with INIT', file=sys.stderr)
         return 3
-    send('299-Wild OS voices ready.', '299 OK LOADED SUCCESSFULLY')
+    send('299-Loomra OS voices ready.', '299 OK LOADED SUCCESSFULLY')
 
     speaker = Speaker()
     espeak = Espeak()

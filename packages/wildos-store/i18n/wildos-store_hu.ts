@@ -170,8 +170,8 @@
             <translation>Védett környezet nélkül fut</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>A(z) %1 úgy fut, mint a számítógép bármely programja, ezért bármelyik fájlját megnyithatja. A Wild OS többi részével együtt frissül.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>A(z) %1 úgy fut, mint a számítógép bármely programja, ezért bármelyik fájlját megnyithatja. A Loomra OS többi részével együtt frissül.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>A védett környezetben futó verzió telepítése a Flathubról</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>A Wild OS-verzió telepítése a Debianból</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>A Loomra OS-verzió telepítése a Debianból</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>Általában a legújabb kiadás. Védett környezetben fut, így csak azt éri el, amit engedélyez. A Wild OS-től függetlenül, magától frissül.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>Általában a legújabb kiadás. Védett környezetben fut, így csak azt éri el, amit engedélyez. A Loomra OS-től függetlenül, magától frissül.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>A Wild OS-szel tesztelve, és a rendszer többi részével együtt frissül. Nem fut védett környezetben, ezért mindent elérhet, amit a fiók. Gyakran régebbi kiadás.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>A Loomra OS-szel tesztelve, és a rendszer többi részével együtt frissül. Nem fut védett környezetben, ezért mindent elérhet, amit a fiók. Gyakran régebbi kiadás.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>Inkább a Wild OS-verzió telepítése</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>Inkább a Loomra OS-verzió telepítése</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>Többször is telepítve</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>A(z) %1 ezen a gépen Wild OS-verzióként és Flathub-verzióként is megvan. Az Eltávolításnál kiválaszthatja, melyiket távolítja el.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>A(z) %1 ezen a gépen Loomra OS-verzióként és Flathub-verzióként is megvan. Az Eltávolításnál kiválaszthatja, melyiket távolítja el.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Megtekintés a Store-ban</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Nem a Wild OS-től származik, és nincs ellenőrizve</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Nem a Loomra OS-től származik, és nincs ellenőrizve</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Nem a Store-ból származik, és nincs ellenőrizve</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>A Wild OS nem ezt a csomagot készítette, és semmi sem ellenőrizte. A telepítés lefuttatja a saját telepítőjét a számítógéphez való teljes hozzáféréssel, és a telepített alkalmazás bármelyik fájlt megnyithatja. A Wild OS nem frissíti, hacsak a csomag nem ad hozzá saját frissítési forrást. Csak akkor telepítse, ha megbízik a forrásában.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>A Loomra OS nem ezt a csomagot készítette, és semmi sem ellenőrizte. A telepítés lefuttatja a saját telepítőjét a számítógéphez való teljes hozzáféréssel, és a telepített alkalmazás bármelyik fájlt megnyithatja. A Loomra OS nem frissíti, hacsak a csomag nem ad hozzá saját frissítési forrást. Csak akkor telepítse, ha megbízik a forrásában.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Szükséges részek</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>1 részt is telepít a Wild OS-ből</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>1 részt is telepít a Loomra OS-ből</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>%1 részt is telepít a Wild OS-ből</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>%1 részt is telepít a Loomra OS-ből</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Az alkalmazás aláírása nem egyezett, ezért semmi sem lett telepítve. A fájl sérült vagy módosított lehet.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>Ehhez az alkalmazáshoz olyan rész kell, amelyet a Wild OS nem talál a Flathubon, ezért nem telepíthető.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>Ehhez az alkalmazáshoz olyan rész kell, amelyet a Loomra OS nem talál a Flathubon, ezért nem telepíthető.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Ez a fájl nem olvasható. Sérült lehet, vagy csak részben töltődött le.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>Valószínűleg Ubuntuhoz vagy más rendszerhez készült, nem a Debianhoz, amelyre a Wild OS épül. Keresse az alkalmazást a Store-ban, vagy Flatpak- vagy Debian-verziót ott, ahonnan ezt a fájlt szerezte.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>Valószínűleg Ubuntuhoz vagy más rendszerhez készült, nem a Debianhoz, amelyre a Loomra OS épül. Keresse az alkalmazást a Store-ban, vagy Flatpak- vagy Debian-verziót ott, ahonnan ezt a fájlt szerezte.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>%1 és %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>Olyan részekre van szüksége, amelyek a Wild OS-ben nincsenek meg. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>Olyan részekre van szüksége, amelyek a Loomra OS-ben nincsenek meg. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>A(z) %1 szükséges hozzá, amely a Wild OS-ben nincs meg. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>A(z) %1 szükséges hozzá, amely a Loomra OS-ben nincs meg. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>Ez a csomag másfajta számítógéphez készült, ezért nem futhat ezen.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>Felülírná a Wild OS egy másik részéhez tartozó fájlokat, ezért nem lett telepítve.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>Felülírná a Loomra OS egy másik részéhez tartozó fájlokat, ezért nem lett telepítve.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>A csomag saját telepítője hibával leállt, ezért lehet, hogy csak részben települt. A készítőjének lehet újabb verziója.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>Ez a fájl egy olyan részhez tartozik, amelyen az alkalmazások futnak, nem alkalmazás. A Wild OS magától lekéri ezeket, ha egy alkalmazásnak szüksége van rá.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>Ez a fájl egy olyan részhez tartozik, amelyen az alkalmazások futnak, nem alkalmazás. A Loomra OS magától lekéri ezeket, ha egy alkalmazásnak szüksége van rá.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Ez a fájl már nincs ott. Lehet, hogy áthelyezték vagy törölték.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>A Wild OS csomagokat telepítő része nem fut. Indítsa újra a számítógépet, és próbálja újra.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>A Loomra OS csomagokat telepítő része nem fut. Indítsa újra a számítógépet, és próbálja újra.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Hiba történt. Próbálja újra néhány perc múlva.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>A Wild OS egy olyan részét cserélné le, amelyre más részeknek szüksége van, ezért nem telepíthető. Keresse inkább az alkalmazást a Store-ban.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>A Loomra OS egy olyan részét cserélné le, amelyre más részeknek szüksége van, ezért nem telepíthető. Keresse inkább az alkalmazást a Store-ban.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>A Wild OS egy olyan részét, a(z) %1 összetevőt cserélné le, amelyre más részeknek szüksége van, ezért nem telepíthető. Keresse inkább az alkalmazást a Store-ban.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>A Loomra OS egy olyan részét, a(z) %1 összetevőt cserélné le, amelyre más részeknek szüksége van, ezért nem telepíthető. Keresse inkább az alkalmazást a Store-ban.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>A fájlok a helyükön maradnak. A beállításai is, arra az esetre, ha újra telepíti.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>A fájlok a helyükön maradnak. A Wild OS rendszergazdai jelszót fog kérni.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>A fájlok a helyükön maradnak. A Loomra OS rendszergazdai jelszót fog kérni.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>A Flathub-verzió, mindenkinek telepítve ezen a gépen</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>A Wild OS-verzió</translation>
+            <source>The Loomra OS version</source>
+            <translation>A Loomra OS-verzió</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>A(z) %1 többször is telepítve van. Válassza ki, mit távolít el. A fájljai a helyükön maradnak.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>A Wild OS rendszergazdai jelszót fog kérni.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>A Loomra OS rendszergazdai jelszót fog kérni.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Hiba történt. Próbálja újra néhány perc múlva.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>A Wild OS nem érte el az alkalmazáskiszolgálókat. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>A Loomra OS nem érte el az alkalmazáskiszolgálókat. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Megszakítva.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>A Wild OS más részeinek szüksége van erre az alkalmazásra, ezért maradnia kell.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>A Loomra OS más részeinek szüksége van erre az alkalmazásra, ezért maradnia kell.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>Ehhez az alkalmazáshoz olyan részek kellenek, amelyeket a Wild OS most nem tud biztosítani. Próbálja újra a következő frissítés után.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>Ehhez az alkalmazáshoz olyan részek kellenek, amelyeket a Loomra OS most nem tud biztosítani. Próbálja újra a következő frissítés után.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>Az alkalmazás telepítése eltávolítaná a Wild OS egy olyan részét, amelyre más részeknek szüksége van, ezért nem lett telepítve.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>Az alkalmazás telepítése eltávolítaná a Loomra OS egy olyan részét, amelyre más részeknek szüksége van, ezért nem lett telepítve.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>A(z) %1 alkalmazást keresi?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>Ezek az ingyenes alkalmazások ugyanazt a feladatot végzik el a Wild OS-en.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>Ezek az ingyenes alkalmazások ugyanazt a feladatot végzik el a Loomra OS-en.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>%1 telepítve</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>A Wild OS kezeli</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>A Loomra OS kezeli</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Flathub Beta hozzáadása</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>A csomagtárak, például a PPA-k, itt nem adhatók hozzá. Megakadályozhatják a Wild OS frissítését.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>A csomagtárak, például a PPA-k, itt nem adhatók hozzá. Megakadályozhatják a Loomra OS frissítését.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Az aláírókulcsa megbízható lesz, így az innen származó alkalmazások újabb kérdés nélkül települnek.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Az innen származó alkalmazásokat a Wild OS nem ellenőrzi. Csak olyan forrásokat adjon hozzá, amelyekben megbízik.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Az innen származó alkalmazásokat a Loomra OS nem ellenőrzi. Csak olyan forrásokat adjon hozzá, amelyekben megbízik.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Alkalmazások a készítőiktől és a közösségtől, a Flathub által ellenőrizve, védett környezetben futtatva</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Maga a Wild OS, az általunk készített alkalmazások és azok frissítései</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Maga a Loomra OS, az általunk készített alkalmazások és azok frissítései</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>A rendszer, amelyre a Wild OS épül, és több ezer alkalmazás, amelyeket ezzel teszteltek</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>A rendszer, amelyre a Loomra OS épül, és több ezer alkalmazás, amelyeket ezzel teszteltek</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>A(z) %1 nem használ biztonságos kapcsolatot, ezért nem adható hozzá.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>A(z) %1 nem írja alá az alkalmazásait, ezért nem adható hozzá. A Wild OS csak aláíró forrásokat ad hozzá.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>A(z) %1 nem írja alá az alkalmazásait, ezért nem adható hozzá. A Loomra OS csak aláíró forrásokat ad hozzá.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>A Steam telepítése már folyamatban van.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>A Steam telepítéséhez újabb Wild OS kell. Frissítsen a Beállítások &gt; Frissítések területen, majd próbálja újra.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>A Steam telepítéséhez újabb Loomra OS kell. Frissítsen a Beállítások &gt; Frissítések területen, majd próbálja újra.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Az alkalmazások éjszaka frissülnek, amíg a számítógép áram alatt van. A megnyitott alkalmazás megvárja, amíg bezárja.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Wild OS-frissítések</translation>
+            <source>Loomra OS updates</source>
+            <translation>Loomra OS-frissítések</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Tartsa meg mindent, amit csinál.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Az általunk készített alkalmazások. A Wild OS-szel érkeznek.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>Az általunk készített alkalmazások. A Loomra OS-szel érkeznek.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Windows-alkalmazások</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>Azokhoz a programokhoz, amelyeket itt semmi sem helyettesít, a Wild OS a Windows-verziót is futtathatja.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>Azokhoz a programokhoz, amelyeket itt semmi sem helyettesít, a Loomra OS a Windows-verziót is futtathatja.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Tartsa meg mindent, amit csinál.</translation>
             <translation>Magára a Windows-alkalmazásra van szüksége?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>A Wild OS számos Windows-programot képes védett környezetben futtatni. Nyissa meg az .exe fájlt a Fájlokból, és a Wild OS felkínálja a telepítést.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>A Loomra OS számos Windows-programot képes védett környezetben futtatni. Nyissa meg az .exe fájlt a Fájlokból, és a Loomra OS felkínálja a telepítést.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

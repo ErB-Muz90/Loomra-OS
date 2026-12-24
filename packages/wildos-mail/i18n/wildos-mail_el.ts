@@ -104,8 +104,8 @@
             <translation>Αναμονή για την είσοδό σας</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Η σελίδα της Google αναφέρει το Evolution: είναι η μηχανή αλληλογραφίας πάνω στην οποία βασίζεται η Αλληλογραφία του Wild OS. Η Αλληλογραφία ζητά πρόσβαση στην αλληλογραφία και το ημερολόγιό σας και μπορείτε να ανακαλέσετε την πρόσβασή της στον λογαριασμό σας Google.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Η σελίδα της Google αναφέρει το Evolution: είναι η μηχανή αλληλογραφίας πάνω στην οποία βασίζεται η Αλληλογραφία του Loomra OS. Η Αλληλογραφία ζητά πρόσβαση στην αλληλογραφία και το ημερολόγιό σας και μπορείτε να ανακαλέσετε την πρόσβασή της στον λογαριασμό σας Google.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Ανοίξαμε τη σελίδα εισόδου της Microsoft στο πρόγραμμα περιήγησής σας. Συνδεθείτε εκεί, επιτρέψτε την πρόσβαση και μετά επιστρέψτε εδώ.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Η Αλληλογραφία ζητά πρόσβαση στην αλληλογραφία, τα ημερολόγια, τις επαφές και τις εργασίες σας. Το Wild OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας και μπορείτε να ανακαλέσετε την πρόσβαση της Αλληλογραφίας στον λογαριασμό σας Microsoft.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Η Αλληλογραφία ζητά πρόσβαση στην αλληλογραφία, τα ημερολόγια, τις επαφές και τις εργασίες σας. Το Loomra OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας και μπορείτε να ανακαλέσετε την πρόσβαση της Αλληλογραφίας στον λογαριασμό σας Microsoft.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Δεν μπορέσαμε να το καταλάβουμε από το %1, οπότε επιλέξτε εσείς. Οι διευθύνσεις που αναγνωρίζουμε παραλείπουν αυτό το βήμα και πηγαίνουν κατευθείαν στη σύνδεση.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Συνδέεστε στη σελίδα του παρόχου σας σε ασφαλές παράθυρο, έτσι το Wild OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας. Μπορείτε να καταργήσετε την πρόσβαση οποιαδήποτε στιγμή.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Συνδέεστε στη σελίδα του παρόχου σας σε ασφαλές παράθυρο, έτσι το Loomra OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας. Μπορείτε να καταργήσετε την πρόσβαση οποιαδήποτε στιγμή.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Ανοίξαμε τη σελίδα εισόδου της Google στο πρόγραμμα περιήγησής σας. Συνδεθείτε εκεί και επιτρέψτε την πρόσβαση στα ημερολόγια και τις επαφές σας και μετά επιστρέψτε εδώ.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Η διεύθυνσή σας στη Google. Η δική της σελίδα ανοίγει στο πρόγραμμα περιήγησής σας για την είσοδο. Το Wild OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Η διεύθυνσή σας στη Google. Η δική της σελίδα ανοίγει στο πρόγραμμα περιήγησής σας για την είσοδο. Το Loomra OS δεν βλέπει ποτέ τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2416,8 +2416,8 @@
             <translation>Η Αλληλογραφία δεν μπόρεσε να ξεκινήσει αυτόν τον λογαριασμό. Κλείστε την Αλληλογραφία και ανοίξτε την ξανά.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Η Αλληλογραφία του Wild OS χρειάζεται ξανά τον κωδικό πρόσβασής σας.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Η Αλληλογραφία του Loomra OS χρειάζεται ξανά τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3041,8 +3041,8 @@
             <translation>Αποθηκεύτηκε στα Εξερχόμενα. Θα σταλεί όταν επανασυνδεθείτε.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Φέρτε την αλληλογραφία σας στο Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Φέρτε την αλληλογραφία σας στο Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5523,8 +5523,8 @@ was read on %4.</source>
             <translation>Υπογραφές για κάθε λογαριασμό και πώς ξεκινούν τα νέα μηνύματα</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Μεταφορά αλληλογραφίας, επαφών και ημερολογίων προς και από το Wild OS</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Μεταφορά αλληλογραφίας, επαφών και ημερολογίων προς και από το Loomra OS</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5655,12 +5655,12 @@ was read on %4.</source>
             <translation>Θέμα</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Η Αλληλογραφία μπορεί να παραμένει φωτεινή ή σκούρα, όποιο θέμα και αν χρησιμοποιεί το Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Η Αλληλογραφία μπορεί να παραμένει φωτεινή ή σκούρα, όποιο θέμα και αν χρησιμοποιεί το Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Ακολούθηση του Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Ακολούθηση του Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

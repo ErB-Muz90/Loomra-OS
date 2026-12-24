@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS guide on the desktop
+Name=Loomra OS guide on the desktop
 Exec=/usr/libexec/wildos/guide-on-desktop
 OnlyShowIn=KDE;
 NoDisplay=true

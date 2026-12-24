@@ -1,7 +1,7 @@
 Source: fcitx5-openbangla
 Section: utils
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13), cmake, ninja-build, rustc, cargo, pkgconf, libfcitx5core-dev, qtbase5-dev, libqt5svg5-dev, libzstd-dev
 Standards-Version: 4.7.0
 Homepage: https://openbangla.github.io/
@@ -12,5 +12,5 @@ Depends: ${shlibs:Depends}, ${misc:Depends}, fcitx5
 Description: OpenBangla Keyboard for Fcitx 5 (Bangla, Avro Phonetic)
  OpenBangla Keyboard's Bangla typing engine for Fcitx 5: Avro Phonetic,
  where a word typed in English letters as it sounds becomes Bangla, with
- suggestions from its dictionary. Built by Wild OS from OpenBangla's
+ suggestions from its dictionary. Built by Loomra OS from OpenBangla's
  develop branch, without its own settings window.

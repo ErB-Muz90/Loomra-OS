@@ -8,11 +8,11 @@ import WildOS.UI as UI
 
 import "timer.js" as AutoTriggerTimer
 
-// Wild OS power and sign-out screen, shown by ksmserver-logout-greeter on every
+// Loomra OS power and sign-out screen, shown by ksmserver-logout-greeter on every
 // screen. The signals, the context properties it reads (sdtype, maysd,
 // canLogout, spdMethods, softwareUpdatePending, rebootToFirmwareSetup,
 // rebootToBootLoaderMenu, screenGeometry) and the 30 second countdown follow
-// Breeze's Logout.qml; only the look is Wild OS, drawn from the power menu in
+// Breeze's Logout.qml; only the look is Loomra OS, drawn from the power menu in
 // PowerMenu.dc.html at full-screen size.
 Item {
     id: root
@@ -176,7 +176,7 @@ Item {
         opacity: 0
         scale: UI.Style.scaleEnter
 
-        // Fade and grow end together, as every Wild OS dialog arrives.
+        // Fade and grow end together, as every Loomra OS dialog arrives.
         ParallelAnimation {
             running: true
             NumberAnimation { target: content; property: "opacity"; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }

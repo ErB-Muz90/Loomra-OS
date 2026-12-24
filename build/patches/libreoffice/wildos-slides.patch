@@ -1,9 +1,9 @@
-Description: Slides: the window and the presenter view of the Wild OS presentation app
+Description: Slides: the window and the presenter view of the Loomra OS presentation app
  Impress dressed as Slides, beside Write and Tables.
  .
  The status bar reads as on the Slides board: the slide and how many there
  are, the name of the slide's layout (in place of its master's, which is
- "Default" for nearly every slide; in English the short Wild OS names), the
+ "Default" for nearly every slide; in English the short Loomra OS names), the
  language and the zoom.
  .
  The slide pane shows each slide's number, not its name, as on the board.
@@ -24,7 +24,7 @@ Description: Slides: the window and the presenter view of the Wild OS presentati
  count, a right anchor for a bar, three more tool bar views (TopBar, TimeBar,
  EndBar) and the UsePointer, UsePen and BlackScreen actions. The notes lose
  their zoom buttons and Close, and previews their transition markers.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/sd/inc/bitmaps.hlst
@@ -33,7 +33,7 @@ Forwarded: not-needed
  inline constexpr OUString BMP_PRESENTERSCREEN_BUTTON_HELP_NORMAL = u"sd/res/presenterscreen-ButtonHelpNormal.png"_ustr;
  inline constexpr OUString BMP_PRESENTERSCREEN_BUTTON_EXIT_PRESENTER_NORMAL = u"sd/res/presenterscreen-ButtonExitPresenterNormal.png"_ustr;
  inline constexpr OUString BMP_PRESENTERSCREEN_SEPARATOR = u"sd/res/presenterscreen-Separator.png"_ustr;
-+// Wild OS: the presenter view's Back, Next, Pointer, Pen, Black screen and End show buttons.
++// Loomra OS: the presenter view's Back, Next, Pointer, Pen, Black screen and End show buttons.
 +inline constexpr OUString BMP_PRESENTERSCREEN_WILDOS_BACK = u"sd/res/presenterscreen-WildOSBack.png"_ustr;
 +inline constexpr OUString BMP_PRESENTERSCREEN_WILDOS_NEXT = u"sd/res/presenterscreen-WildOSNext.png"_ustr;
 +inline constexpr OUString BMP_PRESENTERSCREEN_WILDOS_POINTER = u"sd/res/presenterscreen-WildOSPointer.png"_ustr;
@@ -49,7 +49,7 @@ Forwarded: not-needed
      const bool bIsNotesViewActive,
      const bool bIsHelpViewActive)
  {
-+    // Wild OS: the Slides presenter view always shows the notes and, as its
++    // Loomra OS: the Slides presenter view always shows the notes and, as its
 +    // thumbnail strip, the slide sorter.
 +    const bool bIsWildOS (GetWindowManager().is() && GetWindowManager()->IsWildOSLayout());
      for (const auto& rxPane : mpPaneContainer->maPanes)
@@ -74,7 +74,7 @@ Forwarded: not-needed
      const css::uno::Reference<css::presentation::XSlideShowController>&
          GetSlideShowController() const;
      const rtl::Reference<PresenterPaneContainer>& GetPaneContainer() const;
-+    // Wild OS: for the presenter view's file name label.
++    // Loomra OS: for the presenter view's file name label.
 +    const rtl::Reference<::sd::DrawController>& GetDrawController() const { return mxController; }
      const ::rtl::Reference<PresenterPaneBorderPainter>& GetPaneBorderPainter() const;
      const std::shared_ptr<PresenterCanvasHelper>& GetCanvasHelper() const;
@@ -93,7 +93,7 @@ Forwarded: not-needed
          return;
      awt::Rectangle aWindowBox (mxParentWindow->getPosSize());
      geometry::RealRectangle2D aNewTextBoundingBox (0,0,aWindowBox.Width, aWindowBox.Height);
-+    // Wild OS: in the Slides presenter view the notes are only the text, as on
++    // Loomra OS: in the Slides presenter view the notes are only the text, as on
 +    // its board; the keys still make it larger and smaller.
 +    const bool bIsWildOS (mpPresenterController.is() && mpPresenterController->GetWindowManager().is()
 +        && mpPresenterController->GetWindowManager()->IsWildOSLayout());
@@ -117,7 +117,7 @@ Forwarded: not-needed
          rtl::Reference<PresenterController> mpPresenterController;
      };
  
-+    // Wild OS: the Slides presenter view's Pointer and Pen buttons, a pair:
++    // Loomra OS: the Slides presenter view's Pointer and Pen buttons, a pair:
 +    // the pen draws on the slide, the pointer is the plain arrow again.
 +    class UsePenCommand : public Command
 +    {
@@ -132,7 +132,7 @@ Forwarded: not-needed
 +        rtl::Reference<PresenterController> mpPresenterController;
 +    };
 +
-+    // Wild OS: Black screen, which the B key already does: black while the
++    // Loomra OS: Black screen, which the B key already does: black while the
 +    // room's attention is elsewhere, and the slide again on the next press.
 +    class BlackScreenCommand : public Command
 +    {
@@ -246,7 +246,7 @@ Forwarded: not-needed
          bCustomAnimation = PresenterController::HasCustomAnimation(mxCurrentSlide);
          bTransition = PresenterController::HasTransition(mxCurrentSlide);
      }
-+    // Wild OS: the Slides presenter view shows slides as they are, without
++    // Loomra OS: the Slides presenter view shows slides as they are, without
 +    // the little transition and animation markers in their corner.
 +    if (mpPresenterController.is() && mpPresenterController->GetWindowManager().is()
 +        && mpPresenterController->GetWindowManager()->IsWildOSLayout())
@@ -263,7 +263,7 @@ Forwarded: not-needed
      explicit Layout (::rtl::Reference<PresenterScrollBar> xVerticalScrollBar);
  
      void Update (const geometry::RealRectangle2D& rBoundingBox, const double nSlideAspectRatio);
-+    // Wild OS: one row of thumbnails as high as the box, ending at its right
++    // Loomra OS: one row of thumbnails as high as the box, ending at its right
 +    // edge; further slides are further rows, shown one row at a time.
 +    void UpdateStrip (const geometry::RealRectangle2D& rBoundingBox, const double nSlideAspectRatio);
 +    bool ShowRowOf (const sal_Int32 nSlideIndex);
@@ -274,7 +274,7 @@ Forwarded: not-needed
  
      mnCurrentSlideIndex = nNewCurrentSlideIndex;
  
-+    // Wild OS: the thumbnail strip follows the show to the row its slide
++    // Loomra OS: the thumbnail strip follows the show to the row its slide
 +    // is in.
 +    if (mpPresenterController->GetWindowManager().is()
 +        && mpPresenterController->GetWindowManager()->IsWildOSLayout()
@@ -293,7 +293,7 @@ Forwarded: not-needed
      }
      while(false);
  
-+    // Wild OS: in the Slides presenter view this is the thumbnail strip in
++    // Loomra OS: in the Slides presenter view this is the thumbnail strip in
 +    // the bottom bar. No close button, separator or scroll bar: a row of
 +    // thumbnails, and the row with the slide on screen is the one shown.
 +    if (mpPresenterController->GetWindowManager().is()
@@ -323,7 +323,7 @@ Forwarded: not-needed
      Reference<drawing::XDrawPage> xPage( xIndexAccess->getByIndex(nSlideIndex), UNO_QUERY);
      bool bTransition = PresenterController::HasTransition(xPage);
      bool bCustomAnimation = PresenterController::HasCustomAnimation(xPage);
-+    // Wild OS: the thumbnail strip shows slides without the transition and
++    // Loomra OS: the thumbnail strip shows slides without the transition and
 +    // animation markers.
 +    if (mpPresenterController->GetWindowManager().is()
 +        && mpPresenterController->GetWindowManager()->IsWildOSLayout())
@@ -402,7 +402,7 @@ Forwarded: not-needed
          const Reference<rendering::XCanvas>& rxCanvas) override;
  
 +public:
-+    // Wild OS: the Slides presenter view draws its buttons as pills,
++    // Loomra OS: the Slides presenter view draws its buttons as pills,
 +    // the icon beside the label on a rounded fill. A button whose
 +    // Name starts with Pill is drawn so; PillEnd is End show's red.
 +    void SetPill (const bool bIsDanger) { mbIsPill = true; mbIsDanger = bIsDanger; }
@@ -418,7 +418,7 @@ Forwarded: not-needed
          const Reference<rendering::XCanvas>& rxCanvas) override;
  };
  
-+    // Wild OS: the presentation's file name, and "Slide 2 of 6" from the
++    // Loomra OS: the presentation's file name, and "Slide 2 of 6" from the
 +    // entry's Text with LibreOffice's own placeholders in it.
 +    class DocumentTitleLabel : public Label
 +    {
@@ -453,7 +453,7 @@ Forwarded: not-needed
  {
  public:
 -    static OUString FormatTime (const oslDateTime& rTime);
-+    // Wild OS: nKind 1 is a clock for the Slides presenter view (10:24)
++    // Loomra OS: nKind 1 is a clock for the Slides presenter view (10:24)
 +    // and 2 its timer (04:12, or 1:04:12 past the hour).
 +    static OUString FormatTime (const oslDateTime& rTime, const sal_Int32 nKind = 0);
  };
@@ -463,7 +463,7 @@ Forwarded: not-needed
      virtual void TimeHasChanged (const oslDateTime& rCurrentTime) = 0;
  protected:
      explicit TimeLabel(const ::rtl::Reference<PresenterToolBar>& rpToolBar);
-+    // Wild OS: the given kind in the Slides presenter view, and
++    // Loomra OS: the given kind in the Slides presenter view, and
 +    // LibreOffice's own format otherwise.
 +    sal_Int32 TimeKind (const sal_Int32 nKind) const;
      using PresenterToolBar::Element::disposing;
@@ -473,7 +473,7 @@ Forwarded: not-needed
      pDisabledMode->ReadElementMode(rxProperties, u"Disabled"_ustr, *pNormalMode, mxCanvas);
      pMouseOverSelectedMode->ReadElementMode(rxProperties, u"MouseOverSelected"_ustr, *pSelectedMode, mxCanvas);
  
-+    // Wild OS: an entry's Name picks the pill look for a button and the two
++    // Loomra OS: an entry's Name picks the pill look for a button and the two
 +    // labels that follow the presentation.
 +    OUString sName;
 +    PresenterConfigurationAccess::GetProperty(rxProperties, u"Name"_ustr) >>= sName;
@@ -539,7 +539,7 @@ Forwarded: not-needed
      PresenterToolBar::Element::disposing();
  }
  
-+// Wild OS: a filled box with rounded corners, for the pill buttons.
++// Loomra OS: a filled box with rounded corners, for the pill buttons.
 +static void PaintRoundedBox (
 +    const Reference<rendering::XCanvas>& rxCanvas,
 +    const rendering::ViewState& rViewState,
@@ -853,7 +853,7 @@ Forwarded: not-needed
          = u"private:resource/view/Presenter/NextSlidePreview"_ustr;
      static constexpr OUString msNotesViewURL = u"private:resource/view/Presenter/Notes"_ustr;
      static constexpr OUString msToolBarViewURL = u"private:resource/view/Presenter/ToolBar"_ustr;
-+    // Wild OS: the bars of the Slides presenter view. The top bar holds the
++    // Loomra OS: the bars of the Slides presenter view. The top bar holds the
 +    // file name and slide count, the time bar the timer and the clock, and
 +    // the end bar End show; the tool bar keeps the other buttons.
 +    static constexpr OUString msTopBarViewURL = u"private:resource/view/Presenter/TopBar"_ustr;
@@ -896,7 +896,7 @@ Forwarded: not-needed
 +        && mpPaneContainer->FindViewURL(PresenterViewFactory::msTopBarViewURL) != nullptr;
 +}
 +
-+// Wild OS: the Slides presenter view (board 12.20). A top bar with the file
++// Loomra OS: the Slides presenter view (board 12.20). A top bar with the file
 +// name, slide count, timer and clock; the slide on screen large on the left;
 +// the next slide and the notes on the right; and along the bottom the
 +// buttons, a strip of slide thumbnails and End show. The board is 1440 by
@@ -990,7 +990,7 @@ Forwarded: not-needed
              aRenderState);
      }
 +
-+    // Wild OS: a hairline under the top bar and over the bottom bar, the
++    // Loomra OS: a hairline under the top bar and over the bottom bar, the
 +    // board's 10% white on its background.
 +    if (IsWildOSLayout())
 +    {
@@ -1017,12 +1017,12 @@ Forwarded: not-needed
      void Update();
      void Layout();
  
-+    /** Wild OS: whether the presenter layout is the Slides one, which lists
-+        the top bar view. Everything Wild OS changes here hangs on it.
++    /** Loomra OS: whether the presenter layout is the Slides one, which lists
++        the top bar view. Everything Loomra OS changes here hangs on it.
 +    */
 +    bool IsWildOSLayout();
 +
-+    /** Wild OS: tells the buttons that what they show (pen on, screen
++    /** Loomra OS: tells the buttons that what they show (pen on, screen
 +        black) may have changed.
 +    */
 +    void NotifyStateChange() { NotifyLayoutModeChange(); }
@@ -1044,7 +1044,7 @@ Forwarded: not-needed
      SetAlignment(eAlignment);
      SfxDockingWindow* pDockingWindow = static_cast<SfxDockingWindow*>(GetWindow());
      pDockingWindow->EnableInput();
-+    // Wild OS: the notes under the slide start as a short strip, as on the
++    // Loomra OS: the notes under the slide start as a short strip, as on the
 +    // Slides board, rather than at LibreOffice's size, which leaves the slide
 +    // a small part of the window. A height someone dragged it to is kept.
 +    if (eAlignment == SfxChildAlignment::BOTTOM && (!pInfo || pInfo->aExtraString.isEmpty()))
@@ -1089,7 +1089,7 @@ Forwarded: not-needed
 -                                  maPreviewWithNameBoundingBox.BottomRight() + aAdjustedLocation);
 -    }
 -
-+    // Wild OS: the preview stays where it is for a slide with a name,
++    // Loomra OS: the preview stays where it is for a slide with a name,
 +    // which the slide pane does not show.
      return GetBoundingBox(aLocation, ePart, eCoordinateSystem);
  }
@@ -1101,7 +1101,7 @@ Forwarded: not-needed
      PaintPreview(pPageObjectLayouter, rDevice, rpDescriptor);
      PaintPageNumber(pPageObjectLayouter, rDevice, rpDescriptor);
 -    PaintPageName(pPageObjectLayouter, rDevice, rpDescriptor);
-+    // Wild OS: a slide in the slide pane shows its number only, as on the
++    // Loomra OS: a slide in the slide pane shows its number only, as on the
 +    // Slides board; its name stays in the Navigator.
      PaintTransitionEffect(pPageObjectLayouter, rDevice, rpDescriptor);
      if (rpDescriptor->GetPage()->hasAnimationNode())
@@ -1122,10 +1122,10 @@ Forwarded: not-needed
          sal_Int32 nPos = aString.indexOf(SD_LT_SEPARATOR);
          if (nPos != -1)
              aString = aString.copy(0, nPos);
-+        // Wild OS: a slide shows the name of its layout ("Title and content"),
++        // Loomra OS: a slide shows the name of its layout ("Title and content"),
 +        // as on the Slides board, rather than of its master, which is
 +        // "Default" for almost every slide. In English the names are the
-+        // short ones Wild OS uses.
++        // short ones Loomra OS uses.
 +        if (GetDoc()->GetDocumentType() == DocumentType::Impress && mePageKind == PageKind::Standard
 +            && meEditMode == EditMode::Page)
 +        {
@@ -1191,7 +1191,7 @@ Forwarded: not-needed
      pDockWin->SetHelpId(HID_SIDEBAR_WINDOW);
      pDockWin->SetOutputSizePixel(Size(GetDefaultWidth(pDockWin), 450));
  
-+    // Wild OS: Slides too starts with the sidebar closed to its tab strip,
++    // Loomra OS: Slides too starts with the sidebar closed to its tab strip,
 +    // as on its board.
      if (pInfo && pInfo->aExtraString.isEmpty() && pInfo->aModule != "sdraw"
 -        && pInfo->aModule != "simpress" && pInfo->aModule != "smath")

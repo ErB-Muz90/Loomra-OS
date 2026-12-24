@@ -116,7 +116,7 @@ void Clock::setTimeSource(const QString &source, const QString &server)
         if (code == 126 || code == 127) {
             Q_EMIT failed(tr("Nothing was changed. An administrator password is needed for this."));
         } else if (code != 0) {
-            Q_EMIT failed(tr("Wild OS could not change where the clock is set from. Try again in a moment."));
+            Q_EMIT failed(tr("Loomra OS could not change where the clock is set from. Try again in a moment."));
         }
         read();
     });
@@ -125,7 +125,7 @@ void Clock::setTimeSource(const QString &source, const QString &server)
             process->deleteLater();
             m_sourceBusy = false;
             Q_EMIT changed();
-            Q_EMIT failed(tr("Wild OS could not change where the clock is set from. Try again in a moment."));
+            Q_EMIT failed(tr("Loomra OS could not change where the clock is set from. Try again in a moment."));
         }
     });
     QStringList arguments{sourceHelper, source};
@@ -176,7 +176,7 @@ void Clock::call(const QString &method, const QVariantList &arguments)
             if (name.endsWith(QLatin1String("AccessDenied")) || name.endsWith(QLatin1String("InteractiveAuthorizationRequired"))) {
                 Q_EMIT failed(tr("Nothing was changed. An administrator password is needed for this."));
             } else {
-                Q_EMIT failed(tr("Wild OS could not change the clock. Try again in a moment."));
+                Q_EMIT failed(tr("Loomra OS could not change the clock. Try again in a moment."));
             }
         }
         read();
@@ -251,7 +251,7 @@ void Clock::setDateTime(int day, int month, int year, int hour, int minute)
 {
     const QDateTime when(QDate(year, month, day), QTime(hour, minute));
     if (!when.isValid()) {
-        Q_EMIT failed(tr("That is not a date and time Wild OS can set."));
+        Q_EMIT failed(tr("That is not a date and time Loomra OS can set."));
         return;
     }
     call(QStringLiteral("SetTime"), {QVariant::fromValue<qlonglong>(when.toMSecsSinceEpoch() * 1000), false, true});

@@ -308,8 +308,8 @@
             <translation>Ieteicamie</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Atver Wild OS problēmu lapu ar jūsu virsrakstu un aprakstu. Pārskats tiek saglabāts mapē Lejupielādes, gatavs ievilkšanai. Nepieciešams bezmaksas GitHub konts.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Atver Loomra OS problēmu lapu ar jūsu virsrakstu un aprakstu. Pārskats tiek saglabāts mapē Lejupielādes, gatavs ievilkšanai. Nepieciešams bezmaksas GitHub konts.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopēt tikai aprakstu</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Tikai jūsu vārdi un Wild OS versija. Bez žurnāliem vai informācijas par šo datoru.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Tikai jūsu vārdi un Loomra OS versija. Bez žurnāliem vai informācijas par šo datoru.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Kas notika?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Kura Wild OS daļa?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Kura Loomra OS daļa?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Par šo datoru</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS versija, datora modelis, grafika un atmiņa</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS versija, datora modelis, grafika un atmiņa</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, datora modelis, grafika un atmiņa</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, datora modelis, grafika un atmiņa</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

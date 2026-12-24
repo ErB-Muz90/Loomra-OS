@@ -169,7 +169,7 @@ UI.AppWindow {
         name: Office.tables ? qsTr("Blank workbook") : Office.slides ? qsTr("Blank presentation") : qsTr("Blank document"),
         description: Office.tables ? qsTr("An empty workbook in Carlito 11, ready for anything.")
             : Office.slides ? qsTr("An empty widescreen slide, ready for a title.")
-            : qsTr("An empty A4 page with the Wild OS styles."),
+            : qsTr("An empty A4 page with the Loomra OS styles."),
         thumbnail: ""
     })
 

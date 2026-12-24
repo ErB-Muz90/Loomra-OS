@@ -6,7 +6,7 @@ import org.wildos.calendarevents
 import "Formats.js" as Formats
 
 // The chosen day's events under the calendar, from the calendars in Calendar
-// (Wild OS Mail), as the Windows clock showed the Calendar app's agenda. A
+// (Loomra OS Mail), as the Windows clock showed the Calendar app's agenda. A
 // few fit; the rest are a click away in Calendar. Loaded by CalendarCard only
 // while the flyout is open, from a file of its own so the flyout still
 // opens if the events reader (wildos-edgewidgets) is missing.

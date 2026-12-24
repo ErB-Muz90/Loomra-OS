@@ -268,7 +268,7 @@ FocusScope {
             }
 
             Note {
-                text: panel.running ? qsTr("Unused memory goes back to Wild OS") : qsTr("No processor use. Ready in about a second.")
+                text: panel.running ? qsTr("Unused memory goes back to Loomra OS") : qsTr("No processor use. Ready in about a second.")
             }
         }
 
@@ -294,7 +294,7 @@ FocusScope {
             elide: Text.ElideNone
             color: panel.level === "attention" ? UI.Style.ink : UI.Style.inkMuted
             text: panel.level === "starting" ? qsTr("Getting Windows ready. Your app opens as soon as it is.")
-                : panel.level === "updating" ? qsTr("Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.")
+                : panel.level === "updating" ? qsTr("Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.")
                 : panel.winmode.attentionText()
         }
 

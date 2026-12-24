@@ -70,7 +70,7 @@ bool Windows::attach(QQuickWindow *window, const QString &parentWindow)
 {
     // The portal names the app's window "x11:<id>" or "wayland:<exported
     // handle>". An X11 id means nothing on Wayland (an app on XWayland, or
-    // a Qt app before Wild OS's plasma-integration patch, sends one), so
+    // a Qt app before Loomra OS's plasma-integration patch, sends one), so
     // only the matching kind is used.
     if (parentWindow.startsWith(QStringLiteral("x11:")) && KWindowSystem::isPlatformX11()) {
         bool ok = false;

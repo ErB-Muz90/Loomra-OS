@@ -18,7 +18,7 @@ StepPage {
     readonly property bool tooBig: WindowsImport.selectedBytes > WindowsImport.freeBytes
 
     title: qsTr("Bring your files across")
-    subtitle: found ? qsTr("We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.")
+    subtitle: found ? qsTr("We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.")
                     : state === "scanning" ? qsTr("Looking for Windows on this computer. Nothing on it will be changed.")
                     : qsTr("Copy your documents, photos and music from Windows. Nothing is removed from Windows.")
     note: {

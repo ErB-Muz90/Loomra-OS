@@ -4,18 +4,18 @@
         "Authors": [
             {
                 "Email": "dev@wildos.io",
-                "Name": "Wild OS Developers"
+                "Name": "Loomra OS Developers"
             }
         ],
         "Category": "Containments",
-        "Description": "The Wild OS desktop: icons, the right-click menu and the wallpaper",
+        "Description": "The Loomra OS desktop: icons, the right-click menu and the wallpaper",
         "EnabledByDefault": true,
         "Icon": "user-desktop",
         "Id": "org.wildos.desktop",
         "License": "GPL-2.0+",
-        "Name": "Wild OS desktop",
+        "Name": "Loomra OS desktop",
         "Version": "0.1.0",
-        "Website": "https://wildos.io"
+        "Website": "https://github.com/ErB-Muz90/Loomra-OS"
     },
     "X-Plasma-API-Minimum-Version": "6.0",
     "X-Plasma-ContainmentType": "Desktop"

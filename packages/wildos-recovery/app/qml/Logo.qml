@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Shapes
 
-// The Wild OS mark on its tile, 64px, as the recovery boards draw it.
+// The Loomra OS mark on its tile, 64px, as the recovery boards draw it.
 Item {
     implicitWidth: 64
     implicitHeight: 64

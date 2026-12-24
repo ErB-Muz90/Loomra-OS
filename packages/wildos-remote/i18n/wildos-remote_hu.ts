@@ -1433,8 +1433,8 @@
             <translation>Név</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS laptop</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS laptop</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Mentés a kulcstartóba</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>A kulcstartó a Wild OS jelszavával van zárolva, ezért a mentett jelszavak csak bejelentkezett állapotban olvashatók. Semmi nem mentődik, amíg a Windows el nem fogadja.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>A kulcstartó a Loomra OS jelszavával van zárolva, ezért a mentett jelszavak csak bejelentkezett állapotban olvashatók. Semmi nem mentődik, amíg a Windows el nem fogadja.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Mentés a kulcstartóba</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>A kulcstartó a Wild OS jelszavával van zárolva, ezért a mentett jelszavak csak bejelentkezett állapotban olvashatók. Semmi nem mentődik, amíg a kiszolgáló el nem fogadja.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>A kulcstartó a Loomra OS jelszavával van zárolva, ezért a mentett jelszavak csak bejelentkezett állapotban olvashatók. Semmi nem mentődik, amíg a kiszolgáló el nem fogadja.</translation>
         </message>
         <message>
             <source>Cancel</source>

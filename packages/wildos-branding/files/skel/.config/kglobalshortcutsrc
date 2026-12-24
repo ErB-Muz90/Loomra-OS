@@ -4,7 +4,7 @@
 #
 # Win+R and Win+S open Start, where typing searches apps, files and
 # settings; the activity shortcuts that held Win+A, Win+Q and Win+S are
-# cleared because Wild OS does not use activities.
+# cleared because Loomra OS does not use activities.
 [plasmashell]
 activate application launcher=Meta\tMeta+R\tMeta+S\tAlt+F1,Meta\tAlt+F1,Activate Application Launcher
 next activity=none,none,Walk through activities
@@ -16,7 +16,7 @@ manage activities=none,Meta+Q,Show Activity Switcher
 show dashboard=none,Ctrl+F12,Show Desktop
 
 # Win+Tab is Task view. Alt+Space opens the window menu, as on Windows
-# (wildos-shell draws it); KRunner, which Wild OS does not use, gives the
+# (wildos-shell draws it); KRunner, which Loomra OS does not use, gives the
 # keys up.
 #
 # Win+D minimises every window into the taskbar and brings them back, as on
@@ -29,14 +29,14 @@ show dashboard=none,Ctrl+F12,Show Desktop
 Overview=Meta+W\tMeta+Tab,Meta+W,Toggle Overview
 Window Operations Menu=Alt+Space,Alt+F3,Window Operations Menu
 Show Desktop=none,Meta+D,Peek at Desktop
-Wild OS show desktop=Meta+D,Meta+D,Show the desktop (minimise every window)
+Loomra OS show desktop=Meta+D,Meta+D,Show the desktop (minimise every window)
 #
 # Alt+F4 closes the window in use and, on the desktop, opens the shut down
 # screen (the org.wildos.closewindow KWin script). KWin's Close Window,
 # which does nothing on the desktop, gives up the keys. Accounts made before
 # this get the change once from /usr/libexec/wildos/close-window-keys.
 Window Close=none,Alt+F4,Close Window
-Wild OS close window=Alt+F4,Alt+F4,Close the window, or shut down from the desktop
+Loomra OS close window=Alt+F4,Alt+F4,Close the window, or shut down from the desktop
 #
 # Win+Up maximises and Win+Down restores or minimises, stepping through the
 # snapped halves and quarters as Windows does (the org.wildos.windowkeys
@@ -49,8 +49,8 @@ Window Quick Tile Top=Meta+Alt+Up,Meta+Up,Quick Tile Window to the Top
 Window Quick Tile Bottom=Meta+Alt+Down,Meta+Down,Quick Tile Window to the Bottom
 Switch Window Up=none,Meta+Alt+Up,Switch to Window Above
 Switch Window Down=none,Meta+Alt+Down,Switch to Window Below
-Wild OS maximise=Meta+Up,Meta+Up,Maximise the window, or snap it up
-Wild OS restore or minimise=Meta+Down,Meta+Down,Restore or minimise the window, or snap it down
+Loomra OS maximise=Meta+Up,Meta+Up,Maximise the window, or snap it up
+Loomra OS restore or minimise=Meta+Down,Meta+Down,Restore or minimise the window, or snap it down
 #
 # KDE keys that Windows apps or Windows itself use for something else:
 # Ctrl+F1 to F4, F7, F9 and F10 work inside apps (Ctrl+F4 closes a tab or
@@ -89,7 +89,7 @@ powerProfile=Battery,Battery\tMeta+B,Switch Power Profile
 [services][org.kde.krunner.desktop]
 _launch=none
 
-# Win+Shift+S and Print Screen open the Wild OS screenshot toolbar, as
+# Win+Shift+S and Print Screen open the Loomra OS screenshot toolbar, as
 # Snipping Tool does; Win+Shift+R starts it ready to record. Spectacle stays
 # installed but gives up the keys.
 [services][org.wildos.screenshot.desktop]
@@ -128,7 +128,7 @@ _launch=Ctrl+Shift+Esc
 [services][org.kde.plasma-systemmonitor.desktop]
 _launch=none
 
-# Ctrl+Alt+Del opens the Wild OS security screen (lock, switch user, sign
+# Ctrl+Alt+Del opens the Loomra OS security screen (lock, switch user, sign
 # out, change password, Task Manager). KWin starts it directly, so it comes
 # up even when the desktop or an app has frozen. The session manager's
 # sign-out screen gives up the keys and stays for the power menu.
@@ -154,7 +154,7 @@ _launch=Meta+E
 [services][org.kde.dolphin.desktop]
 _launch=none
 
-# Ctrl+Alt+T opens Wild OS Terminal. Konsole may still be installed through
+# Ctrl+Alt+T opens Loomra OS Terminal. Konsole may still be installed through
 # KDE's recommends, and its launcher claims the same keys.
 [services][org.wildos.terminal.desktop]
 _launch=Ctrl+Alt+T

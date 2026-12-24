@@ -75,7 +75,7 @@ QImage Grabber::callKWin(const QString &method, const QVariantList &arguments)
         if (reply.errorName() == QLatin1String("org.kde.KWin.ScreenShot2.Error.NoAuthorized")
             || reply.errorName() == QLatin1String("org.freedesktop.DBus.Error.ServiceUnknown")) {
             m_kwinWorks = false;
-            qWarning("KWin will not take screenshots for Wild OS Capture: %s", qPrintable(reply.errorMessage()));
+            qWarning("KWin will not take screenshots for Loomra OS Capture: %s", qPrintable(reply.errorMessage()));
         }
         ::close(fds[0]);
         return {};

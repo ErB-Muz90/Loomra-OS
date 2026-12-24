@@ -7,10 +7,10 @@ import org.kde.kwin as KWin
 import org.kde.plasma.core as PlasmaCore
 import WildOS.UI as UI
 
-// Wild OS window switcher (Alt+Tab). Visual spec: AltTab.dc.html.
+// Loomra OS window switcher (Alt+Tab). Visual spec: AltTab.dc.html.
 //
 // The panel is a Plasma dialog rather than a plain window because only the
-// dialog asks KWin to blur behind it, and the Wild OS desktop theme already
+// dialog asks KWin to blur behind it, and the Loomra OS desktop theme already
 // draws dialogs as the design's glass (35,37,41 at 0.96, 22px corners,
 // 1px edge at 0.12). The theme frame contributes 14px of the design's 20px
 // padding; the remaining 6px is added here.

@@ -4,14 +4,14 @@ wildos-portal (0.1.24) trixie; urgency=medium
     Settings, and its Modified column follows the date format and the 12
     or 24-hour clock chosen there.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-portal (0.1.23) trixie; urgency=medium
 
   * The portal file names the desktop it is for (UseIn=KDE), so
     flatpak-portal no longer logs an error loading it (#251).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
 
 wildos-portal (0.1.22) trixie; urgency=medium
 
@@ -19,7 +19,7 @@ wildos-portal (0.1.22) trixie; urgency=medium
     other drives, in the sidebar and in This computer, so every app can
     open and save files on them.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:55:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:55:58 +0000
 
 wildos-portal (0.1.21) trixie; urgency=medium
 
@@ -27,42 +27,42 @@ wildos-portal (0.1.21) trixie; urgency=medium
     text run out of its choices, and Keep both names a folder
     "app-2.6.9 (2)" on a network share, not "app-2.6 (1).9".
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:15:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:15:58 +0000
 
 wildos-portal (0.1.20) trixie; urgency=medium
 
   * Open and Save dialogs and name clashes put the main button first and
     Cancel last, as Windows does.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-portal (0.1.19) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-portal (0.1.18) trixie; urgency=medium
 
   * In light mode a hover highlight fades out cleanly instead of leaving
     a grey shadow behind as it goes.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:02:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:02:08 +0000
 
 wildos-portal (0.1.17) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-portal (0.1.16) trixie; urgency=medium
 
   * Videos, songs and documents now show a preview in the open and save
     windows, not only pictures.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:48:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 12:48:25 +0000
 
 wildos-portal (0.1.15) trixie; urgency=medium
 
@@ -70,7 +70,7 @@ wildos-portal (0.1.15) trixie; urgency=medium
     minimise and maximise buttons again, not only close. Flatpak apps can
     keep passwords in the system wallet.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 21 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 21 Nov 2026 17:00:00 +0000
 
 wildos-portal (0.1.14) trixie; urgency=medium
 
@@ -78,7 +78,7 @@ wildos-portal (0.1.14) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-portal (0.1.13) trixie; urgency=medium
 
@@ -86,7 +86,7 @@ wildos-portal (0.1.13) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-portal (0.1.12) trixie; urgency=medium
 
@@ -94,7 +94,7 @@ wildos-portal (0.1.12) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-portal (0.1.11) trixie; urgency=medium
 
@@ -102,34 +102,34 @@ wildos-portal (0.1.11) trixie; urgency=medium
     showed the type as PDF (.[pp][dd][ff]) and saved the file with that as
     its ending.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 11:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 11:45:00 +0000
 
 wildos-portal (0.1.10) trixie; urgency=medium
 
   * The Open and Save dialog service starts with the compositor, so the
     desktop never waits on it while it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 14:00:00 +0000
 
 wildos-portal (0.1.9) trixie; urgency=medium
 
   * The Open and Save dialog service no longer stays in memory all session
     when it was started without a dialog being opened.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 16:19:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 16:19:26 +0000
 
 wildos-portal (0.1.8) trixie; urgency=medium
 
   * Open and Save dialogs list the folders pinned to the Files sidebar.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:16:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:16:12 +0000
 
 wildos-portal (0.1.7) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-portal (0.1.6) trixie; urgency=medium
 
@@ -137,7 +137,7 @@ wildos-portal (0.1.6) trixie; urgency=medium
     with Cut, Copy, Paste and Select all, and renaming there stays
     open while the menu is up.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-portal (0.1.5) trixie; urgency=medium
 
@@ -145,7 +145,7 @@ wildos-portal (0.1.5) trixie; urgency=medium
     such as ~/Documents/notes.txt, instead of saying it is not in the
     folder.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:55:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 07:55:00 +0000
 
 wildos-portal (0.1.4) trixie; urgency=medium
 
@@ -154,7 +154,7 @@ wildos-portal (0.1.4) trixie; urgency=medium
     opens in Large icons, other files in Details, and the dialog keeps the
     view you pick for that kind of file.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:26:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:26:46 +0000
 
 wildos-portal (0.1.3) trixie; urgency=medium
 
@@ -162,7 +162,7 @@ wildos-portal (0.1.3) trixie; urgency=medium
     on Windows: it has no taskbar button of its own, stays in front of
     that window, and the window waits until the dialog closes.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 20:41:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 20:41:57 +0000
 
 wildos-portal (0.1.2) trixie; urgency=medium
 
@@ -171,17 +171,17 @@ wildos-portal (0.1.2) trixie; urgency=medium
     picker starts in Pictures the first time, videos in Videos and music
     in Music.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
 
 wildos-portal (0.1.1) trixie; urgency=medium
 
   * The file chooser's times follow the 12-hour or 24-hour clock chosen
     in Settings > Date and time.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-portal (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

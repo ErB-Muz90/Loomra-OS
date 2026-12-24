@@ -1,7 +1,7 @@
 Source: wildos-archive
 Section: utils
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -36,7 +36,7 @@ Depends:
  qt6-svg-plugins,
  7zip,
  unar,
-Description: Wild OS Archive
+Description: Loomra OS Archive
  Archive opens ZIP, 7z, RAR and TAR archives and GZ, XZ, BZ2 and ZST
  files, on libarchive. Browse an archive's folders with picture
  thumbnails, extract all of it or just what you pick, check that every

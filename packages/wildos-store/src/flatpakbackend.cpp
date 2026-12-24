@@ -103,7 +103,7 @@ QString plainFileError(const QString &message)
         return QCoreApplication::translate("FlatpakBackend", "The app's signature didn't match, so nothing was installed. The file may be damaged or changed.");
     }
     if (m.contains(QLatin1String("runtime")) || m.contains(QLatin1String("not found")) || m.contains(QLatin1String("nothing matches"))) {
-        return QCoreApplication::translate("FlatpakBackend", "This app needs a part Wild OS can't find on Flathub, so it can't be installed.");
+        return QCoreApplication::translate("FlatpakBackend", "This app needs a part Loomra OS can't find on Flathub, so it can't be installed.");
     }
     if (m.contains(QLatin1String("invalid")) || m.contains(QLatin1String("not a")) || m.contains(QLatin1String("parse"))) {
         return QCoreApplication::translate("FlatpakBackend", "This file can't be read. It may be damaged or only partly downloaded.");

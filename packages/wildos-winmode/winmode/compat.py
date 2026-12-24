@@ -216,7 +216,7 @@ def decide(info, entry, host):
 
     action is one of:
       not-windows   it isn't a Windows program at all
-      native        offer the Wild OS version first, Windows mode second
+      native        offer the Loomra OS version first, Windows mode second
       unsupported   explain why (reason)
       home          Windows 11 Home: upgrade to Pro, or the native
                     alternative and Office on the web (board 9.2)
@@ -232,7 +232,7 @@ def decide(info, entry, host):
            "alternative": (entry or {}).get("alternative"), "reason": (entry or {}).get("reason"),
            "calls": bool((entry or {}).get("calls"))}
     # What Windows mode itself could do with it, whatever is recommended. A
-    # program with a Wild OS version still offers Windows mode as the second
+    # program with a Loomra OS version still offers Windows mode as the second
     # choice, and that choice used to read as "set up Windows mode first" on
     # PCs where it was set up and running.
     if host.get("edition") == "home":

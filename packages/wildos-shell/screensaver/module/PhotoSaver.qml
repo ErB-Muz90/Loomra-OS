@@ -8,7 +8,7 @@ import WildOS.ScreenSavers
 SaverBase {
     id: saver
 
-    // "wallpapers" (every Wild OS wallpaper or the one in use) or "folder".
+    // "wallpapers" (every Loomra OS wallpaper or the one in use) or "folder".
     property string kind: "wallpapers"
 
     readonly property real every: Math.max(10, option("interval", 60))

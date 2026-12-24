@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -141,7 +141,7 @@ ScreenSaverEffect::ScreenSaverEffect()
     // No key of its own until one is chosen in Settings > Keyboard >
     // Keyboard shortcuts.
     m_startAction = std::make_unique<QAction>();
-    m_startAction->setObjectName(QStringLiteral("Wild OS screen saver"));
+    m_startAction->setObjectName(QStringLiteral("Loomra OS screen saver"));
     m_startAction->setText(QStringLiteral("Start the screen saver"));
     KGlobalAccel::self()->setDefaultShortcut(m_startAction.get(), {});
     KGlobalAccel::self()->setShortcut(m_startAction.get(), {});

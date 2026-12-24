@@ -16,12 +16,12 @@
             <translation>যথেষ্ট খালি জায়গা নেই। %1 MB দরকার।</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS আপনার হোম ফোল্ডারের Applications ফোল্ডারে লিখতে পারেনি।</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS আপনার হোম ফোল্ডারের Applications ফোল্ডারে লিখতে পারেনি।</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS এটি শুরুতে যোগ করতে পারেনি।</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS এটি শুরুতে যোগ করতে পারেনি।</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>এই ফাইলটি Windows প্রোগ্রাম নয়, অথবা এটি ক্ষতিগ্রস্ত। এটি কোথা থেকে এসেছে দেখে নিন এবং আবার ডাউনলোড করুন।</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>এই পিসিতে Windows 11 Home আছে, যেটি এখনও Wild OS-এ Windows অ্যাপ চালাতে পারে না। Microsoft-এর Windows 11 Pro আপগ্রেড এই পিসির লাইসেন্স ব্যবহার করে, অথবা Wild OS সংস্করণ বা ওয়েবে Office ব্যবহার করুন।</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>এই পিসিতে Windows 11 Home আছে, যেটি এখনও Loomra OS-এ Windows অ্যাপ চালাতে পারে না। Microsoft-এর Windows 11 Pro আপগ্রেড এই পিসির লাইসেন্স ব্যবহার করে, অথবা Loomra OS সংস্করণ বা ওয়েবে Office ব্যবহার করুন।</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>পুরোপুরি নাও চলতে পারে</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Wild OS-এ চলবে না</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Loomra OS-এ চলবে না</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>এখনও পরীক্ষা করা হয়নি</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS এই অ্যাপ পরীক্ষা করেছে</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS এই অ্যাপ পরীক্ষা করেছে</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>এটি এই পিসিতে চলতে পারে না</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS এখনও এই অ্যাপ পরীক্ষা করেনি</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS এখনও এই অ্যাপ পরীক্ষা করেনি</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>শুধু বিশ্বস্ত অ্যাপ ইনস্টল করুন</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 Wild OS অ্যাপ হিসেবে সবচেয়ে ভালো কাজ করে। কল, স্ক্রিন শেয়ার ও বিজ্ঞপ্তি সরাসরি কাজ করে, এবং Windows মোড ছাড়াই এটি সঙ্গে সঙ্গে চালু হয়।</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 Loomra OS অ্যাপ হিসেবে সবচেয়ে ভালো কাজ করে। কল, স্ক্রিন শেয়ার ও বিজ্ঞপ্তি সরাসরি কাজ করে, এবং Windows মোড ছাড়াই এটি সঙ্গে সঙ্গে চালু হয়।</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1 Wild OS অ্যাপ হিসেবে ইনস্টল করুন (প্রস্তাবিত)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1 Loomra OS অ্যাপ হিসেবে ইনস্টল করুন (প্রস্তাবিত)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 অন্য ধরনের প্রসেসরের জন্য তৈরি, তাই এই পিসিতে চলতে পারে না। এর বদলে x86_64 বা amd64 লেখা সংস্করণটি ডাউনলোড করুন।</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>নিরাপত্তা সেটিং হিসেবে এই পিসি এমনভাবে সেট করা আছে যে আপনার হোম ফোল্ডার থেকে প্রোগ্রাম চলতে পারে না। Wild OS এটি এড়িয়ে যাবে না। Store থেকে অ্যাপ ইনস্টল করুন, অথবা যিনি এই পিসি পরিচালনা করেন তাঁকে জিজ্ঞাসা করুন।</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>নিরাপত্তা সেটিং হিসেবে এই পিসি এমনভাবে সেট করা আছে যে আপনার হোম ফোল্ডার থেকে প্রোগ্রাম চলতে পারে না। Loomra OS এটি এড়িয়ে যাবে না। Store থেকে অ্যাপ ইনস্টল করুন, অথবা যিনি এই পিসি পরিচালনা করেন তাঁকে জিজ্ঞাসা করুন।</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

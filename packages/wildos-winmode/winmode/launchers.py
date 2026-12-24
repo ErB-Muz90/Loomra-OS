@@ -18,7 +18,7 @@ from . import config
 
 PREFIX = "wildos-winmode-"
 
-# What Wild OS knows about well-known programs that Windows' Start menu
+# What Loomra OS knows about well-known programs that Windows' Start menu
 # does not say. The file types are the old builder's.
 WORD = ["application/vnd.openxmlformats-officedocument.wordprocessingml.document", "application/msword",
         "application/vnd.ms-word.document.macroEnabled.12", "application/vnd.openxmlformats-officedocument.wordprocessingml.template",
@@ -52,7 +52,7 @@ def exe_stem(windows_path):
 
 
 def describe(app):
-    """An app from wild-guest's Start menu list with Wild OS's id, file
+    """An app from wild-guest's Start menu list with Loomra OS's id, file
     types and category."""
     stem = exe_stem(app.get("target", ""))
     known = KNOWN.get(stem)
@@ -267,7 +267,7 @@ def mimeapps_path():
 
 
 def shipped_defaults(path=None):
-    """Wild OS's list of the file types Windows apps open by default, when
+    """Loomra OS's list of the file types Windows apps open by default, when
     "Open Windows files in Windows apps" is on (brief 5.7)."""
     wanted = {}
     try:

@@ -67,8 +67,8 @@
             <translation>Prazan slajd za široki zaslon, spreman za naslov.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Prazna A4 stranica sa stilovima Wild OS-a.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Prazna A4 stranica sa stilovima Loomra OS-a.</translation>
         </message>
         <message>
             <source>Home</source>

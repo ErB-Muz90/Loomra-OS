@@ -16,12 +16,12 @@
             <translation>Nie je dostatok voľného miesta. Je potrebných %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS nemohol zapisovať do priečinka Applications v domovskom priečinku.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS nemohol zapisovať do priečinka Applications v domovskom priečinku.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS ju nemohol pridať do ponuky Štart.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS ju nemohol pridať do ponuky Štart.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Tento súbor nie je program pre Windows alebo je poškodený. Skontrolujte, odkiaľ pochádza, a stiahnite ho znova.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Tento počítač má Windows 11 Home, ktorý zatiaľ nemôže spúšťať aplikácie pre Windows vo Wild OS. Inovácia od Microsoftu na Windows 11 Pro využíva licenciu tohto počítača, alebo použite verziu pre Wild OS či Office na webe.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Tento počítač má Windows 11 Home, ktorý zatiaľ nemôže spúšťať aplikácie pre Windows vo Loomra OS. Inovácia od Microsoftu na Windows 11 Pro využíva licenciu tohto počítača, alebo použite verziu pre Loomra OS či Office na webe.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Nemusí fungovať dokonale</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>V systéme Wild OS nepobeží</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>V systéme Loomra OS nepobeží</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Zatiaľ neotestovaná</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS túto aplikáciu otestoval</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS túto aplikáciu otestoval</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>V tomto počítači nepobeží</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS túto aplikáciu zatiaľ neotestoval</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS túto aplikáciu zatiaľ neotestoval</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Inštalujte iba aplikácie, ktorým dôverujete</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 funguje najlepšie ako aplikácia pre Wild OS. Hovory, zdieľanie obrazovky a oznámenia fungujú natívne a spúšťa sa okamžite bez režimu Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 funguje najlepšie ako aplikácia pre Loomra OS. Hovory, zdieľanie obrazovky a oznámenia fungujú natívne a spúšťa sa okamžite bez režimu Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Inštalovať %1 ako aplikáciu pre Wild OS (odporúčané)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Inštalovať %1 ako aplikáciu pre Loomra OS (odporúčané)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 je určený pre iný typ procesora, takže v tomto počítači nepobeží. Namiesto toho si stiahnite verziu označenú x86_64 alebo amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Tento počítač je z bezpečnostných dôvodov nastavený tak, aby programy nemohli bežať z vášho domovského priečinka. Wild OS to obchádzať nebude. Inštalujte aplikácie zo Storu alebo sa obráťte na správcu tohto počítača.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Tento počítač je z bezpečnostných dôvodov nastavený tak, aby programy nemohli bežať z vášho domovského priečinka. Loomra OS to obchádzať nebude. Inštalujte aplikácie zo Storu alebo sa obráťte na správcu tohto počítača.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

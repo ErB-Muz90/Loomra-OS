@@ -225,8 +225,8 @@
             <translation>Externes Laufwerk</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Dies ist ein Wild OS-Installationsstick und kann daher keine Sicherungen aufnehmen.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Dies ist ein Loomra OS-Installationsstick und kann daher keine Sicherungen aufnehmen.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Ihr Sicherungskennwort</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Ihre Sicherungen sind mit diesem Kennwort verschlüsselt. Es ist in Ihrem Schlüsselbund gespeichert, sodass Datensicherung nie danach fragt. Wenn Ihr Schlüsselbund jedoch verloren geht, zum Beispiel beim Umzug auf einen neuen PC oder bei einer Neuinstallation, benötigen Sie dieses Kennwort, um Ihre Dateien zurückzubekommen. Ohne es kann niemand Ihre Sicherungen öffnen, auch Wild OS nicht.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Ihre Sicherungen sind mit diesem Kennwort verschlüsselt. Es ist in Ihrem Schlüsselbund gespeichert, sodass Datensicherung nie danach fragt. Wenn Ihr Schlüsselbund jedoch verloren geht, zum Beispiel beim Umzug auf einen neuen PC oder bei einer Neuinstallation, benötigen Sie dieses Kennwort, um Ihre Dateien zurückzubekommen. Ohne es kann niemand Ihre Sicherungen öffnen, auch Loomra OS nicht.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Die Sicherung wurde beendet.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Das mit Wild OS gelieferte Sicherungsprogramm konnte nicht gestartet werden. Die neuesten Updates beheben das möglicherweise.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Das mit Loomra OS gelieferte Sicherungsprogramm konnte nicht gestartet werden. Die neuesten Updates beheben das möglicherweise.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Es wird angefragt, den Sicherungsordner auf dem Laufwerk zu erstellen</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS kann auf dieses Laufwerk nicht schreiben. Verwenden Sie ein für Windows oder Mac formatiertes Laufwerk (exFAT) oder erlauben Sie Datensicherung, ihren Ordner zu erstellen.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS kann auf dieses Laufwerk nicht schreiben. Verwenden Sie ein für Windows oder Mac formatiertes Laufwerk (exFAT) oder erlauben Sie Datensicherung, ihren Ordner zu erstellen.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

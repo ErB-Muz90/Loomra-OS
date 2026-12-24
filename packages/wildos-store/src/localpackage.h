@@ -16,7 +16,7 @@ class SteamInstaller;
 // .flatpakref or a .flatpak bundle, or a .flatpakrepo, which it explains but
 // never adds. It reads what the file says about itself, compares that with
 // what is installed, and installs it. A .deb goes
-// through PackageKit, which fetches what it depends on from the Wild OS
+// through PackageKit, which fetches what it depends on from the Loomra OS
 // repositories and asks for the password; a Flatpak goes through the Store's
 // own libflatpak backend, for the signed-in user.
 //
@@ -54,7 +54,7 @@ class LocalPackage : public QObject
     Q_PROPERTY(QString origin READ origin NOTIFY changed)
     // What a .deb says it needs, by package name.
     Q_PROPERTY(QStringList depends READ depends NOTIFY changed)
-    // What installing it would also bring from the Wild OS repositories,
+    // What installing it would also bring from the Loomra OS repositories,
     // once PackageKit has worked that out.
     Q_PROPERTY(QStringList extras READ extras NOTIFY changed)
     // What it would take off the computer to make room, which a .deb that

@@ -7,7 +7,7 @@
 # release versions, so the moment a newer version is published, the one
 # installed shows in apt-cache policy as coming from nowhere but dpkg's own
 # status. The prompt then called Settings, the Store and every other Wild
-# OS app "from outside Wild OS". This runs after every dpkg run (apt's
+# OS app "from outside Loomra OS". This runs after every dpkg run (apt's
 # DPkg::Post-Invoke, 80wildos-package-sources) while the lists are still
 # the ones the install used, and keeps the answer.
 #

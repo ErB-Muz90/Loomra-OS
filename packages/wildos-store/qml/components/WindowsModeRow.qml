@@ -4,7 +4,7 @@ import WildOS.Store
 import WildOS.UI as UI
 
 // The way to the Windows program itself, from StoreSearch.dc.html's
-// Windows apps row: the window tile, what Wild OS can do, and its
+// Windows apps row: the window tile, what Loomra OS can do, and its
 // settings.
 Item {
     id: row
@@ -54,7 +54,7 @@ Item {
 
         UI.Label {
             width: parent.width
-            text: qsTr("Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.")
+            text: qsTr("Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.")
             size: 13
             lineHeight: 1.45
             color: Metrics.inkSecondary

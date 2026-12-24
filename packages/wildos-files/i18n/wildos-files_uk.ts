@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не може знайти «%1». Перевірте правопис і повторіть спробу.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не може знайти «%1». Перевірте правопис і повторіть спробу.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Диск більше не підключено.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Файли форматують лише знімні диски, ніколи той, з якого працює Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Файли форматують лише знімні диски, ніколи той, з якого працює Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Не вдалося відкрити цей образ диска. Переконайтеся, що маєте доступ до нього, і спробуйте ще раз.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Не вдалося відкрити цей образ диска. Можливо, він пошкоджений або Wild OS не вміє читати такий тип образу.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Не вдалося відкрити цей образ диска. Можливо, він пошкоджений або Loomra OS не вміє читати такий тип образу.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>На %1 немає спільної папки з назвою %2. Перевірте назву й повторіть спробу.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 надає доступ до файлів лише через SMB1, застарілий і вже небезпечний спосіб, тому Wild OS його не використовує. Увімкніть SMB2 або SMB3 у налаштуваннях пристрою й повторіть спробу.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 надає доступ до файлів лише через SMB1, застарілий і вже небезпечний спосіб, тому Loomra OS його не використовує. Увімкніть SMB2 або SMB3 у налаштуваннях пристрою й повторіть спробу.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Запустити %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Цей ярлик запускає програму, яка не постачалася з Wild OS або Store. Запускайте її, лише якщо знаєте, звідки вона.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Цей ярлик запускає програму, яка не постачалася з Loomra OS або Store. Запускайте її, лише якщо знаєте, звідки вона.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Елемента вже немає. Його могли перемістити або видалити.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS не вдалося %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS не вдалося %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 створено для іншого типу процесора, тому він не може працювати на цьому ПК. Натомість завантажте версію з позначкою x86_64 або amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Це програма, яка не постачалася з Wild OS або Store, і ніхто її не перевіряв. Вона може відкривати й змінювати будь-які ваші файли. Запускайте її, лише якщо довіряєте її джерелу.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Це програма, яка не постачалася з Loomra OS або Store, і ніхто її не перевіряв. Вона може відкривати й змінювати будь-які ваші файли. Запускайте її, лише якщо довіряєте її джерелу.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Видалених елементів більше немає в кошику, тому їх не можна повернути.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS не вдалося це відкрити.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS не вдалося це відкрити.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Укажіть, куди має вести ярлик.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не може знайти «%1». Перевірте правопис і повторіть спробу.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не може знайти «%1». Перевірте правопис і повторіть спробу.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS не знає такого розташування. Введіть папку або файл, наприклад ~/Documents, чи вебадресу.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS не знає такого розташування. Введіть папку або файл, наприклад ~/Documents, чи вебадресу.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Відкрити в безпечному контейнері?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 ізольовано від ваших файлів і мережі, без звуку й камери. Усе, що воно зберігає, зникає після закриття. Це запобігає більшості шкоди, але програма, створена для атаки на саму Wild OS, усе ж могла б вирватися.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 ізольовано від ваших файлів і мережі, без звуку й камери. Усе, що воно зберігає, зникає після закриття. Це запобігає більшості шкоди, але програма, створена для атаки на саму Loomra OS, усе ж могла б вирватися.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1177,8 +1177,8 @@
             <translation>Файли</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Файли форматують лише знімні диски, як-от USB-флешки й SD-картки, ніколи той, з якого працює Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Файли форматують лише знімні диски, як-от USB-флешки й SD-картки, ніколи той, з якого працює Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1469,8 +1469,8 @@
             <translation>Форматувати цей диск (%1)?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>На цьому диску (%1) немає нічого, що Wild OS може прочитати, тому його потрібно відформатувати, перш ніж використовувати. Форматування стирає все, що на ньому є.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>На цьому диску (%1) немає нічого, що Loomra OS може прочитати, тому його потрібно відформатувати, перш ніж використовувати. Форматування стирає все, що на ньому є.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1947,8 +1947,8 @@
             <translation>Ця папка на диску, який можна відключити. Будь-хто, хто підключить його до іншого комп'ютера, зможе відкрити ці файли.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Ці папки належать Wild OS. Ви можете їх переглядати, але змінювати їх може лише адміністратор.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Ці папки належать Loomra OS. Ви можете їх переглядати, але змінювати їх може лише адміністратор.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2035,16 +2035,16 @@
             <translation>Це файл, а не папка.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS не вдалося відкрити цю папку.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS не вдалося відкрити цю папку.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Адміністратор</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Ви відкрили цю папку як адміністратор. Усе, що ви тут змінюєте, змінює саму Wild OS, тож будьте обережні.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Ви відкрили цю папку як адміністратор. Усе, що ви тут змінюєте, змінює саму Loomra OS, тож будьте обережні.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2706,12 +2706,12 @@
             <translation>Надіслати на ПК поблизу</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>ПК з Wild OS у цій мережі, не пов'язані з цим. Інший ПК запитає дозволу, перш ніж щось отримати.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>ПК з Loomra OS у цій мережі, не пов'язані з цим. Інший ПК запитає дозволу, перш ніж щось отримати.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Пошук ПК поблизу. На них має бути Wild OS, а ця мережа має бути позначена як «Домашня» на обох.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Пошук ПК поблизу. На них має бути Loomra OS, а ця мережа має бути позначена як «Домашня» на обох.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3579,8 +3579,8 @@
             <translation>Цей цифровий підпис дійсний.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Цей цифровий підпис недійсний. Можливо, файл змінено після підписання, або Wild OS не довіряє підписувачу.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Цей цифровий підпис недійсний. Можливо, файл змінено після підписання, або Loomra OS не довіряє підписувачу.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3595,8 +3595,8 @@
             <translation>Час підписання</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Перевірено за центрами сертифікації, яким довіряє Wild OS, без підключення до інтернету, тому сертифікат, відкликаний відтоді, не буде виявлено.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Перевірено за центрами сертифікації, яким довіряє Loomra OS, без підключення до інтернету, тому сертифікат, відкликаний відтоді, не буде виявлено.</translation>
         </message>
     </context>
     <context>
@@ -3761,8 +3761,8 @@
             <translation>До</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS не вдалося створити %1 тут. Перевірте, чи є місце й чи можна зберігати в цій папці.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS не вдалося створити %1 тут. Перевірте, чи є місце й чи можна зберігати в цій папці.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

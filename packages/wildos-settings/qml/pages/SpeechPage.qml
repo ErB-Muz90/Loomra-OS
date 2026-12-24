@@ -53,7 +53,7 @@ PageScroll {
         iconName: "sound-off"
         warning: true
         title: qsTr("No natural voices on this computer")
-        description: qsTr("Wild OS's voices aren't installed, so a robotic voice reads aloud.")
+        description: qsTr("Loomra OS's voices aren't installed, so a robotic voice reads aloud.")
     }
 
     ColumnLayout {

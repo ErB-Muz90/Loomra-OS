@@ -2,7 +2,7 @@ pragma Singleton
 
 import QtQuick
 
-// The line icons Remote's boards draw that Wild OS's set doesn't have, as
+// The line icons Remote's boards draw that Loomra OS's set doesn't have, as
 // path data on the same 24px grid, for UI.Glyph and UI.IconButton's glyph.
 QtObject {
     readonly property string key: "M15 9a4 4 0 1 1-3.9 4.9L4 21H2v-3l1-1h2v-2h2l2.1-2.1A4 4 0 0 1 15 9zM16.5 7.5h.01"

@@ -101,11 +101,11 @@ copy_custom_pointer() {
     own="$home/.local/share/icons/WildOS-Custom"
     target="$greeter_home/.local/share/icons/WildOS-Custom"
     [ -x "$import" ] || return 1
-    stamp=$(as_user kreadconfig6 --file "$own/index.theme" --group "Wild OS" --key Stamp --default "" 2>/dev/null)
+    stamp=$(as_user kreadconfig6 --file "$own/index.theme" --group "Loomra OS" --key Stamp --default "" 2>/dev/null)
     case $stamp in
         '' | *[!0-9a-f]*) return 1 ;;
     esac
-    have=$(as_greeter kreadconfig6 --file "$target/index.theme" --group "Wild OS" --key Stamp --default "" 2>/dev/null)
+    have=$(as_greeter kreadconfig6 --file "$target/index.theme" --group "Loomra OS" --key Stamp --default "" 2>/dev/null)
     [ "$stamp" = "$have" ] && return 0
     as_greeter mkdir -p "$greeter_home/.local/share/icons" || return 1
     as_user "$import" export "$own" | as_greeter "$import" import "$target" "$stamp"

@@ -7,7 +7,7 @@ import WildOS.UI as UI
 // Privacy and security > Advanced protection (AdvancedProtection.dc,
 // AdvancedProtection2.dc): extra protection, none of it needed every day.
 // Every choice is kept by the root helper settings-advanced in one store
-// (Advanced), and the part of Wild OS that carries it out reads it or runs
+// (Advanced), and the part of Loomra OS that carries it out reads it or runs
 // a hook when it changes. A row whose part isn't installed is left out, so
 // no switch here does nothing.
 //
@@ -700,7 +700,7 @@ PageScroll {
     UI.Dialog {
         id: resetDialog
         title: qsTr("Reset advanced protection?")
-        text: qsTr("Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.")
+        text: qsTr("Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.")
         buttons: [
             UI.Button {
                 text: qsTr("Reset")

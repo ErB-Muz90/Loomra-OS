@@ -104,8 +104,8 @@
             <translation>Чека се да се пријавите</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google страница помиње Evolution: то је машина за пошту на којој је изграђена Wild OS Пошта. Пошта тражи вашу пошту и ваш календар, а њен приступ можете да опозовете у свом Google налогу.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google страница помиње Evolution: то је машина за пошту на којој је изграђена Loomra OS Пошта. Пошта тражи вашу пошту и ваш календар, а њен приступ можете да опозовете у свом Google налогу.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>Отворили смо Microsoft страницу за пријаву у вашем прегледачу. Пријавите се тамо и дозволите приступ, па се вратите овде.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>Пошта тражи вашу пошту, календаре, контакте и задатке. Wild OS никада не види вашу лозинку, а приступ Поште можете да опозовете у свом Microsoft налогу.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>Пошта тражи вашу пошту, календаре, контакте и задатке. Loomra OS никада не види вашу лозинку, а приступ Поште можете да опозовете у свом Microsoft налогу.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>Нисмо могли да закључимо из %1, па изаберите сами. Адресе које препознајемо прескачу овај корак и иду право на пријаву.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>Пријављујете се на страници свог провајдера у безбедном прозору, тако да Wild OS никада не види вашу лозинку. Приступ можете да уклоните у било ком тренутку.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>Пријављујете се на страници свог провајдера у безбедном прозору, тако да Loomra OS никада не види вашу лозинку. Приступ можете да уклоните у било ком тренутку.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>Отворили смо Google страницу за пријаву у вашем прегледачу. Пријавите се тамо и дозволите приступ својим календарима и контактима, па се вратите овде.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Ваша Google адреса. Google-ова страница се отвара у прегледачу за пријаву; Wild OS никад не види вашу лозинку.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Ваша Google адреса. Google-ова страница се отвара у прегледачу за пријаву; Loomra OS никад не види вашу лозинку.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2420,8 +2420,8 @@
             <translation>Пошта није могла да покрене овај налог. Затворите Пошту и отворите је поново.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS Пошта поново тражи вашу лозинку.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS Пошта поново тражи вашу лозинку.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3045,8 +3045,8 @@
             <translation>Сачувано у Одлазном сандучету. Иде када поново будете на мрежи.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>Пренесите своју пошту на Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>Пренесите своју пошту на Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5529,8 +5529,8 @@ was read on %4.</source>
             <translation>Потписи за сваки налог и како почињу нове поруке</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>Пренесите пошту, контакте и календаре у Wild OS и из њега</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>Пренесите пошту, контакте и календаре у Loomra OS и из њега</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5661,12 +5661,12 @@ was read on %4.</source>
             <translation>Тема</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>Пошта може да остане светла или тамна, без обзира на то шта користи Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>Пошта може да остане светла или тамна, без обзира на то шта користи Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Прати Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Прати Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

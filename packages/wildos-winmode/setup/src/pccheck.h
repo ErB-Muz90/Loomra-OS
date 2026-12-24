@@ -14,7 +14,7 @@ struct Virtualisation {
     QString state;
     // "Intel VT-x", "AMD-V" or empty
     QString technology;
-    // Wild OS itself runs in a virtual machine (CPUID's hypervisor bit), so
+    // Loomra OS itself runs in a virtual machine (CPUID's hypervisor bit), so
     // Windows would be a virtual PC inside a virtual PC: it works where the
     // outer one passes virtualisation on, many times slower.
     bool nested = false;
@@ -26,7 +26,7 @@ struct Virtualisation {
 Virtualisation virtualisation();
 
 // The processor's cores, counted once each however many threads they run,
-// as board 9.1 says "8 cores". Wild OS runs one thread per core unless
+// as board 9.1 says "8 cores". Loomra OS runs one thread per core unless
 // someone turns hyper-threading on, and a second thread is not a second
 // core for Windows' sake. 0 when it can't be read.
 int processorCores();

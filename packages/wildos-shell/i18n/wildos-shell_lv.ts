@@ -170,12 +170,12 @@
             <translation>Darbvirsmas foni</translation>
         </message>
         <message>
-            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
-            <translation>Lēna slīdēšana cauri Wild OS komplektā iekļautajiem darbvirsmas foniem, katrs pakāpeniski pāriet nākamajā.</translation>
+            <source>A slow drift across the wallpapers that come with Loomra OS, each one fading into the next.</source>
+            <translation>Lēna slīdēšana cauri Loomra OS komplektā iekļautajiem darbvirsmas foniem, katrs pakāpeniski pāriet nākamajā.</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>

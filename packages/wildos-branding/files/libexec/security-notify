@@ -3,7 +3,7 @@
 # service with buttons. Waits for a choice and prints the name of the button
 # pressed, or nothing if the notification is closed or forgotten.
 #
-#   security-notify usb PORT        "Wild OS blocked a USB device".
+#   security-notify usb PORT        "Loomra OS blocked a USB device".
 #                                   Prints allow, keep, or default when the
 #                                   notification itself is clicked.
 #   security-notify updates COUNT   Security updates waiting over a day.
@@ -21,7 +21,7 @@ locked() {
 # A notification left unanswered for six hours has been seen and ignored;
 # the device simply stays blocked and the flyout still offers the choice.
 send() {
-    exec timeout 6h notify-send --app-name="Wild OS" --icon="$icon" --urgency=normal "$@"
+    exec timeout 6h notify-send --app-name="Loomra OS" --icon="$icon" --urgency=normal "$@"
 }
 
 case $1 in
@@ -54,7 +54,7 @@ case $1 in
         # nothing said where else to allow the device.
         send --action=default="Review" --action=allow="Allow once" --action=keep="Keep blocked" \
             --hint=boolean:resident:true \
-            "Wild OS blocked a USB device" "$body You can also allow it from the shield on the taskbar."
+            "Loomra OS blocked a USB device" "$body You can also allow it from the shield on the taskbar."
         ;;
     updates)
         count=$2

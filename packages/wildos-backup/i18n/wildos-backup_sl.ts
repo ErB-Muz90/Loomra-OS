@@ -225,8 +225,8 @@
             <translation>Zunanji pogon</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>To je namestitveni ključek za Wild OS, zato nanj ni mogoče shranjevati varnostnih kopij.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>To je namestitveni ključek za Loomra OS, zato nanj ni mogoče shranjevati varnostnih kopij.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Vaše geslo za varnostne kopije</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Vaše varnostne kopije so šifrirane s tem geslom. Shranjeno je v vašem obesku ključev, zato ga Varnostno kopiranje nikoli ne zahteva. Če pa obesek ključev izgubite, na primer ob selitvi na nov računalnik ali ponovni namestitvi, boste to geslo potrebovali za vrnitev svojih datotek. Brez njega varnostnih kopij ne more odpreti nihče, niti Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Vaše varnostne kopije so šifrirane s tem geslom. Shranjeno je v vašem obesku ključev, zato ga Varnostno kopiranje nikoli ne zahteva. Če pa obesek ključev izgubite, na primer ob selitvi na nov računalnik ali ponovni namestitvi, boste to geslo potrebovali za vrnitev svojih datotek. Brez njega varnostnih kopij ne more odpreti nihče, niti Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Varnostno kopiranje je bilo ustavljeno.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Orodja za varnostno kopiranje, ki je priloženo sistemu Wild OS, ni bilo mogoče zagnati. Namestitev najnovejših posodobitev morda odpravi težavo.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Orodja za varnostno kopiranje, ki je priloženo sistemu Loomra OS, ni bilo mogoče zagnati. Namestitev najnovejših posodobitev morda odpravi težavo.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Zahteva za ustvaritev mape Varnostnega kopiranja na pogonu</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ne more pisati na ta pogon. Uporabite pogon, formatiran za Windows ali Mac (exFAT), ali dovolite Varnostnemu kopiranju, da ustvari svojo mapo.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ne more pisati na ta pogon. Uporabite pogon, formatiran za Windows ali Mac (exFAT), ali dovolite Varnostnemu kopiranju, da ustvari svojo mapo.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

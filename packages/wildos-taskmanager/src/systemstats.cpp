@@ -369,14 +369,14 @@ void SystemStats::readHardware()
 
 void SystemStats::findDisks()
 {
-    // The Wild OS disk is the partition / is on; Windows' C: is its NTFS
+    // The Loomra OS disk is the partition / is on; Windows' C: is its NTFS
     // partition (the biggest, if there are several), mounted or not.
     QString rootDevice;
     struct stat st;
     if (::stat("/", &st) == 0) {
         rootDevice = QStringLiteral("%1:%2").arg(major(st.st_dev)).arg(minor(st.st_dev));
     }
-    // On Btrfs, which Wild OS installs on, / reports a device number of its
+    // On Btrfs, which Loomra OS installs on, / reports a device number of its
     // own that no block device has, so the disk was never found and its
     // activity never read. The device the root is mounted from names it
     // instead (/dev/mapper/... resolves to its dm-N).
@@ -436,7 +436,7 @@ void SystemStats::findDisks()
         system.model = udevProperties(system.parent).value(QStringLiteral("ID_MODEL")).replace(QLatin1Char('_'), QLatin1Char(' '));
     }
     system.id = QStringLiteral("disk-system");
-    system.title = QCoreApplication::translate("SystemStats", "Disk (Wild OS)");
+    system.title = QCoreApplication::translate("SystemStats", "Disk (Loomra OS)");
     m_disks << system;
     if (!windows.device.isEmpty()) {
         windows.id = QStringLiteral("disk-windows");
@@ -580,7 +580,7 @@ QVariantList SystemStats::memoryComposition() const
         part(QCoreApplication::translate("SystemStats", "Apps"), QCoreApplication::translate("SystemStats", "Each app's own memory, as the Processes page counts it"), m_memApps, 1.0),
         part(QCoreApplication::translate("SystemStats", "Shared"), QCoreApplication::translate("SystemStats", "Used by several programs at once, such as graphics in a browser, so it belongs to no one app"), m_memShared, 0.72),
         part(QCoreApplication::translate("SystemStats", "Compressed"), QCoreApplication::translate("SystemStats", "Memory packed smaller to make room, instead of writing it to the disk"), m_memCompressed, 0.5),
-        part(QCoreApplication::translate("SystemStats", "System"), QCoreApplication::translate("SystemStats", "Wild OS's own core and drivers"), m_memSystem, 0.34),
+        part(QCoreApplication::translate("SystemStats", "System"), QCoreApplication::translate("SystemStats", "Loomra OS's own core and drivers"), m_memSystem, 0.34),
         part(QCoreApplication::translate("SystemStats", "Cached"), QCoreApplication::translate("SystemStats", "Files kept in memory to open faster, handed back as soon as an app needs it"), m_memCache, 0.16),
     };
     QVariantList shown;
@@ -1017,10 +1017,10 @@ QVariantMap SystemStats::details(const QString &id) const
             pair(QCoreApplication::translate("SystemStats", "Type"), d.ssd ? QStringLiteral("SSD") : QCoreApplication::translate("SystemStats", "Hard drive")),
             pair(QCoreApplication::translate("SystemStats", "File system"), fs.isEmpty() ? QCoreApplication::translate("SystemStats", "Unknown") : fs),
             pair(QCoreApplication::translate("SystemStats", "System disk"), d.system ? QCoreApplication::translate("SystemStats", "Yes") : QCoreApplication::translate("SystemStats", "No")),
-            pair(QCoreApplication::translate("SystemStats", "Open in Wild OS"), d.mount.isEmpty() ? QCoreApplication::translate("SystemStats", "No") : QCoreApplication::translate("SystemStats", "Yes")),
+            pair(QCoreApplication::translate("SystemStats", "Open in Loomra OS"), d.mount.isEmpty() ? QCoreApplication::translate("SystemStats", "No") : QCoreApplication::translate("SystemStats", "Yes")),
         };
         // Which program reads which disk is not known per disk, so the list
-        // only goes with the disk Wild OS runs from.
+        // only goes with the disk Loomra OS runs from.
         if (d.system) {
             out[QStringLiteral("topTitle")] = QCoreApplication::translate("SystemStats", "Using the disk most");
             out[QStringLiteral("topMetric")] = QStringLiteral("disk");

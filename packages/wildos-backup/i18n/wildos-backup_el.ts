@@ -225,8 +225,8 @@
             <translation>Εξωτερική μονάδα</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Αυτό είναι στικάκι εγκατάστασης του Wild OS, επομένως δεν μπορεί να φιλοξενήσει αντίγραφα ασφαλείας.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Αυτό είναι στικάκι εγκατάστασης του Loomra OS, επομένως δεν μπορεί να φιλοξενήσει αντίγραφα ασφαλείας.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Ο κωδικός πρόσβασης των αντιγράφων ασφαλείας σας</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Τα αντίγραφα ασφαλείας σας κρυπτογραφούνται με αυτόν τον κωδικό πρόσβασης. Είναι αποθηκευμένος στην κλειδοθήκη σας, οπότε η Δημιουργία αντιγράφων ασφαλείας δεν τον ζητά ποτέ. Αν όμως χαθεί η κλειδοθήκη σας, για παράδειγμα όταν μετακινηθείτε σε νέο υπολογιστή ή κάνετε επανεγκατάσταση, θα χρειαστείτε αυτόν τον κωδικό για να ανακτήσετε τα αρχεία σας. Κανείς δεν μπορεί να ανοίξει τα αντίγραφα ασφαλείας σας χωρίς αυτόν, ούτε καν το Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Τα αντίγραφα ασφαλείας σας κρυπτογραφούνται με αυτόν τον κωδικό πρόσβασης. Είναι αποθηκευμένος στην κλειδοθήκη σας, οπότε η Δημιουργία αντιγράφων ασφαλείας δεν τον ζητά ποτέ. Αν όμως χαθεί η κλειδοθήκη σας, για παράδειγμα όταν μετακινηθείτε σε νέο υπολογιστή ή κάνετε επανεγκατάσταση, θα χρειαστείτε αυτόν τον κωδικό για να ανακτήσετε τα αρχεία σας. Κανείς δεν μπορεί να ανοίξει τα αντίγραφα ασφαλείας σας χωρίς αυτόν, ούτε καν το Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Το αντίγραφο ασφαλείας διακόπηκε.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Δεν ήταν δυνατή η εκκίνηση του εργαλείου αντιγράφων ασφαλείας που συνοδεύει το Wild OS. Η εγκατάσταση των τελευταίων ενημερώσεων μπορεί να το διορθώσει.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση του εργαλείου αντιγράφων ασφαλείας που συνοδεύει το Loomra OS. Η εγκατάσταση των τελευταίων ενημερώσεων μπορεί να το διορθώσει.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Αίτημα δημιουργίας του φακέλου των αντιγράφων ασφαλείας στη μονάδα</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Το Wild OS δεν μπορεί να γράψει σε αυτή τη μονάδα. Χρησιμοποιήστε μονάδα διαμορφωμένη για Windows ή Mac (exFAT) ή επιτρέψτε στη Δημιουργία αντιγράφων ασφαλείας να δημιουργήσει τον φάκελό της.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Το Loomra OS δεν μπορεί να γράψει σε αυτή τη μονάδα. Χρησιμοποιήστε μονάδα διαμορφωμένη για Windows ή Mac (exFAT) ή επιτρέψτε στη Δημιουργία αντιγράφων ασφαλείας να δημιουργήσει τον φάκελό της.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

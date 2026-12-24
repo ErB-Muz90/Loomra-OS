@@ -1,6 +1,6 @@
 {
  "format": 1,
- "about": "The Windows programs Wild OS knows. wild-run reads every *.json here; entries match on the file's SHA-256, its Authenticode signer, the names in its version information, or words in any of those and the file name, the most specific match winning. engine is windows-mode, native or unsupported; anything not listed runs in Windows mode. alternative is the Wild OS version offered first (storeId for the Store, webApp for a web app window, text to show). reason is shown for unsupported. calls marks a calling app.",
+ "about": "The Windows programs Loomra OS knows. wild-run reads every *.json here; entries match on the file's SHA-256, its Authenticode signer, the names in its version information, or words in any of those and the file name, the most specific match winning. engine is windows-mode, native or unsupported; anything not listed runs in Windows mode. alternative is the Loomra OS version offered first (storeId for the Store, webApp for a web app window, text to show). reason is shown for unsupported. calls marks a calling app.",
  "entries": [
   {
    "id": "spotify",
@@ -13,7 +13,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.spotify.Client",
-    "text": "Spotify has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Spotify has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -28,7 +28,7 @@
    "calls": true,
    "alternative": {
     "storeId": "com.discordapp.Discord",
-    "text": "Discord has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Discord has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -44,7 +44,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.valvesoftware.Steam",
-    "text": "Steam has a Wild OS version in the Store, and it runs most Windows games itself."
+    "text": "Steam has a Loomra OS version in the Store, and it runs most Windows games itself."
    }
   },
   {
@@ -61,7 +61,7 @@
    "calls": true,
    "alternative": {
     "storeId": "us.zoom.Zoom",
-    "text": "Zoom has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Zoom has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -77,7 +77,7 @@
    "calls": true,
    "alternative": {
     "storeId": "com.slack.Slack",
-    "text": "Slack has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Slack has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -95,7 +95,7 @@
    "calls": true,
    "alternative": {
     "webApp": "https://teams.microsoft.com",
-    "text": "Teams works best as a Wild OS app, with calls and sharing your whole screen."
+    "text": "Teams works best as a Loomra OS app, with calls and sharing your whole screen."
    }
   },
   {
@@ -112,7 +112,7 @@
    "engine": "windows-mode",
    "alternative": {
     "storeId": "org.libreoffice.LibreOffice",
-    "text": "Write and Tables come with Wild OS and open and save Word and Excel files. For PowerPoint files, LibreOffice is free in the Store."
+    "text": "Write and Tables come with Loomra OS and open and save Word and Excel files. For PowerPoint files, LibreOffice is free in the Store."
    }
   },
   {
@@ -127,7 +127,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.google.Chrome",
-    "text": "Chrome has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Chrome has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -142,7 +142,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.mozilla.firefox",
-    "text": "Firefox has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Firefox has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -158,7 +158,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.microsoft.Edge",
-    "text": "Edge has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Edge has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -174,7 +174,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.brave.Browser",
-    "text": "Brave is already part of Wild OS. Find it in Start."
+    "text": "Brave is already part of Loomra OS. Find it in Start."
    }
   },
   {
@@ -190,7 +190,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.opera.Opera",
-    "text": "Opera has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Opera has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -204,7 +204,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.mozilla.Thunderbird",
-    "text": "Thunderbird has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Thunderbird has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -219,7 +219,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.libreoffice.LibreOffice",
-    "text": "Write and Tables, built on LibreOffice, come with Wild OS. The rest of LibreOffice is free in the Store, so it doesn't need Windows app support."
+    "text": "Write and Tables, built on LibreOffice, come with Loomra OS. The rest of LibreOffice is free in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -248,7 +248,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.videolan.VLC",
-    "text": "VLC has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "VLC has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -262,7 +262,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.gimp.GIMP",
-    "text": "GIMP has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "GIMP has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -276,7 +276,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.inkscape.Inkscape",
-    "text": "Inkscape has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Inkscape has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -290,7 +290,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.kde.krita",
-    "text": "Krita has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Krita has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -304,7 +304,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.blender.Blender",
-    "text": "Blender has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Blender has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -318,7 +318,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.audacityteam.Audacity",
-    "text": "Audacity has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Audacity has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -334,7 +334,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.obsproject.Studio",
-    "text": "OBS Studio has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "OBS Studio has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -348,7 +348,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "fr.handbrake.ghb",
-    "text": "HandBrake has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "HandBrake has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -362,7 +362,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.telegram.desktop",
-    "text": "Telegram has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Telegram has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -377,7 +377,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.signal.Signal",
-    "text": "Signal has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Signal has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -406,7 +406,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.dropbox.Client",
-    "text": "Dropbox has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Dropbox has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -422,7 +422,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.visualstudio.code",
-    "text": "Visual Studio Code has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Visual Studio Code has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -484,7 +484,7 @@
     ]
    },
    "engine": "unsupported",
-   "reason": "Riot's games use anti-cheat that refuses to run inside Windows mode, so they can't run on Wild OS."
+   "reason": "Riot's games use anti-cheat that refuses to run inside Windows mode, so they can't run on Loomra OS."
   },
   {
    "id": "anti-cheat",
@@ -497,7 +497,7 @@
     ]
    },
    "engine": "unsupported",
-   "reason": "Anti-cheat software won't run inside Windows mode, so games that need it can't run on Wild OS."
+   "reason": "Anti-cheat software won't run inside Windows mode, so games that need it can't run on Loomra OS."
   },
   {
    "id": "minecraft",
@@ -510,7 +510,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.mojang.Minecraft",
-    "text": "Minecraft has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Minecraft has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -556,7 +556,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.kde.okular",
-    "text": "Wild OS opens PDFs already, with Okular. It can fill in and sign forms too."
+    "text": "Loomra OS opens PDFs already, with Okular. It can fill in and sign forms too."
    }
   },
   {
@@ -570,7 +570,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.kde.okular",
-    "text": "Wild OS opens PDFs already, with Okular. It can fill in and sign forms too."
+    "text": "Loomra OS opens PDFs already, with Okular. It can fill in and sign forms too."
    }
   },
   {
@@ -586,7 +586,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.kde.ark",
-    "text": "Wild OS opens zip, 7z and rar files already, right in Files."
+    "text": "Loomra OS opens zip, 7z and rar files already, right in Files."
    }
   },
   {
@@ -601,7 +601,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.kde.ark",
-    "text": "Wild OS opens rar, zip and 7z files already, right in Files."
+    "text": "Loomra OS opens rar, zip and 7z files already, right in Files."
    }
   },
   {
@@ -642,7 +642,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.filezillaproject.Filezilla",
-    "text": "FileZilla has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "FileZilla has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -656,7 +656,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.qbittorrent.qBittorrent",
-    "text": "qBittorrent has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "qBittorrent has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -670,7 +670,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "org.keepassxc.KeePassXC",
-    "text": "KeePassXC is already part of Wild OS and opens your KeePass files. Find it in Start."
+    "text": "KeePassXC is already part of Loomra OS and opens your KeePass files. Find it in Start."
    }
   },
   {
@@ -684,7 +684,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.bitwarden.desktop",
-    "text": "Bitwarden has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Bitwarden has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -699,7 +699,7 @@
    "engine": "native",
    "alternative": {
     "storeId": "com.protonvpn.www",
-    "text": "Proton VPN has a Wild OS version in the Store, so it doesn't need Windows app support."
+    "text": "Proton VPN has a Loomra OS version in the Store, so it doesn't need Windows app support."
    }
   },
   {
@@ -713,7 +713,7 @@
    },
    "engine": "native",
    "alternative": {
-    "text": "Python is already part of Wild OS. Open Terminal and type python3."
+    "text": "Python is already part of Loomra OS. Open Terminal and type python3."
    }
   },
   {
@@ -726,7 +726,7 @@
     ]
    },
    "engine": "unsupported",
-   "reason": "Windows drivers don't work on Wild OS. Wild OS already has drivers for your graphics card."
+   "reason": "Windows drivers don't work on Loomra OS. Loomra OS already has drivers for your graphics card."
   },
   {
    "id": "drivers",
@@ -743,7 +743,7 @@
     ]
    },
    "engine": "unsupported",
-   "reason": "Windows drivers don't work on Wild OS. It already includes drivers for most hardware."
+   "reason": "Windows drivers don't work on Loomra OS. It already includes drivers for most hardware."
   }
  ]
 }

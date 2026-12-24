@@ -11,7 +11,7 @@
 // Combinations or All (KWin's kwin.kcfg; KConfigSkeleton stores an enum by
 // its choice name) and XwaylandEavesdropsMouse adds mouse buttons, the keys
 // KDE's own Legacy X11 App Support module writes. KWin reads them again on
-// org.kde.KWin.reconfigure. Wild OS ships None (wildos-branding kwinrc).
+// org.kde.KWin.reconfigure. Loomra OS ships None (wildos-branding kwinrc).
 class OlderApps : public QObject
 {
     Q_OBJECT

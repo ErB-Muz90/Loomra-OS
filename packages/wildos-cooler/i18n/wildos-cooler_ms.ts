@@ -108,8 +108,8 @@
             <translation>Simpan</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Apa yang berfungsi pada Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Apa yang berfungsi pada Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Tidak tersedia</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler berfungsi dengan penyejuk NZXT Kraken yang mempunyai skrin.&lt;/b&gt; Jenama lain belum disokong. Ia sebahagian daripada Wild OS, dibina di atas pemacu sumber terbuka, dan tidak dibuat atau disokong oleh NZXT. Kraken ialah tanda dagangan NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler berfungsi dengan penyejuk NZXT Kraken yang mempunyai skrin.&lt;/b&gt; Jenama lain belum disokong. Ia sebahagian daripada Loomra OS, dibina di atas pemacu sumber terbuka, dan tidak dibuat atau disokong oleh NZXT. Kraken ialah tanda dagangan NZXT.</translation>
         </message>
     </context>
     <context>
@@ -942,8 +942,8 @@
             <translation>Setiap lampu dalam PC ini, seperti yang kelihatan sekarang. Satu kesan berjalan merentasi kesemuanya.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Bahagian yang dapat dilihat oleh Wild OS tetapi tidak dikawal. Lampunya dibiarkan seperti sedia ada.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Bahagian yang dapat dilihat oleh Loomra OS tetapi tidak dikawal. Lampunya dibiarkan seperti sedia ada.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -982,16 +982,16 @@
             <translation>Ini mengambil masa beberapa saat.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, yang digunakan Wild OS untuk menetapkan lampu, tidak bermula. Matikan pencahayaan dan hidupkan semula dalam Tetapan.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, yang digunakan Loomra OS untuk menetapkan lampu, tidak bermula. Matikan pencahayaan dan hidupkan semula dalam Tetapan.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS menetapkan lampu melalui OpenRGB, yang tidak dipasang atau tidak berjalan pada PC ini. Cooler tidak menyentuh sebarang lampu tanpanya.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS menetapkan lampu melalui OpenRGB, yang tidak dipasang atau tidak berjalan pada PC ini. Cooler tidak menyentuh sebarang lampu tanpanya.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Tiada bahagian PC ini yang boleh dikawal dengan selamat oleh Wild OS mempunyai lampu. Lampu pada memori dan pada kebanyakan kad grafik sengaja dibiarkan: ia dicapai melalui sambungan dalam PC yang mana mesej yang salah boleh merosakkan perkakasan.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Tiada bahagian PC ini yang boleh dikawal dengan selamat oleh Loomra OS mempunyai lampu. Lampu pada memori dan pada kebanyakan kad grafik sengaja dibiarkan: ia dicapai melalui sambungan dalam PC yang mana mesej yang salah boleh merosakkan perkakasan.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1006,8 +1006,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Setiap bahagian memberitahu Wild OS zon yang dimilikinya dan bilangan lampu dalam setiap satu. Ia dilukis di sini sebagai jalur, cincin dan lampu tunggal, bukan sebagai peta kedudukannya.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Setiap bahagian memberitahu Loomra OS zon yang dimilikinya dan bilangan lampu dalam setiap satu. Ia dilukis di sini sebagai jalur, cincin dan lampu tunggal, bukan sebagai peta kedudukannya.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1186,12 +1186,12 @@
             <translation>Dilihat, tidak dikawal</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS dapat melihat bahagian ini ada, tetapi ia tidak mengawal lampunya. Ia dicapai melalui sambungan dalam PC yang mana mesej yang salah boleh merosakkan perkakasan, jadi Cooler tidak pernah menggunakannya dan membiarkan lampu ini seperti sedia ada.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS dapat melihat bahagian ini ada, tetapi ia tidak mengawal lampunya. Ia dicapai melalui sambungan dalam PC yang mana mesej yang salah boleh merosakkan perkakasan, jadi Cooler tidak pernah menggunakannya dan membiarkan lampu ini seperti sedia ada.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS dapat melihat bahagian ini ada, tetapi tiada cara selamat untuk menetapkan lampunya, jadi Cooler membiarkannya seperti sedia ada.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS dapat melihat bahagian ini ada, tetapi tiada cara selamat untuk menetapkan lampunya, jadi Cooler membiarkannya seperti sedia ada.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1338,8 +1338,8 @@
             <translation>Klik satu untuk menghantarnya ke penyejuk</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Tunjukkan tanda Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Tunjukkan tanda Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

@@ -471,7 +471,7 @@ bool Guard::holdLid()
     if (m_lock >= 0)
         return true;
     QDBusMessage call = QDBusMessage::createMethodCall(Login1, Login1Path, Login1Manager, QStringLiteral("Inhibit"));
-    call << QStringLiteral("handle-lid-switch") << QStringLiteral("Wild OS") << QStringLiteral("Shutting down")
+    call << QStringLiteral("handle-lid-switch") << QStringLiteral("Loomra OS") << QStringLiteral("Shutting down")
          << QStringLiteral("block");
     const QDBusMessage reply = m_system.call(call, QDBus::Block, 3000);
     if (reply.type() == QDBusMessage::ErrorMessage) {
@@ -657,7 +657,7 @@ int notice()
     const QString start = truthy(data.value(QStringLiteral("lid")))
         ? QStringLiteral("You closed the lid while %1 %2 still open").arg(names, one ? u"was" : u"were")
         : QStringLiteral("The PC %1 while %2 %3 still open").arg(did, names, one ? u"was" : u"were");
-    const QString body = QStringLiteral("%1. %2 didn't close within %3 seconds, so Wild OS %4 anyway. "
+    const QString body = QStringLiteral("%1. %2 didn't close within %3 seconds, so Loomra OS %4 anyway. "
                                         "Anything you hadn't saved in %5 may be lost.")
                              .arg(start, one ? u"It" : u"They", QString::number(Grace), did, one ? u"it" : u"them");
     const QString title = one ? QStringLiteral("%1 was closed without saving").arg(apps.first())
@@ -667,7 +667,7 @@ int notice()
         QStringLiteral("org.freedesktop.Notifications"), QStringLiteral("/org/freedesktop/Notifications"),
         QStringLiteral("org.freedesktop.Notifications"), QStringLiteral("Notify"));
     // Stays until read (expiry 0): it is about lost work.
-    call << QStringLiteral("Wild OS") << uint(0) << QStringLiteral("dialog-warning") << title << body << QStringList()
+    call << QStringLiteral("Loomra OS") << uint(0) << QStringLiteral("dialog-warning") << title << body << QStringList()
          << QVariantMap {{QStringLiteral("urgency"), QVariant::fromValue(uchar(1))}} << int(0);
     const QDBusMessage reply = QDBusConnection::sessionBus().call(call, QDBus::Block, 10000);
     if (reply.type() == QDBusMessage::ErrorMessage) {

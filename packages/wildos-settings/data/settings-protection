@@ -4,7 +4,7 @@
 # from wildos-protection.service to load the firewall again. Takes only the
 # requests below.
 #
-#   standard   What Wild OS ships: the hardened system, with a firewall
+#   standard   What Loomra OS ships: the hardened system, with a firewall
 #              that turns away anything arriving unasked and lets
 #              everything this computer starts go out.
 #   strict     Standard, plus USB devices found at start-up wait for
@@ -75,7 +75,7 @@ bluetooth() {
 
 camera() {
     if [ "$1" = maximum ]; then
-        printf '%s\n' '# Written by Wild OS Settings: Maximum protection blocks the camera.' \
+        printf '%s\n' '# Written by Loomra OS Settings: Maximum protection blocks the camera.' \
             'install uvcvideo /bin/false' > "$CAMERA_BLOCK"
         modprobe -r uvcvideo 2>/dev/null || true
     elif [ -f "$CAMERA_BLOCK" ]; then

@@ -3,7 +3,7 @@ import QtQuick.Shapes
 import WildOS.UI as UI
 
 // The 40px tile beside each system on System > Start-up disk
-// (SettingsStartupDisk.dc): the Wild OS logo on its dark tile, the Windows
+// (SettingsStartupDisk.dc): the Loomra OS logo on its dark tile, the Windows
 // logo on blue, and a disk or a USB stick on a neutral tile for anything
 // else. Every tile has the board's gloss, pale inner edge and soft shadow.
 Item {
@@ -49,7 +49,7 @@ Item {
             }
         }
 
-        // The Wild OS mark at 25px, in the logo's own blue to rose.
+        // The Loomra OS mark at 25px, in the logo's own blue to rose.
         Item {
             anchors.centerIn: parent
             visible: tile.kind === "wildos"

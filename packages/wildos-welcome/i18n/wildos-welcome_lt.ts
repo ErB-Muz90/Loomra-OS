@@ -8,8 +8,8 @@
             <translation>Sukurkite paskyrą</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Ši paskyra egzistuoja tik šiame kompiuteryje. Wild OS niekada neprašo prisijungti internetu.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Ši paskyra egzistuoja tik šiame kompiuteryje. Loomra OS niekada neprašo prisijungti internetu.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Perkelkite savo failus</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Šiame kompiuteryje radome „Windows“. Pasirinkite, ką nukopijuoti į Wild OS. Iš „Windows“ nieko nešalinama.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Šiame kompiuteryje radome „Windows“. Pasirinkite, ką nukopijuoti į Loomra OS. Iš „Windows“ nieko nešalinama.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS nepavyko pasiekti savo sąrankos paslaugos. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS nepavyko pasiekti savo sąrankos paslaugos. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metrinė</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS nepavyko nustatyti laiko juostos. Galite ją nustatyti vėliau skiltyje Parametrai &gt; Laikas ir kalba.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS nepavyko nustatyti laiko juostos. Galite ją nustatyti vėliau skiltyje Parametrai &gt; Laikas ir kalba.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Jūsų failai nebuvo nukopijuoti iš „Windows“</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS nepavyko dar kartą atidaryti „Windows“ disko. Nukopijuokite juos programoje Failai; „Windows“ nieko nepakeista.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS nepavyko dar kartą atidaryti „Windows“ disko. Nukopijuokite juos programoje Failai; „Windows“ nieko nepakeista.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS nežino, iš kur ją gauti.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS nežino, iš kur ją gauti.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Kaip „Windows 10“</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS nepavyko pasiekti užduočių juostos, todėl jos išdėstymo dabar pakeisti negalima. Galite jį pakeisti vėliau skiltyje Parametrai &gt; Suasmeninimas &gt; Užduočių juosta.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS nepavyko pasiekti užduočių juostos, todėl jos išdėstymo dabar pakeisti negalima. Galite jį pakeisti vėliau skiltyje Parametrai &gt; Suasmeninimas &gt; Užduočių juosta.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Jūsų „Windows“ programos</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Sveiki atvykę į Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Sveiki atvykę į Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS nepavyko baigti sąrankos. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS nepavyko baigti sąrankos. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Tam keisti reikia administratoriaus slaptažodžio, o jis nebuvo įvestas.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS nepavyko to pakeisti. Bandykite dar kartą Parametruose.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS nepavyko to pakeisti. Bandykite dar kartą Parametruose.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Prisijungti prie Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS reikia interneto saugos naujinimams gauti ir „Windows“ programoms nustatyti.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS reikia interneto saugos naujinimams gauti ir „Windows“ programoms nustatyti.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Šis tinklas dabar už aprėpties ribų.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS nepavyko prisijungti prie šio tinklo.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS nepavyko prisijungti prie šio tinklo.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Rekomenduojama</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Apie %1. Nusistato pati fone per %2, o Wild OS galite naudoti iš karto.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Apie %1. Nusistato pati fone per %2, o Loomra OS galite naudoti iš karto.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Vietinis diskas</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>„Windows“ šiame kompiuteryje užšifruota naudojant BitLocker, todėl Wild OS negali nuskaityti iš jos jūsų failų. Vietoj to nukopijuokite juos į USB diską iš „Windows“.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>„Windows“ šiame kompiuteryje užšifruota naudojant BitLocker, todėl Loomra OS negali nuskaityti iš jos jūsų failų. Vietoj to nukopijuokite juos į USB diską iš „Windows“.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Jūsų žymės ir istorija netrukus bus paruoštos Brave.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Kopijuojama %1, %2. Kol tai vyksta, galite pradėti naudoti Wild OS.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Kopijuojama %1, %2. Kol tai vyksta, galite pradėti naudoti Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Šviežia diegimo programa iš jos kūrėjų, nustatyta su „Windows“ programų palaikymu</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Jos Wild OS versija iš Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Jos Loomra OS versija iš Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Jau Wild OS</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Jau Loomra OS</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Atidarykite jos „Windows“ diegimo programą Wild OS, kad ją nustatytumėte</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Atidarykite jos „Windows“ diegimo programą Loomra OS, kad ją nustatytumėte</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS šios dar neišbandė</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS šios dar neišbandė</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS šios dar neišbandė</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS šios dar neišbandė</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 jūsų „Windows“ diske turi produkto raktą, besibaigiantį %2. „Windows“ režimas jį naudos ir baigs nustatymą vėliau, fone. Microsoft patvirtina licenciją, kai „Windows“ režimas pirmą kartą paleidžiamas.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>„Windows“ režimui reikia „Windows“ licencijos, o Wild OS jos nerado nei šiame kompiuteryje, nei jo „Windows“ diske. Nieko nenustatyta.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>„Windows“ režimui reikia „Windows“ licencijos, o Loomra OS jos nerado nei šiame kompiuteryje, nei jo „Windows“ diske. Nieko nenustatyta.</translation>
         </message>
     </context>
 </TS>

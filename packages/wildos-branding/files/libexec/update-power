@@ -1,6 +1,6 @@
 #!/bin/sh
 # Update and shut down / Update and restart, as in Windows' Start power menu
-# (#286). Updates install while Wild OS runs, so most only need the PC to
+# (#286). Updates install while Loomra OS runs, so most only need the PC to
 # start again, which shutting down does as well as restarting. An update
 # PackageKit prepared to install while the computer starts is told which of
 # the two to do once it is in, or shutting down would leave it waiting.

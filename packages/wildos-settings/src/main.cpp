@@ -79,11 +79,11 @@ private:
 };
 
 // The KDE modules shown inside Settings draw with the colour scheme.
-// Settings always uses a Wild OS one, light or dark to match the account's
+// Settings always uses a Loomra OS one, light or dark to match the account's
 // colours, whatever scheme the account has, so a module never shows a page
 // of another look inside the window. This is what KColorSchemeManager does
 // for an app that picks its own scheme. Light or dark is judged by the
-// window colour, as every other part of Wild OS judges it.
+// window colour, as every other part of Loomra OS judges it.
 static void applyScheme(QApplication &app)
 {
     const KColorScheme window(QPalette::Active, KColorScheme::Window, KSharedConfig::openConfig(QStringLiteral("kdeglobals")));
@@ -130,7 +130,7 @@ int main(int argc, char *argv[])
     (void)ki18n("Settings").toString();
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Settings"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Settings"));
     parser.addHelpOption();
     parser.addVersionOption();
     QCommandLineOption pageOption(QStringLiteral("page"), QStringLiteral("Open the page with this id, for example display or update."), QStringLiteral("id"));
@@ -170,7 +170,7 @@ int main(int argc, char *argv[])
     });
 
     // KDE's modules are written against the desktop style, which in turn
-    // follows the Wild OS Kvantum theme.
+    // follows the Loomra OS Kvantum theme.
     if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
         QQuickStyle::setStyle(QStringLiteral("org.kde.desktop"));
     }

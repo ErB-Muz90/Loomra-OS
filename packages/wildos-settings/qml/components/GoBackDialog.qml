@@ -5,7 +5,7 @@ import WildOS.UI as UI
 
 // Going back to a restore point (RecoveryGoBack.dc): what goes back, what
 // stays as it is, holding the update back, and Go back and restart. Opened
-// from System > Recovery and from Updates' "Go back" on the latest Wild OS
+// from System > Recovery and from Updates' "Go back" on the latest Loomra OS
 // build.
 RecoveryDialog {
     id: dialog

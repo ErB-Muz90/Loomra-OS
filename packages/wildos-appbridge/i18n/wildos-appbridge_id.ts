@@ -16,12 +16,12 @@
             <translation>Ruang kosong tidak cukup. Dibutuhkan %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS tidak dapat menulis ke folder Applications di folder Beranda Anda.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS tidak dapat menulis ke folder Applications di folder Beranda Anda.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS tidak dapat menambahkannya ke Mulai.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS tidak dapat menambahkannya ke Mulai.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Berkas ini bukan program Windows, atau rusak. Periksa dari mana asalnya lalu unduh lagi.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>PC ini memakai Windows 11 Home, yang belum bisa menjalankan aplikasi Windows di Wild OS. Upgrade Microsoft ke Windows 11 Pro memakai lisensi PC ini, atau gunakan versi Wild OS atau Office di web.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>PC ini memakai Windows 11 Home, yang belum bisa menjalankan aplikasi Windows di Loomra OS. Upgrade Microsoft ke Windows 11 Pro memakai lisensi PC ini, atau gunakan versi Loomra OS atau Office di web.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Mungkin tidak berjalan sempurna</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Tidak akan berjalan di Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Tidak akan berjalan di Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Belum diuji</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS sudah menguji aplikasi ini</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS sudah menguji aplikasi ini</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Tidak dapat berjalan di PC ini</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS belum menguji aplikasi ini</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS belum menguji aplikasi ini</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Hanya instal aplikasi yang Anda percaya</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 paling baik digunakan sebagai aplikasi Wild OS. Panggilan, berbagi layar, dan notifikasi berfungsi secara native, dan langsung dimulai tanpa Mode Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 paling baik digunakan sebagai aplikasi Loomra OS. Panggilan, berbagi layar, dan notifikasi berfungsi secara native, dan langsung dimulai tanpa Mode Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Instal %1 sebagai aplikasi Wild OS (disarankan)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Instal %1 sebagai aplikasi Loomra OS (disarankan)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 dibuat untuk jenis prosesor lain, jadi tidak dapat berjalan di PC ini. Unduh versi yang bertanda x86_64 atau amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>PC ini diatur agar program tidak dapat berjalan dari folder Beranda Anda, sebagai pengaturan keamanan. Wild OS tidak akan mengakalinya. Instal aplikasi dari Store, atau tanyakan kepada pengelola PC ini.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>PC ini diatur agar program tidak dapat berjalan dari folder Beranda Anda, sebagai pengaturan keamanan. Loomra OS tidak akan mengakalinya. Instal aplikasi dari Store, atau tanyakan kepada pengelola PC ini.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

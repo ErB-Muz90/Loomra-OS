@@ -1,7 +1,7 @@
-Description: Wild OS ribbon for Write and Tables
+Description: Loomra OS ribbon for Write and Tables
  A notebookbar .ui can set wildos-file-label, wildos-file-menu and
  wildos-search-label on an sfxlo-NotebookbarTabControl. The tab control then
- draws the Wild OS ribbon from the design boards instead of native tabs:
+ draws the Loomra OS ribbon from the design boards instead of native tabs:
  plain tab labels with an accent underline under the current one (no
  100 px minimum), the page as one flat band under the tab row (no tab pane
  frame), a File button in the accent colour before the tabs that opens the
@@ -15,7 +15,7 @@ Description: Wild OS ribbon for Write and Tables
  A toolbox with wildos-no-arrows set in the .ui keeps drop-down arrows
  and menus off its buttons (Paste and Table on the boards), so a click
  runs the command itself: Paste pastes, Table opens Insert Table.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/include/vcl/tabctrl.hxx
@@ -32,7 +32,7 @@ Forwarded: not-needed
  
      virtual Size        calculateRequisition() const override;
  
-+    // Wild OS: a flat ribbon, turned on from the .ui by the properties
++    // Loomra OS: a flat ribbon, turned on from the .ui by the properties
 +    // wildos-file-label, wildos-file-menu and wildos-search-label. The tabs
 +    // become plain labels with an accent underline under the current one,
 +    // the page one flat band, and the tab row holds a File button before
@@ -229,7 +229,7 @@ Forwarded: not-needed
  void NotebookbarTabControl::StateChanged(StateChangedType nStateChange)
  {
      SfxViewFrame* pViewFrm = SfxViewFrame::Current();
-+    // Wild OS: File and the search field stand where the shortcuts and the
++    // Loomra OS: File and the search field stand where the shortcuts and the
 +    // menu button would.
 +    if (IsWildOS())
 +    {
@@ -245,7 +245,7 @@ Forwarded: not-needed
  
      // called when dropdown items are clicked
      Link<ToolBox *, void> maDropdownClickHdl;
-+    // Wild OS: the .ui's wildos-no-arrows. Items lose their drop-down
++    // Loomra OS: the .ui's wildos-no-arrows. Items lose their drop-down
 +    // arrows and menus, and a click runs the command itself.
 +    bool mbWildOSNoArrows = false;
      Timer   maDropdownTimer { "vcl::ToolBox mpData->maDropdownTimer" }; // for opening dropdown items on "long click"
@@ -317,7 +317,7 @@ Forwarded: not-needed
          if (aRect.IsEmpty())
              return aRect;
  
-+        // Wild OS: the flat ribbon's page is the whole band under the tab
++        // Loomra OS: the flat ribbon's page is the whole band under the tab
 +        // row, less the hairline along its bottom edge.
 +        if (auto pNotebookbar = dynamic_cast<const NotebookbarTabControlBase*>(this);
 +            pNotebookbar && pNotebookbar->IsWildOS())
@@ -346,7 +346,7 @@ Forwarded: not-needed
  
 +namespace
 +{
-+// Wild OS ribbon metrics, from the design boards: 12 px at either end of
++// Loomra OS ribbon metrics, from the design boards: 12 px at either end of
 +// the row, 8 px after the File button, tabs 36 px high with 10 px either
 +// side of the label, a 2 px underline 3 px above the foot of the tab, and
 +// File and the search field 28 px high.

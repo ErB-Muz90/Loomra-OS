@@ -3,8 +3,8 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// About (SettingsAbout.dc): the Wild OS mark and version, the device and
-// Wild OS specifications as Windows 11 lays them out, related pages,
+// About (SettingsAbout.dc): the Loomra OS mark and version, the device and
+// Loomra OS specifications as Windows 11 lays them out, related pages,
 // support and credits. Renaming the PC is done for real through systemd's
 // hostnamed.
 PageScroll {
@@ -142,7 +142,7 @@ PageScroll {
     Repeater {
         model: [
             { title: qsTr("Device specifications"), rows: page.deviceSpecs, licence: false },
-            { title: qsTr("Wild OS specifications"), rows: page.osSpecs, licence: true }
+            { title: qsTr("Loomra OS specifications"), rows: page.osSpecs, licence: true }
         ]
 
         ColumnLayout {
@@ -222,7 +222,7 @@ PageScroll {
                     }
                 }
 
-                // Under Wild OS's rows: what the licence allows, with the
+                // Under Loomra OS's rows: what the licence allows, with the
                 // GPL itself and every package's copyright notice.
                 Item {
                     id: licence
@@ -251,7 +251,7 @@ PageScroll {
 
                         UI.Label {
                             Layout.fillWidth: true
-                            text: qsTr("Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.")
+                            text: qsTr("Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.")
                             size: 12.5
                             color: UI.Style.inkMuted
                             wrapMode: Text.Wrap
@@ -346,7 +346,7 @@ PageScroll {
                     size: 20
                 }
                 title: qsTr("Get help")
-                description: qsTr("Guides for using and fixing Wild OS at help.wildos.io")
+                description: qsTr("Guides for using and fixing Loomra OS at help.wildos.io")
                 external: true
                 onClicked: Qt.openUrlExternally("https://help.wildos.io/")
             }
@@ -364,10 +364,10 @@ PageScroll {
 
             UI.SettingRow {
                 iconName: "globe"
-                title: qsTr("Wild OS website")
+                title: qsTr("Loomra OS website")
                 description: "wildos.io"
                 external: true
-                onClicked: Qt.openUrlExternally("https://wildos.io/")
+                onClicked: Qt.openUrlExternally("https://github.com/ErB-Muz90/Loomra-OS/")
             }
 
             UI.SettingRow {

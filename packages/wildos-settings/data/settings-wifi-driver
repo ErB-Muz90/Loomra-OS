@@ -1,6 +1,6 @@
 #!/bin/sh
 # Broadcom's own Wi-Fi driver (wl, Debian's broadcom-sta-dkms) for the many
-# Broadcom chips the open drivers Wild OS ships don't cover (BCM4360, 4352,
+# Broadcom chips the open drivers Loomra OS ships don't cover (BCM4360, 4352,
 # 43142, 4313 and others): without it such a PC has no Wi-Fi at all. For
 # Settings > Network and internet. Runs as root through pkexec
 # (org.wildos.settings.wifi-driver).

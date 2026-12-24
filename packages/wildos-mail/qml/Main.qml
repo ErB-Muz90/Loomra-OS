@@ -7,7 +7,7 @@ import WildOS.Mail
 import WildOS.UI as UI
 import "Formats.js" as Formats
 
-// Wild OS Mail (MailMicrosoft.dc and the boards after it): the title bar
+// Loomra OS Mail (MailMicrosoft.dc and the boards after it): the title bar
 // with search, the app rail, the ribbon, then folders, messages and the
 // reading pane, which turns into the message being written.
 UI.AppWindow {
@@ -1686,7 +1686,7 @@ UI.AppWindow {
                         }
                         UI.Label {
                             Layout.alignment: Qt.AlignHCenter
-                            text: qsTr("Bring your mail to Wild OS")
+                            text: qsTr("Bring your mail to Loomra OS")
                             size: 22
                             font.weight: UI.Style.weightSemiBold
                         }

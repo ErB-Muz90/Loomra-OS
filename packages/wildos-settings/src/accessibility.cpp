@@ -118,7 +118,7 @@ void Accessibility::readCustomPointer()
     m_customSource.clear();
     if (m_customPointer) {
         const KConfig index(dir + QStringLiteral("/index.theme"), KConfig::SimpleConfig);
-        const KConfigGroup group = index.group(QStringLiteral("Wild OS"));
+        const KConfigGroup group = index.group(QStringLiteral("Loomra OS"));
         m_customSource = group.readEntry("Source", QString());
         // The stamp changes with every new pointer, so the swatch's picture
         // is read again rather than taken from the image cache.
@@ -181,9 +181,9 @@ void Accessibility::addPointer(const QUrl &file, qreal hotX, qreal hotY)
                 setPointerColour(QStringLiteral("custom"));
             }
         } else if (status == QProcess::NormalExit && code == 1) {
-            Q_EMIT pointerFailed(tr("Wild OS couldn't save the pointer. Check there's space left on the disk."));
+            Q_EMIT pointerFailed(tr("Loomra OS couldn't save the pointer. Check there's space left on the disk."));
         } else {
-            Q_EMIT pointerFailed(tr("That file isn't a pointer Wild OS can use."));
+            Q_EMIT pointerFailed(tr("That file isn't a pointer Loomra OS can use."));
         }
     });
     connect(process, &QProcess::errorOccurred, this, [this, process](QProcess::ProcessError error) {
@@ -191,7 +191,7 @@ void Accessibility::addPointer(const QUrl &file, qreal hotX, qreal hotY)
             process->deleteLater();
             m_pointerBusy = false;
             Q_EMIT customPointerChanged();
-            Q_EMIT pointerFailed(tr("That file isn't a pointer Wild OS can use."));
+            Q_EMIT pointerFailed(tr("That file isn't a pointer Loomra OS can use."));
         }
     });
     process->start(QStringLiteral("/usr/libexec/wildos/pointer-import"),

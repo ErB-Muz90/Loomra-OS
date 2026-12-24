@@ -1,7 +1,7 @@
 Source: wildos-appbridge
 Section: misc
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -42,9 +42,9 @@ Recommends:
 # AppImages mount themselves with FUSE 2. Without it they are told to
 # unpack themselves each time instead, which is slower.
  libfuse2t64,
-Description: Wild OS App Bridge for Windows programs
+Description: Loomra OS App Bridge for Windows programs
  Opens Windows programs and installers. Recognises common ones and points
- to their Wild OS versions in the Store, explains the few that can't run,
+ to their Loomra OS versions in the Store, explains the few that can't run,
  and installs the rest in Windows mode, where each opens in a window of
  its own with a Start entry.
  .

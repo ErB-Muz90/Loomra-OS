@@ -91,7 +91,7 @@ void Asker::askUserRename(KJob *job, const QString &title, const QUrl &src, cons
                           const QDateTime &mtimeSrc, const QDateTime &mtimeDest)
 {
     // The clash dialog of DialogCopy.dc is the system one (wildos-portal),
-    // which every other app's copies reach through Wild OS's KIO patch, so
+    // which every other app's copies reach through Loomra OS's KIO patch, so
     // a clash looks the same whichever app copied. The same rules as that
     // patch: "Keep both" names the copy "Name (2)", for every later clash
     // too when chosen for all.
@@ -350,7 +350,7 @@ void UntrustedAsker::showUntrustedProgramWarning(KJob *, const QString &programN
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "Run %1?").arg(programName);
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.");
+    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.");
     prompt[QStringLiteral("primary")] = QCoreApplication::translate("FileOps", "Run");
     FileOps::instance()->ask(prompt, [this](const QString &choice, bool) {
         Q_EMIT result(choice == QStringLiteral("primary"));
@@ -455,7 +455,7 @@ void FileOps::watchJob(KJob *job, const QString &verb)
             Q_EMIT failed(QCoreApplication::translate("FileOps", "The item is no longer there. It may have been moved or deleted."));
             break;
         default:
-            Q_EMIT failedInDetail(QCoreApplication::translate("FileOps", "Wild OS could not %1.").arg(verb), job->errorString());
+            Q_EMIT failedInDetail(QCoreApplication::translate("FileOps", "Loomra OS could not %1.").arg(verb), job->errorString());
             break;
         }
     });
@@ -564,7 +564,7 @@ bool FileOps::runLenientShortcut(const QUrl &url)
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "Run %1?").arg(name.isEmpty() ? url.fileName() : name);
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.");
+    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.");
     prompt[QStringLiteral("primary")] = QCoreApplication::translate("FileOps", "Run");
     prompt[QStringLiteral("cancelDefault")] = true;
     ask(prompt, [path, start](const QString &choice, bool) {
@@ -610,7 +610,7 @@ void FileOps::askToRun(const QUrl &url)
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "Run %1?").arg(name);
-    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "This is a program that did not come with Wild OS or the Store, and nothing has checked it. "
+    prompt[QStringLiteral("text")] = QCoreApplication::translate("FileOps", "This is a program that did not come with Loomra OS or the Store, and nothing has checked it. "
                                                                             "It can open and change any of your files. Only run it if you trust where it came from.");
     prompt[QStringLiteral("primary")] = QCoreApplication::translate("FileOps", "Run");
     // With the safe box on, it can be tried sealed off first.
@@ -732,10 +732,10 @@ void FileOps::openWith(const QList<QUrl> &urls, const QString &appId, bool makeD
 
 void FileOps::openTerminal(const QUrl &folder)
 {
-    // The terminal chosen in kdeglobals: Wild OS sets its own, which is
+    // The terminal chosen in kdeglobals: Loomra OS sets its own, which is
     // started with --workdir. KTerminalLauncherJob only passes the folder to
     // Konsole, and falls back to Konsole whenever the TerminalService entry
-    // is not in the app cache yet, so Wild OS Terminal is started directly.
+    // is not in the app cache yet, so Loomra OS Terminal is started directly.
     const QString path = folder.toLocalFile();
     const KConfigGroup general(KSharedConfig::openConfig(QStringLiteral("kdeglobals")), QStringLiteral("General"));
     const bool ours = general.readEntry("TerminalService") == QLatin1String("org.wildos.terminal.desktop")
@@ -1463,7 +1463,7 @@ void FileOps::reportLaunch(KJob *job)
         if (job->error() == KIO::ERR_DOES_NOT_EXIST) {
             Q_EMIT failed(QCoreApplication::translate("FileOps", "The item is no longer there. It may have been moved or deleted."));
         } else {
-            Q_EMIT failedInDetail(QCoreApplication::translate("FileOps", "Wild OS could not open this."), job->errorString());
+            Q_EMIT failedInDetail(QCoreApplication::translate("FileOps", "Loomra OS could not open this."), job->errorString());
         }
     });
 }

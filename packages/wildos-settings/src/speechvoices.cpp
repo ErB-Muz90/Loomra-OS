@@ -88,7 +88,7 @@ void SpeechVoices::parse(const QByteArray &json)
         }
         //: A voice in Settings > Accessibility > Voice: its name, then its language ("Emma, British English")
         const QString label = kokoro ? tr("%1, %2").arg(voice.value(QStringLiteral("title")).toString(), languageName(language))
-                                     //: eSpeak NG's voice for a language Wild OS has no natural voices for
+                                     //: eSpeak NG's voice for a language Loomra OS has no natural voices for
                                      : tr("Standard voice");
         m_voices << QVariantMap{{QStringLiteral("name"), name},
                                 {QStringLiteral("group"), group},
@@ -98,7 +98,7 @@ void SpeechVoices::parse(const QByteArray &json)
                                 {QStringLiteral("gender"), voice.value(QStringLiteral("gender")).toString()}};
     }
 
-    // The language Wild OS is in first, then those with natural voices in
+    // The language Loomra OS is in first, then those with natural voices in
     // the module's order, then the rest by name.
     QCollator collator;
     std::sort(standard.begin(), standard.end(), [this, &collator](const QString &a, const QString &b) {

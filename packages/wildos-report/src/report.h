@@ -292,7 +292,7 @@ private:
     QString describe() const;
     QString repeatText() const;
     // Reads what History handed over, then deletes it; returns the part
-    // of Wild OS it is about, or empty.
+    // of Loomra OS it is about, or empty.
     QString readEvent(const QString &path);
     void collected(const RawReport &raw);
     void redactAll();

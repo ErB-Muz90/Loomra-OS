@@ -366,7 +366,7 @@ PageScroll {
                         color: UI.Style.ink
                     }
                     title: qsTr("Windows mode")
-                    description: qsTr("Talks to this PC only and never to your network. Managed by Wild OS.")
+                    description: qsTr("Talks to this PC only and never to your network. Managed by Loomra OS.")
 
                     UI.Label {
                         anchors.verticalCenter: parent.verticalCenter

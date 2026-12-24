@@ -148,8 +148,8 @@
             <translation>Hindi ito gumana. Walang binago.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Hindi nag-start nang maayos ang Wild OS</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Hindi nag-start nang maayos ang Loomra OS</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Dalawang beses itong tumigil habang nagsisimula, na kadalasang nangangahulugang hindi tugma sa PC na ito ang huling update. Ligtas ang iyong mga file.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Piliin kung paano mag-start ang Wild OS. Ligtas ang iyong mga file.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Piliin kung paano mag-start ang Loomra OS. Ligtas ang iyong mga file.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>Higit pang mga opsyon</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Safe mode, i-reset ang Wild OS, mga repair tool, mag-ulat ng problema</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Safe mode, i-reset ang Loomra OS, mga repair tool, mag-ulat ng problema</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -242,8 +242,8 @@
             <translation>Nagsisimula sa safe mode</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>I-reset ang Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>I-reset ang Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -358,12 +358,12 @@
             <translation>Aalisin: ang lahat sa PC na ito, ang iyong mga file, app, account at Windows mode. Pipili ka ng bagong disk password at makakakuha ng bagong recovery key.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Aabutin nang mga 15 minuto at magre-restart nang isang beses ang PC. Gagamitin nito ang kopya ng Wild OS na nasa PC na ito, kaya gumagana ito nang walang internet.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Aabutin nang mga 15 minuto at magre-restart nang isang beses ang PC. Gagamitin nito ang kopya ng Loomra OS na nasa PC na ito, kaya gumagana ito nang walang internet.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>Permanenteng made-delete ang bawat file sa PC na ito. Magre-restart ang PC, pagkatapos ay muling ise-set up ang Wild OS mula sa kopyang nasa PC na ito.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>Permanenteng made-delete ang bawat file sa PC na ito. Magre-restart ang PC, pagkatapos ay muling ise-set up ang Loomra OS mula sa kopyang nasa PC na ito.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -382,8 +382,8 @@
             <translation>Buburahin ang buong disk at muling ise-set up ang encryption gamit ang bagong key. Para sa pagbebenta o pagbibigay ng PC.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Kailangan ng hindi bababa sa 4 GB ng memory, dahil tumatakbo ang Wild OS mula sa memory habang binubura ang disk.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Kailangan ng hindi bababa sa 4 GB ng memory, dahil tumatakbo ang Loomra OS mula sa memory habang binubura ang disk.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -394,12 +394,12 @@
             <translation>I-reset</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>para i-reset ang Wild OS</translation>
+            <source>to reset Loomra OS</source>
+            <translation>para i-reset ang Loomra OS</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Nire-reset ang Wild OS. Aabutin ito nang mga 15 minuto.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Nire-reset ang Loomra OS. Aabutin ito nang mga 15 minuto.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -422,12 +422,12 @@
             <translation>Bumalik sa mga opsyon sa start-up</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Tumatakbo ang Wild OS mula sa memory, kaya mabubura ang disk. Magbubukas ang installer: piliin ang disk, magtakda ng bagong disk password at isulat ang bagong recovery key. Made-delete ang bawat file sa PC na ito.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Tumatakbo ang Loomra OS mula sa memory, kaya mabubura ang disk. Magbubukas ang installer: piliin ang disk, magtakda ng bagong disk password at isulat ang bagong recovery key. Made-delete ang bawat file sa PC na ito.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Burahin ang disk at i-set up ang Wild OS</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Burahin ang disk at i-set up ang Loomra OS</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -446,8 +446,8 @@
             <translation>Huwag mag-alis ng anuman</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>I-restart at i-start ang Wild OS kung ano ito</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>I-restart at i-start ang Loomra OS kung ano ito</translation>
         </message>
         <message>
             <source>English (UK)</source>

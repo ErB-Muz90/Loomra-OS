@@ -3,7 +3,7 @@ import QtQuick.Templates as T
 import WildOS.Settings
 import WildOS.UI as UI
 
-// The nine folder colours of the Fluent icons Wild OS draws its folders
+// The nine folder colours of the Fluent icons Loomra OS draws its folders
 // from, as discs like the accent picker's. Picking one switches to the small
 // icon theme with folders in that colour (System.setFolderColour). The tenth
 // is any colour, from the colour picker (System.setFolderCustomColour).

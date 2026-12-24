@@ -1275,8 +1275,8 @@
             <translation>Kayan şerit</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Wild OS'e hoş geldiniz. Bu kopya oluşturulduktan sonra güncelleştirmeler çıktı, bu yüzden bunları şimdi yüklemeniz iyi olur. Bunu daha sonra bu simgeden de yapabilirsiniz.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Loomra OS'e hoş geldiniz. Bu kopya oluşturulduktan sonra güncelleştirmeler çıktı, bu yüzden bunları şimdi yüklemeniz iyi olur. Bunu daha sonra bu simgeden de yapabilirsiniz.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%2 içinde %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>Kullanılmayan bellek Wild OS'a geri verilir</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>Kullanılmayan bellek Loomra OS'a geri verilir</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>Windows hazırlanıyor. Hazır olur olmaz uygulamanız açılır.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS'un test ettiği Windows ve Office güncelleştirmeleri yükleniyor. Bittiğinde uygulamalarınız normal şekilde açılır.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS'un test ettiği Windows ve Office güncelleştirmeleri yükleniyor. Bittiğinde uygulamalarınız normal şekilde açılır.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>Engellenen USB cihazları</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS, siz uygun olduklarını söyleyene kadar yeni USB cihazlarını bekletir. Yalnızca tanıdığınız cihazlara izin verin.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS, siz uygun olduklarını söyleyene kadar yeni USB cihazlarını bekletir. Yalnızca tanıdığınız cihazlara izin verin.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>Güncelsiniz</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Güncelleştirmeler Wild OS yüklendikten sonra başlar</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Güncelleştirmeler Loomra OS yüklendikten sonra başlar</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4575,8 +4575,8 @@
             <translation>Güncelleştirmeyi bitirmek için yeniden başlatın</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS güncel</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS güncel</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4587,8 +4587,8 @@
             <translation>Güncelleştirmeler henüz denetlenmedi</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS bilgisayarınıza yüklendikten sonra kendini güncel tutar.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS bilgisayarınıza yüklendikten sonra kendini güncel tutar.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>Güncelleştirmeler duraklatıldı</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS güncelleştirmeleri kendiliğinden yüklenir. Çalışmaya devam edebilirsiniz.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS güncelleştirmeleri kendiliğinden yüklenir. Çalışmaya devam edebilirsiniz.</translation>
         </message>
         <message>
             <source>Main and side</source>

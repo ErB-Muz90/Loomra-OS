@@ -3,7 +3,7 @@
 # manager and Space is not held, and is gone in a few milliseconds.
 
 [Unit]
-Description=Wild OS start-up manager
+Description=Loomra OS start-up manager
 DefaultDependencies=no
 ConditionPathExists=/etc/initrd-release
 After=systemd-udev-trigger.service systemd-modules-load.service systemd-vconsole-setup.service

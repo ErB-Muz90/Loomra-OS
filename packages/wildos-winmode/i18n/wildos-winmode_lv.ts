@@ -180,8 +180,8 @@
             <translation>Izmantot jūsu Windows 11 failu</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS darbojas virtuālajā mašīnā, tāpēc Windows darbotos otrā virtuālajā mašīnā un būtu ļoti lēns</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS darbojas virtuālajā mašīnā, tāpēc Windows darbotos otrā virtuālajā mašīnā un būtu ļoti lēns</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Šī datora Windows ir Windows Home, kas šeit nevar rādīt savas lietotnes. Jauna kopija var.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Jūsu lietotnes, faili un iestatījumi, kādi tie ir. Kamēr Windows darbojas, tā disks pieder sistēmai Windows, un, kad Windows izslēdzas, tas atgriežas pie Wild OS.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Jūsu lietotnes, faili un iestatījumi, kādi tie ir. Kamēr Windows darbojas, tā disks pieder sistēmai Windows, un, kad Windows izslēdzas, tas atgriežas pie Loomra OS.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows zīmē, izmantojot procesoru, kā bez grafikas ierīces.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>Ātrāk 3D un dizaina lietotnēm. Kamēr šī grafikas ierīce ir sistēmai Windows, Wild OS to nevar izmantot, un Windows izslēdzas, nevis saglabā stāvokli diskā.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>Ātrāk 3D un dizaina lietotnēm. Kamēr šī grafikas ierīce ir sistēmai Windows, Loomra OS to nevar izmantot, un Windows izslēdzas, nevis saglabā stāvokli diskā.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows saņem daļu no iebūvētās grafikas, lai lietotnes darbotos vienmērīgāk, gandrīz neietekmējot Wild OS.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows saņem daļu no iebūvētās grafikas, lai lietotnes darbotos vienmērīgāk, gandrīz neietekmējot Loomra OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Šis dators startē ar to.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Tā ir vajadzīga Wild OS, jo šajā datorā nav citas grafikas.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Tā ir vajadzīga Loomra OS, jo šajā datorā nav citas grafikas.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU ir izslēgts šī datora programmaparatūras iestatījumos.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Šīs paaudzes Intel grafika nevar turēt daļu atsevišķi no Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Šīs paaudzes Intel grafika nevar turēt daļu atsevišķi no Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Intel grafika pārslēdzas uz jaunāko draiveri.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS iekļauj iebūvēto grafiku IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS iekļauj iebūvēto grafiku IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Tomēr iestatīt</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Virtuālajā mašīnā iestatīšana var aizņemt vairākas stundas, un Windows lietotnes darbojas ļoti lēni. Windows režīms ir paredzēts Wild OS, kas instalēta pašā datorā.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Virtuālajā mašīnā iestatīšana var aizņemt vairākas stundas, un Windows lietotnes darbojas ļoti lēni. Windows režīms ir paredzēts Loomra OS, kas instalēta pašā datorā.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Windows režīms ir paredzēts Wild OS, kas instalēta pašā datorā, nevis virtuālajā mašīnā.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Windows režīms ir paredzēts Loomra OS, kas instalēta pašā datorā, nevis virtuālajā mašīnā.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>Turpināt, kamēr tas darbojas</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Aizveriet šo logu, un Wild OS paziņos, kad tas būs gatavs. Iestatīšana izmanto tikai brīvo jaudu.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Aizveriet šo logu, un Loomra OS paziņos, kad tas būs gatavs. Iestatīšana izmanto tikai brīvo jaudu.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Draiveru lejupielāde atgrieza ko citu, nevis draiverus. Mēģiniet vēlreiz pēc kāda laika.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS instalē atjauninājumus. Mēģiniet vēlreiz, kad tie būs pabeigti.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS instalē atjauninājumus. Mēģiniet vēlreiz, kad tie būs pabeigti.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Produkta atslēgu nevarēja nolasīt. Sāciet no jauna un ievadiet to vēlreiz.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Šī licence ir paredzēta Windows 11 Home, kas nevar rādīt Windows lietotnes sistēmā Wild OS.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Šī licence ir paredzēta Windows 11 Home, kas nevar rādīt Windows lietotnes sistēmā Loomra OS.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

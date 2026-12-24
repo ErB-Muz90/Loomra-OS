@@ -148,8 +148,8 @@
             <translation>Ez nem sikerült. Semmi nem változott.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>A Wild OS nem indult el megfelelően</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>A Loomra OS nem indult el megfelelően</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>Kétszer leállt indítás közben, ami általában azt jelenti, hogy az utolsó frissítés nem működik együtt a számítógéppel. A fájlok biztonságban vannak.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Válassza ki, hogyan induljon a Wild OS. A fájlok biztonságban vannak.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Válassza ki, hogyan induljon a Loomra OS. A fájlok biztonságban vannak.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>További beállítások</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>Csökkentett mód, a Wild OS alaphelyzetbe állítása, javítóeszközök, hiba jelentése</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>Csökkentett mód, a Loomra OS alaphelyzetbe állítása, javítóeszközök, hiba jelentése</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>Indítás csökkentett módban</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>A Wild OS alaphelyzetbe állítása</translation>
+            <source>Reset Loomra OS</source>
+            <translation>A Loomra OS alaphelyzetbe állítása</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>Eltávolításra kerül: minden ezen a számítógépen, a fájlok, alkalmazások, fiókok és a Windows-mód. Új lemezjelszót választhat, és új helyreállítási kulcsot kap.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Körülbelül 15 percet vesz igénybe, és a számítógép egyszer újraindul. A számítógépen tárolt Wild OS-másolatot használja, ezért internet nélkül is működik.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Körülbelül 15 percet vesz igénybe, és a számítógép egyszer újraindul. A számítógépen tárolt Loomra OS-másolatot használja, ezért internet nélkül is működik.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>A számítógép minden fájlja véglegesen törlődik. A számítógép újraindul, majd a Wild OS újra beállítja magát a számítógépen tárolt másolatból.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>A számítógép minden fájlja véglegesen törlődik. A számítógép újraindul, majd a Loomra OS újra beállítja magát a számítógépen tárolt másolatból.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>Törli a teljes lemezt, és új kulccsal újra beállítja a titkosítást. Eladáshoz vagy továbbadáshoz.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Legalább 4 GB memória szükséges, mert a Wild OS a memóriából fut, amíg a lemez törlődik.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Legalább 4 GB memória szükséges, mert a Loomra OS a memóriából fut, amíg a lemez törlődik.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>Visszaállítás</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>a Wild OS alaphelyzetbe állításához</translation>
+            <source>to reset Loomra OS</source>
+            <translation>a Loomra OS alaphelyzetbe állításához</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>A Wild OS alaphelyzetbe állítása. Ez körülbelül 15 percet vesz igénybe.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>A Loomra OS alaphelyzetbe állítása. Ez körülbelül 15 percet vesz igénybe.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>Vissza az indítási beállításokhoz</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>A Wild OS a memóriából fut, így a lemez törölhető. Ezután megnyílik a telepítő: válassza ki a lemezt, adjon meg új lemezjelszót, és írja fel az új helyreállítási kulcsot. A számítógép minden fájlja törlődik.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>A Loomra OS a memóriából fut, így a lemez törölhető. Ezután megnyílik a telepítő: válassza ki a lemezt, adjon meg új lemezjelszót, és írja fel az új helyreállítási kulcsot. A számítógép minden fájlja törlődik.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>Lemez törlése és a Wild OS beállítása</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>Lemez törlése és a Loomra OS beállítása</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>Ne távolítson el semmit</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>Újraindítás, és a Wild OS indítása változatlanul</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>Újraindítás, és a Loomra OS indítása változatlanul</translation>
         </message>
         <message>
             <source>English (UK)</source>

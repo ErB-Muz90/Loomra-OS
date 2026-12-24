@@ -57,7 +57,7 @@ PageScroll {
     // parts a category is made of ("part:<category>:<part>").
     readonly property var words: ({
         "apps": { title: qsTr("Apps and features"), icon: "apps",
-            description: qsTr("Wild OS and the apps installed with it, Flatpak apps, games and Windows mode") },
+            description: qsTr("Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode") },
         "temp": { title: qsTr("Temporary files"), icon: "trash",
             description: qsTr("Files apps and updates leave behind, and the Recycle Bin") },
         "documents": { title: qsTr("Documents"), icon: "document", description: qsTr("Your Documents folder") },
@@ -68,13 +68,13 @@ PageScroll {
         "desktop": { title: qsTr("Desktop"), icon: "desktop", description: qsTr("Files on your desktop") },
         "people": { title: qsTr("Other people"), icon: "people", description: qsTr("The home folders of other people who use this PC") },
         "system": { title: qsTr("System and reserved"), icon: "system",
-            description: qsTr("What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space") },
+            description: qsTr("What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space") },
         "other": { title: qsTr("Other"), icon: "more", description: qsTr("Files and folders that don't fit the other categories") },
-        "part:apps:packages": { title: qsTr("Wild OS and apps from packages"), icon: "box" },
+        "part:apps:packages": { title: qsTr("Loomra OS and apps from packages"), icon: "box" },
         "part:apps:flatpak": { title: qsTr("Flatpak apps"), icon: "app", description: qsTr("Apps from the Store and the runtimes they share") },
         "part:apps:games": { title: qsTr("Steam games"), icon: "games", description: qsTr("Games in your Steam libraries on this drive") },
         "part:apps:winmode": { title: qsTr("Windows mode"), icon: "windowsapps", description: qsTr("The disk Windows runs from") },
-        "part:system:files": { title: qsTr("System files"), icon: "system", description: qsTr("Wild OS's settings and data outside your home folder") },
+        "part:system:files": { title: qsTr("System files"), icon: "system", description: qsTr("Loomra OS's settings and data outside your home folder") },
         "part:system:restorePoints": { title: qsTr("Restore points"), icon: "restore", description: qsTr("Copies of the system to go back to"),
             unknown: qsTr("Measuring them needs an administrator, so their space is part of Other.") },
         "part:system:swap": { title: qsTr("Swap file"), icon: "memory", description: qsTr("Room for memory to move to when the RAM is full") },
@@ -178,7 +178,7 @@ PageScroll {
             Column {
                 width: parent.width
 
-                // Everything Wild OS can clear (SettingsFreeSpace.dc), the
+                // Everything Loomra OS can clear (SettingsFreeSpace.dc), the
                 // Recycle Bin included, on a page of its own.
                 UI.SettingRow {
                     iconName: "trash"

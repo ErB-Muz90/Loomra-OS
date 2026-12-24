@@ -10,7 +10,7 @@ Description: Tables' formula autocomplete is a drop-down list, as in Excel
  LibreOffice Online keeps its own list. The window and its state live in
  inputhdl.cxx beside ScInputHandler, so inputhdl.hxx is unchanged; the view
  shell asks a local function whether the list is open.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/sc/source/ui/app/inputhdl.cxx
@@ -69,7 +69,7 @@ Forwarded: not-needed
  
  namespace {
 +
-+// Wild OS: matching functions drop down below the cell as a list, as in
++// Loomra OS: matching functions drop down below the cell as a list, as in
 +// Excel, with the picked one's description under it, instead of one line of
 +// names above the cell. Up and Down move through it, Tab or Enter take the
 +// highlighted function. Kept beside ScInputHandler rather than in it so the
@@ -398,7 +398,7 @@ Forwarded: not-needed
      }
  }
  
-+// Wild OS: whether the formula autocomplete list shows (inputhdl.cxx).
++// Loomra OS: whether the formula autocomplete list shows (inputhdl.cxx).
 +bool ScWildOSFuncListShown(const ScInputHandler* pHdl);
 +
  bool ScTabViewShell::TabKeyInput(const KeyEvent& rKEvt)
@@ -417,7 +417,7 @@ Forwarded: not-needed
              bIsType = pHdl && pHdl->HasPartialComplete();
          }
  
-+        // Wild OS: Up and Down move through the function list while it
++        // Loomra OS: Up and Down move through the function list while it
 +        // shows, rather than pointing at cells.
 +        if (!bIsType && nModi == 0 && (nCode == KEY_UP || nCode == KEY_DOWN))
 +        {

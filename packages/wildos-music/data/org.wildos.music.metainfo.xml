@@ -29,9 +29,9 @@
     <binary>wildos-music</binary>
   </provides>
   <pkgname>wildos-music</pkgname>
-  <url type="homepage">https://wildos.io</url>
+  <url type="homepage">https://github.com/ErB-Muz90/Loomra-OS</url>
   <developer id="io.wildos">
-    <name>Wild OS</name>
+    <name>Loomra OS</name>
   </developer>
   <screenshots>
     <screenshot type="default">

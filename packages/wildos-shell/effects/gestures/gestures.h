@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -50,7 +50,7 @@ namespace WildOS
 // middle (or right) click, told apart from a real click because it arrives
 // only after the fingers lift, stamped with the moment they landed; it has
 // no four-finger tap, so a four-finger hold that ends moments after it
-// starts stands in for one (Wild OS's libinput starts those holds after
+// starts stands in for one (Loomra OS's libinput starts those holds after
 // 40 ms instead of 180, so quick taps count too).
 //
 // It also owns Windows key + D (Show desktop minimises every window into

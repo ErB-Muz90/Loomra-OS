@@ -143,7 +143,7 @@ ColumnLayout {
                     width: parent.width
                     visible: view.key === "other" && view.partOf("rest").bytes > 0
                     iconName: "lock"
-                    title: qsTr("Files Wild OS can't look into")
+                    title: qsTr("Files Loomra OS can't look into")
                     description: view.systemDrive ? qsTr("System files only an administrator can read, restore points and other people's files")
                         : qsTr("Folders only an administrator can read")
                     bytes: view.partOf("rest").bytes
@@ -172,7 +172,7 @@ ColumnLayout {
                     iconName: part.icon || (view.key === "people" ? "account" : "folder")
                     title: modelData.name || part.title || modelData.key
                     description: !modelData.known ? (part.unknown || qsTr("Only its owner can open this folder, so it is not counted. Its space is part of Other."))
-                        : modelData.count > 0 ? qsTr("%1 packages, Wild OS itself included").arg(modelData.count)
+                        : modelData.count > 0 ? qsTr("%1 packages, Loomra OS itself included").arg(modelData.count)
                         : (part.description || "")
                     bytes: modelData.bytes
                     sizeText: modelData.known ? "" : qsTr("Not counted")
@@ -365,7 +365,7 @@ ColumnLayout {
             text: qsTr("Looked after automatically")
         }
 
-        // Nothing to tick: Wild OS keeps these in check on its own.
+        // Nothing to tick: Loomra OS keeps these in check on its own.
         UI.Card {
             Layout.fillWidth: true
 

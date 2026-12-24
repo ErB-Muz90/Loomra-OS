@@ -115,8 +115,8 @@
             <translation>Futtatja ezt: %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ez a parancsikon egy programot indít el, amely nem a Wild OS-szel vagy a Store-ral érkezett. Csak akkor futtassa, ha tudja, honnan származik.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ez a parancsikon egy programot indít el, amely nem a Loomra OS-szel vagy a Store-ral érkezett. Csak akkor futtassa, ha tudja, honnan származik.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>A(z) %1 másik típusú processzorra készült, ezért nem futtatható ezen a számítógépen. Töltse le inkább az x86_64 vagy amd64 jelölésű változatot.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Ez egy olyan program, amely nem a Wild OS-szel vagy a Store-ral érkezett, és semmi nem ellenőrizte. Bármelyik fájlját megnyithatja és módosíthatja. Csak akkor futtassa, ha megbízik a forrásában.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Ez egy olyan program, amely nem a Loomra OS-szel vagy a Store-ral érkezett, és semmi nem ellenőrizte. Bármelyik fájlját megnyithatja és módosíthatja. Csak akkor futtassa, ha megbízik a forrásában.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>mappa létrehozása</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>A Wild OS nem tudta megnyitni ezt.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>A Loomra OS nem tudta megnyitni ezt.</translation>
         </message>
     </context>
     <context>
@@ -619,12 +619,12 @@
             <translation>Írja be, hová mutasson a parancsikon.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>A Wild OS nem találja ezt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>A Loomra OS nem találja ezt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Ez nem egy ismert hely a Wild OS számára. Írjon be egy mappát vagy fájlt, például ~/Documents, vagy egy webcímet.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Ez nem egy ismert hely a Loomra OS számára. Írjon be egy mappát vagy fájlt, például ~/Documents, vagy egy webcímet.</translation>
         </message>
         <message>
             <source>make a file</source>

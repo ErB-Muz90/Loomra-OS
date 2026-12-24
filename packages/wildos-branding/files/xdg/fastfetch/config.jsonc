@@ -1,4 +1,4 @@
-// Wild OS's own logo in fastfetch, in place of Debian's (Wild OS's
+// Loomra OS's own logo in fastfetch, in place of Debian's (Loomra OS's
 // os-release names Debian as its base, so fastfetch would draw that).
 // A config of your own in ~/.config/fastfetch replaces this one. With a
 // config, fastfetch shows only the modules it lists, so these are its

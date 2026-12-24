@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS notices
-Comment=Tells you about changes Wild OS made while you were signed out
+Name=Loomra OS notices
+Comment=Tells you about changes Loomra OS made while you were signed out
 Exec=/usr/libexec/wildos/sign-in-notices
 NoDisplay=true
 OnlyShowIn=KDE;

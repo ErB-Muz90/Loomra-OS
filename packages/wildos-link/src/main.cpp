@@ -22,7 +22,7 @@ int main(int argc, char *argv[])
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS linked devices"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS linked devices"));
     parser.addHelpOption();
     const QCommandLineOption type(QStringLiteral("type"), QStringLiteral("desktop (a user service) or phone (a system service)."),
                                   QStringLiteral("type"), QStringLiteral("desktop"));

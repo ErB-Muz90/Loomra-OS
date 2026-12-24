@@ -115,8 +115,8 @@
             <translation>Patakbuhin ang %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Nagsisimula ng program ang shortcut na ito at hindi ito kasama ng Wild OS o ng Store. Patakbuhin lang ito kung alam mo kung saan ito galing.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Nagsisimula ng program ang shortcut na ito at hindi ito kasama ng Loomra OS o ng Store. Patakbuhin lang ito kung alam mo kung saan ito galing.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>Ginawa ang %1 para sa ibang uri ng processor, kaya hindi ito tatakbo sa PC na ito. I-download na lang ang bersyong may markang x86_64 o amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Program ito na hindi kasama ng Wild OS o ng Store, at wala pang sumuri rito. Maaari nitong buksan at baguhin ang alinman sa mga file mo. Patakbuhin lang ito kung pinagkakatiwalaan mo kung saan ito galing.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Program ito na hindi kasama ng Loomra OS o ng Store, at wala pang sumuri rito. Maaari nitong buksan at baguhin ang alinman sa mga file mo. Patakbuhin lang ito kung pinagkakatiwalaan mo kung saan ito galing.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>gumawa ng folder</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Hindi ito mabuksan ng Wild OS.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Hindi ito mabuksan ng Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>I-type kung saan dapat pumunta ang shortcut.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Hindi mahanap ng Wild OS ang “%1”. Suriin ang spelling at subukan ulit.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Hindi mahanap ng Loomra OS ang “%1”. Suriin ang spelling at subukan ulit.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Hindi iyan lugar na kilala ng Wild OS. Mag-type ng folder o file tulad ng ~/Documents, o web address.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Hindi iyan lugar na kilala ng Loomra OS. Mag-type ng folder o file tulad ng ~/Documents, o web address.</translation>
         </message>
         <message>
             <source>make a file</source>

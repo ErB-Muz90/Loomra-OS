@@ -1,7 +1,7 @@
 // Puts the input indicator on a taskbar made before it existed, just before
 // Wi-Fi, sound and battery (quick settings), where Windows 11 has it. It
 // takes no room until it is turned on in Settings and there is more than
-// one keyboard. New accounts get it from the Wild OS layout; a taskbar that
+// one keyboard. New accounts get it from the Loomra OS layout; a taskbar that
 // has it already, or has no quick settings (the copies on other displays),
 // is left alone. taskbar-items runs this once per account, on a running
 // shell.

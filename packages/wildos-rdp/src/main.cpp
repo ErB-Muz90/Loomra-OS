@@ -120,8 +120,8 @@ double askedScale(const QList<QByteArray> &args)
     return 0;
 }
 
-// Wild OS's language for this account, from /usr/share/wildos/translations
-// as every Wild OS package installs them.
+// Loomra OS's language for this account, from /usr/share/wildos/translations
+// as every Loomra OS package installs them.
 void loadTranslations(QCoreApplication &app)
 {
     const QLocale locale;

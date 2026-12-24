@@ -29,7 +29,7 @@
 #   secureboot=on|off|unsupported
 #                            "unsupported" on BIOS machines and UEFI firmware
 #                            without Secure Boot, where it cannot be turned on.
-#   firewall=on|off          The firewall Wild OS loads at start-up
+#   firewall=on|off          The firewall Loomra OS loads at start-up
 #                            (wildos-protection.service, settings-protection)
 #                            is in place: it turns away connections nothing
 #                            on this computer asked for. Printed only where
@@ -43,7 +43,7 @@
 #                            shown to people; for diagnostics and Settings.
 #   compat32=on|off          32-bit programs can run: "Steam and 32-bit apps"
 #                            is on in Settings and the computer has restarted
-#                            since. Off is how Wild OS ships.
+#                            since. Off is how Loomra OS ships.
 #   ignored=a,b              Warnings this person chose to ignore (see below).
 #
 # Some warnings describe a choice a person can reasonably make and live with:

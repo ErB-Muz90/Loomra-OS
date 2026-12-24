@@ -1,10 +1,10 @@
 {
     "metadata": {
-        "name": "Wild OS Light",
+        "name": "Loomra OS Light",
         "revision": 1,
         "license": "MIT",
         "copyright": [
-            "SPDX-FileCopyrightText: 2026 Wild OS"
+            "SPDX-FileCopyrightText: 2026 Loomra OS"
         ]
     },
     "text-styles": {

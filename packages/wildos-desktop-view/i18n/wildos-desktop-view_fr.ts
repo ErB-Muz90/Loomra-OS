@@ -115,8 +115,8 @@
             <translation>Exécuter %1 ?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Ce raccourci lance un programme qui n'est fourni ni par Wild OS ni par le Store. Ne l'exécutez que si vous savez d'où il vient.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Ce raccourci lance un programme qui n'est fourni ni par Loomra OS ni par le Store. Ne l'exécutez que si vous savez d'où il vient.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 est conçu pour un autre type de processeur et ne peut pas fonctionner sur ce PC. Téléchargez plutôt la version marquée x86_64 ou amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Ce programme n'est fourni ni par Wild OS ni par le Store, et rien ne l'a vérifié. Il peut ouvrir et modifier tous vos fichiers. Ne l'exécutez que si vous faites confiance à sa provenance.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Ce programme n'est fourni ni par Loomra OS ni par le Store, et rien ne l'a vérifié. Il peut ouvrir et modifier tous vos fichiers. Ne l'exécutez que si vous faites confiance à sa provenance.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>créer un dossier</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS n'a pas pu ouvrir cet élément.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS n'a pas pu ouvrir cet élément.</translation>
         </message>
     </context>
     <context>
@@ -618,12 +618,12 @@
             <translation>Indiquez vers où le raccourci doit mener.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ne trouve pas « %1 ». Vérifiez l'orthographe et réessayez.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ne trouve pas « %1 ». Vérifiez l'orthographe et réessayez.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS ne connaît pas cet emplacement. Tapez un dossier ou un fichier, comme ~/Documents, ou une adresse web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS ne connaît pas cet emplacement. Tapez un dossier ou un fichier, comme ~/Documents, ou une adresse web.</translation>
         </message>
         <message>
             <source>make a file</source>

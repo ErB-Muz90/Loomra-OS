@@ -1,7 +1,7 @@
 Source: wildos-link
 Section: net
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13), cmake, qt6-base-dev, qtkeychain-qt6-dev, libssl-dev (>= 3), libopus-dev, pkgconf, libkf6purpose-dev, libkf6coreaddons-dev, libkf6kio-dev
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -12,9 +12,9 @@ Depends: ${shlibs:Depends}, ${misc:Depends},
 # The engine behind Mirrored folders, run by the service and never shown.
  syncthing
 Recommends: pipewire-bin
-Description: Wild OS linked devices
- The service that links a Wild OS PC with a phone running Wild OS Mobile,
- or with another Wild OS PC, straight between the two with no server or
+Description: Loomra OS linked devices
+ The service that links a Loomra OS PC with a phone running Loomra OS Mobile,
+ or with another Loomra OS PC, straight between the two with no server or
  account in the middle. Devices pair once, over Bluetooth, a USB cable or
  the local network, by comparing a six digit code on both screens; after
  that they talk over TLS 1.3 on the local network, each side trusting only
@@ -26,7 +26,7 @@ Description: Wild OS linked devices
  switched off.
  .
  It runs only while something asks for it or a device is paired. Other
- parts of Wild OS reach it through the org.wildos.Link D-Bus interface.
+ parts of Loomra OS reach it through the org.wildos.Link D-Bus interface.
  .
  wildos-link-peer, a stand-in phone or PC for the command line, is
  included for testing.

@@ -104,8 +104,8 @@
             <translation>في انتظار تسجيل دخولك</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>تذكر صفحة Google اسم Evolution: وهو محرك البريد الذي بُني عليه بريد Wild OS. يطلب البريد الوصول إلى بريدك وتقويمك، ويمكنك سحب هذا الوصول من حساب Google.</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>تذكر صفحة Google اسم Evolution: وهو محرك البريد الذي بُني عليه بريد Loomra OS. يطلب البريد الوصول إلى بريدك وتقويمك، ويمكنك سحب هذا الوصول من حساب Google.</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>فتحنا صفحة تسجيل الدخول الخاصة بـ Microsoft في متصفحك. سجّل الدخول هناك واسمح بالوصول، ثم عد إلى هنا.</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>يطلب البريد الوصول إلى بريدك وتقاويمك وجهات اتصالك ومهامك. لا يرى Wild OS كلمة مرورك أبدًا، ويمكنك سحب وصول البريد من حساب Microsoft.</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>يطلب البريد الوصول إلى بريدك وتقاويمك وجهات اتصالك ومهامك. لا يرى Loomra OS كلمة مرورك أبدًا، ويمكنك سحب وصول البريد من حساب Microsoft.</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>لم نتمكن من معرفة ذلك من %1، لذا اختر واحدًا. العناوين التي نتعرف عليها تتخطى هذه الخطوة وتنتقل مباشرة إلى تسجيل الدخول.</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>تسجّل الدخول على صفحة مزوّدك نفسه في نافذة آمنة، لذا لا يرى Wild OS كلمة مرورك أبدًا. يمكنك إزالة الوصول في أي وقت.</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>تسجّل الدخول على صفحة مزوّدك نفسه في نافذة آمنة، لذا لا يرى Loomra OS كلمة مرورك أبدًا. يمكنك إزالة الوصول في أي وقت.</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>فتحنا صفحة تسجيل الدخول الخاصة بـ Google في متصفحك. سجّل الدخول هناك واسمح بالوصول إلى تقويماتك وجهات اتصالك، ثم عد إلى هنا.</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>عنوان Google الخاص بك. تُفتح صفحة Google نفسها في متصفحك لتسجيل الدخول؛ ولا يرى Wild OS كلمة مرورك أبدًا.</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>عنوان Google الخاص بك. تُفتح صفحة Google نفسها في متصفحك لتسجيل الدخول؛ ولا يرى Loomra OS كلمة مرورك أبدًا.</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2432,8 +2432,8 @@
             <translation>تعذر على البريد بدء هذا الحساب. أغلق البريد وافتحه مرة أخرى.</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>يحتاج بريد Wild OS إلى كلمة مرورك مرة أخرى.</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>يحتاج بريد Loomra OS إلى كلمة مرورك مرة أخرى.</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3057,8 +3057,8 @@
             <translation>تم الحفظ في البريد الصادر. ستُرسل عند عودتك إلى الاتصال.</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>انقل بريدك إلى Wild OS</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>انقل بريدك إلى Loomra OS</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5547,8 +5547,8 @@ was read on %4.</source>
             <translation>توقيعات لكل حساب، وطريقة بدء الرسائل الجديدة</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>نقل البريد وجهات الاتصال والتقويمات إلى Wild OS ومنه</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>نقل البريد وجهات الاتصال والتقويمات إلى Loomra OS ومنه</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5679,12 +5679,12 @@ was read on %4.</source>
             <translation>المظهر</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>يمكن أن يبقى Mail فاتحًا أو داكنًا مهما كان ما يستخدمه Wild OS.</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>يمكن أن يبقى Mail فاتحًا أو داكنًا مهما كان ما يستخدمه Loomra OS.</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>اتباع Wild OS</translation>
+            <source>Follow Loomra OS</source>
+            <translation>اتباع Loomra OS</translation>
         </message>
         <message>
             <source>Light</source>

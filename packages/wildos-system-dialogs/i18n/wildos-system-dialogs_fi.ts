@@ -96,16 +96,16 @@
             <translation>Kosketa suojausavaintasi.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>Wild OS ei voinut tarkistaa salasanoja juuri nyt. Yritä uudelleen valitsemalla Kyllä.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>Loomra OS ei voinut tarkistaa salasanoja juuri nyt. Yritä uudelleen valitsemalla Kyllä.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Tätä pyyntöä ei voi enää hyväksyä salasanasta riippumatta. Valitse Ei ja yritä sitten uudelleen sovelluksessa, joka pyysi sitä.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>Wild OS ei voinut tarkistaa salasanaa, joten sitä ei laskettu vääräksi. Yritä uudelleen.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>Loomra OS ei voinut tarkistaa salasanaa, joten sitä ei laskettu vääräksi. Yritä uudelleen.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Tämä on 32-bittinen sovellus, ja Tiukka ja Maksimi-suojaus pitävät 32-bittiset sovellukset pois käytöstä. Käyttääksesi sitä valitse ensin Normaali suojaus kohdassa Asetukset &gt; Tietosuoja ja suojaus.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>%1 on 32-bittinen sovellus, ja Wild OS pitää ne pois käytöstä turvallisuussyistä. Käyttöön ottaminen sallii sen toiminnan, mutta lisää järjestelmään osan, jossa on ollut vakavia tietoturvavikoja. Se vaatii uudelleenkäynnistyksen.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>%1 on 32-bittinen sovellus, ja Loomra OS pitää ne pois käytöstä turvallisuussyistä. Käyttöön ottaminen sallii sen toiminnan, mutta lisää järjestelmään osan, jossa on ollut vakavia tietoturvavikoja. Se vaatii uudelleenkäynnistyksen.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Tämä on 32-bittinen sovellus, ja Wild OS pitää ne pois käytöstä turvallisuussyistä. Käyttöön ottaminen sallii sen toiminnan, mutta lisää järjestelmään osan, jossa on ollut vakavia tietoturvavikoja. Se vaatii uudelleenkäynnistyksen.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Tämä on 32-bittinen sovellus, ja Loomra OS pitää ne pois käytöstä turvallisuussyistä. Käyttöön ottaminen sallii sen toiminnan, mutta lisää järjestelmään osan, jossa on ollut vakavia tietoturvavikoja. Se vaatii uudelleenkäynnistyksen.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>%1 ei ehkä toimi</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>Wild OS ei löytänyt sille ohjainta.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>Loomra OS ei löytänyt sille ohjainta.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>Kohdetta %1 ei voitu määrittää</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>Wild OS ei voinut ladata ohjainta. Tarkista, että olet verkossa, ja irrota tulostin ja liitä se uudelleen.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>Loomra OS ei voinut ladata ohjainta. Tarkista, että olet verkossa, ja irrota tulostin ja liitä se uudelleen.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Ne alkavat toimia uudelleenkäynnistyksen jälkeen. Avoimia sovelluksia pyydetään ensin tallentamaan.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Huomasimme, että asensit sovelluksen %1. Monet pelit tarvitsevat alla olevat kaksi asiaa, jotka Wild OS pitää tietoturvasyistä pois käytöstä. Niiden ottaminen käyttöön heikentää suojaustasi hieman.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Huomasimme, että asensit sovelluksen %1. Monet pelit tarvitsevat alla olevat kaksi asiaa, jotka Loomra OS pitää tietoturvasyistä pois käytöstä. Niiden ottaminen käyttöön heikentää suojaustasi hieman.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Monet pelit tarvitsevat alla olevat kaksi asiaa, jotka Wild OS pitää tietoturvasyistä pois käytöstä. Niiden ottaminen käyttöön heikentää suojaustasi hieman.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Monet pelit tarvitsevat alla olevat kaksi asiaa, jotka Loomra OS pitää tietoturvasyistä pois käytöstä. Niiden ottaminen käyttöön heikentää suojaustasi hieman.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Sallii Easy Anti-Cheatia käyttävien verkkopelien käynnistymisen. Jotkin vaativat myös toimia tietokoneen laiteohjelmistossa, ja Asetukset näyttää ne.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Näiden ottaminen käyttöön vaatii uudelleenkäynnistyksen. Wild OS kysyy ennen uudelleenkäynnistystä, joten voit ensin viimeistellä keskeneräiset työt.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Näiden ottaminen käyttöön vaatii uudelleenkäynnistyksen. Loomra OS kysyy ennen uudelleenkäynnistystä, joten voit ensin viimeistellä keskeneräiset työt.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Tämän ottaminen käyttöön vaatii uudelleenkäynnistyksen. Wild OS kysyy ennen uudelleenkäynnistystä, joten voit ensin viimeistellä keskeneräiset työt.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Tämän ottaminen käyttöön vaatii uudelleenkäynnistyksen. Loomra OS kysyy ennen uudelleenkäynnistystä, joten voit ensin viimeistellä keskeneräiset työt.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -636,8 +636,8 @@
             <translation>Voit odottaa sen vastaamista tai sulkea sen. Jos suljet sen, tallentamaton työ voi kadota.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>Se toimii toisessa tietokoneessa, joten Wild OS voi vain odottaa sen vastaamista.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>Se toimii toisessa tietokoneessa, joten Loomra OS voi vain odottaa sen vastaamista.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -651,8 +651,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Wild OS -suojaus</translation>
+            <source>Loomra OS security</source>
+            <translation>Loomra OS -suojaus</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -667,8 +667,8 @@
             <translation>Sovellus</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Vahvistettu: osa Wild OS:ää</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Vahvistettu: osa Loomra OS:ää</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -837,16 +837,16 @@
             <translation>Mitään ei voitu ottaa käyttöön. Yritä uudelleen kohdassa Asetukset &gt; Pelaaminen.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>Wild OS käynnistyy uudelleen klo %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>Loomra OS käynnistyy uudelleen klo %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>Päivityksen viimeistelemiseksi valitsemanasi aikana. Tallenna työsi ennen sitä.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>Wild OS käynnistyy uudelleen %1 minuutin kuluttua</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>Loomra OS käynnistyy uudelleen %1 minuutin kuluttua</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -872,12 +872,12 @@
             <translation>Viimeistele päivitys käynnistämällä uudelleen</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS käynnistyy uudelleen 1 sekunnin kuluttua valitsemanasi aikana. Sovelluksesi ja ikkunasi avautuvat uudelleen siinä, mihin ne jätit.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS käynnistyy uudelleen 1 sekunnin kuluttua valitsemanasi aikana. Sovelluksesi ja ikkunasi avautuvat uudelleen siinä, mihin ne jätit.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>Wild OS käynnistyy uudelleen %1 sekunnin kuluttua valitsemanasi aikana. Sovelluksesi ja ikkunasi avautuvat uudelleen siinä, mihin ne jätit.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>Loomra OS käynnistyy uudelleen %1 sekunnin kuluttua valitsemanasi aikana. Sovelluksesi ja ikkunasi avautuvat uudelleen siinä, mihin ne jätit.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -924,12 +924,12 @@
             <translation>Käynnistä uudelleen nyt</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS käynnistyy uudelleen 1 sekunnin kuluttua, koska kukaan ei käytä tietokonetta. Sovellukset, joissa on tallentamatonta työtä, pyytävät ensin tallentamaan sen.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS käynnistyy uudelleen 1 sekunnin kuluttua, koska kukaan ei käytä tietokonetta. Sovellukset, joissa on tallentamatonta työtä, pyytävät ensin tallentamaan sen.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>Wild OS käynnistyy uudelleen %1 sekunnin kuluttua, koska kukaan ei käytä tietokonetta. Sovellukset, joissa on tallentamatonta työtä, pyytävät ensin tallentamaan sen.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>Loomra OS käynnistyy uudelleen %1 sekunnin kuluttua, koska kukaan ei käytä tietokonetta. Sovellukset, joissa on tallentamatonta työtä, pyytävät ensin tallentamaan sen.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1079,20 +1079,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>Pyyntö ei ole osa Wild OS:ää.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>Pyyntö ei ole osa Loomra OS:ää.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>Ohjelma ei ole osa Wild OS:ää.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>Ohjelma ei ole osa Loomra OS:ää.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>Sovellus ei ole osa Wild OS:ää.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>Sovellus ei ole osa Loomra OS:ää.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>Komentosarja ei ole osa Wild OS:ää.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>Komentosarja ei ole osa Loomra OS:ää.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1111,36 +1111,36 @@
             <translation>Komentosarjaa muutettiin asennuksen jälkeen.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>Pyyntö tulee Wild OS:n ulkopuolelta.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>Pyyntö tulee Loomra OS:n ulkopuolelta.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>Ohjelma tulee Wild OS:n ulkopuolelta.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>Ohjelma tulee Loomra OS:n ulkopuolelta.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>Sovellus tulee Wild OS:n ulkopuolelta.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>Sovellus tulee Loomra OS:n ulkopuolelta.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>Komentosarja tulee Wild OS:n ulkopuolelta.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>Komentosarja tulee Loomra OS:n ulkopuolelta.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>Pyyntö tulee lähteestä %1, ei Wild OS:ltä.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>Pyyntö tulee lähteestä %1, ei Loomra OS:ltä.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>Ohjelma tulee lähteestä %1, ei Wild OS:ltä.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>Ohjelma tulee lähteestä %1, ei Loomra OS:ltä.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>Sovellus tulee lähteestä %1, ei Wild OS:ltä.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>Sovellus tulee lähteestä %1, ei Loomra OS:ltä.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>Komentosarja tulee lähteestä %1, ei Wild OS:ltä.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>Komentosarja tulee lähteestä %1, ei Loomra OS:ltä.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1159,12 +1159,12 @@
             <translation>Haluaa peruuttaa uudelleenkäynnistystä odottavat päivitykset.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>Haluaa päivittää Wild OS:n, kun tietokone seuraavan kerran käynnistyy uudelleen.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>Haluaa päivittää Loomra OS:n, kun tietokone seuraavan kerran käynnistyy uudelleen.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>Haluaa päivittää Wild OS:n uuteen versioon.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>Haluaa päivittää Loomra OS:n uuteen versioon.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1575,8 +1575,8 @@
             <translation>Windows-sovellukset</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>Haluaa sallia USB-laitteen, jonka Wild OS esti, kunnes irrotat sen.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>Haluaa sallia USB-laitteen, jonka Loomra OS esti, kunnes irrotat sen.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1599,8 +1599,8 @@
             <translation>Haluaa muuttaa, miten tämä tietokone tarkistaa päivitykset.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Haluaa muuttaa, miten Wild OS asentaa päivityksiä.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Haluaa muuttaa, miten Loomra OS asentaa päivityksiä.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1639,16 +1639,16 @@
             <translation>%1, vaikka sovellus pyysi pidättämään sitä.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>Wild OS ei tunnista tätä pyyntöä.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>Loomra OS ei tunnista tätä pyyntöä.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>Sovellus asennettiin ulkopuolisesta sovelluslähteestä.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Se asentaa paketin tiedostosta Wild OS:n ulkopuolelta, eikä mikään ole tarkistanut sitä.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Se asentaa paketin tiedostosta Loomra OS:n ulkopuolelta, eikä mikään ole tarkistanut sitä.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1674,8 +1674,8 @@
             <translation>Toimii Windows-tilassa</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>Windows-sovellukset käyttävät samaa kameraa, mikrofonia ja kaiuttimia kuin muu Wild OS. Kameran vieressä oleva valo ja ilmaisinalueen kuvake näyttävät, kun ne ovat käytössä.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>Windows-sovellukset käyttävät samaa kameraa, mikrofonia ja kaiuttimia kuin muu Loomra OS. Kameran vieressä oleva valo ja ilmaisinalueen kuvake näyttävät, kun ne ovat käytössä.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1768,12 +1768,12 @@
             <translation>Windowsin sammuttaminen sulkee ne, ja tallentamattomat muutokset menetetään. Tallenna työsi niissä ensin tai tallenna Windows-tila levylle, jolloin kaikki säilyy sellaisenaan.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>Mitään ei menetetä. Wild OS voi säilyttää ne täsmälleen sellaisina kuin ne ovat, tallentamattomat muutokset mukaan lukien, ja avata ne uudelleen, kun kirjaudut seuraavan kerran sisään.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>Mitään ei menetetä. Loomra OS voi säilyttää ne täsmälleen sellaisina kuin ne ovat, tallentamattomat muutokset mukaan lukien, ja avata ne uudelleen, kun kirjaudut seuraavan kerran sisään.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>Mitään ei menetetä. Wild OS voi säilyttää ne täsmälleen sellaisina kuin ne ovat, tallentamattomat muutokset mukaan lukien, ja avata ne uudelleen, kun seuraavan kerran käynnistät tietokoneen.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>Mitään ei menetetä. Loomra OS voi säilyttää ne täsmälleen sellaisina kuin ne ovat, tallentamattomat muutokset mukaan lukien, ja avata ne uudelleen, kun seuraavan kerran käynnistät tietokoneen.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1792,12 +1792,12 @@
             <translation>Avoin</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Jos et valitse, Wild OS säilyttää työsi 1 sekunnin kuluttua.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Jos et valitse, Loomra OS säilyttää työsi 1 sekunnin kuluttua.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Jos et valitse, Wild OS säilyttää työsi %1 sekunnin kuluttua.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Jos et valitse, Loomra OS säilyttää työsi %1 sekunnin kuluttua.</translation>
         </message>
         <message>
             <source>Go back</source>

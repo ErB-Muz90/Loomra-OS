@@ -68,8 +68,8 @@
             <translation>장치 사양</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Wild OS 사양</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Loomra OS 사양</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>버전 %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Wild OS는 무료 오픈 소스입니다. 라이선스 조건에 따라 자유롭게 사용, 공유, 수정할 수 있습니다.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Loomra OS는 무료 오픈 소스입니다. 라이선스 조건에 따라 자유롭게 사용, 공유, 수정할 수 있습니다.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>도움말 보기</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>help.wildos.io의 Wild OS 사용 및 문제 해결 가이드</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>help.wildos.io의 Loomra OS 사용 및 문제 해결 가이드</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>무엇이 잘못되었는지 알려 주시면 고칠 수 있습니다</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Wild OS 웹사이트</translation>
+            <source>Loomra OS website</source>
+            <translation>Loomra OS 웹사이트</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Wild OS에서 포인터를 저장할 수 없습니다. 디스크에 공간이 남아 있는지 확인하세요.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Loomra OS에서 포인터를 저장할 수 없습니다. 디스크에 공간이 남아 있는지 확인하세요.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Wild OS에서 사용할 수 있는 포인터 파일이 아닙니다.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Loomra OS에서 사용할 수 있는 포인터 파일이 아닙니다.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>유리 위 텍스트 강조</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>작업 표시줄, 시작, 플라이아웃, Wild OS 앱에 불투명한 배경과 더 밝은 텍스트를 사용합니다</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>작업 표시줄, 시작, 플라이아웃, Loomra OS 앱에 불투명한 배경과 더 밝은 텍스트를 사용합니다</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>고급 보호를 재설정하시겠습니까?</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>이 페이지의 모든 항목이 Wild OS 기본값으로 돌아가고 여기에서 변경한 내용은 사라집니다. 엄격 및 최대 보호에서는 해당 옵션이 다시 켜집니다.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>이 페이지의 모든 항목이 Loomra OS 기본값으로 돌아가고 여기에서 변경한 내용은 사라집니다. 엄격 및 최대 보호에서는 해당 옵션이 다시 켜집니다.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>PC가 다시 시작되지 않았습니다</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Wild OS가 레거시 BIOS 모드로 설치되어 보안 부팅이 없습니다. PC 자체는 지원합니다.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Loomra OS가 레거시 BIOS 모드로 설치되어 보안 부팅이 없습니다. PC 자체는 지원합니다.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>이 프로세서는 IOMMU가 나오기 전에 만들어졌습니다. 더 새로운 프로세서에만 있습니다.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>이 모델은 켜 두면 절전 모드에서 깨어나지 않으므로 Wild OS가 이 PC에서는 꺼 둡니다.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>이 모델은 켜 두면 절전 모드에서 깨어나지 않으므로 Loomra OS가 이 PC에서는 꺼 둡니다.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1497,8 +1497,8 @@
             <translation>이 PC에서는 Easy Anti-Cheat 게임을 실행할 수 없습니다</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>이 게임을 실행하려면 Wild OS를 다시 설치해야 합니다</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>이 게임을 실행하려면 Loomra OS를 다시 설치해야 합니다</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1509,16 +1509,16 @@
             <translation>다섯 가지 검사를 모두 통과했습니다. 더 할 일이 없습니다.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>시작할 때 파란 화면이 나타납니다. Enroll MOK를 선택하고 코드를 입력하세요. 그러면 Wild OS가 평소처럼 시작됩니다.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>시작할 때 파란 화면이 나타납니다. Enroll MOK를 선택하고 코드를 입력하세요. 그러면 Loomra OS가 평소처럼 시작됩니다.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>이 게임에 필요한 하드웨어가 없습니다. 설정으로는 바꿀 수 없습니다.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>PC 자체는 충분합니다. Wild OS가 레거시 BIOS라는 예전 방식으로 설치되었는데, 이 방식에는 보안 부팅이 없습니다.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>PC 자체는 충분합니다. Loomra OS가 레거시 BIOS라는 예전 방식으로 설치되었는데, 이 방식에는 보안 부팅이 없습니다.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1561,20 +1561,20 @@
             <translation>PC 펌웨어 설정에서 부팅 모드를 %1(으)로 설정하고 %2 또는 %3을(를) 끄세요.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>USB 드라이브에서 Wild OS를 다시 설치한 다음 이 페이지로 돌아오세요.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>USB 드라이브에서 Loomra OS를 다시 설치한 다음 이 페이지로 돌아오세요.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Wild OS의 다른 기능에는 필요 없습니다. 이 게임에만 필요합니다.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Loomra OS의 다른 기능에는 필요 없습니다. 이 게임에만 필요합니다.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>백업 열기</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>이것은 Wild OS가 아니라 안티치트의 규칙입니다. 다른 모든 것은 평소처럼 작동하며, 다른 안티치트를 쓰거나 안티치트가 없는 게임도 마찬가지입니다.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>이것은 Loomra OS가 아니라 안티치트의 규칙입니다. 다른 모든 것은 평소처럼 작동하며, 다른 안티치트를 쓰거나 안티치트가 없는 게임도 마찬가지입니다.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1629,16 +1629,16 @@
             <translation>확인</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Wild OS가 다시 확인하고 게임을 시작할 수 있다고 알려 줍니다.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Loomra OS가 다시 확인하고 게임을 시작할 수 있다고 알려 줍니다.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Wild OS는 화면이 계속 작동하도록 순서를 맞춰 진행합니다. 다시 시작은 두 번이며, 매번 이 화면으로 돌아옵니다.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Loomra OS는 화면이 계속 작동하도록 순서를 맞춰 진행합니다. 다시 시작은 두 번이며, 매번 이 화면으로 돌아옵니다.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Wild OS는 화면이 계속 작동하도록 순서를 맞춰 진행합니다. 다시 시작은 한 번이며, 그 후 이 화면으로 돌아옵니다.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Loomra OS는 화면이 계속 작동하도록 순서를 맞춰 진행합니다. 다시 시작은 한 번이며, 그 후 이 화면으로 돌아옵니다.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1669,12 +1669,12 @@
             <translation>파란 화면</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>보안 부팅은 신뢰하는 드라이버만 로드합니다. Wild OS는 이 PC용으로 만든 키로 NVIDIA 드라이버에 서명할 수 있습니다.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>보안 부팅은 신뢰하는 드라이버만 로드합니다. Loomra OS는 이 PC용으로 만든 키로 NVIDIA 드라이버에 서명할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>보안 부팅은 신뢰하는 드라이버만 로드합니다. Wild OS는 이 PC용으로 만든 키로 이 PC에서 빌드한 드라이버에 서명할 수 있습니다.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>보안 부팅은 신뢰하는 드라이버만 로드합니다. Loomra OS는 이 PC용으로 만든 키로 이 PC에서 빌드한 드라이버에 서명할 수 있습니다.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1717,8 +1717,8 @@
             <translation>적어 두거나 사진을 찍어 두세요. 파란 화면에서 입력하는데, 입력할 때 아무것도 표시되지 않습니다.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>한 번만 쓸 수 있습니다. 다시 시작하면 Wild OS가 이 코드를 잊습니다.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>한 번만 쓸 수 있습니다. 다시 시작하면 Loomra OS가 이 코드를 잊습니다.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1753,32 +1753,32 @@
             <translation>코드 %1을(를) 입력하고 Enter 키를 누르세요. 입력할 때 아무것도 표시되지 않습니다.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>%1을(를) 선택하세요. 그러면 Wild OS가 평소처럼 시작됩니다.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>%1을(를) 선택하세요. 그러면 Loomra OS가 평소처럼 시작됩니다.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>화살표 키와 Enter 키를 사용하세요. 이 화면에서는 마우스가 작동하지 않습니다. 먼저 이 페이지를 사진으로 찍어 두세요.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>놓쳐도 아무 문제 없습니다. Wild OS가 평소처럼 시작되고 여기서 다시 시도할 수 있습니다.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>놓쳐도 아무 문제 없습니다. Loomra OS가 평소처럼 시작되고 여기서 다시 시도할 수 있습니다.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>나중에 다시 시작</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>이 PC에는 TPM 2.0 칩이 있지만, Wild OS보다 먼저 나오는 설정 화면인 펌웨어에서 꺼져 있습니다. Wild OS가 바로 그 화면으로 다시 시작할 수 있습니다.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>이 PC에는 TPM 2.0 칩이 있지만, Loomra OS보다 먼저 나오는 설정 화면인 펌웨어에서 꺼져 있습니다. Loomra OS가 바로 그 화면으로 다시 시작할 수 있습니다.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>IOMMU는 Wild OS보다 먼저 나오는 설정 화면인 PC 펌웨어에 있는 스위치입니다. Wild OS가 바로 그 화면으로 다시 시작할 수 있습니다.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>IOMMU는 Loomra OS보다 먼저 나오는 설정 화면인 PC 펌웨어에 있는 스위치입니다. Loomra OS가 바로 그 화면으로 다시 시작할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>보안 부팅은 Wild OS보다 먼저 나오는 설정 화면인 PC 펌웨어에 있는 스위치입니다. Wild OS가 바로 그 화면으로 다시 시작할 수 있습니다.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>보안 부팅은 Loomra OS보다 먼저 나오는 설정 화면인 PC 펌웨어에 있는 스위치입니다. Loomra OS가 바로 그 화면으로 다시 시작할 수 있습니다.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1909,8 +1909,8 @@
             <translation>다시 시작하여 펌웨어 설정 열기</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>이 드라이버들은 서명되지 않았고 Wild OS와 함께 제공된 것도 아닙니다. 이 중 하나라도 로드되어 있으면 Easy Anti-Cheat 게임이 시작되지 않습니다.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>이 드라이버들은 서명되지 않았고 Loomra OS와 함께 제공된 것도 아닙니다. 이 중 하나라도 로드되어 있으면 Easy Anti-Cheat 게임이 시작되지 않습니다.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1941,8 +1941,8 @@
             <translation>제거 방법</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Wild OS는 이 드라이버에 대신 서명할 수 없습니다. 필요 없는 것은 제거하거나, 만든 곳에 서명된 버전을 요청하세요.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Loomra OS는 이 드라이버에 대신 서명할 수 없습니다. 필요 없는 것은 제거하거나, 만든 곳에 서명된 버전을 요청하세요.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1969,8 +1969,8 @@
             <translation>닫기</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>%1 또는 %2가 보이면 그것도 %3(으)로 설정하세요. Wild OS를 시작하는 데 필요합니다.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>%1 또는 %2가 보이면 그것도 %3(으)로 설정하세요. Loomra OS를 시작하는 데 필요합니다.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2005,8 +2005,8 @@
             <translation>설정되었습니다. 완료하려면 PC를 다시 시작하세요.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Wild OS는 프로그램끼리 서로 들여다보지 못하게 하지만 안티치트는 게임을 들여다봐야 합니다. 이 설정은 Debian과 Ubuntu처럼 프로그램이 자신이 시작한 프로그램을 들여다볼 수 있게 합니다.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Loomra OS는 프로그램끼리 서로 들여다보지 못하게 하지만 안티치트는 게임을 들여다봐야 합니다. 이 설정은 Debian과 Ubuntu처럼 프로그램이 자신이 시작한 프로그램을 들여다볼 수 있게 합니다.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2017,12 +2017,12 @@
             <translation>Epic에서 설치되었으며 이를 사용하는 모든 게임에 적용됩니다.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>설치되었지만 내 계정에서 아직 사용할 수 없습니다. Wild OS가 해결할 수 있습니다.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>설치되었지만 내 계정에서 아직 사용할 수 없습니다. Loomra OS가 해결할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>게임은 처음 시작할 때 Epic에서 이것을 설치합니다. 없으면 예기치 않은 오류로 중지됩니다. Wild OS가 지금 설치할 수 있습니다.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>게임은 처음 시작할 때 Epic에서 이것을 설치합니다. 없으면 예기치 않은 오류로 중지됩니다. Loomra OS가 지금 설치할 수 있습니다.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2041,8 +2041,8 @@
             <translation>시작 설정</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>위의 모든 작업이 끝나면 Wild OS가 설정합니다.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>위의 모든 작업이 끝나면 Loomra OS가 설정합니다.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2057,24 +2057,24 @@
             <translation>설정을 완료하려면 PC를 다시 시작하세요.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Wild OS가 이 설정을 대신 변경할 수 있습니다. 다시 시작해야 합니다.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Loomra OS가 이 설정을 대신 변경할 수 있습니다. 다시 시작해야 합니다.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>하나는 Easy Anti-Cheat 자체 서비스이며 Wild OS가 대신 설치할 수 있습니다. 나머지는 아래에 있습니다.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>하나는 Easy Anti-Cheat 자체 서비스이며 Loomra OS가 대신 설치할 수 있습니다. 나머지는 아래에 있습니다.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Easy Anti-Cheat 자체 서비스가 없습니다. Wild OS가 Epic에서 대신 설치할 수 있습니다.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Easy Anti-Cheat 자체 서비스가 없습니다. Loomra OS가 Epic에서 대신 설치할 수 있습니다.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>시작 설정이 완료되었습니다. 완료하려면 PC를 다시 시작하세요.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Wild OS가 시작 설정을 대신 변경할 수 있습니다. 다시 시작해야 합니다.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Loomra OS가 시작 설정을 대신 변경할 수 있습니다. 다시 시작해야 합니다.</translation>
         </message>
     </context>
     <context>
@@ -2767,8 +2767,8 @@
             <translation>Windows 모드가 응답하지 않습니다. PC를 다시 시작한 다음 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Wild OS 버전을 제거하지 못했습니다.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Loomra OS 버전을 제거하지 못했습니다.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3454,16 +3454,16 @@
             <translation>변경된 내용이 없습니다. 이 작업에는 관리자 암호가 필요합니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Wild OS에서 시계를 맞추는 방식을 변경할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Loomra OS에서 시계를 맞추는 방식을 변경할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Wild OS에서 시계를 변경할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Loomra OS에서 시계를 변경할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>Wild OS에서 설정할 수 없는 날짜와 시간입니다.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>Loomra OS에서 설정할 수 없는 날짜와 시간입니다.</translation>
         </message>
     </context>
     <context>
@@ -3625,8 +3625,8 @@
             <translation>시간 자동 설정</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Wild OS는 Tor를 통해 여러 사이트에 물어보아 시계를 맞추므로 어떤 사이트도 내 주소를 볼 수 없습니다</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Loomra OS는 Tor를 통해 여러 사이트에 물어보아 시계를 맞추므로 어떤 사이트도 내 주소를 볼 수 없습니다</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4085,8 +4085,8 @@
             <translation>허용</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Wild OS에 이 리더용 드라이버가 아직 없습니다.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Loomra OS에 이 리더용 드라이버가 아직 없습니다.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4453,8 +4453,8 @@
             <translation>꺼진 이유</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Wild OS에서는 드라이버(%1)를 꺼 둡니다. 거의 필요하지 않고 PC를 공격하는 데 사용된 적이 있기 때문입니다.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Loomra OS에서는 드라이버(%1)를 꺼 둡니다. 거의 필요하지 않고 PC를 공격하는 데 사용된 적이 있기 때문입니다.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4481,12 +4481,12 @@
             <translation>실행 중인 드라이버가 없습니다.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Wild OS에 이 장치용 드라이버가 없어서 화면이 기본 대체 드라이버로 실행됩니다.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Loomra OS에 이 장치용 드라이버가 없어서 화면이 기본 대체 드라이버로 실행됩니다.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Wild OS에 이 장치용 드라이버가 아직 없습니다.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Loomra OS에 이 장치용 드라이버가 아직 없습니다.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4509,8 +4509,8 @@
             <translation>드라이버가 설치되었으며 다시 시작한 후에 시작됩니다.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Linux에는 이 장치용 드라이버가 없습니다. Wild OS에서 Apple의 카메라 전용 소프트웨어와 함께 드라이버를 다운로드할 수 있습니다.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Linux에는 이 장치용 드라이버가 없습니다. Loomra OS에서 Apple의 카메라 전용 소프트웨어와 함께 드라이버를 다운로드할 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -4783,8 +4783,8 @@
             <translation>화면 설정을 사용할 수 없습니다</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Wild OS에서 디스플레이 서비스의 화면 정보를 읽을 수 없습니다.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Loomra OS에서 디스플레이 서비스의 화면 정보를 읽을 수 없습니다.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4937,8 +4937,8 @@
             <translation>스타일</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>카드는 Wild OS의 다른 부분처럼 배경 판 위에 놓이고, 기본 위젯은 배경 화면 위에 바로 놓입니다</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>카드는 Loomra OS의 다른 부분처럼 배경 판 위에 놓이고, 기본 위젯은 배경 화면 위에 바로 놓입니다</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4965,8 +4965,8 @@
             <translation>창이 위젯 앞에서 멈춤</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>수치는 이 PC와 Wild OS 자체 앱에서 가져옵니다. 날씨만 입력한 장소의 예보를 가져오기 위해 온라인에 연결합니다.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>수치는 이 PC와 Loomra OS 자체 앱에서 가져옵니다. 날씨만 입력한 장소의 예보를 가져오기 위해 온라인에 연결합니다.</translation>
         </message>
     </context>
     <context>
@@ -5015,8 +5015,8 @@
             <translation>다시 시작할 때 한 단계 더 필요합니다</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>보안 부팅이 켜져 있어서 Mac에서 카메라 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Wild OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>보안 부팅이 켜져 있어서 Mac에서 카메라 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Loomra OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5108,12 +5108,12 @@
             <translation>다른 프로그램에서 지문 판독기를 사용 중입니다. 잠시 후 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>지문을 제거하려면 Wild OS에서 암호가 필요합니다.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>지문을 제거하려면 Loomra OS에서 암호가 필요합니다.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>지문을 추가하려면 Wild OS에서 암호가 필요합니다.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>지문을 추가하려면 Loomra OS에서 암호가 필요합니다.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5136,8 +5136,8 @@
             <translation>암호가 맞지 않습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Wild OS에서 암호를 확인할 수 없습니다. 다시 시도하세요.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Loomra OS에서 암호를 확인할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5164,16 +5164,16 @@
             <translation>이 설정을 변경하려면 관리자 암호가 필요합니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS에서 변경할 수 없습니다.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS에서 변경할 수 없습니다.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>이 판독기에 Windows Hello의 키가 남아 있어서 Wild OS에서 사용할 수 없습니다. 실수로 판독기가 영구적으로 손상될 수 있으므로 Wild OS는 이 키를 절대 변경하지 않습니다. 이 PC에 Windows가 아직 있다면 키를 가져올 수 있습니다. help.wildos.io/security/fingerprint-dell-xps/ 를 참조하세요. 그때까지는 암호로 로그인하세요.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>이 판독기에 Windows Hello의 키가 남아 있어서 Loomra OS에서 사용할 수 없습니다. 실수로 판독기가 영구적으로 손상될 수 있으므로 Loomra OS는 이 키를 절대 변경하지 않습니다. 이 PC에 Windows가 아직 있다면 키를 가져올 수 있습니다. help.wildos.io/security/fingerprint-dell-xps/ 를 참조하세요. 그때까지는 암호로 로그인하세요.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Wild OS에서 이미 설정된 손가락을 확인할 수 없습니다. 다시 시도하세요.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Loomra OS에서 이미 설정된 손가락을 확인할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5859,8 +5859,8 @@
             <translation>Windows 모드</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>이 PC하고만 통신하며 네트워크와는 통신하지 않습니다. Wild OS에서 관리합니다.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>이 PC하고만 통신하며 네트워크와는 통신하지 않습니다. Loomra OS에서 관리합니다.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5944,8 +5944,8 @@
             <translation>글꼴</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Wild OS 기본값</translation>
+            <source>Loomra OS default</source>
+            <translation>Loomra OS 기본값</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5964,8 +5964,8 @@
             <translation>취소</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Wild OS와 다른 앱의 메뉴, 창, 텍스트가 이 글꼴을 사용합니다. 텍스트 크기는 그대로 유지됩니다.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Loomra OS와 다른 앱의 메뉴, 창, 텍스트가 이 글꼴을 사용합니다. 텍스트 크기는 그대로 유지됩니다.</translation>
         </message>
     </context>
     <context>
@@ -6126,12 +6126,12 @@
             <translation>모든 앱에서 텍스트를 크게 합니다</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Wild OS 기본값으로 초기화</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Loomra OS 기본값으로 초기화</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Wild OS가 디자인된 글꼴인 %1(으)로 돌아갑니다</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Loomra OS가 디자인된 글꼴인 %1(으)로 돌아갑니다</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6575,8 +6575,8 @@
             <translation>디스크의 여유 공간이 10% 미만이면 선택한 항목을 지웁니다. 제거된 항목은 알려 드립니다.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>Wild OS에는 정리할 레지스트리도 조각 모음할 항목도 없습니다. 이 페이지는 공간 확보만을 위한 페이지입니다.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>Loomra OS에는 정리할 레지스트리도 조각 모음할 항목도 없습니다. 이 페이지는 공간 확보만을 위한 페이지입니다.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7158,8 +7158,8 @@
             <translation>이 PC에서 NVIDIA 드라이버가 시작되지 않았습니다</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>이 드라이버로는 바탕 화면이 표시되지 않아서 Wild OS에서 오픈 드라이버로 되돌렸습니다. 당시 PC의 상태는 /var/log/wildos/graphics-driver에 저장되어 있습니다.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>이 드라이버로는 바탕 화면이 표시되지 않아서 Loomra OS에서 오픈 드라이버로 되돌렸습니다. 당시 PC의 상태는 /var/log/wildos/graphics-driver에 저장되어 있습니다.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7182,8 +7182,8 @@
             <translation>오픈 드라이버(기본 제공)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Wild OS에 포함되어 있으며 모든 NVIDIA 카드에서 작동합니다. 일상적인 사용에는 충분하지만 게임과 3D에서는 느립니다.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Loomra OS에 포함되어 있으며 모든 NVIDIA 카드에서 작동합니다. 일상적인 사용에는 충분하지만 게임과 3D에서는 느립니다.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7194,20 +7194,20 @@
             <translation>다시 시작할 때 한 단계 더 필요합니다</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>보안 부팅이 켜져 있어서 PC에서 NVIDIA 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Wild OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>보안 부팅이 켜져 있어서 PC에서 NVIDIA 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Loomra OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>입력해도 화면에는 아무것도 표시되지 않습니다. 파란 화면을 놓치면 키를 등록할 때까지 Wild OS가 기본 그래픽으로 시작됩니다. 새 코드를 받으려면 여기에서 다시 설치하세요.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>입력해도 화면에는 아무것도 표시되지 않습니다. 파란 화면을 놓치면 키를 등록할 때까지 Loomra OS가 기본 그래픽으로 시작됩니다. 새 코드를 받으려면 여기에서 다시 설치하세요.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>다시 시작하여 완료</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>지금 다시 시작하세요. 그렇지 않으면 앱이 열리지 않을 수 있습니다. NVIDIA 드라이버로 바탕 화면이 표시되지 않으면 PC를 켜 두세요. Wild OS에서 오픈 드라이버로 되돌리고 몇 분 안에 자동으로 다시 시작합니다.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>지금 다시 시작하세요. 그렇지 않으면 앱이 열리지 않을 수 있습니다. NVIDIA 드라이버로 바탕 화면이 표시되지 않으면 PC를 켜 두세요. Loomra OS에서 오픈 드라이버로 되돌리고 몇 분 안에 자동으로 다시 시작합니다.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7286,16 +7286,16 @@
             <translation>추천</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>현재 설치되어 있습니다. Debian에서 제공하는 버전 550이며, 이 카드에는 Wild OS에서 더 이상 제공하지 않습니다. 오류가 더 많고 특히 VSync에서 두드러집니다. VSync를 끄면 게임에서 깜박임이나 화면 찢어짐이 생길 수 있고, Minecraft Java Edition처럼 Xwayland로 실행되는 게임은 전체 화면에서 충돌할 수 있습니다. 위의 NVIDIA 자체 빌드로 해결됩니다.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>현재 설치되어 있습니다. Debian에서 제공하는 버전 550이며, 이 카드에는 Loomra OS에서 더 이상 제공하지 않습니다. 오류가 더 많고 특히 VSync에서 두드러집니다. VSync를 끄면 게임에서 깜박임이나 화면 찢어짐이 생길 수 있고, Minecraft Java Edition처럼 Xwayland로 실행되는 게임은 전체 화면에서 충돌할 수 있습니다. 위의 NVIDIA 자체 빌드로 해결됩니다.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>오픈 드라이버보다 게임과 3D에서 더 빠릅니다. Debian에서 제공하는 버전 550이며, 이 카드에 제공되는 유일한 NVIDIA 드라이버입니다. NVIDIA 자체 빌드보다 오류가 많고 특히 VSync에서 두드러집니다. VSync를 끄면 게임에서 깜박임이나 화면 찢어짐이 생길 수 있고, Minecraft Java Edition처럼 Xwayland로 실행되는 게임은 전체 화면에서 충돌할 수 있습니다. 게임 설정에서 VSync를 켜면 대부분 피할 수 있습니다.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Wild OS에서 제공하는 어떤 버전도 이 카드를 지원하지 않아 사용할 수 없습니다.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Loomra OS에서 제공하는 어떤 버전도 이 카드를 지원하지 않아 사용할 수 없습니다.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7310,15 +7310,15 @@
             <translation>Debian의 NVIDIA 드라이버 설치</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>NVIDIA에서 직접 제공하는 드라이버입니다. 아래에서 버전을 선택하세요. 이 카드를 지원하는 버전만 표시됩니다. 같은 버전 안의 업데이트는 Wild OS 업데이트와 함께 제공됩니다.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>NVIDIA에서 직접 제공하는 드라이버입니다. 아래에서 버전을 선택하세요. 이 카드를 지원하는 버전만 표시됩니다. 같은 버전 안의 업데이트는 Loomra OS 업데이트와 함께 제공됩니다.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>기록을 보관하는 Wild OS 구성 요소가 설치되어 있지 않습니다.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>기록을 보관하는 Loomra OS 구성 요소가 설치되어 있지 않습니다.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7337,8 +7337,8 @@
             <translation>%1을(를) 지금은 읽을 수 없습니다.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>이 목록을 보관하는 Wild OS 구성 요소가 응답하지 않았습니다.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>이 목록을 보관하는 Loomra OS 구성 요소가 응답하지 않았습니다.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7352,8 +7352,8 @@
             <translation>발생한 일</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS가 한 일</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS가 한 일</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7463,8 +7463,8 @@
             <translation>카메라 및 마이크</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Wild OS 기록: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Loomra OS 기록: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7714,8 +7714,8 @@
             <translation>계속 발생하지 않으면 할 일이 없습니다. 계속 발생하면 문제를 해결할 수 있도록 보고서를 보내세요.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>Wild OS의 일부가 예기치 않게 중지되었습니다</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>Loomra OS의 일부가 예기치 않게 중지되었습니다</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8154,12 +8154,12 @@
             <translation>복원 지점을 저장했습니다</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Wild OS를 이 시점으로 되돌릴 수 있습니다.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Loomra OS를 이 시점으로 되돌릴 수 있습니다.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>%1에 Wild OS 자체 파일의 사본을 저장했으므로 이 PC를 그때의 상태로 되돌릴 수 있습니다.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>%1에 Loomra OS 자체 파일의 사본을 저장했으므로 이 PC를 그때의 상태로 되돌릴 수 있습니다.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8258,8 +8258,8 @@
             <translation>%2의 %1.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>%1에 디스크의 여유 공간이 10% 미만이어서 Wild OS에서 공간 확보에서 선택한 항목을 지웠습니다.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>%1에 디스크의 여유 공간이 10% 미만이어서 Loomra OS에서 공간 확보에서 선택한 항목을 지웠습니다.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8468,8 +8468,8 @@
             <translation>시작되었습니다.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>암호로 디스크 잠금을 해제하고 Wild OS를 시작했습니다.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>암호로 디스크 잠금을 해제하고 Loomra OS를 시작했습니다.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8496,8 +8496,8 @@
             <translation>로그인한 사용자</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>Wild OS 또는 관리자에 의해</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>Loomra OS 또는 관리자에 의해</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8560,16 +8560,16 @@
             <translation>전원이 끊겼거나 응답하지 않게 되었습니다.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS가 마지막으로 기록한 것은 %1입니다. 그 후 절전 상태에서 종료하지 않고 중지되었습니다. 배터리가 방전되었거나 전원이 끊겼거나 전원 단추를 길게 눌렀거나 응답하지 않게 되었을 수 있습니다.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS가 마지막으로 기록한 것은 %1입니다. 그 후 절전 상태에서 종료하지 않고 중지되었습니다. 배터리가 방전되었거나 전원이 끊겼거나 전원 단추를 길게 눌렀거나 응답하지 않게 되었을 수 있습니다.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS가 마지막으로 기록한 것은 %1입니다. 그 후 %2부터 덮개를 닫은 상태에서 종료하지 않고 중지되었습니다. 배터리가 방전되었거나 전원이 끊겼거나 전원 단추를 길게 눌렀거나 응답하지 않게 되었을 수 있습니다.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS가 마지막으로 기록한 것은 %1입니다. 그 후 %2부터 덮개를 닫은 상태에서 종료하지 않고 중지되었습니다. 배터리가 방전되었거나 전원이 끊겼거나 전원 단추를 길게 눌렀거나 응답하지 않게 되었을 수 있습니다.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Wild OS가 마지막으로 기록한 것은 %1입니다. 그 후 종료하지 않고 중지되었습니다. 배터리가 방전되었거나 전원이 끊겼거나 전원 단추를 길게 눌렀거나 응답하지 않게 되었을 수 있습니다.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Loomra OS가 마지막으로 기록한 것은 %1입니다. 그 후 종료하지 않고 중지되었습니다. 배터리가 방전되었거나 전원이 끊겼거나 전원 단추를 길게 눌렀거나 응답하지 않게 되었을 수 있습니다.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8596,8 +8596,8 @@
             <translation>누군가</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>Wild OS가 요청했을 때</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>Loomra OS가 요청했을 때</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8720,8 +8720,8 @@
             <translation>이유가 기록되지 않았습니다.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>%1에서 작업하는 동안 Wild OS에 하지 말아 달라고 요청했습니다.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>%1에서 작업하는 동안 Loomra OS에 하지 말아 달라고 요청했습니다.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8740,8 +8740,8 @@
             <translation>다른 화면이 연결되었고 그 경우 덮개를 닫아도 아무 작업도 하지 않도록 설정되어 있습니다.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>덮개를 닫으면 시스템 종료로 설정되어 있어서 Wild OS가 로그아웃을 시작했습니다. 열려 있던 앱이 보통 작업을 저장할지 물어보며 지연시켰는데 덮개가 닫혀 있어서 아무도 답할 수 없었습니다. 앱이 물어보면 시스템 종료가 취소되므로 다른 방법으로 종료할 때까지 PC가 켜져 있습니다.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>덮개를 닫으면 시스템 종료로 설정되어 있어서 Loomra OS가 로그아웃을 시작했습니다. 열려 있던 앱이 보통 작업을 저장할지 물어보며 지연시켰는데 덮개가 닫혀 있어서 아무도 답할 수 없었습니다. 앱이 물어보면 시스템 종료가 취소되므로 다른 방법으로 종료할 때까지 PC가 켜져 있습니다.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9114,8 +9114,8 @@
             <translation>%2에 %1.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>Wild OS에 의해.</translation>
+            <source>By Loomra OS.</source>
+            <translation>Loomra OS에 의해.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9142,20 +9142,20 @@
             <translation>복원 지점 %1(으)로 되돌리기가 %2에 설정되었으며 다음 시작 때 실행됩니다.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Wild OS 자체 파일이 시작 복구에서 %3에 복원 지점 %1(%2)(으)로 되돌아갔습니다.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Loomra OS 자체 파일이 시작 복구에서 %3에 복원 지점 %1(%2)(으)로 되돌아갔습니다.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Wild OS 자체 파일이 %3에 복원 지점 %1(%2)(으)로 되돌아갔습니다.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Loomra OS 자체 파일이 %3에 복원 지점 %1(%2)(으)로 되돌아갔습니다.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Wild OS 자체 파일이 시작 복구에서 %2에 복원 지점 %1(으)로 되돌아갔습니다.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Loomra OS 자체 파일이 시작 복구에서 %2에 복원 지점 %1(으)로 되돌아갔습니다.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Wild OS 자체 파일이 %2에 복원 지점 %1(으)로 되돌아갔습니다.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Loomra OS 자체 파일이 %2에 복원 지점 %1(으)로 되돌아갔습니다.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9194,24 +9194,24 @@
             <translation>되돌리려면 시스템 &gt; 복구에서 "이전 버전으로 되돌리기 전"으로 되돌리세요.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Wild OS를 초기화했습니다</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Loomra OS를 초기화했습니다</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>파일을 유지합니다. 복원 지점을 먼저 저장했습니다.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Wild OS 초기화가 시작 복구에서 %1에 파일을 유지한 채 시작되었습니다.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Loomra OS 초기화가 시작 복구에서 %1에 파일을 유지한 채 시작되었습니다.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>복원 지점을 저장한 다음 Wild OS 자체 파일을 이 PC에 보관된 사본으로 되돌렸습니다. 파일과 계정은 유지되었습니다.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>복원 지점을 저장한 다음 Loomra OS 자체 파일을 이 PC에 보관된 사본으로 되돌렸습니다. 파일과 계정은 유지되었습니다.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>필요한 앱은 Store에서 다시 설치하세요. 문제가 있으면 시스템 &gt; 복구에서 "Wild OS 초기화 전"으로 되돌리세요.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>필요한 앱은 Store에서 다시 설치하세요. 문제가 있으면 시스템 &gt; 복구에서 "Loomra OS 초기화 전"으로 되돌리세요.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9234,8 +9234,8 @@
             <translation>발생한 일</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Wild OS가 한 일</translation>
+            <source>What Loomra OS did</source>
+            <translation>Loomra OS가 한 일</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9686,8 +9686,8 @@
             <translation>최근에 설치하거나 업데이트함</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>%1은(는) Wild OS의 일부이므로 제거할 수 없습니다.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>%1은(는) Loomra OS의 일부이므로 제거할 수 없습니다.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9750,8 +9750,8 @@
             <translation>설치된 앱</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Wild OS의 일부</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Loomra OS의 일부</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9798,8 +9798,8 @@
             <translation>Flathub 버전, 이 PC의 모든 사용자용으로 설치됨</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Wild OS 버전</translation>
+            <source>The Loomra OS version</source>
+            <translation>Loomra OS 버전</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9820,12 +9820,12 @@
             <translation>이 설정을 사용할 수 없습니다</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Wild OS에서 열 수 없습니다. 설정을 다시 시작하면 해결될 수 있습니다.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Loomra OS에서 열 수 없습니다. 설정을 다시 시작하면 해결될 수 있습니다.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>이 설정을 제공하는 Wild OS 구성 요소가 이 PC에 설치되어 있지 않습니다.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>이 설정을 제공하는 Loomra OS 구성 요소가 이 PC에 설치되어 있지 않습니다.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10281,8 +10281,8 @@
             <translation>1분 정도 걸립니다.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS가 입력 방법을 한 번만 다운로드하며, 그 후에는 Windows 키 + Space로 전환할 수 있습니다.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS가 입력 방법을 한 번만 다운로드하며, 그 후에는 Windows 키 + Space로 전환할 수 있습니다.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10821,8 +10821,8 @@
             <translation>먼저 다른 PC를 연결하세요</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>미러링된 폴더는 연결된 장치에서 연결한 Wild OS PC 간에 작동합니다. 연결된 PC가 같은 네트워크에 있으면 여기에 표시됩니다.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>미러링된 폴더는 연결된 장치에서 연결한 Loomra OS PC 간에 작동합니다. 연결된 PC가 같은 네트워크에 있으면 여기에 표시됩니다.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11838,8 +11838,8 @@
             <translation>암호를 입력하지 않았습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Wild OS에서 변경할 수 없습니다. 다시 시도하세요.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Loomra OS에서 변경할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11866,8 +11866,8 @@
             <translation>VPN을 추가하지 못했습니다</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Wild OS에서 세부 정보를 기록할 수 없습니다. 다시 시도하세요.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Loomra OS에서 세부 정보를 기록할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12331,8 +12331,8 @@
             <translation>추가한 사용자가 여기와 로그인 화면에 표시됩니다.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>표준 사용자이므로 다른 계정을 변경하기 전에 Wild OS에서 관리자 암호를 요청합니다.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>표준 사용자이므로 다른 계정을 변경하기 전에 Loomra OS에서 관리자 암호를 요청합니다.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12426,8 +12426,8 @@
             <translation>이 페이지를 열 수 없습니다</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>이 페이지에 필요한 항목이 없거나 손상되었습니다. Wild OS를 업데이트하면 대개 해결됩니다. 해결되지 않으면 어떤 작업을 하고 있었는지 알려 주세요.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>이 페이지에 필요한 항목이 없거나 손상되었습니다. Loomra OS를 업데이트하면 대개 해결됩니다. 해결되지 않으면 어떤 작업을 하고 있었는지 알려 주세요.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12489,8 +12489,8 @@
             <translation>알림</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>앱과 Wild OS의 알림, 방해 금지</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>앱과 Loomra OS의 알림, 방해 금지</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12509,8 +12509,8 @@
             <translation>공간 확보</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Wild OS와 앱에서 더 이상 필요하지 않은 항목 지우기</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Loomra OS와 앱에서 더 이상 필요하지 않은 항목 지우기</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13216,8 +13216,8 @@
             <translation>근처 PC</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>이 네트워크의 다른 Wild OS PC에서 설정 &gt; 연결된 장치를 열고 장치 연결을 선택하세요. 그러면 여기에 표시됩니다. 두 PC 모두 네트워크가 홈으로 설정되어 있어야 합니다.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>이 네트워크의 다른 Loomra OS PC에서 설정 &gt; 연결된 장치를 열고 장치 연결을 선택하세요. 그러면 여기에 표시됩니다. 두 PC 모두 네트워크가 홈으로 설정되어 있어야 합니다.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13553,8 +13553,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13673,12 +13673,12 @@
             <translation>휴대폰이나 다른 PC 연결</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>휴대폰의 알림, 문자, 전화를 여기에서 확인하고, 클립보드와 파일을 공유하고, 핫스팟으로 사용하세요. 다른 Wild OS PC를 연결하면 한쪽에서 복사하고 다른 쪽에서 붙여넣거나 서로 파일을 보낼 수 있습니다. 계정 없이 두 장치 간에 직접 작동합니다.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>휴대폰의 알림, 문자, 전화를 여기에서 확인하고, 클립보드와 파일을 공유하고, 핫스팟으로 사용하세요. 다른 Loomra OS PC를 연결하면 한쪽에서 복사하고 다른 쪽에서 붙여넣거나 서로 파일을 보낼 수 있습니다. 계정 없이 두 장치 간에 직접 작동합니다.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>연결된 장치는 실험적인 기능입니다. 휴대폰에는 Wild OS Mobile이 필요하고, PC는 홈으로 설정된 네트워크에 있어야 합니다.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>연결된 장치는 실험적인 기능입니다. 휴대폰에는 Loomra OS Mobile이 필요하고, PC는 홈으로 설정된 네트워크에 있어야 합니다.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13693,8 +13693,8 @@
             <translation>아래에 표시됨</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13767,12 +13767,12 @@
             <translation>암호가 맞지 않습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Wild OS에서 PIN을 저장할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Loomra OS에서 PIN을 저장할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Wild OS에서 PIN을 제거할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Loomra OS에서 PIN을 제거할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
         </message>
     </context>
     <context>
@@ -13922,8 +13922,8 @@
             <translation>배터리 위험 수준</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>이 수준 아래에서는 배터리가 소진되기 전에 Wild OS에서 조치합니다</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>이 수준 아래에서는 배터리가 소진되기 전에 Loomra OS에서 조치합니다</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14432,12 +14432,12 @@
             <translation>드라이버가 설치되지 않았습니다</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Wild OS에서 다운로드할 수 없습니다. 온라인 상태인지 확인한 다음 다시 시도하세요.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Loomra OS에서 다운로드할 수 없습니다. 온라인 상태인지 확인한 다음 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Wild OS에서 드라이버를 다운로드하지 못했습니다. 온라인 상태인지 확인한 후 다시 시도하세요.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Loomra OS에서 드라이버를 다운로드하지 못했습니다. 온라인 상태인지 확인한 후 다시 시도하세요.</translation>
         </message>
     </context>
     <context>
@@ -14619,16 +14619,16 @@
             <translation>드라이버 받기</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Wild OS에 이 프린터의 드라이버가 아직 없습니다. 인터넷에서 다운로드합니다.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Loomra OS에 이 프린터의 드라이버가 아직 없습니다. 인터넷에서 다운로드합니다.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>드라이버 받기</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>프린터를 추가하면 Wild OS가 이 드라이버를 다운로드합니다</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>프린터를 추가하면 Loomra OS가 이 드라이버를 다운로드합니다</translation>
         </message>
     </context>
     <context>
@@ -15430,8 +15430,8 @@
             <translation>확인</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>NVIDIA 자체 드라이버를 쓰려면 보안 부팅을 켜기 전에 펌웨어에 Wild OS의 키가 있어야 합니다</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>NVIDIA 자체 드라이버를 쓰려면 보안 부팅을 켜기 전에 펌웨어에 Loomra OS의 키가 있어야 합니다</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15702,8 +15702,8 @@
             <translation>디스크 암호화</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>다른 모든 보호의 기반입니다. Wild OS를 설치할 때 디스크가 암호화되었습니다.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>다른 모든 보호의 기반입니다. Loomra OS를 설치할 때 디스크가 암호화되었습니다.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15726,16 +15726,16 @@
             <translation>디스크를 그대로 암호화하는 기능은 아직 제공되지 않습니다</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>이 PC를 가져간 사람은 누구나 내용을 읽을 수 있습니다. 이어지는 단계는 PC가 켜져 있는 동안에는 도움이 되며, 암호화를 켜고 Wild OS를 다시 설치하면 완전히 보호됩니다.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>이 PC를 가져간 사람은 누구나 내용을 읽을 수 있습니다. 이어지는 단계는 PC가 켜져 있는 동안에는 도움이 되며, 암호화를 켜고 Loomra OS를 다시 설치하면 완전히 보호됩니다.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>상태</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>켜짐, Wild OS와 저장하는 모든 항목에 적용</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>켜짐, Loomra OS와 저장하는 모든 항목에 적용</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15821,8 +15821,8 @@
             <translation>잠금 화면, 암호 및 지문 로그인</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>비상 키, 방화벽 및 Wild OS의 다른 모든 기능</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>비상 키, 방화벽 및 Loomra OS의 다른 모든 기능</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16363,8 +16363,8 @@
             <translation>복구 키를 아직 가지고 있는지 확인</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>다른 모든 수단을 잃었을 때 들어가는 방법입니다. Wild OS를 설치할 때 만들어져 한 번만 표시되었습니다. 이 PC 어디에도 보관되지 않으므로 내가 가진 사본만 유효합니다.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>다른 모든 수단을 잃었을 때 들어가는 방법입니다. Loomra OS를 설치할 때 만들어져 한 번만 표시되었습니다. 이 PC 어디에도 보관되지 않으므로 내가 가진 사본만 유효합니다.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16439,8 +16439,8 @@
             <translation>인쇄</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Wild OS 복구 키</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Loomra OS 복구 키</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16542,8 +16542,8 @@
             <translation>보안 부팅켜기</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Wild OS 자체 시작 파일만 실행되도록 하여 자리를 비운 사이 누구도 몰래 바꿀 수 없게 합니다.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Loomra OS 자체 시작 파일만 실행되도록 하여 자리를 비운 사이 누구도 몰래 바꿀 수 없게 합니다.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16562,16 +16562,16 @@
             <translation>자동으로 완료됨</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Wild OS 시작 파일이 서명됨</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Loomra OS 시작 파일이 서명됨</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>완료</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>Wild OS 키가 이 PC의 펌웨어 목록에 추가됨</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>Loomra OS 키가 이 PC의 펌웨어 목록에 추가됨</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16626,8 +16626,8 @@
             <translation>PC가 눈에 보이지 않는 사이 누군가 시작 파일을 바꿔서 다음에 암호를 입력할 때 그 사본을 가져가는 경우</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Wild OS 아래에 숨어 Wild OS보다 먼저 로드되는 악성 코드</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Loomra OS 아래에 숨어 Loomra OS보다 먼저 로드되는 악성 코드</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17355,12 +17355,12 @@
             <translation>디스크가 암호화되어 있습니다. 디스크 암호가 없으면 드라이브를 이 컴퓨터에서 꺼내더라도 아무도 파일을 읽을 수 없습니다.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
-            <translation>설치 미디어에서 Wild OS를 실행 중이므로 아직 이 컴퓨터에 저장된 내용이 없습니다. 암호화는 설치할 때 선택할 수 있습니다.</translation>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <translation>설치 미디어에서 Loomra OS를 실행 중이므로 아직 이 컴퓨터에 저장된 내용이 없습니다. 암호화는 설치할 때 선택할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>파일이 암호화되어 있지 않아서 이 컴퓨터의 드라이브를 가진 사람은 누구나 파일을 읽을 수 있습니다. 암호화는 Wild OS를 설치할 때만 설정할 수 있습니다. 켜려면 파일을 백업한 다음 "Wild OS 암호화"를 선택하고 Wild OS를 다시 설치하세요.</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>파일이 암호화되어 있지 않아서 이 컴퓨터의 드라이브를 가진 사람은 누구나 파일을 읽을 수 있습니다. 암호화는 Loomra OS를 설치할 때만 설정할 수 있습니다. 켜려면 파일을 백업한 다음 "Loomra OS 암호화"를 선택하고 Loomra OS를 다시 설치하세요.</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17375,16 +17375,16 @@
             <translation>보안 업데이트 1개를 설치할 수 있습니다. 누군가 이 컴퓨터에 침입할 수 있는 문제를 해결합니다.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS에서 아직 업데이트를 확인하지 않아서 대기 중인 업데이트가 있는지 알 수 없습니다.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS에서 아직 업데이트를 확인하지 않아서 대기 중인 업데이트가 있는지 알 수 없습니다.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Wild OS에서 일주일 넘게 업데이트를 확인하지 못해서 대기 중인 업데이트가 있는지 알 수 없습니다.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Loomra OS에서 일주일 넘게 업데이트를 확인하지 못해서 대기 중인 업데이트가 있는지 알 수 없습니다.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>Wild OS가 이 컴퓨터에 설치되면 업데이트가 설치됩니다.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>Loomra OS가 이 컴퓨터에 설치되면 업데이트가 설치됩니다.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17411,16 +17411,16 @@
             <translation>USB 포트에 연결한 모든 장치가 컴퓨터를 공격하도록 만들어진 장치까지 포함해 바로 작동합니다. 이 기능을 켜면 일반 드라이브, 키보드, 마우스, 웹캠, 오디오 장치가 아닌 새 장치는 허용할 때까지 차단됩니다.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>컴퓨터가 시작되기 전에 Wild OS가 변조되지 않았는지 확인합니다.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>컴퓨터가 시작되기 전에 Loomra OS가 변조되지 않았는지 확인합니다.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>이 컴퓨터의 펌웨어는 보안 부팅을 제공하지 않으므로 켤 수 있는 항목이 없습니다.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>보안 부팅은 시작되기 전에 Wild OS가 변조되지 않았는지 확인합니다. Wild OS가 아니라 컴퓨터의 펌웨어 설정에서 켤 수 있습니다.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>보안 부팅은 시작되기 전에 Loomra OS가 변조되지 않았는지 확인합니다. Loomra OS가 아니라 컴퓨터의 펌웨어 설정에서 켤 수 있습니다.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17435,24 +17435,24 @@
             <translation>이 컴퓨터에서 다른 컴퓨터의 연결을 허용하는 항목이 없습니다.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>서비스 %1개가 다른 컴퓨터의 연결을 허용합니다. Wild OS는 직접 연결을 열지 않으므로 설치한 앱이나 켜 둔 공유 기능이 시작한 것입니다. 사용하지 않는다면 해당 앱을 제거하거나 끄세요.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>서비스 %1개가 다른 컴퓨터의 연결을 허용합니다. Loomra OS는 직접 연결을 열지 않으므로 설치한 앱이나 켜 둔 공유 기능이 시작한 것입니다. 사용하지 않는다면 해당 앱을 제거하거나 끄세요.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>서비스 1개가 다른 컴퓨터의 연결을 허용합니다. Wild OS는 직접 연결을 열지 않으므로 설치한 앱이나 켜 둔 공유 기능이 시작한 것입니다. 사용하지 않는다면 해당 앱을 제거하거나 끄세요.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>서비스 1개가 다른 컴퓨터의 연결을 허용합니다. Loomra OS는 직접 연결을 열지 않으므로 설치한 앱이나 켜 둔 공유 기능이 시작한 것입니다. 사용하지 않는다면 해당 앱을 제거하거나 끄세요.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Steam 및 32비트 앱이 켜져 있어서 Steam이나 오래된 게임 같은 32비트 프로그램을 실행할 수 있습니다. 이를 실행하기 위해 시스템은 Wild OS가 보통 제외하는 부분을 유지하는데, 이 부분에는 그동안 심각한 보안 결함이 있었습니다. 실행하는 앱이 가상 키보드나 게임 컨트롤러를 만들 수도 있으며, Steam은 컨트롤러에 이 기능이 필요합니다. 더 이상 필요하지 않으면 끄세요. 다시 시작해야 합니다.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Steam 및 32비트 앱이 켜져 있어서 Steam이나 오래된 게임 같은 32비트 프로그램을 실행할 수 있습니다. 이를 실행하기 위해 시스템은 Loomra OS가 보통 제외하는 부분을 유지하는데, 이 부분에는 그동안 심각한 보안 결함이 있었습니다. 실행하는 앱이 가상 키보드나 게임 컨트롤러를 만들 수도 있으며, Steam은 컨트롤러에 이 기능이 필요합니다. 더 이상 필요하지 않으면 끄세요. 다시 시작해야 합니다.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 및 %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Wild OS에서 보호 상태를 확인하지 못했습니다</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Loomra OS에서 보호 상태를 확인하지 못했습니다</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17487,16 +17487,16 @@
             <translation>이 컴퓨터에 보호 확인 기능이 설치되어 있지 않습니다.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>32비트 앱이 켜져 있어서 심각한 보안 결함이 있었던 시스템 부분이 유지되고 있습니다. Wild OS에서 확인하는 나머지 항목은 모두 정상입니다.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>32비트 앱이 켜져 있어서 심각한 보안 결함이 있었던 시스템 부분이 유지되고 있습니다. Loomra OS에서 확인하는 나머지 항목은 모두 정상입니다.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>%1이(가) 모두 켜져 있습니다.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Wild OS에서 확인하는 모든 항목이 정상입니다.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Loomra OS에서 확인하는 모든 항목이 정상입니다.</translation>
         </message>
     </context>
     <context>
@@ -17672,8 +17672,8 @@
             <translation>문제가 생겼을 때</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS 초기화</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS 초기화</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17692,8 +17692,8 @@
             <translation>이전 버전, 안전 모드, 복구 도구입니다. PC가 시작될 때 Shift 키를 누르고 있어도 됩니다.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>이전 버전, 안전 모드, 복구 도구입니다. 이 PC에 Wild OS 사본이 있으면 사용할 수 있습니다.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>이전 버전, 안전 모드, 복구 도구입니다. 이 PC에 Loomra OS 사본이 있으면 사용할 수 있습니다.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17755,8 +17755,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS 초기화</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS 초기화</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17779,8 +17779,8 @@
             <translation>전체 디스크를 지우고 새 키로 암호화를 다시 설정합니다. PC를 판매하거나 양도할 때 사용하세요.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>디스크를 지우는 동안 Wild OS가 메모리에서 실행되므로 메모리가 4GB 이상 필요합니다.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>디스크를 지우는 동안 Loomra OS가 메모리에서 실행되므로 메모리가 4GB 이상 필요합니다.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17847,24 +17847,24 @@
             <translation>모두 제거하시겠습니까?</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>약 15분이 걸리며 PC가 한 번 다시 시작됩니다. 이 PC에 보관된 Wild OS 사본을 사용하므로 인터넷 없이도 작동합니다.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>약 15분이 걸리며 PC가 한 번 다시 시작됩니다. 이 PC에 보관된 Loomra OS 사본을 사용하므로 인터넷 없이도 작동합니다.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>이 PC의 모든 파일이 영구적으로 삭제된 다음, 이 PC에 보관된 사본으로 Wild OS가 다시 설정됩니다. 새 디스크 암호를 선택하고 새 복구 키를 받게 됩니다.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>이 PC의 모든 파일이 영구적으로 삭제된 다음, 이 PC에 보관된 사본으로 Loomra OS가 다시 설정됩니다. 새 디스크 암호를 선택하고 새 복구 키를 받게 됩니다.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>파일이 삭제된다는 것을 이해했습니다</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Wild OS 사본이 아직 이 PC에 없습니다. 다음 Wild OS 릴리스와 함께 제공됩니다.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Loomra OS 사본이 아직 이 PC에 없습니다. 다음 Loomra OS 릴리스와 함께 제공됩니다.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>이 PC의 Wild OS 사본이 검사를 통과하지 못해서 사용할 수 없습니다. 다음 릴리스에서 새 사본이 제공됩니다.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>이 PC의 Loomra OS 사본이 검사를 통과하지 못해서 사용할 수 없습니다. 다음 릴리스에서 새 사본이 제공됩니다.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18024,8 +18024,8 @@
             <translation>테마 따르기</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18044,8 +18044,8 @@
             <translation>사진</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>모든 Wild OS 배경 화면</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>모든 Loomra OS 배경 화면</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18421,8 +18421,8 @@
             <translation>잠시 후 결과가 여기에 표시됩니다</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Wild OS에서 보호 상태를 읽지 못했습니다</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Loomra OS에서 보호 상태를 읽지 못했습니다</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18456,8 +18456,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Wild OS에서 보안 키를 변경할 수 없습니다.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Loomra OS에서 보안 키를 변경할 수 없습니다.</translation>
         </message>
     </context>
     <context>
@@ -18862,8 +18862,8 @@
             <translation>모든 바로 가기를 복원하시겠습니까?</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Wild OS 바로 가기가 기본 키로 돌아갑니다. 직접 만든 바로 가기는 그대로 유지됩니다.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Loomra OS 바로 가기가 기본 키로 돌아갑니다. 직접 만든 바로 가기는 그대로 유지됩니다.</translation>
         </message>
     </context>
     <context>
@@ -18938,12 +18938,12 @@
             <translation>마지막 변경: %2년 %1</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>이 PC의 지문 판독기는 아직 Wild OS에서 작동하지 않습니다</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>이 PC의 지문 판독기는 아직 Loomra OS에서 작동하지 않습니다</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>이 판독기에 Windows Hello의 키가 남아 있어서 Wild OS에서 사용할 수 없습니다</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>이 판독기에 Windows Hello의 키가 남아 있어서 Loomra OS에서 사용할 수 없습니다</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19118,8 +19118,8 @@
             <translation>저장된 암호 열기</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>저장된 암호가 계정 암호와 다른 암호를 사용하고 있습니다. 두 암호를 모두 입력하면 Wild OS가 저장된 암호를 계정 암호로 옮겨서 로그인할 때 열리게 합니다.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>저장된 암호가 계정 암호와 다른 암호를 사용하고 있습니다. 두 암호를 모두 입력하면 Loomra OS가 저장된 암호를 계정 암호로 옮겨서 로그인할 때 열리게 합니다.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19150,12 +19150,12 @@
             <translation>자동으로 로그인</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>컴퓨터가 시작될 때 디스크 암호를 통과한 사람은 누구나 계정 암호 없이 내 파일과 저장된 암호에 접근할 수 있습니다. Wild OS가 저장된 암호를 대신 열 수 있도록 암호를 입력하세요.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>컴퓨터가 시작될 때 디스크 암호를 통과한 사람은 누구나 계정 암호 없이 내 파일과 저장된 암호에 접근할 수 있습니다. Loomra OS가 저장된 암호를 대신 열 수 있도록 암호를 입력하세요.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>컴퓨터를 켜는 사람은 누구나 암호 없이 내 파일과 저장된 암호에 접근할 수 있습니다. Wild OS가 저장된 암호를 대신 열 수 있도록 암호를 입력하세요.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>컴퓨터를 켜는 사람은 누구나 암호 없이 내 파일과 저장된 암호에 접근할 수 있습니다. Loomra OS가 저장된 암호를 대신 열 수 있도록 암호를 입력하세요.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19214,8 +19214,8 @@
             <translation>암호 변경</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>현재 암호를 입력한 다음 새 암호를 두 번 입력하세요. 디스크 자체는 Wild OS를 설치할 때 지정한 암호로 계속 잠금 해제됩니다.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>현재 암호를 입력한 다음 새 암호를 두 번 입력하세요. 디스크 자체는 Loomra OS를 설치할 때 지정한 암호로 계속 잠금 해제됩니다.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19520,8 +19520,8 @@
             <translation>소리 없음</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Wild OS가 시작될 때 소리 재생</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Loomra OS가 시작될 때 소리 재생</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19536,12 +19536,12 @@
             <translation>꺼짐</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Wild OS가 종료될 때 소리 재생</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Loomra OS가 종료될 때 소리 재생</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>로그아웃, 다시 시작 또는 시스템 종료할 때입니다. Wild OS가 소리가 끝날 때까지 기다리므로 약 3초가 더 걸립니다.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>로그아웃, 다시 시작 또는 시스템 종료할 때입니다. Loomra OS가 소리가 끝날 때까지 기다리므로 약 3초가 더 걸립니다.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19660,8 +19660,8 @@
             <translation>이 컴퓨터에 자연스러운 음성이 없습니다</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Wild OS 음성이 설치되어 있지 않아 기계음이 읽어 줍니다.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Loomra OS 음성이 설치되어 있지 않아 기계음이 읽어 줍니다.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19721,7 +19721,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>표준 음성</translation>
         </message>
     </context>
@@ -19847,8 +19847,8 @@
             <translation>여기서 복원 지점 제공</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Wild OS를 먼저 시작하지 않고 이전 날짜로 되돌립니다.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Loomra OS를 먼저 시작하지 않고 이전 날짜로 되돌립니다.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19922,8 +19922,8 @@
             <translation>%1 제거</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Wild OS와 함께 시작하겠다고 제안하는 앱이 각각 스위치와 함께 여기에 표시됩니다. 직접 시작할 앱을 추가할 수도 있습니다.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Loomra OS와 함께 시작하겠다고 제안하는 앱이 각각 스위치와 함께 여기에 표시됩니다. 직접 시작할 앱을 추가할 수도 있습니다.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20106,8 +20106,8 @@
             <translation>여기서는 아무것도 확인할 수 없었습니다</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Wild OS가 확인할 수 없는 파일</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Loomra OS가 확인할 수 없는 파일</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20122,8 +20122,8 @@
             <translation>이 폴더는 소유자만 열 수 있으므로 계산되지 않습니다. 이 공간은 기타에 포함됩니다.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>패키지 %1개(Wild OS 포함)</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>패키지 %1개(Loomra OS 포함)</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20292,8 +20292,8 @@
             <translation>앱 및 기능</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Wild OS 및 함께 설치된 앱, Flatpak 앱, 게임 및 Windows 모드</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Loomra OS 및 함께 설치된 앱, Flatpak 앱, 게임 및 Windows 모드</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20364,8 +20364,8 @@
             <translation>시스템 및 예약됨</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Wild OS 실행에 필요한 항목: 설정 및 데이터, 복원 지점, 스왑 파일 및 예약된 공간</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Loomra OS 실행에 필요한 항목: 설정 및 데이터, 복원 지점, 스왑 파일 및 예약된 공간</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20376,8 +20376,8 @@
             <translation>다른 범주에 맞지 않는 파일 및 폴더</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Wild OS 및 패키지 앱</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Loomra OS 및 패키지 앱</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20408,8 +20408,8 @@
             <translation>시스템 파일</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>홈 폴더 밖에 있는 Wild OS의 설정 및 데이터</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>홈 폴더 밖에 있는 Loomra OS의 설정 및 데이터</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20717,8 +20717,8 @@
             <translation>앱 격자</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Wild OS 로고</translation>
+            <source>Loomra OS logo</source>
+            <translation>Loomra OS 로고</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21654,8 +21654,8 @@
             <translation>1분 정도 걸립니다.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Wild OS에서 한 번만 다운로드하면 Windows 키 + Space로 전환할 수 있습니다.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Loomra OS에서 한 번만 다운로드하면 Windows 키 + Space로 전환할 수 있습니다.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21828,8 +21828,8 @@
             <translation>시스템 도구</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Wild OS 업데이트</translation>
+            <source>Loomra OS update</source>
+            <translation>Loomra OS 업데이트</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21976,8 +21976,8 @@
             <translation>업데이트가 설치되지 않았습니다</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Wild OS에서 업데이트를 확인하지 못했습니다</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Loomra OS에서 업데이트를 확인하지 못했습니다</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -21992,8 +21992,8 @@
             <translation>이 컴퓨터의 시계가 %1 이상 늦습니다.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Wild OS가 Tor를 통해 시계를 설정하고 있습니다. 시작한 후 몇 분 걸릴 수 있으며, 설정되면 바로 다시 확인합니다.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Loomra OS가 Tor를 통해 시계를 설정하고 있습니다. 시작한 후 몇 분 걸릴 수 있으며, 설정되면 바로 다시 확인합니다.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22024,8 +22024,8 @@
             <translation>보호를 유지하려면 지금 설치하세요.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>선택하신 대로 Wild OS가 %1 다시 시작됩니다.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>선택하신 대로 Loomra OS가 %1 다시 시작됩니다.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22092,8 +22092,8 @@
             <translation>설치할 준비 완료</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Wild OS 빌드 %1</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Loomra OS 빌드 %1</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22132,8 +22132,8 @@
             <translation>다시 시작이 필요한 경우</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Wild OS는 작업 중에 절대 다시 시작하지 않습니다</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Loomra OS는 작업 중에 절대 다시 시작하지 않습니다</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22168,8 +22168,8 @@
             <translation>새로운 기능</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Wild OS의 새로운 기능</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Loomra OS의 새로운 기능</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22246,8 +22246,8 @@
             <translation>자동으로 업데이트 설치</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Wild OS가 업데이트를 찾고 설치할 때까지 기다립니다.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Loomra OS가 업데이트를 찾고 설치할 때까지 기다립니다.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22258,8 +22258,8 @@
             <translation>이 PC를 사용하는 시간을 기준으로 설정됩니다.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Wild OS가 이 PC를 사용하는 시간을 파악하면 변경됩니다.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Loomra OS가 이 PC를 사용하는 시간을 파악하면 변경됩니다.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22294,12 +22294,12 @@
             <translation>아무도 PC를 사용하지 않을 때 다시 시작</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>업데이트는 계속 설치되지만 %1부터 %2까지는 Wild OS가 업데이트를 위해 다시 시작하지 않습니다.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>업데이트는 계속 설치되지만 %1부터 %2까지는 Loomra OS가 업데이트를 위해 다시 시작하지 않습니다.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Wild OS는 몇 시간마다 업데이트를 확인하고 시간에 관계없이 백그라운드에서 설치합니다. 다시 시작만 사용자를 기다립니다.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Loomra OS는 몇 시간마다 업데이트를 확인하고 시간에 관계없이 백그라운드에서 설치합니다. 다시 시작만 사용자를 기다립니다.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22349,16 +22349,16 @@
             <translation>이 컴퓨터의 시계가 %1 이상 늦어서 업데이트가 미래에 서명된 것처럼 보입니다.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Wild OS는 시작한 후 Tor를 통해 시계를 설정하는데 아직 설정하지 못했습니다. 설정 &gt; 날짜 및 시간에서 날짜와 시간을 설정한 다음 다시 시도하세요.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Loomra OS는 시작한 후 Tor를 통해 시계를 설정하는데 아직 설정하지 못했습니다. 설정 &gt; 날짜 및 시간에서 날짜와 시간을 설정한 다음 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>설정 &gt; 날짜 및 시간에서 날짜와 시간을 설정한 다음 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Wild OS의 업데이트 서버에 연결할 수 없었습니다.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Loomra OS의 업데이트 서버에 연결할 수 없었습니다.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22385,8 +22385,8 @@
             <translation>확인하는 중에 문제가 생겼습니다. 몇 분 후에 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Wild OS에서 업데이트 목록을 읽지 못했습니다.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Loomra OS에서 업데이트 목록을 읽지 못했습니다.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22397,8 +22397,8 @@
             <translation>업데이트를 설치하지 못했습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Wild OS에서 업데이트 서버에 연결하지 못했습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS에서 업데이트 서버에 연결하지 못했습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22468,28 +22468,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Wild OS에서 암호를 변경하지 못했습니다.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Loomra OS에서 암호를 변경하지 못했습니다.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Wild OS에 변경할 권한이 없었습니다.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Loomra OS에 변경할 권한이 없었습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Wild OS에서 변경 내용을 저장하지 못했습니다.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Loomra OS에서 변경 내용을 저장하지 못했습니다.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>이름은 비워 둘 수 없으며 쌍점이나 쉼표를 포함할 수 없습니다.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Wild OS에서 열 수 있는 사진이 아닙니다.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Loomra OS에서 열 수 있는 사진이 아닙니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Wild OS에서 사진을 저장하지 못했습니다.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Loomra OS에서 사진을 저장하지 못했습니다.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22504,8 +22504,8 @@
             <translation>암호가 맞지 않습니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Wild OS에서 암호를 확인하지 못했습니다.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Loomra OS에서 암호를 확인하지 못했습니다.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22516,8 +22516,8 @@
             <translation>저장된 암호가 사용하는 암호가 아닙니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Wild OS에서 저장된 암호를 열지 못했습니다.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Loomra OS에서 저장된 암호를 열지 못했습니다.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22532,8 +22532,8 @@
             <translation>이 작업을 하려면 관리자 암호가 필요합니다.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Wild OS에서 변경할 수 없습니다.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Loomra OS에서 변경할 수 없습니다.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22575,16 +22575,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Wild OS 빌드 %1을(를) 사용 중입니다. 최근 업데이트에서 바뀐 내용을 최신순으로 보여 줍니다. 업데이트에서 설정이 추가된 경우 링크를 누르면 해당 설정으로 이동합니다.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Loomra OS 빌드 %1을(를) 사용 중입니다. 최근 업데이트에서 바뀐 내용을 최신순으로 보여 줍니다. 업데이트에서 설정이 추가된 경우 링크를 누르면 해당 설정으로 이동합니다.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>아직 표시할 내용이 없습니다</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>노트는 Wild OS 업데이트 사이트에서 가져오며, 설정이 해당 사이트에 연결되면 표시됩니다.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>노트는 Loomra OS 업데이트 사이트에서 가져오며, 설정이 해당 사이트에 연결되면 표시됩니다.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22637,8 +22637,8 @@
             <translation>1~2분 정도 걸립니다.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>%1에는 Broadcom 전용 드라이버가 필요하며, Wild OS에서 다운로드할 수 있습니다. 먼저 네트워크 케이블이나 휴대폰의 USB 인터넷으로 온라인에 연결하세요.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>%1에는 Broadcom 전용 드라이버가 필요하며, Loomra OS에서 다운로드할 수 있습니다. 먼저 네트워크 케이블이나 휴대폰의 USB 인터넷으로 온라인에 연결하세요.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22649,8 +22649,8 @@
             <translation>다시 시작할 때 한 단계 더 필요합니다</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>보안 부팅이 켜져 있어서 PC에서 Wi-Fi 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Wild OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>보안 부팅이 켜져 있어서 PC에서 Wi-Fi 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Loomra OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22707,8 +22707,8 @@
             <translation>샌드박스에서 Windows 앱을 실행합니다. 끄면 모든 Windows 앱이 차단됩니다.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Windows 앱을 실행하는 Wild OS 구성 요소가 아직 이 컴퓨터에 설치되어 있지 않습니다.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Windows 앱을 실행하는 Loomra OS 구성 요소가 아직 이 컴퓨터에 설치되어 있지 않습니다.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22759,8 +22759,8 @@
             <translation>아직 Windows 앱이 없습니다</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Windows 설치 프로그램인 .exe 또는 .msi 파일을 열면 Wild OS에서 여기에 설정하도록 안내합니다.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Windows 설치 프로그램인 .exe 또는 .msi 파일을 열면 Loomra OS에서 여기에 설정하도록 안내합니다.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22822,12 +22822,12 @@
             <translation>먼저 Store에서 Steam을 설치하고 한 번 여세요.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>다운로드한 파일이 Wild OS가 예상한 것과 일치하지 않아 사용하지 않았습니다. 나중에 다시 시도하세요.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>다운로드한 파일이 Loomra OS가 예상한 것과 일치하지 않아 사용하지 않았습니다. 나중에 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Wild OS Proton을 다운로드할 수 없습니다. 온라인 상태인지 확인하고 다시 시도하세요.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Loomra OS Proton을 다운로드할 수 없습니다. 온라인 상태인지 확인하고 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22857,8 +22857,8 @@
             <translation>Windows 게임</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22897,8 +22897,8 @@
             <translation>Steam을 닫으면 적용됩니다.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>게임 속성에서 다른 것을 선택하지 않는 한 Steam은 모든 Windows 게임을 Wild OS Proton으로 실행합니다.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>게임 속성에서 다른 것을 선택하지 않는 한 Steam은 모든 Windows 게임을 Loomra OS Proton으로 실행합니다.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22909,8 +22909,8 @@
             <translation>꺼짐</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>모든 Windows 게임에 Wild OS Proton 사용</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>모든 Windows 게임에 Loomra OS Proton 사용</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23209,12 +23209,12 @@
             <translation>Windows 모드가 사용할 수 있는 메모리</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>다음에 시작할 때 Windows에 %1GB가 할당됩니다. 열려 있는 Windows 앱이 없으면 Wild OS가 자동으로 다시 시작합니다.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>다음에 시작할 때 Windows에 %1GB가 할당됩니다. 열려 있는 Windows 앱이 없으면 Loomra OS가 자동으로 다시 시작합니다.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>사용하지 않는 메모리는 Wild OS에 반환됩니다. 변경 사항은 열려 있는 Windows 앱이 없어 Windows가 다시 시작될 때 적용됩니다.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>사용하지 않는 메모리는 Loomra OS에 반환됩니다. 변경 사항은 열려 있는 Windows 앱이 없어 Windows가 다시 시작될 때 적용됩니다.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23337,16 +23337,16 @@
             <translation>USB 보호에서 차단되었습니다. 작업 표시줄의 방패 아이콘에서 허용하세요.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Wild OS에서 입력하는 데 사용하므로 여기에 남아 있습니다</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Loomra OS에서 입력하는 데 사용하므로 여기에 남아 있습니다</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Wild OS에서 포인터를 움직이는 데 사용하므로 여기에 남아 있습니다</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Loomra OS에서 포인터를 움직이는 데 사용하므로 여기에 남아 있습니다</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Wild OS가 이 드라이브에서 실행되므로 여기에 남아 있습니다</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Loomra OS가 이 드라이브에서 실행되므로 여기에 남아 있습니다</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23369,20 +23369,20 @@
             <translation>Windows 앱이 열리면 Windows로 전달됩니다</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Wild OS에서 사용 중입니다. Windows에서 사용하려면 먼저 파일에서 꺼내세요.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Loomra OS에서 사용 중입니다. Windows에서 사용하려면 먼저 파일에서 꺼내세요.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Wild OS에서 사용 중</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Loomra OS에서 사용 중</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>USB 장치</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>라이선스 동글, 라벨 프린터, 스캐너처럼 Windows에서만 작동하는 장치용입니다. 끄거나 Windows가 중지되면 Wild OS로 돌아옵니다.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>라이선스 동글, 라벨 프린터, 스캐너처럼 Windows에서만 작동하는 장치용입니다. 끄거나 Windows가 중지되면 Loomra OS로 돌아옵니다.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23673,8 +23673,8 @@
             <translation>Windows가 내장 그래픽의 일부를 사용합니다.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>Windows가 %1을(를) 사용합니다. 그동안 Wild OS는 이를 사용할 수 없으며, Windows는 디스크에 저장하지 않고 종료됩니다.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>Windows가 %1을(를) 사용합니다. 그동안 Loomra OS는 이를 사용할 수 없으며, Windows는 디스크에 저장하지 않고 종료됩니다.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23717,8 +23717,8 @@
             <translation>이 PC가 이 장치로 부팅됩니다.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>이 PC에 다른 그래픽이 없어서 Wild OS에 필요합니다.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>이 PC에 다른 그래픽이 없어서 Loomra OS에 필요합니다.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23733,8 +23733,8 @@
             <translation>이 PC의 펌웨어 설정에서 IOMMU가 꺼져 있습니다.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>이 세대의 Intel 그래픽은 일부를 Wild OS와 분리해 둘 수 없습니다.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>이 세대의 Intel 그래픽은 일부를 Loomra OS와 분리해 둘 수 없습니다.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23753,8 +23753,8 @@
             <translation>Intel 그래픽이 최신 드라이버로 전환됩니다.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS가 내장 그래픽을 IOMMU에 포함합니다.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS가 내장 그래픽을 IOMMU에 포함합니다.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23899,20 +23899,20 @@
             <translation>가상화를 사용할 수 없어 Windows를 시작할 수 없었습니다</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Wild OS에서 Windows를 실행하는 부분이 응답하지 않았습니다</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Loomra OS에서 Windows를 실행하는 부분이 응답하지 않았습니다</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Wild OS가 드라이브를 사용 중이어서 Windows를 시작할 수 없었습니다</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Loomra OS가 드라이브를 사용 중이어서 Windows를 시작할 수 없었습니다</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Windows가 시작되었지만 응답을 멈췄습니다</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Windows가 시작되었지만 Wild OS의 연결을 허용하지 않았습니다</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Windows가 시작되었지만 Loomra OS의 연결을 허용하지 않았습니다</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23935,12 +23935,12 @@
             <translation>Windows가 Windows 모드의 로그인을 수락하지 않았습니다</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Wild OS가 Windows에 연결할 수 없었습니다</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Loomra OS가 Windows에 연결할 수 없었습니다</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Wild OS에서 %1의 창을 열 수 없었습니다</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Loomra OS에서 %1의 창을 열 수 없었습니다</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24079,8 +24079,8 @@
             <translation>1~2분 정도 걸립니다.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Wild OS에서 다운로드할 수 있습니다. 어댑터에는 Microsoft에서 제공하는 전용 소프트웨어도 필요합니다.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Loomra OS에서 다운로드할 수 있습니다. 어댑터에는 Microsoft에서 제공하는 전용 소프트웨어도 필요합니다.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24091,8 +24091,8 @@
             <translation>다시 시작할 때 한 단계 더 필요합니다</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>보안 부팅이 켜져 있어서 PC에서 어댑터 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Wild OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>보안 부팅이 켜져 있어서 PC에서 어댑터 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Loomra OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24178,8 +24178,8 @@
             <translation>파일 찾아보기</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Wild OS 사진 사용</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Loomra OS 사진 사용</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

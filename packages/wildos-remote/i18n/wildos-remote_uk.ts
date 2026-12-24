@@ -1433,8 +1433,8 @@
             <translation>Назва</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Ноутбук Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Ноутбук Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Зберегти у моїй в'язці ключів</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Вашу в'язку ключів заблоковано паролем Wild OS, тому збережені паролі можна прочитати, лише поки ви ввійшли. Нічого не зберігається, доки Windows не прийме пароль.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Вашу в'язку ключів заблоковано паролем Loomra OS, тому збережені паролі можна прочитати, лише поки ви ввійшли. Нічого не зберігається, доки Windows не прийме пароль.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Зберегти у моїй в'язці ключів</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Вашу в'язку ключів заблоковано паролем Wild OS, тому збережені паролі можна прочитати, лише поки ви ввійшли. Нічого не зберігається, доки сервер не прийме пароль.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Вашу в'язку ключів заблоковано паролем Loomra OS, тому збережені паролі можна прочитати, лише поки ви ввійшли. Нічого не зберігається, доки сервер не прийме пароль.</translation>
         </message>
         <message>
             <source>Cancel</source>

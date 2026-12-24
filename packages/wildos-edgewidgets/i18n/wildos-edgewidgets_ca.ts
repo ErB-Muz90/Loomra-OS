@@ -541,8 +541,8 @@
             <translation>fa %1 dies</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Les actualitzacions comencen quan s'instal·la Wild OS</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Les actualitzacions comencen quan s'instal·la Loomra OS</translation>
         </message>
         <message>
             <source>Updates not checked since %1</source>

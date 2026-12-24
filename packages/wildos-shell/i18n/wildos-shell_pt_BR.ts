@@ -170,12 +170,12 @@
             <translation>Papéis de parede</translation>
         </message>
         <message>
-            <source>A slow drift across the wallpapers that come with Wild OS, each one fading into the next.</source>
-            <translation>Uma passagem lenta pelos papéis de parede que vêm com o Wild OS, cada um se dissolvendo no próximo.</translation>
+            <source>A slow drift across the wallpapers that come with Loomra OS, each one fading into the next.</source>
+            <translation>Uma passagem lenta pelos papéis de parede que vêm com o Loomra OS, cada um se dissolvendo no próximo.</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>The W in glass, standing on a grid that runs to the horizon. Points of light lap its outline, and every so often the whole mark lights up.</source>

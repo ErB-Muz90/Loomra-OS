@@ -108,8 +108,8 @@
             <translation>Shrani</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Kaj deluje v sistemu Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Kaj deluje v sistemu Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Ni na voljo</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler deluje s hladilniki NZXT Kraken z zaslonom.&lt;/b&gt; Druge znamke še niso podprte. Je del sistema Wild OS, zgrajen na odprtokodnih gonilnikih, in ga NZXT ne izdeluje ali podpira. Kraken je blagovna znamka podjetja NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler deluje s hladilniki NZXT Kraken z zaslonom.&lt;/b&gt; Druge znamke še niso podprte. Je del sistema Loomra OS, zgrajen na odprtokodnih gonilnikih, in ga NZXT ne izdeluje ali podpira. Kraken je blagovna znamka podjetja NZXT.</translation>
         </message>
     </context>
     <context>
@@ -948,8 +948,8 @@
             <translation>Vse luči v tem računalniku, kot so videti zdaj. En učinek teče čez vse.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Del, ki ga Wild OS vidi, a ga ne nadzoruje. Njegove luči ostanejo, kakršne so.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Del, ki ga Loomra OS vidi, a ga ne nadzoruje. Njegove luči ostanejo, kakršne so.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -988,16 +988,16 @@
             <translation>To traja nekaj sekund.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, prek katerega Wild OS nastavlja luči, se ni zagnal. V Nastavitvah izklopite osvetlitev in jo znova vklopite.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, prek katerega Loomra OS nastavlja luči, se ni zagnal. V Nastavitvah izklopite osvetlitev in jo znova vklopite.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS nastavlja luči prek OpenRGB, ki v tem računalniku ni nameščen ali se ne izvaja. Brez njega se Cooler ne dotakne nobene luči.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS nastavlja luči prek OpenRGB, ki v tem računalniku ni nameščen ali se ne izvaja. Brez njega se Cooler ne dotakne nobene luči.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Noben del tega računalnika, ki ga Wild OS lahko varno nadzoruje, nima luči. Luči na pomnilniku in na večini grafičnih kartic so namenoma pustene pri miru: dostopne so prek povezave znotraj računalnika, kjer lahko napačno sporočilo poškoduje strojno opremo.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Noben del tega računalnika, ki ga Loomra OS lahko varno nadzoruje, nima luči. Luči na pomnilniku in na večini grafičnih kartic so namenoma pustene pri miru: dostopne so prek povezave znotraj računalnika, kjer lahko napačno sporočilo poškoduje strojno opremo.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1012,8 +1012,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Vsak del sporoči sistemu Wild OS, katera območja ima in koliko luči je v vsakem. Tukaj so narisana kot trakovi, obroči in posamezne luči, ne kot zemljevid njihovega položaja.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Vsak del sporoči sistemu Loomra OS, katera območja ima in koliko luči je v vsakem. Tukaj so narisana kot trakovi, obroči in posamezne luči, ne kot zemljevid njihovega položaja.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1192,12 +1192,12 @@
             <translation>Viden, a ni nadzorovan</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS vidi, da je ta del tukaj, vendar ne nadzoruje njegovih luči. Dostopne so prek povezave znotraj računalnika, kjer lahko napačno sporočilo poškoduje strojno opremo, zato Cooler te povezave nikoli ne uporabi in te luči pusti natanko takšne, kot so.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS vidi, da je ta del tukaj, vendar ne nadzoruje njegovih luči. Dostopne so prek povezave znotraj računalnika, kjer lahko napačno sporočilo poškoduje strojno opremo, zato Cooler te povezave nikoli ne uporabi in te luči pusti natanko takšne, kot so.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS vidi, da je ta del tukaj, vendar nima varnega načina za nastavitev njegovih luči, zato jih Cooler pusti natanko takšne, kot so.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS vidi, da je ta del tukaj, vendar nima varnega načina za nastavitev njegovih luči, zato jih Cooler pusti natanko takšne, kot so.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1344,8 +1344,8 @@
             <translation>Kliknite enega, da ga pošljete hladilniku</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Pokaži znak Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Pokaži znak Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

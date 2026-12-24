@@ -1,5 +1,5 @@
 # Links rather than files in /etc/grub.d. A configuration file there would
-# stay behind when wildos-base is removed and keep adding Wild OS entries
+# stay behind when wildos-base is removed and keep adding Loomra OS entries
 # beside the restored Kicksecure ones, and a fix to the menu has to reach
 # every system without a question about a changed configuration file.
 usr/lib/wildos/grub.d/10_wildos etc/grub.d/10_wildos

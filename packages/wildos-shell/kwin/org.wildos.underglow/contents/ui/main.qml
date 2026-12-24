@@ -18,7 +18,7 @@ Item {
 
     // KWin reports the glow windows like any other; this title is how they
     // are told apart and kept out of Alt+Tab, Overview and the taskbar.
-    readonly property string glowTitle: "Wild OS taskbar underglow"
+    readonly property string glowTitle: "Loomra OS taskbar underglow"
 
     // The docked taskbars, one per screen that has one.
     property var docks: []

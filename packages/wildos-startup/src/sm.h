@@ -1,4 +1,4 @@
-/* The Wild OS start-up manager: shared declarations. */
+/* The Loomra OS start-up manager: shared declarations. */
 #ifndef WILDOS_SM_H
 #define WILDOS_SM_H
 
@@ -23,7 +23,7 @@ struct sm_target {
     char path[128];
     char loader[8]; /* efi or ntldr */
     char disk[32];
-    int disk_rank; /* 0 is the disk Wild OS starts from */
+    int disk_rank; /* 0 is the disk Loomra OS starts from */
     uint64_t disk_bytes;
     int boot_num; /* the firmware's own entry for it, or -1 */
     bool bitlocker;

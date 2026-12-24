@@ -1,4 +1,4 @@
-Name: Security keys for the sign-in screen, sudo and administrator prompts (Wild OS)
+Name: Security keys for the sign-in screen, sudo and administrator prompts (Loomra OS)
 Default: yes
 Priority: 395
 Auth-Type: Primary

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Generate the Wild OS icon themes, WildOS and WildOS-dark.
+"""Generate the Loomra OS icon themes, WildOS and WildOS-dark.
 
 They sit on the Fluent icon theme (wildos-fluent-icons), which draws the
-folders, the bin and the drives, and hold only what Wild OS draws itself.
+folders, the bin and the drives, and hold only what Loomra OS draws itself.
 The document icons and a few app icons are drawn as inline SVG in the
 design mockups (Start, Taskbar, StartSearch and Main). They are copied here as
 source data because the design folder lives outside the repository. This
@@ -12,7 +12,7 @@ needed at run time, and writes one file per icon name Plasma and the shipped
 apps ask for.
 
 App icons the design hands over as files are copied from icons/apps: the
-Wild OS icon page's files where it has the app (Terminal, Calculator, Store,
+Loomra OS icon page's files where it has the app (Terminal, Calculator, Store,
 Settings and the everyday apps), board 16.9, "Facelift: system app icons",
 for Files, Web, Photos, Text editor and Calendar. The calendar's date is
 Albert Sans, as on the board, and is turned into outlines from the copy in
@@ -269,7 +269,7 @@ def small_drawings():
 
 
 # Every name the shipped apps and Plasma ask for, grouped by drawing. The
-# first group in each context is what Wild OS ships; the rest are the generic
+# first group in each context is what Loomra OS ships; the rest are the generic
 # and alternative names Plasma falls back to, or that a later install of a
 # KDE player would use.
 APPS = {
@@ -510,7 +510,7 @@ def symbolic_glyphs():
     g["padlock"] = '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'
     g["close"] = '<path d="M6 6l12 12M18 6L6 18"/>'
     g["minus"] = '<path d="M5 12h14"/>'
-    # Title-bar buttons copy the Wild OS window decoration (files/aurorae):
+    # Title-bar buttons copy the Loomra OS window decoration (files/aurorae):
     # its 11 px glyphs and thin strokes, scaled into the 16 px icon. GTK
     # apps and Chromium browsers on their GTK look draw their window buttons
     # from these names, so they match the windows KWin decorates.
@@ -725,7 +725,7 @@ SYMBOLIC_ONLY = {
 
 # App icons the design draws as files (the icon page, and board 16.9 for
 # the system apps it does not cover), with every name the apps and Plasma ask
-# for. The first name is the app's own; the rest are the stock apps Wild OS
+# for. The first name is the app's own; the rest are the stock apps Loomra OS
 # renames (wildos-app-names) or replaces, and the generic names Plasma falls
 # back to. The board draws one set for light and dark.
 DRAWN_APPS = {
@@ -742,7 +742,7 @@ DRAWN_APPS = {
     "wildos-calendar.svg": ["org.wildos.calendar", "office-calendar", "x-office-calendar"],
     # The icon page names these wildos-<app>, which is what the apps'
     # launchers ask for. Without that name here the lookup skipped this theme
-    # for the app's own hicolor copy, or the Wild OS logo if that was missing.
+    # for the app's own hicolor copy, or the Loomra OS logo if that was missing.
     # Ark and the stock players take the same drawings.
     "wildos-music.svg": ["wildos-music", "org.wildos.music", "multimedia-audio-player", "elisa", "org.kde.elisa"],
     "wildos-videos.svg": ["wildos-videos", "org.wildos.videos", "multimedia-video-player", "dragonplayer",
@@ -774,7 +774,7 @@ DRAWN_MIMETYPES = {
 
 # Apps that install their icon into hicolor themselves, with any generic
 # names that should show it too. The theme carries a copy so it holds every
-# Wild OS app icon; run this again after changing one. Board 16.9 draws Mail,
+# Loomra OS app icon; run this again after changing one. Board 16.9 draws Mail,
 # Write, Tables and Remote exactly as these files, and 12.17 Slides.
 PACKAGE_APPS = {
     "wildos-mail/data/org.wildos.mail.svg": ["internet-mail"],
@@ -792,18 +792,18 @@ HERE = Path(__file__).resolve().parent
 SOURCES = HERE.parent / "icons"
 PACKAGES = HERE.parent.parent
 
-# Each Wild OS theme sits on the Fluent theme of the same brightness. Light
+# Each Loomra OS theme sits on the Fluent theme of the same brightness. Light
 # takes Fluent's -light variant: plain Fluent draws its panel glyphs light
 # for a dark taskbar, which would vanish on the light one.
 THEMES = {
-    "WildOS": ("Wild OS", "Fluent-yellow-light,breeze,hicolor"),
-    "WildOS-dark": ("Wild OS dark", "Fluent-yellow-dark,breeze-dark,hicolor"),
+    "WildOS": ("Loomra OS", "Fluent-yellow-light,breeze,hicolor"),
+    "WildOS-dark": ("Loomra OS dark", "Fluent-yellow-dark,breeze-dark,hicolor"),
 }
 
 
 INDEX = """[Icon Theme]
 Name={name}
-Comment=Wild OS app, document and interface icons on the Fluent icon theme
+Comment=Loomra OS app, document and interface icons on the Fluent icon theme
 Inherits={inherits}
 Example=folder
 DisplayDepth=32

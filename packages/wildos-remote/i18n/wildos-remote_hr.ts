@@ -1433,8 +1433,8 @@
             <translation>Naziv</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS prijenosnik</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS prijenosnik</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Spremi u moj privjesak ključeva</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Vaš privjesak ključeva zaključan je vašom Wild OS zaporkom, pa se spremljene zaporke mogu čitati samo dok ste prijavljeni. Ništa se ne sprema dok Windows to ne prihvati.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Vaš privjesak ključeva zaključan je vašom Loomra OS zaporkom, pa se spremljene zaporke mogu čitati samo dok ste prijavljeni. Ništa se ne sprema dok Windows to ne prihvati.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Spremi u moj privjesak ključeva</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Vaš privjesak ključeva zaključan je vašom Wild OS zaporkom, pa se spremljene zaporke mogu čitati samo dok ste prijavljeni. Ništa se ne sprema dok poslužitelj to ne prihvati.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Vaš privjesak ključeva zaključan je vašom Loomra OS zaporkom, pa se spremljene zaporke mogu čitati samo dok ste prijavljeni. Ništa se ne sprema dok poslužitelj to ne prihvati.</translation>
         </message>
         <message>
             <source>Cancel</source>

@@ -1275,8 +1275,8 @@
             <translation>스크롤 스트립</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
-            <translation>Wild OS에 오신 것을 환영합니다. 이 사본을 만든 뒤에 업데이트가 나왔으니 지금 설치하는 것이 좋습니다. 나중에 이 아이콘에서 설치할 수도 있습니다.</translation>
+            <source>Welcome to Loomra OS. Updates came out after this copy was made, so it's worth installing them now. You can also do it later from this icon.</source>
+            <translation>Loomra OS에 오신 것을 환영합니다. 이 사본을 만든 뒤에 업데이트가 나왔으니 지금 설치하는 것이 좋습니다. 나중에 이 아이콘에서 설치할 수도 있습니다.</translation>
         </message>
         <message>
             <source>What's new</source>
@@ -2914,8 +2914,8 @@
             <translation>%2 중 %1</translation>
         </message>
         <message>
-            <source>Unused memory goes back to Wild OS</source>
-            <translation>사용하지 않는 메모리는 Wild OS로 반환됩니다</translation>
+            <source>Unused memory goes back to Loomra OS</source>
+            <translation>사용하지 않는 메모리는 Loomra OS로 반환됩니다</translation>
         </message>
         <message>
             <source>No processor use. Ready in about a second.</source>
@@ -2926,8 +2926,8 @@
             <translation>Windows를 준비하는 중입니다. 준비되면 바로 앱이 열립니다.</translation>
         </message>
         <message>
-            <source>Installing Windows and Office updates that Wild OS has tested. Your apps open as normal once it's done.</source>
-            <translation>Wild OS에서 테스트한 Windows 및 Office 업데이트를 설치하는 중입니다. 완료되면 앱이 평소처럼 열립니다.</translation>
+            <source>Installing Windows and Office updates that Loomra OS has tested. Your apps open as normal once it's done.</source>
+            <translation>Loomra OS에서 테스트한 Windows 및 Office 업데이트를 설치하는 중입니다. 완료되면 앱이 평소처럼 열립니다.</translation>
         </message>
         <message>
             <source>Open now</source>
@@ -3255,8 +3255,8 @@
             <translation>차단된 USB 장치</translation>
         </message>
         <message>
-            <source>Wild OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
-            <translation>Wild OS는 허용하기 전까지 새 USB 장치를 차단합니다. 알고 있는 장치만 허용하세요.</translation>
+            <source>Loomra OS holds back new USB devices until you say they're OK. Only allow devices you recognise.</source>
+            <translation>Loomra OS는 허용하기 전까지 새 USB 장치를 차단합니다. 알고 있는 장치만 허용하세요.</translation>
         </message>
         <message>
             <source>Unnamed USB device</source>
@@ -4210,8 +4210,8 @@
             <translation>최신 상태입니다</translation>
         </message>
         <message>
-            <source>Updates start once Wild OS is installed</source>
-            <translation>Wild OS를 설치하면 업데이트가 시작됩니다</translation>
+            <source>Updates start once Loomra OS is installed</source>
+            <translation>Loomra OS를 설치하면 업데이트가 시작됩니다</translation>
         </message>
         <message>
             <source>Not checked for 1 day</source>
@@ -4575,8 +4575,8 @@
             <translation>업데이트를 완료하려면 다시 시작하세요</translation>
         </message>
         <message>
-            <source>Wild OS is up to date</source>
-            <translation>Wild OS가 최신 상태입니다</translation>
+            <source>Loomra OS is up to date</source>
+            <translation>Loomra OS가 최신 상태입니다</translation>
         </message>
         <message>
             <source>Not checked for updates lately</source>
@@ -4587,8 +4587,8 @@
             <translation>아직 업데이트를 확인하지 않았습니다</translation>
         </message>
         <message>
-            <source>Wild OS keeps itself up to date once it is on your computer.</source>
-            <translation>Wild OS는 컴퓨터에 설치되면 스스로 최신 상태를 유지합니다.</translation>
+            <source>Loomra OS keeps itself up to date once it is on your computer.</source>
+            <translation>Loomra OS는 컴퓨터에 설치되면 스스로 최신 상태를 유지합니다.</translation>
         </message>
         <message>
             <source>The update service is not installed on this computer.</source>
@@ -5003,8 +5003,8 @@
             <translation>업데이트가 일시 중지됨</translation>
         </message>
         <message>
-            <source>Wild OS updates install by themselves. You can keep working.</source>
-            <translation>Wild OS 업데이트는 자동으로 설치됩니다. 계속 작업하셔도 됩니다.</translation>
+            <source>Loomra OS updates install by themselves. You can keep working.</source>
+            <translation>Loomra OS 업데이트는 자동으로 설치됩니다. 계속 작업하셔도 됩니다.</translation>
         </message>
         <message>
             <source>Main and side</source>

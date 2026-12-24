@@ -19,7 +19,7 @@ import re
 import subprocess
 import sys
 
-MARK = "# Wild OS: Windows games"
+MARK = "# Loomra OS: Windows games"
 FSTAB = "/etc/fstab"
 
 

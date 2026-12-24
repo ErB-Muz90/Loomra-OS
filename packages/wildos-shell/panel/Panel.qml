@@ -31,7 +31,7 @@ Item {
 
     property Item containment
 
-    // Wild OS draws the horizontal taskbar's glass itself, in one of the two
+    // Loomra OS draws the horizontal taskbar's glass itself, in one of the two
     // styles of the Taskbar artboard (Settings > Personalisation > Taskbar
     // style). Docked, the default: one bar 52 px tall across the bottom of
     // the screen. Floating: one pill around each run of widgets between
@@ -206,7 +206,7 @@ Item {
     onScreenNameChanged: publishPills()
     onKindKnownChanged: publishPills()
 
-    // Wild OS has two kinds of panel: the taskbar, and the top bar
+    // Loomra OS has two kinds of panel: the taskbar, and the top bar
     // (Settings > Personalisation > Top bar), a panel on each screen holding
     // only org.wildos.topbar. That widget draws the whole bar, glass and
     // all, so its panel draws nothing: no pills, no background, no padding,
@@ -974,7 +974,7 @@ Item {
         height: root.topBar ? root.height : root.verticalPanel ? (root.usePills ? root.height : root.height - fixedBottomFloatingPadding - fixedTopFloatingPadding) : (root.usePills ? root.pillHeight : panel.thickness)
     }
 
-    // Wild OS: a right click on the taskbar's empty space (around the pills,
+    // Loomra OS: a right click on the taskbar's empty space (around the pills,
     // on a spacer, between app buttons) opens the taskbar menu of
     // MenusShell.dc in place of Plasma's widget menu. A press on any other
     // widget is passed on, so app buttons, Start and the status icons keep
@@ -1428,7 +1428,7 @@ Item {
             path: "/component/kwin",
             iface: "org.kde.kglobalaccel.Component",
             member: "invokeShortcut",
-            arguments: [new DBus.string("Wild OS show desktop")],
+            arguments: [new DBus.string("Loomra OS show desktop")],
         });
     }
 

@@ -68,8 +68,8 @@
             <translation>Προδιαγραφές συσκευής</translation>
         </message>
         <message>
-            <source>Wild OS specifications</source>
-            <translation>Προδιαγραφές Wild OS</translation>
+            <source>Loomra OS specifications</source>
+            <translation>Προδιαγραφές Loomra OS</translation>
         </message>
         <message>
             <source>Copied</source>
@@ -156,8 +156,8 @@
             <translation>Έκδοση %1</translation>
         </message>
         <message>
-            <source>Wild OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
-            <translation>Το Wild OS είναι ελεύθερο λογισμικό ανοιχτού κώδικα. Μπορείτε ελεύθερα να το χρησιμοποιείτε, να το μοιράζεστε και να το αλλάζετε σύμφωνα με τους όρους των αδειών του.</translation>
+            <source>Loomra OS is free and open source. You are free to use it, share it and change it under the terms of its licences.</source>
+            <translation>Το Loomra OS είναι ελεύθερο λογισμικό ανοιχτού κώδικα. Μπορείτε ελεύθερα να το χρησιμοποιείτε, να το μοιράζεστε και να το αλλάζετε σύμφωνα με τους όρους των αδειών του.</translation>
         </message>
         <message>
             <source>Licence terms</source>
@@ -196,8 +196,8 @@
             <translation>Βοήθεια</translation>
         </message>
         <message>
-            <source>Guides for using and fixing Wild OS at help.wildos.io</source>
-            <translation>Οδηγοί για τη χρήση και την επιδιόρθωση του Wild OS στο help.wildos.io</translation>
+            <source>Guides for using and fixing Loomra OS at help.wildos.io</source>
+            <translation>Οδηγοί για τη χρήση και την επιδιόρθωση του Loomra OS στο help.wildos.io</translation>
         </message>
         <message>
             <source>Report a problem</source>
@@ -208,8 +208,8 @@
             <translation>Πείτε μας τι πήγε στραβά για να διορθωθεί</translation>
         </message>
         <message>
-            <source>Wild OS website</source>
-            <translation>Ιστότοπος του Wild OS</translation>
+            <source>Loomra OS website</source>
+            <translation>Ιστότοπος του Loomra OS</translation>
         </message>
         <message>
             <source>Source code</source>
@@ -289,12 +289,12 @@
     <context>
         <name>Accessibility</name>
         <message>
-            <source>Wild OS couldn't save the pointer. Check there's space left on the disk.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αποθηκεύσει τον δείκτη. Ελέγξτε ότι έχει απομείνει χώρος στον δίσκο.</translation>
+            <source>Loomra OS couldn't save the pointer. Check there's space left on the disk.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αποθηκεύσει τον δείκτη. Ελέγξτε ότι έχει απομείνει χώρος στον δίσκο.</translation>
         </message>
         <message>
-            <source>That file isn't a pointer Wild OS can use.</source>
-            <translation>Αυτό το αρχείο δεν είναι δείκτης που μπορεί να χρησιμοποιήσει το Wild OS.</translation>
+            <source>That file isn't a pointer Loomra OS can use.</source>
+            <translation>Αυτό το αρχείο δεν είναι δείκτης που μπορεί να χρησιμοποιήσει το Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -428,8 +428,8 @@
             <translation>Πιο έντονο κείμενο σε γυαλί</translation>
         </message>
         <message>
-            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Wild OS apps</source>
-            <translation>Συμπαγές φόντο και φωτεινότερο κείμενο στη γραμμή εργασιών, στην Έναρξη, στα αναδυόμενα πλαίσια και στις εφαρμογές Wild OS</translation>
+            <source>Solid backing and brighter text on the taskbar, Start, flyouts and Loomra OS apps</source>
+            <translation>Συμπαγές φόντο και φωτεινότερο κείμενο στη γραμμή εργασιών, στην Έναρξη, στα αναδυόμενα πλαίσια και στις εφαρμογές Loomra OS</translation>
         </message>
         <message>
             <source>Blur windows in the background</source>
@@ -1047,8 +1047,8 @@
             <translation>Να γίνει επαναφορά της σύνθετης προστασίας;</translation>
         </message>
         <message>
-            <source>Everything on this page goes back to how Wild OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
-            <translation>Όλα όσα βρίσκονται σε αυτήν τη σελίδα επανέρχονται στην κατάσταση που έχει το Wild OS αρχικά και ό,τι αλλάξατε εδώ ξεχνιέται. Η Αυστηρή και η Μέγιστη προστασία ενεργοποιούν ξανά τις επιλογές τους.</translation>
+            <source>Everything on this page goes back to how Loomra OS comes, and what you changed here is forgotten. Strict and Maximum protection switch their options on again.</source>
+            <translation>Όλα όσα βρίσκονται σε αυτήν τη σελίδα επανέρχονται στην κατάσταση που έχει το Loomra OS αρχικά και ό,τι αλλάξατε εδώ ξεχνιέται. Η Αυστηρή και η Μέγιστη προστασία ενεργοποιούν ξανά τις επιλογές τους.</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -1253,8 +1253,8 @@
             <translation>Ο υπολογιστής δεν έκανε επανεκκίνηση</translation>
         </message>
         <message>
-            <source>Wild OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
-            <translation>Το Wild OS εγκαταστάθηκε σε λειτουργία legacy BIOS, η οποία δεν έχει Ασφαλή εκκίνηση. Ο ίδιος ο υπολογιστής την υποστηρίζει.</translation>
+            <source>Loomra OS was installed in legacy BIOS mode, which has no Secure Boot. The PC itself supports it.</source>
+            <translation>Το Loomra OS εγκαταστάθηκε σε λειτουργία legacy BIOS, η οποία δεν έχει Ασφαλή εκκίνηση. Ο ίδιος ο υπολογιστής την υποστηρίζει.</translation>
         </message>
         <message>
             <source>Only lets trusted software start the PC.</source>
@@ -1293,8 +1293,8 @@
             <translation>Αυτός ο επεξεργαστής κατασκευάστηκε πριν υπάρξει το IOMMU. Μόνο ένας νεότερος επεξεργαστής το διαθέτει.</translation>
         </message>
         <message>
-            <source>Wild OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
-            <translation>Το Wild OS το κρατά ανενεργό σε αυτόν τον υπολογιστή, επειδή αυτό το μοντέλο δεν ξυπνά από την αναστολή όταν είναι ενεργό.</translation>
+            <source>Loomra OS keeps it off on this PC, because this model does not wake from sleep with it on.</source>
+            <translation>Το Loomra OS το κρατά ανενεργό σε αυτόν τον υπολογιστή, επειδή αυτό το μοντέλο δεν ξυπνά από την αναστολή όταν είναι ενεργό.</translation>
         </message>
         <message>
             <source>Stops devices reading memory they should not. Called VT-d on Intel and AMD-Vi on AMD.</source>
@@ -1499,8 +1499,8 @@
             <translation>Αυτός ο υπολογιστής δεν μπορεί να τρέξει παιχνίδια με Easy Anti-Cheat</translation>
         </message>
         <message>
-            <source>Wild OS would need installing again to run these games</source>
-            <translation>Το Wild OS θα έπρεπε να εγκατασταθεί ξανά για να τρέξουν αυτά τα παιχνίδια</translation>
+            <source>Loomra OS would need installing again to run these games</source>
+            <translation>Το Loomra OS θα έπρεπε να εγκατασταθεί ξανά για να τρέξουν αυτά τα παιχνίδια</translation>
         </message>
         <message>
             <source>Looking at how this PC starts up. This takes a few seconds.</source>
@@ -1511,16 +1511,16 @@
             <translation>Και οι πέντε έλεγχοι πέρασαν. Δεν χρειάζεται να κάνετε τίποτα άλλο.</translation>
         </message>
         <message>
-            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Wild OS starts as usual.</source>
-            <translation>Κατά την εκκίνηση εμφανίζεται μια μπλε οθόνη. Επιλέξτε Enroll MOK και πληκτρολογήστε τον κωδικό σας. Έπειτα το Wild OS ξεκινά κανονικά.</translation>
+            <source>A blue screen appears at start-up. Choose Enroll MOK and type your code. Then Loomra OS starts as usual.</source>
+            <translation>Κατά την εκκίνηση εμφανίζεται μια μπλε οθόνη. Επιλέξτε Enroll MOK και πληκτρολογήστε τον κωδικό σας. Έπειτα το Loomra OS ξεκινά κανονικά.</translation>
         </message>
         <message>
             <source>It is missing hardware these games need. Nothing in settings can change that.</source>
             <translation>Του λείπει υλικό που χρειάζονται αυτά τα παιχνίδια. Καμία ρύθμιση δεν μπορεί να το αλλάξει αυτό.</translation>
         </message>
         <message>
-            <source>Your PC is up to it. Wild OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
-            <translation>Ο υπολογιστής σας τα καταφέρνει. Το Wild OS εγκαταστάθηκε με τον παλαιότερο τρόπο, που λέγεται legacy BIOS, και αυτός ο τρόπος δεν έχει Ασφαλή εκκίνηση.</translation>
+            <source>Your PC is up to it. Loomra OS was installed the older way, called legacy BIOS, and that way has no Secure Boot.</source>
+            <translation>Ο υπολογιστής σας τα καταφέρνει. Το Loomra OS εγκαταστάθηκε με τον παλαιότερο τρόπο, που λέγεται legacy BIOS, και αυτός ο τρόπος δεν έχει Ασφαλή εκκίνηση.</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -1563,20 +1563,20 @@
             <translation>Στις ρυθμίσεις υλικολογισμικού του υπολογιστή σας, ορίστε τη λειτουργία εκκίνησης σε %1 και απενεργοποιήστε το %2 ή το %3.</translation>
         </message>
         <message>
-            <source>Install Wild OS again from the USB stick, then come back to this page.</source>
-            <translation>Εγκαταστήστε ξανά το Wild OS από το USB stick και έπειτα επιστρέψτε σε αυτήν τη σελίδα.</translation>
+            <source>Install Loomra OS again from the USB stick, then come back to this page.</source>
+            <translation>Εγκαταστήστε ξανά το Loomra OS από το USB stick και έπειτα επιστρέψτε σε αυτήν τη σελίδα.</translation>
         </message>
         <message>
-            <source>Nothing else about Wild OS needs this. It is only for these games.</source>
-            <translation>Τίποτα άλλο στο Wild OS δεν το χρειάζεται. Είναι μόνο για αυτά τα παιχνίδια.</translation>
+            <source>Nothing else about Loomra OS needs this. It is only for these games.</source>
+            <translation>Τίποτα άλλο στο Loomra OS δεν το χρειάζεται. Είναι μόνο για αυτά τα παιχνίδια.</translation>
         </message>
         <message>
             <source>Open Backup</source>
             <translation>Άνοιγμα της Δημιουργίας αντιγράφων ασφαλείας</translation>
         </message>
         <message>
-            <source>This is a rule of the anti-cheat, not of Wild OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
-            <translation>Αυτός είναι κανόνας του anti-cheat, όχι του Wild OS. Όλα τα άλλα λειτουργούν κανονικά, όπως και τα παιχνίδια που χρησιμοποιούν άλλο anti-cheat ή κανένα.</translation>
+            <source>This is a rule of the anti-cheat, not of Loomra OS. Everything else works as normal, and so do games that use other anti-cheat or none.</source>
+            <translation>Αυτός είναι κανόνας του anti-cheat, όχι του Loomra OS. Όλα τα άλλα λειτουργούν κανονικά, όπως και τα παιχνίδια που χρησιμοποιούν άλλο anti-cheat ή κανένα.</translation>
         </message>
         <message>
             <source>Secure Boot and IOMMU are next, once the driver is signed.</source>
@@ -1631,16 +1631,16 @@
             <translation>Έλεγχος</translation>
         </message>
         <message>
-            <source>Wild OS looks again and tells you the games will start.</source>
-            <translation>Το Wild OS ελέγχει ξανά και σας λέει ότι τα παιχνίδια θα ξεκινήσουν.</translation>
+            <source>Loomra OS looks again and tells you the games will start.</source>
+            <translation>Το Loomra OS ελέγχει ξανά και σας λέει ότι τα παιχνίδια θα ξεκινήσουν.</translation>
         </message>
         <message>
-            <source>Wild OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
-            <translation>Το Wild OS τα κάνει με τη σειρά που κρατά την οθόνη σας σε λειτουργία. Γίνονται δύο επανεκκινήσεις και σας φέρνει πίσω εδώ μετά από την καθεμία.</translation>
+            <source>Loomra OS does these in the order that keeps your screen working. There are two restarts, and it brings you back here after each.</source>
+            <translation>Το Loomra OS τα κάνει με τη σειρά που κρατά την οθόνη σας σε λειτουργία. Γίνονται δύο επανεκκινήσεις και σας φέρνει πίσω εδώ μετά από την καθεμία.</translation>
         </message>
         <message>
-            <source>Wild OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
-            <translation>Το Wild OS το κάνει με τη σειρά που κρατά την οθόνη σας σε λειτουργία. Γίνεται μία επανεκκίνηση και σας φέρνει πίσω εδώ μετά από αυτήν.</translation>
+            <source>Loomra OS does this in the order that keeps your screen working. There is one restart, and it brings you back here after it.</source>
+            <translation>Το Loomra OS το κάνει με τη σειρά που κρατά την οθόνη σας σε λειτουργία. Γίνεται μία επανεκκίνηση και σας φέρνει πίσω εδώ μετά από αυτήν.</translation>
         </message>
         <message>
             <source>Windows on this PC uses BitLocker. It may ask for its recovery key once after step %1.</source>
@@ -1671,12 +1671,12 @@
             <translation>Η μπλε οθόνη εκκίνησης</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the NVIDIA driver with a key made for this PC.</source>
-            <translation>Η Ασφαλής εκκίνηση φορτώνει μόνο προγράμματα οδήγησης που εμπιστεύεται. Το Wild OS μπορεί να υπογράψει το πρόγραμμα οδήγησης NVIDIA με ένα κλειδί φτιαγμένο για αυτόν τον υπολογιστή.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the NVIDIA driver with a key made for this PC.</source>
+            <translation>Η Ασφαλής εκκίνηση φορτώνει μόνο προγράμματα οδήγησης που εμπιστεύεται. Το Loomra OS μπορεί να υπογράψει το πρόγραμμα οδήγησης NVIDIA με ένα κλειδί φτιαγμένο για αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>Secure Boot only loads drivers it trusts. Wild OS can sign the drivers built on this PC with a key made for it.</source>
-            <translation>Η Ασφαλής εκκίνηση φορτώνει μόνο προγράμματα οδήγησης που εμπιστεύεται. Το Wild OS μπορεί να υπογράψει τα προγράμματα οδήγησης που δημιουργήθηκαν σε αυτόν τον υπολογιστή με ένα κλειδί φτιαγμένο ειδικά για αυτόν.</translation>
+            <source>Secure Boot only loads drivers it trusts. Loomra OS can sign the drivers built on this PC with a key made for it.</source>
+            <translation>Η Ασφαλής εκκίνηση φορτώνει μόνο προγράμματα οδήγησης που εμπιστεύεται. Το Loomra OS μπορεί να υπογράψει τα προγράμματα οδήγησης που δημιουργήθηκαν σε αυτόν τον υπολογιστή με ένα κλειδί φτιαγμένο ειδικά για αυτόν.</translation>
         </message>
         <message>
             <source>You approve that key once, on a blue screen that appears the next time the PC starts. The next two steps get you ready for it.</source>
@@ -1719,8 +1719,8 @@
             <translation>Σημειώστε τον ή τραβήξτε μια φωτογραφία. Θα τον πληκτρολογήσετε στην μπλε οθόνη, όπου δεν εμφανίζεται τίποτα καθώς πληκτρολογείτε.</translation>
         </message>
         <message>
-            <source>It works once. After the restart Wild OS forgets it.</source>
-            <translation>Λειτουργεί μία φορά. Μετά την επανεκκίνηση το Wild OS τον ξεχνά.</translation>
+            <source>It works once. After the restart Loomra OS forgets it.</source>
+            <translation>Λειτουργεί μία φορά. Μετά την επανεκκίνηση το Loomra OS τον ξεχνά.</translation>
         </message>
         <message>
             <source>Choose my own code</source>
@@ -1755,32 +1755,32 @@
             <translation>Πληκτρολογήστε τον κωδικό σας, %1, και πατήστε Enter. Δεν εμφανίζεται τίποτα καθώς πληκτρολογείτε.</translation>
         </message>
         <message>
-            <source>Choose %1. Wild OS then starts as usual.</source>
-            <translation>Επιλέξτε %1. Έπειτα το Wild OS ξεκινά κανονικά.</translation>
+            <source>Choose %1. Loomra OS then starts as usual.</source>
+            <translation>Επιλέξτε %1. Έπειτα το Loomra OS ξεκινά κανονικά.</translation>
         </message>
         <message>
             <source>Use the arrow keys and Enter. The mouse does not work there. Take a photo of this page first.</source>
             <translation>Χρησιμοποιήστε τα βελάκια και το Enter. Το ποντίκι δεν λειτουργεί εκεί. Τραβήξτε πρώτα μια φωτογραφία αυτής της σελίδας.</translation>
         </message>
         <message>
-            <source>If you miss it, nothing breaks. Wild OS starts as normal and you can try again from here.</source>
-            <translation>Αν τη χάσετε, δεν χαλάει τίποτα. Το Wild OS ξεκινά κανονικά και μπορείτε να δοκιμάσετε ξανά από εδώ.</translation>
+            <source>If you miss it, nothing breaks. Loomra OS starts as normal and you can try again from here.</source>
+            <translation>Αν τη χάσετε, δεν χαλάει τίποτα. Το Loomra OS ξεκινά κανονικά και μπορείτε να δοκιμάσετε ξανά από εδώ.</translation>
         </message>
         <message>
             <source>Restart later</source>
             <translation>Επανεκκίνηση αργότερα</translation>
         </message>
         <message>
-            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Αυτός ο υπολογιστής έχει τσιπ TPM 2.0, αλλά είναι απενεργοποιημένο στο υλικολογισμικό, την οθόνη ρυθμίσεων που εμφανίζεται πριν από το Wild OS. Το Wild OS μπορεί να κάνει επανεκκίνηση κατευθείαν σε αυτήν.</translation>
+            <source>This PC has a TPM 2.0 chip, but it is turned off in the firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Αυτός ο υπολογιστής έχει τσιπ TPM 2.0, αλλά είναι απενεργοποιημένο στο υλικολογισμικό, την οθόνη ρυθμίσεων που εμφανίζεται πριν από το Loomra OS. Το Loomra OS μπορεί να κάνει επανεκκίνηση κατευθείαν σε αυτήν.</translation>
         </message>
         <message>
-            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Το IOMMU είναι ένας διακόπτης στο υλικολογισμικό του υπολογιστή σας, την οθόνη ρυθμίσεων που εμφανίζεται πριν από το Wild OS. Το Wild OS μπορεί να κάνει επανεκκίνηση κατευθείαν σε αυτήν.</translation>
+            <source>IOMMU is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Το IOMMU είναι ένας διακόπτης στο υλικολογισμικό του υπολογιστή σας, την οθόνη ρυθμίσεων που εμφανίζεται πριν από το Loomra OS. Το Loomra OS μπορεί να κάνει επανεκκίνηση κατευθείαν σε αυτήν.</translation>
         </message>
         <message>
-            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Wild OS. Wild OS can restart straight into it.</source>
-            <translation>Η Ασφαλής εκκίνηση είναι ένας διακόπτης στο υλικολογισμικό του υπολογιστή σας, την οθόνη ρυθμίσεων που εμφανίζεται πριν από το Wild OS. Το Wild OS μπορεί να κάνει επανεκκίνηση κατευθείαν σε αυτήν.</translation>
+            <source>Secure Boot is a switch in your PC's firmware, the settings screen that comes before Loomra OS. Loomra OS can restart straight into it.</source>
+            <translation>Η Ασφαλής εκκίνηση είναι ένας διακόπτης στο υλικολογισμικό του υπολογιστή σας, την οθόνη ρυθμίσεων που εμφανίζεται πριν από το Loomra OS. Το Loomra OS μπορεί να κάνει επανεκκίνηση κατευθείαν σε αυτήν.</translation>
         </message>
         <message>
             <source>What to look for</source>
@@ -1911,8 +1911,8 @@
             <translation>Επανεκκίνηση στις ρυθμίσεις υλικολογισμικού</translation>
         </message>
         <message>
-            <source>These drivers are not signed, and they did not come with Wild OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
-            <translation>Αυτά τα προγράμματα οδήγησης δεν είναι υπογεγραμμένα και δεν ήρθαν με το Wild OS. Τα παιχνίδια με Easy Anti-Cheat δεν θα ξεκινούν όσο είναι φορτωμένο οποιοδήποτε από αυτά.</translation>
+            <source>These drivers are not signed, and they did not come with Loomra OS. Games with Easy Anti-Cheat will not start while any of them is loaded.</source>
+            <translation>Αυτά τα προγράμματα οδήγησης δεν είναι υπογεγραμμένα και δεν ήρθαν με το Loomra OS. Τα παιχνίδια με Easy Anti-Cheat δεν θα ξεκινούν όσο είναι φορτωμένο οποιοδήποτε από αυτά.</translation>
         </message>
         <message>
             <source>A virtual camera, added by a screen recording app.</source>
@@ -1943,8 +1943,8 @@
             <translation>Πώς να το αφαιρέσετε</translation>
         </message>
         <message>
-            <source>Wild OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
-            <translation>Το Wild OS δεν μπορεί να τα υπογράψει για εσάς. Αφαιρέστε όσα δεν χρειάζεστε ή ζητήστε από τον κατασκευαστή τους μια υπογεγραμμένη έκδοση.</translation>
+            <source>Loomra OS can't sign these for you. Remove the ones you do not need, or ask whoever makes them for a signed version.</source>
+            <translation>Το Loomra OS δεν μπορεί να τα υπογράψει για εσάς. Αφαιρέστε όσα δεν χρειάζεστε ή ζητήστε από τον κατασκευαστή τους μια υπογεγραμμένη έκδοση.</translation>
         </message>
         <message>
             <source>Every driver loaded now is signed.</source>
@@ -1971,8 +1971,8 @@
             <translation>Κλείσιμο</translation>
         </message>
         <message>
-            <source>If you see %1 or %2, set it to %3 too. Wild OS needs it to start.</source>
-            <translation>Αν δείτε το %1 ή το %2, ορίστε το κι αυτό σε %3. Το Wild OS το χρειάζεται για να ξεκινήσει.</translation>
+            <source>If you see %1 or %2, set it to %3 too. Loomra OS needs it to start.</source>
+            <translation>Αν δείτε το %1 ή το %2, ορίστε το κι αυτό σε %3. Το Loomra OS το χρειάζεται για να ξεκινήσει.</translation>
         </message>
         <message>
             <source>The start-up settings were not changed</source>
@@ -2007,8 +2007,8 @@
             <translation>Ρυθμίστηκε. Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί.</translation>
         </message>
         <message>
-            <source>Wild OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
-            <translation>Το Wild OS εμποδίζει τα προγράμματα να εξετάζουν το ένα το άλλο, αλλά το anti-cheat πρέπει να εξετάζει το παιχνίδι. Αυτό επιτρέπει σε ένα πρόγραμμα να εξετάζει όσα ξεκίνησε το ίδιο, όπως κάνουν το Debian και το Ubuntu.</translation>
+            <source>Loomra OS stops programs looking at each other, and anti-cheat has to look at the game. This lets a program look at the ones it started, as Debian and Ubuntu do.</source>
+            <translation>Το Loomra OS εμποδίζει τα προγράμματα να εξετάζουν το ένα το άλλο, αλλά το anti-cheat πρέπει να εξετάζει το παιχνίδι. Αυτό επιτρέπει σε ένα πρόγραμμα να εξετάζει όσα ξεκίνησε το ίδιο, όπως κάνουν το Debian και το Ubuntu.</translation>
         </message>
         <message>
             <source>Easy Anti-Cheat service</source>
@@ -2019,12 +2019,12 @@
             <translation>Εγκαταστάθηκε από την Epic, για κάθε παιχνίδι που τη χρησιμοποιεί.</translation>
         </message>
         <message>
-            <source>Installed, but your account is not allowed to use it yet. Wild OS can sort that.</source>
-            <translation>Εγκαταστάθηκε, αλλά ο λογαριασμός σας δεν επιτρέπεται ακόμη να τη χρησιμοποιεί. Το Wild OS μπορεί να το διορθώσει.</translation>
+            <source>Installed, but your account is not allowed to use it yet. Loomra OS can sort that.</source>
+            <translation>Εγκαταστάθηκε, αλλά ο λογαριασμός σας δεν επιτρέπεται ακόμη να τη χρησιμοποιεί. Το Loomra OS μπορεί να το διορθώσει.</translation>
         </message>
         <message>
-            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Wild OS can install it now.</source>
-            <translation>Τα παιχνίδια την εγκαθιστούν από την Epic την πρώτη φορά που ξεκινούν. Χωρίς αυτήν σταματούν με απρόσμενο σφάλμα. Το Wild OS μπορεί να την εγκαταστήσει τώρα.</translation>
+            <source>Games install this from Epic the first time they start. Without it they stop with an unexpected error. Loomra OS can install it now.</source>
+            <translation>Τα παιχνίδια την εγκαθιστούν από την Epic την πρώτη φορά που ξεκινούν. Χωρίς αυτήν σταματούν με απρόσμενο σφάλμα. Το Loomra OS μπορεί να την εγκαταστήσει τώρα.</translation>
         </message>
         <message>
             <source>Installed</source>
@@ -2043,8 +2043,8 @@
             <translation>Ρυθμίσεις εκκίνησης</translation>
         </message>
         <message>
-            <source>Wild OS sets these up once everything above is done.</source>
-            <translation>Το Wild OS τις ρυθμίζει μόλις ολοκληρωθούν όλα τα παραπάνω.</translation>
+            <source>Loomra OS sets these up once everything above is done.</source>
+            <translation>Το Loomra OS τις ρυθμίζει μόλις ολοκληρωθούν όλα τα παραπάνω.</translation>
         </message>
         <message>
             <source>The settings Easy Anti-Cheat checks when the PC starts, as Epic sets them up for Debian.</source>
@@ -2059,24 +2059,24 @@
             <translation>Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί η ρύθμιση.</translation>
         </message>
         <message>
-            <source>Wild OS can change this setting for you. It takes a restart.</source>
-            <translation>Το Wild OS μπορεί να αλλάξει αυτήν τη ρύθμιση για εσάς. Απαιτείται επανεκκίνηση.</translation>
+            <source>Loomra OS can change this setting for you. It takes a restart.</source>
+            <translation>Το Loomra OS μπορεί να αλλάξει αυτήν τη ρύθμιση για εσάς. Απαιτείται επανεκκίνηση.</translation>
         </message>
         <message>
-            <source>One is Easy Anti-Cheat's own service, which Wild OS can install for you. The others are below.</source>
-            <translation>Η μία είναι η υπηρεσία του ίδιου του Easy Anti-Cheat, την οποία το Wild OS μπορεί να εγκαταστήσει για εσάς. Οι υπόλοιπες είναι παρακάτω.</translation>
+            <source>One is Easy Anti-Cheat's own service, which Loomra OS can install for you. The others are below.</source>
+            <translation>Η μία είναι η υπηρεσία του ίδιου του Easy Anti-Cheat, την οποία το Loomra OS μπορεί να εγκαταστήσει για εσάς. Οι υπόλοιπες είναι παρακάτω.</translation>
         </message>
         <message>
-            <source>Easy Anti-Cheat's own service is missing. Wild OS can install it for you from Epic.</source>
-            <translation>Λείπει η υπηρεσία του ίδιου του Easy Anti-Cheat. Το Wild OS μπορεί να την εγκαταστήσει για εσάς από την Epic.</translation>
+            <source>Easy Anti-Cheat's own service is missing. Loomra OS can install it for you from Epic.</source>
+            <translation>Λείπει η υπηρεσία του ίδιου του Easy Anti-Cheat. Το Loomra OS μπορεί να την εγκαταστήσει για εσάς από την Epic.</translation>
         </message>
         <message>
             <source>The start-up settings are set up. Restart the PC to finish.</source>
             <translation>Οι ρυθμίσεις εκκίνησης ορίστηκαν. Κάντε επανεκκίνηση του υπολογιστή για να ολοκληρωθεί.</translation>
         </message>
         <message>
-            <source>Wild OS can change the start-up settings for you. It takes a restart.</source>
-            <translation>Το Wild OS μπορεί να αλλάξει τις ρυθμίσεις εκκίνησης για εσάς. Απαιτείται επανεκκίνηση.</translation>
+            <source>Loomra OS can change the start-up settings for you. It takes a restart.</source>
+            <translation>Το Loomra OS μπορεί να αλλάξει τις ρυθμίσεις εκκίνησης για εσάς. Απαιτείται επανεκκίνηση.</translation>
         </message>
     </context>
     <context>
@@ -2769,8 +2769,8 @@
             <translation>Η λειτουργία Windows δεν ανταποκρίθηκε. Κάντε επανεκκίνηση του υπολογιστή και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>The Wild OS version couldn't be removed.</source>
-            <translation>Δεν ήταν δυνατή η αφαίρεση της έκδοσης Wild OS.</translation>
+            <source>The Loomra OS version couldn't be removed.</source>
+            <translation>Δεν ήταν δυνατή η αφαίρεση της έκδοσης Loomra OS.</translation>
         </message>
         <message>
             <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
@@ -3457,16 +3457,16 @@
             <translation>Δεν άλλαξε τίποτα. Για αυτό χρειάζεται κωδικός πρόσβασης διαχειριστή.</translation>
         </message>
         <message>
-            <source>Wild OS could not change where the clock is set from. Try again in a moment.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αλλάξει την πηγή ρύθμισης του ρολογιού. Δοκιμάστε ξανά σε λίγο.</translation>
+            <source>Loomra OS could not change where the clock is set from. Try again in a moment.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αλλάξει την πηγή ρύθμισης του ρολογιού. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
         <message>
-            <source>Wild OS could not change the clock. Try again in a moment.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αλλάξει το ρολόι. Δοκιμάστε ξανά σε λίγο.</translation>
+            <source>Loomra OS could not change the clock. Try again in a moment.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αλλάξει το ρολόι. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
         <message>
-            <source>That is not a date and time Wild OS can set.</source>
-            <translation>Αυτή δεν είναι ημερομηνία και ώρα που μπορεί να ορίσει το Wild OS.</translation>
+            <source>That is not a date and time Loomra OS can set.</source>
+            <translation>Αυτή δεν είναι ημερομηνία και ώρα που μπορεί να ορίσει το Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -3628,8 +3628,8 @@
             <translation>Αυτόματη ρύθμιση ώρας</translation>
         </message>
         <message>
-            <source>Wild OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
-            <translation>Το Wild OS διατηρεί σωστό το ρολόι ρωτώντας αρκετούς ιστότοπους μέσω Tor, ώστε κανένας να μη βλέπει τη διεύθυνσή σας</translation>
+            <source>Loomra OS keeps the clock right by asking several sites through Tor, so none of them sees your address</source>
+            <translation>Το Loomra OS διατηρεί σωστό το ρολόι ρωτώντας αρκετούς ιστότοπους μέσω Tor, ώστε κανένας να μη βλέπει τη διεύθυνσή σας</translation>
         </message>
         <message>
             <source>Keeps the clock right using a time server on the internet</source>
@@ -4088,8 +4088,8 @@
             <translation>Να επιτρέπεται</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for this reader yet.</source>
-            <translation>Το Wild OS δεν έχει ακόμη πρόγραμμα οδήγησης για αυτή τη συσκευή ανάγνωσης.</translation>
+            <source>Loomra OS has no driver for this reader yet.</source>
+            <translation>Το Loomra OS δεν έχει ακόμη πρόγραμμα οδήγησης για αυτή τη συσκευή ανάγνωσης.</translation>
         </message>
         <message>
             <source>Needs a driver</source>
@@ -4456,8 +4456,8 @@
             <translation>Γιατί είναι απενεργοποιημένο</translation>
         </message>
         <message>
-            <source>Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
-            <translation>Το Wild OS κρατά απενεργοποιημένο το πρόγραμμα οδήγησής του, %1: χρειάζεται σπάνια και έχει χρησιμοποιηθεί για επιθέσεις σε υπολογιστές.</translation>
+            <source>Loomra OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.</source>
+            <translation>Το Loomra OS κρατά απενεργοποιημένο το πρόγραμμα οδήγησής του, %1: χρειάζεται σπάνια και έχει χρησιμοποιηθεί για επιθέσεις σε υπολογιστές.</translation>
         </message>
         <message>
             <source>Its driver is switched off on this PC.</source>
@@ -4484,12 +4484,12 @@
             <translation>Κανένα πρόγραμμα οδήγησης δεν το εκτελεί.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it, so the screen runs on a basic stand-in.</source>
-            <translation>Το Wild OS δεν έχει πρόγραμμα οδήγησης για αυτό, οπότε η οθόνη λειτουργεί με ένα βασικό υποκατάστατο.</translation>
+            <source>Loomra OS has no driver for it, so the screen runs on a basic stand-in.</source>
+            <translation>Το Loomra OS δεν έχει πρόγραμμα οδήγησης για αυτό, οπότε η οθόνη λειτουργεί με ένα βασικό υποκατάστατο.</translation>
         </message>
         <message>
-            <source>Wild OS has no driver for it yet.</source>
-            <translation>Το Wild OS δεν έχει ακόμη πρόγραμμα οδήγησης για αυτό.</translation>
+            <source>Loomra OS has no driver for it yet.</source>
+            <translation>Το Loomra OS δεν έχει ακόμη πρόγραμμα οδήγησης για αυτό.</translation>
         </message>
         <message>
             <source>Its driver started, but it isn't working.</source>
@@ -4512,8 +4512,8 @@
             <translation>Το πρόγραμμα οδήγησής του είναι εγκατεστημένο και ξεκινά μετά από επανεκκίνηση.</translation>
         </message>
         <message>
-            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation>Το Linux δεν διαθέτει πρόγραμμα οδήγησης για αυτήν τη συσκευή. Το Wild OS μπορεί να κατεβάσει ένα, μαζί με το λογισμικό της ίδιας της κάμερας από την Apple.</translation>
+            <source>Linux has no driver for it. Loomra OS can download one, with the camera's own software from Apple.</source>
+            <translation>Το Linux δεν διαθέτει πρόγραμμα οδήγησης για αυτήν τη συσκευή. Το Loomra OS μπορεί να κατεβάσει ένα, μαζί με το λογισμικό της ίδιας της κάμερας από την Apple.</translation>
         </message>
     </context>
     <context>
@@ -4786,8 +4786,8 @@
             <translation>Οι ρυθμίσεις οθόνης δεν είναι διαθέσιμες</translation>
         </message>
         <message>
-            <source>Wild OS could not read the screens from the display service.</source>
-            <translation>Το Wild OS δεν μπόρεσε να διαβάσει τις οθόνες από την υπηρεσία οθόνης.</translation>
+            <source>Loomra OS could not read the screens from the display service.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να διαβάσει τις οθόνες από την υπηρεσία οθόνης.</translation>
         </message>
         <message>
             <source>Brightness and colour</source>
@@ -4940,8 +4940,8 @@
             <translation>Στιλ</translation>
         </message>
         <message>
-            <source>Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper</source>
-            <translation>Οι κάρτες κάθονται σε ένα φόντο όπως το υπόλοιπο Wild OS· τα γυμνά γραφικά στοιχεία κάθονται απευθείας πάνω στην ταπετσαρία</translation>
+            <source>Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper</source>
+            <translation>Οι κάρτες κάθονται σε ένα φόντο όπως το υπόλοιπο Loomra OS· τα γυμνά γραφικά στοιχεία κάθονται απευθείας πάνω στην ταπετσαρία</translation>
         </message>
         <message>
             <source>Cards</source>
@@ -4968,8 +4968,8 @@
             <translation>Τα παράθυρα σταματούν σε αυτά</translation>
         </message>
         <message>
-            <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
-            <translation>Οι ενδείξεις προέρχονται από αυτόν τον υπολογιστή και τις εφαρμογές του ίδιου του Wild OS. Μόνο ο Καιρός συνδέεται στο Διαδίκτυο, για να φέρει την πρόγνωση για το μέρος που πληκτρολογείτε.</translation>
+            <source>Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
+            <translation>Οι ενδείξεις προέρχονται από αυτόν τον υπολογιστή και τις εφαρμογές του ίδιου του Loomra OS. Μόνο ο Καιρός συνδέεται στο Διαδίκτυο, για να φέρει την πρόγνωση για το μέρος που πληκτρολογείτε.</translation>
         </message>
     </context>
     <context>
@@ -5018,8 +5018,8 @@
             <translation>Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως το Mac σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης της κάμερας. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Wild OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως το Mac σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης της κάμερας. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Loomra OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -5111,12 +5111,12 @@
             <translation>Κάτι άλλο χρησιμοποιεί τη συσκευή ανάγνωσης δακτυλικών αποτυπωμάτων. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to remove a fingerprint.</source>
-            <translation>Το Wild OS χρειάζεται τον κωδικό πρόσβασής σας για να αφαιρέσει ένα δακτυλικό αποτύπωμα.</translation>
+            <source>Loomra OS needs your password to remove a fingerprint.</source>
+            <translation>Το Loomra OS χρειάζεται τον κωδικό πρόσβασής σας για να αφαιρέσει ένα δακτυλικό αποτύπωμα.</translation>
         </message>
         <message>
-            <source>Wild OS needs your password to add a fingerprint.</source>
-            <translation>Το Wild OS χρειάζεται τον κωδικό πρόσβασής σας για να προσθέσει ένα δακτυλικό αποτύπωμα.</translation>
+            <source>Loomra OS needs your password to add a fingerprint.</source>
+            <translation>Το Loomra OS χρειάζεται τον κωδικό πρόσβασής σας για να προσθέσει ένα δακτυλικό αποτύπωμα.</translation>
         </message>
         <message>
             <source>The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.</source>
@@ -5139,8 +5139,8 @@
             <translation>Αυτός ο κωδικός πρόσβασης δεν είναι σωστός.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password. Try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ελέγξει τον κωδικό πρόσβασής σας. Δοκιμάστε ξανά.</translation>
+            <source>Loomra OS could not check your password. Try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ελέγξει τον κωδικό πρόσβασής σας. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Too quick, hold it a moment longer</source>
@@ -5167,16 +5167,16 @@
             <translation>Για να το αλλάξετε χρειάζεται κωδικός πρόσβασης διαχειριστή.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Το Wild OS δεν μπόρεσε να κάνει την αλλαγή.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να κάνει την αλλαγή.</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
-            <translation>Αυτή η συσκευή ανάγνωσης κρατά ακόμη ένα κλειδί από το Windows Hello, επομένως το Wild OS δεν μπορεί να τη χρησιμοποιήσει. Το Wild OS δεν αλλάζει ποτέ αυτό το κλειδί, επειδή ένα λάθος θα χαλούσε τη συσκευή ανάγνωσης οριστικά. Αν τα Windows βρίσκονται ακόμη σε αυτόν τον υπολογιστή, το κλειδί τους μπορεί να μεταφερθεί: δείτε το help.wildos.io/security/fingerprint-dell-xps/. Μέχρι τότε, συνδεθείτε με τον κωδικό πρόσβασής σας.</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.</source>
+            <translation>Αυτή η συσκευή ανάγνωσης κρατά ακόμη ένα κλειδί από το Windows Hello, επομένως το Loomra OS δεν μπορεί να τη χρησιμοποιήσει. Το Loomra OS δεν αλλάζει ποτέ αυτό το κλειδί, επειδή ένα λάθος θα χαλούσε τη συσκευή ανάγνωσης οριστικά. Αν τα Windows βρίσκονται ακόμη σε αυτόν τον υπολογιστή, το κλειδί τους μπορεί να μεταφερθεί: δείτε το help.wildos.io/security/fingerprint-dell-xps/. Μέχρι τότε, συνδεθείτε με τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check which fingers are set up already. Try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ελέγξει ποια δάχτυλα έχουν ήδη ρυθμιστεί. Δοκιμάστε ξανά.</translation>
+            <source>Loomra OS couldn't check which fingers are set up already. Try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ελέγξει ποια δάχτυλα έχουν ήδη ρυθμιστεί. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Lift your finger off the reader, then swipe again</source>
@@ -5862,8 +5862,8 @@
             <translation>Λειτουργία Windows</translation>
         </message>
         <message>
-            <source>Talks to this PC only and never to your network. Managed by Wild OS.</source>
-            <translation>Επικοινωνεί μόνο με αυτόν τον υπολογιστή και ποτέ με το δίκτυό σας. Διαχειρίζεται από το Wild OS.</translation>
+            <source>Talks to this PC only and never to your network. Managed by Loomra OS.</source>
+            <translation>Επικοινωνεί μόνο με αυτόν τον υπολογιστή και ποτέ με το δίκτυό σας. Διαχειρίζεται από το Loomra OS.</translation>
         </message>
         <message>
             <source>Always on</source>
@@ -5947,8 +5947,8 @@
             <translation>Γραμματοσειρές</translation>
         </message>
         <message>
-            <source>Wild OS default</source>
-            <translation>Προεπιλογή του Wild OS</translation>
+            <source>Loomra OS default</source>
+            <translation>Προεπιλογή του Loomra OS</translation>
         </message>
         <message>
             <source>Looking for fonts</source>
@@ -5967,8 +5967,8 @@
             <translation>Άκυρο</translation>
         </message>
         <message>
-            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
-            <translation>Τα μενού, τα παράθυρα και το κείμενο στο Wild OS και στις άλλες εφαρμογές σας χρησιμοποιούν αυτήν τη γραμματοσειρά. Το μέγεθος κειμένου μένει ίδιο.</translation>
+            <source>Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Τα μενού, τα παράθυρα και το κείμενο στο Loomra OS και στις άλλες εφαρμογές σας χρησιμοποιούν αυτήν τη γραμματοσειρά. Το μέγεθος κειμένου μένει ίδιο.</translation>
         </message>
     </context>
     <context>
@@ -6129,12 +6129,12 @@
             <translation>Κάνει το κείμενο μεγαλύτερο σε όλες τις εφαρμογές</translation>
         </message>
         <message>
-            <source>Reset to Wild OS default</source>
-            <translation>Επαναφορά στην προεπιλογή του Wild OS</translation>
+            <source>Reset to Loomra OS default</source>
+            <translation>Επαναφορά στην προεπιλογή του Loomra OS</translation>
         </message>
         <message>
-            <source>Go back to %1, the font Wild OS is designed in</source>
-            <translation>Επιστροφή στη %1, τη γραμματοσειρά με την οποία σχεδιάστηκε το Wild OS</translation>
+            <source>Go back to %1, the font Loomra OS is designed in</source>
+            <translation>Επιστροφή στη %1, τη γραμματοσειρά με την οποία σχεδιάστηκε το Loomra OS</translation>
         </message>
         <message>
             <source>Reset</source>
@@ -6578,8 +6578,8 @@
             <translation>Όταν είναι ελεύθερο λιγότερο από το 10% του δίσκου, εκκαθαρίζονται τα επιλεγμένα στοιχεία. Ενημερώνεστε για ό,τι αφαιρέθηκε.</translation>
         </message>
         <message>
-            <source>There is no registry to clean and nothing to defragment on Wild OS. This page is only about getting space back.</source>
-            <translation>Στο Wild OS δεν υπάρχει μητρώο προς καθαρισμό ούτε τίποτα προς ανασυγκρότηση. Αυτή η σελίδα αφορά μόνο την ανάκτηση χώρου.</translation>
+            <source>There is no registry to clean and nothing to defragment on Loomra OS. This page is only about getting space back.</source>
+            <translation>Στο Loomra OS δεν υπάρχει μητρώο προς καθαρισμό ούτε τίποτα προς ανασυγκρότηση. Αυτή η σελίδα αφορά μόνο την ανάκτηση χώρου.</translation>
         </message>
         <message>
             <source>Free up %1?</source>
@@ -7162,8 +7162,8 @@
             <translation>Το πρόγραμμα οδήγησης της NVIDIA δεν ξεκίνησε σε αυτόν τον υπολογιστή</translation>
         </message>
         <message>
-            <source>The desktop never appeared with it, so Wild OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
-            <translation>Η επιφάνεια εργασίας δεν εμφανίστηκε με αυτό, γι' αυτό το Wild OS επανέφερε το ανοιχτό πρόγραμμα οδήγησης. Ό,τι έκανε ο υπολογιστής εκείνη τη στιγμή έχει αποθηκευτεί στο /var/log/wildos/graphics-driver.</translation>
+            <source>The desktop never appeared with it, so Loomra OS put the open driver back. What the PC was doing at the time is saved in /var/log/wildos/graphics-driver.</source>
+            <translation>Η επιφάνεια εργασίας δεν εμφανίστηκε με αυτό, γι' αυτό το Loomra OS επανέφερε το ανοιχτό πρόγραμμα οδήγησης. Ό,τι έκανε ο υπολογιστής εκείνη τη στιγμή έχει αποθηκευτεί στο /var/log/wildos/graphics-driver.</translation>
         </message>
         <message>
             <source>Using NVIDIA's driver</source>
@@ -7186,8 +7186,8 @@
             <translation>Ανοιχτό πρόγραμμα οδήγησης (ενσωματωμένο)</translation>
         </message>
         <message>
-            <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
-            <translation>Συνοδεύει το Wild OS και λειτουργεί με κάθε κάρτα NVIDIA. Κατάλληλο για καθημερινή χρήση, πιο αργό σε παιχνίδια και 3D.</translation>
+            <source>Comes with Loomra OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
+            <translation>Συνοδεύει το Loomra OS και λειτουργεί με κάθε κάρτα NVIDIA. Κατάλληλο για καθημερινή χρήση, πιο αργό σε παιχνίδια και 3D.</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7198,20 +7198,20 @@
             <translation>Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης της NVIDIA. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Wild OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed NVIDIA's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης της NVIDIA. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Loomra OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
         </message>
         <message>
-            <source>Nothing appears on screen as you type it. If the blue screen goes by, Wild OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
-            <translation>Δεν εμφανίζεται τίποτα στην οθόνη καθώς πληκτρολογείτε. Αν η μπλε οθόνη περάσει, το Wild OS ξεκινά με βασικά γραφικά μέχρι να εγγραφεί το κλειδί. Εγκαταστήστε ξανά από εδώ για να λάβετε νέο κωδικό.</translation>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, Loomra OS starts with basic graphics until the key is enrolled. Install again from here to get a new code.</source>
+            <translation>Δεν εμφανίζεται τίποτα στην οθόνη καθώς πληκτρολογείτε. Αν η μπλε οθόνη περάσει, το Loomra OS ξεκινά με βασικά γραφικά μέχρι να εγγραφεί το κλειδί. Εγκαταστήστε ξανά από εδώ για να λάβετε νέο κωδικό.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
             <translation>Επανεκκίνηση για ολοκλήρωση</translation>
         </message>
         <message>
-            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Wild OS puts the open driver back and restarts by itself within a few minutes.</source>
-            <translation>Επανεκκίνηση τώρα: οι εφαρμογές ίσως μην ανοίγουν μέχρι να την κάνετε. Αν η επιφάνεια εργασίας δεν εμφανιστεί με το πρόγραμμα οδήγησης της NVIDIA, αφήστε τον υπολογιστή ενεργοποιημένο. Το Wild OS επαναφέρει το ανοιχτό πρόγραμμα οδήγησης και κάνει επανεκκίνηση μόνο του μέσα σε λίγα λεπτά.</translation>
+            <source>Restart now: apps may not open until you do. If the desktop does not appear with NVIDIA's driver, leave the PC on. Loomra OS puts the open driver back and restarts by itself within a few minutes.</source>
+            <translation>Επανεκκίνηση τώρα: οι εφαρμογές ίσως μην ανοίγουν μέχρι να την κάνετε. Αν η επιφάνεια εργασίας δεν εμφανιστεί με το πρόγραμμα οδήγησης της NVIDIA, αφήστε τον υπολογιστή ενεργοποιημένο. Το Loomra OS επαναφέρει το ανοιχτό πρόγραμμα οδήγησης και κάνει επανεκκίνηση μόνο του μέσα σε λίγα λεπτά.</translation>
         </message>
         <message>
             <source>Restart now: apps may not open until you do. The PC starts with the open driver.</source>
@@ -7290,16 +7290,16 @@
             <translation>Προτείνεται</translation>
         </message>
         <message>
-            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
-            <translation>Εγκατεστημένο τώρα. Έκδοση 550 όπως την παρέχει το Debian, την οποία το Wild OS δεν προσφέρει πια για αυτή την κάρτα: έχει περισσότερα σφάλματα, ιδίως με το VSync. Με απενεργοποιημένο VSync τα παιχνίδια μπορεί να τρεμοπαίζουν και να εμφανίζουν σχίσιμο εικόνας, ενώ τα παιχνίδια που τρέχουν μέσω Xwayland, όπως το Minecraft Java Edition, μπορεί να καταρρεύσουν σε πλήρη οθόνη. Η έκδοση της ίδιας της NVIDIA παραπάνω το διορθώνει αυτό.</translation>
+            <source>Installed now. Version 550 as Debian ships it, which Loomra OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation>Εγκατεστημένο τώρα. Έκδοση 550 όπως την παρέχει το Debian, την οποία το Loomra OS δεν προσφέρει πια για αυτή την κάρτα: έχει περισσότερα σφάλματα, ιδίως με το VSync. Με απενεργοποιημένο VSync τα παιχνίδια μπορεί να τρεμοπαίζουν και να εμφανίζουν σχίσιμο εικόνας, ενώ τα παιχνίδια που τρέχουν μέσω Xwayland, όπως το Minecraft Java Edition, μπορεί να καταρρεύσουν σε πλήρη οθόνη. Η έκδοση της ίδιας της NVIDIA παραπάνω το διορθώνει αυτό.</translation>
         </message>
         <message>
             <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
             <translation>Πιο γρήγορο σε παιχνίδια και 3D από το ανοιχτό πρόγραμμα οδήγησης. Έκδοση 550 όπως την παρέχει το Debian, το μοναδικό πρόγραμμα οδήγησης NVIDIA που προσφέρεται για αυτή την κάρτα. Έχει περισσότερα σφάλματα από την έκδοση της ίδιας της NVIDIA, ιδίως με το VSync: με απενεργοποιημένο VSync τα παιχνίδια μπορεί να τρεμοπαίζουν και να εμφανίζουν σχίσιμο εικόνας, ενώ τα παιχνίδια που τρέχουν μέσω Xwayland, όπως το Minecraft Java Edition, μπορεί να καταρρεύσουν σε πλήρη οθόνη. Η ενεργοποίηση του VSync στις ρυθμίσεις του παιχνιδιού αποφεύγει τα περισσότερα από αυτά.</translation>
         </message>
         <message>
-            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
-            <translation>Καμία από τις εκδόσεις που προσφέρει το Wild OS δεν υποστηρίζει αυτή την κάρτα, επομένως δεν μπορεί να τη χρησιμοποιήσει.</translation>
+            <source>None of the versions Loomra OS offers support this card, so it can't use it.</source>
+            <translation>Καμία από τις εκδόσεις που προσφέρει το Loomra OS δεν υποστηρίζει αυτή την κάρτα, επομένως δεν μπορεί να τη χρησιμοποιήσει.</translation>
         </message>
         <message>
             <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
@@ -7314,15 +7314,15 @@
             <translation>Εγκατάσταση προγράμματος οδήγησης NVIDIA του Debian</translation>
         </message>
         <message>
-            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
-            <translation>Προγράμματα οδήγησης NVIDIA απευθείας από την NVIDIA. Επιλέξτε παρακάτω την έκδοση, αναφέρονται μόνο όσες υποστηρίζουν αυτή την κάρτα. Οι ενημερώσεις εντός της έκδοσης έρχονται μαζί με αυτές του Wild OS.</translation>
+            <source>NVIDIA's drivers, straight from NVIDIA. Choose the version below: only the ones that support this card are listed. Updates within it come with Loomra OS's.</source>
+            <translation>Προγράμματα οδήγησης NVIDIA απευθείας από την NVIDIA. Επιλέξτε παρακάτω την έκδοση, αναφέρονται μόνο όσες υποστηρίζουν αυτή την κάρτα. Οι ενημερώσεις εντός της έκδοσης έρχονται μαζί με αυτές του Loomra OS.</translation>
         </message>
     </context>
     <context>
         <name>History</name>
         <message>
-            <source>The part of Wild OS that keeps the history isn't installed.</source>
-            <translation>Το τμήμα του Wild OS που κρατά το ιστορικό δεν είναι εγκατεστημένο.</translation>
+            <source>The part of Loomra OS that keeps the history isn't installed.</source>
+            <translation>Το τμήμα του Loomra OS που κρατά το ιστορικό δεν είναι εγκατεστημένο.</translation>
         </message>
         <message>
             <source>The history files can't be opened.</source>
@@ -7341,8 +7341,8 @@
             <translation>Δεν ήταν δυνατή η ανάγνωση του %1 αυτή τη στιγμή.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that keeps this list didn't answer.</source>
-            <translation>Το τμήμα του Wild OS που κρατά αυτήν τη λίστα δεν απάντησε.</translation>
+            <source>The part of Loomra OS that keeps this list didn't answer.</source>
+            <translation>Το τμήμα του Loomra OS που κρατά αυτήν τη λίστα δεν απάντησε.</translation>
         </message>
         <message>
             <source>History %1.txt</source>
@@ -7356,8 +7356,8 @@
             <translation>Τι συνέβη</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Τι έκανε το Wild OS</translation>
+            <source>What Loomra OS did</source>
+            <translation>Τι έκανε το Loomra OS</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -7467,8 +7467,8 @@
             <translation>Κάμερα και μικρόφωνο</translation>
         </message>
         <message>
-            <source>Wild OS history: %1, %2</source>
-            <translation>Ιστορικό Wild OS: %1, %2</translation>
+            <source>Loomra OS history: %1, %2</source>
+            <translation>Ιστορικό Loomra OS: %1, %2</translation>
         </message>
         <message>
             <source>Saved %1 at %2 from Settings &gt; System &gt; History</source>
@@ -7720,8 +7720,8 @@
             <translation>Τίποτα, εκτός αν συμβαίνει συνεχώς. Αν συμβαίνει, στείλτε μια αναφορά για να διορθωθεί.</translation>
         </message>
         <message>
-            <source>A part of Wild OS stopped unexpectedly</source>
-            <translation>Ένα τμήμα του Wild OS σταμάτησε απροσδόκητα</translation>
+            <source>A part of Loomra OS stopped unexpectedly</source>
+            <translation>Ένα τμήμα του Loomra OS σταμάτησε απροσδόκητα</translation>
         </message>
         <message>
             <source>%1, which runs in the background.</source>
@@ -8160,12 +8160,12 @@
             <translation>Αποθηκεύτηκε ένα σημείο επαναφοράς</translation>
         </message>
         <message>
-            <source>Wild OS can go back to it.</source>
-            <translation>Το Wild OS μπορεί να επιστρέψει σε αυτό.</translation>
+            <source>Loomra OS can go back to it.</source>
+            <translation>Το Loomra OS μπορεί να επιστρέψει σε αυτό.</translation>
         </message>
         <message>
-            <source>A copy of Wild OS's own files was saved at %1, so this PC can go back to how it was then.</source>
-            <translation>Αποθηκεύτηκε στις %1 ένα αντίγραφο των αρχείων του ίδιου του Wild OS, ώστε αυτός ο υπολογιστής να επιστρέψει στην κατάσταση που ήταν τότε.</translation>
+            <source>A copy of Loomra OS's own files was saved at %1, so this PC can go back to how it was then.</source>
+            <translation>Αποθηκεύτηκε στις %1 ένα αντίγραφο των αρχείων του ίδιου του Loomra OS, ώστε αυτός ο υπολογιστής να επιστρέψει στην κατάσταση που ήταν τότε.</translation>
         </message>
         <message>
             <source>Kept it with the other restore points. Your own files aren't part of it and stay as they are.</source>
@@ -8264,8 +8264,8 @@
             <translation>%1 από %2.</translation>
         </message>
         <message>
-            <source>Less than 10% of the disk was free at %1, so Wild OS cleared the items ticked in Free up space.</source>
-            <translation>Λιγότερο από το 10% του δίσκου ήταν ελεύθερο στις %1, οπότε το Wild OS εκκαθάρισε τα στοιχεία που ήταν επιλεγμένα στην Αποδέσμευση χώρου.</translation>
+            <source>Less than 10% of the disk was free at %1, so Loomra OS cleared the items ticked in Free up space.</source>
+            <translation>Λιγότερο από το 10% του δίσκου ήταν ελεύθερο στις %1, οπότε το Loomra OS εκκαθάρισε τα στοιχεία που ήταν επιλεγμένα στην Αποδέσμευση χώρου.</translation>
         </message>
         <message>
             <source>You freed up space at %1.</source>
@@ -8475,8 +8475,8 @@
             <translation>Ξεκίνησε.</translation>
         </message>
         <message>
-            <source>Unlocked the disk with your password and started Wild OS.</source>
-            <translation>Ξεκλείδωσε τον δίσκο με τον κωδικό πρόσβασής σας και ξεκίνησε το Wild OS.</translation>
+            <source>Unlocked the disk with your password and started Loomra OS.</source>
+            <translation>Ξεκλείδωσε τον δίσκο με τον κωδικό πρόσβασής σας και ξεκίνησε το Loomra OS.</translation>
         </message>
         <message>
             <source>when the lid was closed</source>
@@ -8503,8 +8503,8 @@
             <translation>κάποιος συνδέθηκε</translation>
         </message>
         <message>
-            <source>by Wild OS or an administrator</source>
-            <translation>από το Wild OS ή έναν διαχειριστή</translation>
+            <source>by Loomra OS or an administrator</source>
+            <translation>από το Loomra OS ή έναν διαχειριστή</translation>
         </message>
         <message>
             <source>This PC restarted %1 at %2, and went through a normal shutdown.</source>
@@ -8567,16 +8567,16 @@
             <translation>Έχασε την τροφοδοσία ή σταμάτησε να ανταποκρίνεται.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Το τελευταίο που κατέγραψε το Wild OS ήταν %1. Μετά από αυτό σταμάτησε χωρίς τερματισμό, ενώ ήταν σε αναστολή λειτουργίας: η μπαταρία εξαντλήθηκε, κόπηκε το ρεύμα, κρατήθηκε πατημένο το κουμπί λειτουργίας ή σταμάτησε να ανταποκρίνεται.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, while it was asleep: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Το τελευταίο που κατέγραψε το Loomra OS ήταν %1. Μετά από αυτό σταμάτησε χωρίς τερματισμό, ενώ ήταν σε αναστολή λειτουργίας: η μπαταρία εξαντλήθηκε, κόπηκε το ρεύμα, κρατήθηκε πατημένο το κουμπί λειτουργίας ή σταμάτησε να ανταποκρίνεται.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Το τελευταίο που κατέγραψε το Wild OS ήταν %1. Μετά από αυτό σταμάτησε χωρίς τερματισμό, με κλειστό το καπάκι από τις %2: η μπαταρία εξαντλήθηκε, κόπηκε το ρεύμα, κρατήθηκε πατημένο το κουμπί λειτουργίας ή σταμάτησε να ανταποκρίνεται.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down, with the lid closed since %2: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Το τελευταίο που κατέγραψε το Loomra OS ήταν %1. Μετά από αυτό σταμάτησε χωρίς τερματισμό, με κλειστό το καπάκι από τις %2: η μπαταρία εξαντλήθηκε, κόπηκε το ρεύμα, κρατήθηκε πατημένο το κουμπί λειτουργίας ή σταμάτησε να ανταποκρίνεται.</translation>
         </message>
         <message>
-            <source>The last thing Wild OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
-            <translation>Το τελευταίο που κατέγραψε το Wild OS ήταν %1. Μετά από αυτό σταμάτησε χωρίς τερματισμό: η μπαταρία εξαντλήθηκε, κόπηκε το ρεύμα, κρατήθηκε πατημένο το κουμπί λειτουργίας ή σταμάτησε να ανταποκρίνεται.</translation>
+            <source>The last thing Loomra OS recorded was %1. After that it stopped without shutting down: the battery ran out, the power was cut, the power button was held down or it stopped responding.</source>
+            <translation>Το τελευταίο που κατέγραψε το Loomra OS ήταν %1. Μετά από αυτό σταμάτησε χωρίς τερματισμό: η μπαταρία εξαντλήθηκε, κόπηκε το ρεύμα, κρατήθηκε πατημένο το κουμπί λειτουργίας ή σταμάτησε να ανταποκρίνεται.</translation>
         </message>
         <message>
             <source>Started normally the next time. Anything open and not saved then may have lost its latest changes.</source>
@@ -8603,8 +8603,8 @@
             <translation>κάποιος</translation>
         </message>
         <message>
-            <source>when Wild OS asked it to</source>
-            <translation>όταν το ζήτησε το Wild OS</translation>
+            <source>when Loomra OS asked it to</source>
+            <translation>όταν το ζήτησε το Loomra OS</translation>
         </message>
         <message>
             <source>This PC hibernated %1 at %2.</source>
@@ -8727,8 +8727,8 @@
             <translation>Δεν καταγράφηκε ο λόγος.</translation>
         </message>
         <message>
-            <source>%1 asked Wild OS not to, while it worked.</source>
-            <translation>Το %1 ζήτησε από το Wild OS να μην το κάνει όσο εργαζόταν.</translation>
+            <source>%1 asked Loomra OS not to, while it worked.</source>
+            <translation>Το %1 ζήτησε από το Loomra OS να μην το κάνει όσο εργαζόταν.</translation>
         </message>
         <message>
             <source>That is what closing the lid is set to do on battery.</source>
@@ -8747,8 +8747,8 @@
             <translation>Συνδέθηκε άλλη οθόνη και το κλείσιμο του καπακιού έχει οριστεί να μην κάνει τίποτα σε αυτή την περίπτωση.</translation>
         </message>
         <message>
-            <source>Closing the lid is set to shut down, and it started to: Wild OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
-            <translation>Το κλείσιμο του καπακιού έχει οριστεί σε τερματισμό και ο τερματισμός ξεκίνησε: το Wild OS άρχισε να αποσυνδέεται. Μια ανοιχτή εφαρμογή τον καθυστέρησε, συνήθως ρωτώντας αν θα αποθηκευτεί η εργασία σας, και κανείς δεν μπορούσε να απαντήσει με κλειστό το καπάκι. Μόλις μια εφαρμογή ρωτήσει, ο τερματισμός ακυρώνεται, οπότε ο υπολογιστής μένει ενεργός μέχρι να τερματιστεί με άλλον τρόπο.</translation>
+            <source>Closing the lid is set to shut down, and it started to: Loomra OS began signing out. An open app held it up, usually by asking whether to save your work, and nobody could answer with the lid closed. Once an app has asked, the shutdown is called off, so the PC stays on until it is shut down another way.</source>
+            <translation>Το κλείσιμο του καπακιού έχει οριστεί σε τερματισμό και ο τερματισμός ξεκίνησε: το Loomra OS άρχισε να αποσυνδέεται. Μια ανοιχτή εφαρμογή τον καθυστέρησε, συνήθως ρωτώντας αν θα αποθηκευτεί η εργασία σας, και κανείς δεν μπορούσε να απαντήσει με κλειστό το καπάκι. Μόλις μια εφαρμογή ρωτήσει, ο τερματισμός ακυρώνεται, οπότε ο υπολογιστής μένει ενεργός μέχρι να τερματιστεί με άλλον τρόπο.</translation>
         </message>
         <message>
             <source>It was set to shut down, but the shutdown didn't happen. An app with unsaved work can stop it.</source>
@@ -9122,8 +9122,8 @@
             <translation>%1 στις %2.</translation>
         </message>
         <message>
-            <source>By Wild OS.</source>
-            <translation>Από το Wild OS.</translation>
+            <source>By Loomra OS.</source>
+            <translation>Από το Loomra OS.</translation>
         </message>
         <message>
             <source>Changed the firewall, USB and other protections to match.</source>
@@ -9150,20 +9150,20 @@
             <translation>Η επιστροφή στο σημείο επαναφοράς %1 ρυθμίστηκε στις %2, ώστε να γίνει στην επόμενη εκκίνηση.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
-            <translation>Τα αρχεία του ίδιου του Wild OS επανήλθαν στο σημείο επαναφοράς %1 (%2) στις %3, από την ανάκτηση εκκίνησης.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3, from start-up recovery.</source>
+            <translation>Τα αρχεία του ίδιου του Loomra OS επανήλθαν στο σημείο επαναφοράς %1 (%2) στις %3, από την ανάκτηση εκκίνησης.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 (%2) at %3.</source>
-            <translation>Τα αρχεία του ίδιου του Wild OS επανήλθαν στο σημείο επαναφοράς %1 (%2) στις %3.</translation>
+            <source>Loomra OS's own files went back to restore point %1 (%2) at %3.</source>
+            <translation>Τα αρχεία του ίδιου του Loomra OS επανήλθαν στο σημείο επαναφοράς %1 (%2) στις %3.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
-            <translation>Τα αρχεία του ίδιου του Wild OS επανήλθαν στο σημείο επαναφοράς %1 στις %2, από την ανάκτηση εκκίνησης.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2, from start-up recovery.</source>
+            <translation>Τα αρχεία του ίδιου του Loomra OS επανήλθαν στο σημείο επαναφοράς %1 στις %2, από την ανάκτηση εκκίνησης.</translation>
         </message>
         <message>
-            <source>Wild OS's own files went back to restore point %1 at %2.</source>
-            <translation>Τα αρχεία του ίδιου του Wild OS επανήλθαν στο σημείο επαναφοράς %1 στις %2.</translation>
+            <source>Loomra OS's own files went back to restore point %1 at %2.</source>
+            <translation>Τα αρχεία του ίδιου του Loomra OS επανήλθαν στο σημείο επαναφοράς %1 στις %2.</translation>
         </message>
         <message>
             <source>Going back to an earlier version was set up</source>
@@ -9202,24 +9202,24 @@
             <translation>Για να το αναιρέσετε, επιστρέψτε στο «Πριν από την επιστροφή σε προηγούμενη έκδοση» στο Σύστημα &gt; Ανάκτηση.</translation>
         </message>
         <message>
-            <source>Wild OS was reset</source>
-            <translation>Έγινε επαναφορά του Wild OS</translation>
+            <source>Loomra OS was reset</source>
+            <translation>Έγινε επαναφορά του Loomra OS</translation>
         </message>
         <message>
             <source>Keeping your files. A restore point was saved first.</source>
             <translation>Με διατήρηση των αρχείων σας. Αποθηκεύτηκε πρώτα ένα σημείο επαναφοράς.</translation>
         </message>
         <message>
-            <source>Reset Wild OS started at %1, from start-up recovery, keeping your files.</source>
-            <translation>Η επαναφορά του Wild OS ξεκίνησε στις %1, από την ανάκτηση εκκίνησης, με διατήρηση των αρχείων σας.</translation>
+            <source>Reset Loomra OS started at %1, from start-up recovery, keeping your files.</source>
+            <translation>Η επαναφορά του Loomra OS ξεκίνησε στις %1, από την ανάκτηση εκκίνησης, με διατήρηση των αρχείων σας.</translation>
         </message>
         <message>
-            <source>Saved a restore point, then put Wild OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
-            <translation>Αποθήκευσε ένα σημείο επαναφοράς και μετά επανέφερε τα αρχεία του ίδιου του Wild OS από το αντίγραφο που φυλάσσεται σε αυτόν τον υπολογιστή. Τα αρχεία και οι λογαριασμοί σας διατηρήθηκαν.</translation>
+            <source>Saved a restore point, then put Loomra OS's own files back to the copy kept on this PC. Your files and accounts were kept.</source>
+            <translation>Αποθήκευσε ένα σημείο επαναφοράς και μετά επανέφερε τα αρχεία του ίδιου του Loomra OS από το αντίγραφο που φυλάσσεται σε αυτόν τον υπολογιστή. Τα αρχεία και οι λογαριασμοί σας διατηρήθηκαν.</translation>
         </message>
         <message>
-            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Wild OS" in System &gt; Recovery.</source>
-            <translation>Εγκαταστήστε ξανά από το Store τυχόν εφαρμογές που σας λείπουν. Αν κάτι δεν πάει καλά, επιστρέψτε στο «Πριν από την επαναφορά του Wild OS» στο Σύστημα &gt; Ανάκτηση.</translation>
+            <source>Reinstall any apps you miss from the Store. If something is wrong, go back to "Before resetting Loomra OS" in System &gt; Recovery.</source>
+            <translation>Εγκαταστήστε ξανά από το Store τυχόν εφαρμογές που σας λείπουν. Αν κάτι δεν πάει καλά, επιστρέψτε στο «Πριν από την επαναφορά του Loomra OS» στο Σύστημα &gt; Ανάκτηση.</translation>
         </message>
         <message>
             <source>Something happened</source>
@@ -9242,8 +9242,8 @@
             <translation>Τι συνέβη</translation>
         </message>
         <message>
-            <source>What Wild OS did</source>
-            <translation>Τι έκανε το Wild OS</translation>
+            <source>What Loomra OS did</source>
+            <translation>Τι έκανε το Loomra OS</translation>
         </message>
         <message>
             <source>What you can do</source>
@@ -9694,8 +9694,8 @@
             <translation>Πρόσφατα εγκατεστημένες ή ενημερωμένες</translation>
         </message>
         <message>
-            <source>%1 is part of Wild OS, so it can't be uninstalled.</source>
-            <translation>Το %1 αποτελεί μέρος του Wild OS, επομένως δεν μπορεί να απεγκατασταθεί.</translation>
+            <source>%1 is part of Loomra OS, so it can't be uninstalled.</source>
+            <translation>Το %1 αποτελεί μέρος του Loomra OS, επομένως δεν μπορεί να απεγκατασταθεί.</translation>
         </message>
         <message>
             <source>%1 was uninstalled.</source>
@@ -9758,8 +9758,8 @@
             <translation>Εγκατεστημένη εφαρμογή</translation>
         </message>
         <message>
-            <source>Part of Wild OS</source>
-            <translation>Μέρος του Wild OS</translation>
+            <source>Part of Loomra OS</source>
+            <translation>Μέρος του Loomra OS</translation>
         </message>
         <message>
             <source>Uninstalling</source>
@@ -9806,8 +9806,8 @@
             <translation>Η έκδοση Flathub, εγκατεστημένη για όλους σε αυτόν τον υπολογιστή</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Η έκδοση Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Η έκδοση Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
@@ -9828,12 +9828,12 @@
             <translation>Αυτή η ρύθμιση δεν είναι διαθέσιμη</translation>
         </message>
         <message>
-            <source>Wild OS could not open it. Restarting Settings may help.</source>
-            <translation>Το Wild OS δεν μπόρεσε να την ανοίξει. Μπορεί να βοηθήσει η επανεκκίνηση των Ρυθμίσεων.</translation>
+            <source>Loomra OS could not open it. Restarting Settings may help.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να την ανοίξει. Μπορεί να βοηθήσει η επανεκκίνηση των Ρυθμίσεων.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that provides it is not installed on this computer.</source>
-            <translation>Το τμήμα του Wild OS που την παρέχει δεν είναι εγκατεστημένο σε αυτόν τον υπολογιστή.</translation>
+            <source>The part of Loomra OS that provides it is not installed on this computer.</source>
+            <translation>Το τμήμα του Loomra OS που την παρέχει δεν είναι εγκατεστημένο σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Technical details: %1</source>
@@ -10289,8 +10289,8 @@
             <translation>Αυτό διαρκεί περίπου ένα λεπτό.</translation>
         </message>
         <message>
-            <source>Wild OS downloads the typing method once, then Windows key + Space switches to it.</source>
-            <translation>Το Wild OS κάνει λήψη της μεθόδου πληκτρολόγησης μία φορά και, στη συνέχεια, μεταβαίνετε σε αυτήν με το πλήκτρο Windows + Διάστημα.</translation>
+            <source>Loomra OS downloads the typing method once, then Windows key + Space switches to it.</source>
+            <translation>Το Loomra OS κάνει λήψη της μεθόδου πληκτρολόγησης μία φορά και, στη συνέχεια, μεταβαίνετε σε αυτήν με το πλήκτρο Windows + Διάστημα.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -10829,8 +10829,8 @@
             <translation>Συνδέστε πρώτα άλλον υπολογιστή</translation>
         </message>
         <message>
-            <source>Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
-            <translation>Οι Κατοπτρισμένοι φάκελοι λειτουργούν μεταξύ υπολογιστών με Wild OS που είναι συνδεδεμένοι στις Συνδεδεμένες συσκευές. Ένας συνδεδεμένος υπολογιστής εμφανίζεται εδώ όταν βρίσκεται στο ίδιο δίκτυο.</translation>
+            <source>Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.</source>
+            <translation>Οι Κατοπτρισμένοι φάκελοι λειτουργούν μεταξύ υπολογιστών με Loomra OS που είναι συνδεδεμένοι στις Συνδεδεμένες συσκευές. Ένας συνδεδεμένος υπολογιστής εμφανίζεται εδώ όταν βρίσκεται στο ίδιο δίκτυο.</translation>
         </message>
         <message>
             <source>Review</source>
@@ -11846,8 +11846,8 @@
             <translation>Δεν δόθηκε ο κωδικός πρόσβασης.</translation>
         </message>
         <message>
-            <source>Wild OS could not change it. Try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να το αλλάξει. Δοκιμάστε ξανά.</translation>
+            <source>Loomra OS could not change it. Try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να το αλλάξει. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Give the VPN a name.</source>
@@ -11874,8 +11874,8 @@
             <translation>Το VPN δεν προστέθηκε</translation>
         </message>
         <message>
-            <source>Wild OS could not write its details down. Try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να καταγράψει τις λεπτομέρειές του. Δοκιμάστε ξανά.</translation>
+            <source>Loomra OS could not write its details down. Try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να καταγράψει τις λεπτομέρειές του. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>That file could not be opened.</source>
@@ -12339,8 +12339,8 @@
             <translation>Τα άτομα που προσθέτετε εμφανίζονται εδώ και στην οθόνη εισόδου.</translation>
         </message>
         <message>
-            <source>You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.</source>
-            <translation>Είστε τυπικός χρήστης, επομένως το Wild OS θα ζητήσει κωδικό πρόσβασης διαχειριστή πριν αλλάξει άλλους λογαριασμούς.</translation>
+            <source>You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.</source>
+            <translation>Είστε τυπικός χρήστης, επομένως το Loomra OS θα ζητήσει κωδικό πρόσβασης διαχειριστή πριν αλλάξει άλλους λογαριασμούς.</translation>
         </message>
         <message>
             <source>A name can't contain a colon or comma.</source>
@@ -12434,8 +12434,8 @@
             <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της σελίδας</translation>
         </message>
         <message>
-            <source>Something this page needs is missing or broken. Updating Wild OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
-            <translation>Κάτι που χρειάζεται αυτή η σελίδα λείπει ή είναι χαλασμένο. Η ενημέρωση του Wild OS συνήθως το διορθώνει. Αν όχι, πείτε μας τι κάνατε.</translation>
+            <source>Something this page needs is missing or broken. Updating Loomra OS usually fixes it. If it doesn't, please tell us what you were doing.</source>
+            <translation>Κάτι που χρειάζεται αυτή η σελίδα λείπει ή είναι χαλασμένο. Η ενημέρωση του Loomra OS συνήθως το διορθώνει. Αν όχι, πείτε μας τι κάνατε.</translation>
         </message>
         <message>
             <source>Report the problem</source>
@@ -12497,8 +12497,8 @@
             <translation>Ειδοποιήσεις</translation>
         </message>
         <message>
-            <source>Alerts from apps and Wild OS, do not disturb</source>
-            <translation>Ειδοποιήσεις από εφαρμογές και το Wild OS, Μην ενοχλείτε</translation>
+            <source>Alerts from apps and Loomra OS, do not disturb</source>
+            <translation>Ειδοποιήσεις από εφαρμογές και το Loomra OS, Μην ενοχλείτε</translation>
         </message>
         <message>
             <source>Power and battery</source>
@@ -12517,8 +12517,8 @@
             <translation>Αποδέσμευση χώρου</translation>
         </message>
         <message>
-            <source>Clear what Wild OS and your apps no longer need</source>
-            <translation>Εκκαθάριση όσων δεν χρειάζονται πλέον το Wild OS και οι εφαρμογές σας</translation>
+            <source>Clear what Loomra OS and your apps no longer need</source>
+            <translation>Εκκαθάριση όσων δεν χρειάζονται πλέον το Loomra OS και οι εφαρμογές σας</translation>
         </message>
         <message>
             <source>Recovery</source>
@@ -13224,8 +13224,8 @@
             <translation>Κοντινοί υπολογιστές</translation>
         </message>
         <message>
-            <source>On another Wild OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
-            <translation>Σε έναν άλλο υπολογιστή με Wild OS σε αυτό το δίκτυο, ανοίξτε Ρυθμίσεις &gt; Συνδεδεμένες συσκευές και επιλέξτε Σύνδεση συσκευής. Θα εμφανιστεί εδώ. Και οι δύο υπολογιστές χρειάζονται το δίκτυο να έχει οριστεί ως Οικιακό.</translation>
+            <source>On another Loomra OS PC on this network, open Settings &gt; Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.</source>
+            <translation>Σε έναν άλλο υπολογιστή με Loomra OS σε αυτό το δίκτυο, ανοίξτε Ρυθμίσεις &gt; Συνδεδεμένες συσκευές και επιλέξτε Σύνδεση συσκευής. Θα εμφανιστεί εδώ. Και οι δύο υπολογιστές χρειάζονται το δίκτυο να έχει οριστεί ως Οικιακό.</translation>
         </message>
         <message>
             <source>Link</source>
@@ -13561,8 +13561,8 @@
             <translation>%1%</translation>
         </message>
         <message>
-            <source>Wild OS Mobile</source>
-            <translation>Wild OS Mobile</translation>
+            <source>Loomra OS Mobile</source>
+            <translation>Loomra OS Mobile</translation>
         </message>
         <message>
             <source>Ring phone</source>
@@ -13681,12 +13681,12 @@
             <translation>Συνδέστε το τηλέφωνό σας ή άλλον υπολογιστή</translation>
         </message>
         <message>
-            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Wild OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
-            <translation>Δείτε εδώ τις ειδοποιήσεις, τα μηνύματα και τις κλήσεις του τηλεφώνου σας, μοιραστείτε το πρόχειρο και αρχεία και χρησιμοποιήστε το ως σημείο πρόσβασης. Συνδέστε άλλον υπολογιστή με Wild OS για να αντιγράφετε στον έναν και να επικολλάτε στον άλλον και να στέλνετε αρχεία μεταξύ τους. Λειτουργεί απευθείας μεταξύ των δύο, χωρίς λογαριασμό.</translation>
+            <source>See your phone's notifications, texts and calls here, share the clipboard and files, and use it as a hotspot. Link another Loomra OS PC to copy on one and paste on the other, and send files between them. It works straight between the two, with no account.</source>
+            <translation>Δείτε εδώ τις ειδοποιήσεις, τα μηνύματα και τις κλήσεις του τηλεφώνου σας, μοιραστείτε το πρόχειρο και αρχεία και χρησιμοποιήστε το ως σημείο πρόσβασης. Συνδέστε άλλον υπολογιστή με Loomra OS για να αντιγράφετε στον έναν και να επικολλάτε στον άλλον και να στέλνετε αρχεία μεταξύ τους. Λειτουργεί απευθείας μεταξύ των δύο, χωρίς λογαριασμό.</translation>
         </message>
         <message>
-            <source>Linked devices is experimental. Phones need Wild OS Mobile, and PCs need to be on a network marked Home.</source>
-            <translation>Οι Συνδεδεμένες συσκευές είναι πειραματικές. Τα τηλέφωνα χρειάζονται το Wild OS Mobile και οι υπολογιστές πρέπει να βρίσκονται σε δίκτυο που έχει οριστεί ως Οικιακό.</translation>
+            <source>Linked devices is experimental. Phones need Loomra OS Mobile, and PCs need to be on a network marked Home.</source>
+            <translation>Οι Συνδεδεμένες συσκευές είναι πειραματικές. Τα τηλέφωνα χρειάζονται το Loomra OS Mobile και οι υπολογιστές πρέπει να βρίσκονται σε δίκτυο που έχει οριστεί ως Οικιακό.</translation>
         </message>
         <message>
             <source>Link a device</source>
@@ -13701,8 +13701,8 @@
             <translation>Εμφανίζονται παρακάτω</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Unlink</source>
@@ -13775,12 +13775,12 @@
             <translation>Αυτός ο κωδικός πρόσβασης δεν είναι σωστός.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the PIN. Try again in a moment.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αποθηκεύσει το PIN. Δοκιμάστε ξανά σε λίγο.</translation>
+            <source>Loomra OS could not save the PIN. Try again in a moment.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αποθηκεύσει το PIN. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
         <message>
-            <source>Wild OS could not remove the PIN. Try again in a moment.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αφαιρέσει το PIN. Δοκιμάστε ξανά σε λίγο.</translation>
+            <source>Loomra OS could not remove the PIN. Try again in a moment.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αφαιρέσει το PIN. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
     </context>
     <context>
@@ -13932,8 +13932,8 @@
             <translation>Κρίσιμο επίπεδο μπαταρίας</translation>
         </message>
         <message>
-            <source>Below this, Wild OS acts before the battery runs out</source>
-            <translation>Κάτω από αυτό, το Wild OS ενεργεί πριν εξαντληθεί η μπαταρία</translation>
+            <source>Below this, Loomra OS acts before the battery runs out</source>
+            <translation>Κάτω από αυτό, το Loomra OS ενεργεί πριν εξαντληθεί η μπαταρία</translation>
         </message>
         <message>
             <source>When the battery is critically low</source>
@@ -14444,12 +14444,12 @@
             <translation>Το πρόγραμμα οδήγησης δεν εγκαταστάθηκε</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download it. Check you're online, then try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να το κατεβάσει. Ελέγξτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS couldn't download it. Check you're online, then try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να το κατεβάσει. Ελέγξτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να κατεβάσει το πρόγραμμα οδήγησής του. Ελέγξτε ότι είστε συνδεδεμένοι και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να κατεβάσει το πρόγραμμα οδήγησής του. Ελέγξτε ότι είστε συνδεδεμένοι και δοκιμάστε ξανά.</translation>
         </message>
     </context>
     <context>
@@ -14631,16 +14631,16 @@
             <translation>Λήψη του προγράμματος οδήγησης</translation>
         </message>
         <message>
-            <source>Wild OS doesn't have this printer's driver yet. It downloads from the internet.</source>
-            <translation>Το Wild OS δεν έχει ακόμη το πρόγραμμα οδήγησης αυτού του εκτυπωτή. Γίνεται λήψη από το Διαδίκτυο.</translation>
+            <source>Loomra OS doesn't have this printer's driver yet. It downloads from the internet.</source>
+            <translation>Το Loomra OS δεν έχει ακόμη το πρόγραμμα οδήγησης αυτού του εκτυπωτή. Γίνεται λήψη από το Διαδίκτυο.</translation>
         </message>
         <message>
             <source>Get driver</source>
             <translation>Λήψη προγράμματος οδήγησης</translation>
         </message>
         <message>
-            <source>Wild OS downloads this driver when you add the printer</source>
-            <translation>Το Wild OS κατεβάζει αυτό το πρόγραμμα οδήγησης όταν προσθέτετε τον εκτυπωτή</translation>
+            <source>Loomra OS downloads this driver when you add the printer</source>
+            <translation>Το Loomra OS κατεβάζει αυτό το πρόγραμμα οδήγησης όταν προσθέτετε τον εκτυπωτή</translation>
         </message>
     </context>
     <context>
@@ -15442,8 +15442,8 @@
             <translation>Έλεγχος</translation>
         </message>
         <message>
-            <source>NVIDIA's own driver needs Wild OS's key in the firmware before Secure Boot goes on</source>
-            <translation>Το πρόγραμμα οδήγησης της NVIDIA χρειάζεται το κλειδί του Wild OS στο υλικολογισμικό πριν ενεργοποιηθεί η Ασφαλής εκκίνηση</translation>
+            <source>NVIDIA's own driver needs Loomra OS's key in the firmware before Secure Boot goes on</source>
+            <translation>Το πρόγραμμα οδήγησης της NVIDIA χρειάζεται το κλειδί του Loomra OS στο υλικολογισμικό πριν ενεργοποιηθεί η Ασφαλής εκκίνηση</translation>
         </message>
         <message>
             <source>NVIDIA, with its own driver running</source>
@@ -15715,8 +15715,8 @@
             <translation>Κρυπτογράφηση δίσκου</translation>
         </message>
         <message>
-            <source>The foundation everything else builds on. Your disk was encrypted when Wild OS was installed.</source>
-            <translation>Η βάση πάνω στην οποία χτίζονται όλα τα άλλα. Ο δίσκος σας κρυπτογραφήθηκε κατά την εγκατάσταση του Wild OS.</translation>
+            <source>The foundation everything else builds on. Your disk was encrypted when Loomra OS was installed.</source>
+            <translation>Η βάση πάνω στην οποία χτίζονται όλα τα άλλα. Ο δίσκος σας κρυπτογραφήθηκε κατά την εγκατάσταση του Loomra OS.</translation>
         </message>
         <message>
             <source>The foundation everything else builds on. This PC's disk isn't encrypted.</source>
@@ -15739,16 +15739,16 @@
             <translation>Η κρυπτογράφηση ενός δίσκου επιτόπου δεν είναι ακόμη διαθέσιμη</translation>
         </message>
         <message>
-            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Wild OS with encryption switched on protects it fully.</source>
-            <translation>Όποιος πάρει αυτόν τον υπολογιστή μπορεί να διαβάσει τι υπάρχει σε αυτόν. Τα επόμενα βήματα βοηθούν όσο είναι ενεργός, και η επανεγκατάσταση του Wild OS με ενεργή κρυπτογράφηση τον προστατεύει πλήρως.</translation>
+            <source>Anyone who takes this PC can read what's on it. The steps that follow still help while it's on, and reinstalling Loomra OS with encryption switched on protects it fully.</source>
+            <translation>Όποιος πάρει αυτόν τον υπολογιστή μπορεί να διαβάσει τι υπάρχει σε αυτόν. Τα επόμενα βήματα βοηθούν όσο είναι ενεργός, και η επανεγκατάσταση του Loomra OS με ενεργή κρυπτογράφηση τον προστατεύει πλήρως.</translation>
         </message>
         <message>
             <source>Status</source>
             <translation>Κατάσταση</translation>
         </message>
         <message>
-            <source>On, for Wild OS and everything you save</source>
-            <translation>Ενεργή, για το Wild OS και ό,τι αποθηκεύετε</translation>
+            <source>On, for Loomra OS and everything you save</source>
+            <translation>Ενεργή, για το Loomra OS και ό,τι αποθηκεύετε</translation>
         </message>
         <message>
             <source>Cipher</source>
@@ -15834,8 +15834,8 @@
             <translation>Οθόνη κλειδώματος, κωδικό πρόσβασης και είσοδο με δακτυλικό αποτύπωμα</translation>
         </message>
         <message>
-            <source>Panic key, firewall and everything else in Wild OS</source>
-            <translation>Πλήκτρο πανικού, τείχος προστασίας και όλα τα υπόλοιπα του Wild OS</translation>
+            <source>Panic key, firewall and everything else in Loomra OS</source>
+            <translation>Πλήκτρο πανικού, τείχος προστασίας και όλα τα υπόλοιπα του Loomra OS</translation>
         </message>
         <message>
             <source>Starts straight to the desktop, no disk password</source>
@@ -16376,8 +16376,8 @@
             <translation>Βεβαιωθείτε ότι έχετε ακόμη το κλειδί ανάκτησης</translation>
         </message>
         <message>
-            <source>The way back in if everything else is lost. Wild OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
-            <translation>Ο τρόπος επιστροφής αν χαθούν όλα τα άλλα. Το Wild OS το δημιούργησε κατά την εγκατάσταση και το εμφάνισε μία φορά. Δεν φυλάσσεται πουθενά σε αυτόν τον υπολογιστή, οπότε μετράει μόνο το δικό σας αντίγραφο.</translation>
+            <source>The way back in if everything else is lost. Loomra OS made it when it was installed and showed it once. It isn't kept anywhere on this PC, so only your copy counts.</source>
+            <translation>Ο τρόπος επιστροφής αν χαθούν όλα τα άλλα. Το Loomra OS το δημιούργησε κατά την εγκατάσταση και το εμφάνισε μία φορά. Δεν φυλάσσεται πουθενά σε αυτόν τον υπολογιστή, οπότε μετράει μόνο το δικό σας αντίγραφο.</translation>
         </message>
         <message>
             <source>I've saved it</source>
@@ -16452,8 +16452,8 @@
             <translation>Εκτύπωση</translation>
         </message>
         <message>
-            <source>Wild OS recovery key</source>
-            <translation>Κλειδί ανάκτησης Wild OS</translation>
+            <source>Loomra OS recovery key</source>
+            <translation>Κλειδί ανάκτησης Loomra OS</translation>
         </message>
         <message>
             <source>Hide QR</source>
@@ -16555,8 +16555,8 @@
             <translation>Ενεργοποίηση Ασφαλούς εκκίνησης</translation>
         </message>
         <message>
-            <source>Makes sure only Wild OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
-            <translation>Εξασφαλίζει ότι μπορούν να εκτελεστούν μόνο τα αρχεία εκκίνησης του ίδιου του Wild OS, ώστε κανείς να μην μπορεί να τα αντικαταστήσει κρυφά όσο λείπετε.</translation>
+            <source>Makes sure only Loomra OS's own start-up files can run, so nobody can quietly swap them while you're away.</source>
+            <translation>Εξασφαλίζει ότι μπορούν να εκτελεστούν μόνο τα αρχεία εκκίνησης του ίδιου του Loomra OS, ώστε κανείς να μην μπορεί να τα αντικαταστήσει κρυφά όσο λείπετε.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -16575,16 +16575,16 @@
             <translation>Έγινε για εσάς</translation>
         </message>
         <message>
-            <source>Wild OS start-up files are signed</source>
-            <translation>Τα αρχεία εκκίνησης του Wild OS είναι υπογεγραμμένα</translation>
+            <source>Loomra OS start-up files are signed</source>
+            <translation>Τα αρχεία εκκίνησης του Loomra OS είναι υπογεγραμμένα</translation>
         </message>
         <message>
             <source>Done</source>
             <translation>Τέλος</translation>
         </message>
         <message>
-            <source>Wild OS key added to this PC's firmware list</source>
-            <translation>Το κλειδί του Wild OS προστέθηκε στη λίστα του υλικολογισμικού αυτού του υπολογιστή</translation>
+            <source>Loomra OS key added to this PC's firmware list</source>
+            <translation>Το κλειδί του Loomra OS προστέθηκε στη λίστα του υλικολογισμικού αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>To do</source>
@@ -16639,8 +16639,8 @@
             <translation>Κάποιος αλλάζει τα αρχεία εκκίνησης όσο ο υπολογιστής δεν είναι στο οπτικό σας πεδίο, ώστε την επόμενη φορά που θα πληκτρολογήσετε τον κωδικό σας να πάρει αντίγραφό του</translation>
         </message>
         <message>
-            <source>Malware that hides below Wild OS and loads before it</source>
-            <translation>Κακόβουλο λογισμικό που κρύβεται κάτω από το Wild OS και φορτώνεται πριν από αυτό</translation>
+            <source>Malware that hides below Loomra OS and loads before it</source>
+            <translation>Κακόβουλο λογισμικό που κρύβεται κάτω από το Loomra OS και φορτώνεται πριν από αυτό</translation>
         </message>
         <message>
             <source>When the PC starts, the firmware checks every start-up file carries a trusted signature before running it. A changed file has no valid signature, so it never runs. It also lets the security chip check start-up later in this set-up.</source>
@@ -17368,12 +17368,12 @@
             <translation>Ο δίσκος είναι κρυπτογραφημένος. Χωρίς τον κωδικό πρόσβασης του δίσκου, κανείς δεν μπορεί να διαβάσει τα αρχεία σας, ακόμη και αν αφαιρεθεί η μονάδα από αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>You are running Wild OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
+            <source>You are running Loomra OS from the install media, so nothing is stored on this computer yet. Encryption is offered when you install.</source>
             <translation>Η Αυστηρή και η Μέγιστη προστασία διατηρούν ενεργές όλες τις προστασίες επεξεργαστή.</translation>
         </message>
         <message>
-            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Wild OS is installed: to turn it on, back up your files and install Wild OS again with "Encrypt Wild OS" ticked.</source>
-            <translation>Τα αρχεία σας δεν είναι κρυπτογραφημένα, επομένως οποιοσδήποτε έχει τη μονάδα δίσκου αυτού του υπολογιστή μπορεί να τα διαβάσει. Η κρυπτογράφηση μπορεί να ρυθμιστεί μόνο κατά την εγκατάσταση του Wild OS: για να την ενεργοποιήσετε, δημιουργήστε αντίγραφο ασφαλείας των αρχείων σας και εγκαταστήστε ξανά το Wild OS με επιλεγμένο το «Κρυπτογράφηση του Wild OS».</translation>
+            <source>Your files are not encrypted, so anyone with this computer's drive could read them. Encryption can only be set up while Loomra OS is installed: to turn it on, back up your files and install Loomra OS again with "Encrypt Loomra OS" ticked.</source>
+            <translation>Τα αρχεία σας δεν είναι κρυπτογραφημένα, επομένως οποιοσδήποτε έχει τη μονάδα δίσκου αυτού του υπολογιστή μπορεί να τα διαβάσει. Η κρυπτογράφηση μπορεί να ρυθμιστεί μόνο κατά την εγκατάσταση του Loomra OS: για να την ενεργοποιήσετε, δημιουργήστε αντίγραφο ασφαλείας των αρχείων σας και εγκαταστήστε ξανά το Loomra OS με επιλεγμένο το «Κρυπτογράφηση του Loomra OS».</translation>
         </message>
         <message>
             <source>Every security update available for this computer is installed.</source>
@@ -17388,16 +17388,16 @@
             <translation>1 ενημέρωση ασφαλείας είναι έτοιμη για εγκατάσταση. Διορθώνει προβλήματα που θα μπορούσαν να επιτρέψουν σε κάποιον να αποκτήσει πρόσβαση σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>Wild OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
-            <translation>Το Wild OS δεν έχει ελέγξει ακόμη για ενημερώσεις, επομένως δεν μπορεί να πει αν περιμένει κάποια.</translation>
+            <source>Loomra OS has not checked for updates yet, so it cannot tell whether any are waiting.</source>
+            <translation>Το Loomra OS δεν έχει ελέγξει ακόμη για ενημερώσεις, επομένως δεν μπορεί να πει αν περιμένει κάποια.</translation>
         </message>
         <message>
-            <source>Wild OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
-            <translation>Το Wild OS δεν μπορεί να ελέγξει για ενημερώσεις εδώ και πάνω από μία εβδομάδα, επομένως δεν μπορεί να πει αν περιμένει κάποια.</translation>
+            <source>Loomra OS has not been able to check for updates for over a week, so it cannot tell whether any are waiting.</source>
+            <translation>Το Loomra OS δεν μπορεί να ελέγξει για ενημερώσεις εδώ και πάνω από μία εβδομάδα, επομένως δεν μπορεί να πει αν περιμένει κάποια.</translation>
         </message>
         <message>
-            <source>Updates are installed once Wild OS is on this computer.</source>
-            <translation>Οι ενημερώσεις εγκαθίστανται μόλις το Wild OS βρεθεί σε αυτόν τον υπολογιστή.</translation>
+            <source>Updates are installed once Loomra OS is on this computer.</source>
+            <translation>Οι ενημερώσεις εγκαθίστανται μόλις το Loomra OS βρεθεί σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Apps are kept to the files and devices they need, so a misbehaving app cannot reach the rest of the system.</source>
@@ -17424,16 +17424,16 @@
             <translation>Οτιδήποτε συνδέεται σε θύρα USB λειτουργεί αμέσως, ακόμη και συσκευές που έχουν κατασκευαστεί για να επιτίθενται σε υπολογιστές. Ενεργοποιήστε το για να κρατάτε σε αναμονή τις νέες συσκευές που δεν είναι συνηθισμένες μονάδες δίσκου, πληκτρολόγια, ποντίκια, κάμερες web ή συσκευές ήχου, μέχρι να τις επιτρέψετε.</translation>
         </message>
         <message>
-            <source>The computer checks that nothing has tampered with Wild OS before it starts.</source>
-            <translation>Ο υπολογιστής ελέγχει ότι δεν έχει παραποιηθεί το Wild OS πριν από την εκκίνηση.</translation>
+            <source>The computer checks that nothing has tampered with Loomra OS before it starts.</source>
+            <translation>Ο υπολογιστής ελέγχει ότι δεν έχει παραποιηθεί το Loomra OS πριν από την εκκίνηση.</translation>
         </message>
         <message>
             <source>This computer's firmware does not offer Secure Boot, so there is nothing to turn on.</source>
             <translation>Το υλικολογισμικό αυτού του υπολογιστή δεν προσφέρει Ασφαλή εκκίνηση, επομένως δεν υπάρχει κάτι να ενεργοποιηθεί.</translation>
         </message>
         <message>
-            <source>Secure Boot checks that nothing has tampered with Wild OS before it starts. It is switched on in the computer's firmware settings, not in Wild OS.</source>
-            <translation>Η Ασφαλής εκκίνηση ελέγχει ότι δεν έχει παραποιηθεί το Wild OS πριν από την εκκίνηση. Ενεργοποιείται στις ρυθμίσεις υλικολογισμικού του υπολογιστή και όχι στο Wild OS.</translation>
+            <source>Secure Boot checks that nothing has tampered with Loomra OS before it starts. It is switched on in the computer's firmware settings, not in Loomra OS.</source>
+            <translation>Η Ασφαλής εκκίνηση ελέγχει ότι δεν έχει παραποιηθεί το Loomra OS πριν από την εκκίνηση. Ενεργοποιείται στις ρυθμίσεις υλικολογισμικού του υπολογιστή και όχι στο Loomra OS.</translation>
         </message>
         <message>
             <source>The firewall turns away anything another computer sends that this one did not ask for. Everything you start can still reach the internet.</source>
@@ -17448,24 +17448,24 @@
             <translation>Τίποτα σε αυτόν τον υπολογιστή δεν δέχεται συνδέσεις από άλλους υπολογιστές.</translation>
         </message>
         <message>
-            <source>%1 services accept connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>%1 υπηρεσίες δέχονται συνδέσεις από άλλους υπολογιστές. Το Wild OS δεν ανοίγει καμία από μόνο του, επομένως τις ξεκίνησε μια εφαρμογή που εγκαταστήσατε ή μια λειτουργία κοινής χρήσης που ενεργοποιήσατε. Καταργήστε ή απενεργοποιήστε την εφαρμογή που τις χρειάζεται, αν δεν τη χρησιμοποιείτε.</translation>
+            <source>%1 services accept connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>%1 υπηρεσίες δέχονται συνδέσεις από άλλους υπολογιστές. Το Loomra OS δεν ανοίγει καμία από μόνο του, επομένως τις ξεκίνησε μια εφαρμογή που εγκαταστήσατε ή μια λειτουργία κοινής χρήσης που ενεργοποιήσατε. Καταργήστε ή απενεργοποιήστε την εφαρμογή που τις χρειάζεται, αν δεν τη χρησιμοποιείτε.</translation>
         </message>
         <message>
-            <source>1 service accepts connections from other computers. Wild OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
-            <translation>1 υπηρεσία δέχεται συνδέσεις από άλλους υπολογιστές. Το Wild OS δεν ανοίγει καμία από μόνο του, επομένως την ξεκίνησε μια εφαρμογή που εγκαταστήσατε ή μια λειτουργία κοινής χρήσης που ενεργοποιήσατε. Καταργήστε ή απενεργοποιήστε την εφαρμογή που τη χρειάζεται, αν δεν τη χρησιμοποιείτε.</translation>
+            <source>1 service accepts connections from other computers. Loomra OS does not open any by itself, so an app you installed or a sharing feature you turned on started it. Remove or turn off the app that needs it if you do not use it.</source>
+            <translation>1 υπηρεσία δέχεται συνδέσεις από άλλους υπολογιστές. Το Loomra OS δεν ανοίγει καμία από μόνο του, επομένως την ξεκίνησε μια εφαρμογή που εγκαταστήσατε ή μια λειτουργία κοινής χρήσης που ενεργοποιήσατε. Καταργήστε ή απενεργοποιήστε την εφαρμογή που τη χρειάζεται, αν δεν τη χρησιμοποιείτε.</translation>
         </message>
         <message>
-            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Wild OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
-            <translation>Η επιλογή «Steam και εφαρμογές 32 bit» είναι ενεργή, επομένως μπορούν να εκτελεστούν προγράμματα 32 bit, όπως το Steam και παλαιότερα παιχνίδια. Για να τα εκτελέσει, το σύστημα διατηρεί ένα τμήμα που το Wild OS κανονικά αφήνει έξω, και αυτό το τμήμα είχε σοβαρά ελαττώματα ασφαλείας με τα χρόνια. Οι εφαρμογές που εκτελείτε μπορούν επίσης να δημιουργήσουν εικονικό πληκτρολόγιο ή χειριστήριο παιχνιδιών, κάτι που το Steam χρειάζεται για τα χειριστήρια. Απενεργοποιήστε την όταν δεν τη χρειάζεστε πια. Απαιτείται επανεκκίνηση.</translation>
+            <source>Steam and 32-bit apps is on, so 32-bit programs such as Steam and older games can run. To run them, the system keeps a part that Loomra OS normally leaves out, and that part has had serious security flaws over the years. Apps you run can also create a virtual keyboard or game controller, which Steam needs for controllers. Turn it off when you no longer need it. It takes a restart.</source>
+            <translation>Η επιλογή «Steam και εφαρμογές 32 bit» είναι ενεργή, επομένως μπορούν να εκτελεστούν προγράμματα 32 bit, όπως το Steam και παλαιότερα παιχνίδια. Για να τα εκτελέσει, το σύστημα διατηρεί ένα τμήμα που το Loomra OS κανονικά αφήνει έξω, και αυτό το τμήμα είχε σοβαρά ελαττώματα ασφαλείας με τα χρόνια. Οι εφαρμογές που εκτελείτε μπορούν επίσης να δημιουργήσουν εικονικό πληκτρολόγιο ή χειριστήριο παιχνιδιών, κάτι που το Steam χρειάζεται για τα χειριστήρια. Απενεργοποιήστε την όταν δεν τη χρειάζεστε πια. Απαιτείται επανεκκίνηση.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
             <translation>%1 και %2</translation>
         </message>
         <message>
-            <source>Wild OS could not check your protection</source>
-            <translation>Το Wild OS δεν μπόρεσε να ελέγξει την προστασία σας</translation>
+            <source>Loomra OS could not check your protection</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ελέγξει την προστασία σας</translation>
         </message>
         <message>
             <source>Protected, with 32-bit apps on</source>
@@ -17500,16 +17500,16 @@
             <translation>Ο έλεγχος προστασίας δεν είναι εγκατεστημένος σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Wild OS checks is in order.</source>
-            <translation>Οι εφαρμογές 32 bit είναι ενεργές, γεγονός που διατηρεί ένα τμήμα του συστήματος με σοβαρά ελαττώματα ασφαλείας στο παρελθόν. Όλα τα υπόλοιπα που ελέγχει το Wild OS είναι εντάξει.</translation>
+            <source>32-bit apps are on, which keeps a part of the system that has had serious security flaws. Everything else Loomra OS checks is in order.</source>
+            <translation>Οι εφαρμογές 32 bit είναι ενεργές, γεγονός που διατηρεί ένα τμήμα του συστήματος με σοβαρά ελαττώματα ασφαλείας στο παρελθόν. Όλα τα υπόλοιπα που ελέγχει το Loomra OS είναι εντάξει.</translation>
         </message>
         <message>
             <source>%1 are all on.</source>
             <translation>Όλα τα στοιχεία (%1) είναι ενεργά.</translation>
         </message>
         <message>
-            <source>Everything Wild OS checks is in order.</source>
-            <translation>Όλα όσα ελέγχει το Wild OS είναι εντάξει.</translation>
+            <source>Everything Loomra OS checks is in order.</source>
+            <translation>Όλα όσα ελέγχει το Loomra OS είναι εντάξει.</translation>
         </message>
     </context>
     <context>
@@ -17685,8 +17685,8 @@
             <translation>Αν κάτι πάει στραβά</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Επαναφορά του Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Επαναφορά του Loomra OS</translation>
         </message>
         <message>
             <source>Back to how it was when installed. Keep your files, or remove everything.</source>
@@ -17705,8 +17705,8 @@
             <translation>Προηγούμενες εκδόσεις, ασφαλής λειτουργία και εργαλεία επιδιόρθωσης. Ή κρατήστε πατημένο το Shift κατά την εκκίνηση του υπολογιστή.</translation>
         </message>
         <message>
-            <source>Earlier versions, safe mode and repair tools. Available once the copy of Wild OS is on this PC.</source>
-            <translation>Προηγούμενες εκδόσεις, ασφαλής λειτουργία και εργαλεία επιδιόρθωσης. Διαθέσιμα μόλις το αντίγραφο του Wild OS βρεθεί σε αυτόν τον υπολογιστή.</translation>
+            <source>Earlier versions, safe mode and repair tools. Available once the copy of Loomra OS is on this PC.</source>
+            <translation>Προηγούμενες εκδόσεις, ασφαλής λειτουργία και εργαλεία επιδιόρθωσης. Διαθέσιμα μόλις το αντίγραφο του Loomra OS βρεθεί σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Restore points stay on this PC, inside the encrypted disk.</source>
@@ -17768,8 +17768,8 @@
     <context>
         <name>ResetDialog</name>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Επαναφορά του Wild OS</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Επαναφορά του Loomra OS</translation>
         </message>
         <message>
             <source>Choose what happens to your files.</source>
@@ -17792,8 +17792,8 @@
             <translation>Διαγράφει ολόκληρο τον δίσκο και ρυθμίζει ξανά την κρυπτογράφηση με νέο κλειδί. Για πώληση ή δωρεά του υπολογιστή.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>Απαιτεί τουλάχιστον 4 GB μνήμης, επειδή το Wild OS εκτελείται από τη μνήμη όσο ο δίσκος διαγράφεται.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>Απαιτεί τουλάχιστον 4 GB μνήμης, επειδή το Loomra OS εκτελείται από τη μνήμη όσο ο δίσκος διαγράφεται.</translation>
         </message>
         <message>
             <source>Removed</source>
@@ -17860,24 +17860,24 @@
             <translation>Κατάργηση όλων;</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>Διαρκεί περίπου 15 λεπτά και ο υπολογιστής κάνει επανεκκίνηση μία φορά. Χρησιμοποιεί το αντίγραφο του Wild OS που φυλάσσεται σε αυτόν τον υπολογιστή, επομένως λειτουργεί χωρίς Διαδίκτυο.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>Διαρκεί περίπου 15 λεπτά και ο υπολογιστής κάνει επανεκκίνηση μία φορά. Χρησιμοποιεί το αντίγραφο του Loomra OS που φυλάσσεται σε αυτόν τον υπολογιστή, επομένως λειτουργεί χωρίς Διαδίκτυο.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good, then Wild OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
-            <translation>Κάθε αρχείο σε αυτόν τον υπολογιστή διαγράφεται οριστικά και έπειτα το Wild OS ρυθμίζεται ξανά από το αντίγραφο που φυλάσσεται σε αυτόν τον υπολογιστή. Επιλέγετε νέο κωδικό πρόσβασης δίσκου και λαμβάνετε νέο κλειδί ανάκτησης.</translation>
+            <source>Every file on this PC is deleted for good, then Loomra OS sets up again from the copy kept on this PC. You choose a new disk password and get a new recovery key.</source>
+            <translation>Κάθε αρχείο σε αυτόν τον υπολογιστή διαγράφεται οριστικά και έπειτα το Loomra OS ρυθμίζεται ξανά από το αντίγραφο που φυλάσσεται σε αυτόν τον υπολογιστή. Επιλέγετε νέο κωδικό πρόσβασης δίσκου και λαμβάνετε νέο κλειδί ανάκτησης.</translation>
         </message>
         <message>
             <source>I understand my files will be deleted</source>
             <translation>Κατανοώ ότι τα αρχεία μου θα διαγραφούν</translation>
         </message>
         <message>
-            <source>The copy of Wild OS isn't on this PC yet. It arrives with the next Wild OS release.</source>
-            <translation>Το αντίγραφο του Wild OS δεν βρίσκεται ακόμη σε αυτόν τον υπολογιστή. Θα φτάσει με την επόμενη έκδοση του Wild OS.</translation>
+            <source>The copy of Loomra OS isn't on this PC yet. It arrives with the next Loomra OS release.</source>
+            <translation>Το αντίγραφο του Loomra OS δεν βρίσκεται ακόμη σε αυτόν τον υπολογιστή. Θα φτάσει με την επόμενη έκδοση του Loomra OS.</translation>
         </message>
         <message>
-            <source>The copy of Wild OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
-            <translation>Το αντίγραφο του Wild OS σε αυτόν τον υπολογιστή δεν πέρασε τον έλεγχό του, επομένως δεν μπορεί να χρησιμοποιηθεί. Ένα νέο θα φτάσει με την επόμενη έκδοση.</translation>
+            <source>The copy of Loomra OS on this PC didn't pass its check, so it can't be used. A new one arrives with the next release.</source>
+            <translation>Το αντίγραφο του Loomra OS σε αυτόν τον υπολογιστή δεν πέρασε τον έλεγχό του, επομένως δεν μπορεί να χρησιμοποιηθεί. Ένα νέο θα φτάσει με την επόμενη έκδοση.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18037,8 +18037,8 @@
             <translation>Σύμφωνα με το θέμα</translation>
         </message>
         <message>
-            <source>Wild OS</source>
-            <translation>Wild OS</translation>
+            <source>Loomra OS</source>
+            <translation>Loomra OS</translation>
         </message>
         <message>
             <source>Sunset</source>
@@ -18057,8 +18057,8 @@
             <translation>Εικόνες</translation>
         </message>
         <message>
-            <source>All Wild OS wallpapers</source>
-            <translation>Όλες οι ταπετσαρίες του Wild OS</translation>
+            <source>All Loomra OS wallpapers</source>
+            <translation>Όλες οι ταπετσαρίες του Loomra OS</translation>
         </message>
         <message>
             <source>Only the one in use</source>
@@ -18434,8 +18434,8 @@
             <translation>Τα αποτελέσματα θα εμφανιστούν σε λίγο</translation>
         </message>
         <message>
-            <source>Wild OS couldn't read your protection</source>
-            <translation>Το Wild OS δεν μπόρεσε να διαβάσει την προστασία σας</translation>
+            <source>Loomra OS couldn't read your protection</source>
+            <translation>Το Loomra OS δεν μπόρεσε να διαβάσει την προστασία σας</translation>
         </message>
         <message>
             <source>Check again</source>
@@ -18469,8 +18469,8 @@
     <context>
         <name>SecurityKeys</name>
         <message>
-            <source>Wild OS couldn't change your security keys.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αλλάξει τα κλειδιά ασφαλείας σας.</translation>
+            <source>Loomra OS couldn't change your security keys.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αλλάξει τα κλειδιά ασφαλείας σας.</translation>
         </message>
     </context>
     <context>
@@ -18875,8 +18875,8 @@
             <translation>Επαναφορά όλων των συντομεύσεων;</translation>
         </message>
         <message>
-            <source>Wild OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
-            <translation>Οι συντομεύσεις του Wild OS επανέρχονται στα πλήκτρα με τα οποία ήρθαν. Οι δικές σας συντομεύσεις παραμένουν.</translation>
+            <source>Loomra OS's shortcuts go back to the keys they came with. Your own shortcuts stay.</source>
+            <translation>Οι συντομεύσεις του Loomra OS επανέρχονται στα πλήκτρα με τα οποία ήρθαν. Οι δικές σας συντομεύσεις παραμένουν.</translation>
         </message>
     </context>
     <context>
@@ -18951,12 +18951,12 @@
             <translation>Τελευταία αλλαγή: %1 %2</translation>
         </message>
         <message>
-            <source>This PC's fingerprint reader doesn't work with Wild OS yet</source>
-            <translation>Η συσκευή ανάγνωσης δακτυλικών αποτυπωμάτων αυτού του υπολογιστή δεν λειτουργεί ακόμη με το Wild OS</translation>
+            <source>This PC's fingerprint reader doesn't work with Loomra OS yet</source>
+            <translation>Η συσκευή ανάγνωσης δακτυλικών αποτυπωμάτων αυτού του υπολογιστή δεν λειτουργεί ακόμη με το Loomra OS</translation>
         </message>
         <message>
-            <source>This reader still holds a key from Windows Hello, so Wild OS can't use it</source>
-            <translation>Αυτή η συσκευή ανάγνωσης διατηρεί ακόμη ένα κλειδί από το Windows Hello, επομένως το Wild OS δεν μπορεί να τη χρησιμοποιήσει</translation>
+            <source>This reader still holds a key from Windows Hello, so Loomra OS can't use it</source>
+            <translation>Αυτή η συσκευή ανάγνωσης διατηρεί ακόμη ένα κλειδί από το Windows Hello, επομένως το Loomra OS δεν μπορεί να τη χρησιμοποιήσει</translation>
         </message>
         <message>
             <source>Reader found: %1.</source>
@@ -19131,8 +19131,8 @@
             <translation>Άνοιγμα των αποθηκευμένων κωδικών πρόσβασής σας</translation>
         </message>
         <message>
-            <source>Your saved passwords use a different password from your account. Type both, and Wild OS moves them to your account password so they open when you sign in.</source>
-            <translation>Οι αποθηκευμένοι κωδικοί πρόσβασής σας χρησιμοποιούν διαφορετικό κωδικό από τον λογαριασμό σας. Πληκτρολογήστε και τους δύο και το Wild OS τους μεταφέρει στον κωδικό πρόσβασης του λογαριασμού σας, ώστε να ανοίγουν όταν συνδέεστε.</translation>
+            <source>Your saved passwords use a different password from your account. Type both, and Loomra OS moves them to your account password so they open when you sign in.</source>
+            <translation>Οι αποθηκευμένοι κωδικοί πρόσβασής σας χρησιμοποιούν διαφορετικό κωδικό από τον λογαριασμό σας. Πληκτρολογήστε και τους δύο και το Loomra OS τους μεταφέρει στον κωδικό πρόσβασης του λογαριασμού σας, ώστε να ανοίγουν όταν συνδέεστε.</translation>
         </message>
         <message>
             <source>This computer signs you in automatically, so your saved passwords need your password once. After this they open by themselves at every start.</source>
@@ -19163,12 +19163,12 @@
             <translation>Αυτόματη είσοδος</translation>
         </message>
         <message>
-            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Όποιος περάσει τον κωδικό πρόσβασης του δίσκου όταν ξεκινά αυτός ο υπολογιστής θα φτάσει στα αρχεία και τους αποθηκευμένους κωδικούς σας, χωρίς τον κωδικό πρόσβασης του λογαριασμού σας. Πληκτρολογήστε τον κωδικό σας ώστε το Wild OS να ανοίξει τους αποθηκευμένους κωδικούς για εσάς.</translation>
+            <source>Anyone who gets past the disk password when this computer starts will reach your files and your saved passwords, without your account password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Όποιος περάσει τον κωδικό πρόσβασης του δίσκου όταν ξεκινά αυτός ο υπολογιστής θα φτάσει στα αρχεία και τους αποθηκευμένους κωδικούς σας, χωρίς τον κωδικό πρόσβασης του λογαριασμού σας. Πληκτρολογήστε τον κωδικό σας ώστε το Loomra OS να ανοίξει τους αποθηκευμένους κωδικούς για εσάς.</translation>
         </message>
         <message>
-            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Wild OS can open your saved passwords for you.</source>
-            <translation>Όποιος ενεργοποιήσει αυτόν τον υπολογιστή θα φτάσει στα αρχεία και τους αποθηκευμένους κωδικούς σας, χωρίς κωδικό πρόσβασης. Πληκτρολογήστε τον κωδικό σας ώστε το Wild OS να ανοίξει τους αποθηκευμένους κωδικούς για εσάς.</translation>
+            <source>Anyone who turns this computer on will reach your files and your saved passwords, without a password. Type your password so Loomra OS can open your saved passwords for you.</source>
+            <translation>Όποιος ενεργοποιήσει αυτόν τον υπολογιστή θα φτάσει στα αρχεία και τους αποθηκευμένους κωδικούς σας, χωρίς κωδικό πρόσβασης. Πληκτρολογήστε τον κωδικό σας ώστε το Loomra OS να ανοίξει τους αποθηκευμένους κωδικούς για εσάς.</translation>
         </message>
         <message>
             <source>Your password</source>
@@ -19227,8 +19227,8 @@
             <translation>Αλλαγή του κωδικού πρόσβασής σας</translation>
         </message>
         <message>
-            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Wild OS was installed.</source>
-            <translation>Πληκτρολογήστε τον τρέχοντα κωδικό πρόσβασής σας και έπειτα τον νέο δύο φορές. Ο ίδιος ο δίσκος εξακολουθεί να ξεκλειδώνει με τον κωδικό που δόθηκε κατά την εγκατάσταση του Wild OS.</translation>
+            <source>Type your current password, then the new one twice. The disk itself still unlocks with the password it was given when Loomra OS was installed.</source>
+            <translation>Πληκτρολογήστε τον τρέχοντα κωδικό πρόσβασής σας και έπειτα τον νέο δύο φορές. Ο ίδιος ο δίσκος εξακολουθεί να ξεκλειδώνει με τον κωδικό που δόθηκε κατά την εγκατάσταση του Loomra OS.</translation>
         </message>
         <message>
             <source>Type your current password, then the new one twice.</source>
@@ -19533,8 +19533,8 @@
             <translation>Χωρίς ήχους</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS starts</source>
-            <translation>Αναπαραγωγή ήχου όταν ξεκινά το Wild OS</translation>
+            <source>Play a sound when Loomra OS starts</source>
+            <translation>Αναπαραγωγή ήχου όταν ξεκινά το Loomra OS</translation>
         </message>
         <message>
             <source>When the desktop appears after you sign in</source>
@@ -19549,12 +19549,12 @@
             <translation>Ανενεργό</translation>
         </message>
         <message>
-            <source>Play a sound when Wild OS shuts down</source>
-            <translation>Αναπαραγωγή ήχου όταν τερματίζεται το Wild OS</translation>
+            <source>Play a sound when Loomra OS shuts down</source>
+            <translation>Αναπαραγωγή ήχου όταν τερματίζεται το Loomra OS</translation>
         </message>
         <message>
-            <source>When you sign out, restart or shut down. Wild OS waits for it to finish, which adds about 3 seconds.</source>
-            <translation>Όταν αποσυνδέεστε, κάνετε επανεκκίνηση ή τερματίζετε τη λειτουργία. Το Wild OS περιμένει να ολοκληρωθεί, κάτι που προσθέτει περίπου 3 δευτερόλεπτα.</translation>
+            <source>When you sign out, restart or shut down. Loomra OS waits for it to finish, which adds about 3 seconds.</source>
+            <translation>Όταν αποσυνδέεστε, κάνετε επανεκκίνηση ή τερματίζετε τη λειτουργία. Το Loomra OS περιμένει να ολοκληρωθεί, κάτι που προσθέτει περίπου 3 δευτερόλεπτα.</translation>
         </message>
         <message>
             <source>Windows mode</source>
@@ -19673,8 +19673,8 @@
             <translation>Δεν υπάρχουν φυσικές φωνές σε αυτόν τον υπολογιστή</translation>
         </message>
         <message>
-            <source>Wild OS's voices aren't installed, so a robotic voice reads aloud.</source>
-            <translation>Οι φωνές του Wild OS δεν είναι εγκατεστημένες, οπότε διαβάζει μια ρομποτική φωνή.</translation>
+            <source>Loomra OS's voices aren't installed, so a robotic voice reads aloud.</source>
+            <translation>Οι φωνές του Loomra OS δεν είναι εγκατεστημένες, οπότε διαβάζει μια ρομποτική φωνή.</translation>
         </message>
         <message>
             <source>Speed</source>
@@ -19734,7 +19734,7 @@
         </message>
         <message>
             <source>Standard voice</source>
-            <extracomment>eSpeak NG's voice for a language Wild OS has no natural voices for</extracomment>
+            <extracomment>eSpeak NG's voice for a language Loomra OS has no natural voices for</extracomment>
             <translation>Τυπική φωνή</translation>
         </message>
     </context>
@@ -19860,8 +19860,8 @@
             <translation>Προσφορά σημείων επαναφοράς εκεί</translation>
         </message>
         <message>
-            <source>Go back to an earlier day without starting Wild OS first.</source>
-            <translation>Επιστροφή σε προηγούμενη ημέρα χωρίς να ξεκινήσει πρώτα το Wild OS.</translation>
+            <source>Go back to an earlier day without starting Loomra OS first.</source>
+            <translation>Επιστροφή σε προηγούμενη ημέρα χωρίς να ξεκινήσει πρώτα το Loomra OS.</translation>
         </message>
         <message>
             <source>Safety</source>
@@ -19935,8 +19935,8 @@
             <translation>Κατάργηση %1</translation>
         </message>
         <message>
-            <source>Apps that offer to start with Wild OS appear here, each with a switch. Add an app to start one yourself.</source>
-            <translation>Οι εφαρμογές που προσφέρονται να ξεκινούν με το Wild OS εμφανίζονται εδώ, η καθεμία με έναν διακόπτη. Προσθέστε μια εφαρμογή για να ξεκινά όποια θέλετε.</translation>
+            <source>Apps that offer to start with Loomra OS appear here, each with a switch. Add an app to start one yourself.</source>
+            <translation>Οι εφαρμογές που προσφέρονται να ξεκινούν με το Loomra OS εμφανίζονται εδώ, η καθεμία με έναν διακόπτη. Προσθέστε μια εφαρμογή για να ξεκινά όποια θέλετε.</translation>
         </message>
         <message>
             <source>Add an app</source>
@@ -20119,8 +20119,8 @@
             <translation>Δεν ήταν δυνατή η εξέταση κανενός στοιχείου εδώ</translation>
         </message>
         <message>
-            <source>Files Wild OS can't look into</source>
-            <translation>Αρχεία που δεν μπορεί να εξετάσει το Wild OS</translation>
+            <source>Files Loomra OS can't look into</source>
+            <translation>Αρχεία που δεν μπορεί να εξετάσει το Loomra OS</translation>
         </message>
         <message>
             <source>System files only an administrator can read, restore points and other people's files</source>
@@ -20135,8 +20135,8 @@
             <translation>Μόνο ο κάτοχός του μπορεί να ανοίξει αυτόν τον φάκελο, οπότε δεν υπολογίζεται. Ο χώρος του ανήκει στην κατηγορία Άλλο.</translation>
         </message>
         <message>
-            <source>%1 packages, Wild OS itself included</source>
-            <translation>%1 πακέτα, μαζί με το ίδιο το Wild OS</translation>
+            <source>%1 packages, Loomra OS itself included</source>
+            <translation>%1 πακέτα, μαζί με το ίδιο το Loomra OS</translation>
         </message>
         <message>
             <source>Installed apps</source>
@@ -20305,8 +20305,8 @@
             <translation>Εφαρμογές και δυνατότητες</translation>
         </message>
         <message>
-            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
-            <translation>Το Wild OS και οι εφαρμογές που εγκαταστάθηκαν μαζί του, εφαρμογές Flatpak, παιχνίδια και η λειτουργία Windows</translation>
+            <source>Loomra OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Το Loomra OS και οι εφαρμογές που εγκαταστάθηκαν μαζί του, εφαρμογές Flatpak, παιχνίδια και η λειτουργία Windows</translation>
         </message>
         <message>
             <source>Temporary files</source>
@@ -20377,8 +20377,8 @@
             <translation>Σύστημα και δεσμευμένα</translation>
         </message>
         <message>
-            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
-            <translation>Ό,τι χρειάζεται το Wild OS για να λειτουργεί: οι ρυθμίσεις και τα δεδομένα του, τα σημεία επαναφοράς, το αρχείο swap και ο δεσμευμένος χώρος</translation>
+            <source>What Loomra OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ό,τι χρειάζεται το Loomra OS για να λειτουργεί: οι ρυθμίσεις και τα δεδομένα του, τα σημεία επαναφοράς, το αρχείο swap και ο δεσμευμένος χώρος</translation>
         </message>
         <message>
             <source>Other</source>
@@ -20389,8 +20389,8 @@
             <translation>Αρχεία και φάκελοι που δεν ανήκουν στις άλλες κατηγορίες</translation>
         </message>
         <message>
-            <source>Wild OS and apps from packages</source>
-            <translation>Το Wild OS και εφαρμογές από πακέτα</translation>
+            <source>Loomra OS and apps from packages</source>
+            <translation>Το Loomra OS και εφαρμογές από πακέτα</translation>
         </message>
         <message>
             <source>Flatpak apps</source>
@@ -20421,8 +20421,8 @@
             <translation>Αρχεία συστήματος</translation>
         </message>
         <message>
-            <source>Wild OS's settings and data outside your home folder</source>
-            <translation>Ρυθμίσεις και δεδομένα του Wild OS εκτός του αρχικού σας φακέλου</translation>
+            <source>Loomra OS's settings and data outside your home folder</source>
+            <translation>Ρυθμίσεις και δεδομένα του Loomra OS εκτός του αρχικού σας φακέλου</translation>
         </message>
         <message>
             <source>Restore points</source>
@@ -20730,8 +20730,8 @@
             <translation>Πλέγμα εφαρμογών</translation>
         </message>
         <message>
-            <source>Wild OS logo</source>
-            <translation>Λογότυπο Wild OS</translation>
+            <source>Loomra OS logo</source>
+            <translation>Λογότυπο Loomra OS</translation>
         </message>
         <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
@@ -21667,8 +21667,8 @@
             <translation>Διαρκεί ένα λεπτό.</translation>
         </message>
         <message>
-            <source>Wild OS downloads it once, then Windows key + Space switches to it.</source>
-            <translation>Το Wild OS τη λαμβάνει μία φορά και μετά το πλήκτρο Windows + Space αλλάζει σε αυτήν.</translation>
+            <source>Loomra OS downloads it once, then Windows key + Space switches to it.</source>
+            <translation>Το Loomra OS τη λαμβάνει μία φορά και μετά το πλήκτρο Windows + Space αλλάζει σε αυτήν.</translation>
         </message>
         <message>
             <source>Download</source>
@@ -21841,8 +21841,8 @@
             <translation>Εργαλεία συστήματος</translation>
         </message>
         <message>
-            <source>Wild OS update</source>
-            <translation>Ενημέρωση του Wild OS</translation>
+            <source>Loomra OS update</source>
+            <translation>Ενημέρωση του Loomra OS</translation>
         </message>
         <message>
             <source>Core system security fixes</source>
@@ -21989,8 +21989,8 @@
             <translation>Οι ενημερώσεις δεν εγκαταστάθηκαν</translation>
         </message>
         <message>
-            <source>Wild OS could not check for updates</source>
-            <translation>Το Wild OS δεν μπόρεσε να ελέγξει για ενημερώσεις</translation>
+            <source>Loomra OS could not check for updates</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ελέγξει για ενημερώσεις</translation>
         </message>
         <message>
             <source>Updates</source>
@@ -22005,8 +22005,8 @@
             <translation>Το ρολόι αυτού του υπολογιστή καθυστερεί τουλάχιστον %1.</translation>
         </message>
         <message>
-            <source>Wild OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
-            <translation>Το Wild OS το ρυθμίζει μέσω Tor, κάτι που μπορεί να διαρκέσει μερικά λεπτά μετά την εκκίνηση, και ελέγχει ξανά μόλις το κάνει.</translation>
+            <source>Loomra OS is setting it through Tor, which can take a few minutes after start-up, and checks again as soon as it has.</source>
+            <translation>Το Loomra OS το ρυθμίζει μέσω Tor, κάτι που μπορεί να διαρκέσει μερικά λεπτά μετά την εκκίνηση, και ελέγχει ξανά μόλις το κάνει.</translation>
         </message>
         <message>
             <source>Waiting for another install to finish first, such as the automatic security updates.</source>
@@ -22037,8 +22037,8 @@
             <translation>Εγκαταστήστε τις τώρα για να παραμείνετε προστατευμένοι.</translation>
         </message>
         <message>
-            <source>Wild OS will restart %1, as you chose.</source>
-            <translation>Το Wild OS θα κάνει επανεκκίνηση %1, όπως επιλέξατε.</translation>
+            <source>Loomra OS will restart %1, as you chose.</source>
+            <translation>Το Loomra OS θα κάνει επανεκκίνηση %1, όπως επιλέξατε.</translation>
         </message>
         <message>
             <source>Some updates only take effect after a restart.</source>
@@ -22105,8 +22105,8 @@
             <translation>Έτοιμο για εγκατάσταση</translation>
         </message>
         <message>
-            <source>Wild OS build %1</source>
-            <translation>Έκδοση %1 του Wild OS</translation>
+            <source>Loomra OS build %1</source>
+            <translation>Έκδοση %1 του Loomra OS</translation>
         </message>
         <message>
             <source>App update</source>
@@ -22145,8 +22145,8 @@
             <translation>Όταν απαιτείται επανεκκίνηση</translation>
         </message>
         <message>
-            <source>Wild OS will never restart in the middle of your work</source>
-            <translation>Το Wild OS δεν θα κάνει ποτέ επανεκκίνηση στη μέση της εργασίας σας</translation>
+            <source>Loomra OS will never restart in the middle of your work</source>
+            <translation>Το Loomra OS δεν θα κάνει ποτέ επανεκκίνηση στη μέση της εργασίας σας</translation>
         </message>
         <message>
             <source>Ask me first</source>
@@ -22181,8 +22181,8 @@
             <translation>Τι νέο υπάρχει</translation>
         </message>
         <message>
-            <source>What's new in Wild OS</source>
-            <translation>Τι νέο υπάρχει στο Wild OS</translation>
+            <source>What's new in Loomra OS</source>
+            <translation>Τι νέο υπάρχει στο Loomra OS</translation>
         </message>
         <message>
             <source>You have build %1. See what recent builds changed.</source>
@@ -22260,8 +22260,8 @@
             <translation>Αυτόματη εγκατάσταση ενημερώσεων</translation>
         </message>
         <message>
-            <source>Wild OS finds updates and waits for you to install them.</source>
-            <translation>Το Wild OS βρίσκει ενημερώσεις και περιμένει να τις εγκαταστήσετε εσείς.</translation>
+            <source>Loomra OS finds updates and waits for you to install them.</source>
+            <translation>Το Loomra OS βρίσκει ενημερώσεις και περιμένει να τις εγκαταστήσετε εσείς.</translation>
         </message>
         <message>
             <source>Active hours</source>
@@ -22272,8 +22272,8 @@
             <translation>Ορίζονται με βάση το πότε χρησιμοποιείτε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
-            <source>These change once Wild OS learns when you use this PC.</source>
-            <translation>Αυτές αλλάζουν μόλις το Wild OS μάθει πότε χρησιμοποιείτε αυτόν τον υπολογιστή.</translation>
+            <source>These change once Loomra OS learns when you use this PC.</source>
+            <translation>Αυτές αλλάζουν μόλις το Loomra OS μάθει πότε χρησιμοποιείτε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Adjust active hours</source>
@@ -22308,12 +22308,12 @@
             <translation>Επανεκκίνηση όταν κανείς δεν χρησιμοποιεί τον υπολογιστή</translation>
         </message>
         <message>
-            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation>Οι ενημερώσεις εξακολουθούν να εγκαθίστανται, αλλά το Wild OS δεν θα κάνει επανεκκίνηση για αυτές μεταξύ %1 και %2.</translation>
+            <source>Updates still install, but Loomra OS won't restart for them between %1 and %2.</source>
+            <translation>Οι ενημερώσεις εξακολουθούν να εγκαθίστανται, αλλά το Loomra OS δεν θα κάνει επανεκκίνηση για αυτές μεταξύ %1 και %2.</translation>
         </message>
         <message>
-            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation>Το Wild OS ελέγχει για ενημερώσεις κάθε λίγες ώρες και τις εγκαθιστά στο παρασκήνιο, οποιαδήποτε ώρα της ημέρας. Μόνο η επανεκκίνηση περιμένει εσάς.</translation>
+            <source>Loomra OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation>Το Loomra OS ελέγχει για ενημερώσεις κάθε λίγες ώρες και τις εγκαθιστά στο παρασκήνιο, οποιαδήποτε ώρα της ημέρας. Μόνο η επανεκκίνηση περιμένει εσάς.</translation>
         </message>
         <message>
             <source>New</source>
@@ -22363,16 +22363,16 @@
             <translation>Το ρολόι αυτού του υπολογιστή καθυστερεί τουλάχιστον %1, επομένως οι ενημερώσεις φαίνονται σαν να υπογράφηκαν στο μέλλον.</translation>
         </message>
         <message>
-            <source>Wild OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
-            <translation>Το Wild OS ρυθμίζει το ρολόι μέσω Tor μετά την εκκίνηση και δεν το έχει καταφέρει ακόμη. Ορίστε την ημερομηνία και την ώρα στις Ρυθμίσεις &gt; Ημερομηνία και ώρα και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS sets the clock through Tor after start-up and has not managed to yet. Set the date and time in Settings &gt; Date and time, then try again.</source>
+            <translation>Το Loomra OS ρυθμίζει το ρολόι μέσω Tor μετά την εκκίνηση και δεν το έχει καταφέρει ακόμη. Ορίστε την ημερομηνία και την ώρα στις Ρυθμίσεις &gt; Ημερομηνία και ώρα και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Set the date and time in Settings &gt; Date and time, then try again.</source>
             <translation>Ορίστε την ημερομηνία και την ώρα στις Ρυθμίσεις &gt; Ημερομηνία και ώρα και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>Wild OS's update server could not be reached.</source>
-            <translation>Δεν ήταν δυνατή η πρόσβαση στον διακομιστή ενημερώσεων του Wild OS.</translation>
+            <source>Loomra OS's update server could not be reached.</source>
+            <translation>Δεν ήταν δυνατή η πρόσβαση στον διακομιστή ενημερώσεων του Loomra OS.</translation>
         </message>
         <message>
             <source>Debian's updates could not be reached through Tor. Tor can take a few minutes to connect after start-up.</source>
@@ -22399,8 +22399,8 @@
             <translation>Κάτι πήγε στραβά κατά τον έλεγχο. Δοκιμάστε ξανά σε μερικά λεπτά.</translation>
         </message>
         <message>
-            <source>Wild OS could not read the list of updates.</source>
-            <translation>Το Wild OS δεν μπόρεσε να διαβάσει τη λίστα ενημερώσεων.</translation>
+            <source>Loomra OS could not read the list of updates.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να διαβάσει τη λίστα ενημερώσεων.</translation>
         </message>
         <message>
             <source>Installing was cancelled.</source>
@@ -22411,8 +22411,8 @@
             <translation>Δεν ήταν δυνατή η εγκατάσταση των ενημερώσεων.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the update servers. Check your internet connection and try again.</source>
-            <translation>Το Wild OS δεν μπόρεσε να συνδεθεί με τους διακομιστές ενημερώσεων. Ελέγξτε τη σύνδεσή σας στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS could not reach the update servers. Check your internet connection and try again.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να συνδεθεί με τους διακομιστές ενημερώσεων. Ελέγξτε τη σύνδεσή σας στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Installing needs the administrator password, and it was not given.</source>
@@ -22482,28 +22482,28 @@
     <context>
         <name>Users</name>
         <message>
-            <source>Wild OS could not change the password.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αλλάξει τον κωδικό πρόσβασης.</translation>
+            <source>Loomra OS could not change the password.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αλλάξει τον κωδικό πρόσβασης.</translation>
         </message>
         <message>
-            <source>Wild OS was not allowed to change it.</source>
-            <translation>Το Wild OS δεν είχε άδεια να τον αλλάξει.</translation>
+            <source>Loomra OS was not allowed to change it.</source>
+            <translation>Το Loomra OS δεν είχε άδεια να τον αλλάξει.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the change.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αποθηκεύσει την αλλαγή.</translation>
+            <source>Loomra OS could not save the change.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αποθηκεύσει την αλλαγή.</translation>
         </message>
         <message>
             <source>A name can't be empty or contain a colon or comma.</source>
             <translation>Ένα όνομα δεν μπορεί να είναι κενό ούτε να περιέχει άνω και κάτω τελεία ή κόμμα.</translation>
         </message>
         <message>
-            <source>That file isn't a picture Wild OS can open.</source>
-            <translation>Αυτό το αρχείο δεν είναι εικόνα που μπορεί να ανοίξει το Wild OS.</translation>
+            <source>That file isn't a picture Loomra OS can open.</source>
+            <translation>Αυτό το αρχείο δεν είναι εικόνα που μπορεί να ανοίξει το Loomra OS.</translation>
         </message>
         <message>
-            <source>Wild OS could not save the picture.</source>
-            <translation>Το Wild OS δεν μπόρεσε να αποθηκεύσει την εικόνα.</translation>
+            <source>Loomra OS could not save the picture.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να αποθηκεύσει την εικόνα.</translation>
         </message>
         <message>
             <source>Your password was changed. Use the new one next time you sign in.</source>
@@ -22518,8 +22518,8 @@
             <translation>Αυτός ο κωδικός πρόσβασης δεν είναι σωστός.</translation>
         </message>
         <message>
-            <source>Wild OS could not check your password.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ελέγξει τον κωδικό πρόσβασής σας.</translation>
+            <source>Loomra OS could not check your password.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ελέγξει τον κωδικό πρόσβασής σας.</translation>
         </message>
         <message>
             <source>Your saved passwords use a different password from your account. Type that one too, and they will move to your account password.</source>
@@ -22530,8 +22530,8 @@
             <translation>Αυτός δεν είναι ο κωδικός πρόσβασης που χρησιμοποιούν οι αποθηκευμένοι κωδικοί σας.</translation>
         </message>
         <message>
-            <source>Wild OS could not open your saved passwords.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ανοίξει τους αποθηκευμένους κωδικούς σας.</translation>
+            <source>Loomra OS could not open your saved passwords.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ανοίξει τους αποθηκευμένους κωδικούς σας.</translation>
         </message>
         <message>
             <source>Your saved passwords are open, and open by themselves from now on.</source>
@@ -22546,8 +22546,8 @@
             <translation>Για αυτήν την ενέργεια απαιτείται ο κωδικός πρόσβασης ενός διαχειριστή.</translation>
         </message>
         <message>
-            <source>Wild OS could not make the change.</source>
-            <translation>Το Wild OS δεν μπόρεσε να κάνει την αλλαγή.</translation>
+            <source>Loomra OS could not make the change.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να κάνει την αλλαγή.</translation>
         </message>
         <message>
             <source>%1 can now sign in to this computer.</source>
@@ -22589,16 +22589,16 @@
     <context>
         <name>WhatsNewPage</name>
         <message>
-            <source>You have Wild OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
-            <translation>Έχετε την έκδοση %1 του Wild OS. Δείτε τι άλλαξαν οι τελευταίες ενημερώσεις, με τις πιο πρόσφατες πρώτα. Όπου μια ενημέρωση πρόσθεσε ρύθμιση, ο σύνδεσμός της σας μεταφέρει εκεί.</translation>
+            <source>You have Loomra OS build %1. Here is what the latest updates changed, newest first. Where an update added a setting, its link takes you to it.</source>
+            <translation>Έχετε την έκδοση %1 του Loomra OS. Δείτε τι άλλαξαν οι τελευταίες ενημερώσεις, με τις πιο πρόσφατες πρώτα. Όπου μια ενημέρωση πρόσθεσε ρύθμιση, ο σύνδεσμός της σας μεταφέρει εκεί.</translation>
         </message>
         <message>
             <source>Nothing to show yet</source>
             <translation>Δεν υπάρχει τίποτα για εμφάνιση ακόμη</translation>
         </message>
         <message>
-            <source>The notes come from the Wild OS update site, and appear once Settings has reached it.</source>
-            <translation>Οι σημειώσεις προέρχονται από τον ιστότοπο ενημερώσεων του Wild OS και εμφανίζονται όταν οι Ρυθμίσεις τον φτάσουν.</translation>
+            <source>The notes come from the Loomra OS update site, and appear once Settings has reached it.</source>
+            <translation>Οι σημειώσεις προέρχονται από τον ιστότοπο ενημερώσεων του Loomra OS και εμφανίζονται όταν οι Ρυθμίσεις τον φτάσουν.</translation>
         </message>
         <message>
             <source>Build %1, %2</source>
@@ -22651,8 +22651,8 @@
             <translation>Χρειάζεται ένα ή δύο λεπτά.</translation>
         </message>
         <message>
-            <source>%1 needs Broadcom's own driver, which Wild OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
-            <translation>Το %1 χρειάζεται το δικό του πρόγραμμα οδήγησης της Broadcom, το οποίο το Wild OS μπορεί να κατεβάσει για εσάς. Συνδεθείτε πρώτα στο Διαδίκτυο με καλώδιο δικτύου ή με το διαδίκτυο USB του τηλεφώνου σας.</translation>
+            <source>%1 needs Broadcom's own driver, which Loomra OS can download for you. Get online first with a network cable or your phone's USB internet.</source>
+            <translation>Το %1 χρειάζεται το δικό του πρόγραμμα οδήγησης της Broadcom, το οποίο το Loomra OS μπορεί να κατεβάσει για εσάς. Συνδεθείτε πρώτα στο Διαδίκτυο με καλώδιο δικτύου ή με το διαδίκτυο USB του τηλεφώνου σας.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -22663,8 +22663,8 @@
             <translation>Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης του Wi-Fi. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Wild OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the Wi-Fi driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης του Wi-Fi. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Loomra OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, Wi-Fi stays off until the key is enrolled. Get the driver again from here for a new code.</source>
@@ -22721,8 +22721,8 @@
             <translation>Εκτελεί εφαρμογές Windows σε απομονωμένο περιβάλλον. Απενεργοποιήστε το για να αποκλείσετε κάθε εφαρμογή Windows.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows apps is not installed on this computer yet.</source>
-            <translation>Το τμήμα του Wild OS που εκτελεί εφαρμογές Windows δεν είναι ακόμη εγκατεστημένο σε αυτόν τον υπολογιστή.</translation>
+            <source>The part of Loomra OS that runs Windows apps is not installed on this computer yet.</source>
+            <translation>Το τμήμα του Loomra OS που εκτελεί εφαρμογές Windows δεν είναι ακόμη εγκατεστημένο σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22773,8 +22773,8 @@
             <translation>Δεν υπάρχουν ακόμη εφαρμογές Windows</translation>
         </message>
         <message>
-            <source>Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.</source>
-            <translation>Ανοίξτε ένα πρόγραμμα εγκατάστασης Windows, ένα αρχείο .exe ή .msi, και το Wild OS προσφέρεται να το ρυθμίσει εδώ.</translation>
+            <source>Open a Windows installer, an .exe or .msi file, and Loomra OS offers to set it up here.</source>
+            <translation>Ανοίξτε ένα πρόγραμμα εγκατάστασης Windows, ένα αρχείο .exe ή .msi, και το Loomra OS προσφέρεται να το ρυθμίσει εδώ.</translation>
         </message>
         <message>
             <source>Once Windows app support is installed, apps you set up appear here.</source>
@@ -22836,12 +22836,12 @@
             <translation>Εγκαταστήστε το Steam από το Store και ανοίξτε το πρώτα μία φορά.</translation>
         </message>
         <message>
-            <source>The download did not match what Wild OS expects, so it was not used. Try again later.</source>
-            <translation>Η λήψη δεν ταίριαζε με αυτό που περιμένει το Wild OS, οπότε δεν χρησιμοποιήθηκε. Δοκιμάστε ξανά αργότερα.</translation>
+            <source>The download did not match what Loomra OS expects, so it was not used. Try again later.</source>
+            <translation>Η λήψη δεν ταίριαζε με αυτό που περιμένει το Loomra OS, οπότε δεν χρησιμοποιήθηκε. Δοκιμάστε ξανά αργότερα.</translation>
         </message>
         <message>
-            <source>Wild OS Proton could not be downloaded. Check you're online and try again.</source>
-            <translation>Δεν ήταν δυνατή η λήψη του Wild OS Proton. Βεβαιωθείτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS Proton could not be downloaded. Check you're online and try again.</source>
+            <translation>Δεν ήταν δυνατή η λήψη του Loomra OS Proton. Βεβαιωθείτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Windows left this drive hibernated, because Fast Startup is on. In Windows, open Control Panel, Power Options, "Choose what the power buttons do", untick "Turn on fast startup" and shut down. Then try again.</source>
@@ -22871,8 +22871,8 @@
             <translation>Παιχνίδια Windows</translation>
         </message>
         <message>
-            <source>Wild OS Proton</source>
-            <translation>Wild OS Proton</translation>
+            <source>Loomra OS Proton</source>
+            <translation>Loomra OS Proton</translation>
         </message>
         <message>
             <source>Install Steam from the Store and open it once first.</source>
@@ -22911,8 +22911,8 @@
             <translation>Το Steam θα το αναγνωρίσει μόλις το κλείσετε.</translation>
         </message>
         <message>
-            <source>Steam runs every Windows game with Wild OS Proton unless you choose another in a game's Properties.</source>
-            <translation>Το Steam εκτελεί κάθε παιχνίδι Windows με το Wild OS Proton, εκτός αν επιλέξετε άλλο στις Ιδιότητες ενός παιχνιδιού.</translation>
+            <source>Steam runs every Windows game with Loomra OS Proton unless you choose another in a game's Properties.</source>
+            <translation>Το Steam εκτελεί κάθε παιχνίδι Windows με το Loomra OS Proton, εκτός αν επιλέξετε άλλο στις Ιδιότητες ενός παιχνιδιού.</translation>
         </message>
         <message>
             <source>On</source>
@@ -22923,8 +22923,8 @@
             <translation>Ανενεργό</translation>
         </message>
         <message>
-            <source>Use Wild OS Proton for every Windows game</source>
-            <translation>Χρήση του Wild OS Proton για κάθε παιχνίδι Windows</translation>
+            <source>Use Loomra OS Proton for every Windows game</source>
+            <translation>Χρήση του Loomra OS Proton για κάθε παιχνίδι Windows</translation>
         </message>
         <message>
             <source>HDR in games</source>
@@ -23224,12 +23224,12 @@
             <translation>Μνήμη που μπορεί να χρησιμοποιήσει η λειτουργία Windows</translation>
         </message>
         <message>
-            <source>Windows gets %1 GB when it next starts. Wild OS restarts it by itself once no Windows app is open.</source>
-            <translation>Τα Windows λαμβάνουν %1 GB όταν ξεκινήσουν την επόμενη φορά. Το Wild OS τα επανεκκινεί μόνο του μόλις δεν είναι ανοιχτή καμία εφαρμογή Windows.</translation>
+            <source>Windows gets %1 GB when it next starts. Loomra OS restarts it by itself once no Windows app is open.</source>
+            <translation>Τα Windows λαμβάνουν %1 GB όταν ξεκινήσουν την επόμενη φορά. Το Loomra OS τα επανεκκινεί μόνο του μόλις δεν είναι ανοιχτή καμία εφαρμογή Windows.</translation>
         </message>
         <message>
-            <source>Unused memory is handed back to Wild OS. A change applies once no Windows app is open, when Windows restarts.</source>
-            <translation>Η αχρησιμοποίητη μνήμη επιστρέφεται στο Wild OS. Μια αλλαγή εφαρμόζεται μόλις δεν είναι ανοιχτή καμία εφαρμογή Windows, όταν γίνει επανεκκίνηση των Windows.</translation>
+            <source>Unused memory is handed back to Loomra OS. A change applies once no Windows app is open, when Windows restarts.</source>
+            <translation>Η αχρησιμοποίητη μνήμη επιστρέφεται στο Loomra OS. Μια αλλαγή εφαρμόζεται μόλις δεν είναι ανοιχτή καμία εφαρμογή Windows, όταν γίνει επανεκκίνηση των Windows.</translation>
         </message>
         <message>
             <source>Memory limit</source>
@@ -23352,16 +23352,16 @@
             <translation>Αποκλείεται από την προστασία USB. Επιτρέψτε την από την ασπίδα στη γραμμή εργασιών.</translation>
         </message>
         <message>
-            <source>You type into Wild OS with it, so it stays here</source>
-            <translation>Πληκτρολογείτε στο Wild OS με αυτήν, επομένως παραμένει εδώ</translation>
+            <source>You type into Loomra OS with it, so it stays here</source>
+            <translation>Πληκτρολογείτε στο Loomra OS με αυτήν, επομένως παραμένει εδώ</translation>
         </message>
         <message>
-            <source>You move the pointer in Wild OS with it, so it stays here</source>
-            <translation>Μετακινείτε τον δείκτη στο Wild OS με αυτήν, επομένως παραμένει εδώ</translation>
+            <source>You move the pointer in Loomra OS with it, so it stays here</source>
+            <translation>Μετακινείτε τον δείκτη στο Loomra OS με αυτήν, επομένως παραμένει εδώ</translation>
         </message>
         <message>
-            <source>Wild OS runs from this drive, so it stays here</source>
-            <translation>Το Wild OS εκτελείται από αυτή τη μονάδα, επομένως παραμένει εδώ</translation>
+            <source>Loomra OS runs from this drive, so it stays here</source>
+            <translation>Το Loomra OS εκτελείται από αυτή τη μονάδα, επομένως παραμένει εδώ</translation>
         </message>
         <message>
             <source>Goes to Windows once you eject it in Files</source>
@@ -23384,20 +23384,20 @@
             <translation>Πηγαίνει στα Windows όταν ανοίγει μια εφαρμογή Windows</translation>
         </message>
         <message>
-            <source>In use by Wild OS. Eject it in Files before Windows can have it.</source>
-            <translation>Σε χρήση από το Wild OS. Αφαιρέστε την με ασφάλεια από τα Αρχεία πριν τη λάβουν τα Windows.</translation>
+            <source>In use by Loomra OS. Eject it in Files before Windows can have it.</source>
+            <translation>Σε χρήση από το Loomra OS. Αφαιρέστε την με ασφάλεια από τα Αρχεία πριν τη λάβουν τα Windows.</translation>
         </message>
         <message>
-            <source>Used by Wild OS</source>
-            <translation>Σε χρήση από το Wild OS</translation>
+            <source>Used by Loomra OS</source>
+            <translation>Σε χρήση από το Loomra OS</translation>
         </message>
         <message>
             <source>USB devices</source>
             <translation>Συσκευές USB</translation>
         </message>
         <message>
-            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Wild OS gets it back when you switch it off or Windows stops.</source>
-            <translation>Για μια συσκευή που λειτουργεί μόνο με Windows, όπως ένα κλειδί άδειας χρήσης, ένας εκτυπωτής ετικετών ή ένας σαρωτής. Το Wild OS την παίρνει πίσω όταν την απενεργοποιήσετε ή όταν σταματήσουν τα Windows.</translation>
+            <source>For a device that only works with Windows, such as a licence dongle, label printer or scanner. Loomra OS gets it back when you switch it off or Windows stops.</source>
+            <translation>Για μια συσκευή που λειτουργεί μόνο με Windows, όπως ένα κλειδί άδειας χρήσης, ένας εκτυπωτής ετικετών ή ένας σαρωτής. Το Loomra OS την παίρνει πίσω όταν την απενεργοποιήσετε ή όταν σταματήσουν τα Windows.</translation>
         </message>
         <message>
             <source>Allow once</source>
@@ -23688,8 +23688,8 @@
             <translation>Τα Windows έχουν ένα μερίδιο των ενσωματωμένων γραφικών.</translation>
         </message>
         <message>
-            <source>Windows has the %1. Wild OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
-            <translation>Τα Windows έχουν την %1. Το Wild OS δεν μπορεί να τη χρησιμοποιήσει στο μεταξύ και τα Windows τερματίζουν αντί να αποθηκεύουν στον δίσκο.</translation>
+            <source>Windows has the %1. Loomra OS can't use it meanwhile, and Windows shuts down instead of saving to disk.</source>
+            <translation>Τα Windows έχουν την %1. Το Loomra OS δεν μπορεί να τη χρησιμοποιήσει στο μεταξύ και τα Windows τερματίζουν αντί να αποθηκεύουν στον δίσκο.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.</source>
@@ -23732,8 +23732,8 @@
             <translation>Αυτός ο υπολογιστής ξεκινά από αυτή.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Το Wild OS τη χρειάζεται, αφού αυτός ο υπολογιστής δεν έχει άλλα γραφικά.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Το Loomra OS τη χρειάζεται, αφού αυτός ο υπολογιστής δεν έχει άλλα γραφικά.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -23748,8 +23748,8 @@
             <translation>Το IOMMU είναι απενεργοποιημένο στις ρυθμίσεις υλικολογισμικού αυτού του υπολογιστή.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Αυτή η γενιά γραφικών Intel δεν μπορεί να κρατήσει ένα μερίδιο χωριστά από το Wild OS.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Αυτή η γενιά γραφικών Intel δεν μπορεί να κρατήσει ένα μερίδιο χωριστά από το Loomra OS.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -23768,8 +23768,8 @@
             <translation>Τα γραφικά Intel περνούν στο νεότερο πρόγραμμα οδήγησής τους.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Το Wild OS εντάσσει τα ενσωματωμένα γραφικά στο IOMMU.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Το Loomra OS εντάσσει τα ενσωματωμένα γραφικά στο IOMMU.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -23915,20 +23915,20 @@
             <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή η εικονικοποίηση δεν είναι διαθέσιμη</translation>
         </message>
         <message>
-            <source>The part of Wild OS that runs Windows didn't answer</source>
-            <translation>Το τμήμα του Wild OS που εκτελεί τα Windows δεν ανταποκρίθηκε</translation>
+            <source>The part of Loomra OS that runs Windows didn't answer</source>
+            <translation>Το τμήμα του Loomra OS που εκτελεί τα Windows δεν ανταποκρίθηκε</translation>
         </message>
         <message>
-            <source>Windows couldn't start because Wild OS was using its drive</source>
-            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή το Wild OS χρησιμοποιούσε τη μονάδα δίσκου</translation>
+            <source>Windows couldn't start because Loomra OS was using its drive</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή το Loomra OS χρησιμοποιούσε τη μονάδα δίσκου</translation>
         </message>
         <message>
             <source>Windows started but stopped responding</source>
             <translation>Τα Windows ξεκίνησαν αλλά σταμάτησαν να ανταποκρίνονται</translation>
         </message>
         <message>
-            <source>Windows started but didn't let Wild OS connect</source>
-            <translation>Τα Windows ξεκίνησαν αλλά δεν επέτρεψαν τη σύνδεση του Wild OS</translation>
+            <source>Windows started but didn't let Loomra OS connect</source>
+            <translation>Τα Windows ξεκίνησαν αλλά δεν επέτρεψαν τη σύνδεση του Loomra OS</translation>
         </message>
         <message>
             <source>Windows took too long to start</source>
@@ -23951,12 +23951,12 @@
             <translation>Τα Windows δεν δέχτηκαν τη σύνδεση της λειτουργίας Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to Windows</source>
-            <translation>Το Wild OS δεν μπόρεσε να συνδεθεί στα Windows</translation>
+            <source>Loomra OS couldn't connect to Windows</source>
+            <translation>Το Loomra OS δεν μπόρεσε να συνδεθεί στα Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the window for %1</source>
-            <translation>Το Wild OS δεν μπόρεσε να ανοίξει το παράθυρο για την εφαρμογή %1</translation>
+            <source>Loomra OS couldn't open the window for %1</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ανοίξει το παράθυρο για την εφαρμογή %1</translation>
         </message>
         <message>
             <source>Windows couldn't start %1</source>
@@ -24095,8 +24095,8 @@
             <translation>Χρειάζεται ένα ή δύο λεπτά.</translation>
         </message>
         <message>
-            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
-            <translation>Το Wild OS μπορεί να το κατεβάσει για εσάς. Ο προσαρμογέας χρειάζεται επίσης το δικό του λογισμικό, το οποίο προέρχεται από τη Microsoft.</translation>
+            <source>Loomra OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Το Loomra OS μπορεί να το κατεβάσει για εσάς. Ο προσαρμογέας χρειάζεται επίσης το δικό του λογισμικό, το οποίο προέρχεται από τη Microsoft.</translation>
         </message>
         <message>
             <source>Get driver</source>
@@ -24107,8 +24107,8 @@
             <translation>Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
         </message>
         <message>
-            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης του προσαρμογέα. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Wild OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Loomra OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης του προσαρμογέα. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Loomra OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
@@ -24194,8 +24194,8 @@
             <translation>Περιήγηση σε αρχεία</translation>
         </message>
         <message>
-            <source>Use the Wild OS picture</source>
-            <translation>Χρήση της εικόνας του Wild OS</translation>
+            <source>Use the Loomra OS picture</source>
+            <translation>Χρήση της εικόνας του Loomra OS</translation>
         </message>
         <message>
             <source>Go back to the picture every new account starts with</source>

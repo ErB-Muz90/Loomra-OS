@@ -16,12 +16,12 @@
             <translation>Er is niet genoeg vrije ruimte. Er is %1 MB nodig.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS kan niet schrijven naar de map Applications in je persoonlijke map.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS kan niet schrijven naar de map Applications in je persoonlijke map.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS kan het niet toevoegen aan Start.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS kan het niet toevoegen aan Start.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Dit bestand is geen Windows-programma of het is beschadigd. Controleer waar het vandaan komt en download het opnieuw.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Deze pc heeft Windows 11 Home, dat nog geen Windows-apps kan uitvoeren op Wild OS. Met de upgrade van Microsoft naar Windows 11 Pro gebruik je de licentie van deze pc. Je kunt ook de Wild OS-versie of Office op het web gebruiken.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Deze pc heeft Windows 11 Home, dat nog geen Windows-apps kan uitvoeren op Loomra OS. Met de upgrade van Microsoft naar Windows 11 Pro gebruik je de licentie van deze pc. Je kunt ook de Loomra OS-versie of Office op het web gebruiken.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Werkt mogelijk niet perfect</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Werkt niet op Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Werkt niet op Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Nog niet getest</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS heeft deze app getest</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS heeft deze app getest</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Kan niet draaien op deze pc</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS heeft deze app nog niet getest</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS heeft deze app nog niet getest</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Installeer alleen apps die je vertrouwt</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 werkt het beste als Wild OS-app. Bellen, scherm delen en meldingen werken native en de app start direct, zonder Windows-modus.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 werkt het beste als Loomra OS-app. Bellen, scherm delen en meldingen werken native en de app start direct, zonder Windows-modus.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>%1 installeren als Wild OS-app (aanbevolen)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>%1 installeren als Loomra OS-app (aanbevolen)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 is gemaakt voor een ander type processor en kan dus niet draaien op deze pc. Download in plaats daarvan de versie met x86_64 of amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Als beveiligingsinstelling is deze pc zo ingesteld dat programma's niet vanuit je persoonlijke map kunnen draaien. Wild OS omzeilt dat niet. Installeer apps uit de Store, of vraag het aan degene die deze pc beheert.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Als beveiligingsinstelling is deze pc zo ingesteld dat programma's niet vanuit je persoonlijke map kunnen draaien. Loomra OS omzeilt dat niet. Installeer apps uit de Store, of vraag het aan degene die deze pc beheert.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

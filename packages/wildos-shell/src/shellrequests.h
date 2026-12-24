@@ -3,7 +3,7 @@
 #include <QObject>
 #include <QQmlEngine>
 
-// Requests from outside plasmashell for the Wild OS plasmoids: KWin's hot
+// Requests from outside plasmashell for the Loomra OS plasmoids: KWin's hot
 // corners and touchpad gestures open Start's app list or the notifications
 // card through it. plasmashell owns org.kde.plasmashell, and this registers
 // on that connection:

@@ -1433,8 +1433,8 @@
             <translation>Nume</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Laptop Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Laptop Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Salvare în portofelul meu de chei</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Portofelul de chei este blocat cu parola Wild OS, deci parolele salvate pot fi citite doar cât timp sunteți conectat. Nu se salvează nimic până când Windows nu acceptă datele.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Portofelul de chei este blocat cu parola Loomra OS, deci parolele salvate pot fi citite doar cât timp sunteți conectat. Nu se salvează nimic până când Windows nu acceptă datele.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Salvare în portofelul meu de chei</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Portofelul de chei este blocat cu parola Wild OS, deci parolele salvate pot fi citite doar cât timp sunteți conectat. Nu se salvează nimic până când serverul nu acceptă datele.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Portofelul de chei este blocat cu parola Loomra OS, deci parolele salvate pot fi citite doar cât timp sunteți conectat. Nu se salvează nimic până când serverul nu acceptă datele.</translation>
         </message>
         <message>
             <source>Cancel</source>

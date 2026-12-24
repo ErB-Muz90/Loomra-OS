@@ -180,8 +180,8 @@
             <translation>Elinizdeki bir Windows 11 dosyasını kullanın</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS bir sanal makinede çalışıyor, bu yüzden Windows ikinci bir sanal makinede çalışır ve çok yavaş olur</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS bir sanal makinede çalışıyor, bu yüzden Windows ikinci bir sanal makinede çalışır ve çok yavaş olur</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>Bu bilgisayardaki Windows, uygulamalarını burada gösteremeyen Windows Home. Yeni bir kopya gösterebilir.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>Uygulamalarınız, dosyalarınız ve ayarlarınız, oldukları gibi. Sürücüsü Windows çalışırken Windows'a aittir ve Windows kapanınca Wild OS'a geri döner.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>Uygulamalarınız, dosyalarınız ve ayarlarınız, oldukları gibi. Sürücüsü Windows çalışırken Windows'a aittir ve Windows kapanınca Loomra OS'a geri döner.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>Windows, grafik aygıtı yokmuş gibi işlemciyle çizer.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>3D ve tasarım uygulamaları için daha hızlı. Windows o grafik aygıtını kullanırken Wild OS onu kullanamaz ve Windows diske kaydetmek yerine kapanır.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>3D ve tasarım uygulamaları için daha hızlı. Windows o grafik aygıtını kullanırken Loomra OS onu kullanamaz ve Windows diske kaydetmek yerine kapanır.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows yerleşik grafikten bir pay alır, böylece uygulamalar Wild OS'a neredeyse hiç yük getirmeden daha akıcı çalışır.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows yerleşik grafikten bir pay alır, böylece uygulamalar Loomra OS'a neredeyse hiç yük getirmeden daha akıcı çalışır.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>Bu bilgisayar onunla açılıyor.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>Bu bilgisayarda başka grafik olmadığı için Wild OS'un ona ihtiyacı var.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>Bu bilgisayarda başka grafik olmadığı için Loomra OS'un ona ihtiyacı var.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>IOMMU, bu bilgisayarın üretici yazılımı ayarlarında kapalı.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>Bu nesil Intel grafik, bir payı Wild OS'tan ayrı tutamaz.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>Bu nesil Intel grafik, bir payı Loomra OS'tan ayrı tutamaz.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Intel grafik daha yeni sürücüsüne geçer.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS, yerleşik grafiği IOMMU'ya dahil eder.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS, yerleşik grafiği IOMMU'ya dahil eder.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>Yine de kur</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>Sanal makinede kurulum saatler sürebilir ve Windows uygulamaları çok yavaş çalışır. Windows modu, doğrudan bilgisayara kurulu Wild OS için tasarlandı.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>Sanal makinede kurulum saatler sürebilir ve Windows uygulamaları çok yavaş çalışır. Windows modu, doğrudan bilgisayara kurulu Loomra OS için tasarlandı.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Windows modu, sanal makineye değil, doğrudan bilgisayara kurulu Wild OS için tasarlandı.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Windows modu, sanal makineye değil, doğrudan bilgisayara kurulu Loomra OS için tasarlandı.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>O çalışırken devam edin</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>Bu pencereyi kapatın, hazır olduğunda Wild OS size haber verir. Kurulum yalnızca boş kapasiteyi kullanır.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>Bu pencereyi kapatın, hazır olduğunda Loomra OS size haber verir. Kurulum yalnızca boş kapasiteyi kullanır.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>Sürücü indirmesi sürücüler dışında bir şey olarak geldi. Bir süre sonra yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS güncelleştirmeleri yüklüyor. Bittiğinde yeniden deneyin.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS güncelleştirmeleri yüklüyor. Bittiğinde yeniden deneyin.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>Ürün anahtarı okunamadı. Baştan başlayıp yeniden yazın.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>Bu lisans, Wild OS'ta Windows uygulamalarını gösteremeyen Windows 11 Home içindir.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>Bu lisans, Loomra OS'ta Windows uygulamalarını gösteremeyen Windows 11 Home içindir.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

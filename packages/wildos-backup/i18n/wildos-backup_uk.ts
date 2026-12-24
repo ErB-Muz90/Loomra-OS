@@ -225,8 +225,8 @@
             <translation>Зовнішній диск</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Це інсталяційна флешка Wild OS, тому на ній не можна зберігати резервні копії.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Це інсталяційна флешка Loomra OS, тому на ній не можна зберігати резервні копії.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Ваш пароль резервної копії</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Ваші резервні копії зашифровано цим паролем. Його збережено у вашій в'язці ключів, тому Резервне копіювання ніколи його не запитує. Але якщо в'язку ключів буде втрачено, наприклад під час переходу на новий ПК або перевстановлення, цей пароль знадобиться, щоб повернути ваші файли. Без нього ніхто не зможе відкрити ваші резервні копії, навіть Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Ваші резервні копії зашифровано цим паролем. Його збережено у вашій в'язці ключів, тому Резервне копіювання ніколи його не запитує. Але якщо в'язку ключів буде втрачено, наприклад під час переходу на новий ПК або перевстановлення, цей пароль знадобиться, щоб повернути ваші файли. Без нього ніхто не зможе відкрити ваші резервні копії, навіть Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Резервне копіювання було зупинено.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Не вдалося запустити інструмент резервного копіювання, що постачається з Wild OS. Установлення останніх оновлень може це виправити.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Не вдалося запустити інструмент резервного копіювання, що постачається з Loomra OS. Установлення останніх оновлень може це виправити.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Запит на створення папки Резервного копіювання на диску</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS не може записувати на цей диск. Використайте диск, відформатований для Windows або Mac (exFAT), або дозвольте Резервному копіюванню створити свою папку.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS не може записувати на цей диск. Використайте диск, відформатований для Windows або Mac (exFAT), або дозвольте Резервному копіюванню створити свою папку.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

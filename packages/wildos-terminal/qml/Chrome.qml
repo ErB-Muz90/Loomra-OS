@@ -54,7 +54,7 @@ Item {
         glass: root.glass
     }
 
-    // The window's hairline edge, over everything, as on every Wild OS
+    // The window's hairline edge, over everything, as on every Loomra OS
     // window.
     Rectangle {
         anchors.fill: parent

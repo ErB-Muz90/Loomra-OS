@@ -1,7 +1,7 @@
 # The administrator password prompt. Windows asks a plain question at this
 # point; KDE's wording ("Authentication Required", "Authentication failure")
 # reads like an error before anything has gone wrong. The message under the
-# title comes from the action's policy, which Wild OS writes for its own
+# title comes from the action's policy, which Loomra OS writes for its own
 # helpers.
 
 msgid "Authentication Required"

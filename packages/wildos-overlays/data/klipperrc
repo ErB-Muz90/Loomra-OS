@@ -1,6 +1,6 @@
 # Clipboard history for Win+V, as on Windows: text, pictures and file paths,
 # the last 25 items, nothing kept on disk once the computer restarts
-# (pinned items are kept by Wild OS separately).
+# (pinned items are kept by Loomra OS separately).
 [General]
 KeepClipboardContents=false
 IgnoreImages=false

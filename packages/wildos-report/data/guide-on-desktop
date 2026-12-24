@@ -1,5 +1,5 @@
 #!/bin/sh
-# Puts the Wild OS guide on the desktop, once per account, the way Windows
+# Puts the Loomra OS guide on the desktop, once per account, the way Windows
 # greets a new account with Get Started. Run from the session's autostart,
 # so new accounts get it at their first sign-in and accounts made before
 # this get it at their next. Deleted, it stays deleted.

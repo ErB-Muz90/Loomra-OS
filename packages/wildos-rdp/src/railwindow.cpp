@@ -523,7 +523,7 @@ void RailWindow::setRemoteState(quint32 id, quint32 style, quint32 exStyle, bool
     m_layered = exStyle & WS_EX_LAYERED;
     // A see-through window Windows passes clicks through (an app's overlay,
     // a dimmed backdrop) does the same here. Taking the clicks, one that
-    // covered the screen left nothing under it usable, Wild OS's own apps
+    // covered the screen left nothing under it usable, Loomra OS's own apps
     // included (issue 92).
     const bool clickThrough = (exStyle & WS_EX_TRANSPARENT) && (exStyle & WS_EX_LAYERED);
     if (clickThrough != flags().testFlag(Qt::WindowTransparentForInput)) {

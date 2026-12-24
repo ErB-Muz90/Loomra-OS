@@ -28,7 +28,7 @@ UI.Dialog {
 
     size: "large"
     title: qsTr("Choose a font")
-    text: qsTr("Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.")
+    text: qsTr("Menus, windows and text in Loomra OS and your other apps use this font. Text size stays as it is.")
 
     UI.SearchField {
         id: search
@@ -113,7 +113,7 @@ UI.Dialog {
                     UI.Label {
                         visible: entry.modelData === System.defaultFontFamily
                         Layout.rightMargin: 12
-                        text: qsTr("Wild OS default")
+                        text: qsTr("Loomra OS default")
                         size: 12
                         color: UI.Style.inkMuted
                     }

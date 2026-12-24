@@ -16,12 +16,12 @@
             <translation>Δεν υπάρχει αρκετός ελεύθερος χώρος. Χρειάζονται %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Το Wild OS δεν μπόρεσε να γράψει στον φάκελο Applications του αρχικού σας φακέλου.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να γράψει στον φάκελο Applications του αρχικού σας φακέλου.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Το Wild OS δεν μπόρεσε να το προσθέσει στην Έναρξη.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να το προσθέσει στην Έναρξη.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Αυτό το αρχείο δεν είναι πρόγραμμα των Windows ή έχει υποστεί βλάβη. Ελέγξτε από πού προήλθε και κάντε ξανά λήψη.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Αυτός ο υπολογιστής έχει Windows 11 Home, το οποίο δεν μπορεί ακόμη να εκτελεί εφαρμογές Windows στο Wild OS. Η αναβάθμιση της Microsoft σε Windows 11 Pro χρησιμοποιεί την άδεια χρήσης αυτού του υπολογιστή. Εναλλακτικά, χρησιμοποιήστε την έκδοση για Wild OS ή το Office στο web.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Αυτός ο υπολογιστής έχει Windows 11 Home, το οποίο δεν μπορεί ακόμη να εκτελεί εφαρμογές Windows στο Loomra OS. Η αναβάθμιση της Microsoft σε Windows 11 Pro χρησιμοποιεί την άδεια χρήσης αυτού του υπολογιστή. Εναλλακτικά, χρησιμοποιήστε την έκδοση για Loomra OS ή το Office στο web.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Μπορεί να μη λειτουργεί άψογα</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Δεν θα εκτελείται στο Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Δεν θα εκτελείται στο Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Δεν έχει δοκιμαστεί ακόμη</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Το Wild OS έχει δοκιμάσει αυτή την εφαρμογή</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Το Loomra OS έχει δοκιμάσει αυτή την εφαρμογή</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Το Wild OS δεν έχει δοκιμάσει ακόμη αυτή την εφαρμογή</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Το Loomra OS δεν έχει δοκιμάσει ακόμη αυτή την εφαρμογή</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Εγκαθιστάτε μόνο εφαρμογές που εμπιστεύεστε</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>Το %1 λειτουργεί καλύτερα ως εφαρμογή του Wild OS. Οι κλήσεις, η κοινή χρήση οθόνης και οι ειδοποιήσεις λειτουργούν εγγενώς και η εκκίνηση είναι άμεση, χωρίς τη λειτουργία Windows.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>Το %1 λειτουργεί καλύτερα ως εφαρμογή του Loomra OS. Οι κλήσεις, η κοινή χρήση οθόνης και οι ειδοποιήσεις λειτουργούν εγγενώς και η εκκίνηση είναι άμεση, χωρίς τη λειτουργία Windows.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Εγκατάσταση του %1 ως εφαρμογής του Wild OS (συνιστάται)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Εγκατάσταση του %1 ως εφαρμογής του Loomra OS (συνιστάται)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>Το %1 έχει δημιουργηθεί για διαφορετικό τύπο επεξεργαστή, επομένως δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή. Κάντε λήψη της έκδοσης με την ένδειξη x86_64 ή amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Για λόγους ασφαλείας, αυτός ο υπολογιστής είναι ρυθμισμένος ώστε τα προγράμματα να μην εκτελούνται από τον αρχικό σας φάκελο. Το Wild OS δεν θα το παρακάμψει. Εγκαταστήστε εφαρμογές από το Store ή ρωτήστε όποιον διαχειρίζεται αυτόν τον υπολογιστή.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Για λόγους ασφαλείας, αυτός ο υπολογιστής είναι ρυθμισμένος ώστε τα προγράμματα να μην εκτελούνται από τον αρχικό σας φάκελο. Το Loomra OS δεν θα το παρακάμψει. Εγκαταστήστε εφαρμογές από το Store ή ρωτήστε όποιον διαχειρίζεται αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

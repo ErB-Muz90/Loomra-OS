@@ -1,4 +1,4 @@
-/* The Wild OS start-up manager.
+/* The Loomra OS start-up manager.
  *
  *   startup-manager --boot     from the start-up files, before the boot
  *                              screen and the disk unlock prompt
@@ -11,9 +11,9 @@
  *                              against the artboards
  *
  * GRUB stays the first thing the PC runs, unseen. It starts the manager
- * (this same start of Wild OS, with wildos.manager= on the kernel line)
+ * (this same start of Loomra OS, with wildos.manager= on the kernel line)
  * when Space is held, or at every start if that is what Settings says.
- * Choosing Wild OS simply lets start-up carry on. Choosing anything else
+ * Choosing Loomra OS simply lets start-up carry on. Choosing anything else
  * leaves a note for the next start and restarts the PC: a running Linux
  * cannot hand the PC over to Windows any other way.
  */
@@ -156,7 +156,7 @@ static void leave(int how)
     umount(BOOT);
     sync();
     reboot(how);
-    /* Only reached if the kernel refused. Carry on into Wild OS. */
+    /* Only reached if the kernel refused. Carry on into Loomra OS. */
 }
 
 static void set_default(const struct sm_target *t)
@@ -166,7 +166,7 @@ static void set_default(const struct sm_target *t)
     sm_env_set(env, "wsm_def_path", other ? t->path : "");
     sm_env_set(env, "wsm_def_kind", other ? t->loader : "");
     /* A BitLocker Windows has to be started by the firmware itself, which
-     * only a running Wild OS can ask for. */
+     * only a running Loomra OS can ask for. */
     sm_env_set(env, "wsm_def_linux", other && t->bitlocker && t->boot_num >= 0 ? "1" : "");
 }
 
@@ -406,7 +406,7 @@ static double now(void)
     return (double)t.tv_sec + (double)t.tv_nsec / 1e9;
 }
 
-/* Returns when Wild OS is to start. Anything else restarts from inside. */
+/* Returns when Loomra OS is to start. Anything else restarts from inside. */
 static void run(bool counting)
 {
     char ch[8];
@@ -569,7 +569,7 @@ static int boot(void)
 
     run(how && !strcmp(how, "always"));
 
-    /* Wild OS it is. The screen goes dark for the boot screen to draw on. */
+    /* Loomra OS it is. The screen goes dark for the boot screen to draw on. */
     cairo_t *cr = cairo_create(s);
     cairo_set_source_rgb(cr, 0, 0, 0);
     cairo_paint(cr);
@@ -603,9 +603,9 @@ static int render(int argc, char **argv)
     if (!file)
         return 2;
     static const struct { enum sm_kind kind; const char *name, *where; } demo_targets[] = {
-        { K_WILDOS, "Wild OS", "On the main disk" },
+        { K_WILDOS, "Loomra OS", "On the main disk" },
         { K_WINDOWS, "Windows 11", "On the second disk" },
-        { K_USB, "USB stick", "Wild OS installer" },
+        { K_USB, "USB stick", "Loomra OS installer" },
         { K_RESTORE, "Restore points", "Go back to an earlier day" },
     };
     bool countdown = !strcmp(demo, "countdown");

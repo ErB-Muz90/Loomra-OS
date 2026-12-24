@@ -38,7 +38,7 @@ TaskbarStyle::TaskbarStyle(QObject *parent)
     : QObject(parent)
     , m_watcher(KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("wildosrc"))))
 {
-    // Wild OS's one ease out, cubic-bezier(.22, 1, .3, 1), as WildOS.UI's
+    // Loomra OS's one ease out, cubic-bezier(.22, 1, .3, 1), as WildOS.UI's
     // Style.easeOut: quick, then landing without passing the new size.
     QEasingCurve curve(QEasingCurve::BezierSpline);
     curve.addCubicBezierSegment(QPointF(0.22, 1.0), QPointF(0.3, 1.0), QPointF(1.0, 1.0));

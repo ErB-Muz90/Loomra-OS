@@ -1,6 +1,6 @@
 #!/bin/sh
 # Downloads the Xbox Wireless Adapter's firmware from Microsoft and puts it
-# where xone asks for it (xone_dongle_<product id>.bin). Wild OS can't ship
+# where xone asks for it (xone_dongle_<product id>.bin). Loomra OS can't ship
 # it: it is Microsoft's, under Microsoft's terms of use. It comes inside
 # Microsoft's own Windows driver packages on Windows Update, the same ones
 # xone's install/firmware.sh fetches; each package and the file taken from

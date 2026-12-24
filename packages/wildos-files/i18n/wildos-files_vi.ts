@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS không tìm thấy “%1”. Hãy kiểm tra chính tả và thử lại.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS không tìm thấy “%1”. Hãy kiểm tra chính tả và thử lại.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Ổ đĩa không còn được cắm nữa.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Tệp chỉ định dạng ổ đĩa di động, không bao giờ định dạng ổ mà Wild OS đang chạy.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Tệp chỉ định dạng ổ đĩa di động, không bao giờ định dạng ổ mà Loomra OS đang chạy.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Không mở được ảnh đĩa này. Hãy kiểm tra bạn có quyền đọc nó, rồi thử lại.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Không mở được ảnh đĩa này. Có thể nó bị hỏng, hoặc không phải loại ảnh đĩa Wild OS đọc được.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Không mở được ảnh đĩa này. Có thể nó bị hỏng, hoặc không phải loại ảnh đĩa Loomra OS đọc được.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 không có thư mục chia sẻ nào tên %2. Hãy kiểm tra tên rồi thử lại.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 chỉ chia sẻ tệp qua SMB1, một cách cũ không còn an toàn, nên Wild OS không dùng. Hãy bật SMB2 hoặc SMB3 trong phần cài đặt của thiết bị rồi thử lại.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 chỉ chia sẻ tệp qua SMB1, một cách cũ không còn an toàn, nên Loomra OS không dùng. Hãy bật SMB2 hoặc SMB3 trong phần cài đặt của thiết bị rồi thử lại.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Chạy %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Lối tắt này khởi động một chương trình và không đi kèm Wild OS hay Store. Chỉ chạy nếu bạn biết nó đến từ đâu.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Lối tắt này khởi động một chương trình và không đi kèm Loomra OS hay Store. Chỉ chạy nếu bạn biết nó đến từ đâu.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Mục này không còn ở đó. Có thể nó đã bị di chuyển hoặc xóa.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS không thể %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS không thể %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 được tạo cho loại bộ xử lý khác nên không thể chạy trên PC này. Hãy tải xuống phiên bản được đánh dấu x86_64 hoặc amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Đây là chương trình không đi kèm Wild OS hay Store, và chưa được kiểm tra. Nó có thể mở và thay đổi bất kỳ tệp nào của bạn. Chỉ chạy nếu bạn tin cậy nguồn gốc của nó.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Đây là chương trình không đi kèm Loomra OS hay Store, và chưa được kiểm tra. Nó có thể mở và thay đổi bất kỳ tệp nào của bạn. Chỉ chạy nếu bạn tin cậy nguồn gốc của nó.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Các mục đã xóa không còn trong Thùng rác nên không thể đặt lại.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS không thể mở mục này.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS không thể mở mục này.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Hãy nhập nơi lối tắt sẽ trỏ đến.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS không tìm thấy “%1”. Hãy kiểm tra chính tả và thử lại.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS không tìm thấy “%1”. Hãy kiểm tra chính tả và thử lại.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Đó không phải nơi Wild OS biết. Hãy nhập một thư mục hoặc tệp như ~/Documents, hoặc một địa chỉ web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Đó không phải nơi Loomra OS biết. Hãy nhập một thư mục hoặc tệp như ~/Documents, hoặc một địa chỉ web.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Mở trong hộp an toàn?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 bị cô lập khỏi tệp và mạng của bạn, không có âm thanh hay camera. Mọi thứ nó lưu sẽ mất khi đóng. Cách này ngăn hầu hết tác hại, nhưng chương trình được tạo để tấn công chính Wild OS vẫn có thể thoát ra.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 bị cô lập khỏi tệp và mạng của bạn, không có âm thanh hay camera. Mọi thứ nó lưu sẽ mất khi đóng. Cách này ngăn hầu hết tác hại, nhưng chương trình được tạo để tấn công chính Loomra OS vẫn có thể thoát ra.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>Tệp</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Tệp chỉ định dạng ổ đĩa di động, chẳng hạn USB và thẻ SD, không bao giờ định dạng ổ mà Wild OS đang chạy.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Tệp chỉ định dạng ổ đĩa di động, chẳng hạn USB và thẻ SD, không bao giờ định dạng ổ mà Loomra OS đang chạy.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>Định dạng %1 này?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>%1 này không có gì mà Wild OS đọc được, nên cần định dạng trước khi sử dụng. Định dạng sẽ xóa mọi thứ trên đó.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>%1 này không có gì mà Loomra OS đọc được, nên cần định dạng trước khi sử dụng. Định dạng sẽ xóa mọi thứ trên đó.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>Thư mục này nằm trên ổ đĩa mà bạn có thể rút ra. Ai cắm nó vào máy tính khác cũng có thể mở các tệp này.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Các thư mục này thuộc về Wild OS. Bạn có thể xem, nhưng chỉ quản trị viên mới có thể thay đổi chúng.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Các thư mục này thuộc về Loomra OS. Bạn có thể xem, nhưng chỉ quản trị viên mới có thể thay đổi chúng.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>Đây là tệp, không phải thư mục.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS không thể mở thư mục này.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS không thể mở thư mục này.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Quản trị viên</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Bạn đã mở thư mục này với quyền quản trị viên. Mọi thay đổi ở đây sẽ thay đổi chính Wild OS, nên hãy cẩn thận.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Bạn đã mở thư mục này với quyền quản trị viên. Mọi thay đổi ở đây sẽ thay đổi chính Loomra OS, nên hãy cẩn thận.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>Gửi tới PC ở gần</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Các PC Wild OS trong mạng này chưa liên kết với PC này. PC kia sẽ hỏi trước khi nhận bất cứ thứ gì.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Các PC Loomra OS trong mạng này chưa liên kết với PC này. PC kia sẽ hỏi trước khi nhận bất cứ thứ gì.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Đang tìm PC ở gần. Cả hai cần chạy Wild OS và đều đánh dấu mạng này là Riêng tư.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Đang tìm PC ở gần. Cả hai cần chạy Loomra OS và đều đánh dấu mạng này là Riêng tư.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>Chữ ký số này hợp lệ.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Chữ ký số này không hợp lệ. Tệp có thể đã bị thay đổi kể từ khi được ký, hoặc người ký không phải là người mà Wild OS tin cậy.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Chữ ký số này không hợp lệ. Tệp có thể đã bị thay đổi kể từ khi được ký, hoặc người ký không phải là người mà Loomra OS tin cậy.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>Thời gian ký</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Được kiểm tra với các cơ quan cấp chứng chỉ mà Wild OS tin cậy mà không cần trực tuyến, nên chứng chỉ bị thu hồi sau đó sẽ không bị phát hiện.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Được kiểm tra với các cơ quan cấp chứng chỉ mà Loomra OS tin cậy mà không cần trực tuyến, nên chứng chỉ bị thu hồi sau đó sẽ không bị phát hiện.</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>Đến</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS không thể tạo %1 ở đây. Hãy kiểm tra còn dung lượng và bạn có thể lưu trong thư mục này.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS không thể tạo %1 ở đây. Hãy kiểm tra còn dung lượng và bạn có thể lưu trong thư mục này.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

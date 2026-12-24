@@ -1,6 +1,6 @@
 {
     "KPlugin": {
-        "Description": "The Wild OS window menu on title bars and Alt+Space",
+        "Description": "The Loomra OS window menu on title bars and Alt+Space",
         "EnabledByDefault": true,
         "License": "GPL",
         "Name": "Loomra OS window menu"

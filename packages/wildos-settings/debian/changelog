@@ -1,24 +1,24 @@
 wildos-settings (0.1.261) trixie; urgency=medium
 
   * Device Manager names the right driver for a phone or hotspot sharing
-    its internet over USB, instead of saying Wild OS has none, and no longer
-    calls a driver switched off once Wild OS has turned it back on.
+    its internet over USB, instead of saying Loomra OS has none, and no longer
+    calls a driver switched off once Loomra OS has turned it back on.
   * Device Manager points to the Thunderbolt and USB4 switch when the
     Thunderbolt controller is off.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:22:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:22:26 +0000
 
 wildos-settings (0.1.260) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:33:53 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 20:33:53 +0000
 
 wildos-settings (0.1.259) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:33:05 +0000
 
 wildos-settings (0.1.258) trixie; urgency=medium
 
@@ -38,7 +38,7 @@ wildos-settings (0.1.258) trixie; urgency=medium
     so the link came up with no internet. Advanced network settings shows Private address off for
     them unless it was chosen.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:30:00 +0000
 
 wildos-settings (0.1.257) trixie; urgency=medium
 
@@ -47,7 +47,7 @@ wildos-settings (0.1.257) trixie; urgency=medium
     prepared to install while the computer starts is told to shut down
     afterwards instead of restarting.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:26:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:26:10 +0000
 
 wildos-settings (0.1.256) trixie; urgency=medium
 
@@ -61,14 +61,14 @@ wildos-settings (0.1.256) trixie; urgency=medium
     opened. It replaces the What's new dialog (#281).
   * Italian for the new strings.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:20:00 +0000
 
 wildos-settings (0.1.255) trixie; urgency=medium
 
   * Keyboard > Keys: After Print Screen takes a screenshot, show a
     notification or open Capture's editor straight away (#283).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:30:00 +0000
 
 wildos-settings (0.1.254) trixie; urgency=medium
 
@@ -92,14 +92,14 @@ wildos-settings (0.1.254) trixie; urgency=medium
     so no game started at all. The overlay still shows in every Proton and
     Vulkan game; native OpenGL games go without it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-settings (0.1.253) trixie; urgency=medium
 
   * Settings > Windows mode shows the memory Windows is using out of what
     it was given while it runs, and what it holds while paused.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:06:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:06:33 +0000
 
 wildos-settings (0.1.252) trixie; urgency=medium
 
@@ -110,16 +110,16 @@ wildos-settings (0.1.252) trixie; urgency=medium
     are told once and get a one-click switch to NVIDIA's own build.
     Kepler cards and older get a short note that the open driver is the
     one for them. GTX 750, GTX 900, GTX 10 and Titan V cards get NVIDIA's
-    580 series with its closed kernel module, from Wild OS's checked copy
+    580 series with its closed kernel module, from Loomra OS's checked copy
     of NVIDIA's packages (suite nvidia-580 on dl.wildos.io/nvidia).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:24:27 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:24:27 +0000
 
 wildos-settings (0.1.251) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:51:36 +0000
 
 wildos-settings (0.1.250) trixie; urgency=medium
 
@@ -127,14 +127,14 @@ wildos-settings (0.1.250) trixie; urgency=medium
     single-click to open) and Underline icon titles. Search finds it as
     single click, one click or open with one click.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
 
 wildos-settings (0.1.249) trixie; urgency=medium
 
   * Open volume mixer on the taskbar opens Settings > Sound at the
     volume mixer, and a search for it lands there too (#276).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:35:14 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 13:35:14 +0000
 
 wildos-settings (0.1.248) trixie; urgency=medium
 
@@ -143,7 +143,7 @@ wildos-settings (0.1.248) trixie; urgency=medium
     lists and installs all of them. Apps held back with flatpak mask
     aren't counted (#261).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:23:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:23:01 +0000
 
 wildos-settings (0.1.247) trixie; urgency=medium
 
@@ -153,11 +153,11 @@ wildos-settings (0.1.247) trixie; urgency=medium
     (#272).
   * Show seconds in the clock is also in Settings > Time and language >
     Date and time, beside the 12 or 24-hour choice (#273).
-  * Wild OS gets a network connection inside Hyper-V: its virtual network
+  * Loomra OS gets a network connection inside Hyper-V: its virtual network
     card keeps the address Hyper-V gave it, since Hyper-V drops traffic
     from any other address unless MAC spoofing is on (#274).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:41:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:41:25 +0000
 
 wildos-settings (0.1.246) trixie; urgency=medium
 
@@ -167,7 +167,7 @@ wildos-settings (0.1.246) trixie; urgency=medium
     each side of the screen. The hot corner delay choice now saves in every
     language (it wrote a translated key name before).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:34:16 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:34:16 +0000
 
 wildos-settings (0.1.245) trixie; urgency=medium
 
@@ -175,14 +175,14 @@ wildos-settings (0.1.245) trixie; urgency=medium
     surround) for outputs whose sound card offers more than one layout,
     such as HDMI to an AV receiver (#217).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:25:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:25:11 +0000
 
 wildos-settings (0.1.244) trixie; urgency=medium
 
   * Settings > Taskbar > Start has a Let me resize Start switch, off by
     default, for dragging Start's edges to make it bigger (D256).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:24:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:24:58 +0000
 
 wildos-settings (0.1.243) trixie; urgency=medium
 
@@ -202,7 +202,7 @@ wildos-settings (0.1.243) trixie; urgency=medium
     repaired at the next start-up, and the person is told to restart once
     more.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
 
 wildos-settings (0.1.242) trixie; urgency=medium
 
@@ -211,7 +211,7 @@ wildos-settings (0.1.242) trixie; urgency=medium
     and downloads the camera's firmware from Apple, with the Secure Boot
     key step when needed.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:00:00 +0000
 
 wildos-settings (0.1.241) trixie; urgency=medium
 
@@ -220,7 +220,7 @@ wildos-settings (0.1.241) trixie; urgency=medium
     everyone and apps the Store doesn't list, which the Store can't update
     (#261).
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:25:57 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:25:57 +0000
 
 wildos-settings (0.1.240) trixie; urgency=medium
 
@@ -229,7 +229,7 @@ wildos-settings (0.1.240) trixie; urgency=medium
     show a change as soon as it is made, instead of only after the page
     is opened again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
 
 wildos-settings (0.1.239) trixie; urgency=medium
 
@@ -243,7 +243,7 @@ wildos-settings (0.1.239) trixie; urgency=medium
   * History counts a Windows app's start of Windows that failed as
     "Windows mode couldn't start", as it does for the taskbar's Start.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:56:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:56:01 +0000
 
 wildos-settings (0.1.238) trixie; urgency=medium
 
@@ -251,7 +251,7 @@ wildos-settings (0.1.238) trixie; urgency=medium
     list is used, and when the Quick settings tile changes night light,
     instead of only after the page is opened again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:45:41 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:45:41 +0000
 
 wildos-settings (0.1.237) trixie; urgency=medium
 
@@ -264,26 +264,26 @@ wildos-settings (0.1.237) trixie; urgency=medium
     longitude, starting from the time zone's city, kept on the computer),
     and the page shows today's times for it.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:28:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:28:48 +0000
 
 wildos-settings (0.1.236) trixie; urgency=medium
 
-  * Installed apps: an app there both as the Wild OS version and from
+  * Installed apps: an app there both as the Loomra OS version and from
     Flathub, which share one launcher, is marked as installed more than
     once, and Uninstall asks which copy to remove. A Flathub copy hidden
-    behind a Wild OS launcher of the same name is found and removed too,
+    behind a Loomra OS launcher of the same name is found and removed too,
     and each failure says which copy it was.
-  * Removing a Wild OS app also removes the transitional package that pulls
+  * Removing a Loomra OS app also removes the transitional package that pulls
     it in, so KeePassXC no longer comes back as keepassxc-minimal.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:45:00 +0000
 
 wildos-settings (0.1.235) trixie; urgency=medium
 
   * The card at the top of Updates and other pages puts its buttons under
     the text when they would squeeze it into a narrow column.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:40:00 +0000
 
 wildos-settings (0.1.234) trixie; urgency=medium
 
@@ -295,13 +295,13 @@ wildos-settings (0.1.234) trixie; urgency=medium
   * driver-check offers NVIDIA's driver on RTX 50 cards too, and not once
     NVIDIA's own build is installed.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:00:00 +0000
 
 wildos-settings (0.1.233) trixie; urgency=medium
 
   * Translations for the newest text in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 13:00:00 +0000
 
 wildos-settings (0.1.232) trixie; urgency=medium
 
@@ -309,11 +309,11 @@ wildos-settings (0.1.232) trixie; urgency=medium
     using the PC" (#232). It used unattended-upgrades' own restart, which
     looked for people signed in only when updates installed, then
     restarted hours later with no warning, even with someone at work by
-    then. Wild OS does the restarting now: outside active hours, only
+    then. Loomra OS does the restarting now: outside active hours, only
     once nobody is signed in or the restart prompt has warned whoever is.
     A restart unattended-upgrades had already set is called off.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:11:11 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:11:11 +0000
 
 wildos-settings (0.1.231) trixie; urgency=medium
 
@@ -322,7 +322,7 @@ wildos-settings (0.1.231) trixie; urgency=medium
     libraries and turns on Steam and 32-bit apps, behind one password.
     The Steam and games page says Get in the Store sets Steam up (#230).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 09:19:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 09:19:58 +0000
 
 wildos-settings (0.1.230) trixie; urgency=medium
 
@@ -334,7 +334,7 @@ wildos-settings (0.1.230) trixie; urgency=medium
     while another install is still running waits for it instead of
     failing (#230).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:35:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:35:15 +0000
 
 wildos-settings (0.1.229) trixie; urgency=medium
 
@@ -342,7 +342,7 @@ wildos-settings (0.1.229) trixie; urgency=medium
     location in the last 24 hours and when each last had it, with a Clear
     button.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:34:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:34:22 +0000
 
 wildos-settings (0.1.228) trixie; urgency=medium
 
@@ -351,26 +351,26 @@ wildos-settings (0.1.228) trixie; urgency=medium
   * Privacy and security has a Screen lock link, where Settings shows the
     page belongs.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:35:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:35:00 +0000
 
 wildos-settings (0.1.227) trixie; urgency=medium
 
-  * About shows the OS build, the Wild OS build this PC is on, under
+  * About shows the OS build, the Loomra OS build this PC is on, under
     Version and in what Copy copies, so a problem report can say which
     build it happened on.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 20:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 20:05:00 +0000
 
 wildos-settings (0.1.226) trixie; urgency=medium
 
-  * Choose the font Wild OS uses everywhere in Settings > Fonts: every text
+  * Choose the font Loomra OS uses everywhere in Settings > Fonts: every text
     font on the computer, each name shown in its own font, with a search.
-    Menus, windows, the taskbar, Start, Wild OS apps, KDE apps and GTK apps
-    change to it, and "Reset to Wild OS default" brings back Albert Sans.
+    Menus, windows, the taskbar, Start, Loomra OS apps, KDE apps and GTK apps
+    change to it, and "Reset to Loomra OS default" brings back Albert Sans.
     Personalisation has the same choice beside Text size.
   * The Fonts page has Text size too, and KDE's fonts module opens it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:19:24 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:19:24 +0000
 
 wildos-settings (0.1.225) trixie; urgency=medium
 
@@ -379,14 +379,14 @@ wildos-settings (0.1.225) trixie; urgency=medium
   * Keyboard shortcuts lists "Start the screen saver", with no key until
     one is chosen.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:30:00 +0000
 
 wildos-settings (0.1.224) trixie; urgency=medium
 
   * Windows mode shows the last app opened and how long it took, with
     where the time went: starting Windows, signing in, opening the app.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:07:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:07:10 +0000
 
 wildos-settings (0.1.223) trixie; urgency=medium
 
@@ -397,14 +397,14 @@ wildos-settings (0.1.223) trixie; urgency=medium
     and other drives can be opened the same way. Measuring only runs
     while the page is open.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:30:00 +0000
 
 wildos-settings (0.1.222) trixie; urgency=medium
 
   * Taskbar settings describe dragging the taskbar's edge to any size, and
     show the size it was dragged to.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:11:29 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:11:29 +0000
 
 wildos-settings (0.1.221) trixie; urgency=medium
 
@@ -412,13 +412,13 @@ wildos-settings (0.1.221) trixie; urgency=medium
     settings: show or hide This computer, your files and the Recycle Bin
     on their own, without hiding your files and shortcuts.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:17:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:17:32 +0000
 
 wildos-settings (0.1.220) trixie; urgency=medium
 
   * Windows apps shows Windows mode above the list of installed apps.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:10:00 +0000
 
 wildos-settings (0.1.219) trixie; urgency=medium
 
@@ -426,7 +426,7 @@ wildos-settings (0.1.219) trixie; urgency=medium
     with what Automatic picks, what needs a restart and why a choice
     isn't possible.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:47:28 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:47:28 +0000
 
 wildos-settings (0.1.218) trixie; urgency=medium
 
@@ -434,13 +434,13 @@ wildos-settings (0.1.218) trixie; urgency=medium
     it over DDC/CI, and says how to turn DDC/CI on for a monitor that
     cannot be dimmed from Settings.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:51:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:51:55 +0000
 
 wildos-settings (0.1.216) trixie; urgency=medium
 
   * The selection mark in the sidebar slides to the page you pick.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
 
 wildos-settings (0.1.215) trixie; urgency=medium
 
@@ -448,7 +448,7 @@ wildos-settings (0.1.215) trixie; urgency=medium
     Apps: their copy in Applications, Start entry and icon go to the
     Recycle Bin, and nothing else is touched.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:21:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:21:48 +0000
 
 wildos-settings (0.1.214) trixie; urgency=medium
 
@@ -456,14 +456,14 @@ wildos-settings (0.1.214) trixie; urgency=medium
     in Settings downloads it, with the adapter's own software from
     Microsoft, and walks through Secure Boot when that is on.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:00:00 +0000
 
 wildos-settings (0.1.213) trixie; urgency=medium
 
   * Screen lock has "When the PC is idle": show the lock screen, or the
     screen saver as soon as the screen locks.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:30:00 +0000
 
 wildos-settings (0.1.212) trixie; urgency=medium
 
@@ -471,19 +471,19 @@ wildos-settings (0.1.212) trixie; urgency=medium
     the apps that use your location, Maps among them, with a switch for
     each and a Location services switch for every app.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:38 +0000
 
 wildos-settings (0.1.211) trixie; urgency=medium
 
   * Arrange windows no longer says Windows mode apps always float.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 10:22:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 15 Dec 2026 10:22:45 +0000
 
 wildos-settings (0.1.210) trixie; urgency=medium
 
   * Settings > Multitasking > Arrange windows links to its help article.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 17:00:00 +0000
 
 wildos-settings (0.1.209) trixie; urgency=medium
 
@@ -491,40 +491,40 @@ wildos-settings (0.1.209) trixie; urgency=medium
     scrolling strip's direction setting is gone; desktops in rows take its
     place.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 16:20:00 +0000
 
 wildos-settings (0.1.208) trixie; urgency=medium
 
   * Settings describes the touchpad swipe for strips that run up and
     down.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:20:00 +0000
 
 wildos-settings (0.1.207) trixie; urgency=medium
 
   * Settings mentions the touchpad swipe for the scrolling strip.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 15:00:00 +0000
 
 wildos-settings (0.1.206) trixie; urgency=medium
 
   * Settings > Multitasking > Arrange windows can set the scrolling strip
     to run sideways or up and down.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 14:40:00 +0000
 
 wildos-settings (0.1.205) trixie; urgency=medium
 
   * Settings > Multitasking > Arrange windows has the scrolling strip.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 13:15:00 +0000
 
 wildos-settings (0.1.204) trixie; urgency=medium
 
   * The layout pictures in Settings > Multitasking > Arrange windows are the
     same ones the taskbar and Quick Settings use.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 12:30:00 +0000
 
 wildos-settings (0.1.203) trixie; urgency=medium
 
@@ -533,7 +533,7 @@ wildos-settings (0.1.203) trixie; urgency=medium
     + Space steps through, gaps, and apps that always float. Turning on
     Docked windows turns arranging off, and the other way round.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 11:20:00 +0000
 
 wildos-settings (0.1.202) trixie; urgency=medium
 
@@ -541,35 +541,35 @@ wildos-settings (0.1.202) trixie; urgency=medium
     button and the line before the apps, as Windows 11 lets Task view be
     hidden.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 14 Dec 2026 10:30:00 +0000
 
 wildos-settings (0.1.201) trixie; urgency=medium
 
   * Display scale can go down to 75%.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 13 Dec 2026 16:50:00 +0000
 
 wildos-settings (0.1.199) trixie; urgency=medium
 
   * Translations for the new wording in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:55:49 +0000
 
 wildos-settings (0.1.198) trixie; urgency=medium
 
   * New page System > Backup and Rewind.
-  * The Phone page is now Linked devices: phones and Wild OS PCs, each
+  * The Phone page is now Linked devices: phones and Loomra OS PCs, each
     with its own switches.
   * Mirrored folders page under Linked devices.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:26:37 +0000
 
 wildos-settings (0.1.197) trixie; urgency=medium
 
   * Settings > Accounts > Sign-in options adds and removes security keys,
     and each key gets a permanent pass through USB protection.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 17:07:05 +0000
 
 wildos-settings (0.1.196) trixie; urgency=medium
 
@@ -577,7 +577,7 @@ wildos-settings (0.1.196) trixie; urgency=medium
     kernel counts all memory as recently used. It now compresses the
     coldest memory first and backs off when that memory is needed again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 19:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 19:00:00 +0000
 
 wildos-settings (0.1.195) trixie; urgency=medium
 
@@ -585,18 +585,18 @@ wildos-settings (0.1.195) trixie; urgency=medium
     system tiles draw their shadow directly instead of keeping blurred
     copies in graphics memory. They look the same.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 18:00:00 +0000
 
 wildos-settings (0.1.194) trixie; urgency=medium
 
   * An AMD graphics card that fails to start on an older PC, because the
-    board's IOMMU doesn't cope with Wild OS forcing every device through
+    board's IOMMU doesn't cope with Loomra OS forcing every device through
     it, now gets direct memory access after one restart, as on Debian. A
     notification asks for the restart. If the card still doesn't start,
     one notification says so instead of leaving everything slow without
     a word.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 10:36:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 10:36:00 +0000
 
 wildos-settings (0.1.193) trixie; urgency=medium
 
@@ -607,17 +607,17 @@ wildos-settings (0.1.193) trixie; urgency=medium
     Win+Shift+Up and Down, Win+Ctrl+D and F4, Alt+Print Screen, Win+Alt+K,
     Win+Ctrl+Enter and Win+Esc, and the quick note's Win+Alt+N.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 10 Dec 2026 11:00:00 +0000
 
 wildos-settings (0.1.192) trixie; urgency=medium
 
   * Settings > Accessibility > Voice picks the voice that reads aloud in web
     pages, the screen reader and other apps, for each language: natural
-    voices where Wild OS has them, a male or female standard voice where it
+    voices where Loomra OS has them, a male or female standard voice where it
     doesn't. Each has a sample to play, and a speaking speed applies to
     all. A note says when the natural voices are still downloading.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
 
 wildos-settings (0.1.191) trixie; urgency=medium
 
@@ -629,7 +629,7 @@ wildos-settings (0.1.191) trixie; urgency=medium
   * A new fingerprint never goes under a finger that already has one, so an
     existing print stays until it is removed in Manage.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:55:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:55:00 +0000
 
 wildos-settings (0.1.190) trixie; urgency=medium
 
@@ -637,40 +637,40 @@ wildos-settings (0.1.190) trixie; urgency=medium
     installing a game launcher asks for the password once, for Steam and
     32-bit games and anti-cheat support together.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 11:00:00 +0000
 wildos-settings (0.1.189) trixie; urgency=medium
 
   * Show the input indicator, in Personalisation > Taskbar.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 12:00:00 +0000
 
 wildos-settings (0.1.187) trixie; urgency=medium
 
   * Show my taskbar on all displays, in Personalisation > Taskbar, and
     taskbar alignment applies to every taskbar.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 09 Dec 2026 10:05:00 +0000
 
 wildos-settings (0.1.186) trixie; urgency=medium
 
   * Display recommends a scale in 25% steps (125% rather than 115%), which
     draws windows without thin lines through them.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 16:30:00 +0000
 
 wildos-settings (0.1.185) trixie; urgency=medium
 
   * Windows mode: Graphics for Windows, with what Windows has now and
     when a change takes effect.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 14:00:00 +0000
 
 wildos-settings (0.1.184) trixie; urgency=medium
 
   * When updates cannot install because of something already on the PC,
     Updates says so and Copy technical details gives apt's own reason.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 12:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 12:40:00 +0000
 
 wildos-settings (0.1.183) trixie; urgency=medium
 
@@ -678,14 +678,14 @@ wildos-settings (0.1.183) trixie; urgency=medium
     previews, when it starts, whether it asks for your password, and
     each saver's own choices. Preview shows it full screen.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 12:00:00 +0000
 
 wildos-settings (0.1.182) trixie; urgency=medium
 
   * With a typing method added, Fcitx's blurred tray icon with a menu that
     wouldn't close no longer appears on the taskbar. Sign out once.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 09:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 06 Dec 2026 09:45:00 +0000
 
 wildos-settings (0.1.181) trixie; urgency=medium
 
@@ -694,13 +694,13 @@ wildos-settings (0.1.181) trixie; urgency=medium
   * Windows mode's Camera and microphone choice now takes effect, and a
     Printers switch lets Windows apps print to this PC's printers.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 22:37:47 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 22:37:47 +0000
 
 wildos-settings (0.1.180) trixie; urgency=medium
 
   * The keyboard light's timer moves to the shell, where it works.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 20:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 20:15:00 +0000
 
 wildos-settings (0.1.179) trixie; urgency=medium
 
@@ -709,7 +709,7 @@ wildos-settings (0.1.179) trixie; urgency=medium
     Windows. Settings > Devices > Keyboard changes how long, or turns it
     off.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 19:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 19:15:00 +0000
 
 wildos-settings (0.1.178) trixie; urgency=medium
 
@@ -717,7 +717,7 @@ wildos-settings (0.1.178) trixie; urgency=medium
     Korean, Bangla (Avro Phonetic), Hindi, Marathi, Tamil and Telugu join
     Vietnamese, each downloaded the first time it is added.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 18:30:00 +0000
 
 wildos-settings (0.1.177) trixie; urgency=medium
 
@@ -725,7 +725,7 @@ wildos-settings (0.1.177) trixie; urgency=medium
     ptrace setting that came with it later, which games with Easy
     Anti-Cheat need. It applies from the next restart.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 17:00:00 +0000
 
 wildos-settings (0.1.176) trixie; urgency=medium
 
@@ -733,14 +733,14 @@ wildos-settings (0.1.176) trixie; urgency=medium
     which Easy Anti-Cheat needs, and turns it on in one step. Turning off
     Steam and 32-bit apps no longer takes it away while anti-cheat needs it.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 15:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 15:30:00 +0000
 
 wildos-settings (0.1.175) trixie; urgency=medium
 
   * Anti-cheat checks the first intel_iommu setting on the start-up line,
     the one Easy Anti-Cheat reads, and sets it to plain "on".
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:45:00 +0000
 
 wildos-settings (0.1.174) trixie; urgency=medium
 
@@ -748,7 +748,7 @@ wildos-settings (0.1.174) trixie; urgency=medium
     service and can install it from Epic. Games without it stop with an
     unexpected error.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 14:00:00 +0000
 
 wildos-settings (0.1.173) trixie; urgency=medium
 
@@ -756,28 +756,28 @@ wildos-settings (0.1.173) trixie; urgency=medium
     setup for Debian asks for, as the last step once everything else
     passes, and says when a PC's TPM is the older version 1.2.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 12:00:00 +0000
 
 wildos-settings (0.1.172) trixie; urgency=medium
 
   * The 12-hour or 24-hour clock choice in Date and time works when
-    Wild OS is in a language other than English.
+    Loomra OS is in a language other than English.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 10:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 10:45:00 +0000
 
 wildos-settings (0.1.171) trixie; urgency=medium
 
   * Settings > Sound has Show media controls with the volume, to turn off
     the media card above the volume bar.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 05 Dec 2026 10:30:00 +0000
 
 wildos-settings (0.1.170) trixie; urgency=medium
 
   * Settings > Apps > Startup can add any installed app to start when you
     sign in, and take an added app off again.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 14:33:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 14:33:01 +0000
 
 wildos-settings (0.1.169) trixie; urgency=medium
 
@@ -787,7 +787,7 @@ wildos-settings (0.1.169) trixie; urgency=medium
     installer is doing. Going back to the open driver shows its two. The
     install card follows the same stages with Settings closed.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 20:00:00 +0000
 
 wildos-settings (0.1.168) trixie; urgency=medium
 
@@ -804,7 +804,7 @@ wildos-settings (0.1.168) trixie; urgency=medium
     screen screenshot.
   * Sound has an input volume slider for the microphone, and left and right
     channel sliders to balance the speakers or headphones.
-  * Updates can be paused for one to five weeks, can install Wild OS updates
+  * Updates can be paused for one to five weeks, can install Loomra OS updates
     by themselves in the background, and keep restarts out of active hours,
     set by hand or learned from when the PC is in use.
   * Power and battery chooses when battery saver turns on by itself.
@@ -814,24 +814,24 @@ wildos-settings (0.1.168) trixie; urgency=medium
     including pairing a phone.
   * Settings fits half a small screen: under 900 pixels the navigation opens from a menu button over the page.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-settings (0.1.167) trixie; urgency=medium
 
   * Accessibility has a Shake to find the pointer switch: shaking the mouse
     makes the pointer bigger for a moment. Off by default, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 12:14:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 12:14:08 +0000
 
 wildos-settings (0.1.166) trixie; urgency=medium
 
-  * About shows the Wild OS mark and version beside this PC, adds the
-    graphics card, storage, pen and touch and the date Wild OS was
+  * About shows the Loomra OS mark and version beside this PC, adds the
+    graphics card, storage, pen and touch and the date Loomra OS was
     installed, the licence terms, links to Devices and Recovery, and a
     Support section with help, problem reports, the website and the source
     code.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 11:13:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 11:13:32 +0000
 
 wildos-settings (0.1.165) trixie; urgency=medium
 
@@ -839,7 +839,7 @@ wildos-settings (0.1.165) trixie; urgency=medium
     first pointer listed was the touchpad's own mouse node, and the speed
     is kept for mice plugged in later.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 10:00:00 +0000
 
 wildos-settings (0.1.164) trixie; urgency=medium
 
@@ -848,7 +848,7 @@ wildos-settings (0.1.164) trixie; urgency=medium
     different version from the 64-bit one; it then installs only the 64-bit.
   * Valve's Steam starts with MangoHud 0.8's preload shim when it is there.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 22:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 22:15:00 +0000
 
 wildos-settings (0.1.163) trixie; urgency=medium
 
@@ -856,7 +856,7 @@ wildos-settings (0.1.163) trixie; urgency=medium
     every game Steam starts as MangoHud's own command would: native and
     Windows, Vulkan and OpenGL, 64-bit and 32-bit.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 21:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 21:45:00 +0000
 
 wildos-settings (0.1.162) trixie; urgency=medium
 
@@ -864,7 +864,7 @@ wildos-settings (0.1.162) trixie; urgency=medium
     gamescope for Valve's Steam package or Steam from Flathub, and shows
     the launch option for this screen with a Copy button.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:51:16 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:51:16 +0000
 
 wildos-settings (0.1.161) trixie; urgency=medium
 
@@ -873,7 +873,7 @@ wildos-settings (0.1.161) trixie; urgency=medium
   * After this update, a notification offers Save memory once, with Turn
     on and Keep it as it is.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:45:00 +0000
 
 wildos-settings (0.1.160) trixie; urgency=medium
 
@@ -881,7 +881,7 @@ wildos-settings (0.1.160) trixie; urgency=medium
     that hasn't been used for a while, so the PC uses less; Speed first,
     the default, leaves it as it is.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 20:45:00 +0000
 
 wildos-settings (0.1.158) trixie; urgency=medium
 
@@ -891,14 +891,14 @@ wildos-settings (0.1.158) trixie; urgency=medium
     drawn as a quiet dark panel with grey labels and white figures, and
     its logs go to Game logs in Documents.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 14:00:00 +0000
 
 wildos-settings (0.1.157) trixie; urgency=medium
 
   * Touchpad settings have a scrolling speed slider for two-finger
     scrolling.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 10:00:00 +0000
 
 wildos-settings (0.1.155) trixie; urgency=medium
 
@@ -906,7 +906,7 @@ wildos-settings (0.1.155) trixie; urgency=medium
     microphone. Apps switched off before get their sound back and stay
     unable to hear the microphone.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:29:36 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 18:29:36 +0000
 
 wildos-settings (0.1.154) trixie; urgency=medium
 
@@ -914,7 +914,7 @@ wildos-settings (0.1.154) trixie; urgency=medium
     so they open after a fingerprint sign-in. Removing the last finger
     drops it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 17:01:38 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 17:01:38 +0000
 
 wildos-settings (0.1.153) trixie; urgency=medium
 
@@ -923,7 +923,7 @@ wildos-settings (0.1.153) trixie; urgency=medium
     touchpad, including ones plugged in later, as on Windows.
   * The Mouse page has a double-click speed slider, as on Windows.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 15:51:56 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 15:51:56 +0000
 
 wildos-settings (0.1.152) trixie; urgency=medium
 
@@ -931,28 +931,28 @@ wildos-settings (0.1.152) trixie; urgency=medium
     turning docking on turns snapping at the screen edges off while it is
     on.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:25:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 14:25:39 +0000
 
 wildos-settings (0.1.151) trixie; urgency=medium
 
   * The on-screen keyboard and the screen reader are recommended by
     wildos-desktop now.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 02 Dec 2026 08:35:54 +0000
 
 wildos-settings (0.1.150) trixie; urgency=medium
 
   * Game controllers: each controller's battery as a percentage, and
     whether it is charging.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 22:06:43 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 22:06:43 +0000
 
 wildos-settings (0.1.149) trixie; urgency=medium
 
   * Updates: with updates waiting, the page still says which build is
     installed.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 19:56:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 19:56:51 +0000
 
 wildos-settings (0.1.148) trixie; urgency=medium
 
@@ -961,15 +961,15 @@ wildos-settings (0.1.148) trixie; urgency=medium
     start-up files of kernels whose NVIDIA driver changed are made again.
     The Secure Boot steps mention the Microsoft UEFI CA setting.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 18:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 18:20:00 +0000
 
 wildos-settings (0.1.147) trixie; urgency=medium
 
   * Phone: pairing no longer needs a cable. The phone finds this computer
     over Bluetooth and connects over Wi-Fi. The page says phone link is
-    experimental and works only with Wild OS Mobile for now.
+    experimental and works only with Loomra OS Mobile for now.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 17:00:00 +0000
 
 wildos-settings (0.1.146) trixie; urgency=medium
 
@@ -978,28 +978,28 @@ wildos-settings (0.1.146) trixie; urgency=medium
     stepping into and out of a group. Turning it on makes windows stop at
     edge widgets rather than cover them; turning it off puts that back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:15:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 14:15:35 +0000
 
 wildos-settings (0.1.145) trixie; urgency=medium
 
   * Animations use one ease out and settle on their target without
     overshooting or springing back.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:18:44 +0000
 
 wildos-settings (0.1.144) trixie; urgency=medium
 
   * Small labels read in sentence case with ordinary letter spacing,
     instead of spaced-out capitals.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:13:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:13:44 +0000
 
 wildos-settings (0.1.143) trixie; urgency=medium
 
   * History and the firewall's activity say how long they keep things,
     without repeating that nothing is sent.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:30:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:30:05 +0000
 
 wildos-settings (0.1.142) trixie; urgency=medium
 
@@ -1008,40 +1008,40 @@ wildos-settings (0.1.142) trixie; urgency=medium
     signs the NVIDIA driver with a key made for this PC, and shows the
     firmware steps for the rest.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 16:00:00 +0000
 
 wildos-settings (0.1.141) trixie; urgency=medium
 
-  * Steam and games has a Windows games section: install Wild OS Proton,
+  * Steam and games has a Windows games section: install Loomra OS Proton,
     use it for every Windows game, HDR in games, and play the Steam games
     on a Windows drive without copying them.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 20:35:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 20:35:00 +0000
 
 wildos-settings (0.1.140) trixie; urgency=medium
 
   * Groundwork for something new.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 17:00:00 +0000
 
 wildos-settings (0.1.138) trixie; urgency=medium
 
   * Advanced protection: Test going cold runs the set-up's sleep test again
     whenever you like.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:20:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:20:23 +0000
 
 wildos-settings (0.1.137) trixie; urgency=medium
 
   * Update: Check again stays on the page when updates are waiting.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:02:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:02:52 +0000
 
 wildos-settings (0.1.136) trixie; urgency=medium
 
   * Protect this PC: Make a new recovery key stays inside its card.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:45:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:45:59 +0000
 
 wildos-settings (0.1.135) trixie; urgency=medium
 
@@ -1049,19 +1049,19 @@ wildos-settings (0.1.135) trixie; urgency=medium
     its two buttons line up, and Reset to defaults moves to the foot of the
     page.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:37:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 13:37:08 +0000
 
 wildos-settings (0.1.134) trixie; urgency=medium
 
   * Personalisation > Widgets: widgets along the edges of the screen on or off, Cards or Bare, and whether windows cover them or stop at them.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 14:00:00 +0000
 
 wildos-settings (0.1.133) trixie; urgency=medium
 
   * Protect this PC: Advanced protection shows how hard this PC is to get into, and a guided set-up adds a YubiKey or the TPM chip with a PIN, Lockdown, sleep that turns cold and a check of your recovery key.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:00:00 +0000
 
 wildos-settings (0.1.132) trixie; urgency=medium
 
@@ -1070,29 +1070,29 @@ wildos-settings (0.1.132) trixie; urgency=medium
     password instead of the PIN while it is on. Sign-in options says so on
     the PIN row too.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 12:40:00 +0000
 
 wildos-settings (0.1.130) trixie; urgency=medium
 
-  * Adding a printer that needs a driver lists every maker and model Wild OS
+  * Adding a printer that needs a driver lists every maker and model Loomra OS
     can download a driver for, not only drivers already installed, and
     downloads the one picked when the printer is added. On a fresh install
     the list had no Canon at all.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 11:00:00 +0000
 
 wildos-settings (0.1.129) trixie; urgency=medium
 
   * Personalisation lists Colours again, where the folder colour and your
     own accent and folder colours are.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 00:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 00:10:00 +0000
 
 wildos-settings (0.1.128) trixie; urgency=medium
 
   * Your own colour, the colour picker and its fields in every language.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 00:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 30 Nov 2026 00:00:00 +0000
 
 wildos-settings (0.1.127) trixie; urgency=medium
 
@@ -1102,7 +1102,7 @@ wildos-settings (0.1.127) trixie; urgency=medium
   * Folder colour has a tenth choice, your own, from the same picker: the
     folders are redrawn in it as a small icon theme of your own.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:40:00 +0000
 
 wildos-settings (0.1.126) trixie; urgency=medium
 
@@ -1110,7 +1110,7 @@ wildos-settings (0.1.126) trixie; urgency=medium
     language; Left and Right in Taskbar position read as screen edges,
     apart from the Left of Taskbar layout.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:20:00 +0000
 
 wildos-settings (0.1.125) trixie; urgency=medium
 
@@ -1118,7 +1118,7 @@ wildos-settings (0.1.125) trixie; urgency=medium
     The size previews and the hiding descriptions follow the side, and
     Personalisation's Taskbar position lists Left and Right too.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 23:00:00 +0000
 
 wildos-settings (0.1.124) trixie; urgency=medium
 
@@ -1128,7 +1128,7 @@ wildos-settings (0.1.124) trixie; urgency=medium
     with switches for resizing by dragging the taskbar's top edge and for
     going a size smaller when open apps run out of room.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 21:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 21:50:00 +0000
 
 wildos-settings (0.1.123) trixie; urgency=medium
 
@@ -1136,7 +1136,7 @@ wildos-settings (0.1.123) trixie; urgency=medium
     checking and installing, following the real download and install
     progress, and keeps the tick once it is done.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:53:44 +0000
 
 wildos-settings (0.1.122) trixie; urgency=medium
 
@@ -1144,7 +1144,7 @@ wildos-settings (0.1.122) trixie; urgency=medium
     some ThinkPads, the driver check switches it to the HDA driver and asks
     for a restart, so the speakers and headphone jack work.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:25:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 20:25:22 +0000
 
 wildos-settings (0.1.120) trixie; urgency=medium
 
@@ -1154,7 +1154,7 @@ wildos-settings (0.1.120) trixie; urgency=medium
     HDR and variable refresh rate on the desktop, for GeForce GTX 16 and
     RTX 20 series cards and newer.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 18:49:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 18:49:21 +0000
 
 wildos-settings (0.1.119) trixie; urgency=medium
 
@@ -1162,7 +1162,7 @@ wildos-settings (0.1.119) trixie; urgency=medium
     when Btrfs only notes it won't scrub the swap file. Those entries are
     taken out.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 17:46:01 +0000
 
 wildos-settings (0.1.118) trixie; urgency=medium
 
@@ -1172,7 +1172,7 @@ wildos-settings (0.1.118) trixie; urgency=medium
     kept aside like Debian's and linked into udev only while Steam and
     32-bit apps are on.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 16:00:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 16:00:12 +0000
 
 wildos-settings (0.1.117) trixie; urgency=medium
 
@@ -1180,39 +1180,39 @@ wildos-settings (0.1.117) trixie; urgency=medium
     pressed five times), which now lives in KWin; the lock and sign-in
     screens follow it too, and the Shift x5 hint shows only while it is on.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 13:44:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 13:44:40 +0000
 
 wildos-settings (0.1.116) trixie; urgency=medium
 
   * Settings offers the Vietnamese download again when the piece that lets
     apps on XWayland type through Lotus is missing.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 12:20:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 12:20:48 +0000
 
 wildos-settings (0.1.115) trixie; urgency=medium
 
   * The USB lock and session helpers moved to wildos-helpers.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:49:02 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:49:02 +0000
 
 wildos-settings (0.1.114) trixie; urgency=medium
 
   * Opening Settings no longer starts Windows mode on a PC where it was
     never set up.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:01:13 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 08:01:13 +0000
 
 wildos-settings (0.1.113) trixie; urgency=medium
 
   * Settings > Top bar offers the Taskbar look beside Glass and Clear.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 07:57:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 07:57:55 +0000
 
 wildos-settings (0.1.112) trixie; urgency=medium
 
-  * Updates shows the build number beside the Wild OS version.
+  * Updates shows the build number beside the Loomra OS version.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 19:39:48 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 19:39:48 +0000
 
 wildos-settings (0.1.111) trixie; urgency=medium
 
@@ -1220,41 +1220,41 @@ wildos-settings (0.1.111) trixie; urgency=medium
     performance overlay, the graphics driver, game controllers and the
     power mode in one place; each also stays where it was.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 13:55:20 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 13:55:20 +0000
 
 wildos-settings (0.1.110) trixie; urgency=medium
 
   * Picking Tor for the clock in Date and time switches Tor on, and
     picking a time server switches it off again.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 10:09:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 10:09:15 +0000
 
 wildos-settings (0.1.109) trixie; urgency=medium
 
   * Settings > Colours has a folder colour: yellow, orange, red, pink, purple,
     blue, teal, green or grey. Light and dark mode keep the colour.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 09:54:46 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 09:54:46 +0000
 
 wildos-settings (0.1.108) trixie; urgency=medium
 
   * Notifications from apps lists Vivaldi, Chrome, Edge and Brave from
     Flathub as soon as they are installed.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 14:29:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 14:29:40 +0000
 
 wildos-settings (0.1.107) trixie; urgency=medium
 
   * Notifications from apps lists browsers from Flathub once they have sent
     a notification.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 12:26:58 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 12:26:58 +0000
 
 wildos-settings (0.1.106) trixie; urgency=medium
 
   * Settings > System > Notifications opens again.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 11:30:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 11:30:49 +0000
 
 wildos-settings (0.1.105) trixie; urgency=medium
 
@@ -1262,47 +1262,47 @@ wildos-settings (0.1.105) trixie; urgency=medium
     size, position, hiding, other displays and look. Taskbar settings no
     longer touch any panel but the taskbar.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:11:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 10:11:45 +0000
 
 wildos-settings (0.1.104) trixie; urgency=medium
 
   * Settings > System > Notifications can show notification banners top
     right or bottom right.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 09:59:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 09:59:08 +0000
 
 wildos-settings (0.1.103) trixie; urgency=medium
 
   * Night light strength keeps showing the value you let go at.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 09:02:19 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 09:02:19 +0000
 
 wildos-settings (0.1.102) trixie; urgency=medium
 
   * Settings > Taskbar has a Start button choice: the app grid or the
-    Wild OS logo.
+    Loomra OS logo.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 08:51:41 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 27 Nov 2026 08:51:41 +0000
 
 wildos-settings (0.1.101) trixie; urgency=medium
 
   * The window menu's Configure special window and application settings
     open the window rules page instead of an empty Settings window.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 18:12:28 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 18:12:28 +0000
 
 wildos-settings (0.1.100) trixie; urgency=medium
 
   * In light mode a hover highlight fades in cleanly, without a grey
     flicker as it starts.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 10:24:59 +0000
 
 wildos-settings (0.1.99) trixie; urgency=medium
 
   * The night light strength shows its percentage as you drag the slider.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 09:58:40 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 26 Nov 2026 09:58:40 +0000
 
 wildos-settings (0.1.98) trixie; urgency=medium
 
@@ -1315,13 +1315,13 @@ wildos-settings (0.1.98) trixie; urgency=medium
     and Broadcom Wi-Fi with no driver now get one notification that opens
     the place in Settings to install it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 25 Nov 2026 08:35:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 25 Nov 2026 08:35:00 +0000
 
 wildos-settings (0.1.97) trixie; urgency=medium
 
   * Vietnamese Telex and VNI type with Lotus, which types straight into
     the app with no underlined word. PCs with Bamboo move to it on update.
-  * Engines and settings you choose in Fcitx yourself are kept: Wild OS no
+  * Engines and settings you choose in Fcitx yourself are kept: Loomra OS no
     longer switches Fcitx back to its own engine at start-up or rewrites
     your Fcitx profile.
   * Electron apps take Vietnamese typing without setting each one up:
@@ -1329,40 +1329,40 @@ wildos-settings (0.1.97) trixie; urgency=medium
   * Removing the last typing method gives the on-screen keyboard back
     again; since 935 it stayed with Fcitx when there was none before.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 09:45:50 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 09:45:50 +0000
 
 wildos-settings (0.1.96) trixie; urgency=medium
 
-  * Wild OS no longer connects your own Fcitx set-up to the desktop by
+  * Loomra OS no longer connects your own Fcitx set-up to the desktop by
     itself. 0.1.95 did, once, and that changed how some set-ups (Ngo Sen
     started on its own) reach web browsers.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 16:34:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 16:34:55 +0000
 
 wildos-settings (0.1.95) trixie; urgency=medium
 
   * Vietnamese typing you set up yourself (Ngo Sen, Unikey) works again.
-    Since build 922 Wild OS switched Fcitx off at sign-in, and took its
+    Since build 922 Loomra OS switched Fcitx off at sign-in, and took its
     switching keys and tray icon, whenever none of its own typing methods
     was in use. It now only undoes what it set up, puts Fcitx back once for
     anyone it was taken from, and keeps its Fcitx settings to people using
     its own typing methods.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 16:19:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 16:19:45 +0000
 
 wildos-settings (0.1.94) trixie; urgency=medium
 
   * The firewall knows LocalSend by name, in "What the firewall blocked"
     and when you let an app in.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:59:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:59:31 +0000
 
 wildos-settings (0.1.93) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-settings (0.1.92) trixie; urgency=medium
 
@@ -1370,14 +1370,14 @@ wildos-settings (0.1.92) trixie; urgency=medium
     screen after waking from sleep, with "Ignore new USB devices while
     locked" on.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:14:05 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:14:05 +0000
 
 wildos-settings (0.1.91) trixie; urgency=medium
 
   * Vietnamese typing (Telex and VNI) no longer underlines each word as you
     type it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 14:28:23 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 14:28:23 +0000
 
 wildos-settings (0.1.90) trixie; urgency=medium
 
@@ -1387,7 +1387,7 @@ wildos-settings (0.1.90) trixie; urgency=medium
   * A second keyboard layout no longer disappears at every sign-in when
     Fcitx 5 is installed.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 08:47:37 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 08:47:37 +0000
 
 wildos-settings (0.1.89) trixie; urgency=medium
 
@@ -1395,7 +1395,7 @@ wildos-settings (0.1.89) trixie; urgency=medium
     Settings is closed while it runs, instead of stopping halfway and
     leaving the driver half installed.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 14:55:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 14:55:00 +0000
 
 wildos-settings (0.1.88) trixie; urgency=medium
 
@@ -1403,7 +1403,7 @@ wildos-settings (0.1.88) trixie; urgency=medium
     it out: after the kernel installs, and at start-up before the sign-in
     screen, so the card is never left with no driver.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 14:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 14:30:00 +0000
 
 wildos-settings (0.1.87) trixie; urgency=medium
 
@@ -1411,20 +1411,20 @@ wildos-settings (0.1.87) trixie; urgency=medium
     build number, and a run that installed nothing is not listed as
     "0 updates".
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 19:45:00 +0000
 
 wildos-settings (0.1.86) trixie; urgency=medium
 
   * Settings > Personalisation > Taskbar position puts the taskbar along
     the top of the screen instead of the bottom.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 18:00:00 +0000
 
 wildos-settings (0.1.85) trixie; urgency=medium
 
   * The Wi-Fi driver card is translated.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 17:00:00 +0000
 
 wildos-settings (0.1.84) trixie; urgency=medium
 
@@ -1433,7 +1433,7 @@ wildos-settings (0.1.84) trixie; urgency=medium
     Settings > Network and internet, which downloads and sets up Broadcom's
     own driver, Secure Boot included.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 16:30:00 +0000
 
 wildos-settings (0.1.83) trixie; urgency=medium
 
@@ -1443,14 +1443,14 @@ wildos-settings (0.1.83) trixie; urgency=medium
     Accessibility > Keyboard languages page, where its languages are chosen.
   * The printer driver messages are translated.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 13:00:00 +0000
 
 wildos-settings (0.1.82) trixie; urgency=medium
 
-  * The display language list shows only the languages Wild OS itself is
+  * The display language list shows only the languages Loomra OS itself is
     translated into, so a choice never leaves the desktop half in English.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 12:00:00 +0000
 
 wildos-settings (0.1.81) trixie; urgency=medium
 
@@ -1458,14 +1458,14 @@ wildos-settings (0.1.81) trixie; urgency=medium
     Settings > Devices > Keyboard, with a key to switch between
     them, and changes language when the layout does.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 22 Nov 2026 10:30:00 +0000
 
 wildos-settings (0.1.80) trixie; urgency=medium
 
   * Printers that need a driver get it from the internet the first time
     they are plugged in or added, the way Windows does.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 10:00:00 +0000
 
 wildos-settings (0.1.79) trixie; urgency=medium
 
@@ -1473,7 +1473,7 @@ wildos-settings (0.1.79) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-settings (0.1.78) trixie; urgency=medium
 
@@ -1481,7 +1481,7 @@ wildos-settings (0.1.78) trixie; urgency=medium
     updates still install, and the page says Kicksecure's come later. It
     used to say Debian could not be reached and install nothing.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 21:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 21:30:00 +0000
 
 wildos-settings (0.1.77) trixie; urgency=medium
 
@@ -1489,7 +1489,7 @@ wildos-settings (0.1.77) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-settings (0.1.76) trixie; urgency=medium
 
@@ -1499,21 +1499,21 @@ wildos-settings (0.1.76) trixie; urgency=medium
   * Settings shows counts like "2 minutes" correctly in every language, and
     the camera and microphone option for Windows mode reads more clearly.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-settings (0.1.75) trixie; urgency=medium
 
   * With Steam and 32-bit apps on, games that ask for GameMode get the
     processor's full speed while they run.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 17:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 17:00:00 +0000
 
 wildos-settings (0.1.74) trixie; urgency=medium
 
   * Themes says keyboard and mouse lighting follows the underglow unless
     Cooler sets an effect.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 12:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 12:50:00 +0000
 
 wildos-settings (0.1.73) trixie; urgency=medium
 
@@ -1524,7 +1524,7 @@ wildos-settings (0.1.73) trixie; urgency=medium
     set how long it waits, and ask for your password before another system
     starts.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 14:00:00 +0000
 
 wildos-settings (0.1.72) trixie; urgency=medium
 
@@ -1533,7 +1533,7 @@ wildos-settings (0.1.72) trixie; urgency=medium
   * NVIDIA's own text console is switched off outright, which newer
     drivers no longer do by themselves.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 09:30:00 +0000
 
 wildos-settings (0.1.71) trixie; urgency=medium
 
@@ -1541,7 +1541,7 @@ wildos-settings (0.1.71) trixie; urgency=medium
     OS's shortcuts, change their keys, give one a second set or take them
     away, and add your own to open an app or run a command.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 13:00:00 +0000
 
 wildos-settings (0.1.70) trixie; urgency=medium
 
@@ -1549,7 +1549,7 @@ wildos-settings (0.1.70) trixie; urgency=medium
     The display part of the driver is loaded before the sign-in screen, and
     the desktop no longer hangs on a black screen while it starts drawing.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 10:05:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 17 Nov 2026 10:05:00 +0000
 
 wildos-settings (0.1.69) trixie; urgency=medium
 
@@ -1557,7 +1557,7 @@ wildos-settings (0.1.69) trixie; urgency=medium
     needs. Before, the parts it draws with were left out and the PC started
     to a black screen.
   * The first start-up with NVIDIA's driver is a trial. If the desktop does
-    not appear, Wild OS puts the open driver back and restarts by itself,
+    not appear, Loomra OS puts the open driver back and restarts by itself,
     and keeps a record of what went wrong.
   * NVIDIA's driver no longer takes over the text console, which crashed
     the kernel on some start-ups, and its device files are made at start-up.
@@ -1567,7 +1567,7 @@ wildos-settings (0.1.69) trixie; urgency=medium
     says apps may not open until it has. The progress and Secure Boot text
     is no longer cut off at the edges.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 23:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 23:10:00 +0000
 
 wildos-settings (0.1.68) trixie; urgency=medium
 
@@ -1576,7 +1576,7 @@ wildos-settings (0.1.68) trixie; urgency=medium
   * A PIN also signs in on the sign-in screen, and saving one keeps the key
     that opens saved passwords after a PIN sign-in.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 15:00:00 +0000
 
 wildos-settings (0.1.67) trixie; urgency=medium
 
@@ -1584,7 +1584,7 @@ wildos-settings (0.1.67) trixie; urgency=medium
     with the other modules, and it no longer starts programs it does not
     need before the network exists.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 12:00:00 +0000
 
 wildos-settings (0.1.66) trixie; urgency=medium
 
@@ -1595,41 +1595,41 @@ wildos-settings (0.1.66) trixie; urgency=medium
   * Night light's schedule is read and written the way the quick settings
     tile and the desktop spell it.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 16 Nov 2026 10:30:00 +0000
 
 wildos-settings (0.1.65) trixie; urgency=medium
 
   * Opens faster: KDE's module pages and the network and Bluetooth
     status load only when needed, not before the first frame.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 22:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 22:40:00 +0000
 
 wildos-settings (0.1.64) trixie; urgency=medium
 
   * The shutdown sound has its own switch in Settings > Sound, off by
     default: shut down and restart no longer wait about 3 seconds for it.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 22:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 22:00:00 +0000
 
 wildos-settings (0.1.63) trixie; urgency=medium
 
   * With more than one screen, Identify on the Display page shows each
     number on its own screen instead of all on one.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 17:10:28 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 17:10:28 +0000
 
 wildos-settings (0.1.62) trixie; urgency=medium
 
   * The accessibility shortcuts service uses less memory: it never opens a
     window, so it no longer connects to the screen.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 16:19:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 16:19:26 +0000
 
 wildos-settings (0.1.61) trixie; urgency=medium
 
   * Reset to defaults for hot corners turns every corner off.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:23:14 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 15:23:14 +0000
 
 wildos-settings (0.1.60) trixie; urgency=medium
 
@@ -1637,7 +1637,7 @@ wildos-settings (0.1.60) trixie; urgency=medium
     itself, which Sober needs to run Roblox. It applies from the next
     restart.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 10:30:00 +0000
 
 wildos-settings (0.1.59) trixie; urgency=medium
 
@@ -1645,27 +1645,27 @@ wildos-settings (0.1.59) trixie; urgency=medium
     default, which unlocks the taskbar so widgets like Network Speed can be
     added to it.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 09:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 09:30:00 +0000
 
 wildos-settings (0.1.58) trixie; urgency=medium
 
   * Settings > Personalisation has Widgets on the desktop, off by default,
     to allow Plasma widgets on the desktop.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 08:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 08:30:00 +0000
 
 wildos-settings (0.1.57) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-settings (0.1.56) trixie; urgency=medium
 
   * Settings > Sound: one switch for the start-up and shutdown sounds.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 17:25:04 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 17:25:04 +0000
 
 wildos-settings (0.1.55) trixie; urgency=medium
 
@@ -1673,7 +1673,7 @@ wildos-settings (0.1.55) trixie; urgency=medium
     password after a restart or every so many hours is off unless you
     switch it on in Advanced protection (Strict and Maximum switch it on).
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 16:00:00 +0000
 
 wildos-settings (0.1.54) trixie; urgency=medium
 
@@ -1706,28 +1706,28 @@ wildos-settings (0.1.54) trixie; urgency=medium
   * Accounts leaves out the Guest account while Guest session is on, so
     it can't be made an administrator or deleted by hand.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 14:56:10 +0000
 
 wildos-settings (0.1.53) trixie; urgency=medium
 
   * Add a keyboard finds layouts by country, language and key order too:
     Belgium, Dutch or AZERTY find Belgian, not only its own name.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 12:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 12:20:00 +0000
 
 wildos-settings (0.1.52) trixie; urgency=medium
 
   * Password boxes for other accounts and Wi-Fi take only what is typed:
     nothing can be pasted into them.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 10:30:00 +0000
 
 wildos-settings (0.1.51) trixie; urgency=medium
 
   * Password boxes in Sign-in options and fingerprint setup take only what
     is typed: nothing can be pasted into them.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 09:45:00 +0000
 
 wildos-settings (0.1.50) trixie; urgency=medium
 
@@ -1736,14 +1736,14 @@ wildos-settings (0.1.50) trixie; urgency=medium
     event can be selected and copied from one. Pasting a colour into
     the underglow box from its menu is no longer undone.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-settings (0.1.49) trixie; urgency=medium
 
   * Windows mode: Use a licence on my Microsoft account, with the steps
     for Microsoft's activation troubleshooter.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:39:52 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:39:52 +0000
 
 wildos-settings (0.1.48) trixie; urgency=medium
 
@@ -1757,7 +1757,7 @@ wildos-settings (0.1.48) trixie; urgency=medium
   * Date and time shows that the clock is set automatically through Tor
     while sdwdate runs, instead of "No time service is installed".
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:33:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:33:55 +0000
 
 wildos-settings (0.1.47) trixie; urgency=medium
 
@@ -1765,7 +1765,7 @@ wildos-settings (0.1.47) trixie; urgency=medium
     Windows-style locking (ntsync) for smoother frame times.
   * Recovery: Open Backup opens Backup again.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:47:33 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 22:47:33 +0000
 
 wildos-settings (0.1.46) trixie; urgency=medium
 
@@ -1778,7 +1778,7 @@ wildos-settings (0.1.46) trixie; urgency=medium
   * Tidy up automatically clears the ticked items when less than 10% of the
     disk is free, says what it removed, and History shows it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:54:39 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:54:39 +0000
 
 wildos-settings (0.1.45) trixie; urgency=medium
 
@@ -1789,7 +1789,7 @@ wildos-settings (0.1.45) trixie; urgency=medium
   * With no connection at all, after the first minutes since start-up, the
     check says "not connected" at once instead of waiting minutes on Tor.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:23:03 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:23:03 +0000
 
 wildos-settings (0.1.44) trixie; urgency=medium
 
@@ -1801,7 +1801,7 @@ wildos-settings (0.1.44) trixie; urgency=medium
   * Network discovery lets in mDNS (5353) only, as before the Firewall
     page; SSDP and WS-Discovery are no longer opened.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:01:35 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 19:01:35 +0000
 
 wildos-settings (0.1.43) trixie; urgency=medium
 
@@ -1809,7 +1809,7 @@ wildos-settings (0.1.43) trixie; urgency=medium
     adds End task to an app's right-click menu on the taskbar. Searching
     for "end task", "kill" or "force close" finds it.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:44:54 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:44:54 +0000
 
 wildos-settings (0.1.42) trixie; urgency=medium
 
@@ -1821,7 +1821,7 @@ wildos-settings (0.1.42) trixie; urgency=medium
     works with it, and X11 apps use it too. A file that isn't a pointer is
     refused without changing anything.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:17:04 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:17:04 +0000
 
 wildos-settings (0.1.41) trixie; urgency=medium
 
@@ -1830,11 +1830,11 @@ wildos-settings (0.1.41) trixie; urgency=medium
     settling (the clock can be set back a minute or two at start-up, which
     makes a fresh release look signed in the future) tries again by itself
     for about three minutes. When it still fails, the page says why: no
-    internet, Wild OS's update server, Debian's updates through Tor,
+    internet, Loomra OS's update server, Debian's updates through Tor,
     another install still running or a signature problem, with Try again
     and a link to copy the technical details.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:00:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:00:15 +0000
 
 wildos-settings (0.1.40) trixie; urgency=medium
 
@@ -1846,7 +1846,7 @@ wildos-settings (0.1.40) trixie; urgency=medium
     for adding a printer by its address, a printer with only a Windows
     driver, printing a test page and scanning with Capture.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:50:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:50:00 +0000
 
 wildos-settings (0.1.39) trixie; urgency=medium
 
@@ -1854,7 +1854,7 @@ wildos-settings (0.1.39) trixie; urgency=medium
     shutdown or restart whose last log lines were cut short. Start-ups
     already listed that way are checked again.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 18:00:00 +0000
 
 wildos-settings (0.1.38) trixie; urgency=medium
 
@@ -1868,7 +1868,7 @@ wildos-settings (0.1.38) trixie; urgency=medium
   * Clear the list in What the firewall blocked clears History's copies
     too.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:07:27 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:07:27 +0000
 
 wildos-settings (0.1.37) trixie; urgency=medium
 
@@ -1878,7 +1878,7 @@ wildos-settings (0.1.37) trixie; urgency=medium
     or hotel Wi-Fi.
   * Firewall: devices joining this PC's hotspot get an address again.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:45:00 +0000
 
 wildos-settings (0.1.36) trixie; urgency=medium
 
@@ -1890,7 +1890,7 @@ wildos-settings (0.1.36) trixie; urgency=medium
   * Steam and 32-bit apps also stops newer Intel processors slowing down
     games that use split locks.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 16:30:00 +0000
 
 wildos-settings (0.1.35) trixie; urgency=medium
 
@@ -1900,26 +1900,26 @@ wildos-settings (0.1.35) trixie; urgency=medium
     come first, each with the button that fixes it. The internal drive
     shows its own health check. Check again looks once more.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 15:04:10 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 15:04:10 +0000
 
 wildos-settings (0.1.34) trixie; urgency=medium
 
   * System > History: what happened on this PC in plain words, newest
     first: apps that closed unexpectedly, sign-ins, wrong passwords, USB
     drives, updates, restore points, apps installed and removed, Backup and
-    what the firewall blocked. Details says what happened, what Wild OS did
+    what the firewall blocked. Details says what happened, what Loomra OS did
     and what you can do, and can send it with Report a problem. Kept on
     this PC for 30 days; nothing is sent anywhere.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 14:12:47 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 14:12:47 +0000
 
 wildos-settings (0.1.33) trixie; urgency=medium
 
-  * Installed apps uninstalls Wild OS's own apps and Windows apps
+  * Installed apps uninstalls Loomra OS's own apps and Windows apps
     installed through Windows mode.
   * Settings can't be removed, even from a terminal.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 13:36:51 +0000
 
 wildos-settings (0.1.32) trixie; urgency=medium
 
@@ -1928,26 +1928,26 @@ wildos-settings (0.1.32) trixie; urgency=medium
     Desktop and SSH on or off, allow an app or port for this network, one
     device or anyone, and see what the firewall blocked.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 09:49:55 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 13 Nov 2026 09:49:55 +0000
 
 wildos-settings (0.1.31) trixie; urgency=medium
 
   * Uninstall says Recycle Bin, as Files and the desktop do.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 22:02:34 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 22:02:34 +0000
 
 wildos-settings (0.1.30) trixie; urgency=medium
 
   * Installed apps can uninstall apps that installed themselves in the home
     folder, such as AppImages and apps with their own install script.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 21:30:51 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 21:30:51 +0000
 
 wildos-settings (0.1.29) trixie; urgency=medium
 
   * Settings no longer crashes as it closes.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 21:07:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 21:07:25 +0000
 
 wildos-settings (0.1.28) trixie; urgency=medium
 
@@ -1958,7 +1958,7 @@ wildos-settings (0.1.28) trixie; urgency=medium
     rate, frame time, and processor and graphics load and temperature in
     Steam's Vulkan and Proton games. Off to start with.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:11:45 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 16:11:45 +0000
 
 wildos-settings (0.1.27) trixie; urgency=medium
 
@@ -1967,31 +1967,31 @@ wildos-settings (0.1.27) trixie; urgency=medium
     Security card says 32-bit apps are on. Strict and Maximum keep it off
     and turn it off again.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 14:00:00 +0000
 
 wildos-settings (0.1.26) trixie; urgency=medium
 
-  * Reset Wild OS is on: keep your files, or remove everything.
+  * Reset Loomra OS is on: keep your files, or remove everything.
   * Remove everything says when the PC has too little memory for it.
-  * Start-up options' Restart now is on once the copy of Wild OS is on
+  * Start-up options' Restart now is on once the copy of Loomra OS is on
     the PC. It stayed greyed out because Settings can't look inside /boot.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 12:00:00 +0000
 
 wildos-settings (0.1.25) trixie; urgency=medium
 
   * System > Recovery: restore points with Go back, Create a restore
-    point, how many are kept and how much space they use, Reset Wild OS,
+    point, how many are kept and how much space they use, Reset Loomra OS,
     Start-up options and Back up your files.
   * Going back says what goes back and what stays as it is, can hold the
     update back for two weeks, and restarts once. Today's version is
     saved as a restore point too.
-  * Updates has Go back beside What's new on the latest Wild OS build.
-  * Reset Wild OS is shown and arrives in an update.
+  * Updates has Go back beside What's new on the latest Loomra OS build.
+  * Reset Loomra OS is shown and arrives in an update.
   * Back up your files opens Backup and says when it last ran.
   * The graphics driver's restore point is named after the driver.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 10:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 10:00:00 +0000
 
 wildos-settings (0.1.24) trixie; urgency=medium
 
@@ -1999,7 +1999,7 @@ wildos-settings (0.1.24) trixie; urgency=medium
     with its own swipes, and no thumb pinches. Multitasking links to it
     under Related settings (Looking for gestures?).
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 09:33:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 09:33:32 +0000
 
 wildos-settings (0.1.23) trixie; urgency=medium
 
@@ -2008,7 +2008,7 @@ wildos-settings (0.1.23) trixie; urgency=medium
     Windows mode up again from the start. It asks for an administrator's
     password, and Settings carries on while Windows is deleted.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 09:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 09:00:00 +0000
 
 wildos-settings (0.1.22) trixie; urgency=medium
 
@@ -2018,16 +2018,16 @@ wildos-settings (0.1.22) trixie; urgency=medium
     no longer stops the check. Everything else is checked and the page
     names the source that could not be.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:26:26 +0000
 
 wildos-settings (0.1.21) trixie; urgency=medium
 
   * Windows apps > Windows mode has a USB devices section: each device
     plugged in, by name, with a Use in Windows switch, why a device has
-    to stay with Wild OS, and Allow once for a device USB protection
+    to stay with Loomra OS, and Allow once for a device USB protection
     blocked.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:44:12 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:44:12 +0000
 
 wildos-settings (0.1.20) trixie; urgency=medium
 
@@ -2035,7 +2035,7 @@ wildos-settings (0.1.20) trixie; urgency=medium
     an action for each gesture with a moving preview, three-finger drag
     and a link to the help article.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 00:33:25 +0000
 
 wildos-settings (0.1.19) trixie; urgency=medium
 
@@ -2044,7 +2044,7 @@ wildos-settings (0.1.19) trixie; urgency=medium
     each, full screen apps and games left alone, a delay and Reset to
     defaults, with Learn more opening the help article.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:52:30 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:52:30 +0000
 
 wildos-settings (0.1.18) trixie; urgency=medium
 
@@ -2052,7 +2052,7 @@ wildos-settings (0.1.18) trixie; urgency=medium
     saved to disk, at once on battery", and Save to disk says "after a
     minute", which is when it happens.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:45:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:45:00 +0000
 
 wildos-settings (0.1.17) trixie; urgency=medium
 
@@ -2061,14 +2061,14 @@ wildos-settings (0.1.17) trixie; urgency=medium
     and amber when a restart is needed or something went wrong. The card
     around it has a quiet edge instead of the accent.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:30:00 +0000
 
 wildos-settings (0.1.16) trixie; urgency=medium
 
   * No navy left: surfaces, glass, shadows and the logo tile use the
-    same neutral greys as the rest of Wild OS.
+    same neutral greys as the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 22:40:26 +0000
 
 wildos-settings (0.1.15) trixie; urgency=medium
 
@@ -2083,35 +2083,35 @@ wildos-settings (0.1.15) trixie; urgency=medium
     ring and the print fill as the reader takes each touch, and a touch
     that doesn't count says why without losing your place. Add another
     finger straight after, or manage and remove them later.
-  * Security key is listed, but Wild OS can't sign in with one yet, and
+  * Security key is listed, but Loomra OS can't sign in with one yet, and
     says so.
   * About lists Fluent UI System Icons, whose fingerprint the setup uses.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 23:00:00 +0000
 
 wildos-settings (0.1.14) trixie; urgency=medium
 
   * Fingerprint says plainly when the reader still holds a key from
-    Windows Hello, which Wild OS will not change, and what to do about it.
+    Windows Hello, which Loomra OS will not change, and what to do about it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:47:16 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 20:47:16 +0000
 
 wildos-settings (0.1.13) trixie; urgency=medium
 
   * Accounts > Sign-in options has Fingerprint on PCs with a reader: set
     up a finger with a few touches, add more and remove them. It says
     plainly that fingerprints stay on this PC, can't unlock the encrypted
-    disk and don't open saved passwords. A reader Wild OS can't drive yet
+    disk and don't open saved passwords. A reader Loomra OS can't drive yet
     is named as such instead of the row going missing.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 18:30:00 +0000
 
 wildos-settings (0.1.12) trixie; urgency=medium
 
   * The icons switch between light and dark with the theme. About lists
     the Fluent icon theme in its credits.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 17:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 17:40:00 +0000
 
 wildos-settings (0.1.11) trixie; urgency=medium
 
@@ -2122,11 +2122,11 @@ wildos-settings (0.1.11) trixie; urgency=medium
     power mode and Battery saver.
   * Privacy and security opens with the same plain Security card, with a
     row each for the firewall, disk encryption and security updates. The
-    usage data switch is gone: Wild OS collects nothing.
+    usage data switch is gone: Loomra OS collects nothing.
   * The firewall leaves a mark in /run once it has loaded, so Security
     can say it is on.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 17:10:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 17:10:00 +0000
 
 wildos-settings (0.1.10) trixie; urgency=medium
 
@@ -2135,7 +2135,7 @@ wildos-settings (0.1.10) trixie; urgency=medium
     Night light and quiet hours choices follow it, and the time to set by
     hand can be typed with AM or PM.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 14:31:15 +0000
 
 wildos-settings (0.1.9) trixie; urgency=medium
 
@@ -2143,7 +2143,7 @@ wildos-settings (0.1.9) trixie; urgency=medium
     copies the password Windows mode signs in with, for when Windows asks
     for it. The copy is marked as a secret, so clipboard history skips it.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 13:08:56 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 13:08:56 +0000
 
 wildos-settings (0.1.8) trixie; urgency=medium
 
@@ -2152,14 +2152,14 @@ wildos-settings (0.1.8) trixie; urgency=medium
     through a policy written by a new helper, settings-brave-spelling. It
     follows each change in Typing and is brought in step once a session.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 11:55:29 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 11:55:29 +0000
 
 wildos-settings (0.1.7) trixie; urgency=medium
 
   * Install on the taskbar's Updates icon opens Updates and installs
     what is waiting, asking for the password as usual.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 11:39:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 11 Nov 2026 11:39:31 +0000
 
 wildos-settings (0.1.6) trixie; urgency=medium
 
@@ -2168,7 +2168,7 @@ wildos-settings (0.1.6) trixie; urgency=medium
   * Opening a Settings page from the desktop menu or anywhere else while
     Settings is minimised brings the window back on that page.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 22:47:59 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 22:47:59 +0000
 
 wildos-settings (0.1.5) trixie; urgency=medium
 
@@ -2176,7 +2176,7 @@ wildos-settings (0.1.5) trixie; urgency=medium
     password looks (weak, fair or strong, and why when it is weak), scored
     with libpwquality. It is advice only and never stops a password.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:40:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 17:40:00 +0000
 
 wildos-settings (0.1.4) trixie; urgency=medium
 
@@ -2185,14 +2185,14 @@ wildos-settings (0.1.4) trixie; urgency=medium
     automatic sign-in key, and moves a wallet with another password to your
     account password.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 14:00:00 +0000
 
 wildos-settings (0.1.3) trixie; urgency=medium
 
   * Changing your password works again: it goes through wildos-wallet-keys
     instead of passwd, and a password the rules turn down says why.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 13:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 13:00:00 +0000
 
 wildos-settings (0.1.2) trixie; urgency=medium
 
@@ -2202,7 +2202,7 @@ wildos-settings (0.1.2) trixie; urgency=medium
   * Changing your password moves your saved passwords to the new password,
     so they keep opening when you sign in, and refreshes the kept key.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 12:00:00 +0000
 
 wildos-settings (0.1.1) trixie; urgency=medium
 
@@ -2212,10 +2212,10 @@ wildos-settings (0.1.1) trixie; urgency=medium
   * wildos-auto-theme puts on the solid Plasma style while stronger text on
     glass is on.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 08:10:42 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 10 Nov 2026 08:10:42 +0000
 
 wildos-settings (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 07 Nov 2026 12:00:00 +0000

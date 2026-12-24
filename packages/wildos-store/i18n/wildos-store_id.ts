@@ -170,8 +170,8 @@
             <translation>Berjalan tanpa sandbox</translation>
         </message>
         <message>
-            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Wild OS.</source>
-            <translation>%1 berjalan seperti program lain di komputer Anda, sehingga dapat membuka berkas Anda mana pun. Aplikasi ini diperbarui bersama Wild OS lainnya.</translation>
+            <source>%1 runs like any program on your computer, so it can open any of your files. It is updated along with the rest of Loomra OS.</source>
+            <translation>%1 berjalan seperti program lain di komputer Anda, sehingga dapat membuka berkas Anda mana pun. Aplikasi ini diperbarui bersama Loomra OS lainnya.</translation>
         </message>
         <message>
             <source>About</source>
@@ -202,20 +202,20 @@
             <translation>Menginstal versi sandbox, dari Flathub</translation>
         </message>
         <message>
-            <source>Installing the Wild OS version, from Debian</source>
-            <translation>Menginstal versi Wild OS, dari Debian</translation>
+            <source>Installing the Loomra OS version, from Debian</source>
+            <translation>Menginstal versi Loomra OS, dari Debian</translation>
         </message>
         <message>
-            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Wild OS.</source>
-            <translation>Biasanya rilis terbaru. Berjalan di sandbox, sehingga hanya menjangkau apa yang Anda izinkan. Diperbarui sendiri, terpisah dari Wild OS.</translation>
+            <source>Usually the newest release. It runs in a sandbox, so it only reaches what you allow. It updates on its own, separately from Loomra OS.</source>
+            <translation>Biasanya rilis terbaru. Berjalan di sandbox, sehingga hanya menjangkau apa yang Anda izinkan. Diperbarui sendiri, terpisah dari Loomra OS.</translation>
         </message>
         <message>
-            <source>Tested with Wild OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
-            <translation>Diuji dengan Wild OS dan diperbarui bersama sistem Anda lainnya. Tidak di-sandbox, sehingga dapat menjangkau semua yang dapat dijangkau akun Anda. Sering kali rilis yang lebih lama.</translation>
+            <source>Tested with Loomra OS and updated with the rest of your system. It isn't sandboxed, so it can reach everything your account can. Often an older release.</source>
+            <translation>Diuji dengan Loomra OS dan diperbarui bersama sistem Anda lainnya. Tidak di-sandbox, sehingga dapat menjangkau semua yang dapat dijangkau akun Anda. Sering kali rilis yang lebih lama.</translation>
         </message>
         <message>
-            <source>Install the Wild OS version instead</source>
-            <translation>Instal versi Wild OS</translation>
+            <source>Install the Loomra OS version instead</source>
+            <translation>Instal versi Loomra OS</translation>
         </message>
         <message>
             <source>Install the sandboxed version instead</source>
@@ -302,8 +302,8 @@
             <translation>Terpasang lebih dari sekali</translation>
         </message>
         <message>
-            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
-            <translation>%1 ada di PC ini sebagai versi Wild OS sekaligus versi Flathub. Hapus instalasi memungkinkan Anda memilih mana yang dihapus.</translation>
+            <source>%1 is on this PC as both the Loomra OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 ada di PC ini sebagai versi Loomra OS sekaligus versi Flathub. Hapus instalasi memungkinkan Anda memilih mana yang dihapus.</translation>
         </message>
         <message>
             <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
@@ -853,16 +853,16 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Lihat di Store</translation>
         </message>
         <message>
-            <source>Not from Wild OS, and not checked</source>
-            <translation>Bukan dari Wild OS, dan tidak diperiksa</translation>
+            <source>Not from Loomra OS, and not checked</source>
+            <translation>Bukan dari Loomra OS, dan tidak diperiksa</translation>
         </message>
         <message>
             <source>Not from the Store, and not checked</source>
             <translation>Bukan dari Store, dan tidak diperiksa</translation>
         </message>
         <message>
-            <source>Wild OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Wild OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
-            <translation>Wild OS tidak membuat paket ini dan tidak ada yang memeriksanya. Menginstalnya menjalankan penyiapannya sendiri dengan akses penuh ke komputer Anda, dan aplikasi yang diinstalnya dapat membuka berkas Anda mana pun. Wild OS tidak akan memperbaruinya, kecuali paket menambahkan sumber pembaruannya sendiri. Instal hanya jika Anda memercayai asalnya.</translation>
+            <source>Loomra OS didn't make this package and nothing has checked it. Installing it runs its own setup with full access to your computer, and the app it installs can open any of your files. Loomra OS won't update it, unless the package adds its own source of updates. Only install it if you trust where it came from.</source>
+            <translation>Loomra OS tidak membuat paket ini dan tidak ada yang memeriksanya. Menginstalnya menjalankan penyiapannya sendiri dengan akses penuh ke komputer Anda, dan aplikasi yang diinstalnya dapat membuka berkas Anda mana pun. Loomra OS tidak akan memperbaruinya, kecuali paket menambahkan sumber pembaruannya sendiri. Instal hanya jika Anda memercayai asalnya.</translation>
         </message>
         <message>
             <source>It downloads from %1, and its updates come from there too.</source>
@@ -893,12 +893,12 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Bagian yang dibutuhkan</translation>
         </message>
         <message>
-            <source>Also installs 1 part from Wild OS</source>
-            <translation>Juga menginstal 1 bagian dari Wild OS</translation>
+            <source>Also installs 1 part from Loomra OS</source>
+            <translation>Juga menginstal 1 bagian dari Loomra OS</translation>
         </message>
         <message>
-            <source>Also installs %1 parts from Wild OS</source>
-            <translation>Juga menginstal %1 bagian dari Wild OS</translation>
+            <source>Also installs %1 parts from Loomra OS</source>
+            <translation>Juga menginstal %1 bagian dari Loomra OS</translation>
         </message>
         <message>
             <source>Everything it needs is already here</source>
@@ -1004,8 +1004,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Tanda tangan aplikasi tidak cocok, jadi tidak ada yang diinstal. Berkas mungkin rusak atau diubah.</translation>
         </message>
         <message>
-            <source>This app needs a part Wild OS can't find on Flathub, so it can't be installed.</source>
-            <translation>Aplikasi ini memerlukan bagian yang tidak dapat ditemukan Wild OS di Flathub, sehingga tidak dapat diinstal.</translation>
+            <source>This app needs a part Loomra OS can't find on Flathub, so it can't be installed.</source>
+            <translation>Aplikasi ini memerlukan bagian yang tidak dapat ditemukan Loomra OS di Flathub, sehingga tidak dapat diinstal.</translation>
         </message>
         <message>
             <source>This file can't be read. It may be damaged or only partly downloaded.</source>
@@ -1102,8 +1102,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Berkas ini tidak dapat dibaca. Mungkin rusak atau hanya sebagian terunduh.</translation>
         </message>
         <message>
-            <source>It was probably made for Ubuntu or another system rather than Debian, which Wild OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
-            <translation>Kemungkinan dibuat untuk Ubuntu atau sistem lain, bukan Debian, yang menjadi dasar Wild OS. Cari aplikasinya di Store, atau versi Flatpak atau Debian di tempat Anda mendapatkan berkas ini.</translation>
+            <source>It was probably made for Ubuntu or another system rather than Debian, which Loomra OS is built on. Look for the app in the Store, or for a Flatpak or Debian version where you got this file.</source>
+            <translation>Kemungkinan dibuat untuk Ubuntu atau sistem lain, bukan Debian, yang menjadi dasar Loomra OS. Cari aplikasinya di Store, atau versi Flatpak atau Debian di tempat Anda mendapatkan berkas ini.</translation>
         </message>
         <message>
             <source>64-bit Intel and AMD computers</source>
@@ -1138,28 +1138,28 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>%1 dan %2</translation>
         </message>
         <message>
-            <source>It needs parts Wild OS doesn't have. %1</source>
-            <translation>Memerlukan bagian yang tidak dimiliki Wild OS. %1</translation>
+            <source>It needs parts Loomra OS doesn't have. %1</source>
+            <translation>Memerlukan bagian yang tidak dimiliki Loomra OS. %1</translation>
         </message>
         <message>
-            <source>It needs %1, which Wild OS doesn't have. %2</source>
-            <translation>Memerlukan %1, yang tidak dimiliki Wild OS. %2</translation>
+            <source>It needs %1, which Loomra OS doesn't have. %2</source>
+            <translation>Memerlukan %1, yang tidak dimiliki Loomra OS. %2</translation>
         </message>
         <message>
             <source>This package is made for another kind of computer, so it can't run on this one.</source>
             <translation>Paket ini dibuat untuk jenis komputer lain, sehingga tidak dapat berjalan di komputer ini.</translation>
         </message>
         <message>
-            <source>It would overwrite files that belong to another part of Wild OS, so it wasn't installed.</source>
-            <translation>Paket akan menimpa berkas milik bagian lain Wild OS, jadi tidak diinstal.</translation>
+            <source>It would overwrite files that belong to another part of Loomra OS, so it wasn't installed.</source>
+            <translation>Paket akan menimpa berkas milik bagian lain Loomra OS, jadi tidak diinstal.</translation>
         </message>
         <message>
             <source>The package's own setup failed, so it may be only partly installed. Its maker may have a newer version.</source>
             <translation>Penyiapan paket itu sendiri gagal, sehingga mungkin hanya sebagian terinstal. Pembuatnya mungkin memiliki versi yang lebih baru.</translation>
         </message>
         <message>
-            <source>This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.</source>
-            <translation>Berkas ini untuk bagian tempat aplikasi berjalan, bukan aplikasi. Wild OS mengambilnya sendiri saat aplikasi memerlukannya.</translation>
+            <source>This file is for a part apps run on, not an app. Loomra OS fetches those by itself when an app needs one.</source>
+            <translation>Berkas ini untuk bagian tempat aplikasi berjalan, bukan aplikasi. Loomra OS mengambilnya sendiri saat aplikasi memerlukannya.</translation>
         </message>
         <message>
             <source>The Store can install .deb, .flatpakref and .flatpak files, and this isn't one of them.</source>
@@ -1170,20 +1170,20 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Berkas ini sudah tidak ada. Mungkin telah dipindahkan atau dihapus.</translation>
         </message>
         <message>
-            <source>The part of Wild OS that installs packages isn't running. Restart the computer and try again.</source>
-            <translation>Bagian Wild OS yang menginstal paket tidak berjalan. Mulai ulang komputer dan coba lagi.</translation>
+            <source>The part of Loomra OS that installs packages isn't running. Restart the computer and try again.</source>
+            <translation>Bagian Loomra OS yang menginstal paket tidak berjalan. Mulai ulang komputer dan coba lagi.</translation>
         </message>
         <message>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Terjadi kesalahan. Coba lagi dalam beberapa menit.</translation>
         </message>
         <message>
-            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Aplikasi ini akan menggantikan bagian Wild OS yang dibutuhkan bagian lain, jadi tidak dapat diinstal. Cari aplikasinya di Store.</translation>
+            <source>It would replace a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Aplikasi ini akan menggantikan bagian Loomra OS yang dibutuhkan bagian lain, jadi tidak dapat diinstal. Cari aplikasinya di Store.</translation>
         </message>
         <message>
-            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation>Aplikasi ini akan menggantikan %1, bagian Wild OS yang dibutuhkan bagian lain, jadi tidak dapat diinstal. Cari aplikasinya di Store.</translation>
+            <source>It would replace %1, a part of Loomra OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation>Aplikasi ini akan menggantikan %1, bagian Loomra OS yang dibutuhkan bagian lain, jadi tidak dapat diinstal. Cari aplikasinya di Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
@@ -1309,8 +1309,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Berkas Anda tetap di tempatnya. Pengaturannya juga tetap, jika Anda menginstalnya lagi.</translation>
         </message>
         <message>
-            <source>Your files stay where they are. Wild OS will ask for the administrator password.</source>
-            <translation>Berkas Anda tetap di tempatnya. Wild OS akan meminta kata sandi administrator.</translation>
+            <source>Your files stay where they are. Loomra OS will ask for the administrator password.</source>
+            <translation>Berkas Anda tetap di tempatnya. Loomra OS akan meminta kata sandi administrator.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1357,16 +1357,16 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Versi Flathub, terpasang untuk semua orang di PC ini</translation>
         </message>
         <message>
-            <source>The Wild OS version</source>
-            <translation>Versi Wild OS</translation>
+            <source>The Loomra OS version</source>
+            <translation>Versi Loomra OS</translation>
         </message>
         <message>
             <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
             <translation>%1 terpasang lebih dari sekali. Pilih mana yang akan dihapus. File Anda tetap di tempatnya.</translation>
         </message>
         <message>
-            <source>Wild OS will ask for the administrator password.</source>
-            <translation>Wild OS akan meminta kata sandi administrator.</translation>
+            <source>Loomra OS will ask for the administrator password.</source>
+            <translation>Loomra OS akan meminta kata sandi administrator.</translation>
         </message>
     </context>
     <context>
@@ -1391,8 +1391,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Terjadi kesalahan. Coba lagi dalam beberapa menit.</translation>
         </message>
         <message>
-            <source>Wild OS could not reach the app servers. Check your internet connection and try again.</source>
-            <translation>Wild OS tidak dapat menjangkau server aplikasi. Periksa koneksi internet Anda dan coba lagi.</translation>
+            <source>Loomra OS could not reach the app servers. Check your internet connection and try again.</source>
+            <translation>Loomra OS tidak dapat menjangkau server aplikasi. Periksa koneksi internet Anda dan coba lagi.</translation>
         </message>
         <message>
             <source>This needs the administrator password, and it was not given.</source>
@@ -1411,16 +1411,16 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Dibatalkan.</translation>
         </message>
         <message>
-            <source>Other parts of Wild OS need this app, so it has to stay.</source>
-            <translation>Bagian lain Wild OS memerlukan aplikasi ini, jadi harus tetap ada.</translation>
+            <source>Other parts of Loomra OS need this app, so it has to stay.</source>
+            <translation>Bagian lain Loomra OS memerlukan aplikasi ini, jadi harus tetap ada.</translation>
         </message>
         <message>
-            <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
-            <translation>Aplikasi ini memerlukan bagian yang tidak dapat disediakan Wild OS saat ini. Coba lagi setelah pembaruan berikutnya.</translation>
+            <source>This app needs parts Loomra OS can't provide right now. Try again after your next update.</source>
+            <translation>Aplikasi ini memerlukan bagian yang tidak dapat disediakan Loomra OS saat ini. Coba lagi setelah pembaruan berikutnya.</translation>
         </message>
         <message>
-            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation>Menginstal aplikasi ini akan menghapus bagian Wild OS yang dibutuhkan bagian lain, jadi aplikasi tidak diinstal.</translation>
+            <source>Installing this app would remove a part of Loomra OS that other parts need, so it wasn't installed.</source>
+            <translation>Menginstal aplikasi ini akan menghapus bagian Loomra OS yang dibutuhkan bagian lain, jadi aplikasi tidak diinstal.</translation>
         </message>
     </context>
     <context>
@@ -1465,8 +1465,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Mencari %1?</translation>
         </message>
         <message>
-            <source>These free apps do the same job on Wild OS.</source>
-            <translation>Aplikasi gratis ini melakukan pekerjaan yang sama di Wild OS.</translation>
+            <source>These free apps do the same job on Loomra OS.</source>
+            <translation>Aplikasi gratis ini melakukan pekerjaan yang sama di Loomra OS.</translation>
         </message>
         <message>
             <source>Free apps that do the job</source>
@@ -1524,8 +1524,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>%1 terinstal</translation>
         </message>
         <message>
-            <source>Managed by Wild OS</source>
-            <translation>Dikelola oleh Wild OS</translation>
+            <source>Managed by Loomra OS</source>
+            <translation>Dikelola oleh Loomra OS</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1576,8 +1576,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Tambahkan Flathub Beta</translation>
         </message>
         <message>
-            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
-            <translation>Repositori paket, seperti PPA, tidak dapat ditambahkan di sini. Repositori ini dapat membuat Wild OS gagal diperbarui.</translation>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Loomra OS from updating.</source>
+            <translation>Repositori paket, seperti PPA, tidak dapat ditambahkan di sini. Repositori ini dapat membuat Loomra OS gagal diperbarui.</translation>
         </message>
         <message>
             <source>Open a source</source>
@@ -1608,8 +1608,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Kunci penandatanganannya akan dipercaya, jadi aplikasi darinya diinstal tanpa bertanya lagi.</translation>
         </message>
         <message>
-            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
-            <translation>Aplikasi dari sini tidak diperiksa oleh Wild OS. Tambahkan hanya sumber yang Anda percaya.</translation>
+            <source>Apps from here aren't checked by Loomra OS. Only add sources you trust.</source>
+            <translation>Aplikasi dari sini tidak diperiksa oleh Loomra OS. Tambahkan hanya sumber yang Anda percaya.</translation>
         </message>
         <message>
             <source>Add source</source>
@@ -1655,12 +1655,12 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Aplikasi dari pembuatnya dan komunitas, diperiksa oleh Flathub dan dijalankan di sandbox</translation>
         </message>
         <message>
-            <source>Wild OS itself, the apps we make and their updates</source>
-            <translation>Wild OS sendiri, aplikasi buatan kami, dan pembaruannya</translation>
+            <source>Loomra OS itself, the apps we make and their updates</source>
+            <translation>Loomra OS sendiri, aplikasi buatan kami, dan pembaruannya</translation>
         </message>
         <message>
-            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
-            <translation>Sistem yang menjadi dasar Wild OS, dan ribuan aplikasi yang diuji bersamanya</translation>
+            <source>The system Loomra OS is built on, and thousands of apps tested with it</source>
+            <translation>Sistem yang menjadi dasar Loomra OS, dan ribuan aplikasi yang diuji bersamanya</translation>
         </message>
         <message>
             <source>Only secure addresses can be added. They start with https://.</source>
@@ -1687,8 +1687,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>%1 tidak memakai koneksi aman, jadi tidak dapat ditambahkan.</translation>
         </message>
         <message>
-            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
-            <translation>%1 tidak menandatangani aplikasinya, jadi tidak dapat ditambahkan. Wild OS hanya menambahkan sumber yang menandatanganinya.</translation>
+            <source>%1 doesn't sign its apps, so it can't be added. Loomra OS only adds sources that do.</source>
+            <translation>%1 tidak menandatangani aplikasinya, jadi tidak dapat ditambahkan. Loomra OS hanya menambahkan sumber yang menandatanganinya.</translation>
         </message>
         <message>
             <source>%1 is already a source.</source>
@@ -1726,8 +1726,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Steam sedang diinstal.</translation>
         </message>
         <message>
-            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
-            <translation>Menginstal Steam membutuhkan Wild OS yang lebih baru. Perbarui di Pengaturan &gt; Pembaruan, lalu coba lagi.</translation>
+            <source>Installing Steam needs a newer Loomra OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Menginstal Steam membutuhkan Loomra OS yang lebih baru. Perbarui di Pengaturan &gt; Pembaruan, lalu coba lagi.</translation>
         </message>
     </context>
     <context>
@@ -2164,8 +2164,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Aplikasi diperbarui semalam saat PC Anda dicolokkan. Aplikasi yang terbuka menunggu sampai Anda menutupnya.</translation>
         </message>
         <message>
-            <source>Wild OS updates</source>
-            <translation>Pembaruan Wild OS</translation>
+            <source>Loomra OS updates</source>
+            <translation>Pembaruan Loomra OS</translation>
         </message>
         <message>
             <source>System updates live in Settings, so this list is only your apps.</source>
@@ -2183,8 +2183,8 @@ Pertahankan semua yang Anda lakukan.</translation>
     <context>
         <name>WildOSPage</name>
         <message>
-            <source>The apps we make. They come with Wild OS.</source>
-            <translation>Aplikasi buatan kami. Disertakan bersama Wild OS.</translation>
+            <source>The apps we make. They come with Loomra OS.</source>
+            <translation>Aplikasi buatan kami. Disertakan bersama Loomra OS.</translation>
         </message>
         <message>
             <source>Reinstall all</source>
@@ -2233,8 +2233,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Aplikasi Windows</translation>
         </message>
         <message>
-            <source>For the programs nothing here replaces, Wild OS can run the Windows version.</source>
-            <translation>Untuk program yang tidak tergantikan di sini, Wild OS dapat menjalankan versi Windows-nya.</translation>
+            <source>For the programs nothing here replaces, Loomra OS can run the Windows version.</source>
+            <translation>Untuk program yang tidak tergantikan di sini, Loomra OS dapat menjalankan versi Windows-nya.</translation>
         </message>
         <message>
             <source>Run a Windows program</source>
@@ -2260,8 +2260,8 @@ Pertahankan semua yang Anda lakukan.</translation>
             <translation>Perlu aplikasi Windows itu sendiri?</translation>
         </message>
         <message>
-            <source>Wild OS can run many Windows programs in a sandbox. Open the .exe file from Files and Wild OS will offer to install it.</source>
-            <translation>Wild OS dapat menjalankan banyak program Windows di sandbox. Buka berkas .exe dari Berkas dan Wild OS akan menawarkan untuk menginstalnya.</translation>
+            <source>Loomra OS can run many Windows programs in a sandbox. Open the .exe file from Files and Loomra OS will offer to install it.</source>
+            <translation>Loomra OS dapat menjalankan banyak program Windows di sandbox. Buka berkas .exe dari Berkas dan Loomra OS akan menawarkan untuk menginstalnya.</translation>
         </message>
         <message>
             <source>Windows app settings</source>

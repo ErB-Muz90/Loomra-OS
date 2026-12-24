@@ -180,8 +180,8 @@
             <translation>உங்களிடம் உள்ள Windows 11 கோப்பைப் பயன்படுத்து</translation>
         </message>
         <message>
-            <source>Wild OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
-            <translation>Wild OS ஒரு மெய்நிகர் கணினியில் இயங்குகிறது, எனவே Windows இரண்டாவது மெய்நிகர் கணினிக்குள் இயங்கி மிக மெதுவாக இருக்கும்</translation>
+            <source>Loomra OS is in a virtual machine, so Windows would run inside a second one and be very slow</source>
+            <translation>Loomra OS ஒரு மெய்நிகர் கணினியில் இயங்குகிறது, எனவே Windows இரண்டாவது மெய்நிகர் கணினிக்குள் இயங்கி மிக மெதுவாக இருக்கும்</translation>
         </message>
         <message>
             <source>Virtual machine</source>
@@ -445,8 +445,8 @@
             <translation>இந்தக் கணினியில் உள்ள Windows, Windows Home ஆகும், அதனால் அதன் பயன்பாடுகளை இங்கே காட்ட முடியாது. புதிய நகலால் முடியும்.</translation>
         </message>
         <message>
-            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation>உங்கள் பயன்பாடுகள், கோப்புகள் மற்றும் அமைப்புகள், உள்ளபடியே. Windows இயங்கும்போது அதன் இயக்ககம் Windows க்குச் சொந்தம், அது மூடப்படும்போது Wild OS க்குத் திரும்பும்.</translation>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.</source>
+            <translation>உங்கள் பயன்பாடுகள், கோப்புகள் மற்றும் அமைப்புகள், உள்ளபடியே. Windows இயங்கும்போது அதன் இயக்ககம் Windows க்குச் சொந்தம், அது மூடப்படும்போது Loomra OS க்குத் திரும்பும்.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
@@ -493,12 +493,12 @@
             <translation>வரைகலை சாதனம் இல்லாதது போல், Windows செயலியைக் கொண்டு வரைகிறது.</translation>
         </message>
         <message>
-            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation>3D மற்றும் வடிவமைப்புப் பயன்பாடுகளுக்கு வேகமானது. Windows இடம் அந்த வரைகலை சாதனம் இருக்கும்போது Wild OS அதைப் பயன்படுத்த முடியாது, மேலும் Windows வட்டில் சேமிப்பதற்குப் பதிலாக மூடப்படும்.</translation>
+            <source>Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>3D மற்றும் வடிவமைப்புப் பயன்பாடுகளுக்கு வேகமானது. Windows இடம் அந்த வரைகலை சாதனம் இருக்கும்போது Loomra OS அதைப் பயன்படுத்த முடியாது, மேலும் Windows வட்டில் சேமிப்பதற்குப் பதிலாக மூடப்படும்.</translation>
         </message>
         <message>
-            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation>Windows உள்ளமைந்த வரைகலையில் ஒரு பங்கைப் பெறுகிறது, இதனால் Wild OS க்கு ஏறக்குறைய எந்தச் செலவும் இல்லாமல் பயன்பாடுகள் மென்மையாக இயங்கும்.</translation>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.</source>
+            <translation>Windows உள்ளமைந்த வரைகலையில் ஒரு பங்கைப் பெறுகிறது, இதனால் Loomra OS க்கு ஏறக்குறைய எந்தச் செலவும் இல்லாமல் பயன்பாடுகள் மென்மையாக இயங்கும்.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
@@ -537,8 +537,8 @@
             <translation>இந்தக் கணினி இதைக் கொண்டு தொடங்குகிறது.</translation>
         </message>
         <message>
-            <source>Wild OS needs it, as this PC has no other graphics.</source>
-            <translation>இந்தக் கணினியில் வேறு வரைகலை இல்லாததால், Wild OS க்கு இது தேவை.</translation>
+            <source>Loomra OS needs it, as this PC has no other graphics.</source>
+            <translation>இந்தக் கணினியில் வேறு வரைகலை இல்லாததால், Loomra OS க்கு இது தேவை.</translation>
         </message>
         <message>
             <source>It shares its IOMMU group with other devices.</source>
@@ -553,8 +553,8 @@
             <translation>இந்தக் கணினியின் நிலைபொருள் அமைப்புகளில் IOMMU முடக்கப்பட்டுள்ளது.</translation>
         </message>
         <message>
-            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
-            <translation>இந்தத் தலைமுறை Intel வரைகலையால் ஒரு பங்கை Wild OS இலிருந்து தனியாக வைத்திருக்க முடியாது.</translation>
+            <source>This generation of Intel graphics can't keep a share apart from Loomra OS.</source>
+            <translation>இந்தத் தலைமுறை Intel வரைகலையால் ஒரு பங்கை Loomra OS இலிருந்து தனியாக வைத்திருக்க முடியாது.</translation>
         </message>
         <message>
             <source>This graphics can't be split into shares.</source>
@@ -573,8 +573,8 @@
             <translation>Intel வரைகலை அதன் புதிய இயக்கிக்கு மாறுகிறது.</translation>
         </message>
         <message>
-            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
-            <translation>Wild OS உள்ளமைந்த வரைகலையை IOMMU இல் சேர்க்கிறது.</translation>
+            <source>Loomra OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Loomra OS உள்ளமைந்த வரைகலையை IOMMU இல் சேர்க்கிறது.</translation>
         </message>
         <message>
             <source>Needs a restart. %1</source>
@@ -911,12 +911,12 @@
             <translation>இருந்தாலும் அமை</translation>
         </message>
         <message>
-            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Wild OS installed on the PC itself.</source>
-            <translation>மெய்நிகர் கணினியில் அமைப்புக்குப் பல மணிநேரம் ஆகலாம், Windows பயன்பாடுகளும் மிக மெதுவாக இயங்கும். Windows பயன்முறை கணினியிலேயே நிறுவப்பட்ட Wild OS-க்காக உருவாக்கப்பட்டது.</translation>
+            <source>In a virtual machine, setup can take hours and Windows apps are very slow. Windows mode is made for Loomra OS installed on the PC itself.</source>
+            <translation>மெய்நிகர் கணினியில் அமைப்புக்குப் பல மணிநேரம் ஆகலாம், Windows பயன்பாடுகளும் மிக மெதுவாக இயங்கும். Windows பயன்முறை கணினியிலேயே நிறுவப்பட்ட Loomra OS-க்காக உருவாக்கப்பட்டது.</translation>
         </message>
         <message>
-            <source>Windows mode is made for Wild OS installed on the PC itself, not in a virtual machine.</source>
-            <translation>Windows பயன்முறை மெய்நிகர் கணினிக்காக அல்ல, கணினியிலேயே நிறுவப்பட்ட Wild OS-க்காக உருவாக்கப்பட்டது.</translation>
+            <source>Windows mode is made for Loomra OS installed on the PC itself, not in a virtual machine.</source>
+            <translation>Windows பயன்முறை மெய்நிகர் கணினிக்காக அல்ல, கணினியிலேயே நிறுவப்பட்ட Loomra OS-க்காக உருவாக்கப்பட்டது.</translation>
         </message>
     </context>
     <context>
@@ -1133,8 +1133,8 @@
             <translation>இது வேலை செய்யும்போது தொடர்</translation>
         </message>
         <message>
-            <source>Close this window and Wild OS tells you when it's ready. Setup only uses spare capacity.</source>
-            <translation>இந்தச் சாளரத்தை மூடவும், தயாரானதும் Wild OS உங்களுக்குத் தெரிவிக்கும். அமைப்பு மீதமுள்ள திறனை மட்டுமே பயன்படுத்தும்.</translation>
+            <source>Close this window and Loomra OS tells you when it's ready. Setup only uses spare capacity.</source>
+            <translation>இந்தச் சாளரத்தை மூடவும், தயாரானதும் Loomra OS உங்களுக்குத் தெரிவிக்கும். அமைப்பு மீதமுள்ள திறனை மட்டுமே பயன்படுத்தும்.</translation>
         </message>
         <message>
             <source>Choose the Windows 11 download</source>
@@ -1312,8 +1312,8 @@
             <translation>இயக்கிகள் பதிவிறக்கம் இயக்கிகள் அல்லாத வேறொன்றாக வந்தது. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Wild OS is installing updates. Try again when they've finished.</source>
-            <translation>Wild OS புதுப்பிப்புகளை நிறுவுகிறது. அவை முடிந்ததும் மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS is installing updates. Try again when they've finished.</source>
+            <translation>Loomra OS புதுப்பிப்புகளை நிறுவுகிறது. அவை முடிந்ததும் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>An earlier software install on this PC was left half done, and Windows mode couldn't finish it. Send it with Report a problem so we can put it right.</source>
@@ -1368,8 +1368,8 @@
             <translation>தயாரிப்பு விசையைப் படிக்க முடியவில்லை. மீண்டும் தொடங்கி அதை மீண்டும் தட்டச்சு செய்யவும்.</translation>
         </message>
         <message>
-            <source>This licence is for Windows 11 Home, which can't show Windows apps on Wild OS.</source>
-            <translation>இந்த உரிமம் Windows 11 Home க்கானது, அது Wild OS இல் Windows பயன்பாடுகளைக் காட்ட முடியாது.</translation>
+            <source>This licence is for Windows 11 Home, which can't show Windows apps on Loomra OS.</source>
+            <translation>இந்த உரிமம் Windows 11 Home க்கானது, அது Loomra OS இல் Windows பயன்பாடுகளைக் காட்ட முடியாது.</translation>
         </message>
         <message>
             <source>The download stopped.</source>

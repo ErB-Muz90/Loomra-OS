@@ -44,7 +44,7 @@ const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop",
 const coreApps = ["org.wildos.files", "org.wildos.store", "org.kde.dolphin", "org.kde.discover", "systemsettings", "org.wildos.settings", "org.kde.konsole",
     "org.wildos.report", "org.wildos.guide", "org.wildos.taskmanager", "org.wildos.welcome", "org.wildos.winmode", "org.wildos.run", "org.wildos.security", "org.wildos.access"];
 
-// Wild OS's own apps, which the Store does not list: Settings removes them.
+// Loomra OS's own apps, which the Store does not list: Settings removes them.
 function isOwnApp(favoriteId) {
     const id = storageId(favoriteId);
     return id.indexOf("org.wildos.") === 0 || id === "libreoffice-writer" || id === "libreoffice-calc" || id === "libreoffice-impress";
@@ -55,9 +55,9 @@ function isCoreApp(favoriteId) {
 }
 
 // KDE settings modules as a Windows user would know them: the page title,
-// the Settings category it lives in, and the Wild OS Settings page to open.
+// the Settings category it lives in, and the Loomra OS Settings page to open.
 // Modules missing from this list are developer or Plasma internals, or have
-// no Wild OS Settings page yet (phone link, firewall and the like), and are
+// no Loomra OS Settings page yet (phone link, firewall and the like), and are
 // left out of search rather than landing on a page that does not show them.
 const settingsPages = {
     "kcm_kscreen": [QT_TR_NOOP("Display"), QT_TR_NOOP("System"), "display"],
@@ -108,7 +108,7 @@ const settingsPages = {
     "kcm_virtualkeyboard": [QT_TR_NOOP("On-screen keyboard"), QT_TR_NOOP("Accessibility"), "accessibility"],
 };
 
-// Wild OS Settings pages with no KDE module behind them, which the search
+// Loomra OS Settings pages with no KDE module behind them, which the search
 // above can never return, matched here on their own words.
 const wildosPages = [
     { page: "history", title: QT_TR_NOOP("History"), category: QT_TR_NOOP("System"),
@@ -187,7 +187,7 @@ function taskbarUrl(favoriteId) {
     return "applications:" + storageId(id) + ".desktop";
 }
 
-// Where an app runs, when that is not here on Wild OS: "windows" for the
+// Where an app runs, when that is not here on Loomra OS: "windows" for the
 // launchers Windows mode writes (wildos-winmode-<id>.desktop), else "".
 // SourceTag turns the key into its label, so a later source adds a key
 // here and a word there.
@@ -200,7 +200,7 @@ function appName(favoriteId, display) {
     return id in friendlyNames ? qsTr(friendlyNames[id]) : (display ?? "");
 }
 
-// Wild OS hides file extensions in search and recents.
+// Loomra OS hides file extensions in search and recents.
 function withoutExtension(name) {
     const text = String(name ?? "");
     const dot = text.lastIndexOf(".");

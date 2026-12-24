@@ -1,12 +1,12 @@
-Description: Wild OS slim headers: menus in a hamburger menu, no menu bar
+Description: Loomra OS slim headers: menus in a hamburger menu, no menu bar
  A KDE app's window stacks a title bar, a menu bar and a toolbar, which
- makes its header much taller than Wild OS's own apps. Here every window
+ makes its header much taller than Loomra OS's own apps. Here every window
  with a menu bar and a toolbar has a hamburger menu first on its toolbar
  (the app's own, moved there, or one KXmlGui adds) holding the
  same menus, and starts without its menu bar. Windows without a toolbar
  keep their menu bar, so no menu is ever out of reach. A menu bar shown
  or hidden by hand is remembered.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 diff -ru a/src/kmainwindow.cpp b/src/kmainwindow.cpp
@@ -28,7 +28,7 @@ diff -ru a/src/kmainwindow.cpp b/src/kmainwindow.cpp
      d->autoSaveWindowSize = oldASWS;
  }
  
-+// Wild OS: the toolbars holding the window's hamburger menu, which holds
++// Loomra OS: the toolbars holding the window's hamburger menu, which holds
 +// the same menus as the menu bar. Its actions live in the window's action
 +// collection, which is not a child object of the window.
 +static QList<QToolBar *> wildosHamburgerToolBars(KMainWindow *window)
@@ -123,7 +123,7 @@ diff -ru a/src/kmainwindow.cpp b/src/kmainwindow.cpp
  
      if (mb && !mb->isNativeMenuBar()) {
 -        if (!cg.hasDefault("MenuBar") && !mb->isHidden()) {
-+        // Wild OS: the default depends on the window (see below), so a
++        // Loomra OS: the default depends on the window (see below), so a
 +        // menu bar shown or hidden against it is written down either way.
 +        const bool hiddenByDefault = wildosHasHamburger(this);
 +        const bool hidden = mb->isHidden() || mb->property(wildosFallbackProperty).toBool();
@@ -140,7 +140,7 @@ diff -ru a/src/kmainwindow.cpp b/src/kmainwindow.cpp
      QMenuBar *mb = internalMenuBar(this);
      if (mb && !mb->isNativeMenuBar()) {
 -        QString entry = cg.readEntry("MenuBar", "Enabled");
-+        // Wild OS: a window with a hamburger menu starts without its menu
++        // Loomra OS: a window with a hamburger menu starts without its menu
 +        // bar, so every app has one slim header; the hamburger holds the
 +        // same menus and can bring the bar back. Windows without one keep
 +        // their menu bar, or their menus would be out of reach.
@@ -153,7 +153,7 @@ diff -ru a/src/kmainwindow.cpp b/src/kmainwindow.cpp
      d->settingsDirty = false;
      d->letDirtySettings = oldLetDirtySettings;
 +
-+    // Wild OS: the menus must always be reachable. With the menu bar hidden
++    // Loomra OS: the menus must always be reachable. With the menu bar hidden
 +    // and no hamburger menu on a toolbar that shows (its toolbar was hidden,
 +    // say), the menu bar comes back, and follows that toolbar from then on.
 +    if (mb && !mb->isNativeMenuBar()) {
@@ -188,7 +188,7 @@ diff -ru a/src/kxmlguiwindow.cpp b/src/kxmlguiwindow.cpp
      }
  }
  
-+// Wild OS: every window with a menu bar and a toolbar gets a hamburger menu
++// Loomra OS: every window with a menu bar and a toolbar gets a hamburger menu
 +// first on its toolbar, holding the same menus, so the menu bar can stay
 +// hidden and the header is one row (see KMainWindow::applyMainWindowSettings).
 +// An app's own hamburger menu is used as it is. Called after every rebuild

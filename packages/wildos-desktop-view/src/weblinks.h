@@ -242,7 +242,7 @@ inline QByteArray desktopEntry(const Link &link, const QString &icon = QStringLi
 }
 
 // The site's own icon, fetched once the shortcut is there. It is kept with
-// Wild OS's data, not in the cache, so clearing the cache does not blank the
+// Loomra OS's data, not in the cache, so clearing the cache does not blank the
 // shortcut, and a shortcut the user has changed since is left alone.
 inline void fetchIcon(const Link &link, const QString &file)
 {

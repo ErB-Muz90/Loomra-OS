@@ -5,7 +5,7 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Link a device (Pair-Desktop.dc): first how to start it on the phone, and
-// the Wild OS PCs nearby that have Link a device open too, then the six
+// the Loomra OS PCs nearby that have Link a device open too, then the six
 // digit code both screens show, compared by the person before either side
 // trusts the other. The phone finds this computer over Bluetooth and
 // connects over the local network, or over a USB cable; a PC picked from
@@ -176,7 +176,7 @@ T.Dialog {
             UI.Label {
                 Layout.fillWidth: true
                 visible: PhoneLink.nearby.length === 0
-                text: qsTr("On another Wild OS PC on this network, open Settings > Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.")
+                text: qsTr("On another Loomra OS PC on this network, open Settings > Linked devices and choose Link a device. It shows up here. Both PCs need the network marked Home.")
                 color: UI.Style.inkMuted
                 wrapMode: Text.Wrap
                 elide: Text.ElideNone

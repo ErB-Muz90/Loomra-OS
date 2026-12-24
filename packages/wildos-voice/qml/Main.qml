@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Voice
 import WildOS.UI as UI
 
-// Wild OS Voice (AppVoice.dc): the title bar, the list of recordings on the
+// Loomra OS Voice (AppVoice.dc): the title bar, the list of recordings on the
 // left and the recording, player or Record button on the right.
 UI.AppWindow {
     id: window

@@ -92,7 +92,7 @@ ProtectPage {
                 }
 
                 Repeater {
-                    model: [qsTr("Lock screen, password and fingerprint sign-in"), qsTr("Panic key, firewall and everything else in Wild OS")]
+                    model: [qsTr("Lock screen, password and fingerprint sign-in"), qsTr("Panic key, firewall and everything else in Loomra OS")]
                         .concat(page.canDecrypt ? [qsTr("Starts straight to the desktop, no disk password")] : [])
 
                     RowLayout {

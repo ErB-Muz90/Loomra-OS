@@ -10,7 +10,7 @@ Description: Write and Tables on scaled screens
  From 150 % the sidebar's strip is at least 40 px scaled, since it was
  measured before its icons arrived at the scaled size and cut them in
  half, and a narrower width saved earlier is widened to it.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 --- a/sc/source/ui/app/inputwin.cxx
 +++ b/sc/source/ui/app/inputwin.cxx
@@ -57,7 +57,7 @@ Forwarded: not-needed
      const sal_Int32 nWidth(mpParentWindow->GetSizePixel().Width());
      const sal_Int32 nHeight(mpParentWindow->GetSizePixel().Height());
  
-+    // Wild OS: a width saved before the strip grew for a scaled screen would
++    // Loomra OS: a width saved before the strip grew for a scaled screen would
 +    // cut its icons in half; the strip is never narrower than its icons.
 +    if (nWidth > 0 && nWidth < nTabBarDefaultWidth && mpParentWindow->GetDPIScaleFactor() >= 1.5f
 +        && !mpParentWindow->IsFloatingMode())
@@ -75,7 +75,7 @@ Forwarded: not-needed
      UpdateMenus();
  
      gDefaultWidth = m_xContainer->get_preferred_size().Width();
-+    // Wild OS: measured before the deck icons arrive at a scaled screen's
++    // Loomra OS: measured before the deck icons arrive at a scaled screen's
 +    // size, the strip came out too narrow at 250 % and cut the icons in
 +    // half; on a screen scaled 150 % or more it is at least the boards' 40 px, scaled.
 +    if (GetDPIScaleFactor() >= 1.5f)
@@ -126,7 +126,7 @@ Forwarded: not-needed
      return _rStyle.GetTabTextColor();
  }
  
-+// Wild OS: the ribbon's sizes are the boards' pixels at 100 %; on a scaled
++// Loomra OS: the ribbon's sizes are the boards' pixels at 100 %; on a scaled
 +// screen (a 4K laptop at 250 %) they grow with everything else.
 +static tools::Long lcl_wpx(const vcl::Window* pWindow, double fPixels)
 +{
@@ -330,7 +330,7 @@ Forwarded: not-needed
              if (!aCommand.isEmpty() && m_xFrame.is())
              {
 -                pToolBox->InsertItem(aCommand, m_xFrame, nBits, extractSizeRequest(rMap));
-+                // Wild OS: a .ui gives an item's width (the font name box) in
++                // Loomra OS: a .ui gives an item's width (the font name box) in
 +                // pixels at 100 %, so it grows with a scaled screen like the
 +                // rest of the toolbox.
 +                Size aRequest(extractSizeRequest(rMap));

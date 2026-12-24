@@ -530,8 +530,8 @@
             <translation>Hely</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>A Wild OS nem találja a következőt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>A Loomra OS nem találja a következőt: „%1”. Ellenőrizze a helyesírást, és próbálja újra.</translation>
         </message>
     </context>
     <context>

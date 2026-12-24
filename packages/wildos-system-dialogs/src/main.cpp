@@ -89,7 +89,7 @@ private:
 };
 }
 
-// One program for every Wild OS system dialog:
+// One program for every Loomra OS system dialog:
 //
 //   wildos-dialogs --session        the session service (systemd user unit):
 //                                   permission prompts, Ctrl+Alt+Del kept
@@ -111,12 +111,12 @@ int main(int argc, char *argv[])
     QGuiApplication app(argc, argv);
     app.setApplicationName(QStringLiteral("wildos-dialogs"));
     app.setOrganizationDomain(QStringLiteral("wildos.io"));
-    app.setApplicationDisplayName(QStringLiteral("Wild OS"));
+    app.setApplicationDisplayName(QStringLiteral("Loomra OS"));
     app.setApplicationVersion(QStringLiteral(WILDOS_DIALOGS_VERSION));
     app.setQuitOnLastWindowClosed(false);
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS system dialogs"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS system dialogs"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addPositionalArgument(QStringLiteral("mode"), QStringLiteral("security, restart, windows-mode or not-responding"));

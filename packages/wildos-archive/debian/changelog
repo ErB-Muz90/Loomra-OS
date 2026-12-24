@@ -3,19 +3,19 @@ wildos-archive (0.1.14) trixie; urgency=medium
   * Times follow the regional format chosen in Settings as it is now,
     not the one the session started with.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
 wildos-archive (0.1.13) trixie; urgency=medium
 
   * Extract here puts Keep both first and Cancel last, as Windows does.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 04 Dec 2026 18:00:00 +0000
 
 wildos-archive (0.1.12) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 03 Dec 2026 19:44:32 +0000
 
 wildos-archive (0.1.11) trixie; urgency=medium
 
@@ -26,20 +26,20 @@ wildos-archive (0.1.11) trixie; urgency=medium
   * Its description in the Store no longer ends with a privacy promise; the
     Store's Tracking list covers that.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 01 Dec 2026 13:28:07 +0000
 
 wildos-archive (0.1.10) trixie; urgency=medium
 
   * No longer crashes when closed while a dialog is still open.
 
- -- Wild OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Tue, 24 Nov 2026 20:52:49 +0000
 
 wildos-archive (0.1.9) trixie; urgency=medium
 
   * Moving the pointer along a list or menu lights one row at a time; the
     row it leaves clears at once instead of fading out beside the next.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 23 Nov 2026 15:52:08 +0000
 
 wildos-archive (0.1.8) trixie; urgency=medium
 
@@ -47,7 +47,7 @@ wildos-archive (0.1.8) trixie; urgency=medium
     Filipino, Finnish, Latvian, Lithuanian, Malay, Marathi, Norwegian,
     Serbian, Slovak, Slovenian, Tamil, Telugu and Thai.
 
- -- Wild OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Fri, 20 Nov 2026 02:00:00 +0000
 
 wildos-archive (0.1.7) trixie; urgency=medium
 
@@ -55,7 +55,7 @@ wildos-archive (0.1.7) trixie; urgency=medium
     Hindi, Hungarian, Indonesian, Japanese, Korean, Brazilian Portuguese,
     Romanian, Russian, Swedish, Turkish, Ukrainian and Vietnamese.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 20:00:00 +0000
 
 wildos-archive (0.1.6) trixie; urgency=medium
 
@@ -63,27 +63,27 @@ wildos-archive (0.1.6) trixie; urgency=medium
     the display language chosen in Settings > Time and language applies
     to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 19 Nov 2026 14:00:00 +0000
 
 wildos-archive (0.1.5) trixie; urgency=medium
 
   * The eye button on password boxes shows the password again.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 21:15:00 +0000
 
 wildos-archive (0.1.4) trixie; urgency=medium
 
   * Translatable, and in French: the display language chosen in
     Settings > Time and language now applies to this app.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 15 Nov 2026 00:15:00 +0000
 
 wildos-archive (0.1.3) trixie; urgency=medium
 
   * The search box has the right-click menu with Cut, Copy, Paste and
     Select all. The Menu key and Shift+F10 open it too.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 14 Nov 2026 08:54:22 +0000
 
 wildos-archive (0.1.2) trixie; urgency=medium
 
@@ -97,9 +97,9 @@ wildos-archive (0.1.2) trixie; urgency=medium
     every other archive: nothing lands outside the folder you chose.
   * RAR files protected with the older RAR 4 encryption say so plainly.
     No free tool can unlock them yet.
-  * The icon ink in light mode is the warm grey of the rest of Wild OS.
+  * The icon ink in light mode is the warm grey of the rest of Loomra OS.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 11:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 11:00:00 +0000
 
 wildos-archive (0.1.1) trixie; urgency=medium
 
@@ -108,10 +108,10 @@ wildos-archive (0.1.1) trixie; urgency=medium
   * The Extract here progress window opens at its full size instead of
     as a thin strip.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:16:49 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 08:16:49 +0000
 
 wildos-archive (0.1.0) trixie; urgency=medium
 
   * Initial release.
 
- -- Wild OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Thu, 12 Nov 2026 01:00:00 +0000

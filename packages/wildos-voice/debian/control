@@ -1,7 +1,7 @@
 Source: wildos-voice
 Section: sound
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -36,7 +36,7 @@ Depends:
  qml6-module-qtqml-workerscript,
  qt6-svg-plugins,
  ca-certificates,
-Description: Wild OS Voice
+Description: Loomra OS Voice
  Voice records from the microphone to Opus files in the Recordings folder,
  with pause, markers to jump back to, and a live waveform. Transcripts
  are made on the PC with whisper.cpp (built in): turning them on

@@ -25,7 +25,7 @@ bool OpusWriter::open(const QString &path, int rate, const QString &title, QStri
     OpusEncCallbacks callbacks{&OpusWriter::writePage, &OpusWriter::closeFile};
     OggOpusComments *comments = ope_comments_create();
     ope_comments_add(comments, "TITLE", title.toUtf8().constData());
-    ope_comments_add(comments, "ENCODER", "Wild OS Voice");
+    ope_comments_add(comments, "ENCODER", "Loomra OS Voice");
     int status = OPE_OK;
     m_encoder = ope_encoder_create_callbacks(&callbacks, this, comments, rate, 1, 0, &status);
     ope_comments_destroy(comments);

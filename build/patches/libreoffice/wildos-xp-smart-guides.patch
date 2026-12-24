@@ -9,7 +9,7 @@ Description: Smart guides while moving objects, as in PowerPoint
  that lines up, across the selection and everything it lines up with. The
  lines are drawn with the drag's own overlay and go when it ends.
  Not in Writer, which positions its objects in its own way.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/svx/source/svdraw/svddrgmt.cxx
@@ -35,7 +35,7 @@ Forwarded: not-needed
  
 +namespace
 +{
-+// Wild OS: smart guides, as in PowerPoint. While objects are dragged, an edge
++// Loomra OS: smart guides, as in PowerPoint. While objects are dragged, an edge
 +// or the middle of the selection that comes within a few pixels of another
 +// object's edge or middle, or of the middle or an edge of the slide, snaps to
 +// it and an accent line shows what it lines up with. The lines are kept per

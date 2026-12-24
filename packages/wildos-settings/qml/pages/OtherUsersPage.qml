@@ -128,7 +128,7 @@ PageScroll {
     UI.Label {
         Layout.fillWidth: true
         visible: !Users.me.admin
-        text: qsTr("You are a standard user, so Wild OS will ask for an administrator's password before changing other accounts.")
+        text: qsTr("You are a standard user, so Loomra OS will ask for an administrator's password before changing other accounts.")
         color: UI.Style.inkMuted
         wrapMode: Text.Wrap
         elide: Text.ElideNone

@@ -2,14 +2,14 @@
 
 Lockdown and "sleep that turns cold" both end here. While the disk is
 still open this copies the start-up image (which already holds
-cryptsetup, the YubiKey and TPM token plugins, Plymouth and the Wild OS
+cryptsetup, the YubiKey and TPM token plugins, Plymouth and the Loomra OS
 start-up screen) into memory, moves the screen away from the desktop and
 freezes everything signed in. cold-resume.sh then runs from that copy:
 it suspends the disk, which wipes its key, sleeps, and on waking asks
 for a way back through the start-up screen.
 
 Debian's cryptsetup-suspend does the same with initramfs-tools, which
-Wild OS doesn't use; this is the dracut equivalent.
+Loomra OS doesn't use; this is the dracut equivalent.
 """
 
 from __future__ import annotations

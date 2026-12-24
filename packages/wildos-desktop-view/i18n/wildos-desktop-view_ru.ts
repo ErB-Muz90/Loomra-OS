@@ -115,8 +115,8 @@
             <translation>Запустить %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Этот ярлык запускает программу, которая не входила в состав Wild OS или Store. Запускайте её, только если знаете, откуда она.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Этот ярлык запускает программу, которая не входила в состав Loomra OS или Store. Запускайте её, только если знаете, откуда она.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 создано для другого типа процессора, поэтому не может работать на этом компьютере. Скачайте версию с пометкой x86_64 или amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Эта программа не входила в состав Wild OS или Store, и никто её не проверял. Она может открывать и изменять любые ваши файлы. Запускайте её, только если доверяете источнику.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Эта программа не входила в состав Loomra OS или Store, и никто её не проверял. Она может открывать и изменять любые ваши файлы. Запускайте её, только если доверяете источнику.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>создать папку</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS не удалось это открыть.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS не удалось это открыть.</translation>
         </message>
     </context>
     <context>
@@ -625,12 +625,12 @@
             <translation>Введите, куда должен вести ярлык.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS не находит «%1». Проверьте написание и повторите попытку.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS не находит «%1». Проверьте написание и повторите попытку.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS не знает такого места. Введите папку или файл, например ~/Documents, или веб-адрес.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS не знает такого места. Введите папку или файл, например ~/Documents, или веб-адрес.</translation>
         </message>
         <message>
             <source>make a file</source>

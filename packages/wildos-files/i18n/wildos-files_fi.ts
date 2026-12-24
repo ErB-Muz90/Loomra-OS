@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ei löydä kohdetta ”%1”. Tarkista oikeinkirjoitus ja yritä uudelleen.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ei löydä kohdetta ”%1”. Tarkista oikeinkirjoitus ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Asemaa ei ole enää liitetty.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Tiedostot alustaa vain irrotettavia asemia, ei koskaan sitä, jolta Wild OS toimii.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Tiedostot alustaa vain irrotettavia asemia, ei koskaan sitä, jolta Loomra OS toimii.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Levykuvaa ei voitu avata. Tarkista, että sinulla on lukuoikeus siihen, ja yritä uudelleen.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Levykuvaa ei voitu avata. Se voi olla vioittunut tai levykuvatyyppiä, jota Wild OS ei osaa lukea.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Levykuvaa ei voitu avata. Se voi olla vioittunut tai levykuvatyyppiä, jota Loomra OS ei osaa lukea.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>Laitteessa %1 ei ole jaettua kansiota nimeltä %2. Tarkista nimi ja yritä uudelleen.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 jakaa tiedostoja vain SMB1:n kautta, joka on vanha eikä enää turvallinen tapa, joten Wild OS ei käytä sitä. Ota SMB2 tai SMB3 käyttöön laitteen asetuksista ja yritä uudelleen.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 jakaa tiedostoja vain SMB1:n kautta, joka on vanha eikä enää turvallinen tapa, joten Loomra OS ei käytä sitä. Ota SMB2 tai SMB3 käyttöön laitteen asetuksista ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Suoritetaanko %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Tämä pikakuvake käynnistää ohjelman, joka ei tullut Wild OS:n tai Storen mukana. Suorita se vain, jos tiedät, mistä se on peräisin.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Tämä pikakuvake käynnistää ohjelman, joka ei tullut Loomra OS:n tai Storen mukana. Suorita se vain, jos tiedät, mistä se on peräisin.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Kohdetta ei enää ole. Se on voitu siirtää tai poistaa.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS ei voinut %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS ei voinut %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 on tehty toisenlaiselle suorittimelle, joten se ei toimi tässä tietokoneessa. Lataa sen sijaan x86_64- tai amd64-merkitty versio.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Tämä on ohjelma, joka ei tullut Wild OS:n tai Storen mukana, eikä sitä ole tarkistettu. Se voi avata ja muuttaa mitä tahansa tiedostojasi. Suorita se vain, jos luotat sen alkuperään.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Tämä on ohjelma, joka ei tullut Loomra OS:n tai Storen mukana, eikä sitä ole tarkistettu. Se voi avata ja muuttaa mitä tahansa tiedostojasi. Suorita se vain, jos luotat sen alkuperään.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Poistetut kohteet eivät ole enää roskakorissa, joten niitä ei voi palauttaa.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ei voinut avata tätä.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ei voinut avata tätä.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Kirjoita, mihin pikakuvakkeen pitäisi osoittaa.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ei löydä kohdetta ”%1”. Tarkista oikeinkirjoitus ja yritä uudelleen.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ei löydä kohdetta ”%1”. Tarkista oikeinkirjoitus ja yritä uudelleen.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Wild OS ei tunne tätä sijaintia. Kirjoita kansio tai tiedosto, esimerkiksi ~/Documents, tai verkko-osoite.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Loomra OS ei tunne tätä sijaintia. Kirjoita kansio tai tiedosto, esimerkiksi ~/Documents, tai verkko-osoite.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Avataanko turvalaatikossa?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 eristettynä tiedostoistasi ja verkosta, ilman ääntä tai kameraa. Kaikki, minkä se tallentaa, katoaa sen sulkeutuessa. Tämä estää suurimman osan haitoista, mutta Wild OS:ää vastaan tehty ohjelma voisi silti päästä ulos.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 eristettynä tiedostoistasi ja verkosta, ilman ääntä tai kameraa. Kaikki, minkä se tallentaa, katoaa sen sulkeutuessa. Tämä estää suurimman osan haitoista, mutta Loomra OS:ää vastaan tehty ohjelma voisi silti päästä ulos.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>Tiedostot</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Tiedostot alustaa vain irrotettavia asemia, kuten USB-tikkuja ja SD-kortteja, ei koskaan sitä asemaa, jolta Wild OS toimii.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Tiedostot alustaa vain irrotettavia asemia, kuten USB-tikkuja ja SD-kortteja, ei koskaan sitä asemaa, jolta Loomra OS toimii.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>Alustetaanko tämä %1?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Tällä laitteella (%1) ei ole mitään, minkä Wild OS voi lukea, joten se on alustettava ennen käyttöä. Alustus tyhjentää kaiken sen sisällön.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Tällä laitteella (%1) ei ole mitään, minkä Loomra OS voi lukea, joten se on alustettava ennen käyttöä. Alustus tyhjentää kaiken sen sisällön.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>Tämä kansio on asemalla, jonka voi irrottaa. Kuka tahansa, joka liittää sen toiseen tietokoneeseen, voi avata nämä tiedostot.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Nämä kansiot kuuluvat Wild OS:lle. Voit katsella niitä, mutta vain järjestelmänvalvoja voi muuttaa niitä.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Nämä kansiot kuuluvat Loomra OS:lle. Voit katsella niitä, mutta vain järjestelmänvalvoja voi muuttaa niitä.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>Tämä on tiedosto, ei kansio.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS ei voinut avata tätä kansiota.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS ei voinut avata tätä kansiota.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Järjestelmänvalvoja</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Avasit tämän kansion järjestelmänvalvojana. Kaikki täällä tekemäsi muutokset muuttavat itse Wild OS:ää, joten ole varovainen.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Avasit tämän kansion järjestelmänvalvojana. Kaikki täällä tekemäsi muutokset muuttavat itse Loomra OS:ää, joten ole varovainen.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>Lähetä lähellä olevaan tietokoneeseen</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Tämän verkon Wild OS -tietokoneet, joita ei ole linkitetty tähän. Toinen tietokone kysyy ennen kuin mitään saapuu.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Tämän verkon Loomra OS -tietokoneet, joita ei ole linkitetty tähän. Toinen tietokone kysyy ennen kuin mitään saapuu.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Etsitään lähellä olevia tietokoneita. Niissä on oltava Wild OS, ja tämän verkon on oltava merkitty Yksityiseksi molemmissa.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Etsitään lähellä olevia tietokoneita. Niissä on oltava Loomra OS, ja tämän verkon on oltava merkitty Yksityiseksi molemmissa.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>Tämä digitaalinen allekirjoitus on kunnossa.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Tämä digitaalinen allekirjoitus ei ole kelvollinen. Tiedostoa on ehkä muutettu allekirjoittamisen jälkeen, tai Wild OS ei luota allekirjoittajaan.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Tämä digitaalinen allekirjoitus ei ole kelvollinen. Tiedostoa on ehkä muutettu allekirjoittamisen jälkeen, tai Loomra OS ei luota allekirjoittajaan.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>Allekirjoitusaika</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Tarkistettu Wild OS:n luotettuja varmenteiden myöntäjiä vasten ilman verkkoyhteyttä, joten myöhemmin peruttua varmennetta ei havaita.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Tarkistettu Loomra OS:n luotettuja varmenteiden myöntäjiä vasten ilman verkkoyhteyttä, joten myöhemmin peruttua varmennetta ei havaita.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>Kohteeseen</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS ei voinut luoda kohdetta %1 tänne. Tarkista, että tilaa on ja että voit tallentaa tähän kansioon.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS ei voinut luoda kohdetta %1 tänne. Tarkista, että tilaa on ja että voit tallentaa tähän kansioon.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

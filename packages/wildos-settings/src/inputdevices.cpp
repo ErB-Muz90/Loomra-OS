@@ -153,7 +153,7 @@ void InputDevices::setLeftHanded(bool on)
 {
     // KWin gives these defaults to any pointer or touchpad without a
     // setting of its own, when it starts and when one is plugged in. A
-    // touchpad reads the Touchpad group, since Wild OS ships one.
+    // touchpad reads the Touchpad group, since Loomra OS ships one.
     KSharedConfigPtr config = freshConfig(QStringLiteral("kcminputrc"));
     KConfigGroup libinput = config->group(QStringLiteral("Libinput"));
     KConfigGroup defaults = libinput.group(QStringLiteral("Defaults"));

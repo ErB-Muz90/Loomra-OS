@@ -451,7 +451,7 @@ QString Report::readEvent(const QString &path)
     Q_EMIT whenChanged();
     Q_EMIT itemsChanged();
 
-    // The part of Wild OS the event is about, so the logs gathered are its.
+    // The part of Loomra OS the event is about, so the logs gathered are its.
     const QString kind = o.value(QStringLiteral("kind")).toString();
     const QString program = o.value(QStringLiteral("program")).toString();
     if (!program.isEmpty()) {
@@ -866,7 +866,7 @@ QString Report::describe() const
     const auto [since, until] = window();
     QStringList lines;
     lines << QStringLiteral("# Problem report") << QString();
-    lines << QStringLiteral("Part of Wild OS: %1").arg(partName());
+    lines << QStringLiteral("Part of Loomra OS: %1").arg(partName());
     if (m_crashTime.isValid()) {
         lines << QStringLiteral("Closed unexpectedly at: %1").arg(m_crashTime.toString(QStringLiteral("d MMMM yyyy, HH:mm:ss")));
     }
@@ -1010,8 +1010,8 @@ QVariantList Report::items() const
     }
     const QString v = SysInfo::version();
     add(QStringLiteral("about"), tr("About this PC"),
-        v.isEmpty() ? tr("Wild OS version, the PC's model, graphics and memory")
-                    : tr("Wild OS %1, the PC's model, graphics and memory").arg(v),
+        v.isEmpty() ? tr("Loomra OS version, the PC's model, graphics and memory")
+                    : tr("Loomra OS %1, the PC's model, graphics and memory").arg(v),
         QStringLiteral("cpu"));
     if (!waiting && !m_raw.crash.isEmpty()) {
         const QString app = m_crashApp.isEmpty() ? Parts::shownName(Parts::byId(m_part)) : m_crashApp;
@@ -1223,7 +1223,7 @@ QByteArray Report::zip(const QList<Section> &sections, const QStringList &shots,
                     files << QStringLiteral("- ") + other.file;
                 }
             }
-            text += QStringLiteral("\n\n## In this report\n\n%1\n\nWritten with Report a problem in Wild OS. Personal details were replaced "
+            text += QStringLiteral("\n\n## In this report\n\n%1\n\nWritten with Report a problem in Loomra OS. Personal details were replaced "
                                    "with placeholders such as [user] and [wifi-1] before anyone saw the report: %2 in all.\n")
                         .arg(files.join(QLatin1Char('\n')))
                         .arg(total);
@@ -1671,7 +1671,7 @@ QString Report::issueBody(const QString &zipName, int budget) const
     }
     const auto [since, until] = window();
     lines << words << QString() << QStringLiteral("| | |") << QStringLiteral("|---|---|");
-    lines << QStringLiteral("| Part of Wild OS | %1 |").arg(partName());
+    lines << QStringLiteral("| Part of Loomra OS | %1 |").arg(partName());
     lines << QStringLiteral("| When | %1 |").arg(m_crashTime.isValid() ? m_crashTime.toString(QStringLiteral("d MMMM yyyy, HH:mm"))
                                                   : m_eventTime.isValid() ? m_eventTime.toString(QStringLiteral("d MMMM yyyy, HH:mm"))
                                                                         : QStringLiteral("%1 to %2").arg(since.toString(QStringLiteral("d MMMM yyyy, HH:mm")),
@@ -1680,7 +1680,7 @@ QString Report::issueBody(const QString &zipName, int budget) const
         lines << QStringLiteral("| Happens | %1 |").arg(repeatText());
     }
     const QString v = SysInfo::version();
-    lines << QStringLiteral("| Wild OS | %1, %2 |").arg(v.isEmpty() ? QStringLiteral("unknown") : v, SysInfo::channel());
+    lines << QStringLiteral("| Loomra OS | %1, %2 |").arg(v.isEmpty() ? QStringLiteral("unknown") : v, SysInfo::channel());
     const Section *about = section(QStringLiteral("about"));
     if (about && about->included && !SysInfo::model().isEmpty()) {
         lines << QStringLiteral("| PC | %1 |").arg(SysInfo::model());
@@ -1840,7 +1840,7 @@ void Report::watchOnce()
         m_net = new QNetworkAccessManager(this);
     }
     QNetworkRequest request(QUrl(QStringLiteral("https://api.github.com/repos/wildorigins/wildos/issues?state=all&sort=created&direction=desc&per_page=30")));
-    request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Wild OS Report a problem"));
+    request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Loomra OS Report a problem"));
     request.setRawHeader("Accept", "application/vnd.github+json");
     request.setRawHeader("X-GitHub-Api-Version", "2022-11-28");
     if (!m_watchTag.isEmpty()) {
@@ -1893,7 +1893,7 @@ void Report::checkAttached()
     const int serial = m_handoffSerial;
     const auto ask = [this](const QString &path, const QByteArray &tag) {
         QNetworkRequest request(QUrl(QStringLiteral("https://api.github.com/repos/wildorigins/wildos/issues/%1%2").arg(m_postedNumber).arg(path)));
-        request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Wild OS Report a problem"));
+        request.setHeader(QNetworkRequest::UserAgentHeader, QByteArrayLiteral("Loomra OS Report a problem"));
         request.setRawHeader("Accept", "application/vnd.github+json");
         request.setRawHeader("X-GitHub-Api-Version", "2022-11-28");
         if (!tag.isEmpty()) {

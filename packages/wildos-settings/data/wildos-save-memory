@@ -1,7 +1,7 @@
 #!/bin/sh
 # Settings > Power > Memory, Save memory: compresses memory the person's
 # programs haven't touched for a while into zram, the compressed swap in
-# RAM that every Wild OS install has. Run every few minutes by
+# RAM that every Loomra OS install has. Run every few minutes by
 # wildos-save-memory.timer while the option is on; each run is one pass.
 #
 # Only anonymous memory is taken (swappiness=max): it lands in zram at about

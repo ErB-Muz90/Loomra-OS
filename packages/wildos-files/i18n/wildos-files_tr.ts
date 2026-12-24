@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS “%1” öğesini bulamıyor. Yazımı denetleyip yeniden deneyin.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS “%1” öğesini bulamıyor. Yazımı denetleyip yeniden deneyin.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Sürücü artık takılı değil.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Dosyalar yalnızca çıkarılabilir sürücüleri biçimlendirir, Wild OS'un çalıştığı sürücüyü asla.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Dosyalar yalnızca çıkarılabilir sürücüleri biçimlendirir, Loomra OS'un çalıştığı sürücüyü asla.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Bu disk görüntüsü açılamadı. Okuyabildiğinizden emin olun ve tekrar deneyin.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Bu disk görüntüsü açılamadı. Hasarlı olabilir ya da Wild OS'un okuyabildiği bir disk görüntüsü türü olmayabilir.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Bu disk görüntüsü açılamadı. Hasarlı olabilir ya da Loomra OS'un okuyabildiği bir disk görüntüsü türü olmayabilir.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 üzerinde %2 adlı paylaşılan klasör yok. Adı kontrol edip yeniden deneyin.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 dosyaları yalnızca SMB1 üzerinden paylaşıyor. Bu eski yöntem artık güvenli olmadığından Wild OS onu kullanmaz. Cihazın ayarlarında SMB2 veya SMB3'ü açıp yeniden deneyin.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 dosyaları yalnızca SMB1 üzerinden paylaşıyor. Bu eski yöntem artık güvenli olmadığından Loomra OS onu kullanmaz. Cihazın ayarlarında SMB2 veya SMB3'ü açıp yeniden deneyin.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>%1 çalıştırılsın mı?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Bu kısayol bir program başlatır ve Wild OS ya da Store ile gelmedi. Yalnızca nereden geldiğini biliyorsanız çalıştırın.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Bu kısayol bir program başlatır ve Loomra OS ya da Store ile gelmedi. Yalnızca nereden geldiğini biliyorsanız çalıştırın.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Öğe artık orada değil. Taşınmış ya da silinmiş olabilir.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS %1 için gereken işlemi yapamadı.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS %1 için gereken işlemi yapamadı.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 farklı bir işlemci türü için yapılmış, bu yüzden bu bilgisayarda çalışamaz. Bunun yerine x86_64 veya amd64 olarak işaretlenmiş sürümü indirin.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Bu, Wild OS ya da Store ile gelmeyen bir program ve hiçbir şey onu denetlemedi. Dosyalarınızın herhangi birini açıp değiştirebilir. Yalnızca nereden geldiğine güveniyorsanız çalıştırın.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Bu, Loomra OS ya da Store ile gelmeyen bir program ve hiçbir şey onu denetlemedi. Dosyalarınızın herhangi birini açıp değiştirebilir. Yalnızca nereden geldiğine güveniyorsanız çalıştırın.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Silinen öğeler artık Geri Dönüşüm Kutusu'nda değil, bu yüzden geri konamaz.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS bunu açamadı.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS bunu açamadı.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Kısayolun nereye gideceğini yazın.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS “%1” öğesini bulamıyor. Yazımı denetleyip yeniden deneyin.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS “%1” öğesini bulamıyor. Yazımı denetleyip yeniden deneyin.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Bu, Wild OS'un tanıdığı bir yer değil. ~/Documents gibi bir klasör ya da dosya veya bir web adresi yazın.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Bu, Loomra OS'un tanıdığı bir yer değil. ~/Documents gibi bir klasör ya da dosya veya bir web adresi yazın.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Güvenli kutuda açılsın mı?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 dosyalarınızdan ve ağdan ayrılmıştır, ses ya da kamera yoktur. Kaydettiği her şey kapanınca silinir. Bu, zararın çoğunu önler, ancak Wild OS'un kendisine saldırmak için yapılmış bir program yine de dışarı çıkabilir.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 dosyalarınızdan ve ağdan ayrılmıştır, ses ya da kamera yoktur. Kaydettiği her şey kapanınca silinir. Bu, zararın çoğunu önler, ancak Loomra OS'un kendisine saldırmak için yapılmış bir program yine de dışarı çıkabilir.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>Dosyalar</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Dosyalar yalnızca USB bellekler ve SD kartlar gibi çıkarılabilir sürücüleri biçimlendirir, Wild OS'un çalıştığı sürücüyü asla.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Dosyalar yalnızca USB bellekler ve SD kartlar gibi çıkarılabilir sürücüleri biçimlendirir, Loomra OS'un çalıştığı sürücüyü asla.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>Bu %1 biçimlendirilsin mi?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Bu %1 üzerinde Wild OS'un okuyabileceği bir şey yok, bu yüzden kullanılmadan önce biçimlendirilmesi gerekir. Biçimlendirme üzerindeki her şeyi siler.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Bu %1 üzerinde Loomra OS'un okuyabileceği bir şey yok, bu yüzden kullanılmadan önce biçimlendirilmesi gerekir. Biçimlendirme üzerindeki her şeyi siler.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>Bu klasör çıkarabileceğiniz bir sürücüde. Onu başka bir bilgisayara takan herkes bu dosyaları açabilir.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Bu klasörler Wild OS'a ait. Göz atabilirsiniz ama yalnızca bir yönetici değiştirebilir.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Bu klasörler Loomra OS'a ait. Göz atabilirsiniz ama yalnızca bir yönetici değiştirebilir.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>Bu bir dosya, klasör değil.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS bu klasörü açamadı.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS bu klasörü açamadı.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Yönetici</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Bu klasörü yönetici olarak açtınız. Burada değiştirdiğiniz her şey Wild OS'un kendisini değiştirir, bu yüzden dikkatli olun.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Bu klasörü yönetici olarak açtınız. Burada değiştirdiğiniz her şey Loomra OS'un kendisini değiştirir, bu yüzden dikkatli olun.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>Yakındaki bir bilgisayara gönder</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Bu ağdaki, bu bilgisayara bağlantılı olmayan Wild OS bilgisayarları. Diğer bilgisayar bir şey gelmeden önce sorar.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Bu ağdaki, bu bilgisayara bağlantılı olmayan Loomra OS bilgisayarları. Diğer bilgisayar bir şey gelmeden önce sorar.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Yakındaki bilgisayarlar aranıyor. Her ikisinde de Wild OS olmalı ve bu ağ Ev olarak işaretlenmeli.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Yakındaki bilgisayarlar aranıyor. Her ikisinde de Loomra OS olmalı ve bu ağ Ev olarak işaretlenmeli.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>Bu dijital imza geçerli.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Bu dijital imza geçerli değil. Dosya imzalandıktan sonra değiştirilmiş olabilir veya imzalayan, Wild OS'un güvendiği biri değil.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Bu dijital imza geçerli değil. Dosya imzalandıktan sonra değiştirilmiş olabilir veya imzalayan, Loomra OS'un güvendiği biri değil.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>İmzalanma zamanı</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Wild OS'un güvendiği sertifika yetkililerine göre çevrimdışı olarak denetlendi, bu yüzden o zamandan beri iptal edilen bir sertifika fark edilmez.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Loomra OS'un güvendiği sertifika yetkililerine göre çevrimdışı olarak denetlendi, bu yüzden o zamandan beri iptal edilen bir sertifika fark edilmez.</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>Hedef</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS burada %1 oluşturamadı. Yer olduğunu ve bu klasöre kaydedebildiğinizi denetleyin.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS burada %1 oluşturamadı. Yer olduğunu ve bu klasöre kaydedebildiğinizi denetleyin.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

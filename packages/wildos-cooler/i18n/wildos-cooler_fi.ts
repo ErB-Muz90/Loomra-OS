@@ -108,8 +108,8 @@
             <translation>Tallenna</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Mikä toimii Wild OS:ssä</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Mikä toimii Loomra OS:ssä</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Ei käytettävissä</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler toimii NZXT Kraken -jäähdyttimien kanssa, joissa on näyttö.&lt;/b&gt; Muita valmistajia ei vielä tueta. Se on osa Wild OS:ää, perustuu avoimen lähdekoodin ajureihin, eikä NZXT ole sen tekijä tai suosittelija. Kraken on NZXT:n tavaramerkki.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler toimii NZXT Kraken -jäähdyttimien kanssa, joissa on näyttö.&lt;/b&gt; Muita valmistajia ei vielä tueta. Se on osa Loomra OS:ää, perustuu avoimen lähdekoodin ajureihin, eikä NZXT ole sen tekijä tai suosittelija. Kraken on NZXT:n tavaramerkki.</translation>
         </message>
     </context>
     <context>
@@ -944,8 +944,8 @@
             <translation>Jokainen tämän tietokoneen valo sellaisena kuin se nyt on. Yksi tehoste kulkee kaikkien läpi.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>Osa, jonka Wild OS näkee mutta jota se ei ohjaa. Sen valot jätetään ennalleen.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>Osa, jonka Loomra OS näkee mutta jota se ei ohjaa. Sen valot jätetään ennalleen.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -984,16 +984,16 @@
             <translation>Tähän menee muutama sekunti.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, jonka kautta Wild OS asettaa valot, ei käynnistynyt. Poista valaistus käytöstä Asetuksissa ja ota se uudelleen käyttöön.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, jonka kautta Loomra OS asettaa valot, ei käynnistynyt. Poista valaistus käytöstä Asetuksissa ja ota se uudelleen käyttöön.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS asettaa valot OpenRGB:n kautta, jota ei ole asennettu tai joka ei ole käynnissä tässä tietokoneessa. Cooler ei koske mihinkään valoon ilman sitä.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS asettaa valot OpenRGB:n kautta, jota ei ole asennettu tai joka ei ole käynnissä tässä tietokoneessa. Cooler ei koske mihinkään valoon ilman sitä.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Yhdelläkään tämän tietokoneen osalla, jota Wild OS voi ohjata turvallisesti, ei ole valoja. Muistin ja useimpien näytönohjainten valot jätetään tarkoituksella rauhaan: niihin otetaan yhteys tietokoneen sisäisen väylän kautta, jossa väärä viesti voi vahingoittaa laitteistoa.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Yhdelläkään tämän tietokoneen osalla, jota Loomra OS voi ohjata turvallisesti, ei ole valoja. Muistin ja useimpien näytönohjainten valot jätetään tarkoituksella rauhaan: niihin otetaan yhteys tietokoneen sisäisen väylän kautta, jossa väärä viesti voi vahingoittaa laitteistoa.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1008,8 +1008,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Jokainen osa kertoo Wild OS:lle, mitä alueita sillä on ja kuinka monta valoa kussakin on. Ne piirretään tässä nauhoina, renkaina ja yksittäisinä valoina, ei karttana siitä, missä ne sijaitsevat.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Jokainen osa kertoo Loomra OS:lle, mitä alueita sillä on ja kuinka monta valoa kussakin on. Ne piirretään tässä nauhoina, renkaina ja yksittäisinä valoina, ei karttana siitä, missä ne sijaitsevat.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1188,12 +1188,12 @@
             <translation>Nähty, ei ohjattu</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS näkee, että tämä osa on olemassa, mutta se ei ohjaa sen valoja. Niihin otetaan yhteys tietokoneen sisäisen väylän kautta, jossa väärä viesti voi vahingoittaa laitteistoa, joten Cooler ei koskaan käytä sitä ja jättää nämä valot täsmälleen ennalleen.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS näkee, että tämä osa on olemassa, mutta se ei ohjaa sen valoja. Niihin otetaan yhteys tietokoneen sisäisen väylän kautta, jossa väärä viesti voi vahingoittaa laitteistoa, joten Cooler ei koskaan käytä sitä ja jättää nämä valot täsmälleen ennalleen.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS näkee, että tämä osa on olemassa, mutta sen valoja ei voi asettaa turvallisesti, joten Cooler jättää ne täsmälleen ennalleen.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS näkee, että tämä osa on olemassa, mutta sen valoja ei voi asettaa turvallisesti, joten Cooler jättää ne täsmälleen ennalleen.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1340,8 +1340,8 @@
             <translation>Lähetä se jäähdyttimeen napsauttamalla</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Näytä Wild OS -tunnus</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Näytä Loomra OS -tunnus</translation>
         </message>
         <message>
             <source>A small W on the face</source>

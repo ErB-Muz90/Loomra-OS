@@ -1,4 +1,4 @@
--- Wild OS: sound moves to a USB or Bluetooth speaker or headset as soon as
+-- Loomra OS: sound moves to a USB or Bluetooth speaker or headset as soon as
 -- it connects, as on Windows. Without this WirePlumber keeps the output
 -- picked last while it is still there, so a new Bluetooth speaker stayed
 -- silent until it was chosen by hand.
@@ -57,7 +57,7 @@ SimpleEventHook {
     if not metadata then
       return
     end
-    log:info (node, "Wild OS: " .. name .. " connected, sound moves to it")
+    log:info (node, "Loomra OS: " .. name .. " connected, sound moves to it")
     metadata:set (0, "default.configured.audio.sink", "Spa:String:JSON",
                   Json.Object { ["name"] = name }:to_string ())
   end

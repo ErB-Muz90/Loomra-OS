@@ -4,7 +4,7 @@
  
          const QPushButton *pb = qobject_cast<const QPushButton*>(widget);
          bool isDefaultBtn(false);
-+        /* Wild OS: with no QPushButton to ask, as when LibreOffice draws its
++        /* Loomra OS: with no QPushButton to ask, as when LibreOffice draws its
 +           own buttons through the style, the option's DefaultButton flag
 +           says which button is the default. */
 +        const bool optDefault = !pb && opt && (opt->features & QStyleOptionButton::DefaultButton);

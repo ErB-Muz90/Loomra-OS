@@ -69,7 +69,7 @@ make_key() {
     # The name shows on the blue screen and in the firmware's key list. It
     # says whose key it is without naming the PC or the person.
     run openssl req -new -x509 -nodes -days 36500 -sha256 \
-        -subj "/CN=Wild OS drivers built on this PC" \
+        -subj "/CN=Loomra OS drivers built on this PC" \
         -newkey rsa:2048 -keyout "$KEY.new" -outform DER -out "$CERT.new"
     chmod 600 "$KEY.new"
     chmod 644 "$CERT.new"
@@ -83,7 +83,7 @@ use_key() {
     mkdir -p "$(dirname "$CONF")"
     (
         umask 022
-        printf '%s\n' '# Written by Wild OS Settings (Anti-cheat): drivers built here are signed' \
+        printf '%s\n' '# Written by Loomra OS Settings (Anti-cheat): drivers built here are signed' \
             '# with this PC'"'"'s own key, which the firmware is asked to trust.' \
             "mok_signing_key=$KEY" \
             "mok_certificate=$CERT" > "$CONF"
@@ -252,7 +252,7 @@ ptrace)
     mkdir -p /etc/wildos
     : > /etc/wildos/anticheat-ptrace
     cat > /etc/sysctl.d/30_security-misc_ptrace-disable.conf <<'CONF'
-# Written by Wild OS Settings: anti-cheat (or Steam and 32-bit apps) is set
+# Written by Loomra OS Settings: anti-cheat (or Steam and 32-bit apps) is set
 # up, so a program may watch the programs it started itself. Kicksecure's
 # own file, which this one stands in for, allows none.
 kernel.yama.ptrace_scope = 1
@@ -277,7 +277,7 @@ startup)
     # and lockdown would then refuse a signed NVIDIA driver.
     umask 022
     cat > /etc/default/grub.d/90_wildos_anticheat.cfg <<'CFG'
-# Written by Wild OS Settings (Anti-cheat): what Easy Anti-Cheat looks for on
+# Written by Loomra OS Settings (Anti-cheat): what Easy Anti-Cheat looks for on
 # the start-up line, as in Epic's setup for Debian. Delete this file and run
 # update-grub to undo it.
 # wildos-anticheat 2

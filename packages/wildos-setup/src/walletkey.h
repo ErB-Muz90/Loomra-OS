@@ -15,7 +15,7 @@ struct passwd;
  * salt in ~/.local/share/kwalletd/kdewallet.salt, then has kwalletd open
  * the wallet with it. An automatic sign-in types no password, a PIN
  * sign-in types only the PIN and a fingerprint types nothing, so for those
- * accounts Wild OS keeps the same key in /var/lib/wildos/wallet/<uid>.key,
+ * accounts Loomra OS keeps the same key in /var/lib/wildos/wallet/<uid>.key,
  * readable by root only. On an encrypted disk that is as safe as the disk;
  * on a disk that is not encrypted, whoever can read the disk from outside
  * can read the key.

@@ -530,8 +530,8 @@
             <translation>Konum</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS “%1” öğesini bulamıyor. Yazımı denetleyip yeniden deneyin.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS “%1” öğesini bulamıyor. Yazımı denetleyip yeniden deneyin.</translation>
         </message>
     </context>
     <context>

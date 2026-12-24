@@ -43,7 +43,7 @@ Item {
                 spacing: 7
 
                 FieldLabel {
-                    text: qsTr("Which part of Wild OS?")
+                    text: qsTr("Which part of Loomra OS?")
                 }
                 UI.ComboBox {
                     id: partBox
@@ -59,7 +59,7 @@ Item {
                         border.width: 1
                         border.color: partBox.popup.visible || partBox.visualFocus ? UI.Style.accent : Look.fieldEdge
                     }
-                    Accessible.name: qsTr("Which part of Wild OS?")
+                    Accessible.name: qsTr("Which part of Loomra OS?")
                 }
             }
 

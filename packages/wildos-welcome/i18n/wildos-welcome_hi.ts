@@ -8,8 +8,8 @@
             <translation>अपना खाता बनाएँ</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>यह खाता केवल इसी कंप्यूटर पर रहता है। Wild OS आपसे कभी ऑनलाइन साइन इन करने को नहीं कहता।</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>यह खाता केवल इसी कंप्यूटर पर रहता है। Loomra OS आपसे कभी ऑनलाइन साइन इन करने को नहीं कहता।</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>अपनी फ़ाइलें साथ लाएँ</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>हमें इस कंप्यूटर पर Windows मिला। चुनें कि Wild OS में क्या कॉपी करना है। Windows से कुछ नहीं हटाया जाता।</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>हमें इस कंप्यूटर पर Windows मिला। चुनें कि Loomra OS में क्या कॉपी करना है। Windows से कुछ नहीं हटाया जाता।</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS अपनी सेटअप सेवा तक नहीं पहुँच सका। फिर कोशिश करने के लिए कंप्यूटर पुनः आरंभ करें।</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS अपनी सेटअप सेवा तक नहीं पहुँच सका। फिर कोशिश करने के लिए कंप्यूटर पुनः आरंभ करें।</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>मीट्रिक</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS समय क्षेत्र सेट नहीं कर सका। आप इसे बाद में सेटिंग &gt; समय और भाषा में सेट कर सकते हैं।</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS समय क्षेत्र सेट नहीं कर सका। आप इसे बाद में सेटिंग &gt; समय और भाषा में सेट कर सकते हैं।</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>आपकी फ़ाइलें Windows से कॉपी नहीं हुईं</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS Windows ड्राइव को फिर नहीं खोल सका। इसके बजाय उन्हें फ़ाइलें से कॉपी करें; Windows पर कुछ नहीं बदला गया।</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS Windows ड्राइव को फिर नहीं खोल सका। इसके बजाय उन्हें फ़ाइलें से कॉपी करें; Windows पर कुछ नहीं बदला गया।</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS नहीं जानता कि इसे कहाँ से लेना है।</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS नहीं जानता कि इसे कहाँ से लेना है।</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Windows 10 जैसा</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS टास्कबार तक नहीं पहुँच सका, इसलिए अभी इसका लेआउट बदला नहीं जा सकता। आप इसे बाद में सेटिंग &gt; वैयक्तिकरण &gt; टास्कबार में बदल सकते हैं।</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS टास्कबार तक नहीं पहुँच सका, इसलिए अभी इसका लेआउट बदला नहीं जा सकता। आप इसे बाद में सेटिंग &gt; वैयक्तिकरण &gt; टास्कबार में बदल सकते हैं।</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>आपके Windows प्रोग्राम</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS में आपका स्वागत है</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Loomra OS में आपका स्वागत है</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS सेटअप पूरा नहीं कर सका। फिर कोशिश करने के लिए कंप्यूटर पुनः आरंभ करें।</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS सेटअप पूरा नहीं कर सका। फिर कोशिश करने के लिए कंप्यूटर पुनः आरंभ करें।</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>इसे बदलने के लिए व्यवस्थापक का पासवर्ड चाहिए, और वह नहीं दिया गया।</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS इसे बदल नहीं सका। सेटिंग में फिर कोशिश करें।</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS इसे बदल नहीं सका। सेटिंग में फिर कोशिश करें।</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Wi-Fi से कनेक्ट करें</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS को सुरक्षा अपडेट लेने और Windows प्रोग्राम सेट करने के लिए इंटरनेट चाहिए।</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS को सुरक्षा अपडेट लेने और Windows प्रोग्राम सेट करने के लिए इंटरनेट चाहिए।</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>यह नेटवर्क अब सीमा से बाहर है।</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS इस नेटवर्क से कनेक्ट नहीं हो सका।</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS इस नेटवर्क से कनेक्ट नहीं हो सका।</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>अनुशंसित</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>लगभग %1। पृष्ठभूमि में %2 में अपने आप सेट हो जाता है, और आप Wild OS तुरंत उपयोग कर सकते हैं।</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>लगभग %1। पृष्ठभूमि में %2 में अपने आप सेट हो जाता है, और आप Loomra OS तुरंत उपयोग कर सकते हैं।</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>स्थानीय डिस्क</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>इस कंप्यूटर का Windows BitLocker से एन्क्रिप्टेड है, इसलिए Wild OS उससे आपकी फ़ाइलें नहीं पढ़ सकता। इसके बजाय Windows से उन्हें USB ड्राइव पर कॉपी करें।</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>इस कंप्यूटर का Windows BitLocker से एन्क्रिप्टेड है, इसलिए Loomra OS उससे आपकी फ़ाइलें नहीं पढ़ सकता। इसके बजाय Windows से उन्हें USB ड्राइव पर कॉपी करें।</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>आपके बुकमार्क और इतिहास कुछ ही देर में Brave में तैयार होंगे।</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>%1 कॉपी हो रहा है, %2। इसके चलने के दौरान आप Wild OS उपयोग करना शुरू कर सकते हैं।</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>%1 कॉपी हो रहा है, %2। इसके चलने के दौरान आप Loomra OS उपयोग करना शुरू कर सकते हैं।</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>इसके निर्माताओं का नया इंस्टॉलर, Windows ऐप सपोर्ट के साथ सेट किया गया</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>इसका Wild OS संस्करण, Store से</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>इसका Loomra OS संस्करण, Store से</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Wild OS पर पहले से है</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Loomra OS पर पहले से है</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>इसे सेट करने के लिए Wild OS पर इसका Windows इंस्टॉलर खोलें</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>इसे सेट करने के लिए Loomra OS पर इसका Windows इंस्टॉलर खोलें</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS ने इसे अभी आज़माया नहीं है</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS ने इसे अभी आज़माया नहीं है</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS ने इसे अभी आज़माया नहीं है</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS ने इसे अभी आज़माया नहीं है</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>आपकी Windows ड्राइव पर %1 की प्रोडक्ट कुंजी %2 पर खत्म होती है। Windows मोड इसका उपयोग करेगा और सेट होना बाद में पृष्ठभूमि में पूरा करेगा। Windows मोड के पहली बार शुरू होने पर Microsoft लाइसेंस की पुष्टि करता है।</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows मोड को Windows लाइसेंस चाहिए, और Wild OS को यह न इस कंप्यूटर में मिला न उसकी Windows ड्राइव पर। कुछ सेट नहीं किया गया।</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows मोड को Windows लाइसेंस चाहिए, और Loomra OS को यह न इस कंप्यूटर में मिला न उसकी Windows ड्राइव पर। कुछ सेट नहीं किया गया।</translation>
         </message>
     </context>
 </TS>

@@ -86,7 +86,7 @@ QList<Volume> volumes()
 {
     QList<Volume> list;
     const QStorageInfo root(QStringLiteral("/"));
-    list.append({QStringLiteral("Wild OS"), QStringLiteral("/"), QCoreApplication::translate("DirModel", "Local disk"), root.bytesTotal(), root.bytesAvailable()});
+    list.append({QStringLiteral("Loomra OS"), QStringLiteral("/"), QCoreApplication::translate("DirModel", "Local disk"), root.bytesTotal(), root.bytesAvailable()});
     static const QStringList mountRoots = {QStringLiteral("/media/"), QStringLiteral("/run/media/"), QStringLiteral("/mnt/")};
     // Network drives mapped in Files are mounted at Network in the home
     // folder, where Store apps that may open the home folder reach them
@@ -144,7 +144,7 @@ QString friendlyRoot(const QString &path, QString *rootPath)
         return QCoreApplication::translate("DirModel", "Home");
     }
     QString best = QStringLiteral("/");
-    QString name = QStringLiteral("Wild OS");
+    QString name = QStringLiteral("Loomra OS");
     for (const Volume &v : volumes()) {
         if (v.path != QStringLiteral("/") && isUnder(path, v.path) && v.path.size() > best.size()) {
             best = v.path;

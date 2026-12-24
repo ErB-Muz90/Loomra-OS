@@ -11,7 +11,7 @@
 #   with its own kernel and initramfs from /boot/wildos-recovery. Nothing of
 #   the installed system runs.
 # - A new kernel gets one start. If that start doesn't reach the desktop,
-#   the PC starts "Wild OS (previous version)" (wildos-base's 10_wildos)
+#   the PC starts "Loomra OS (previous version)" (wildos-base's 10_wildos)
 #   from then on, until a newer kernel arrives or the new one is picked from
 #   the menu and works. wildos_kernel_ok is the last kernel that reached the
 #   desktop (recovery-boot), wildos_kernel_tried the new one given its start.
@@ -55,7 +55,7 @@ echo 'if [ -n "${wildos_why}" ]; then'
 echo '	set wildos_why='
 echo '	save_env wildos_why'
 echo 'fi'
-# Safe mode (start-up recovery > More options): Wild OS's safe graphics
+# Safe mode (start-up recovery > More options): Loomra OS's safe graphics
 # entry, with NVIDIA's modules kept out and startup apps skipped
 # (wildos-safe-mode generator).
 echo 'if [ "${wildos_reason}" = "safe" ]; then'

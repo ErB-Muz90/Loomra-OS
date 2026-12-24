@@ -77,7 +77,7 @@ void ZipJob::start()
         KArchive &zip = *archive;
         QString error;
         if (!zip.open(QIODevice::WriteOnly)) {
-            error = QCoreApplication::translate("ZipJob", "Wild OS could not create %1 here. Check there is space and you can save in this folder.").arg(QFileInfo(target).fileName());
+            error = QCoreApplication::translate("ZipJob", "Loomra OS could not create %1 here. Check there is space and you can save in this folder.").arg(QFileInfo(target).fileName());
         } else {
             qint64 done = 0;
             qulonglong files = 0;

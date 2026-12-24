@@ -13,7 +13,7 @@
 # permission store, table "location", id "location"), the same answer the
 # portal goes by for Store apps that ask through it and the one Settings'
 # per-app switch writes. GeoClue only asks the agent about Store apps that
-# reach it directly; apps that come with Wild OS and the portal itself are
+# reach it directly; apps that come with Loomra OS and the portal itself are
 # allowed whenever the switch is on.
 #
 # The desktop portal turns Store apps away before GeoClue is asked whenever

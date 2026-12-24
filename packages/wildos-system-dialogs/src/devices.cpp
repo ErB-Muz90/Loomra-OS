@@ -448,7 +448,7 @@ void Devices::checkUsb(const QString &syspath, const QString &key, int tries)
         return;
     }
     notify(tag, icon, name.isEmpty() ? tr("Your device might not work") : tr("%1 might not work").arg(name),
-           tr("Wild OS couldn't find a driver for it."));
+           tr("Loomra OS couldn't find a driver for it."));
     remember(key);
 }
 
@@ -683,7 +683,7 @@ void Devices::mount(const QString &block, std::function<void(const QString &)> d
 void Devices::notify(const QString &tag, const QString &icon, const QString &title, const QString &body, const QStringList &actions)
 {
     auto message = QDBusMessage::createMethodCall(notifications, notificationsPath, notifications, QStringLiteral("Notify"));
-    const QString app = tag.startsWith(QLatin1String("autoplay-")) ? tr("AutoPlay") : QStringLiteral("Wild OS");
+    const QString app = tag.startsWith(QLatin1String("autoplay-")) ? tr("AutoPlay") : QStringLiteral("Loomra OS");
     message << app << m_notices.value(tag) << icon << title << body.toHtmlEscaped() << actions << QVariantMap() << int(-1);
     auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(message), this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, tag, watcher] {
@@ -725,7 +725,7 @@ void Devices::printerNotice(const QString &tag, const QString &stage, const QStr
         notify(key, icon, tr("Setting up %1").arg(printer), tr("Getting its driver. This takes a minute or two."));
     } else if (stage == QLatin1String("failed")) {
         notify(key, icon, tr("%1 couldn't be set up").arg(printer),
-               tr("Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in."));
+               tr("Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in."));
     } else if (stage == QLatin1String("ready")) {
         notify(key, icon, tr("%1 is ready").arg(printer), tr("It's set up and ready to print."));
     } else if (stage == QLatin1String("has-driver")) {

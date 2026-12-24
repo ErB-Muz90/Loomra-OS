@@ -15,7 +15,7 @@ class QProcess;
 // set by hand; asks for every change through the helper, behind the admin
 // password. Each change runs that key's hook in
 // /usr/lib/wildos/advanced-protection.d, and a hook being installed is how
-// the page knows the part of Wild OS that carries a choice out is there.
+// the page knows the part of Loomra OS that carries a choice out is there.
 class Advanced : public QObject
 {
     Q_OBJECT

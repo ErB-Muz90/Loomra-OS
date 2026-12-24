@@ -2,7 +2,7 @@
 
 #include <QString>
 
-// The Wild OS build a computer has. Every Wild OS package's version carries
+// The Loomra OS build a computer has. Every Loomra OS package's version carries
 // the build that made it (0.1.56+r1612 is build 1612), and a build stamps
 // only the packages it changed, so the highest number among the installed
 // wildos-* packages is the build this computer is on.

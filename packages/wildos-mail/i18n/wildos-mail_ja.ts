@@ -104,8 +104,8 @@
             <translation>サインインを待っています</translation>
         </message>
         <message>
-            <source>Google's page names Evolution: that's the mail engine Wild OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
-            <translation>Google のページに表示される Evolution は、Wild OS のメールの基盤となるメール エンジンです。メールはメールとカレンダーへのアクセスを求めますが、このアクセスは Google アカウントでいつでも取り消せます。</translation>
+            <source>Google's page names Evolution: that's the mail engine Loomra OS Mail is built on. Mail asks for your mail and your calendar, and you can take its access back in your Google account.</source>
+            <translation>Google のページに表示される Evolution は、Loomra OS のメールの基盤となるメール エンジンです。メールはメールとカレンダーへのアクセスを求めますが、このアクセスは Google アカウントでいつでも取り消せます。</translation>
         </message>
         <message>
             <source>Open the page again</source>
@@ -236,8 +236,8 @@
             <translation>ブラウザーで Microsoft のサインイン ページを開きました。そこでサインインしてアクセスを許可してから、ここに戻ってください。</translation>
         </message>
         <message>
-            <source>Mail asks for your mail, calendars, contacts and tasks. Wild OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
-            <translation>メールはメール、カレンダー、連絡先、タスクへのアクセスを求めます。Wild OS がパスワードを見ることはなく、メールのアクセスは Microsoft アカウントでいつでも取り消せます。</translation>
+            <source>Mail asks for your mail, calendars, contacts and tasks. Loomra OS never sees your password, and you can take Mail's access back in your Microsoft account.</source>
+            <translation>メールはメール、カレンダー、連絡先、タスクへのアクセスを求めます。Loomra OS がパスワードを見ることはなく、メールのアクセスは Microsoft アカウントでいつでも取り消せます。</translation>
         </message>
         <message>
             <source>Mail, calendar and contacts are set up together.</source>
@@ -256,8 +256,8 @@
             <translation>%1 からは判断できなかったため、1 つ選んでください。認識できるアドレスの場合は、この手順を飛ばしてそのままサインインに進みます。</translation>
         </message>
         <message>
-            <source>You sign in on your provider's own page in a secure window, so Wild OS never sees your password. You can remove access at any time.</source>
-            <translation>サインインはプロバイダー自身のページで安全なウィンドウを使って行うため、Wild OS にパスワードが渡ることはありません。アクセスはいつでも取り消せます。</translation>
+            <source>You sign in on your provider's own page in a secure window, so Loomra OS never sees your password. You can remove access at any time.</source>
+            <translation>サインインはプロバイダー自身のページで安全なウィンドウを使って行うため、Loomra OS にパスワードが渡ることはありません。アクセスはいつでも取り消せます。</translation>
         </message>
     </context>
     <context>
@@ -331,8 +331,8 @@
             <translation>ブラウザーで Google のサインイン ページを開きました。そこでサインインし、カレンダーと連絡先へのアクセスを許可してから、ここに戻ってください。</translation>
         </message>
         <message>
-            <source>Your Google address. Google's own page opens in your browser to sign in; Wild OS never sees your password.</source>
-            <translation>Google のアドレスです。サインインのため、ブラウザーで Google 自身のページが開きます。Wild OS がパスワードを見ることはありません。</translation>
+            <source>Your Google address. Google's own page opens in your browser to sign in; Loomra OS never sees your password.</source>
+            <translation>Google のアドレスです。サインインのため、ブラウザーで Google 自身のページが開きます。Loomra OS がパスワードを見ることはありません。</translation>
         </message>
         <message>
             <source>Open Google's page again</source>
@@ -2412,8 +2412,8 @@
             <translation>メールでこのアカウントを開始できませんでした。メールを閉じて、もう一度開いてください。</translation>
         </message>
         <message>
-            <source>Wild OS Mail needs your password again.</source>
-            <translation>Wild OS のメールでパスワードの再入力が必要です。</translation>
+            <source>Loomra OS Mail needs your password again.</source>
+            <translation>Loomra OS のメールでパスワードの再入力が必要です。</translation>
         </message>
         <message>
             <source>Couldn't reach your email provider.</source>
@@ -3037,8 +3037,8 @@
             <translation>送信トレイに保存しました。オンラインに戻ると送信されます。</translation>
         </message>
         <message>
-            <source>Bring your mail to Wild OS</source>
-            <translation>メールを Wild OS に移行</translation>
+            <source>Bring your mail to Loomra OS</source>
+            <translation>メールを Loomra OS に移行</translation>
         </message>
         <message>
             <source>Add an account</source>
@@ -5517,8 +5517,8 @@ was read on %4.</source>
             <translation>アカウントごとの署名と、新しいメッセージの書き始め</translation>
         </message>
         <message>
-            <source>Move mail, contacts and calendars in and out of Wild OS</source>
-            <translation>メール、連絡先、カレンダーを Wild OS に取り込んだり持ち出したりします</translation>
+            <source>Move mail, contacts and calendars in and out of Loomra OS</source>
+            <translation>メール、連絡先、カレンダーを Loomra OS に取り込んだり持ち出したりします</translation>
         </message>
         <message>
             <source>A reply that sends itself while you are away</source>
@@ -5649,12 +5649,12 @@ was read on %4.</source>
             <translation>テーマ</translation>
         </message>
         <message>
-            <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation>メールは Wild OS の設定にかかわらず、ライトまたはダークのままにできます。</translation>
+            <source>Mail can stay light or dark whatever Loomra OS uses.</source>
+            <translation>メールは Loomra OS の設定にかかわらず、ライトまたはダークのままにできます。</translation>
         </message>
         <message>
-            <source>Follow Wild OS</source>
-            <translation>Wild OS に合わせる</translation>
+            <source>Follow Loomra OS</source>
+            <translation>Loomra OS に合わせる</translation>
         </message>
         <message>
             <source>Light</source>

@@ -195,7 +195,7 @@ QString knownProblem(int code, const QString &error)
         return QCoreApplication::translate("Restic", "The backup was stopped.");
     }
     if (code == Restic::NotStarted) {
-        return QCoreApplication::translate("Restic", "The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.");
+        return QCoreApplication::translate("Restic", "The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.");
     }
     if (code == Restic::NoPipe) {
         return QCoreApplication::translate("Restic", "Backup couldn't pass the password to its backup tool. Close a few apps and try again.");

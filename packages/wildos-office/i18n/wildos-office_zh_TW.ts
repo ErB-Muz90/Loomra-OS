@@ -67,8 +67,8 @@
             <translation>空白的寬螢幕投影片，等您輸入標題。</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>含有 Wild OS 樣式的空白 A4 頁面。</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>含有 Loomra OS 樣式的空白 A4 頁面。</translation>
         </message>
         <message>
             <source>Home</source>

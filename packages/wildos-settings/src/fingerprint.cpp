@@ -413,8 +413,8 @@ QString Fingerprint::interrupted(const QString &what, const QString &errorName) 
         return tr("Something else is using the fingerprint reader. Try again in a moment.");
     }
     if (errorName == errorPrefix + QLatin1String("PermissionDenied") || errorName == QLatin1String("org.freedesktop.DBus.Error.AccessDenied")) {
-        return what == QLatin1String("remove") ? tr("Wild OS needs your password to remove a fingerprint.")
-                                               : tr("Wild OS needs your password to add a fingerprint.");
+        return what == QLatin1String("remove") ? tr("Loomra OS needs your password to remove a fingerprint.")
+                                               : tr("Loomra OS needs your password to add a fingerprint.");
     }
     if (errorName == errorPrefix + QLatin1String("NoSuchDevice") || errorName == errorPrefix + QLatin1String("Internal")) {
         return tr("The fingerprint reader stopped answering. Try again, or restart the PC if it keeps happening.");
@@ -502,7 +502,7 @@ void Fingerprint::begin(const QString &password)
             setBusy(QString());
             Q_EMIT failed(QStringLiteral("password"), reply.error().name().endsWith(QLatin1String("WrongPassword"))
                                                           ? tr("That password isn't right.")
-                                                          : tr("Wild OS could not check your password. Try again."));
+                                                          : tr("Loomra OS could not check your password. Try again."));
             return;
         }
         dropAgent();
@@ -536,7 +536,7 @@ void Fingerprint::startEnroll(bool sameFinger)
     if (!readFingers()) {
         Q_EMIT enrollChanged();
         setBusy(QString());
-        Q_EMIT failed(QStringLiteral("enroll"), tr("Wild OS couldn't check which fingers are set up already. Try again."));
+        Q_EMIT failed(QStringLiteral("enroll"), tr("Loomra OS couldn't check which fingers are set up already. Try again."));
         return;
     }
     if (!sameFinger || m_finger.isEmpty() || m_fingers.contains(m_finger)) {
@@ -821,7 +821,7 @@ void Fingerprint::setUse(const QString &what, bool on)
         Q_EMIT useChanged();
         if (status != QProcess::NormalExit || code != 0) {
             Q_EMIT failed(QStringLiteral("use"), code == 126 || code == 127 ? tr("An administrator's password is needed to change this.")
-                                                  : error.isEmpty()            ? tr("Wild OS could not make the change.")
+                                                  : error.isEmpty()            ? tr("Loomra OS could not make the change.")
                                                                                : error);
         }
     });
@@ -838,13 +838,13 @@ QString Fingerprint::print() const
     return match.hasMatch() ? match.captured(1) : QString();
 }
 
-// Wild OS never changes the reader's key: a wrong write can't be undone and
+// Loomra OS never changes the reader's key: a wrong write can't be undone and
 // leaves the reader dead. The reader works here once it is back on its
 // factory key, which takes Dell's own driver, or once Windows Hello's key is
 // copied over from the Windows that set it.
 QString Fingerprint::windowsKeyMessage() const
 {
-    return tr("This reader still holds a key from Windows Hello, so Wild OS can't use it. Wild OS never changes that key, "
+    return tr("This reader still holds a key from Windows Hello, so Loomra OS can't use it. Loomra OS never changes that key, "
                "because a mistake would break the reader for good. If Windows is still on this PC, its key can be brought across: "
                "see help.wildos.io/security/fingerprint-dell-xps/. Until then, sign in with your password.");
 }

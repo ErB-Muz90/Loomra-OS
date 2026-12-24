@@ -50,7 +50,7 @@ struct Known {
 const QHash<QString, Known> &known()
 {
     static const QHash<QString, Known> table = {
-        {QStringLiteral("plasmashell"), {QT_TRANSLATE_NOOP("Processes", "Wild OS desktop"), false, false, true}},
+        {QStringLiteral("plasmashell"), {QT_TRANSLATE_NOOP("Processes", "Loomra OS desktop"), false, false, true}},
         {QStringLiteral("kwin_wayland"), {QT_TRANSLATE_NOOP("Processes", "Window manager"), false, true}},
         {QStringLiteral("kwin_wayland_wrapper"), {QT_TRANSLATE_NOOP("Processes", "Window manager"), false, true}},
         {QStringLiteral("ksmserver"), {QT_TRANSLATE_NOOP("Processes", "Session manager"), false, true}},
@@ -86,7 +86,7 @@ const QHash<QString, Known> &known()
         {QStringLiteral("wildos-launchd"), {QT_TRANSLATE_NOOP("Processes", "App start helper")}},
         {QStringLiteral("DiscoverNotifier"), {QT_TRANSLATE_NOOP("Processes", "Update notifier")}},
         {QStringLiteral("ksgrd_network_helper"), {QT_TRANSLATE_NOOP("Processes", "Network use monitor")}},
-        {QStringLiteral("systemd"), {"Wild OS", false, true}},
+        {QStringLiteral("systemd"), {"Loomra OS", false, true}},
         {QStringLiteral("unattended-upgr"), {QT_TRANSLATE_NOOP("Processes", "Security updates"), true, false, false, "Working"}},
         {QStringLiteral("unattended-upgrade"), {QT_TRANSLATE_NOOP("Processes", "Security updates"), true, false, false, "Working"}},
         {QStringLiteral("apt-get"), {QT_TRANSLATE_NOOP("Processes", "Security updates"), true, false, false, "Working"}},
@@ -745,7 +745,7 @@ void Processes::rebuild()
     };
 
     static const char *titles[] = {QT_TRANSLATE_NOOP("Processes", "Apps"), QT_TRANSLATE_NOOP("Processes", "Background processes"),
-                                   QT_TRANSLATE_NOOP("Processes", "Wild OS processes")};
+                                   QT_TRANSLATE_NOOP("Processes", "Loomra OS processes")};
     QList<Row> rows;
     for (int group = 0; group < (m_showSystem ? 3 : 2); ++group) {
         QList<const Item *> members;

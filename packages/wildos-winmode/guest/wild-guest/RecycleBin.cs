@@ -10,7 +10,7 @@ namespace WildOS.Guest
     // \\tsclient\wildos\Desktop is corrupted", and while that question was
     // up Store apps such as Calculator didn't open (issue 233). Deleting
     // there now deletes for good, after Windows' own "permanently delete?"
-    // question, as on a network drive. Wild OS moves whatever an old bin
+    // question, as on a network drive. Loomra OS moves whatever an old bin
     // held to its own Trash (paths.recycle_bin_to_trash).
     static class RecycleBin
     {

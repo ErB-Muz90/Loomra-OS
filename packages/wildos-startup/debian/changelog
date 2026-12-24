@@ -5,7 +5,7 @@ wildos-startup (0.1.3) trixie; urgency=medium
     the start-up manager loaded on every start-up and took the screen from
     the animation; it now loads only when the manager shows.
 
- -- Wild OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 09:20:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Mon, 07 Dec 2026 09:20:00 +0000
 
 wildos-startup (0.1.2) trixie; urgency=medium
 
@@ -14,19 +14,19 @@ wildos-startup (0.1.2) trixie; urgency=medium
     wider than 1024x768, so the manager now loads NVIDIA's driver from the
     start-up files when it is about to show and sets the screen's own mode.
 
- -- Wild OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 19:17:31 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sun, 29 Nov 2026 19:17:31 +0000
 
 wildos-startup (0.1.1) trixie; urgency=medium
 
   * Windows shows once when a second EFI partition on the same disk holds
     another copy of its boot manager.
 
- -- Wild OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:48:09 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Sat, 28 Nov 2026 16:48:09 +0000
 
 wildos-startup (0.1.0) trixie; urgency=medium
 
   * The start-up manager: hold Space while the PC starts to choose between
-    Wild OS, Windows or another system on any disk, a USB stick and restore
+    Loomra OS, Windows or another system on any disk, a USB stick and restore
     points. Settings > System > Start-up disk sets what starts by default.
 
- -- Wild OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 12:00:00 +0000
+ -- Loomra OS Developers <dev@wildos.io>  Wed, 18 Nov 2026 12:00:00 +0000

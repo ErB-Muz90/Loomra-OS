@@ -65,7 +65,7 @@ Page {
                             : qsTr("The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.");
                     }
                     return page.existingChosen
-                        ? qsTr("Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.")
+                        ? qsTr("Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Loomra OS when it shuts down.")
                         : qsTr("A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.");
                 }
 
@@ -230,7 +230,7 @@ Page {
                 OptionRow {
                     width: parent.width
                     // The Windows on this PC always shuts down, giving its
-                    // drive back to Wild OS.
+                    // drive back to Loomra OS.
                     visible: !page.existingChosen
                     title: qsTr("When no Windows app is open")
                     // The board's line, with the 15 minutes the service now waits
@@ -296,11 +296,11 @@ Page {
                         switch (reason) {
                         case "screens": return qsTr("It shows your screens.");
                         case "boot": return qsTr("This PC starts up on it.");
-                        case "only-one": return qsTr("Wild OS needs it, as this PC has no other graphics.");
+                        case "only-one": return qsTr("Loomra OS needs it, as this PC has no other graphics.");
                         case "group": return qsTr("It shares its IOMMU group with other devices.");
                         case "memory": return qsTr("This PC needs 15 GB of memory or more.");
                         case "firmware": return qsTr("The IOMMU is off in this PC's firmware settings.");
-                        case "generation": return qsTr("This generation of Intel graphics can't keep a share apart from Wild OS.");
+                        case "generation": return qsTr("This generation of Intel graphics can't keep a share apart from Loomra OS.");
                         case "no-slices": return qsTr("This graphics can't be split into shares.");
                         case "faulted": return qsTr("It stopped working properly with Windows before.");
                         default: return qsTr("It isn't on this PC now.");
@@ -308,7 +308,7 @@ Page {
                     }
                     function restartText(needs) {
                         const what = (needs || []).map(n => n === "driver" ? qsTr("Intel graphics switches to its newer driver.")
-                            : qsTr("Wild OS includes the built-in graphics in the IOMMU."));
+                            : qsTr("Loomra OS includes the built-in graphics in the IOMMU."));
                         return qsTr("Needs a restart. %1").arg(what.join(" "));
                     }
 
@@ -325,9 +325,9 @@ Page {
                         if (o && o.status === "restart")
                             return graphicsRow.restartText(o.needs);
                         if (o && o.route === "spare")
-                            return qsTr("Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.");
+                            return qsTr("Faster for 3D and design apps. Loomra OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.");
                         if (o && o.route === "slice")
-                            return qsTr("Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.");
+                            return qsTr("Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Loomra OS.");
                         if (graphicsRow.auto.route === "slice")
                             return graphicsRow.auto.restart
                                 ? qsTr("Automatic gives Windows a share of the %1 after this PC restarts.").arg(graphicsRow.deviceName(graphicsRow.auto.device))

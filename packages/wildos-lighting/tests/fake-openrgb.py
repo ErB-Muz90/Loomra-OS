@@ -72,7 +72,7 @@ def white_modes():
     ]
 
 
-def controller(kind, name, zones, modes=None, serial="", vendor="Wild OS test"):
+def controller(kind, name, zones, modes=None, serial="", vendor="Loomra OS test"):
     return {"type": kind, "name": name, "vendor": vendor, "description": "Made-up controller",
             "version": "1.0", "serial": serial, "location": "HID: /dev/hidraw-fake",
             "modes": colour_modes() if modes is None else modes, "active": 0, "zones": zones,

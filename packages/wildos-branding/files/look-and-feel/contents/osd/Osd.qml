@@ -130,7 +130,7 @@ Window {
     }
 
     // Plasma's own words for its switches are title case and say "Wifi";
-    // these are the Wild OS ones.
+    // these are the Loomra OS ones.
     function wordsFor(icon: string, text: string): string {
         const known = {
             "audio-volume-muted": qsTr("Muted"),

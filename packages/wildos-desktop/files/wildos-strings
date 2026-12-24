@@ -1,10 +1,10 @@
 #!/usr/bin/python3
-"""Rewords KDE's interface text the way Wild OS speaks.
+"""Rewords KDE's interface text the way Loomra OS speaks.
 
 KDE apps and Plasma look up their text in gettext catalogues found through
-XDG_DATA_DIRS, and /usr/share/wildos comes first in a Wild OS session (see
+XDG_DATA_DIRS, and /usr/share/wildos comes first in a Loomra OS session (see
 /etc/xdg/plasma-workspace/env/wildos.sh). This script copies the stock UK
-English catalogues into /usr/share/wildos/locale with Wild OS's wording, so
+English catalogues into /usr/share/wildos/locale with Loomra OS's wording, so
 nothing KDE ships is modified and app updates keep working: the dpkg trigger
 in wildos-desktop reruns it whenever a catalogue changes.
 
@@ -79,7 +79,7 @@ SENTENCE_CASE_DOMAINS = {
     "plasmanetworkmanagement-kcm",
     "plasmanetworkmanagement-libs",
     "bluedevil",
-    # The settings pages Wild OS Settings shows inside its own window.
+    # The settings pages Loomra OS Settings shows inside its own window.
     "kcm_access",
     "kcm_autostart",
     "kcm_bluetooth",
@@ -105,7 +105,7 @@ SENTENCE_CASE_DOMAINS = {
 # Names made of more than one capitalised word that keep their capitals.
 PROPER_PHRASES = [
     "Caps Lock", "Num Lock", "Scroll Lock", "Print Screen", "Page Up",
-    "Page Down", "Wild OS", "Google Drive", "Microsoft Exchange",
+    "Page Down", "Loomra OS", "Google Drive", "Microsoft Exchange",
     "Network Manager", "Secure Boot",
 ]
 

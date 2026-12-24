@@ -1433,8 +1433,8 @@
             <translation>Nombre</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Portátil Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Portátil Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1964,8 +1964,8 @@
             <translation>Guardar en mi llavero</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Tu llavero está bloqueado con tu contraseña de Wild OS, así que las contraseñas guardadas solo se pueden leer mientras tienes la sesión iniciada. No se guarda nada hasta que Windows lo acepta.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Tu llavero está bloqueado con tu contraseña de Loomra OS, así que las contraseñas guardadas solo se pueden leer mientras tienes la sesión iniciada. No se guarda nada hasta que Windows lo acepta.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Guardar en mi llavero</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Tu llavero está bloqueado con tu contraseña de Wild OS, así que las contraseñas guardadas solo se pueden leer mientras tienes la sesión iniciada. No se guarda nada hasta que el servidor lo acepta.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Tu llavero está bloqueado con tu contraseña de Loomra OS, así que las contraseñas guardadas solo se pueden leer mientras tienes la sesión iniciada. No se guarda nada hasta que el servidor lo acepta.</translation>
         </message>
         <message>
             <source>Cancel</source>

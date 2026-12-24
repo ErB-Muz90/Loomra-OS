@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ไม่พบ “%1” ตรวจสอบการสะกดแล้วลองอีกครั้ง</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ไม่พบ “%1” ตรวจสอบการสะกดแล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>ไดรฟ์ไม่ได้เสียบอยู่แล้ว</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>ไฟล์ฟอร์แมตได้เฉพาะไดรฟ์แบบถอดได้ และไม่ฟอร์แมตไดรฟ์ที่ Wild OS ทำงานอยู่</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>ไฟล์ฟอร์แมตได้เฉพาะไดรฟ์แบบถอดได้ และไม่ฟอร์แมตไดรฟ์ที่ Loomra OS ทำงานอยู่</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>ไม่สามารถเปิดอิมเมจดิสก์นี้ได้ ตรวจสอบว่าคุณอ่านไฟล์นี้ได้ แล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>ไม่สามารถเปิดอิมเมจดิสก์นี้ได้ ไฟล์อาจเสียหาย หรือไม่ใช่อิมเมจดิสก์ประเภทที่ Wild OS อ่านได้</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>ไม่สามารถเปิดอิมเมจดิสก์นี้ได้ ไฟล์อาจเสียหาย หรือไม่ใช่อิมเมจดิสก์ประเภทที่ Loomra OS อ่านได้</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 ไม่มีโฟลเดอร์ที่แชร์ชื่อ %2 ตรวจสอบชื่อแล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 แชร์ไฟล์ผ่าน SMB1 เท่านั้น ซึ่งเป็นวิธีเก่าที่ไม่ปลอดภัยแล้ว Wild OS จึงไม่ใช้ เปิด SMB2 หรือ SMB3 ในการตั้งค่าของอุปกรณ์ แล้วลองอีกครั้ง</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 แชร์ไฟล์ผ่าน SMB1 เท่านั้น ซึ่งเป็นวิธีเก่าที่ไม่ปลอดภัยแล้ว Loomra OS จึงไม่ใช้ เปิด SMB2 หรือ SMB3 ในการตั้งค่าของอุปกรณ์ แล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>เรียกใช้ %1 หรือไม่</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>ทางลัดนี้เริ่มโปรแกรมที่ไม่ได้มาพร้อมกับ Wild OS หรือ Store เรียกใช้เฉพาะเมื่อคุณรู้ว่ามาจากไหน</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>ทางลัดนี้เริ่มโปรแกรมที่ไม่ได้มาพร้อมกับ Loomra OS หรือ Store เรียกใช้เฉพาะเมื่อคุณรู้ว่ามาจากไหน</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>ไม่มีรายการนี้อยู่อีกแล้ว อาจถูกย้ายหรือลบไปแล้ว</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS ไม่สามารถ%1ได้</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS ไม่สามารถ%1ได้</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 สร้างมาสำหรับโปรเซสเซอร์ประเภทอื่น จึงทำงานบนพีซีเครื่องนี้ไม่ได้ ให้ดาวน์โหลดเวอร์ชันที่ระบุ x86_64 หรือ amd64 แทน</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>นี่คือโปรแกรมที่ไม่ได้มาพร้อมกับ Wild OS หรือ Store และยังไม่มีการตรวจสอบ โปรแกรมนี้เปิดและเปลี่ยนแปลงไฟล์ใดของคุณก็ได้ เรียกใช้เฉพาะเมื่อคุณไว้วางใจแหล่งที่มา</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>นี่คือโปรแกรมที่ไม่ได้มาพร้อมกับ Loomra OS หรือ Store และยังไม่มีการตรวจสอบ โปรแกรมนี้เปิดและเปลี่ยนแปลงไฟล์ใดของคุณก็ได้ เรียกใช้เฉพาะเมื่อคุณไว้วางใจแหล่งที่มา</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>รายการที่ลบไม่อยู่ในถังรีไซเคิลอีกแล้ว จึงนำกลับมาไม่ได้</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS ไม่สามารถเปิดสิ่งนี้ได้</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS ไม่สามารถเปิดสิ่งนี้ได้</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>พิมพ์ตำแหน่งที่ทางลัดควรไป</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS ไม่พบ “%1” ตรวจสอบการสะกดแล้วลองอีกครั้ง</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS ไม่พบ “%1” ตรวจสอบการสะกดแล้วลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>นั่นไม่ใช่ตำแหน่งที่ Wild OS รู้จัก พิมพ์โฟลเดอร์หรือไฟล์ เช่น ~/Documents หรือที่อยู่เว็บ</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>นั่นไม่ใช่ตำแหน่งที่ Loomra OS รู้จัก พิมพ์โฟลเดอร์หรือไฟล์ เช่น ~/Documents หรือที่อยู่เว็บ</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>เปิดในกล่องปลอดภัยหรือไม่</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 แยกออกจากไฟล์ของคุณและเครือข่าย ไม่มีเสียงหรือกล้อง สิ่งที่บันทึกไว้จะหายไปเมื่อปิด วิธีนี้หยุดอันตรายได้เกือบทั้งหมด แต่โปรแกรมที่สร้างมาโจมตี Wild OS เองอาจยังหลุดออกมาได้</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 แยกออกจากไฟล์ของคุณและเครือข่าย ไม่มีเสียงหรือกล้อง สิ่งที่บันทึกไว้จะหายไปเมื่อปิด วิธีนี้หยุดอันตรายได้เกือบทั้งหมด แต่โปรแกรมที่สร้างมาโจมตี Loomra OS เองอาจยังหลุดออกมาได้</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1173,8 +1173,8 @@
             <translation>ไฟล์</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>ไฟล์ฟอร์แมตได้เฉพาะไดรฟ์แบบถอดได้ เช่น แฟลชไดรฟ์ USB และการ์ด SD และไม่ฟอร์แมตไดรฟ์ที่ Wild OS ทำงานอยู่</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>ไฟล์ฟอร์แมตได้เฉพาะไดรฟ์แบบถอดได้ เช่น แฟลชไดรฟ์ USB และการ์ด SD และไม่ฟอร์แมตไดรฟ์ที่ Loomra OS ทำงานอยู่</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1465,8 +1465,8 @@
             <translation>ฟอร์แมต%1นี้หรือไม่</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>%1 นี้ไม่มีสิ่งที่ Wild OS อ่านได้ จึงต้องฟอร์แมตก่อนจึงจะใช้งานได้ การฟอร์แมตจะลบทุกอย่างในไดรฟ์</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>%1 นี้ไม่มีสิ่งที่ Loomra OS อ่านได้ จึงต้องฟอร์แมตก่อนจึงจะใช้งานได้ การฟอร์แมตจะลบทุกอย่างในไดรฟ์</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1943,8 +1943,8 @@
             <translation>โฟลเดอร์นี้อยู่บนไดรฟ์ที่คุณถอดออกได้ ใครก็ตามที่เสียบไดรฟ์นี้กับคอมพิวเตอร์เครื่องอื่นจะเปิดไฟล์เหล่านี้ได้</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>โฟลเดอร์เหล่านี้เป็นของ Wild OS คุณดูได้ แต่มีเพียงผู้ดูแลระบบเท่านั้นที่เปลี่ยนแปลงได้</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>โฟลเดอร์เหล่านี้เป็นของ Loomra OS คุณดูได้ แต่มีเพียงผู้ดูแลระบบเท่านั้นที่เปลี่ยนแปลงได้</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2031,16 +2031,16 @@
             <translation>นี่คือไฟล์ ไม่ใช่โฟลเดอร์</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS ไม่สามารถเปิดโฟลเดอร์นี้ได้</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS ไม่สามารถเปิดโฟลเดอร์นี้ได้</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>ผู้ดูแลระบบ</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>คุณเปิดโฟลเดอร์นี้ในฐานะผู้ดูแลระบบ สิ่งที่คุณเปลี่ยนที่นี่จะเปลี่ยน Wild OS เอง จึงควรระวัง</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>คุณเปิดโฟลเดอร์นี้ในฐานะผู้ดูแลระบบ สิ่งที่คุณเปลี่ยนที่นี่จะเปลี่ยน Loomra OS เอง จึงควรระวัง</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2694,12 +2694,12 @@
             <translation>ส่งไปยังพีซีใกล้เคียง</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>พีซี Wild OS ในเครือข่ายนี้ที่ไม่ได้เชื่อมโยงกับเครื่องนี้ พีซีอีกเครื่องจะถามก่อนรับทุกอย่าง</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>พีซี Loomra OS ในเครือข่ายนี้ที่ไม่ได้เชื่อมโยงกับเครื่องนี้ พีซีอีกเครื่องจะถามก่อนรับทุกอย่าง</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>กำลังค้นหาพีซีใกล้เคียง พีซีเหล่านั้นต้องใช้ Wild OS และต้องตั้งเครือข่ายนี้เป็นส่วนตัวทั้งสองเครื่อง</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>กำลังค้นหาพีซีใกล้เคียง พีซีเหล่านั้นต้องใช้ Loomra OS และต้องตั้งเครือข่ายนี้เป็นส่วนตัวทั้งสองเครื่อง</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3555,8 +3555,8 @@
             <translation>ลายเซ็นดิจิทัลนี้ถูกต้อง</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>ลายเซ็นดิจิทัลนี้ไม่ถูกต้อง ไฟล์อาจมีการเปลี่ยนแปลงหลังจากที่ลงนาม หรือผู้ลงนามไม่ใช่ผู้ที่ Wild OS เชื่อถือ</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>ลายเซ็นดิจิทัลนี้ไม่ถูกต้อง ไฟล์อาจมีการเปลี่ยนแปลงหลังจากที่ลงนาม หรือผู้ลงนามไม่ใช่ผู้ที่ Loomra OS เชื่อถือ</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3571,8 +3571,8 @@
             <translation>เวลาที่ลงนาม</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>ตรวจสอบกับผู้ออกใบรับรองที่ Wild OS เชื่อถือโดยไม่ต้องออนไลน์ ใบรับรองที่ถูกเพิกถอนหลังจากนั้นจึงตรวจไม่พบ</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>ตรวจสอบกับผู้ออกใบรับรองที่ Loomra OS เชื่อถือโดยไม่ต้องออนไลน์ ใบรับรองที่ถูกเพิกถอนหลังจากนั้นจึงตรวจไม่พบ</translation>
         </message>
     </context>
     <context>
@@ -3733,8 +3733,8 @@
             <translation>ไปยัง</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS ไม่สามารถสร้าง %1 ที่นี่ได้ ตรวจสอบว่ามีพื้นที่ว่างและคุณบันทึกในโฟลเดอร์นี้ได้</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS ไม่สามารถสร้าง %1 ที่นี่ได้ ตรวจสอบว่ามีพื้นที่ว่างและคุณบันทึกในโฟลเดอร์นี้ได้</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

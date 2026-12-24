@@ -1,6 +1,6 @@
 /*
     SPDX-FileCopyrightText: 2020 Aleix Pol Gonzalez <aleixpol@kde.org>
-    SPDX-FileCopyrightText: 2026 Wild OS <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS <dev@wildos.io>
 
     SPDX-License-Identifier: LGPL-2.0-or-later
 

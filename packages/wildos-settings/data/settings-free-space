@@ -98,7 +98,7 @@ LABELS = {"bin": "Recycle Bin", "restorePoints": "old restore points", "updates"
 DOWNLOADS_MIN = 100 * 1024 * 1024
 DOWNLOADS_DAYS = 90
 
-# Wild OS's own apps (Recommends of wildos-desktop, so each can be
+# Loomra OS's own apps (Recommends of wildos-desktop, so each can be
 # uninstalled) and what each keeps in the home folder, from where their
 # code puts it. Only an app's own settings, index and state: what people
 # make with them lives in Notes, Recordings, Music, Videos, Pictures and
@@ -827,9 +827,9 @@ def large_downloads():
                 continue
             if not stat.S_ISREG(st.st_mode) or st.st_size < DOWNLOADS_MIN:
                 continue
-            # Wild OS mounts its disk with noatime, so the file's access
+            # Loomra OS mounts its disk with noatime, so the file's access
             # time says nothing. Last opened is the later of when it was
-            # last written (downloaded) and when Wild OS's recent files
+            # last written (downloaded) and when Loomra OS's recent files
             # last saw it opened.
             last = max(st.st_mtime, opened.get(p, 0))
             if last < cutoff:
@@ -1053,7 +1053,7 @@ def asker():
 
 def open_cache_files(uid):
     """As root: the files under one person's cache folders that their
-    running programs have open or mapped. Wild OS's hardened kernel keeps
+    running programs have open or mapped. Loomra OS's hardened kernel keeps
     people from reading even their own processes' open files, so the
     person's half asks for this through the measure action. Only paths
     inside that person's caches are handed back."""
@@ -1238,7 +1238,7 @@ def read_prefs():
 
 def notify(title, body):
     try:
-        subprocess.run(["notify-send", "--app-name=Wild OS", "--icon=drive-harddisk", title, body],
+        subprocess.run(["notify-send", "--app-name=Loomra OS", "--icon=drive-harddisk", title, body],
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=30)
     except (OSError, subprocess.TimeoutExpired):
         pass
@@ -1294,7 +1294,7 @@ def person_run(items, downloads, auto):
             names = [LABELS[k] for k in PAGE_ITEMS if k in freed]
             names[0] = names[0][0].upper() + names[0][1:]
             notify("Space was freed up automatically",
-                   "The disk was nearly full, so Wild OS cleared %s: %s."
+                   "The disk was nearly full, so Loomra OS cleared %s: %s."
                    % (size_text(sum(freed.values())), word_list(names)))
     os.close(fd)
     return {"items": out, "freed": summary["bytes"], "auto": auto}

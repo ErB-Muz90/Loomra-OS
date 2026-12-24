@@ -5,7 +5,7 @@ import WildOS.UI as UI
 import "components"
 import "components/messages.js" as Messages
 
-// Wild OS sign-in screen for SDDM 0.21 (Qt 6). Visual spec: Lock.dc.html.
+// Loomra OS sign-in screen for SDDM 0.21 (Qt 6). Visual spec: Lock.dc.html.
 // SDDM provides the context objects sddm, userModel, sessionModel, keyboard
 // and config. The controls are WildOS.UI's; the greeter runs as the sddm
 // user, which has no settings of its own, so they take the Glacier accent
@@ -306,7 +306,7 @@ Item {
                 shadow: true
                 // SDDM hands every user without a face the stock .face.icon
                 // from its faces directory; that counts as no picture, so the
-                // Wild OS default shows instead.
+                // Loomra OS default shows instead.
                 source: {
                     const icon = root.hasUserList ? root.currentIcon : "";
                     if (icon.length === 0 || /\/sddm\/faces\/\.face\.icon$/.test(icon)) {

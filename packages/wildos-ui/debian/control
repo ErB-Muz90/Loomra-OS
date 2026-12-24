@@ -1,7 +1,7 @@
 Source: wildos-ui
 Section: libs
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends:
  debhelper-compat (= 13),
  cmake,
@@ -27,9 +27,9 @@ Depends:
  qml6-module-qtquick-effects,
  qml6-module-qtquick-window,
  wildos-fonts,
-Description: Wild OS controls, the shared QML module WildOS.UI
+Description: Loomra OS controls, the shared QML module WildOS.UI
  The buttons, switches, check boxes, fields, drop-downs, menus, tabs,
- title bars, rows, cards, dialogs and icons every Wild OS app, panel
+ title bars, rows, cards, dialogs and icons every Loomra OS app, panel
  widget and system screen draws, in one place so they look and behave
  the same everywhere. Colours follow the accent and the dark or light
  scheme chosen in Settings, and text follows the system text size.

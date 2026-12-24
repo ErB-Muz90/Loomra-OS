@@ -135,7 +135,7 @@ PageScroll {
             width: parent.width
             iconName: "link"
             title: qsTr("Link another PC first")
-            description: qsTr("Mirrored folders works between PCs running Wild OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.")
+            description: qsTr("Mirrored folders works between PCs running Loomra OS that are linked in Linked devices. A linked PC shows up here when it's on the same network.")
         }
     }
 

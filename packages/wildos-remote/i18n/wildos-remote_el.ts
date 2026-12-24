@@ -1433,8 +1433,8 @@
             <translation>Όνομα</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Φορητός υπολογιστής Wild OS</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Φορητός υπολογιστής Loomra OS</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>Αποθήκευση στην κλειδοθήκη μου</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Η κλειδοθήκη σας είναι κλειδωμένη με τον κωδικό πρόσβασης του Wild OS, επομένως οι αποθηκευμένοι κωδικοί πρόσβασης είναι αναγνώσιμοι μόνο όσο είστε συνδεδεμένοι. Τίποτα δεν αποθηκεύεται μέχρι να το αποδεχθούν τα Windows.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Η κλειδοθήκη σας είναι κλειδωμένη με τον κωδικό πρόσβασης του Loomra OS, επομένως οι αποθηκευμένοι κωδικοί πρόσβασης είναι αναγνώσιμοι μόνο όσο είστε συνδεδεμένοι. Τίποτα δεν αποθηκεύεται μέχρι να το αποδεχθούν τα Windows.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>Αποθήκευση στην κλειδοθήκη μου</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Η κλειδοθήκη σας είναι κλειδωμένη με τον κωδικό πρόσβασης του Wild OS, επομένως οι αποθηκευμένοι κωδικοί πρόσβασης είναι αναγνώσιμοι μόνο όσο είστε συνδεδεμένοι. Τίποτα δεν αποθηκεύεται μέχρι να το αποδεχθεί ο διακομιστής.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Η κλειδοθήκη σας είναι κλειδωμένη με τον κωδικό πρόσβασης του Loomra OS, επομένως οι αποθηκευμένοι κωδικοί πρόσβασης είναι αναγνώσιμοι μόνο όσο είστε συνδεδεμένοι. Τίποτα δεν αποθηκεύεται μέχρι να το αποδεχθεί ο διακομιστής.</translation>
         </message>
         <message>
             <source>Cancel</source>

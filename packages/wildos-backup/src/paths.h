@@ -81,7 +81,7 @@ inline QString folderHelper()
 
 inline const char *keyringService()
 {
-    return "Wild OS Backup";
+    return "Loomra OS Backup";
 }
 inline const char *keyringKey()
 {

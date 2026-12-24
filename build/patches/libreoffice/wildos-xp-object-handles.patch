@@ -11,7 +11,7 @@ Description: Round object handles and a rotate handle, as in Office
  centre (SdrDragRotate, with the usual angle snapping). Writer keeps its own
  frame dragging, so it gets the round handles but no rotate handle.
  Rotation mode and its red handles are unchanged.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/svx/inc/wildosrotatehdl.hxx
@@ -29,7 +29,7 @@ Forwarded: not-needed
 +#include <basegfx/vector/b2dvector.hxx>
 +#include <svx/svdhdl.hxx>
 +
-+// Wild OS: the round arrow above a selected object, as in Office. Dragging
++// Loomra OS: the round arrow above a selected object, as in Office. Dragging
 +// it rotates the selection about its centre, with no second click into
 +// LibreOffice's rotation mode. It sits a fixed number of pixels beyond the
 +// top middle handle, in the direction away from the object.
@@ -61,7 +61,7 @@ Forwarded: not-needed
          }
 +        else if (dynamic_cast<WildOSRotateHdl*>(pHdl))
 +        {
-+            // Wild OS: the rotate handle turns the selection about its
++            // Loomra OS: the rotate handle turns the selection about its
 +            // centre whatever the drag mode.
 +            if (!IsRotateAllowed(true))
 +                return false;
@@ -88,7 +88,7 @@ Forwarded: not-needed
 +
 +namespace
 +{
-+// Wild OS: the handles around a selected object are round and white with an
++// Loomra OS: the handles around a selected object are round and white with an
 +// accent ring, as in Office, rather than small coloured squares. Sizes are in
 +// screen pixels, so they stay the same at any zoom.
 +class WildOSHandlePrimitive final : public drawinglayer::primitive2d::DiscreteMetricDependentPrimitive2D
@@ -324,7 +324,7 @@ Forwarded: not-needed
          }
      }
  
-+    // Wild OS: a rotate handle above the selection, beyond its top middle
++    // Loomra OS: a rotate handle above the selection, beyond its top middle
 +    // handle, as in Office. Writer drags its frames its own way, so not there.
 +    bool bCanRotate = nMarkCount > 0;
 +    for (size_t nMarkNum = 0; bCanRotate && nMarkNum < nMarkCount; ++nMarkNum)

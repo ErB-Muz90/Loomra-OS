@@ -67,8 +67,8 @@
             <translation>Et tomt widescreen-slide, klar til en titel.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>En tom A4-side med Wild OS-typografierne.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>En tom A4-side med Loomra OS-typografierne.</translation>
         </message>
         <message>
             <source>Home</source>

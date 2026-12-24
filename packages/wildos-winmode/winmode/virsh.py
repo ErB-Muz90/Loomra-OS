@@ -164,7 +164,7 @@ def set_stats_period(domain, seconds):
 
 def set_memory(domain, kib):
     """Inflates or deflates the balloon, live: memory Windows gives up goes
-    back to Wild OS."""
+    back to Loomra OS."""
     run("setmem", domain, str(int(kib)), "--live", timeout=30)
 
 

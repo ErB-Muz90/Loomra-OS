@@ -225,8 +225,8 @@
             <translation>Externá jednotka</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Toto je inštalačný USB kľúč Wild OS, takže nemôže obsahovať zálohy.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Toto je inštalačný USB kľúč Loomra OS, takže nemôže obsahovať zálohy.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Vaše heslo zálohy</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Vaše zálohy sú šifrované týmto heslom. Je uložené vo vašom zväzku kľúčov, takže si ho Zálohovanie nikdy nevyžiada. Ak ale zväzok kľúčov stratíte, napríklad pri prechode na nový počítač alebo pri preinštalovaní, budete toto heslo potrebovať na získanie súborov späť. Bez neho nikto zálohy neotvorí, ani Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Vaše zálohy sú šifrované týmto heslom. Je uložené vo vašom zväzku kľúčov, takže si ho Zálohovanie nikdy nevyžiada. Ak ale zväzok kľúčov stratíte, napríklad pri prechode na nový počítač alebo pri preinštalovaní, budete toto heslo potrebovať na získanie súborov späť. Bez neho nikto zálohy neotvorí, ani Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Zálohovanie bolo zastavené.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Nástroj na zálohovanie, ktorý je súčasťou Wild OS, sa nepodarilo spustiť. Môže to vyriešiť inštalácia najnovších aktualizácií.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Nástroj na zálohovanie, ktorý je súčasťou Loomra OS, sa nepodarilo spustiť. Môže to vyriešiť inštalácia najnovších aktualizácií.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Žiada sa vytvorenie priečinka Zálohovania na jednotke</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS nemôže zapisovať na túto jednotku. Použite jednotku naformátovanú pre Windows alebo Mac (exFAT), alebo povoľte Zálohovaniu vytvoriť jeho priečinok.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS nemôže zapisovať na túto jednotku. Použite jednotku naformátovanú pre Windows alebo Mac (exFAT), alebo povoľte Zálohovaniu vytvoriť jeho priečinok.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

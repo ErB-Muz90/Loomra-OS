@@ -308,8 +308,8 @@
             <translation>Anbefalet</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Åbner Wild OS' problemside med din titel og beskrivelse udfyldt. Rapporten gemmes i Overførsler, klar til at trække ind. Kræver en gratis GitHub-konto.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Åbner Loomra OS' problemside med din titel og beskrivelse udfyldt. Rapporten gemmes i Overførsler, klar til at trække ind. Kræver en gratis GitHub-konto.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopiér kun beskrivelsen</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Kun dine ord og Wild OS-versionen. Ingen logfiler eller oplysninger om denne pc.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Kun dine ord og Loomra OS-versionen. Ingen logfiler eller oplysninger om denne pc.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Hvad skete der?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Hvilken del af Wild OS?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Hvilken del af Loomra OS?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Om denne pc</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS-version, pc'ens model, grafik og hukommelse</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS-version, pc'ens model, grafik og hukommelse</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, pc'ens model, grafik og hukommelse</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, pc'ens model, grafik og hukommelse</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

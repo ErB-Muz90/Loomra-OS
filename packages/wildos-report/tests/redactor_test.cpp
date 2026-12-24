@@ -1,4 +1,4 @@
-// The redactor against log lines of the kind a Wild OS report carries. All
+// The redactor against log lines of the kind a Loomra OS report carries. All
 // of it is made up: the account is Alex Morgan (alex) on alex-laptop, at
 // home on "Morgan Family 5G" and at work on "BrightDesk Guest".
 

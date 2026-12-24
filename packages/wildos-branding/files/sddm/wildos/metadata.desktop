@@ -1,12 +1,12 @@
 [SddmGreeterTheme]
-Name=Wild OS
-Description=Wild OS sign-in screen
-Author=Wild OS
-Copyright=Wild OS
+Name=Loomra OS
+Description=Loomra OS sign-in screen
+Author=Loomra OS
+Copyright=Loomra OS
 License=GPL-3.0-or-later
 Type=sddm-theme
 Version=0.1.0
-Website=https://wildos.io
+Website=https://github.com/ErB-Muz90/Loomra-OS
 Screenshot=preview.png
 MainScript=Main.qml
 ConfigFile=theme.conf

@@ -125,7 +125,7 @@ PlasmoidItem {
 
     // Folders of pinned apps, made by dropping one app on another as on
     // Windows 11. Each is { id, name, apps }; the apps stay pinned, so the
-    // rest of Wild OS still sees them as pinned to Start.
+    // rest of Loomra OS still sees them as pinned to Start.
     property var pinFolders: {
         try {
             const list = JSON.parse(Plasmoid.configuration.pinFolders || "[]");
@@ -283,15 +283,15 @@ PlasmoidItem {
         }
     }
 
-    // Settings ships with Wild OS; if it has gone, say so rather than open
-    // KDE's own settings, which Wild OS never shows.
+    // Settings ships with Loomra OS; if it has gone, say so rather than open
+    // KDE's own settings, which Loomra OS never shows.
     function settingsMissing(): void {
-        executable.connectSource("notify-send -a 'Wild OS' -i preferences-system " + Helpers.shellQuote(qsTr("Settings is missing"))
+        executable.connectSource("notify-send -a 'Loomra OS' -i preferences-system " + Helpers.shellQuote(qsTr("Settings is missing"))
             + " " + Helpers.shellQuote(qsTr("Reinstall it from the Store to change this.")));
         start.close();
     }
 
-    // Opens a page of the Wild OS Settings app. Kicker cannot pass arguments,
+    // Opens a page of the Loomra OS Settings app. Kicker cannot pass arguments,
     // so the app's own Exec line is run with --page through kstart, which
     // keeps it attributed to the app. Returns false when the app is missing
     // so callers can say so.
@@ -345,7 +345,7 @@ PlasmoidItem {
     }
 
     // Removing software is the Store's job, as on Windows, so Uninstall
-    // opens the app's page there; Wild OS's own apps and apps in the home
+    // opens the app's page there; Loomra OS's own apps and apps in the home
     // folder or in Windows mode open their Uninstall in Settings > Installed
     // apps.
     function uninstallApp(favoriteId: string): void {
@@ -379,7 +379,7 @@ PlasmoidItem {
     // pinnedIndex is the app's place among the pins when the menu was
     // opened on a pinned tile.
     // trigger(actionId, argument) runs one of the app's Kicker actions.
-    // The Wild OS taskbar (org.wildos.tasks) is not one of the task managers
+    // The Loomra OS taskbar (org.wildos.tasks) is not one of the task managers
     // Plasma's app models know, so Start pins apps through the taskbar's
     // settings, which it watches.
     function taskbarApplet(): var {

@@ -96,16 +96,16 @@
             <translation>Érintse meg a biztonsági kulcsot.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation>A Wild OS most nem tudta ellenőrizni a jelszavakat. Az újrapróbálkozáshoz válassza az Igen lehetőséget.</translation>
+            <source>Loomra OS couldn't check passwords just now. Select Yes to try again.</source>
+            <translation>A Loomra OS most nem tudta ellenőrizni a jelszavakat. Az újrapróbálkozáshoz válassza az Igen lehetőséget.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
             <translation>Ez a kérés már nem hagyható jóvá, bármi is a jelszó. Válassza a Nem lehetőséget, majd próbálja újra a kérést küldő alkalmazásban.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation>A Wild OS nem tudta ellenőrizni ezt a jelszót, ezért nem számít hibásnak. Próbálja újra.</translation>
+            <source>Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
+            <translation>A Loomra OS nem tudta ellenőrizni ezt a jelszót, ezért nem számít hibásnak. Próbálja újra.</translation>
         </message>
     </context>
     <context>
@@ -253,12 +253,12 @@
             <translation>Ez egy 32 bites alkalmazás, a Szigorú és a Maximális védelem pedig kikapcsolva tartja a 32 bites alkalmazásokat. A használatához előbb válassza a Normál védelmet a Beállítások &gt; Adatvédelem és biztonság alatt.</translation>
         </message>
         <message>
-            <source>%1 is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>A(z) %1 32 bites alkalmazás, a Wild OS pedig biztonsági okból kikapcsolva tartja ezeket. A bekapcsolás lehetővé teszi a futtatását, de hozzáadja a rendszer egy olyan részét, amely súlyos biztonsági hibákat mutatott. Újraindítás szükséges.</translation>
+            <source>%1 is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>A(z) %1 32 bites alkalmazás, a Loomra OS pedig biztonsági okból kikapcsolva tartja ezeket. A bekapcsolás lehetővé teszi a futtatását, de hozzáadja a rendszer egy olyan részét, amely súlyos biztonsági hibákat mutatott. Újraindítás szükséges.</translation>
         </message>
         <message>
-            <source>This is a 32-bit app, and Wild OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
-            <translation>Ez egy 32 bites alkalmazás, a Wild OS pedig biztonsági okból kikapcsolva tartja ezeket. A bekapcsolás lehetővé teszi a futtatását, de hozzáadja a rendszer egy olyan részét, amely súlyos biztonsági hibákat mutatott. Újraindítás szükséges.</translation>
+            <source>This is a 32-bit app, and Loomra OS keeps them off for security. Turning them on lets it run, but adds a part of the system that has had serious security flaws. It takes a restart.</source>
+            <translation>Ez egy 32 bites alkalmazás, a Loomra OS pedig biztonsági okból kikapcsolva tartja ezeket. A bekapcsolás lehetővé teszi a futtatását, de hozzáadja a rendszer egy olyan részét, amely súlyos biztonsági hibákat mutatott. Újraindítás szükséges.</translation>
         </message>
         <message>
             <source>Not now</source>
@@ -332,8 +332,8 @@
             <translation>Előfordulhat, hogy a(z) %1 nem működik</translation>
         </message>
         <message>
-            <source>Wild OS couldn't find a driver for it.</source>
-            <translation>A Wild OS nem talált hozzá illesztőprogramot.</translation>
+            <source>Loomra OS couldn't find a driver for it.</source>
+            <translation>A Loomra OS nem talált hozzá illesztőprogramot.</translation>
         </message>
         <message>
             <source>Select to choose what happens with memory cards.</source>
@@ -372,8 +372,8 @@
             <translation>A(z) %1 nem állítható be</translation>
         </message>
         <message>
-            <source>Wild OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
-            <translation>A Wild OS nem tudta letölteni az illesztőprogramot. Ellenőrizze, hogy csatlakozik-e az internethez, majd húzza ki a nyomtatót, és csatlakoztassa újra.</translation>
+            <source>Loomra OS couldn't download its driver. Check you're online, then unplug the printer and plug it back in.</source>
+            <translation>A Loomra OS nem tudta letölteni az illesztőprogramot. Ellenőrizze, hogy csatlakozik-e az internethez, majd húzza ki a nyomtatót, és csatlakoztassa újra.</translation>
         </message>
         <message>
             <source>It's set up and ready to print.</source>
@@ -427,12 +427,12 @@
             <translation>Újraindítás után kezdenek működni. A megnyitott alkalmazások előbb mentési kérést kapnak.</translation>
         </message>
         <message>
-            <source>We noticed you installed %1. Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Észrevettük, hogy telepítette a(z) %1 alkalmazást. Sok játékhoz szükség van az alábbi két dologra, amelyeket a Wild OS biztonsági okokból kikapcsolva tart. Bekapcsolásuk kissé csökkenti a védelmet.</translation>
+            <source>We noticed you installed %1. Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Észrevettük, hogy telepítette a(z) %1 alkalmazást. Sok játékhoz szükség van az alábbi két dologra, amelyeket a Loomra OS biztonsági okokból kikapcsolva tart. Bekapcsolásuk kissé csökkenti a védelmet.</translation>
         </message>
         <message>
-            <source>Many games need the two things below, which Wild OS keeps off for security. Turning them on lowers your protection a little.</source>
-            <translation>Sok játékhoz szükség van az alábbi két dologra, amelyeket a Wild OS biztonsági okokból kikapcsolva tart. Bekapcsolásuk kissé csökkenti a védelmet.</translation>
+            <source>Many games need the two things below, which Loomra OS keeps off for security. Turning them on lowers your protection a little.</source>
+            <translation>Sok játékhoz szükség van az alábbi két dologra, amelyeket a Loomra OS biztonsági okokból kikapcsolva tart. Bekapcsolásuk kissé csökkenti a védelmet.</translation>
         </message>
         <message>
             <source>Steam and 32-bit games</source>
@@ -463,12 +463,12 @@
             <translation>Lehetővé teszi az Easy Anti-Cheatet használó online játékok indítását. Némelyikhez a számítógép firmware-ében is el kell végezni néhány lépést, ezeket a Beállítások megmutatja.</translation>
         </message>
         <message>
-            <source>Turning these on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Ezek bekapcsolásához újraindítás szükséges. A Wild OS újraindítás előtt rákérdez, így előbb befejezheti, amit éppen csinál.</translation>
+            <source>Turning these on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Ezek bekapcsolásához újraindítás szükséges. A Loomra OS újraindítás előtt rákérdez, így előbb befejezheti, amit éppen csinál.</translation>
         </message>
         <message>
-            <source>Turning this on takes a restart. Wild OS asks before it restarts, so you can finish what you are doing first.</source>
-            <translation>Ennek bekapcsolásához újraindítás szükséges. A Wild OS újraindítás előtt rákérdez, így előbb befejezheti, amit éppen csinál.</translation>
+            <source>Turning this on takes a restart. Loomra OS asks before it restarts, so you can finish what you are doing first.</source>
+            <translation>Ennek bekapcsolásához újraindítás szükséges. A Loomra OS újraindítás előtt rákérdez, így előbb befejezheti, amit éppen csinál.</translation>
         </message>
         <message>
             <source>Waiting for your password</source>
@@ -635,8 +635,8 @@
             <translation>Megvárhatja, amíg válaszol, vagy bezárhatja. Bezáráskor a nem mentett munka elveszhet.</translation>
         </message>
         <message>
-            <source>It's running on another computer, so Wild OS can only wait for it to respond.</source>
-            <translation>Egy másik számítógépen fut, ezért a Wild OS csak a válaszára várhat.</translation>
+            <source>It's running on another computer, so Loomra OS can only wait for it to respond.</source>
+            <translation>Egy másik számítógépen fut, ezért a Loomra OS csak a válaszára várhat.</translation>
         </message>
         <message>
             <source>Close the app</source>
@@ -650,8 +650,8 @@
     <context>
         <name>PermissionCard</name>
         <message>
-            <source>Wild OS security</source>
-            <translation>Wild OS biztonság</translation>
+            <source>Loomra OS security</source>
+            <translation>Loomra OS biztonság</translation>
         </message>
         <message>
             <source>Allow %1 to make changes to this computer?</source>
@@ -666,8 +666,8 @@
             <translation>Alkalmazás</translation>
         </message>
         <message>
-            <source>Verified: part of Wild OS</source>
-            <translation>Ellenőrizve: a Wild OS része</translation>
+            <source>Verified: part of Loomra OS</source>
+            <translation>Ellenőrizve: a Loomra OS része</translation>
         </message>
         <message>
             <source>Not verified. %1</source>
@@ -836,16 +836,16 @@
             <translation>Semmit sem sikerült bekapcsolni. Próbálja újra a Beállítások &gt; Játék területen.</translation>
         </message>
         <message>
-            <source>Wild OS will restart at %1</source>
-            <translation>A Wild OS újraindul ekkor: %1</translation>
+            <source>Loomra OS will restart at %1</source>
+            <translation>A Loomra OS újraindul ekkor: %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
             <translation>A frissítés befejezéséhez, a választott időpontban. Addig mentse a munkáját.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 minutes</source>
-            <translation>A Wild OS %1 perc múlva újraindul</translation>
+            <source>Loomra OS will restart in %1 minutes</source>
+            <translation>A Loomra OS %1 perc múlva újraindul</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
@@ -871,12 +871,12 @@
             <translation>Indítsa újra a frissítés befejezéséhez</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>A Wild OS 1 másodperc múlva újraindul, a választott időpontban. Az alkalmazások és ablakok ott nyílnak meg újra, ahol hagyta őket.</translation>
+            <source>Loomra OS will restart in 1 second, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>A Loomra OS 1 másodperc múlva újraindul, a választott időpontban. Az alkalmazások és ablakok ott nyílnak meg újra, ahol hagyta őket.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
-            <translation>A Wild OS %1 másodperc múlva újraindul, a választott időpontban. Az alkalmazások és ablakok ott nyílnak meg újra, ahol hagyta őket.</translation>
+            <source>Loomra OS will restart in %1 seconds, at the time you chose. Your apps and windows will reopen where you left them.</source>
+            <translation>A Loomra OS %1 másodperc múlva újraindul, a választott időpontban. Az alkalmazások és ablakok ott nyílnak meg újra, ahol hagyta őket.</translation>
         </message>
         <message>
             <source>A security update is ready, with %1.</source>
@@ -923,12 +923,12 @@
             <translation>Újraindítás most</translation>
         </message>
         <message>
-            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>A Wild OS 1 másodperc múlva újraindul, mivel senki sem használja a gépet. A mentetlen munkát tartalmazó alkalmazások előbb felajánlják a mentést.</translation>
+            <source>Loomra OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>A Loomra OS 1 másodperc múlva újraindul, mivel senki sem használja a gépet. A mentetlen munkát tartalmazó alkalmazások előbb felajánlják a mentést.</translation>
         </message>
         <message>
-            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation>A Wild OS %1 másodperc múlva újraindul, mivel senki sem használja a gépet. A mentetlen munkát tartalmazó alkalmazások előbb felajánlják a mentést.</translation>
+            <source>Loomra OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation>A Loomra OS %1 másodperc múlva újraindul, mivel senki sem használja a gépet. A mentetlen munkát tartalmazó alkalmazások előbb felajánlják a mentést.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
@@ -1078,20 +1078,20 @@
     <context>
         <name>Verifier</name>
         <message>
-            <source>The request isn't part of Wild OS.</source>
-            <translation>A kérés nem a Wild OS része.</translation>
+            <source>The request isn't part of Loomra OS.</source>
+            <translation>A kérés nem a Loomra OS része.</translation>
         </message>
         <message>
-            <source>The program isn't part of Wild OS.</source>
-            <translation>A program nem a Wild OS része.</translation>
+            <source>The program isn't part of Loomra OS.</source>
+            <translation>A program nem a Loomra OS része.</translation>
         </message>
         <message>
-            <source>The app isn't part of Wild OS.</source>
-            <translation>Az alkalmazás nem a Wild OS része.</translation>
+            <source>The app isn't part of Loomra OS.</source>
+            <translation>Az alkalmazás nem a Loomra OS része.</translation>
         </message>
         <message>
-            <source>The script isn't part of Wild OS.</source>
-            <translation>A szkript nem a Wild OS része.</translation>
+            <source>The script isn't part of Loomra OS.</source>
+            <translation>A szkript nem a Loomra OS része.</translation>
         </message>
         <message>
             <source>The request was changed after it was installed.</source>
@@ -1110,36 +1110,36 @@
             <translation>A szkript a telepítés után módosult.</translation>
         </message>
         <message>
-            <source>The request comes from outside Wild OS.</source>
-            <translation>A kérés a Wild OS-en kívülről érkezik.</translation>
+            <source>The request comes from outside Loomra OS.</source>
+            <translation>A kérés a Loomra OS-en kívülről érkezik.</translation>
         </message>
         <message>
-            <source>The program comes from outside Wild OS.</source>
-            <translation>A program a Wild OS-en kívülről származik.</translation>
+            <source>The program comes from outside Loomra OS.</source>
+            <translation>A program a Loomra OS-en kívülről származik.</translation>
         </message>
         <message>
-            <source>The app comes from outside Wild OS.</source>
-            <translation>Az alkalmazás a Wild OS-en kívülről származik.</translation>
+            <source>The app comes from outside Loomra OS.</source>
+            <translation>Az alkalmazás a Loomra OS-en kívülről származik.</translation>
         </message>
         <message>
-            <source>The script comes from outside Wild OS.</source>
-            <translation>A szkript a Wild OS-en kívülről származik.</translation>
+            <source>The script comes from outside Loomra OS.</source>
+            <translation>A szkript a Loomra OS-en kívülről származik.</translation>
         </message>
         <message>
-            <source>The request comes from %1, not from Wild OS.</source>
-            <translation>A kérés innen érkezik: %1, nem a Wild OS-ből.</translation>
+            <source>The request comes from %1, not from Loomra OS.</source>
+            <translation>A kérés innen érkezik: %1, nem a Loomra OS-ből.</translation>
         </message>
         <message>
-            <source>The program comes from %1, not from Wild OS.</source>
-            <translation>A program innen származik: %1, nem a Wild OS-ből.</translation>
+            <source>The program comes from %1, not from Loomra OS.</source>
+            <translation>A program innen származik: %1, nem a Loomra OS-ből.</translation>
         </message>
         <message>
-            <source>The app comes from %1, not from Wild OS.</source>
-            <translation>Az alkalmazás innen származik: %1, nem a Wild OS-ből.</translation>
+            <source>The app comes from %1, not from Loomra OS.</source>
+            <translation>Az alkalmazás innen származik: %1, nem a Loomra OS-ből.</translation>
         </message>
         <message>
-            <source>The script comes from %1, not from Wild OS.</source>
-            <translation>A szkript innen származik: %1, nem a Wild OS-ből.</translation>
+            <source>The script comes from %1, not from Loomra OS.</source>
+            <translation>A szkript innen származik: %1, nem a Loomra OS-ből.</translation>
         </message>
         <message>
             <source>Wants to install updates for the system.</source>
@@ -1158,12 +1158,12 @@
             <translation>Az újraindításra váró frissítéseket szeretné megszakítani.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS the next time the computer restarts.</source>
-            <translation>A Wild OS-t szeretné frissíteni a számítógép következő újraindításakor.</translation>
+            <source>Wants to upgrade Loomra OS the next time the computer restarts.</source>
+            <translation>A Loomra OS-t szeretné frissíteni a számítógép következő újraindításakor.</translation>
         </message>
         <message>
-            <source>Wants to upgrade Wild OS to a new version.</source>
-            <translation>A Wild OS-t szeretné új verzióra frissíteni.</translation>
+            <source>Wants to upgrade Loomra OS to a new version.</source>
+            <translation>A Loomra OS-t szeretné új verzióra frissíteni.</translation>
         </message>
         <message>
             <source>Wants to install an app for everyone on this computer.</source>
@@ -1574,8 +1574,8 @@
             <translation>Windows-alkalmazások</translation>
         </message>
         <message>
-            <source>Wants to allow a USB device Wild OS blocked, until you unplug it.</source>
-            <translation>A Wild OS által blokkolt USB-eszközt szeretne engedélyezni a kihúzásáig.</translation>
+            <source>Wants to allow a USB device Loomra OS blocked, until you unplug it.</source>
+            <translation>A Loomra OS által blokkolt USB-eszközt szeretne engedélyezni a kihúzásáig.</translation>
         </message>
         <message>
             <source>Wants to turn off the camera or microphone for every app.</source>
@@ -1598,8 +1598,8 @@
             <translation>Módosítani szeretné, hogyan keres a számítógép frissítéseket.</translation>
         </message>
         <message>
-            <source>Wants to change how Wild OS installs updates.</source>
-            <translation>Módosítani szeretné, hogyan telepíti a Wild OS a frissítéseket.</translation>
+            <source>Wants to change how Loomra OS installs updates.</source>
+            <translation>Módosítani szeretné, hogyan telepíti a Loomra OS a frissítéseket.</translation>
         </message>
         <message>
             <source>Wants to change who can use this computer.</source>
@@ -1638,16 +1638,16 @@
             <translation>%1 annak ellenére, hogy egy alkalmazás kérte a visszatartását.</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know this request.</source>
-            <translation>A Wild OS nem ismeri ezt a kérést.</translation>
+            <source>Loomra OS doesn't know this request.</source>
+            <translation>A Loomra OS nem ismeri ezt a kérést.</translation>
         </message>
         <message>
             <source>The app was installed from an outside app source.</source>
             <translation>Az alkalmazás külső alkalmazásforrásból lett telepítve.</translation>
         </message>
         <message>
-            <source>It installs a package from a file, from outside Wild OS, and nothing has checked it.</source>
-            <translation>Fájlból, a Wild OS-en kívülről telepít csomagot, és semmi sem ellenőrizte.</translation>
+            <source>It installs a package from a file, from outside Loomra OS, and nothing has checked it.</source>
+            <translation>Fájlból, a Loomra OS-en kívülről telepít csomagot, és semmi sem ellenőrizte.</translation>
         </message>
         <message>
             <source>An app</source>
@@ -1673,8 +1673,8 @@
             <translation>Futás Windows-módban</translation>
         </message>
         <message>
-            <source>Windows apps use the same camera, microphone and speakers as the rest of Wild OS. The light by your camera and the tray icon show when they're in use.</source>
-            <translation>A Windows-alkalmazások ugyanazt a kamerát, mikrofont és hangszórókat használják, mint a Wild OS többi része. A kamera melletti fény és a tálcaikon jelzi, ha használatban vannak.</translation>
+            <source>Windows apps use the same camera, microphone and speakers as the rest of Loomra OS. The light by your camera and the tray icon show when they're in use.</source>
+            <translation>A Windows-alkalmazások ugyanazt a kamerát, mikrofont és hangszórókat használják, mint a Loomra OS többi része. A kamera melletti fény és a tálcaikon jelzi, ha használatban vannak.</translation>
         </message>
         <message>
             <source>Camera</source>
@@ -1767,12 +1767,12 @@
             <translation>A Windows leállítása bezárja őket, és a nem mentett módosítások elvesznek. Előbb mentse a munkáját bennük, vagy mentse inkább a Windows-módot lemezre, ami mindent úgy tart meg, ahogy van.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
-            <translation>Semmi sem vész el. A Wild OS pontosan úgy tudja megtartani őket, ahogy vannak, a nem mentett módosításokkal együtt, és a következő bejelentkezéskor újra megnyitja őket.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you sign in.</source>
+            <translation>Semmi sem vész el. A Loomra OS pontosan úgy tudja megtartani őket, ahogy vannak, a nem mentett módosításokkal együtt, és a következő bejelentkezéskor újra megnyitja őket.</translation>
         </message>
         <message>
-            <source>Nothing will be lost. Wild OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
-            <translation>Semmi sem vész el. A Wild OS pontosan úgy tudja megtartani őket, ahogy vannak, a nem mentett módosításokkal együtt, és a következő bekapcsoláskor újra megnyitja őket.</translation>
+            <source>Nothing will be lost. Loomra OS can keep them exactly as they are, unsaved changes included, and reopen them next time you switch on.</source>
+            <translation>Semmi sem vész el. A Loomra OS pontosan úgy tudja megtartani őket, ahogy vannak, a nem mentett módosításokkal együtt, és a következő bekapcsoláskor újra megnyitja őket.</translation>
         </message>
         <message>
             <source>Your Windows apps are still open</source>
@@ -1791,12 +1791,12 @@
             <translation>Nyílt</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in 1 second.</source>
-            <translation>Ha nem választ, a Wild OS 1 másodperc múlva megtartja a munkáját.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in 1 second.</source>
+            <translation>Ha nem választ, a Loomra OS 1 másodperc múlva megtartja a munkáját.</translation>
         </message>
         <message>
-            <source>If you don't choose, Wild OS keeps your work in %1 seconds.</source>
-            <translation>Ha nem választ, a Wild OS %1 másodperc múlva megtartja a munkáját.</translation>
+            <source>If you don't choose, Loomra OS keeps your work in %1 seconds.</source>
+            <translation>Ha nem választ, a Loomra OS %1 másodperc múlva megtartja a munkáját.</translation>
         </message>
         <message>
             <source>Go back</source>

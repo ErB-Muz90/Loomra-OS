@@ -1,4 +1,4 @@
-// wildos-backup: Backup, the Wild OS backup app. Encrypted backups of the
+// wildos-backup: Backup, the Loomra OS backup app. Encrypted backups of the
 // home folder to the person's own external drive, with restic, on a
 // schedule. Nothing leaves the PC: no cloud, no network.
 //
@@ -158,7 +158,7 @@ int main(int argc, char *argv[])
     }
 
     // A QApplication, not a QGuiApplication: only then does the KDE
-    // platform theme hand the folder dialog to the Wild OS one.
+    // platform theme hand the folder dialog to the Loomra OS one.
     QApplication app(argc, argv);
     identify(app);
     app.setApplicationDisplayName(QStringLiteral("Backup"));
@@ -166,7 +166,7 @@ int main(int argc, char *argv[])
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-backup")));
 
     QCommandLineParser parser;
-    parser.setApplicationDescription(QStringLiteral("Wild OS Backup"));
+    parser.setApplicationDescription(QStringLiteral("Loomra OS Backup"));
     parser.addHelpOption();
     parser.addVersionOption();
     parser.addOption({QStringLiteral("run"), QStringLiteral("Back up now, with no window.")});

@@ -1,7 +1,7 @@
 Source: wildos-live
 Section: misc
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -19,7 +19,7 @@ Depends:
  sudo,
  kwin-wayland,
  qemu-guest-agent,
-Description: Wild OS live session
+Description: Loomra OS live session
  Configuration that only belongs on the live ISO: a passwordless live user
  that logs straight into the desktop, and the installer launcher. The
  installer removes this package from the installed system, which also removes

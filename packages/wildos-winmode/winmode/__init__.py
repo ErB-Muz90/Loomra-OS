@@ -1,4 +1,4 @@
-"""Wild OS Windows mode: the host side.
+"""Loomra OS Windows mode: the host side.
 
 winmoded        the system service (system.py), root: libvirt, the guest
                 channels, the lifecycle state machine and idle policy

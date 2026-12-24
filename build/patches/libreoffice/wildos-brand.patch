@@ -1,5 +1,5 @@
-Description: Wild OS Office instead of LibreOffice wherever people look
- The product name comes from configuration (ooName, set to Wild OS Office by
+Description: Loomra OS Office instead of LibreOffice wherever people look
+ The product name comes from configuration (ooName, set to Loomra OS Office by
  wildos-office), and most strings say %PRODUCTNAME. This covers the rest:
  .
  Strings that spell LibreOffice out, in English or in a translation, go
@@ -24,14 +24,14 @@ Description: Wild OS Office instead of LibreOffice wherever people look
  The start-up picture (oosplash and the in-process splash) comes from
  program/wildos/intro.png and reads its colours from program/wildos/splashrc
  (both installed by wildos-office) ahead of Debian's sofficerc, so its
- progress bar takes the Wild OS accent.
+ progress bar takes the Loomra OS accent.
  .
  Saved files: Office files name only the product and version as the
  program that saved them. ODF keeps LibreOffice_project in its generator,
  which LibreOffice itself reads to pick layout compatibility. Tables trusts
- the formula results of files saved under the Wild OS name as it did under
+ the formula results of files saved under the Loomra OS name as it did under
  LibreOffice's.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/desktop/source/app/app.cxx
@@ -48,7 +48,7 @@ Forwarded: not-needed
      return theCommandLineArgs;
  }
  
-+// Wild OS: the LibreOffice name written into a string, as translations of
++// Loomra OS: the LibreOffice name written into a string, as translations of
 +// every language do in places, reads as the product name, and the app names
 +// as Write, Tables and Slides. Copyright and licence lines keep the name:
 +// they say who holds the copyright, and that must not change.
@@ -108,7 +108,7 @@ Forwarded: not-needed
 +                   .replaceAll(OUString(sProduct + "Calc"), u"Tables")
 +                   .replaceAll(OUString(sProduct + "Impress"), u"Slides");
 +    }
-+    // The Start Center's English names read as Wild OS's do.
++    // The Start Center's English names read as Loomra OS's do.
 +    sRet = sRet.replaceAll(u"Writer Document", u"Write document")
 +               .replaceAll(u"Calc Spreadsheet", u"Tables spreadsheet")
 +               .replaceAll(u"Impress Presentation", u"Slides presentation");
@@ -142,7 +142,7 @@ Forwarded: not-needed
  void ConfigurationAccess_UICommand::fillInfoFromResult( CmdToInfoMap& rCmdInfo, const OUString& aLabel )
  {
 -    OUString aStr(aLabel.replaceAll("%PRODUCTNAME", utl::ConfigManager::getProductName()));
-+    // Wild OS: through the same string hook as the rest of the UI, so a
++    // Loomra OS: through the same string hook as the rest of the UI, so a
 +    // label that names LibreOffice outright reads as the product too.
 +    OUString aStr(Translate::ExpandVariables(aLabel).replaceAll(
 +        "%PRODUCTNAME", utl::ConfigManager::getProductName()));
@@ -203,7 +203,7 @@ Forwarded: not-needed
 -           + "?LOvers=" + utl::ConfigManager::getProductVersion()
 -           + "&LOlocale=" + LanguageTag(utl::ConfigManager::getUILocale()).getBcp47();
 -    m_pReleaseNotesButton->set_uri(sURL);
-+    // Wild OS: no LibreOffice credits, website, release notes or vendor and
++    // Loomra OS: no LibreOffice credits, website, release notes or vendor and
 +    // copyright lines here. The one link left opens the licence information,
 +    // which keeps the copyright notices of LibreOffice and everything in it.
 +    m_pCreditsButton->hide();
@@ -229,7 +229,7 @@ Forwarded: not-needed
      if (aCalcMode.isEmpty())
          aCalcMode = " default";
 -    sMisc += "Calc:" + aCalcMode;
-+    sMisc += "Tables:" + aCalcMode; // Wild OS: Calc is Tables
++    sMisc += "Tables:" + aCalcMode; // Loomra OS: Calc is Tables
  
      return sMisc;
  }
@@ -240,7 +240,7 @@ Forwarded: not-needed
      OUString aBaseName = u"/"_ustr + sName;
  
 -    OUString uri = "$BRAND_BASE_DIR/" LIBO_ETC_FOLDER + aBaseName + ".svg";
-+    // Wild OS: its own pictures in program/wildos stand in for LibreOffice's.
++    // Loomra OS: its own pictures in program/wildos stand in for LibreOffice's.
 +    OUString uri = "$BRAND_BASE_DIR/" LIBO_ETC_FOLDER "/wildos" + aBaseName + ".svg";
      rtl::Bootstrap::expandMacros( uri );
  
@@ -261,7 +261,7 @@ Forwarded: not-needed
      OUString aBaseName(OUStringChar('/') + pName);
      OUString aPng( u".png"_ustr );
  
-+    // Wild OS: its own start-up picture in program/wildos comes first.
++    // Loomra OS: its own start-up picture in program/wildos comes first.
 +    if (tryLoadPng( aBaseDir, Concat2View("/wildos" + aBaseName + aPng), rBitmap))
 +        return true;
 +
@@ -275,7 +275,7 @@ Forwarded: not-needed
      {
          OUString sProductName(utl::ConfigManager::getProductName());
 -        if (m_pDocument->IsUserInteractionEnabled() && xDocProps->getGenerator().indexOf(sProductName) == -1)
-+        // Wild OS: the generator has the product name with its spaces made
++        // Loomra OS: the generator has the product name with its spaces made
 +        // underscores, and every LibreOffice build, ours too, names
 +        // LibreOffice_project after it.
 +        const OUString aGenerator(xDocProps->getGenerator());
@@ -304,7 +304,7 @@ Forwarded: not-needed
      writeElement( pAppProps, XML_DigSig,                "digital signature" );
  #endif  /* def OOXTODO */
 -    writeElement( pAppProps, XML_Application,           utl::DocInfoHelper::GetGeneratorString() );
-+    // Wild OS: Word, Excel and PowerPoint show this as the program that saved
++    // Loomra OS: Word, Excel and PowerPoint show this as the program that saved
 +    // the file, so only the product and version, not the build details.
 +    {
 +        OUString aApplication(utl::DocInfoHelper::GetGeneratorString());
@@ -322,7 +322,7 @@ Forwarded: not-needed
  void ExtMgrDialog::setGetExtensionsURL( const OUString &rURL )
  {
      m_xGetExtensions->set_uri( rURL );
-+    // Wild OS sets no website, and then there is nothing to link to.
++    // Loomra OS sets no website, and then there is nothing to link to.
 +    m_xGetExtensions->set_visible( !rURL.isEmpty() );
  }
  
@@ -334,7 +334,7 @@ Forwarded: not-needed
                                  aFNameWithoutExt = SvxResId(RID_SVXSTR_COLOR_PALETTE_MATERIAL);
                              else if (aFNameWithoutExt == "libreoffice")
 -                                aFNameWithoutExt = "LibreOffice";
-+                                continue; // Wild OS: LibreOffice's brand colours
++                                continue; // Loomra OS: LibreOffice's brand colours
                              else if (aFNameWithoutExt == "freecolour-hlc")
                                  aFNameWithoutExt = SvxResId(RID_SVXSTR_COLOR_PALETTE_FREECOLOURHLC);
                              pPalette.reset(new PaletteSOC(aFileStat.getFileURL(), aFNameWithoutExt));
@@ -352,7 +352,7 @@ Forwarded: not-needed
  
          OString aThemeNameUTF8 = aWalker.attribute("name"_ostr);
          OUString aThemeName = OStringToOUString(aThemeNameUTF8, RTL_TEXTENCODING_UTF8);
-+        // Wild OS: LibreOffice's default theme goes by the product name.
++        // Loomra OS: LibreOffice's default theme goes by the product name.
 +        if (aThemeName == "LibreOffice")
 +            aThemeName = utl::ConfigManager::getProductName();
  
@@ -395,7 +395,7 @@ Forwarded: not-needed
          }
          mxDonateButton->set_label(sDonate);
      }
-+    // Wild OS sets no extension website, and then nothing to link to.
++    // Loomra OS sets no extension website, and then nothing to link to.
 +    if (officecfg::Office::Common::Menus::ExtensionsURL::get().isEmpty())
 +        mxExtensionsButton->hide();
  
@@ -409,7 +409,7 @@ Forwarded: not-needed
      m_xMoreDictsLink->connect_activate_link(LINK(this, SvxLinguTabPage, OnLinkClick));
 -    if (officecfg::Office::Security::Hyperlinks::Open::get() == SvtExtendedSecurityOptions::OPEN_NEVER)
 -        m_xMoreDictsBox->hide();
-+    // Wild OS: more dictionaries come from LibreOffice's website; not offered.
++    // Loomra OS: more dictionaries come from LibreOffice's website; not offered.
 +    m_xMoreDictsBox->hide();
  
      if (comphelper::LibreOfficeKit::isActive())
@@ -432,7 +432,7 @@ Forwarded: not-needed
      m_xMoreDictsLink->connect_activate_link(LINK(this, SvxEditModulesDlg, OnLinkClick));
 -    if (officecfg::Office::Security::Hyperlinks::Open::get() == SvtExtendedSecurityOptions::OPEN_NEVER)
 -        m_xMoreDictsLink->hide();
-+    m_xMoreDictsLink->hide(); // Wild OS: LibreOffice's website, not offered
++    m_xMoreDictsLink->hide(); // Loomra OS: LibreOffice's website, not offered
  
      // set that we want the checkbox shown if spellchecking is available
      m_xLanguageLB->SetLanguageList(SvxLanguageListFlags::EMPTY, false, false, true);
@@ -447,7 +447,7 @@ Forwarded: not-needed
 -    {
 -        m_xMoreColors->hide();
 -    }
-+    // Wild OS: more palettes come from LibreOffice's website; not offered.
++    // Loomra OS: more palettes come from LibreOffice's website; not offered.
 +    m_xMoreColors->hide();
  }
  
@@ -458,7 +458,7 @@ Forwarded: not-needed
      m_xSchemeList->connect_changed(LINK(this, SvxAppearanceTabPage, SchemeChangeHdl));
      m_xSchemeList->connect_popup_toggled(LINK(this, SvxAppearanceTabPage, SchemeListToggleHdl));
      m_xMoreThemesBtn->connect_clicked(LINK(this, SvxAppearanceTabPage, MoreThemesHdl));
-+    // Wild OS: more themes and icons come from LibreOffice's website.
++    // Loomra OS: more themes and icons come from LibreOffice's website.
 +    m_xMoreThemesBtn->hide();
 +    m_xMoreIconsBtn->hide();
  
@@ -470,7 +470,7 @@ Forwarded: not-needed
      mxThemes->set_size_request(-1, mxThemes->get_height_rows(6));
  
      mxMoreGalleries->connect_clicked(LINK(this, GalleryBrowser, OnMoreGalleriesClick));
-+    mxMoreGalleries->hide(); // Wild OS: LibreOffice's website, not offered
++    mxMoreGalleries->hide(); // Loomra OS: LibreOffice's website, not offered
  
      // disable creation of new themes if a writable directory is not available
      if( mpGallery->GetUserURL().GetProtocol() == INetProtocol::NotValid )
@@ -481,7 +481,7 @@ Forwarded: not-needed
      fillFolderComboBox();
  
 -    mxActionBar->set_item_visible(MNI_ACTION_EXTENSIONS, true);
-+    // Wild OS: more templates come from LibreOffice's website; not offered.
++    // Loomra OS: more templates come from LibreOffice's website; not offered.
 +    mxActionBar->set_item_visible(MNI_ACTION_EXTENSIONS, false);
      mxActionBar->set_item_visible(MNI_ACTION_IMPORT, true);
      mxActionBar->set_item_visible(MNI_ACTION_NEW_FOLDER, true);
@@ -492,7 +492,7 @@ Forwarded: not-needed
  // Read keys from soffice{.ini|rc}:
  OUString implReadBootstrapKey( const OUString& _rKey )
  {
-+    // Wild OS: its own settings (the progress bar in the Wild OS accent)
++    // Loomra OS: its own settings (the progress bar in the Loomra OS accent)
 +    // come first, from a file wildos-office installs, over Debian's
 +    // /etc/libreoffice/sofficerc.
 +    static rtl::Bootstrap aWildOS = []
@@ -513,7 +513,7 @@ Forwarded: not-needed
      pSuffix = pBuffer + pAppPath->length;
      rtl_string_release( pAppPath );
  
-+    /* Wild OS: its own start-up picture, installed by wildos-office */
++    /* Loomra OS: its own start-up picture, installed by wildos-office */
 +    strcpy (pSuffix, "wildos/intro" IMG_SUFFIX);
 +    if ( splash_load_bmp( splash, pBuffer ) )
 +        goto cleanup; /* success */
@@ -525,7 +525,7 @@ Forwarded: not-needed
         get_bootstrap_value( size,  2, handle, "ProgressSize" );
      }
  
-+    /* Wild OS: the progress bar colours from wildos-office's splashrc win
++    /* Loomra OS: the progress bar colours from wildos-office's splashrc win
 +       over Debian's sofficerc. A key the file lacks leaves the value. */
 +    {
 +        rtl_uString *pWildOS = NULL, *pName = NULL;

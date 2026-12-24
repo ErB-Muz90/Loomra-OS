@@ -4,7 +4,7 @@ import QtQuick.Layouts
 import WildOS.Notes
 import WildOS.UI as UI
 
-// Wild OS Notes (AppNotes.dc): the title bar, the sidebar of notebooks and
+// Loomra OS Notes (AppNotes.dc): the title bar, the sidebar of notebooks and
 // tags, the list of notes, and the open note.
 UI.AppWindow {
     id: window

@@ -12,7 +12,7 @@
 #include <QVariant>
 
 // The person's own signatures and initials, kept in the keyring (KWallet
-// through QtKeychain) under "Wild OS PDF" and nowhere else: nothing is
+// through QtKeychain) under "Loomra OS PDF" and nowhere else: nothing is
 // written to a file. A signature is drawn (its pen strokes), typed (the
 // words, drawn in a handwriting font) or a picture (a PNG made from the
 // file chosen, with the white around it made see-through).

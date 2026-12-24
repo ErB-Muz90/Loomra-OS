@@ -1433,8 +1433,8 @@
             <translation>Name</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS-Laptop</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS-Laptop</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1964,8 +1964,8 @@
             <translation>In meinem Schlüsselbund speichern</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>Ihr Schlüsselbund ist mit Ihrem Wild OS-Kennwort gesperrt, daher sind gespeicherte Kennwörter nur lesbar, solange Sie angemeldet sind. Es wird nichts gespeichert, bevor Windows es akzeptiert.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>Ihr Schlüsselbund ist mit Ihrem Loomra OS-Kennwort gesperrt, daher sind gespeicherte Kennwörter nur lesbar, solange Sie angemeldet sind. Es wird nichts gespeichert, bevor Windows es akzeptiert.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>In meinem Schlüsselbund speichern</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>Ihr Schlüsselbund ist mit Ihrem Wild OS-Kennwort gesperrt, daher sind gespeicherte Kennwörter nur lesbar, solange Sie angemeldet sind. Es wird nichts gespeichert, bevor der Server es akzeptiert.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>Ihr Schlüsselbund ist mit Ihrem Loomra OS-Kennwort gesperrt, daher sind gespeicherte Kennwörter nur lesbar, solange Sie angemeldet sind. Es wird nichts gespeichert, bevor der Server es akzeptiert.</translation>
         </message>
         <message>
             <source>Cancel</source>

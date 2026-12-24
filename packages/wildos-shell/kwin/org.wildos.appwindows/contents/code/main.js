@@ -25,4 +25,4 @@ function step(by) {
     workspace.activeWindow = next;
 }
 
-registerShortcut("Wild OS next window of this app", "Next window of the same app", "Meta+`", () => step(1));
+registerShortcut("Loomra OS next window of this app", "Next window of the same app", "Meta+`", () => step(1));

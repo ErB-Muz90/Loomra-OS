@@ -37,7 +37,7 @@ Item {
                 iconName: "github"
                 title: qsTr("Open an issue on GitHub")
                 note: qsTr("Recommended")
-                description: qsTr("Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.")
+                description: qsTr("Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.")
                 checked: page.method === "github"
                 onClicked: page.method = "github"
             }
@@ -53,7 +53,7 @@ Item {
                 Layout.fillWidth: true
                 iconName: "copy"
                 title: qsTr("Copy the description only")
-                description: qsTr("Just your words and the Wild OS version. No logs or details about this PC.")
+                description: qsTr("Just your words and the Loomra OS version. No logs or details about this PC.")
                 checked: page.method === "copy"
                 onClicked: page.method = "copy"
             }

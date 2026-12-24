@@ -22,7 +22,7 @@ struct _GAsyncResult;
 
 // A day's events (today unless `day` is set) for the Calendar widget and
 // the taskbar clock's calendar, from evolution-data-server's calendar
-// service, the one Wild OS Mail's Calendar reads and syncs: the calendars
+// service, the one Loomra OS Mail's Calendar reads and syncs: the calendars
 // ticked in Calendar, with repeating events expanded, the same way
 // Calendar's CalendarEngine fetches them. Any change in those calendars,
 // and midnight, fetches the day again.

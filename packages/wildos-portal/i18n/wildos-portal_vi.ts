@@ -530,8 +530,8 @@
             <translation>Vị trí</translation>
         </message>
         <message>
-            <source>Wild OS cannot find "%1". Check the spelling and try again.</source>
-            <translation>Wild OS không tìm thấy "%1". Hãy kiểm tra chính tả và thử lại.</translation>
+            <source>Loomra OS cannot find "%1". Check the spelling and try again.</source>
+            <translation>Loomra OS không tìm thấy "%1". Hãy kiểm tra chính tả và thử lại.</translation>
         </message>
     </context>
     <context>

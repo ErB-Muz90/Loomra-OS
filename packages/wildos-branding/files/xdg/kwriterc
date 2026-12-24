@@ -3,13 +3,13 @@
 [General]
 Show welcome view for new window=false
 # Its menus live in the hamburger menu on the toolbar, for the slim header
-# every Wild OS app has (KWrite keeps this switch itself rather than in
+# every Loomra OS app has (KWrite keeps this switch itself rather than in
 # KXmlGui's, see build/patches/kxmlgui).
 Show Menu Bar=false
 
-# The editing area follows light and dark mode with the Wild OS colours.
+# The editing area follows light and dark mode with the Loomra OS colours.
 # Automatic selection picks the theme whose background is the window's base
-# colour, and Wild OS Light and Wild OS (wildos-light.theme, wildos.theme in
+# colour, and Loomra OS Light and Loomra OS (wildos-light.theme, wildos.theme in
 # /usr/share/org.kde.syntax-highlighting/themes) are drawn on exactly the
 # base colours of the two schemes. It also switches with open windows.
 [KTextEditor Renderer]

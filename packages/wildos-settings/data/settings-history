@@ -55,8 +55,8 @@ RESTORE_LOGS = ["/var/log/wildos-restore-points.log.1", "/var/log/wildos-restore
 LID_SNAPSHOTS = os.path.join(DIR, "lid-snapshots.json")
 # The lid closed and nothing followed within this long: it stayed on.
 LID_WAIT = 90
-# The label restore-points gives the point Reset Wild OS makes first.
-RESET_LABEL = "Before resetting Wild OS"
+# The label restore-points gives the point Reset Loomra OS makes first.
+RESET_LABEL = "Before resetting Loomra OS"
 
 COREDUMP = "fc2e22bc6ee647b6b90729ab34a250b1"
 SESSION_START = "8d45620c1a4348dbb17410da57c60c66"
@@ -1041,7 +1041,7 @@ def run_out(args, timeout=10):
 
 
 def disk_kind(device, removable):
-    """system (the disk Wild OS runs from), usb or other, for the words."""
+    """system (the disk Loomra OS runs from), usb or other, for the words."""
     base = os.path.basename(device)
     # A device-mapper device (the encrypted system, LVM) or a partition:
     # the disks under it.
@@ -1517,7 +1517,7 @@ def collect_restore(store):
             store.add("restore-point", t, {"label": p.get("label") or "", "summary": p.get("summary") or "",
                                            "kind": p.get("kind") or "", "point": p.get("id")}, tech, None,
                       event_id("restore", path, p.get("id"), t))
-            # Reset Wild OS makes this point first, from start-up recovery.
+            # Reset Loomra OS makes this point first, from start-up recovery.
             if p.get("label") == RESET_LABEL:
                 store.add("reset", t, {"point": p.get("id")}, tech, None, event_id("reset", path, p.get("id"), t))
     labels = {}

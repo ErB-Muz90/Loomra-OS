@@ -225,8 +225,8 @@
             <translation>வெளிப்புற டிரைவ்</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>இது ஒரு Wild OS நிறுவல் USB, அதனால் காப்புப் பிரதிகளை வைத்திருக்க முடியாது.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>இது ஒரு Loomra OS நிறுவல் USB, அதனால் காப்புப் பிரதிகளை வைத்திருக்க முடியாது.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>உங்கள் காப்புப் பிரதி கடவுச்சொல்</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>உங்கள் காப்புப் பிரதிகள் இந்தக் கடவுச்சொல்லால் குறியாக்கப்பட்டுள்ளன. இது உங்கள் சாவிக்கொத்தில் சேமிக்கப்பட்டுள்ளதால் காப்புப் பிரதி இதை ஒருபோதும் கேட்காது. ஆனால் புதிய கணினிக்கு மாறும்போது அல்லது மீண்டும் நிறுவும்போது போல உங்கள் சாவிக்கொத்து இழக்கப்பட்டால், உங்கள் கோப்புகளை மீட்க இந்தக் கடவுச்சொல் தேவைப்படும். இது இல்லாமல் யாராலும் உங்கள் காப்புப் பிரதிகளைத் திறக்க முடியாது, Wild OS ஆலும் முடியாது.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>உங்கள் காப்புப் பிரதிகள் இந்தக் கடவுச்சொல்லால் குறியாக்கப்பட்டுள்ளன. இது உங்கள் சாவிக்கொத்தில் சேமிக்கப்பட்டுள்ளதால் காப்புப் பிரதி இதை ஒருபோதும் கேட்காது. ஆனால் புதிய கணினிக்கு மாறும்போது அல்லது மீண்டும் நிறுவும்போது போல உங்கள் சாவிக்கொத்து இழக்கப்பட்டால், உங்கள் கோப்புகளை மீட்க இந்தக் கடவுச்சொல் தேவைப்படும். இது இல்லாமல் யாராலும் உங்கள் காப்புப் பிரதிகளைத் திறக்க முடியாது, Loomra OS ஆலும் முடியாது.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>காப்புப் பிரதி நிறுத்தப்பட்டது.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OS உடன் வரும் காப்புப் பிரதிக் கருவியைத் தொடங்க முடியவில்லை. சமீபத்திய புதுப்பிப்புகளை நிறுவினால் சரியாகலாம்.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OS உடன் வரும் காப்புப் பிரதிக் கருவியைத் தொடங்க முடியவில்லை. சமீபத்திய புதுப்பிப்புகளை நிறுவினால் சரியாகலாம்.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>டிரைவில் காப்புப் பிரதியின் கோப்புறையை உருவாக்க அனுமதி கேட்கிறது</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ஆல் இந்த டிரைவில் எழுத முடியாது. Windows அல்லது Mac க்காக வடிவமைக்கப்பட்ட (exFAT) டிரைவைப் பயன்படுத்தவும், அல்லது காப்புப் பிரதி தன் கோப்புறையை உருவாக்க அனுமதிக்கவும்.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ஆல் இந்த டிரைவில் எழுத முடியாது. Windows அல்லது Mac க்காக வடிவமைக்கப்பட்ட (exFAT) டிரைவைப் பயன்படுத்தவும், அல்லது காப்புப் பிரதி தன் கோப்புறையை உருவாக்க அனுமதிக்கவும்.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

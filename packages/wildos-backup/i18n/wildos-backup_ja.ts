@@ -225,8 +225,8 @@
             <translation>外付けドライブ</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>これは Wild OS のインストール用スティックのため、バックアップを保存できません。</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>これは Loomra OS のインストール用スティックのため、バックアップを保存できません。</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>バックアップのパスワード</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>バックアップはこのパスワードで暗号化されています。パスワードはキーリングに保存されるため、バックアップから入力を求められることはありません。ただし、新しい PC に移行したり再インストールしたりしてキーリングが失われた場合、ファイルを取り戻すにはこのパスワードが必要です。このパスワードがなければ、Wild OS を含め誰もバックアップを開けません。</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>バックアップはこのパスワードで暗号化されています。パスワードはキーリングに保存されるため、バックアップから入力を求められることはありません。ただし、新しい PC に移行したり再インストールしたりしてキーリングが失われた場合、ファイルを取り戻すにはこのパスワードが必要です。このパスワードがなければ、Loomra OS を含め誰もバックアップを開けません。</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>バックアップが停止されました。</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OS に付属のバックアップ ツールを起動できませんでした。最新の更新プログラムをインストールすると解決する場合があります。</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OS に付属のバックアップ ツールを起動できませんでした。最新の更新プログラムをインストールすると解決する場合があります。</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>ドライブにバックアップのフォルダーの作成を要求しています</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS はこのドライブに書き込めません。Windows や Mac 用にフォーマットされたドライブ (exFAT) を使用するか、バックアップによるフォルダーの作成を許可してください。</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS はこのドライブに書き込めません。Windows や Mac 用にフォーマットされたドライブ (exFAT) を使用するか、バックアップによるフォルダーの作成を許可してください。</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

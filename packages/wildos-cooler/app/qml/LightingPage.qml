@@ -5,7 +5,7 @@ import WildOS.UI as UI
 
 // The Lighting page (10.11, 10.15, 10.16): every light in this PC.
 //
-// On the left, the parts Wild OS knows of, with "Everything" above them.
+// On the left, the parts Loomra OS knows of, with "Everything" above them.
 // On the right, either all of them as they look now with the one effect
 // that runs across them (10.11), or one part and its zones (10.15), which
 // for a part that can only do white is 10.16.
@@ -99,7 +99,7 @@ Flickable {
                 width: parent.width - heading.width - 14
                 elide: Text.ElideRight
                 text: !page.ready || page.part === null ? qsTr("Every light in this PC, as it looks now. One effect runs across all of it.")
-                    : !page.part.controlled ? qsTr("A part Wild OS can see but does not control. Its lights are left as they are.")
+                    : !page.part.controlled ? qsTr("A part Loomra OS can see but does not control. Its lights are left as they are.")
                     : page.part.white ? qsTr("A part whose lights can only do white. Only the effects it can show are offered.")
                     : qsTr("One part and its zones. Name each one, say what shape it is, and count the lights where the part cannot.")
                 size: 13
@@ -118,9 +118,9 @@ Flickable {
                 : qsTr("No lights found")
             text: Lighting.state === "off" ? qsTr("Turn it on to see and set the lights of this PC. It is the same switch as Lighting on RGB keyboards and mice in Settings.")
                 : Lighting.state === "starting" || Lighting.state === "away" ? qsTr("This takes a few seconds.")
-                : Lighting.state === "failed" ? qsTr("OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.")
-                : Lighting.state === "missing" ? qsTr("Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.")
-                : qsTr("No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.")
+                : Lighting.state === "failed" ? qsTr("OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.")
+                : Lighting.state === "missing" ? qsTr("Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.")
+                : qsTr("No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.")
             action: Lighting.state === "off" ? qsTr("Turn on") : ""
             onActed: Lighting.turnOn()
         }
@@ -186,7 +186,7 @@ Flickable {
                         x: 4 + 15 + 10
                         y: 1
                         width: parent.width - x - 4
-                        text: qsTr("Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.")
+                        text: qsTr("Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.")
                         size: 12
                         line: 1.45
                         color: UI.Style.inkMuted

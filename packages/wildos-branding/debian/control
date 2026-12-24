@@ -1,7 +1,7 @@
 Source: wildos-branding
 Section: x11
 Priority: optional
-Maintainer: Wild OS Developers <dev@wildos.io>
+Maintainer: Loomra OS Developers <dev@wildos.io>
 Build-Depends: debhelper-compat (= 13), imagemagick, librsvg2-bin, python3, python3-pil, breeze-cursor-theme, qt6-l10n-tools
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
@@ -81,20 +81,20 @@ Recommends:
  qml6-module-qtquick-virtualkeyboard,
  qt6-virtualkeyboard-plugin,
 Conflicts: plasma-welcome
-Description: Wild OS look and feel
- The Wild OS desktop as drawn in the Wild OS Design System: dark glass
+Description: Loomra OS look and feel
+ The Loomra OS desktop as drawn in the Loomra OS Design System: dark glass
  colour scheme, Albert Sans typeface, Glacier accent, floating taskbar with the
  tray at its right end, boot and sign-in screens, icons, default wallpaper
  and logo.
  .
- It conflicts with plasma-welcome because Wild OS ships its own first-run
+ It conflicts with plasma-welcome because Loomra OS ships its own first-run
  experience.
 
 Package: wildos-fonts
 Architecture: all
 Multi-Arch: foreign
 Depends: ${misc:Depends}, fontconfig
-Description: Albert Sans, the Wild OS typeface
+Description: Albert Sans, the Loomra OS typeface
  The variable Albert Sans fonts, upright and italic, under the SIL Open
- Font Licence. Debian does not package them; every Wild OS app, the
+ Font Licence. Debian does not package them; every Loomra OS app, the
  installer and the desktop are set in them.

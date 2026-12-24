@@ -242,12 +242,12 @@ bool Language::needsSignOut() const
 
 QVariantList Language::languages() const
 {
-    // A language counts when the desktop shell and Wild OS's own apps are
+    // A language counts when the desktop shell and Loomra OS's own apps are
     // both translated into it. KDE has about 80 languages to our 43, and the
     // others gave a desktop half in English. US English has no translation
     // because it is the language KDE is written in, so it is added by hand.
     // Its list still falls back to UK English (see setLanguage), which keeps
-    // Wild OS's own wording, while apps with a US English translation, such
+    // Loomra OS's own wording, while apps with a US English translation, such
     // as the browser, use it. A language chosen before this rule stays
     // listed, so the box never shows a bare code.
     const QString ours = QStringLiteral("/usr/share/wildos/translations/wildos-settings_%1.qm");
@@ -395,7 +395,7 @@ void Language::setLanguage(const QString &code)
     auto config = KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals);
     KConfigGroup translations(config, QStringLiteral("Translations"));
     // UK English stands behind every other language, so anything a
-    // translation lacks reads in Wild OS's own words.
+    // translation lacks reads in Loomra OS's own words.
     const QString list = code == fallbackLanguage ? QStringLiteral("en_GB:en") : code + QStringLiteral(":en_GB:en");
     translations.writeEntry("LANGUAGE", list, KConfig::Notify);
     config->sync();

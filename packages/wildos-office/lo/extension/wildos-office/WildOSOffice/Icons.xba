@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE script:module PUBLIC "-//OpenOffice.org//DTD OfficeDocument 1.0//EN" "module.dtd">
-<script:module xmlns:script="http://openoffice.org/2000/script" script:name="Icons" script:language="StarBasic">REM The Wild OS icons come in two themes: light strokes for the dark Wild OS
+<script:module xmlns:script="http://openoffice.org/2000/script" script:name="Icons" script:language="StarBasic">REM The Loomra OS icons come in two themes: light strokes for the dark Loomra OS
 REM theme (wildos_dark_svg) and dark strokes for the light one (wildos_svg).
 REM LibreOffice keeps whichever theme is set whatever the window colours, so
 REM this reads the colours each document window was given and switches theme

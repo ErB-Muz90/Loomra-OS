@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS install progress: apt downloads
+Description=Loomra OS install progress: apt downloads
 
 # apt (in a terminal, a script, Steam's setup) fetches packages here before
 # any of its hooks run, so this starts the service in time to show the

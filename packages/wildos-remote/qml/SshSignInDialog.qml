@@ -145,7 +145,7 @@ Panel {
         }
         UI.Label {
             Layout.fillWidth: true
-            text: qsTr("Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.")
+            text: qsTr("Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.")
             size: 12
             color: UI.Style.inkMuted
             wrapMode: Text.Wrap

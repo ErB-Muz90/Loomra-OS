@@ -15,7 +15,7 @@ Page {
 
     signal message(string text)
 
-    // The ready-made ring colours. Theme follows the Wild OS accent.
+    // The ready-made ring colours. Theme follows the Loomra OS accent.
     readonly property var blends: [
         { name: qsTr("Dawn"), from: "#7fd0ff", to: "#8d7df0" },
         { name: qsTr("Dusk"), from: "#8d7df0", to: "#f08fb0" },
@@ -363,7 +363,7 @@ Page {
                 contentItem: Column {
                     OptionRow {
                         iconName: "mark"
-                        title: qsTr("Show the Wild OS mark")
+                        title: qsTr("Show the Loomra OS mark")
                         description: qsTr("A small W on the face")
 
                         UI.Toggle {

@@ -148,8 +148,8 @@
             <translation>작업을 완료하지 못했습니다. 변경된 내용은 없습니다.</translation>
         </message>
         <message>
-            <source>Wild OS didn't start properly</source>
-            <translation>Wild OS가 제대로 시작되지 않았습니다</translation>
+            <source>Loomra OS didn't start properly</source>
+            <translation>Loomra OS가 제대로 시작되지 않았습니다</translation>
         </message>
         <message>
             <source>Start-up options</source>
@@ -160,8 +160,8 @@
             <translation>시작하는 중에 두 번 멈췄습니다. 마지막 업데이트가 이 PC와 맞지 않았을 수 있습니다. 파일은 안전합니다.</translation>
         </message>
         <message>
-            <source>Choose how Wild OS starts. Your files are safe.</source>
-            <translation>Wild OS를 시작할 방법을 선택하세요. 파일은 안전합니다.</translation>
+            <source>Choose how Loomra OS starts. Your files are safe.</source>
+            <translation>Loomra OS를 시작할 방법을 선택하세요. 파일은 안전합니다.</translation>
         </message>
         <message>
             <source>Start the earlier version</source>
@@ -196,8 +196,8 @@
             <translation>옵션 더 보기</translation>
         </message>
         <message>
-            <source>Safe mode, reset Wild OS, repair tools, report a problem</source>
-            <translation>안전 모드, Wild OS 초기화, 복구 도구, 문제 보고</translation>
+            <source>Safe mode, reset Loomra OS, repair tools, report a problem</source>
+            <translation>안전 모드, Loomra OS 초기화, 복구 도구, 문제 보고</translation>
         </message>
         <message numerus="yes">
             <source>Arrow keys to choose, Enter to start. Starting the earlier version in %n seconds.</source>
@@ -240,8 +240,8 @@
             <translation>안전 모드로 시작하는 중</translation>
         </message>
         <message>
-            <source>Reset Wild OS</source>
-            <translation>Wild OS 초기화</translation>
+            <source>Reset Loomra OS</source>
+            <translation>Loomra OS 초기화</translation>
         </message>
         <message>
             <source>Back to how it was when installed, with or without your files</source>
@@ -356,12 +356,12 @@
             <translation>제거됨: 이 PC의 모든 항목(파일, 앱, 계정, Windows 모드). 새 디스크 암호를 선택하고 새 복구 키를 받습니다.</translation>
         </message>
         <message>
-            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Wild OS kept on this PC, so it works without the internet.</source>
-            <translation>약 15분 걸리며 PC가 한 번 다시 시작됩니다. 이 PC에 보관된 Wild OS 사본을 사용하므로 인터넷 없이도 작동합니다.</translation>
+            <source>Takes about 15 minutes and the PC restarts once. It uses the copy of Loomra OS kept on this PC, so it works without the internet.</source>
+            <translation>약 15분 걸리며 PC가 한 번 다시 시작됩니다. 이 PC에 보관된 Loomra OS 사본을 사용하므로 인터넷 없이도 작동합니다.</translation>
         </message>
         <message>
-            <source>Every file on this PC is deleted for good. The PC restarts, then Wild OS sets up again from the copy kept on this PC.</source>
-            <translation>이 PC의 모든 파일이 완전히 삭제됩니다. PC가 다시 시작된 후 이 PC에 보관된 사본으로 Wild OS를 다시 설정합니다.</translation>
+            <source>Every file on this PC is deleted for good. The PC restarts, then Loomra OS sets up again from the copy kept on this PC.</source>
+            <translation>이 PC의 모든 파일이 완전히 삭제됩니다. PC가 다시 시작된 후 이 PC에 보관된 사본으로 Loomra OS를 다시 설정합니다.</translation>
         </message>
         <message>
             <source>Keep my files</source>
@@ -380,8 +380,8 @@
             <translation>전체 디스크를 지우고 새 키로 암호화를 다시 설정합니다. PC를 판매하거나 양도할 때 사용하세요.</translation>
         </message>
         <message>
-            <source>Needs at least 4 GB of memory, because Wild OS runs from memory while the disk is wiped.</source>
-            <translation>디스크를 지우는 동안 Wild OS가 메모리에서 실행되므로 메모리가 4GB 이상 필요합니다.</translation>
+            <source>Needs at least 4 GB of memory, because Loomra OS runs from memory while the disk is wiped.</source>
+            <translation>디스크를 지우는 동안 Loomra OS가 메모리에서 실행되므로 메모리가 4GB 이상 필요합니다.</translation>
         </message>
         <message>
             <source>Next</source>
@@ -392,12 +392,12 @@
             <translation>초기화</translation>
         </message>
         <message>
-            <source>to reset Wild OS</source>
-            <translation>Wild OS를 초기화하려면</translation>
+            <source>to reset Loomra OS</source>
+            <translation>Loomra OS를 초기화하려면</translation>
         </message>
         <message>
-            <source>Resetting Wild OS. This takes about 15 minutes.</source>
-            <translation>Wild OS를 초기화하는 중입니다. 약 15분 걸립니다.</translation>
+            <source>Resetting Loomra OS. This takes about 15 minutes.</source>
+            <translation>Loomra OS를 초기화하는 중입니다. 약 15분 걸립니다.</translation>
         </message>
         <message>
             <source>to remove everything</source>
@@ -420,12 +420,12 @@
             <translation>시작 옵션으로 돌아가기</translation>
         </message>
         <message>
-            <source>Wild OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
-            <translation>Wild OS가 메모리에서 실행 중이므로 디스크를 지울 수 있습니다. 다음으로 설치 프로그램이 열립니다. 디스크를 선택하고 새 디스크 암호를 설정한 다음 새 복구 키를 적어 두세요. 이 PC의 모든 파일이 삭제됩니다.</translation>
+            <source>Loomra OS is running from memory, so the disk can be wiped. The installer opens next: choose the disk, set a new disk password and write down the new recovery key. Every file on this PC is deleted.</source>
+            <translation>Loomra OS가 메모리에서 실행 중이므로 디스크를 지울 수 있습니다. 다음으로 설치 프로그램이 열립니다. 디스크를 선택하고 새 디스크 암호를 설정한 다음 새 복구 키를 적어 두세요. 이 PC의 모든 파일이 삭제됩니다.</translation>
         </message>
         <message>
-            <source>Wipe the disk and set up Wild OS</source>
-            <translation>디스크를 지우고 Wild OS 설정</translation>
+            <source>Wipe the disk and set up Loomra OS</source>
+            <translation>디스크를 지우고 Loomra OS 설정</translation>
         </message>
         <message>
             <source>Asks for the disk password one last time</source>
@@ -444,8 +444,8 @@
             <translation>아무것도 제거하지 않기</translation>
         </message>
         <message>
-            <source>Restart and start Wild OS as it is</source>
-            <translation>다시 시작하여 Wild OS를 그대로 시작</translation>
+            <source>Restart and start Loomra OS as it is</source>
+            <translation>다시 시작하여 Loomra OS를 그대로 시작</translation>
         </message>
         <message>
             <source>English (UK)</source>

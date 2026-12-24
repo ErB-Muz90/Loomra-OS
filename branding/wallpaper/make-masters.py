@@ -6,7 +6,7 @@
 Run by hand when photos.json changes, not by the package build: the
 originals are 100 MB and more and stay out of the repository. Each photo is
 scaled and centre-cropped to 5120 by 2880 (16:9, 5K), the largest screen
-Wild OS draws for, and saved as photos/<id>.webp. Plasma scales that down
+Loomra OS draws for, and saved as photos/<id>.webp. Plasma scales that down
 for smaller screens and crops it for other shapes, so one size covers all.
 
 A wallpaper with a "generator" instead of a "file" is drawn by code, not

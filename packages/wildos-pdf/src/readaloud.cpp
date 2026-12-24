@@ -249,7 +249,7 @@ void ReadAloud::play()
 void ReadAloud::pause()
 {
     // Speech Dispatcher's own pause waits for the end of the piece with
-    // voices that don't report where they are, Wild OS's among them, so a
+    // voices that don't report where they are, Loomra OS's among them, so a
     // pause stops and Play says the piece again from its start.
     cancel();
     setPlaying(false);

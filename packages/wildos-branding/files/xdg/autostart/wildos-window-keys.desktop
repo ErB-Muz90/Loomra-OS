@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Wild OS window keys
+Name=Loomra OS window keys
 Exec=/usr/libexec/wildos/window-keys
 OnlyShowIn=KDE;
 NoDisplay=true

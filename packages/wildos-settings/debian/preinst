@@ -8,7 +8,7 @@ maliit_triplet() {
     esac
 }
 
-# KDE's systemsettings and kcmshell6 move aside so the redirect to Wild OS
+# KDE's systemsettings and kcmshell6 move aside so the redirect to Loomra OS
 # Settings can take their names (see kde-settings-redirect).
 if [ "$1" = "install" ] || [ "$1" = "upgrade" ]; then
     for bin in systemsettings kcmshell6; do

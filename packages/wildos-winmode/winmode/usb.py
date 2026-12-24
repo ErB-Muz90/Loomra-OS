@@ -11,7 +11,7 @@ Every device this module attaches carries a user alias (ua-wildos-usb-...),
 so the live definition itself says which devices are Windows mode's, and
 a restart of the service picks up where it was.
 
-Devices are never offered when Wild OS needs them (keyboards, mice and
+Devices are never offered when Loomra OS needs them (keyboards, mice and
 touchpads, the drive it runs from) and hubs are not shown. A device USB
 protection (usbguard) holds back stays held back: it is shown as blocked,
 with the same "Allow once" the shield offers, and nothing here changes
@@ -36,7 +36,7 @@ SYS_BLOCK = "/sys/class/block"
 UDEV_DATA = "/run/udev/data"
 POLKIT_ACTION = "org.wildos.winmode.usb"
 ALIAS_PREFIX = "ua-wildos-usb-"
-# Where Wild OS itself lives: a device holding any of these is never offered.
+# Where Loomra OS itself lives: a device holding any of these is never offered.
 SYSTEM_MOUNTS = ("/", "/boot", "/boot/efi", "/efi", "/usr", "/var", "/home",
                  "/run/live/medium", "/run/initramfs/live", "/lib/live/mount/medium")
 # A burst of udev events (a device and each of its interfaces, drivers
@@ -158,7 +158,7 @@ def udev_properties(path):
 
 
 def input_role(dev_path, udev_data=UDEV_DATA):
-    """keyboard or pointer when Wild OS takes typing or pointing from this
+    """keyboard or pointer when Loomra OS takes typing or pointing from this
     device (udev's input_id says so for each input device under it), else
     None."""
     role = None
@@ -228,7 +228,7 @@ def block_name(source, majmin, sys_dev="/sys/dev/block"):
 
 def disks_in_use(mountinfo="/proc/self/mountinfo", swaps="/proc/swaps", sys_block=SYS_BLOCK,
                  sys_dev="/sys/dev/block"):
-    """(system, mounted): the block devices Wild OS runs from (its own
+    """(system, mounted): the block devices Loomra OS runs from (its own
     mounts and swap), and every one with something mounted from it."""
     system, mounted = set(), set()
     try:
@@ -272,7 +272,7 @@ def device_key(vendor, product, serial):
 def scan(sysfs=SYSFS, udev_data=UDEV_DATA, in_use=None):
     """The USB devices plugged in, as the Settings page lists them, before
     anything about Windows: port, name, kind, key, the libvirt address and
-    alias, whether usbguard holds it back, and why Wild OS keeps it."""
+    alias, whether usbguard holds it back, and why Loomra OS keeps it."""
     system, mounted = in_use if in_use is not None else disks_in_use()
     found = []
     try:
@@ -503,7 +503,7 @@ class UsbManager:
         for alias in detach:
             try:
                 virsh.run("detach-device-alias", self.domain, alias, "--live", timeout=30)
-                log("given back to Wild OS:", alias)
+                log("given back to Loomra OS:", alias)
             except virsh.VirshError as e:
                 if "no device found" not in str(e).lower():
                     log("couldn't give back", alias, e)
@@ -537,7 +537,7 @@ class UsbManager:
         for alias in sorted(attached):
             try:
                 virsh.run("detach-device-alias", self.domain, alias, "--live", timeout=30)
-                log("given back to Wild OS before saving Windows:", alias)
+                log("given back to Loomra OS before saving Windows:", alias)
             except virsh.VirshError as e:
                 log("couldn't give back", alias, e)
 
@@ -593,7 +593,7 @@ class UsbManager:
             defer.done("That device isn't plugged in any more.")
             return
         if use and dev["problem"] in ("keyboard", "pointer", "system", "blocked"):
-            defer.done("Wild OS needs this device, so it can't go to Windows." if dev["problem"] != "blocked"
+            defer.done("Loomra OS needs this device, so it can't go to Windows." if dev["problem"] != "blocked"
                        else "USB protection is blocking this device. Allow it first.")
             return
         if use:
@@ -602,7 +602,7 @@ class UsbManager:
             self.remembered.pop(dev["key"], None)
         self.failed.pop(dev["alias"], None)
         self.save()
-        log(("remembered for Windows: " if use else "kept with Wild OS: ") + dev["name"])
+        log(("remembered for Windows: " if use else "kept with Loomra OS: ") + dev["name"])
 
         def answer(snapshot):
             mine = next((d for d in (snapshot or {}).get("devices", []) if d["port"] == port), None)

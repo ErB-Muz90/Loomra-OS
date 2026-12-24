@@ -2,7 +2,7 @@ import QtQuick
 import WildOS.UI as UI
 
 // Start's menus (the app and file commands, the account menu and the power
-// menu) are the shared Wild OS menu, opened inside Start's window and placed
+// menu) are the shared Loomra OS menu, opened inside Start's window and placed
 // against the button or item they belong to. Start draws its rows 40 px
 // tall, as the PowerMenu artboard does.
 UI.Menu {

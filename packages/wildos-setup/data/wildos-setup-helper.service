@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS first boot setup helper
+Description=Loomra OS first boot setup helper
 
 [Service]
 Type=dbus

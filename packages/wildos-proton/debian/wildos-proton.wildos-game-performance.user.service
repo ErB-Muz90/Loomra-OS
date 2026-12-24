@@ -1,5 +1,5 @@
 [Unit]
-Description=Wild OS game mode: full processor speed and no pop-ups while a Steam game runs
+Description=Loomra OS game mode: full processor speed and no pop-ups while a Steam game runs
 After=graphical-session.target
 
 [Service]

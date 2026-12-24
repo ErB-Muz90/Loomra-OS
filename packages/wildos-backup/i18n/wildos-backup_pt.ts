@@ -225,8 +225,8 @@
             <translation>Unidade externa</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Esta é uma pen de instalação do Wild OS, pelo que não pode conter cópias de segurança.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Esta é uma pen de instalação do Loomra OS, pelo que não pode conter cópias de segurança.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>A sua palavra-passe da cópia de segurança</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>As suas cópias de segurança estão encriptadas com esta palavra-passe. Está guardada no seu porta-chaves, por isso a Cópia de segurança nunca a pede. Mas, se o porta-chaves se perder, por exemplo ao mudar para um novo PC ou ao reinstalar, vai precisar desta palavra-passe para recuperar os seus ficheiros. Ninguém consegue abrir as suas cópias de segurança sem ela, nem mesmo o Wild OS.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>As suas cópias de segurança estão encriptadas com esta palavra-passe. Está guardada no seu porta-chaves, por isso a Cópia de segurança nunca a pede. Mas, se o porta-chaves se perder, por exemplo ao mudar para um novo PC ou ao reinstalar, vai precisar desta palavra-passe para recuperar os seus ficheiros. Ninguém consegue abrir as suas cópias de segurança sem ela, nem mesmo o Loomra OS.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>A cópia de segurança foi interrompida.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Não foi possível iniciar a ferramenta de cópia de segurança incluída no Wild OS. Instalar as atualizações mais recentes pode resolver o problema.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Não foi possível iniciar a ferramenta de cópia de segurança incluída no Loomra OS. Instalar as atualizações mais recentes pode resolver o problema.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>A pedir para criar a pasta da Cópia de segurança na unidade</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>O Wild OS não pode escrever nesta unidade. Utilize uma unidade formatada para Windows ou Mac (exFAT) ou permita que a Cópia de segurança crie a sua pasta.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>O Loomra OS não pode escrever nesta unidade. Utilize uma unidade formatada para Windows ou Mac (exFAT) ou permita que a Cópia de segurança crie a sua pasta.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

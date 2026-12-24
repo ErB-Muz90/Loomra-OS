@@ -1,11 +1,11 @@
 /*
     SPDX-FileCopyrightText: 2012-2013 Eike Hein <hein@kde.org>
     SPDX-FileCopyrightText: 2024 Nate Graham <nate@kde.org>
-    SPDX-FileCopyrightText: 2026 Wild OS <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 
-    Wild OS fork of the Plasma 6.3.6 task manager's Task.qml. One app button
+    Loomra OS fork of the Plasma 6.3.6 task manager's Task.qml. One app button
     from the Taskbar artboard (48 px square, 12 px corners, 34 px icon) with
     the four states of the LaunchStates artboard: the icon dips the moment it
     is pressed; a starting app gets a pale line that stretches and a faint

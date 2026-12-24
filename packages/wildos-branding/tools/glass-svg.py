@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the Wild OS Plasma style's glass frames from design tokens.
+"""Generate the Loomra OS Plasma style's glass frames from design tokens.
 
 Plasma draws panels and popups from nine-patch SVGs: four corners, four edges
 and a centre, each a separately named element, plus "mask-" copies that tell
@@ -20,7 +20,7 @@ import math
 import sys
 from pathlib import Path
 
-# From the Wild OS Design System tokens.
+# From the Loomra OS Design System tokens.
 GLASS_BAR = ((24, 26, 34), 0.92)      # glass-bar: the floating taskbar (Mica)
 GLASS_PANEL = ((35, 37, 41), 0.96)    # glass-panel: Start, flyouts, tooltips (Mica)
 BORDER = ((255, 255, 255), 0.12)      # the taskbar's 1px edge

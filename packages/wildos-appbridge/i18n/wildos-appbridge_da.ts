@@ -16,12 +16,12 @@
             <translation>Der er ikke nok ledig plads. Der skal bruges %1 MB.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
-            <translation>Wild OS kunne ikke skrive til mappen Applications i din Hjem-mappe.</translation>
+            <source>Loomra OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Loomra OS kunne ikke skrive til mappen Applications i din Hjem-mappe.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't add it to Start.</source>
-            <translation>Wild OS kunne ikke føje den til Start.</translation>
+            <source>Loomra OS couldn't add it to Start.</source>
+            <translation>Loomra OS kunne ikke føje den til Start.</translation>
         </message>
         <message>
             <source>This file isn't an app that can be installed.</source>
@@ -122,8 +122,8 @@
             <translation>Denne fil er ikke et Windows-program, eller den er beskadiget. Tjek, hvor den kommer fra, og hent den igen.</translation>
         </message>
         <message>
-            <source>This PC has Windows 11 Home, which can't run Windows apps on Wild OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Wild OS version or Office on the web.</source>
-            <translation>Denne pc har Windows 11 Home, som endnu ikke kan køre Windows-apps på Wild OS. Microsofts opgradering til Windows 11 Pro bruger denne pc's licens, eller du kan bruge Wild OS-versionen eller Office på nettet.</translation>
+            <source>This PC has Windows 11 Home, which can't run Windows apps on Loomra OS yet. Microsoft's upgrade to Windows 11 Pro uses this PC's licence, or use the Loomra OS version or Office on the web.</source>
+            <translation>Denne pc har Windows 11 Home, som endnu ikke kan køre Windows-apps på Loomra OS. Microsofts opgradering til Windows 11 Pro bruger denne pc's licens, eller du kan bruge Loomra OS-versionen eller Office på nettet.</translation>
         </message>
         <message>
             <source>Windows mode isn't installed on this PC.</source>
@@ -213,16 +213,16 @@
             <translation>Kører måske ikke perfekt</translation>
         </message>
         <message>
-            <source>Won't run on Wild OS</source>
-            <translation>Kører ikke på Wild OS</translation>
+            <source>Won't run on Loomra OS</source>
+            <translation>Kører ikke på Loomra OS</translation>
         </message>
         <message>
             <source>Not tested yet</source>
             <translation>Endnu ikke testet</translation>
         </message>
         <message>
-            <source>Wild OS has tested this app</source>
-            <translation>Wild OS har testet denne app</translation>
+            <source>Loomra OS has tested this app</source>
+            <translation>Loomra OS har testet denne app</translation>
         </message>
         <message>
             <source>Some parts of it may not work</source>
@@ -233,8 +233,8 @@
             <translation>Den kan ikke køre på denne pc</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tested this app yet</source>
-            <translation>Wild OS har endnu ikke testet denne app</translation>
+            <source>Loomra OS hasn't tested this app yet</source>
+            <translation>Loomra OS har endnu ikke testet denne app</translation>
         </message>
         <message>
             <source>Verified publisher</source>
@@ -257,12 +257,12 @@
             <translation>Installer kun apps, du har tillid til</translation>
         </message>
         <message>
-            <source>%1 works best as a Wild OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
-            <translation>%1 fungerer bedst som en Wild OS-app. Opkald, skærmdeling og meddelelser fungerer indbygget, og den starter med det samme uden Windows-tilstand.</translation>
+            <source>%1 works best as a Loomra OS app. Calls, screen sharing and notifications work natively, and it starts instantly without Windows mode.</source>
+            <translation>%1 fungerer bedst som en Loomra OS-app. Opkald, skærmdeling og meddelelser fungerer indbygget, og den starter med det samme uden Windows-tilstand.</translation>
         </message>
         <message>
-            <source>Install %1 as a Wild OS app (recommended)</source>
-            <translation>Installer %1 som en Wild OS-app (anbefalet)</translation>
+            <source>Install %1 as a Loomra OS app (recommended)</source>
+            <translation>Installer %1 som en Loomra OS-app (anbefalet)</translation>
         </message>
         <message>
             <source>The full %1, with video calls, sharing your whole screen and your normal camera and microphone.</source>
@@ -368,8 +368,8 @@
             <translation>%1 er lavet til en anden type processor, så den kan ikke køre på denne pc. Hent i stedet den version, der er mærket x86_64 eller amd64.</translation>
         </message>
         <message>
-            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation>Denne pc er sat op, så programmer ikke kan køre fra din Hjem-mappe, som en sikkerhedsindstilling. Wild OS går ikke uden om det. Installer apps fra Store, eller spørg den, der administrerer denne pc.</translation>
+            <source>This PC is set up so programs can't run from your Home folder, as a security setting. Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
+            <translation>Denne pc er sat op, så programmer ikke kan køre fra din Hjem-mappe, som en sikkerhedsindstilling. Loomra OS går ikke uden om det. Installer apps fra Store, eller spørg den, der administrerer denne pc.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>

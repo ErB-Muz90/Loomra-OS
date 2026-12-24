@@ -1,7 +1,7 @@
 import QtQuick
 import WildOS.Files
 
-// A file's icon from the Wild OS theme, replaced by a preview of the
+// A file's icon from the Loomra OS theme, replaced by a preview of the
 // picture, video or document once KIO has made one.
 Item {
     id: icon

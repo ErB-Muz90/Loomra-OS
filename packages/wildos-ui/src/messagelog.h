@@ -3,7 +3,7 @@
 #include <QObject>
 #include <QQmlEngine>
 
-// Every warning and error a Wild OS app shows in a Dialog, kept so Settings
+// Every warning and error a Loomra OS app shows in a Dialog, kept so Settings
 // can list them later, as Windows keeps its message boxes in the event log.
 // One JSON object per line in $XDG_STATE_HOME/wildos/errors.jsonl
 // (~/.local/state/wildos/errors.jsonl):

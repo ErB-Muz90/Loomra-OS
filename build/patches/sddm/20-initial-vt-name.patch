@@ -6,7 +6,7 @@ Description: Look up the initial VT by its real tty name
  in automatically started the greeter on the locked session's VT 1. logind
  then made the greeter's session the active one, paused the locked
  session's screen and input, and when the greeter failed to take the tty
- nothing was active any more: the PC froze (Wild OS #151).
+ nothing was active any more: the PC froze (Loomra OS #151).
 Origin: upstream, https://github.com/sddm/sddm/commit/662a409aabec39bdbff2a13fa008e6a7a873dca1
 Applied-Upstream: 662a409aabec39bdbff2a13fa008e6a7a873dca1
 --- a/src/daemon/Display.cpp

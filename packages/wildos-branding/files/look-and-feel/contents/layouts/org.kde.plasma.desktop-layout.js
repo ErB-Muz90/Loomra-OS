@@ -1,4 +1,4 @@
-// The Wild OS desktop: the taskbar docked along the bottom, Windows mode's
+// The Loomra OS desktop: the taskbar docked along the bottom, Windows mode's
 // status at the left end (it takes no room until Windows mode is set up),
 // Start and the apps centred on the screen, and the camera and microphone
 // lights, the security chip, the Updates icon, a divider, the input
@@ -16,7 +16,7 @@
 // The panel must stay "Always visible": it is what keeps maximised windows
 // clear of the taskbar.
 
-// Each desktop is already the Wild OS desktop (org.wildos.desktop, its icons
+// Each desktop is already the Loomra OS desktop (org.wildos.desktop, its icons
 // and right-click menu): Plasma made it from the look-and-feel defaults
 // before this script ran, and a script cannot change a desktop's kind. Only
 // the wallpaper underneath is set here.

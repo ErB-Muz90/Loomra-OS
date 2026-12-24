@@ -115,8 +115,8 @@
             <translation>Executar %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Este atalho inicia um programa que não veio com o Wild OS nem com a Store. Execute somente se você sabe de onde ele veio.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Este atalho inicia um programa que não veio com o Loomra OS nem com a Store. Execute somente se você sabe de onde ele veio.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -139,8 +139,8 @@
             <translation>%1 foi feito para outro tipo de processador, então não pode ser executado neste PC. Baixe a versão marcada como x86_64 ou amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Este é um programa que não veio com o Wild OS nem com a Store, e nada o verificou. Ele pode abrir e alterar qualquer um dos seus arquivos. Execute somente se você confia em sua origem.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Este é um programa que não veio com o Loomra OS nem com a Store, e nada o verificou. Ele pode abrir e alterar qualquer um dos seus arquivos. Execute somente se você confia em sua origem.</translation>
         </message>
         <message>
             <source>%1 cannot run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
@@ -219,8 +219,8 @@
             <translation>criar uma pasta</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>O Wild OS não conseguiu abrir isto.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>O Loomra OS não conseguiu abrir isto.</translation>
         </message>
     </context>
     <context>
@@ -622,12 +622,12 @@
             <translation>Digite para onde o atalho deve ir.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>O Wild OS não encontra “%1”. Verifique a ortografia e tente novamente.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>O Loomra OS não encontra “%1”. Verifique a ortografia e tente novamente.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Esse não é um lugar que o Wild OS conhece. Digite uma pasta ou um arquivo, como ~/Documentos, ou um endereço da web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Esse não é um lugar que o Loomra OS conhece. Digite uma pasta ou um arquivo, como ~/Documentos, ou um endereço da web.</translation>
         </message>
         <message>
             <source>make a file</source>

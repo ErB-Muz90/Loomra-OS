@@ -308,8 +308,8 @@
             <translation>Soovitatud</translation>
         </message>
         <message>
-            <source>Opens the Wild OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
-            <translation>Avab Wild OS-i probleemide lehe sinu pealkirja ja kirjeldusega täidetuna. Aruanne salvestatakse kausta Allalaadimised, valmis lohistamiseks. Vajab tasuta GitHubi kontot.</translation>
+            <source>Opens the Loomra OS issue page with your title and description filled in. The report is saved to Downloads, ready to drag in. Needs a free GitHub account.</source>
+            <translation>Avab Loomra OS-i probleemide lehe sinu pealkirja ja kirjeldusega täidetuna. Aruanne salvestatakse kausta Allalaadimised, valmis lohistamiseks. Vajab tasuta GitHubi kontot.</translation>
         </message>
         <message>
             <source>Save the report</source>
@@ -324,8 +324,8 @@
             <translation>Kopeeri ainult kirjeldus</translation>
         </message>
         <message>
-            <source>Just your words and the Wild OS version. No logs or details about this PC.</source>
-            <translation>Ainult sinu sõnad ja Wild OS-i versioon. Logisid ega andmeid selle arvuti kohta pole.</translation>
+            <source>Just your words and the Loomra OS version. No logs or details about this PC.</source>
+            <translation>Ainult sinu sõnad ja Loomra OS-i versioon. Logisid ega andmeid selle arvuti kohta pole.</translation>
         </message>
         <message>
             <source>Title</source>
@@ -351,8 +351,8 @@
             <translation>Mis juhtus?</translation>
         </message>
         <message>
-            <source>Which part of Wild OS?</source>
-            <translation>Milline Wild OS-i osa?</translation>
+            <source>Which part of Loomra OS?</source>
+            <translation>Milline Loomra OS-i osa?</translation>
         </message>
         <message>
             <source>When did it happen?</source>
@@ -672,12 +672,12 @@
             <translation>Teave selle arvuti kohta</translation>
         </message>
         <message>
-            <source>Wild OS version, the PC's model, graphics and memory</source>
-            <translation>Wild OS-i versioon, arvuti mudel, graafika ja mälu</translation>
+            <source>Loomra OS version, the PC's model, graphics and memory</source>
+            <translation>Loomra OS-i versioon, arvuti mudel, graafika ja mälu</translation>
         </message>
         <message>
-            <source>Wild OS %1, the PC's model, graphics and memory</source>
-            <translation>Wild OS %1, arvuti mudel, graafika ja mälu</translation>
+            <source>Loomra OS %1, the PC's model, graphics and memory</source>
+            <translation>Loomra OS %1, arvuti mudel, graafika ja mälu</translation>
         </message>
         <message>
             <source>Crash details for %1</source>

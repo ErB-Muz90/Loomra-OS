@@ -8,8 +8,8 @@
             <translation>Tạo tài khoản của bạn</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Tài khoản này chỉ tồn tại trên máy tính này. Wild OS không bao giờ yêu cầu bạn đăng nhập trực tuyến.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Tài khoản này chỉ tồn tại trên máy tính này. Loomra OS không bao giờ yêu cầu bạn đăng nhập trực tuyến.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Mang tệp của bạn sang</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Chúng tôi tìm thấy Windows trên máy tính này. Hãy chọn những gì cần sao chép vào Wild OS. Không có gì bị xóa khỏi Windows.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Chúng tôi tìm thấy Windows trên máy tính này. Hãy chọn những gì cần sao chép vào Loomra OS. Không có gì bị xóa khỏi Windows.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS không kết nối được đến dịch vụ thiết lập. Hãy khởi động lại máy tính để thử lại.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS không kết nối được đến dịch vụ thiết lập. Hãy khởi động lại máy tính để thử lại.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Hệ mét</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS không đặt được múi giờ. Bạn có thể đặt sau trong Cài đặt &gt; Thời gian và ngôn ngữ.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS không đặt được múi giờ. Bạn có thể đặt sau trong Cài đặt &gt; Thời gian và ngôn ngữ.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>Tệp của bạn chưa được sao chép từ Windows</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS không mở lại được ổ đĩa Windows. Hãy sao chép bằng Tệp; không có gì bị thay đổi trên Windows.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS không mở lại được ổ đĩa Windows. Hãy sao chép bằng Tệp; không có gì bị thay đổi trên Windows.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>Wild OS không biết lấy ở đâu.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>Loomra OS không biết lấy ở đâu.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Như Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS không kết nối được đến thanh tác vụ, nên chưa thể thay đổi bố cục lúc này. Bạn có thể thay đổi sau trong Cài đặt &gt; Cá nhân hóa &gt; Thanh tác vụ.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS không kết nối được đến thanh tác vụ, nên chưa thể thay đổi bố cục lúc này. Bạn có thể thay đổi sau trong Cài đặt &gt; Cá nhân hóa &gt; Thanh tác vụ.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Chương trình Windows của bạn</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Chào mừng đến với Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Chào mừng đến với Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS không thể hoàn tất việc thiết lập. Hãy khởi động lại máy tính để thử lại.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS không thể hoàn tất việc thiết lập. Hãy khởi động lại máy tính để thử lại.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>Việc thay đổi này cần mật khẩu quản trị viên và mật khẩu chưa được nhập.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS không thể thay đổi mục này. Hãy thử lại trong Cài đặt.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS không thể thay đổi mục này. Hãy thử lại trong Cài đặt.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Kết nối Wi-Fi</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>Wild OS cần internet để lấy bản cập nhật bảo mật và thiết lập chương trình Windows.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>Loomra OS cần internet để lấy bản cập nhật bảo mật và thiết lập chương trình Windows.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Mạng này hiện nằm ngoài vùng phủ sóng.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS không kết nối được đến mạng này.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS không kết nối được đến mạng này.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Đề xuất</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Khoảng %1. Tự thiết lập ở chế độ nền trong %2, và bạn có thể dùng Wild OS ngay.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Khoảng %1. Tự thiết lập ở chế độ nền trong %2, và bạn có thể dùng Loomra OS ngay.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Ổ đĩa cục bộ</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>Windows trên máy tính này được mã hóa bằng BitLocker, nên Wild OS không đọc được tệp của bạn từ đó. Hãy sao chép chúng vào ổ USB từ Windows.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>Windows trên máy tính này được mã hóa bằng BitLocker, nên Loomra OS không đọc được tệp của bạn từ đó. Hãy sao chép chúng vào ổ USB từ Windows.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>Dấu trang và lịch sử của bạn sẽ sẵn sàng trong Brave ngay sau đây.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>Đang sao chép %1, %2. Bạn có thể bắt đầu dùng Wild OS trong khi đó.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>Đang sao chép %1, %2. Bạn có thể bắt đầu dùng Loomra OS trong khi đó.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Một trình cài đặt mới từ nhà sản xuất, được thiết lập bằng hỗ trợ ứng dụng Windows</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Phiên bản Wild OS của nó, từ Store</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Phiên bản Loomra OS của nó, từ Store</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Đã có trên Wild OS</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Đã có trên Loomra OS</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Mở trình cài đặt Windows của nó trên Wild OS để thiết lập</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Mở trình cài đặt Windows của nó trên Loomra OS để thiết lập</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>Wild OS chưa thử ứng dụng này</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>Loomra OS chưa thử ứng dụng này</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · Wild OS chưa thử ứng dụng này</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · Loomra OS chưa thử ứng dụng này</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>%1 trên ổ đĩa Windows của bạn có khóa sản phẩm kết thúc bằng %2. Chế độ Windows sẽ dùng khóa này và hoàn tất thiết lập sau, ở chế độ nền. Microsoft xác nhận giấy phép khi chế độ Windows khởi động lần đầu.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Chế độ Windows cần giấy phép Windows, và Wild OS không tìm thấy giấy phép nào trong máy tính này hoặc trên ổ đĩa Windows của nó. Chưa có gì được thiết lập.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Chế độ Windows cần giấy phép Windows, và Loomra OS không tìm thấy giấy phép nào trong máy tính này hoặc trên ổ đĩa Windows của nó. Chưa có gì được thiết lập.</translation>
         </message>
     </context>
 </TS>

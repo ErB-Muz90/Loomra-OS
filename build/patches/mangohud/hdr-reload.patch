@@ -2,7 +2,7 @@ Description: A config reload keeps the swapchain transfer function
  The notifier reparses into a copy of the params taken when it started,
  before the swapchain set the transfer function, so changing the config
  file while an HDR game runs drew the overlay in SDR colours.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 ---
 --- a/src/notify.cpp
 +++ b/src/notify.cpp

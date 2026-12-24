@@ -67,8 +67,8 @@
             <translation>Μια κενή διαφάνεια πλήρους οθόνης, έτοιμη για τίτλο.</translation>
         </message>
         <message>
-            <source>An empty A4 page with the Wild OS styles.</source>
-            <translation>Μια κενή σελίδα A4 με τα στυλ του Wild OS.</translation>
+            <source>An empty A4 page with the Loomra OS styles.</source>
+            <translation>Μια κενή σελίδα A4 με τα στυλ του Loomra OS.</translation>
         </message>
         <message>
             <source>Home</source>

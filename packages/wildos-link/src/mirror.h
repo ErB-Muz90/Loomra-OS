@@ -74,7 +74,7 @@ public Q_SLOTS:
     // scanning, uptodate, sending, receiving, waiting, untrusted,
     // conflicts, error.
     QString Folders();
-    // Linked devices that can mirror (they run Wild OS and said so), as
+    // Linked devices that can mirror (they run Loomra OS and said so), as
     // JSON text: [{id, name, reachable}].
     QString Devices();
     // The names of the folders mirrored with one device, for its row in

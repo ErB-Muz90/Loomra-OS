@@ -13,7 +13,7 @@ class Service;
 //
 // Passwords and one-time codes stay on the device they were copied on.
 // Klipper leaves out what is marked x-kde-passwordManagerHint=secret (what
-// password managers and Wild OS's own password boxes, UI.SecretCopy, put
+// password managers and Loomra OS's own password boxes, UI.SecretCopy, put
 // on the clipboard), so it should never hand one over; this does not rely
 // on that alone. Before anything is sent, the clipboard panel
 // (org.wildos.clipboard, which sees the real clipboard with its types) is

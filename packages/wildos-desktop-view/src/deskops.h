@@ -110,7 +110,7 @@ public:
     bool edgeWidgets() const;
 
     Q_INVOKABLE void open(const QList<QUrl> &urls);
-    // Folders, This computer and the Recycle Bin open in Wild OS Files.
+    // Folders, This computer and the Recycle Bin open in Loomra OS Files.
     Q_INVOKABLE void openInFiles(const QList<QUrl> &urls);
     Q_INVOKABLE QVariantList appsFor(const QUrl &url) const;
     Q_INVOKABLE QVariantList allApps() const;

@@ -1,5 +1,5 @@
 #!/usr/bin/python3 -I
-"""Wild OS restore points.
+"""Loomra OS restore points.
 
 The one tool that makes, lists, prunes and applies restore points, for
 Settings, the apt hooks, the kernel hook, the initramfs and start-up
@@ -103,7 +103,7 @@ CARRY = [
 ACCOUNT_FILES = ["/etc/passwd", "/etc/shadow", "/etc/group", "/etc/gshadow", "/etc/subuid", "/etc/subgid"]
 
 # /boot is copied with each point, except what belongs to the boot loader in
-# the EFI partition or to Wild OS's own boot files.
+# the EFI partition or to Loomra OS's own boot files.
 BOOT_EXCLUDES = ["/efi/", "/grub/grubenv", "/grub/x86_64-efi/", "/grub/i386-pc/",
                  "/grub/fonts/", "/grub/themes/", "/grub/locale/", "/wildos-restore/",
                  "/wildos-recovery/", "/lost+found/"]
@@ -111,7 +111,7 @@ BOOT_EXCLUDES = ["/efi/", "/grub/grubenv", "/grub/x86_64-efi/", "/grub/i386-pc/"
 HUMAN_UIDS = range(1000, 60000)
 
 RSYNC = ["rsync", "-aHAX", "--numeric-ids", "--delete", "--modify-window=-1"]
-# Size and time are not enough to tell versions apart: Wild OS packages give
+# Size and time are not enough to tell versions apart: Loomra OS packages give
 # every file the changelog's date, so two builds of one version can differ
 # in a file of the same size and time. Going back compares contents; making
 # a point compares contents only for files whose inode changed since the
@@ -841,7 +841,7 @@ def write_hold(root, info, days=14):
     if not pins:
         return
     until = int(time.time()) + days * 86400
-    lines = [f"# Written by Wild OS when going back to \"{info.get('label', '')}\".",
+    lines = [f"# Written by Loomra OS when going back to \"{info.get('label', '')}\".",
              f"# Expires: {until}", ""]
     for pkg, ver in pins:
         lines += [f"Package: {pkg}", f"Pin: version {ver}", "Pin-Priority: -1", ""]
@@ -866,7 +866,7 @@ def expire_holds(root="/"):
         if m:
             held = max(held, int(m.group(1)))
     # The hold keeps the update that was gone back from away, and only it.
-    # A Wild OS package that later builds left alone keeps that build's
+    # A Loomra OS package that later builds left alone keeps that build's
     # version, so the hold also blocked it in every newer build: each
     # update then failed as a whole for two weeks. Once a newer build is
     # out, the hold has done its job.
@@ -877,7 +877,7 @@ def expire_holds(root="/"):
 
 
 def newest_build(root="/"):
-    """The newest Wild OS build the update lists offer."""
+    """The newest Loomra OS build the update lists offer."""
     lists = root.rstrip("/") + "/var/lib/apt/lists"
     newest = 0
     try:

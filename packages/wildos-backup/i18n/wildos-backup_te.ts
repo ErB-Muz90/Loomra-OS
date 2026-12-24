@@ -225,8 +225,8 @@
             <translation>బాహ్య డ్రైవ్</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>ఇది Wild OS ఇన్‌స్టాలర్ స్టిక్, కాబట్టి ఇందులో బ్యాకప్‌లను ఉంచలేరు.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>ఇది Loomra OS ఇన్‌స్టాలర్ స్టిక్, కాబట్టి ఇందులో బ్యాకప్‌లను ఉంచలేరు.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>మీ బ్యాకప్ పాస్‌వర్డ్</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>మీ బ్యాకప్‌లు ఈ పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయబడ్డాయి. ఇది మీ కీరింగ్‌లో సేవ్ చేయబడుతుంది, కాబట్టి బ్యాకప్ దీన్ని ఎప్పుడూ అడగదు. కానీ మీ కీరింగ్ పోతే, ఉదాహరణకు మీరు కొత్త PCకి మారినప్పుడు లేదా మళ్లీ ఇన్‌స్టాల్ చేసినప్పుడు, మీ ఫైళ్లను తిరిగి పొందడానికి ఈ పాస్‌వర్డ్ అవసరం. ఇది లేకుండా ఎవరూ మీ బ్యాకప్‌లను తెరవలేరు, Wild OS కూడా కాదు.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>మీ బ్యాకప్‌లు ఈ పాస్‌వర్డ్‌తో ఎన్‌క్రిప్ట్ చేయబడ్డాయి. ఇది మీ కీరింగ్‌లో సేవ్ చేయబడుతుంది, కాబట్టి బ్యాకప్ దీన్ని ఎప్పుడూ అడగదు. కానీ మీ కీరింగ్ పోతే, ఉదాహరణకు మీరు కొత్త PCకి మారినప్పుడు లేదా మళ్లీ ఇన్‌స్టాల్ చేసినప్పుడు, మీ ఫైళ్లను తిరిగి పొందడానికి ఈ పాస్‌వర్డ్ అవసరం. ఇది లేకుండా ఎవరూ మీ బ్యాకప్‌లను తెరవలేరు, Loomra OS కూడా కాదు.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>బ్యాకప్ ఆపివేయబడింది.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OSతో వచ్చే బ్యాకప్ సాధనాన్ని ప్రారంభించడం సాధ్యం కాలేదు. తాజా నవీకరణలను ఇన్‌స్టాల్ చేస్తే సరిపోవచ్చు.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OSతో వచ్చే బ్యాకప్ సాధనాన్ని ప్రారంభించడం సాధ్యం కాలేదు. తాజా నవీకరణలను ఇన్‌స్టాల్ చేస్తే సరిపోవచ్చు.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>డ్రైవ్‌లో బ్యాకప్ ఫోల్డర్‌ను తయారు చేయడానికి అడుగుతోంది</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS ఈ డ్రైవ్‌కు వ్రాయలేదు. Windows లేదా Mac కోసం ఫార్మాట్ చేసిన డ్రైవ్ (exFAT) ఉపయోగించండి, లేదా బ్యాకప్ తన ఫోల్డర్‌ను తయారు చేసేందుకు అనుమతించండి.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS ఈ డ్రైవ్‌కు వ్రాయలేదు. Windows లేదా Mac కోసం ఫార్మాట్ చేసిన డ్రైవ్ (exFAT) ఉపయోగించండి, లేదా బ్యాకప్ తన ఫోల్డర్‌ను తయారు చేసేందుకు అనుమతించండి.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

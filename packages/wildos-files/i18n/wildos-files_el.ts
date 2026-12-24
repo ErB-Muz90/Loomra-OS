@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Το Wild OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Το Loomra OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>Η μονάδα δεν είναι πλέον συνδεδεμένη.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Η εφαρμογή Αρχεία διαμορφώνει μόνο αφαιρούμενες μονάδες, ποτέ αυτήν από την οποία εκτελείται το Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Η εφαρμογή Αρχεία διαμορφώνει μόνο αφαιρούμενες μονάδες, ποτέ αυτήν από την οποία εκτελείται το Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της εικόνας δίσκου. Βεβαιωθείτε ότι έχετε δικαίωμα ανάγνωσής της και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της εικόνας δίσκου. Μπορεί να είναι κατεστραμμένη ή να μην είναι είδος εικόνας δίσκου που διαβάζει το Wild OS.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της εικόνας δίσκου. Μπορεί να είναι κατεστραμμένη ή να μην είναι είδος εικόνας δίσκου που διαβάζει το Loomra OS.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>Το %1 δεν έχει κοινόχρηστο φάκελο με όνομα %2. Ελέγξτε το όνομα και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>Το %1 κάνει κοινή χρήση αρχείων μόνο μέσω SMB1, έναν παλιό τρόπο που δεν είναι πλέον ασφαλής, γι' αυτό το Wild OS δεν τον χρησιμοποιεί. Ενεργοποιήστε το SMB2 ή το SMB3 στις ρυθμίσεις του και δοκιμάστε ξανά.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Το %1 κάνει κοινή χρήση αρχείων μόνο μέσω SMB1, έναν παλιό τρόπο που δεν είναι πλέον ασφαλής, γι' αυτό το Loomra OS δεν τον χρησιμοποιεί. Ενεργοποιήστε το SMB2 ή το SMB3 στις ρυθμίσεις του και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Να εκτελεστεί το %1;</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Αυτή η συντόμευση ξεκινά ένα πρόγραμμα που δεν συνοδεύει το Wild OS ή το Store. Εκτελέστε την μόνο αν γνωρίζετε από πού προήλθε.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Αυτή η συντόμευση ξεκινά ένα πρόγραμμα που δεν συνοδεύει το Loomra OS ή το Store. Εκτελέστε την μόνο αν γνωρίζετε από πού προήλθε.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>Το στοιχείο δεν βρίσκεται πια εκεί. Ίσως έχει μετακινηθεί ή διαγραφεί.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ολοκληρώσει: %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ολοκληρώσει: %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>Το %1 έχει κατασκευαστεί για διαφορετικό τύπο επεξεργαστή, επομένως δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή. Κάντε λήψη της έκδοσης που φέρει την ένδειξη x86_64 ή amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Αυτό είναι ένα πρόγραμμα που δεν συνοδεύει το Wild OS ή το Store και δεν έχει ελεγχθεί από κανέναν. Μπορεί να ανοίξει και να αλλάξει οποιοδήποτε από τα αρχεία σας. Εκτελέστε το μόνο αν εμπιστεύεστε από πού προήλθε.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Αυτό είναι ένα πρόγραμμα που δεν συνοδεύει το Loomra OS ή το Store και δεν έχει ελεγχθεί από κανέναν. Μπορεί να ανοίξει και να αλλάξει οποιοδήποτε από τα αρχεία σας. Εκτελέστε το μόνο αν εμπιστεύεστε από πού προήλθε.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Τα διαγραμμένα στοιχεία δεν βρίσκονται πια στον Κάδο ανακύκλωσης, επομένως δεν μπορούν να επαναφερθούν.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Το Wild OS δεν μπόρεσε να το ανοίξει.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να το ανοίξει.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Πληκτρολογήστε πού πρέπει να οδηγεί η συντόμευση.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Το Wild OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Το Loomra OS δεν βρίσκει το «%1». Ελέγξτε την ορθογραφία και δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Αυτή δεν είναι τοποθεσία που γνωρίζει το Wild OS. Πληκτρολογήστε έναν φάκελο ή αρχείο όπως ~/Documents ή μια διεύθυνση web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Αυτή δεν είναι τοποθεσία που γνωρίζει το Loomra OS. Πληκτρολογήστε έναν φάκελο ή αρχείο όπως ~/Documents ή μια διεύθυνση web.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Άνοιγμα σε ασφαλές κουτί;</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 απομονωμένο από τα αρχεία σας και το δίκτυο, χωρίς ήχο ή κάμερα. Ό,τι αποθηκεύει χάνεται όταν κλείσει. Αυτό σταματά τις περισσότερες βλάβες, αλλά ένα πρόγραμμα φτιαγμένο για να επιτεθεί στο ίδιο το Wild OS θα μπορούσε και πάλι να ξεφύγει.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 απομονωμένο από τα αρχεία σας και το δίκτυο, χωρίς ήχο ή κάμερα. Ό,τι αποθηκεύει χάνεται όταν κλείσει. Αυτό σταματά τις περισσότερες βλάβες, αλλά ένα πρόγραμμα φτιαγμένο για να επιτεθεί στο ίδιο το Loomra OS θα μπορούσε και πάλι να ξεφύγει.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>Αρχεία</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Η εφαρμογή Αρχεία διαμορφώνει μόνο αφαιρούμενες μονάδες, όπως στικάκια USB και κάρτες SD, ποτέ τη μονάδα από την οποία εκτελείται το Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Η εφαρμογή Αρχεία διαμορφώνει μόνο αφαιρούμενες μονάδες, όπως στικάκια USB και κάρτες SD, ποτέ τη μονάδα από την οποία εκτελείται το Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>Να διαμορφωθεί αυτό: %1;</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Αυτό (%1) δεν έχει τίποτα που να μπορεί να διαβάσει το Wild OS, επομένως πρέπει να διαμορφωθεί για να χρησιμοποιηθεί. Η διαμόρφωση διαγράφει ό,τι υπάρχει σε αυτό.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Αυτό (%1) δεν έχει τίποτα που να μπορεί να διαβάσει το Loomra OS, επομένως πρέπει να διαμορφωθεί για να χρησιμοποιηθεί. Η διαμόρφωση διαγράφει ό,τι υπάρχει σε αυτό.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>Αυτός ο φάκελος βρίσκεται σε μονάδα που μπορείτε να αποσυνδέσετε. Όποιος τη συνδέσει σε άλλον υπολογιστή μπορεί να ανοίξει αυτά τα αρχεία.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Αυτοί οι φάκελοι ανήκουν στο Wild OS. Μπορείτε να τους περιηγηθείτε, αλλά μόνο ένας διαχειριστής μπορεί να τους αλλάξει.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Αυτοί οι φάκελοι ανήκουν στο Loomra OS. Μπορείτε να τους περιηγηθείτε, αλλά μόνο ένας διαχειριστής μπορεί να τους αλλάξει.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>Αυτό είναι αρχείο, όχι φάκελος.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Το Wild OS δεν μπόρεσε να ανοίξει αυτό το φάκελο.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να ανοίξει αυτό το φάκελο.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Διαχειριστής</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Ανοίξατε αυτόν τον φάκελο ως διαχειριστής. Ό,τι αλλάζετε εδώ αλλάζει το ίδιο το Wild OS, γι' αυτό προσέξτε.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Ανοίξατε αυτόν τον φάκελο ως διαχειριστής. Ό,τι αλλάζετε εδώ αλλάζει το ίδιο το Loomra OS, γι' αυτό προσέξτε.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>Αποστολή σε κοντινό υπολογιστή</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>Υπολογιστές με Wild OS σε αυτό το δίκτυο που δεν είναι συνδεδεμένοι με αυτόν. Ο άλλος υπολογιστής ρωτά πριν φτάσει οτιδήποτε.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>Υπολογιστές με Loomra OS σε αυτό το δίκτυο που δεν είναι συνδεδεμένοι με αυτόν. Ο άλλος υπολογιστής ρωτά πριν φτάσει οτιδήποτε.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>Αναζήτηση κοντινών υπολογιστών. Χρειάζονται Wild OS και αυτό το δίκτυο να έχει οριστεί ως Οικιακό και στους δύο.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>Αναζήτηση κοντινών υπολογιστών. Χρειάζονται Loomra OS και αυτό το δίκτυο να έχει οριστεί ως Οικιακό και στους δύο.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>Αυτή η ψηφιακή υπογραφή είναι εντάξει.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Αυτή η ψηφιακή υπογραφή δεν είναι έγκυρη. Το αρχείο μπορεί να έχει αλλάξει από τη στιγμή που υπογράφηκε ή ο υπογράφων δεν είναι κάποιος που εμπιστεύεται το Wild OS.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Αυτή η ψηφιακή υπογραφή δεν είναι έγκυρη. Το αρχείο μπορεί να έχει αλλάξει από τη στιγμή που υπογράφηκε ή ο υπογράφων δεν είναι κάποιος που εμπιστεύεται το Loomra OS.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>Ώρα υπογραφής</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Ελέγχθηκε με βάση τις αρχές έκδοσης πιστοποιητικών που εμπιστεύεται το Wild OS, χωρίς σύνδεση στο internet, επομένως ένα πιστοποιητικό που ανακλήθηκε στο μεταξύ δεν εντοπίζεται.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Ελέγχθηκε με βάση τις αρχές έκδοσης πιστοποιητικών που εμπιστεύεται το Loomra OS, χωρίς σύνδεση στο internet, επομένως ένα πιστοποιητικό που ανακλήθηκε στο μεταξύ δεν εντοπίζεται.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>Προς</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Το Wild OS δεν μπόρεσε να δημιουργήσει το %1 εδώ. Ελέγξτε ότι υπάρχει χώρος και ότι μπορείτε να αποθηκεύσετε σε αυτόν το φάκελο.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Το Loomra OS δεν μπόρεσε να δημιουργήσει το %1 εδώ. Ελέγξτε ότι υπάρχει χώρος και ότι μπορείτε να αποθηκεύσετε σε αυτόν το φάκελο.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

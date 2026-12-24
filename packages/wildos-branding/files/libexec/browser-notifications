@@ -12,7 +12,7 @@
 #
 # Before 0.1.117 this set CHROME_DESKTOP and TMPDIR for each browser
 # instead, which Vivaldi turned out to ignore; those settings are taken
-# back here when they are still the ones Wild OS wrote.
+# back here when they are still the ones Loomra OS wrote.
 #
 # Runs at every sign-in.
 
@@ -44,7 +44,7 @@ for pair in vivaldi-stable:com.vivaldi.Vivaldi google-chrome:com.google.Chrome m
         [ -e "$dir/$name.desktop" ] && native=yes
     done
     if [ "$native" = yes ] || ! printf '%s\n' "$installed" | grep -qx "$app"; then
-        # Only ever removes an entry Wild OS made.
+        # Only ever removes an entry Loomra OS made.
         grep -qs '^X-WildOS-NotificationAlias=' "$alias" && rm -f "$alias"
         continue
     fi

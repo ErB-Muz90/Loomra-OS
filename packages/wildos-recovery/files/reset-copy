@@ -4,7 +4,7 @@
 /var/lib/wildos/reset holds the image (LiveOS/squashfs.img), its kernel and
 live initramfs (live/), the installer's GRUB packages (pool/) and the
 release's list of their SHA-256 sums (LiveOS/reset.sha256), signed with the
-Wild OS updates key (LiveOS/reset.sha256.sig). It is what Reset Wild OS
+Loomra OS updates key (LiveOS/reset.sha256.sig). It is what Reset Loomra OS
 copies back, and what start-up recovery runs from.
 
     reset-copy status [--json]     present, verified, release, size
@@ -283,7 +283,7 @@ def update():
         fetch(RELEASE + "SHA256SUMS", os.path.join(work, "SHA256SUMS"))
         fetch(RELEASE + "SHA256SUMS.sig", os.path.join(work, "SHA256SUMS.sig"))
         if not signature_ok(os.path.join(work, "SHA256SUMS"), os.path.join(work, "SHA256SUMS.sig")):
-            log("the release's SHA256SUMS is not signed by Wild OS; not used")
+            log("the release's SHA256SUMS is not signed by Loomra OS; not used")
             return 1
         want = None
         for line in open(os.path.join(work, "SHA256SUMS")):

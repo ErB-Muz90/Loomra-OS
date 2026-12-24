@@ -1,8 +1,8 @@
 #!/bin/sh
 set -e
 
-# Files from Plasma and KWin that Wild OS replaces with patched copies, kept
-# under another name so package updates do not overwrite the Wild OS ones:
+# Files from Plasma and KWin that Loomra OS replaces with patched copies, kept
+# under another name so package updates do not overwrite the Loomra OS ones:
 #   the panel view, which draws the taskbar as the design's two pills;
 #   the taskbar pop-ups, which keep the design's 14 px from the pills;
 #   Aurorae's caption, which shows "Documents - Files" with a hyphen;
@@ -16,7 +16,7 @@ REPLACED="
 "
 
 # Plasma's own session entries would put "Plasma (Wayland)" and "Plasma
-# (X11)" beside Wild OS on the sign-in screen. The display manager only
+# (X11)" beside Loomra OS on the sign-in screen. The display manager only
 # reads files ending in .desktop, so a renamed copy is hidden.
 HIDDEN="
 /usr/share/wayland-sessions/plasma.desktop

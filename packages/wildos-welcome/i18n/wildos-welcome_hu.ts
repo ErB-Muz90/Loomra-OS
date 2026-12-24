@@ -8,8 +8,8 @@
             <translation>Fiók létrehozása</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>Ez a fiók csak ezen a számítógépen létezik. A Wild OS soha nem kéri, hogy online jelentkezzen be.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>Ez a fiók csak ezen a számítógépen létezik. A Loomra OS soha nem kéri, hogy online jelentkezzen be.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>Fájlok áthozása</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>Windowst találtunk ezen a számítógépen. Válassza ki, mit másoljon a Wild OS-be. A Windowsból semmi sem törlődik.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>Windowst találtunk ezen a számítógépen. Válassza ki, mit másoljon a Loomra OS-be. A Windowsból semmi sem törlődik.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>A Wild OS nem érte el a telepítési szolgáltatását. Indítsa újra a számítógépet, és próbálja újra.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>A Loomra OS nem érte el a telepítési szolgáltatását. Indítsa újra a számítógépet, és próbálja újra.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>Metrikus</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>A Wild OS nem tudta beállítani az időzónát. Később beállíthatja a Beállítások &gt; Idő és nyelv alatt.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>A Loomra OS nem tudta beállítani az időzónát. Később beállíthatja a Beállítások &gt; Idő és nyelv alatt.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>A fájlok nem lettek átmásolva a Windowsból</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>A Wild OS nem tudta újra megnyitni a Windows-meghajtót. Másolja őket inkább a Fájlokkal; a Windowson semmi sem változott.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>A Loomra OS nem tudta újra megnyitni a Windows-meghajtót. Másolja őket inkább a Fájlokkal; a Windowson semmi sem változott.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>A Wild OS nem tudja, honnan szerezheti be.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>A Loomra OS nem tudja, honnan szerezheti be.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Mint a Windows 10</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>A Wild OS nem érte el a tálcát, ezért az elrendezése most nem módosítható. Később módosíthatja a Beállítások &gt; Testreszabás &gt; Tálca alatt.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>A Loomra OS nem érte el a tálcát, ezért az elrendezése most nem módosítható. Később módosíthatja a Beállítások &gt; Testreszabás &gt; Tálca alatt.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>Windows-programok</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Üdvözli a Wild OS</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Üdvözli a Loomra OS</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>A Wild OS nem tudta befejezni a beállítást. Indítsa újra a számítógépet, és próbálja újra.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>A Loomra OS nem tudta befejezni a beállítást. Indítsa újra a számítógépet, és próbálja újra.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>A módosításhoz rendszergazdai jelszó szükséges, de nem lett megadva.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>A Wild OS nem tudta módosítani. Próbálja újra a Beállításokban.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>A Loomra OS nem tudta módosítani. Próbálja újra a Beállításokban.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Csatlakozás Wi-Fi-hez</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>A Wild OS-nek internetre van szüksége a biztonsági frissítések letöltéséhez és a Windows-programok beállításához.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>A Loomra OS-nek internetre van szüksége a biztonsági frissítések letöltéséhez és a Windows-programok beállításához.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>Ez a hálózat már hatókörön kívül van.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>A Wild OS nem tudott csatlakozni ehhez a hálózathoz.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>A Loomra OS nem tudott csatlakozni ehhez a hálózathoz.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>Ajánlott</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>Körülbelül %1. A háttérben állítja be magát %2 alatt, és a Wild OS-t azonnal használhatja.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>Körülbelül %1. A háttérben állítja be magát %2 alatt, és a Loomra OS-t azonnal használhatja.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>Helyi lemez</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>A számítógépen lévő Windows BitLockerrel titkosított, ezért a Wild OS nem tudja olvasni a fájlokat. Másolja őket inkább USB-meghajtóra a Windowsból.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>A számítógépen lévő Windows BitLockerrel titkosított, ezért a Loomra OS nem tudja olvasni a fájlokat. Másolja őket inkább USB-meghajtóra a Windowsból.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>A könyvjelzők és az előzmények hamarosan készen állnak a Braveben.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>%1, %2 másolása. A Wild OS-t közben elkezdheti használni.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>%1, %2 másolása. A Loomra OS-t közben elkezdheti használni.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>Friss telepítő a készítőtől, a Windows-alkalmazások támogatásával beállítva</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>Wild OS-verziója, a Store-ból</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>Loomra OS-verziója, a Store-ból</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>Már elérhető a Wild OS-en</translation>
+            <source>Already on Loomra OS</source>
+            <translation>Már elérhető a Loomra OS-en</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>Nyissa meg a Windows-telepítőjét a Wild OS-en a beállításhoz</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>Nyissa meg a Windows-telepítőjét a Loomra OS-en a beállításhoz</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>A Wild OS még nem próbálta ki ezt</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>A Loomra OS még nem próbálta ki ezt</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · A Wild OS még nem próbálta ki ezt</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · A Loomra OS még nem próbálta ki ezt</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>A Windows-meghajtón lévő %1 termékkulcsa ezzel végződik: %2. A Windows-mód ezt használja, és a beállítást később, a háttérben fejezi be. A Microsoft a Windows-mód első indításakor erősíti meg a licencet.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>A Windows-módhoz Windows-licenc kell, és a Wild OS nem talált ilyet a számítógépben vagy a Windows-meghajtón. Semmi sem lett beállítva.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>A Windows-módhoz Windows-licenc kell, és a Loomra OS nem talált ilyet a számítógépben vagy a Windows-meghajtón. Semmi sem lett beállítva.</translation>
         </message>
     </context>
 </TS>

@@ -225,8 +225,8 @@
             <translation>Harici sürücü</translation>
         </message>
         <message>
-            <source>This is a Wild OS installer stick, so it can't hold backups.</source>
-            <translation>Bu bir Wild OS yükleme belleği, bu yüzden yedek tutamaz.</translation>
+            <source>This is a Loomra OS installer stick, so it can't hold backups.</source>
+            <translation>Bu bir Loomra OS yükleme belleği, bu yüzden yedek tutamaz.</translation>
         </message>
         <message>
             <source>This drive holds a disc image, so it can't hold backups.</source>
@@ -591,8 +591,8 @@
             <translation>Yedekleme parolanız</translation>
         </message>
         <message>
-            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Wild OS.</source>
-            <translation>Yedekleriniz bu parolayla şifrelenir. Parola anahtarlığınıza kaydedilir, bu yüzden Yedekleme sizden hiç istemez. Ancak anahtarlığınız kaybolursa, örneğin yeni bir bilgisayara geçtiğinizde ya da yeniden yüklediğinizde, dosyalarınızı geri almak için bu parolaya ihtiyacınız olur. Bu parola olmadan kimse yedeklerinizi açamaz, Wild OS bile.</translation>
+            <source>Your backups are encrypted with this password. It's saved in your keyring, so Backup never asks for it. But if your keyring is lost, for example when you move to a new PC or reinstall, you'll need this password to get your files back. Nobody can open your backups without it, not even Loomra OS.</source>
+            <translation>Yedekleriniz bu parolayla şifrelenir. Parola anahtarlığınıza kaydedilir, bu yüzden Yedekleme sizden hiç istemez. Ancak anahtarlığınız kaybolursa, örneğin yeni bir bilgisayara geçtiğinizde ya da yeniden yüklediğinizde, dosyalarınızı geri almak için bu parolaya ihtiyacınız olur. Bu parola olmadan kimse yedeklerinizi açamaz, Loomra OS bile.</translation>
         </message>
         <message>
             <source>Opening your keyring</source>
@@ -665,8 +665,8 @@
             <translation>Yedekleme durduruldu.</translation>
         </message>
         <message>
-            <source>The backup tool that comes with Wild OS couldn't be started. Installing the latest updates may put it right.</source>
-            <translation>Wild OS ile gelen yedekleme aracı başlatılamadı. En son güncelleştirmeleri yüklemek sorunu çözebilir.</translation>
+            <source>The backup tool that comes with Loomra OS couldn't be started. Installing the latest updates may put it right.</source>
+            <translation>Loomra OS ile gelen yedekleme aracı başlatılamadı. En son güncelleştirmeleri yüklemek sorunu çözebilir.</translation>
         </message>
         <message>
             <source>Backup couldn't pass the password to its backup tool. Close a few apps and try again.</source>
@@ -1142,8 +1142,8 @@
             <translation>Yedekleme'nin klasörünü sürücüde oluşturma izni isteniyor</translation>
         </message>
         <message>
-            <source>Wild OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
-            <translation>Wild OS bu sürücüye yazamıyor. Windows veya Mac için biçimlendirilmiş (exFAT) bir sürücü kullanın ya da Yedekleme'nin klasörünü oluşturmasına izin verin.</translation>
+            <source>Loomra OS can't write to this drive. Use a drive formatted for Windows or Mac (exFAT), or allow Backup to make its folder.</source>
+            <translation>Loomra OS bu sürücüye yazamıyor. Windows veya Mac için biçimlendirilmiş (exFAT) bir sürücü kullanın ya da Yedekleme'nin klasörünü oluşturmasına izin verin.</translation>
         </message>
         <message>
             <source>Backup's folder couldn't be made on the drive.</source>

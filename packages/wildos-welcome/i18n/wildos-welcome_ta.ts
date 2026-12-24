@@ -8,8 +8,8 @@
             <translation>உங்கள் கணக்கை உருவாக்கவும்</translation>
         </message>
         <message>
-            <source>This account lives on this computer only. Wild OS never asks you to sign in online.</source>
-            <translation>இந்தக் கணக்கு இந்தக் கணினியில் மட்டுமே இருக்கும். ஆன்லைனில் உள்நுழையுமாறு Wild OS ஒருபோதும் கேட்காது.</translation>
+            <source>This account lives on this computer only. Loomra OS never asks you to sign in online.</source>
+            <translation>இந்தக் கணக்கு இந்தக் கணினியில் மட்டுமே இருக்கும். ஆன்லைனில் உள்நுழையுமாறு Loomra OS ஒருபோதும் கேட்காது.</translation>
         </message>
         <message>
             <source>Creating your account.</source>
@@ -253,8 +253,8 @@
             <translation>உங்கள் கோப்புகளைக் கொண்டுவரவும்</translation>
         </message>
         <message>
-            <source>We found Windows on this computer. Choose what to copy into Wild OS. Nothing is removed from Windows.</source>
-            <translation>இந்தக் கணினியில் Windows ஐக் கண்டோம். Wild OS க்கு எதை நகலெடுக்க வேண்டும் எனத் தேர்ந்தெடுக்கவும். Windows இலிருந்து எதுவும் அகற்றப்படாது.</translation>
+            <source>We found Windows on this computer. Choose what to copy into Loomra OS. Nothing is removed from Windows.</source>
+            <translation>இந்தக் கணினியில் Windows ஐக் கண்டோம். Loomra OS க்கு எதை நகலெடுக்க வேண்டும் எனத் தேர்ந்தெடுக்கவும். Windows இலிருந்து எதுவும் அகற்றப்படாது.</translation>
         </message>
         <message>
             <source>Looking for Windows on this computer. Nothing on it will be changed.</source>
@@ -340,8 +340,8 @@
     <context>
         <name>FirstBoot</name>
         <message>
-            <source>Wild OS could not reach its setup service. Restart the computer to try again.</source>
-            <translation>Wild OS ஆல் அதன் அமைப்புச் சேவையை அணுக முடியவில்லை. மீண்டும் முயல கணினியை மறுதொடக்கம் செய்யவும்.</translation>
+            <source>Loomra OS could not reach its setup service. Restart the computer to try again.</source>
+            <translation>Loomra OS ஆல் அதன் அமைப்புச் சேவையை அணுக முடியவில்லை. மீண்டும் முயல கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
             <source>Metric, with miles for distance</source>
@@ -356,8 +356,8 @@
             <translation>மெட்ரிக்</translation>
         </message>
         <message>
-            <source>Wild OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
-            <translation>Wild OS ஆல் நேர மண்டலத்தை அமைக்க முடியவில்லை. அதை பிறகு அமைப்புகள் &gt; நேரம் மற்றும் மொழியில் அமைக்கலாம்.</translation>
+            <source>Loomra OS could not set the time zone. You can set it later in Settings &gt; Time and language.</source>
+            <translation>Loomra OS ஆல் நேர மண்டலத்தை அமைக்க முடியவில்லை. அதை பிறகு அமைப்புகள் &gt; நேரம் மற்றும் மொழியில் அமைக்கலாம்.</translation>
         </message>
         <message>
             <source>Signing in is taking longer than it should. Restart the computer and sign in with your new password.</source>
@@ -371,8 +371,8 @@
             <translation>உங்கள் கோப்புகள் Windows இலிருந்து நகலெடுக்கப்படவில்லை</translation>
         </message>
         <message>
-            <source>Wild OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
-            <translation>Wild OS ஆல் Windows டிரைவை மீண்டும் திறக்க முடியவில்லை. அதற்குப் பதிலாக கோப்புகளைக் கொண்டு நகலெடுக்கவும்; Windows இல் எதுவும் மாற்றப்படவில்லை.</translation>
+            <source>Loomra OS couldn't open the Windows drive again. Copy them with Files instead; nothing was changed on Windows.</source>
+            <translation>Loomra OS ஆல் Windows டிரைவை மீண்டும் திறக்க முடியவில்லை. அதற்குப் பதிலாக கோப்புகளைக் கொண்டு நகலெடுக்கவும்; Windows இல் எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
         <message>
             <source>Windows mode's background service didn't answer.</source>
@@ -403,8 +403,8 @@
             <translation>%1: %2</translation>
         </message>
         <message>
-            <source>Wild OS doesn't know where to get it.</source>
-            <translation>அதை எங்கிருந்து பெறுவது என்பது Wild OS க்குத் தெரியாது.</translation>
+            <source>Loomra OS doesn't know where to get it.</source>
+            <translation>அதை எங்கிருந்து பெறுவது என்பது Loomra OS க்குத் தெரியாது.</translation>
         </message>
         <message>
             <source>its download page didn't answer.</source>
@@ -474,8 +474,8 @@
             <translation>Windows 10 போல</translation>
         </message>
         <message>
-            <source>Wild OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
-            <translation>Wild OS ஆல் பணிப்பட்டியை அணுக முடியவில்லை, எனவே அதன் அமைப்பை இப்போது மாற்ற முடியாது. அதை பிறகு அமைப்புகள் &gt; தனிப்பயனாக்கம் &gt; பணிப்பட்டியில் மாற்றலாம்.</translation>
+            <source>Loomra OS couldn't reach the taskbar, so its layout can't be changed right now. You can change it later in Settings &gt; Personalisation &gt; Taskbar.</source>
+            <translation>Loomra OS ஆல் பணிப்பட்டியை அணுக முடியவில்லை, எனவே அதன் அமைப்பை இப்போது மாற்ற முடியாது. அதை பிறகு அமைப்புகள் &gt; தனிப்பயனாக்கம் &gt; பணிப்பட்டியில் மாற்றலாம்.</translation>
         </message>
         <message>
             <source>Appearance</source>
@@ -541,12 +541,12 @@
             <translation>உங்கள் Windows நிரல்கள்</translation>
         </message>
         <message>
-            <source>Welcome to Wild OS</source>
-            <translation>Wild OS க்கு வரவேற்கிறோம்</translation>
+            <source>Welcome to Loomra OS</source>
+            <translation>Loomra OS க்கு வரவேற்கிறோம்</translation>
         </message>
         <message>
-            <source>Wild OS could not finish setting up. Restart the computer to try again.</source>
-            <translation>Wild OS ஆல் அமைப்பை முடிக்க முடியவில்லை. மீண்டும் முயல கணினியை மறுதொடக்கம் செய்யவும்.</translation>
+            <source>Loomra OS could not finish setting up. Restart the computer to try again.</source>
+            <translation>Loomra OS ஆல் அமைப்பை முடிக்க முடியவில்லை. மீண்டும் முயல கணினியை மறுதொடக்கம் செய்யவும்.</translation>
         </message>
     </context>
     <context>
@@ -595,8 +595,8 @@
             <translation>இதை மாற்ற நிர்வாகியின் கடவுச்சொல் தேவை, அது கொடுக்கப்படவில்லை.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't change this. Try again in Settings.</source>
-            <translation>Wild OS ஆல் இதை மாற்ற முடியவில்லை. அமைப்புகளில் மீண்டும் முயலவும்.</translation>
+            <source>Loomra OS couldn't change this. Try again in Settings.</source>
+            <translation>Loomra OS ஆல் இதை மாற்ற முடியவில்லை. அமைப்புகளில் மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
@@ -850,8 +850,8 @@
             <translation>Wi-Fi உடன் இணை</translation>
         </message>
         <message>
-            <source>Wild OS needs the internet to fetch security updates and set up Windows programs.</source>
-            <translation>பாதுகாப்பு புதுப்பிப்புகளைப் பெறவும் Windows நிரல்களை அமைக்கவும் Wild OS க்கு இணையம் தேவை.</translation>
+            <source>Loomra OS needs the internet to fetch security updates and set up Windows programs.</source>
+            <translation>பாதுகாப்பு புதுப்பிப்புகளைப் பெறவும் Windows நிரல்களை அமைக்கவும் Loomra OS க்கு இணையம் தேவை.</translation>
         </message>
         <message>
             <source>You can skip this and connect later.</source>
@@ -866,8 +866,8 @@
             <translation>இந்த நெட்வொர்க் இப்போது எல்லைக்கு வெளியே உள்ளது.</translation>
         </message>
         <message>
-            <source>Wild OS couldn't connect to this network.</source>
-            <translation>Wild OS ஆல் இந்த நெட்வொர்க்குடன் இணைக்க முடியவில்லை.</translation>
+            <source>Loomra OS couldn't connect to this network.</source>
+            <translation>Loomra OS ஆல் இந்த நெட்வொர்க்குடன் இணைக்க முடியவில்லை.</translation>
         </message>
         <message>
             <source>Looking for Wi-Fi</source>
@@ -1029,8 +1029,8 @@
             <translation>பரிந்துரைக்கப்பட்டவை</translation>
         </message>
         <message>
-            <source>About %1. Sets itself up in the background in %2, and you can use Wild OS straight away.</source>
-            <translation>சுமார் %1. பின்னணியில் தானாக அமைக்கப்படும், இதற்கு %2 ஆகும், நீங்கள் Wild OS ஐ உடனே பயன்படுத்தலாம்.</translation>
+            <source>About %1. Sets itself up in the background in %2, and you can use Loomra OS straight away.</source>
+            <translation>சுமார் %1. பின்னணியில் தானாக அமைக்கப்படும், இதற்கு %2 ஆகும், நீங்கள் Loomra OS ஐ உடனே பயன்படுத்தலாம்.</translation>
         </message>
         <message>
             <source>This PC doesn't meet everything below yet.</source>
@@ -1100,8 +1100,8 @@
             <translation>உள்ளூர் வட்டு</translation>
         </message>
         <message>
-            <source>Windows on this computer is encrypted with BitLocker, so Wild OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
-            <translation>இந்தக் கணினியில் உள்ள Windows BitLocker மூலம் குறியாக்கம் செய்யப்பட்டுள்ளது, எனவே Wild OS ஆல் அதிலிருந்து உங்கள் கோப்புகளைப் படிக்க முடியாது. அதற்குப் பதிலாக Windows இலிருந்து அவற்றை USB டிரைவுக்கு நகலெடுக்கவும்.</translation>
+            <source>Windows on this computer is encrypted with BitLocker, so Loomra OS can't read your files from it. Copy them to a USB drive from Windows instead.</source>
+            <translation>இந்தக் கணினியில் உள்ள Windows BitLocker மூலம் குறியாக்கம் செய்யப்பட்டுள்ளது, எனவே Loomra OS ஆல் அதிலிருந்து உங்கள் கோப்புகளைப் படிக்க முடியாது. அதற்குப் பதிலாக Windows இலிருந்து அவற்றை USB டிரைவுக்கு நகலெடுக்கவும்.</translation>
         </message>
         <message>
             <source>There's no Windows on this computer, so there's nothing to copy. If your files are on a USB drive, open Files after setup.</source>
@@ -1176,8 +1176,8 @@
             <translation>உங்கள் புக்மார்க்குகளும் வரலாறும் சிறிது நேரத்தில் Brave இல் தயாராகும்.</translation>
         </message>
         <message>
-            <source>Copying %1, %2. You can start using Wild OS while it runs.</source>
-            <translation>%1, %2 ஐ நகலெடுக்கிறது. இது இயங்கும்போது நீங்கள் Wild OS ஐப் பயன்படுத்தத் தொடங்கலாம்.</translation>
+            <source>Copying %1, %2. You can start using Loomra OS while it runs.</source>
+            <translation>%1, %2 ஐ நகலெடுக்கிறது. இது இயங்கும்போது நீங்கள் Loomra OS ஐப் பயன்படுத்தத் தொடங்கலாம்.</translation>
         </message>
     </context>
     <context>
@@ -1206,24 +1206,24 @@
             <translation>அதை உருவாக்கியவர்களிடமிருந்து புதிய நிறுவி, Windows பயன்பாட்டு ஆதரவுடன் அமைக்கப்பட்டது</translation>
         </message>
         <message>
-            <source>Its Wild OS version, from the Store</source>
-            <translation>அதன் Wild OS பதிப்பு, Store இலிருந்து</translation>
+            <source>Its Loomra OS version, from the Store</source>
+            <translation>அதன் Loomra OS பதிப்பு, Store இலிருந்து</translation>
         </message>
         <message>
-            <source>Already on Wild OS</source>
-            <translation>ஏற்கனவே Wild OS இல் உள்ளது</translation>
+            <source>Already on Loomra OS</source>
+            <translation>ஏற்கனவே Loomra OS இல் உள்ளது</translation>
         </message>
         <message>
-            <source>Open its Windows installer on Wild OS to set it up</source>
-            <translation>அதை அமைக்க Wild OS இல் அதன் Windows நிறுவியைத் திறக்கவும்</translation>
+            <source>Open its Windows installer on Loomra OS to set it up</source>
+            <translation>அதை அமைக்க Loomra OS இல் அதன் Windows நிறுவியைத் திறக்கவும்</translation>
         </message>
         <message>
-            <source>Wild OS hasn't tried this one yet</source>
-            <translation>இதை Wild OS இன்னும் முயலவில்லை</translation>
+            <source>Loomra OS hasn't tried this one yet</source>
+            <translation>இதை Loomra OS இன்னும் முயலவில்லை</translation>
         </message>
         <message>
-            <source>%1 · Wild OS hasn't tried this one yet</source>
-            <translation>%1 · இதை Wild OS இன்னும் முயலவில்லை</translation>
+            <source>%1 · Loomra OS hasn't tried this one yet</source>
+            <translation>%1 · இதை Loomra OS இன்னும் முயலவில்லை</translation>
         </message>
         <message>
             <source>Looking for your Windows licence.</source>
@@ -1238,8 +1238,8 @@
             <translation>உங்கள் Windows டிரைவில் உள்ள %1 க்கு %2 இல் முடியும் தயாரிப்பு விசை உள்ளது. Windows பயன்முறை அதைப் பயன்படுத்தி, அமைப்பை பிறகு பின்னணியில் முடிக்கும். Windows பயன்முறை முதலில் தொடங்கும்போது Microsoft உரிமத்தை உறுதிசெய்யும்.</translation>
         </message>
         <message>
-            <source>Windows mode needs a Windows licence, and Wild OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
-            <translation>Windows பயன்முறைக்கு Windows உரிமம் தேவை, இந்தக் கணினியிலோ அதன் Windows டிரைவிலோ Wild OS ஒன்றையும் காணவில்லை. எதுவும் அமைக்கப்படவில்லை.</translation>
+            <source>Windows mode needs a Windows licence, and Loomra OS didn't find one in this computer or on its Windows drive. Nothing was set up.</source>
+            <translation>Windows பயன்முறைக்கு Windows உரிமம் தேவை, இந்தக் கணினியிலோ அதன் Windows டிரைவிலோ Loomra OS ஒன்றையும் காணவில்லை. எதுவும் அமைக்கப்படவில்லை.</translation>
         </message>
     </context>
 </TS>

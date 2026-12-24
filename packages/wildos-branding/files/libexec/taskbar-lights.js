@@ -1,6 +1,6 @@
 // Puts the camera and microphone lights on a taskbar made before they
 // existed, just left of the security chip. New accounts get them from the
-// Wild OS layout, and a taskbar that has them already, or has no security
+// Loomra OS layout, and a taskbar that has them already, or has no security
 // chip to sit beside, is left alone. taskbar-items runs this once per
 // account, on a running shell.
 panels().forEach(function (p) {

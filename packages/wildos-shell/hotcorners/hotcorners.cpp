@@ -1,5 +1,5 @@
 /*
-    SPDX-FileCopyrightText: 2026 Wild OS Developers <dev@wildos.io>
+    SPDX-FileCopyrightText: 2026 Loomra OS Developers <dev@wildos.io>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -217,7 +217,7 @@ void HotCorners::readConfig()
     evaluate();
 }
 
-// Corners chosen before Wild OS had its own were KWin's, kept in kwinrc:
+// Corners chosen before Loomra OS had its own were KWin's, kept in kwinrc:
 // Overview's list of corners for Task view, [ElectricBorders] for showing
 // the desktop and locking. They come across once, so nobody's corners
 // change. New accounts get theirs from /etc/skel instead.
@@ -566,7 +566,7 @@ void HotCorners::run(const QString &action, const Spot &spot)
     } else if (action == QLatin1String("appwindows")) {
         invokeShortcut(QStringLiteral("kwin"), QStringLiteral("ExposeClassCurrentDesktop"));
     } else if (action == QLatin1String("desktop")) {
-        invokeShortcut(QStringLiteral("kwin"), QStringLiteral("Wild OS show desktop"));
+        invokeShortcut(QStringLiteral("kwin"), QStringLiteral("Loomra OS show desktop"));
     } else if (action == QLatin1String("appgrid")) {
         askShell(QStringLiteral("ToggleAllApps"), spot.point);
     } else if (action == QLatin1String("notifications")) {
@@ -655,7 +655,7 @@ void HotCorners::applyKeepAwake(bool on)
     if (on) {
         // Types 1 and 4: sleep, and dimming or turning off the screen.
         QDBusMessage policy = call(policyService, policyPath, policyService, QStringLiteral("AddInhibition"));
-        policy << uint(1 | 4) << QStringLiteral("Wild OS") << reason;
+        policy << uint(1 | 4) << QStringLiteral("Loomra OS") << reason;
         m_policyPending = true;
         auto policyWatcher = new QDBusPendingCallWatcher(bus.asyncCall(policy), this);
         connect(policyWatcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
@@ -676,7 +676,7 @@ void HotCorners::applyKeepAwake(bool on)
         });
 
         QDBusMessage screenSaver = call(screenSaverService, screenSaverPath, screenSaverService, QStringLiteral("Inhibit"));
-        screenSaver << QStringLiteral("Wild OS") << reason;
+        screenSaver << QStringLiteral("Loomra OS") << reason;
         m_screenSaverPending = true;
         auto screenSaverWatcher = new QDBusPendingCallWatcher(bus.asyncCall(screenSaver), this);
         connect(screenSaverWatcher, &QDBusPendingCallWatcher::finished, this, [this](QDBusPendingCallWatcher *watcher) {
@@ -742,7 +742,7 @@ void HotCorners::showToast(const char *text, const Spot &spot)
         std::unique_ptr<QObject> object(component.create());
         auto view = qobject_cast<QQuickWindow *>(object.get());
         if (!view) {
-            qWarning() << "Wild OS hot corners:" << component.errors();
+            qWarning() << "Loomra OS hot corners:" << component.errors();
             m_engine.reset();
             return;
         }

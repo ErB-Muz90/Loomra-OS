@@ -56,7 +56,7 @@ RunFile::RunFile(QObject *parent)
     switch (RunCheck::place(m_path, QDir::homePath())) {
     case RunCheck::Place::HomeForbids:
         cannot(tr("This PC is set up so programs can't run from your Home folder, as a security setting. "
-                  "Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC."));
+                  "Loomra OS won't work round it. Install apps from the Store, or ask whoever manages this PC."));
         return;
     case RunCheck::Place::DriveForbids:
         cannot(tr("Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.").arg(name));

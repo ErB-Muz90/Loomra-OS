@@ -10,7 +10,7 @@
 // Properties > Digital Signatures for Windows programs and installers, as
 // Windows shows it: who signed the file, with which digest and when, and
 // whether the signature checks out against the trusted certificate
-// authorities. Read with osslsigncode, which Wild OS already has for App
+// authorities. Read with osslsigncode, which Loomra OS already has for App
 // Bridge, and only when a Windows program's Properties opens. Revocation
 // lists are not fetched, so opening Properties never goes online.
 class Signatures : public QObject

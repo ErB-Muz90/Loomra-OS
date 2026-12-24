@@ -18,7 +18,7 @@ Row {
     property string sizing: "small"
     // Writes the zone's name under a zone that is not split.
     property bool named: false
-    // Whether Wild OS can tell what the lights are doing at all.
+    // Whether Loomra OS can tell what the lights are doing at all.
     property bool known: true
     property bool onStage: true
     property real maxLength: 360

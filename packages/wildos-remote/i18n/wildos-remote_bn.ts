@@ -1433,8 +1433,8 @@
             <translation>নাম</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS ল্যাপটপ</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS ল্যাপটপ</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>আমার কীরিংয়ে সংরক্ষণ করুন</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>আপনার কীরিং আপনার Wild OS পাসওয়ার্ড দিয়ে লক করা, তাই সংরক্ষিত পাসওয়ার্ড শুধু আপনি সাইন ইন থাকা অবস্থায় পড়া যায়। Windows গ্রহণ না করা পর্যন্ত কিছু সংরক্ষিত হয় না।</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>আপনার কীরিং আপনার Loomra OS পাসওয়ার্ড দিয়ে লক করা, তাই সংরক্ষিত পাসওয়ার্ড শুধু আপনি সাইন ইন থাকা অবস্থায় পড়া যায়। Windows গ্রহণ না করা পর্যন্ত কিছু সংরক্ষিত হয় না।</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>আমার কীরিংয়ে সংরক্ষণ করুন</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>আপনার কীরিং আপনার Wild OS পাসওয়ার্ড দিয়ে লক করা, তাই সংরক্ষিত পাসওয়ার্ড শুধু আপনি সাইন ইন থাকা অবস্থায় পড়া যায়। সার্ভার গ্রহণ না করা পর্যন্ত কিছু সংরক্ষিত হয় না।</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>আপনার কীরিং আপনার Loomra OS পাসওয়ার্ড দিয়ে লক করা, তাই সংরক্ষিত পাসওয়ার্ড শুধু আপনি সাইন ইন থাকা অবস্থায় পড়া যায়। সার্ভার গ্রহণ না করা পর্যন্ত কিছু সংরক্ষিত হয় না।</translation>
         </message>
         <message>
             <source>Cancel</source>

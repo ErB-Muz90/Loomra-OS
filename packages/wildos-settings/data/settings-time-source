@@ -47,7 +47,7 @@ case "${1:-}" in
         mkdir -p /etc/wildos "${SERVER%/*}"
         if [ -n "$host" ]; then
             {
-                echo "# Written by Wild OS Settings > Date and time."
+                echo "# Written by Loomra OS Settings > Date and time."
                 echo "[Time]"
                 echo "NTP=$host"
             } > "$SERVER.wildos-new"

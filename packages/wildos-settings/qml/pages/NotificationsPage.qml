@@ -66,7 +66,7 @@ PageScroll {
     }
 
     // The automatic rules, on unless turned off, as on Windows. The clock
-    // watches WhenFullScreen; Wild OS's game mode reads WhenGaming.
+    // watches WhenFullScreen; Loomra OS's game mode reads WhenGaming.
     property int rulesRevision: 0
     readonly property bool whenGaming: rulesRevision >= 0 && System.config("wildosrc", "DoNotDisturb", "WhenGaming", true)
     readonly property bool whenFullScreen: rulesRevision >= 0 && System.config("wildosrc", "DoNotDisturb", "WhenFullScreen", true)
@@ -270,7 +270,7 @@ PageScroll {
                 }
             }
 
-            // Windows always puts them bottom right; Wild OS's design puts
+            // Windows always puts them bottom right; Loomra OS's design puts
             // them top right, clear of the taskbar. Plasma's own default
             // (beside the notification widget) counts as top right.
             UI.SettingRow {

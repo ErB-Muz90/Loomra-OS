@@ -1,4 +1,4 @@
-Description: Wild OS formula bar
+Description: Loomra OS formula bar
  Tables' formula bar as on the design boards: the name box, then the
  function wizard and AutoSum (no separator, no = button, no menu on the
  sum), then the formula in a rounded field a shade into the ink, with a
@@ -6,7 +6,7 @@ Description: Wild OS formula bar
  The button that expands the field to several lines is not shown (the
  bar's lower edge still drags it taller, and an expanded field still has
  its button to collapse). LibreOffice Online is unchanged.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/sc/source/ui/app/inputwin.cxx
@@ -23,7 +23,7 @@ Forwarded: not-needed
      return pViewSh;
  }
  
-+// Wild OS: the formula bar is drawn on the window colour of the docking
++// Loomra OS: the formula bar is drawn on the window colour of the docking
 +// area it sits in, the formula in a rounded field a shade into the ink.
 +static Color ScWildOSBarColor(const StyleSettings& rStyle)
 +{
@@ -70,7 +70,7 @@ Forwarded: not-needed
      mxButtonDown->set_size_request(-1, nHeight);
  
 -    mxButtonDown->show();
-+    // Wild OS has no multiline toggle, as on its boards
++    // Loomra OS has no multiline toggle, as on its boards
 +    if (comphelper::LibreOfficeKit::isActive())
 +        mxButtonDown->show();
 +    else

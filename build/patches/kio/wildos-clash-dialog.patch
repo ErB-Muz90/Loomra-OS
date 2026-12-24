@@ -1,4 +1,4 @@
-Description: Ask about name clashes in the Wild OS clash dialog
+Description: Ask about name clashes in the Loomra OS clash dialog
  When a copy or move meets an item with the same name, KIO's widget
  delegate asks org.wildos.Dialogs (wildos-portal) instead of showing
  KIO::RenameDialog: Replace, Skip or Keep both with the dates and sizes,
@@ -8,7 +8,7 @@ Description: Ask about name clashes in the Wild OS clash dialog
  exported Wayland handle) and closes if the job ends first. Without the
  service KIO's own dialog is shown, so nothing breaks if wildos-portal is
  missing.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/src/widgets/widgetsaskuseractionhandler.cpp
@@ -46,7 +46,7 @@ Forwarded: not-needed
  
 +
 +#ifdef WITH_QTDBUS
-+// Wild OS: a name clash is asked in the Wild OS clash dialog (the
++// Loomra OS: a name clash is asked in the Loomra OS clash dialog (the
 +// org.wildos.Dialogs service from wildos-portal), so it looks the same in
 +// every app and in Files: Replace, Skip or Keep both with the dates and
 +// sizes, and "Do this for every clash in this copy". KIO's own dialog is

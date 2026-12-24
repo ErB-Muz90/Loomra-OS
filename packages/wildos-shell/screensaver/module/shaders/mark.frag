@@ -1,6 +1,6 @@
 #version 440
 
-// The Wild OS saver's W, in glass: the board's two outlines (the W and the
+// The Loomra OS saver's W, in glass: the board's two outlines (the W and the
 // dot) filled with the logo's gradient, edged at half strength, glowing when
 // the whole mark lights up, and with points of light running round them.
 // The same shader draws its reflection on the floor, upside down and faint.

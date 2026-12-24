@@ -5,7 +5,7 @@
 # through pkexec (org.wildos.settings.32bit), and from settings-protection,
 # which turns them off at Strict and Maximum.
 #
-# Wild OS ships with them off: Kicksecure's ia32_emulation=0 removes the
+# Loomra OS ships with them off: Kicksecure's ia32_emulation=0 removes the
 # kernel's 32-bit compatibility layer, a part of the kernel that has had
 # more than its share of security bugs. Steam's client and many older games
 # are 32-bit and cannot start without it. Turning it on drops that option,
@@ -76,7 +76,7 @@ log() {
 
 dropin() {
     cat > "$DROPIN" <<'EOF'
-# Written by Wild OS Settings: Steam and 32-bit apps are on. Every other
+# Written by Loomra OS Settings: Steam and 32-bit apps are on. Every other
 # kernel hardening option stays.
 GRUB_CMDLINE_LINUX="$(printf '%s' "$GRUB_CMDLINE_LINUX" | sed -e 's/ ia32_emulation=0//g' -e 's/ vdso32=0//g')"
 EOF
@@ -122,7 +122,7 @@ started_off() {
 # from the next start-up, the restart the switch already asks for.
 ptrace_own() {
     cat > "$PTRACE" <<'EOF'
-# Written by Wild OS Settings: Steam and 32-bit apps are on, so a program may
+# Written by Loomra OS Settings: Steam and 32-bit apps are on, so a program may
 # watch the programs it started itself. Kicksecure's own file, which this one
 # stands in for, allows none.
 kernel.yama.ptrace_scope = 1
@@ -214,7 +214,7 @@ on)
     # whatever an update of it changes around these two options.
     dropin
     cat > "$SYSCTL" <<'EOF'
-# Written by Wild OS Settings: Steam and 32-bit apps are on, so they get the
+# Written by Loomra OS Settings: Steam and 32-bit apps are on, so they get the
 # 32-bit vDSO back.
 abi.vsyscall32 = 1
 # Some games use split locks, which newer Intel processors otherwise punish

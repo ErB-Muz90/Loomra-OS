@@ -1433,8 +1433,8 @@
             <translation>नाव</translation>
         </message>
         <message>
-            <source>Wild OS laptop</source>
-            <translation>Wild OS लॅपटॉप</translation>
+            <source>Loomra OS laptop</source>
+            <translation>Loomra OS लॅपटॉप</translation>
         </message>
         <message>
             <source>Passphrase</source>
@@ -1969,8 +1969,8 @@
             <translation>माझ्या कीरिंगमध्ये जतन करा</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
-            <translation>तुमची कीरिंग तुमच्या Wild OS पासवर्डने लॉक केलेली आहे, त्यामुळे जतन केलेले पासवर्ड तुम्ही साइन इन असतानाच वाचता येतात. Windows ने स्वीकारेपर्यंत काहीही जतन केले जात नाही.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until Windows accepts it.</source>
+            <translation>तुमची कीरिंग तुमच्या Loomra OS पासवर्डने लॉक केलेली आहे, त्यामुळे जतन केलेले पासवर्ड तुम्ही साइन इन असतानाच वाचता येतात. Windows ने स्वीकारेपर्यंत काहीही जतन केले जात नाही.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2139,8 +2139,8 @@
             <translation>माझ्या कीरिंगमध्ये जतन करा</translation>
         </message>
         <message>
-            <source>Your keyring is locked with your Wild OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
-            <translation>तुमची कीरिंग तुमच्या Wild OS पासवर्डने लॉक केलेली आहे, त्यामुळे जतन केलेले पासवर्ड तुम्ही साइन इन असतानाच वाचता येतात. सर्व्हरने स्वीकारेपर्यंत काहीही जतन केले जात नाही.</translation>
+            <source>Your keyring is locked with your Loomra OS password, so saved passwords are only readable while you're signed in. Nothing is saved until the server accepts it.</source>
+            <translation>तुमची कीरिंग तुमच्या Loomra OS पासवर्डने लॉक केलेली आहे, त्यामुळे जतन केलेले पासवर्ड तुम्ही साइन इन असतानाच वाचता येतात. सर्व्हरने स्वीकारेपर्यंत काहीही जतन केले जात नाही.</translation>
         </message>
         <message>
             <source>Cancel</source>

@@ -1,4 +1,4 @@
-Description: Wild OS sheet tabs, headings, status bar and zoom slider
+Description: Loomra OS sheet tabs, headings, status bar and zoom slider
  Tables' sheet tabs sit on the ribbon's tab row colour: the current sheet
  is a soft 26 px pill with an accent line along its foot and its name
  semibold, other sheets are quiet labels without rules between them, and
@@ -12,7 +12,7 @@ Description: Wild OS sheet tabs, headings, status bar and zoom slider
  slider is a 3 px track with an 11 px accent knob, as on the boards. The
  selection's figures in Tables' status bar start at their field's left
  edge rather than its middle.
-Author: Wild OS Developers <dev@wildos.io>
+Author: Loomra OS Developers <dev@wildos.io>
 Forwarded: not-needed
 
 --- a/sc/source/ui/inc/hdrcont.hxx
@@ -23,7 +23,7 @@ Forwarded: not-needed
  
 +class StyleSettings;
 +
-+// Wild OS: the colours the headings and the corner are drawn in.
++// Loomra OS: the colours the headings and the corner are drawn in.
 +void ScWildOSPaperHeadings(StyleSettings& rStyle);
 +
  class ScHeaderControl : public vcl::Window
@@ -110,7 +110,7 @@ Forwarded: not-needed
                                   Point(aRight, maRect.Bottom() - cMargin));
      }
  
-+    // Wild OS sheet tabs, 26 px high, corners of 5 px.
++    // Loomra OS sheet tabs, 26 px high, corners of 5 px.
 +    void drawWildOSTab(const Color& rBar, const Color& rInk, const Color& rAccent)
 +    {
 +        tools::Rectangle aPill(maRect);
@@ -159,7 +159,7 @@ Forwarded: not-needed
      if (!bEnableBtn && mpImpl->mxButtonBox->m_xNextRepeater)
          mpImpl->mxButtonBox->m_xNextRepeater->Stop();
 +
-+    // Wild OS: sheet tabs show their scroll buttons only while some sheets
++    // Loomra OS: sheet tabs show their scroll buttons only while some sheets
 +    // are out of sight, as on the boards; the room goes back to the tabs.
 +    if (mbSheets && (mnWinStyle & (WB_MINSCROLL | WB_SCROLL)))
 +    {
@@ -337,7 +337,7 @@ Forwarded: not-needed
      ApplyControlFont(rRenderContext, rStyleSettings.GetToolFont());
  
      Color aColor;
-+    // Wild OS: the band is the window colour taken a third of the way to
++    // Loomra OS: the band is the window colour taken a third of the way to
 +    // black in dark mode and a touch into the ink in light mode.
 +    const Color& rInk = rStyleSettings.GetDialogTextColor();
 +    Color aBand(rStyleSettings.GetDialogColor());
@@ -397,7 +397,7 @@ Forwarded: not-needed
 -        aDecoView.DrawSeparator(aFrom, aTo);
 -    }
 -
-+    // Wild OS: fields are set apart by space alone, without rules.
++    // Loomra OS: fields are set apart by space alone, without rules.
      if (!rRenderContext.ImplIsRecordLayout())
          CallEventListeners(VclEventId::StatusbarDrawItem, reinterpret_cast<void*>(pItem->mnId));
  }

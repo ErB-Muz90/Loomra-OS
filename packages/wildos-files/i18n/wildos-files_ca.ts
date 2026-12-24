@@ -4,8 +4,8 @@
     <context>
         <name>AddressBar</name>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS no troba «%1». Comprova l'ortografia i torna-ho a provar.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS no troba «%1». Comprova l'ortografia i torna-ho a provar.</translation>
         </message>
         <message>
             <source>Folders in %1</source>
@@ -459,8 +459,8 @@
             <translation>La unitat ja no està connectada.</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, never the one Wild OS runs from.</source>
-            <translation>Fitxers només formata unitats extraïbles, mai la unitat des de la qual s'executa Wild OS.</translation>
+            <source>Files only formats removable drives, never the one Loomra OS runs from.</source>
+            <translation>Fitxers només formata unitats extraïbles, mai la unitat des de la qual s'executa Loomra OS.</translation>
         </message>
     </context>
     <context>
@@ -530,8 +530,8 @@
             <translation>No s'ha pogut obrir aquesta imatge de disc. Comprova que la pots llegir i torna-ho a provar.</translation>
         </message>
         <message>
-            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
-            <translation>No s'ha pogut obrir aquesta imatge de disc. Pot estar malmesa o no ser un tipus d'imatge de disc que Wild OS pugui llegir.</translation>
+            <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Loomra OS can read.</source>
+            <translation>No s'ha pogut obrir aquesta imatge de disc. Pot estar malmesa o no ser un tipus d'imatge de disc que Loomra OS pugui llegir.</translation>
         </message>
         <message>
             <source>The user name or password is not right. Check them and try again.</source>
@@ -546,8 +546,8 @@
             <translation>%1 no té cap carpeta compartida anomenada %2. Comprova el nom i torna-ho a provar.</translation>
         </message>
         <message>
-            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
-            <translation>%1 només comparteix fitxers amb SMB1, un mètode antic que ja no és segur, per això Wild OS no el fa servir. Activa SMB2 o SMB3 a la seva configuració i torna-ho a provar.</translation>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Loomra OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 només comparteix fitxers amb SMB1, un mètode antic que ja no és segur, per això Loomra OS no el fa servir. Activa SMB2 o SMB3 a la seva configuració i torna-ho a provar.</translation>
         </message>
         <message>
             <source>This PC can't connect network drives right now. Restart it and try again.</source>
@@ -830,8 +830,8 @@
             <translation>Vols executar %1?</translation>
         </message>
         <message>
-            <source>This shortcut starts a program and did not come with Wild OS or the Store. Only run it if you know where it came from.</source>
-            <translation>Aquesta drecera inicia un programa que no venia amb Wild OS ni amb Store. Executa'l només si saps d'on ve.</translation>
+            <source>This shortcut starts a program and did not come with Loomra OS or the Store. Only run it if you know where it came from.</source>
+            <translation>Aquesta drecera inicia un programa que no venia amb Loomra OS ni amb Store. Executa'l només si saps d'on ve.</translation>
         </message>
         <message>
             <source>Run</source>
@@ -850,16 +850,16 @@
             <translation>L'element ja no hi és. Pot ser que s'hagi mogut o suprimit.</translation>
         </message>
         <message>
-            <source>Wild OS could not %1.</source>
-            <translation>Wild OS no ha pogut %1.</translation>
+            <source>Loomra OS could not %1.</source>
+            <translation>Loomra OS no ha pogut %1.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it cannot run on this PC. Download the version marked x86_64 or amd64 instead.</source>
             <translation>%1 està fet per a un altre tipus de processador, per això no es pot executar en aquest PC. Baixa'n la versió marcada com a x86_64 o amd64.</translation>
         </message>
         <message>
-            <source>This is a program that did not come with Wild OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
-            <translation>Aquest és un programa que no venia amb Wild OS ni amb Store, i ningú l'ha comprovat. Pot obrir i canviar qualsevol dels teus fitxers. Executa'l només si confies en d'on ve.</translation>
+            <source>This is a program that did not come with Loomra OS or the Store, and nothing has checked it. It can open and change any of your files. Only run it if you trust where it came from.</source>
+            <translation>Aquest és un programa que no venia amb Loomra OS ni amb Store, i ningú l'ha comprovat. Pot obrir i canviar qualsevol dels teus fitxers. Executa'l només si confies en d'on ve.</translation>
         </message>
         <message>
             <source>Run in safe box</source>
@@ -958,8 +958,8 @@
             <translation>Els elements suprimits ja no són a la Paperera de reciclatge, per tant no es poden recuperar.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this.</source>
-            <translation>Wild OS no ha pogut obrir això.</translation>
+            <source>Loomra OS could not open this.</source>
+            <translation>Loomra OS no ha pogut obrir això.</translation>
         </message>
         <message>
             <source>File</source>
@@ -1030,12 +1030,12 @@
             <translation>Escriu on ha d'anar la drecera.</translation>
         </message>
         <message>
-            <source>Wild OS cannot find “%1”. Check the spelling and try again.</source>
-            <translation>Wild OS no troba «%1». Comprova l'ortografia i torna-ho a provar.</translation>
+            <source>Loomra OS cannot find “%1”. Check the spelling and try again.</source>
+            <translation>Loomra OS no troba «%1». Comprova l'ortografia i torna-ho a provar.</translation>
         </message>
         <message>
-            <source>That is not a place Wild OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
-            <translation>Aquest no és un lloc que conegui Wild OS. Escriu una carpeta o un fitxer com ~/Documents, o una adreça web.</translation>
+            <source>That is not a place Loomra OS knows. Type a folder or file such as ~/Documents, or a web address.</source>
+            <translation>Aquest no és un lloc que conegui Loomra OS. Escriu una carpeta o un fitxer com ~/Documents, o una adreça web.</translation>
         </message>
         <message>
             <source>make a file</source>
@@ -1074,8 +1074,8 @@
             <translation>Vols obrir-ho a la caixa segura?</translation>
         </message>
         <message>
-            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Wild OS itself could still break out.</source>
-            <translation>%1 s'aïlla dels teus fitxers i de la xarxa, sense so ni càmera. Tot el que desa es perd quan es tanca. Això atura la major part del mal, però un programa fet per atacar el mateix Wild OS encara podria escapar-se.</translation>
+            <source>%1 sealed off from your files and the network, with no sound or camera. Anything it saves is gone when it closes. This stops most harm, but a program made to attack Loomra OS itself could still break out.</source>
+            <translation>%1 s'aïlla dels teus fitxers i de la xarxa, sense so ni càmera. Tot el que desa es perd quan es tanca. Això atura la major part del mal, però un programa fet per atacar el mateix Loomra OS encara podria escapar-se.</translation>
         </message>
         <message>
             <source>Open in safe box</source>
@@ -1175,8 +1175,8 @@
             <translation>Fitxers</translation>
         </message>
         <message>
-            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Wild OS runs from.</source>
-            <translation>Fitxers només formata unitats extraïbles, com els llapis USB i les targetes SD, i mai la unitat des de la qual s'executa Wild OS.</translation>
+            <source>Files only formats removable drives, such as USB sticks and SD cards, and never the drive Loomra OS runs from.</source>
+            <translation>Fitxers només formata unitats extraïbles, com els llapis USB i les targetes SD, i mai la unitat des de la qual s'executa Loomra OS.</translation>
         </message>
         <message>
             <source> (needs formatting)</source>
@@ -1467,8 +1467,8 @@
             <translation>Vols formatar aquesta %1?</translation>
         </message>
         <message>
-            <source>This %1 has nothing on it Wild OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
-            <translation>Aquesta %1 no conté res que Wild OS pugui llegir, per tant cal formatar-la abans de fer-la servir. En formatar, s'esborra tot el que conté.</translation>
+            <source>This %1 has nothing on it Loomra OS can read, so it needs formatting before it can be used. Formatting erases anything on it.</source>
+            <translation>Aquesta %1 no conté res que Loomra OS pugui llegir, per tant cal formatar-la abans de fer-la servir. En formatar, s'esborra tot el que conté.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1945,8 +1945,8 @@
             <translation>Aquesta carpeta és en una unitat que es pot desconnectar. Qui la connecti a un altre ordinador pot obrir aquests fitxers.</translation>
         </message>
         <message>
-            <source>These folders belong to Wild OS. You can look around, but only an administrator can change them.</source>
-            <translation>Aquestes carpetes pertanyen a Wild OS. Hi pots mirar, però només un administrador les pot canviar.</translation>
+            <source>These folders belong to Loomra OS. You can look around, but only an administrator can change them.</source>
+            <translation>Aquestes carpetes pertanyen a Loomra OS. Hi pots mirar, però només un administrador les pot canviar.</translation>
         </message>
         <message>
             <source>This folder is on another computer. Whoever runs that computer decides who can open it.</source>
@@ -2033,16 +2033,16 @@
             <translation>Això és un fitxer, no una carpeta.</translation>
         </message>
         <message>
-            <source>Wild OS could not open this folder.</source>
-            <translation>Wild OS no ha pogut obrir aquesta carpeta.</translation>
+            <source>Loomra OS could not open this folder.</source>
+            <translation>Loomra OS no ha pogut obrir aquesta carpeta.</translation>
         </message>
         <message>
             <source>Administrator</source>
             <translation>Administrador</translation>
         </message>
         <message>
-            <source>You opened this folder as an administrator. Anything you change here changes Wild OS itself, so take care.</source>
-            <translation>Has obert aquesta carpeta com a administrador. Qualsevol canvi que facis aquí canvia el mateix Wild OS, així que vés amb compte.</translation>
+            <source>You opened this folder as an administrator. Anything you change here changes Loomra OS itself, so take care.</source>
+            <translation>Has obert aquesta carpeta com a administrador. Qualsevol canvi que facis aquí canvia el mateix Loomra OS, així que vés amb compte.</translation>
         </message>
         <message>
             <source>Network drive</source>
@@ -2700,12 +2700,12 @@
             <translation>Envia a un PC proper</translation>
         </message>
         <message>
-            <source>Wild OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
-            <translation>PC amb Wild OS d'aquesta xarxa que no estan vinculats a aquest. L'altre PC pregunta abans que arribi res.</translation>
+            <source>Loomra OS PCs on this network that aren't linked to this one. The other PC asks before anything arrives.</source>
+            <translation>PC amb Loomra OS d'aquesta xarxa que no estan vinculats a aquest. L'altre PC pregunta abans que arribi res.</translation>
         </message>
         <message>
-            <source>Looking for PCs nearby. They need Wild OS, and this network marked Home on both.</source>
-            <translation>S'estan cercant PC propers. Necessiten Wild OS i aquesta xarxa marcada com a Privada a tots dos.</translation>
+            <source>Looking for PCs nearby. They need Loomra OS, and this network marked Home on both.</source>
+            <translation>S'estan cercant PC propers. Necessiten Loomra OS i aquesta xarxa marcada com a Privada a tots dos.</translation>
         </message>
         <message>
             <source>Send</source>
@@ -3567,8 +3567,8 @@
             <translation>Aquesta signatura digital és correcta.</translation>
         </message>
         <message>
-            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
-            <translation>Aquesta signatura digital no és vàlida. Pot ser que el fitxer s'hagi modificat després de signar-lo, o que el signant no sigui de confiança per a Wild OS.</translation>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Loomra OS trusts.</source>
+            <translation>Aquesta signatura digital no és vàlida. Pot ser que el fitxer s'hagi modificat després de signar-lo, o que el signant no sigui de confiança per a Loomra OS.</translation>
         </message>
         <message>
             <source>Signed by</source>
@@ -3583,8 +3583,8 @@
             <translation>Hora de la signatura</translation>
         </message>
         <message>
-            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
-            <translation>Comprovat amb les entitats de certificació de confiança de Wild OS, sense connectar-se a Internet, de manera que no es detecta un certificat revocat després.</translation>
+            <source>Checked against the certificate authorities Loomra OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Comprovat amb les entitats de certificació de confiança de Loomra OS, sense connectar-se a Internet, de manera que no es detecta un certificat revocat després.</translation>
         </message>
     </context>
     <context>
@@ -3747,8 +3747,8 @@
             <translation>A</translation>
         </message>
         <message>
-            <source>Wild OS could not create %1 here. Check there is space and you can save in this folder.</source>
-            <translation>Wild OS no ha pogut crear %1 aquí. Comprova que hi hagi espai i que puguis desar en aquesta carpeta.</translation>
+            <source>Loomra OS could not create %1 here. Check there is space and you can save in this folder.</source>
+            <translation>Loomra OS no ha pogut crear %1 aquí. Comprova que hi hagi espai i que puguis desar en aquesta carpeta.</translation>
         </message>
         <message>
             <source>%1 could not be added. It may be open in another app or you may not be allowed to read it.</source>

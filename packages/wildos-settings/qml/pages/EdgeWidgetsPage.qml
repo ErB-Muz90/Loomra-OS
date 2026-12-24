@@ -66,7 +66,7 @@ PageScroll {
 
                 UI.SettingRow {
                     title: qsTr("Style")
-                    description: qsTr("Cards sit on a backing plate like the rest of Wild OS; bare widgets sit straight on the wallpaper")
+                    description: qsTr("Cards sit on a backing plate like the rest of Loomra OS; bare widgets sit straight on the wallpaper")
 
                     UI.ComboBox {
                         anchors.verticalCenter: parent.verticalCenter
@@ -103,7 +103,7 @@ PageScroll {
 
     UI.Label {
         Layout.fillWidth: true
-        text: qsTr("Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.")
+        text: qsTr("Readings come from this PC and Loomra OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.")
         size: 12
         color: UI.Style.inkMuted
         wrapMode: Text.Wrap

@@ -89,7 +89,7 @@ QString errorText(const QDBusError &error)
     if (error.name().startsWith(QLatin1String("org.wildos.Setup1."))) {
         return error.message();
     }
-    return QCoreApplication::translate("FirstBoot", "Wild OS could not reach its setup service. Restart the computer to try again.");
+    return QCoreApplication::translate("FirstBoot", "Loomra OS could not reach its setup service. Restart the computer to try again.");
 }
 }
 
@@ -341,7 +341,7 @@ void FirstBoot::applyZone()
         const QDBusPendingReply<> reply = *watcher;
         if (reply.isError()) {
             qWarning("could not set the time zone: %s", qPrintable(reply.error().message()));
-            Q_EMIT regionApplied(false, tr("Wild OS could not set the time zone. You can set it later in Settings > Time and language."));
+            Q_EMIT regionApplied(false, tr("Loomra OS could not set the time zone. You can set it later in Settings > Time and language."));
         } else {
             Q_EMIT regionApplied(true, QString());
         }

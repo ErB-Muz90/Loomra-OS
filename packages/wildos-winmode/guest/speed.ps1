@@ -1,8 +1,8 @@
-# Wild OS Windows mode: Remote Desktop settings for app windows.
+# Loomra OS Windows mode: Remote Desktop settings for app windows.
 #
 # Windows caps every Remote Desktop session at 30 frames a second, and
 # Windows mode's app windows reach the screen through one. Scrolling and
-# dragging inside an app looked sticky next to Wild OS's own windows. The
+# dragging inside an app looked sticky next to Loomra OS's own windows. The
 # cap only matters while something moves: a still window sends nothing.
 #
 # The PC's printers, microphone and camera reach Windows apps through the

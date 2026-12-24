@@ -60,7 +60,7 @@ public:
 };
 
 // A shortcut (.desktop file) that is not marked as trusted: asked in a
-// Wild OS dialog rather than KIO's widget one.
+// Loomra OS dialog rather than KIO's widget one.
 class UntrustedAsker : public KIO::UntrustedProgramHandlerInterface
 {
     Q_OBJECT

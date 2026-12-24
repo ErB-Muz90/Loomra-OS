@@ -651,7 +651,7 @@ void Agent::onCompleted(bool gained)
         // failed, not the person. Started again a few times, then left for
         // the next Yes, with any password already typed kept for it.
         ++m_brokenRuns;
-        m_error = !m_sessionMessage.isEmpty() ? m_sessionMessage : tr("Wild OS couldn't check passwords just now. Select Yes to try again.");
+        m_error = !m_sessionMessage.isEmpty() ? m_sessionMessage : tr("Loomra OS couldn't check passwords just now. Select Yes to try again.");
         dropSession();
         if (m_brokenRuns < brokenRunsBeforeStop) {
             const int serial = m_serial;
@@ -687,7 +687,7 @@ void Agent::onCompleted(bool gained)
         } else if (m_quickFailures >= 2) {
             m_error = tr("This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.");
         } else {
-            m_error = tr("Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.");
+            m_error = tr("Loomra OS couldn't check that password, so it wasn't counted as wrong. Try again.");
         }
         Q_EMIT stateChanged();
         startSession();
@@ -882,7 +882,7 @@ void Agent::demo(const QString &kind)
         m_verdict.appName = QStringLiteral("printer-setup.sh");
         m_verdict.iconName = QStringLiteral("application-x-shellscript");
         m_verdict.purpose = QStringLiteral("Wants to run printer-setup.sh as administrator, with full access to this computer.");
-        m_verdict.why = QStringLiteral("The script isn't part of Wild OS.");
+        m_verdict.why = QStringLiteral("The script isn't part of Loomra OS.");
         m_verdict.caller = QStringLiteral("/usr/bin/bash");
         m_trust = QStringLiteral("unverified");
     } else {
@@ -892,7 +892,7 @@ void Agent::demo(const QString &kind)
         m_verdict.purpose = QStringLiteral("Wants to install a security update for the system.");
         m_verdict.caller = QStringLiteral("/usr/bin/wildos-settings");
         m_verdict.package = QStringLiteral("wildos-settings");
-        m_verdict.origin = QStringLiteral("Wild OS");
+        m_verdict.origin = QStringLiteral("Loomra OS");
         m_verdict.vendor = QStringLiteral("The PackageKit Project");
         m_trust = QStringLiteral("verified");
     }

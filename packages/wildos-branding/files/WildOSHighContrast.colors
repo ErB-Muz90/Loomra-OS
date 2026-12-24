@@ -1,7 +1,7 @@
-# The Wild OS high contrast scheme (Settings > Accessibility > High
+# The Loomra OS high contrast scheme (Settings > Accessibility > High
 # contrast, Super Alt H), after Windows' Aquatic contrast theme: white text
 # on solid black, a bright cyan for selection, focus and links with black
-# text on it, and frames drawn at full contrast. Wild OS's own apps draw
+# text on it, and frames drawn at full contrast. Loomra OS's own apps draw
 # their high contrast look from WildOS.UI's Style, which switches when this
 # scheme is applied; this file covers KDE and Qt apps.
 #
@@ -142,7 +142,7 @@ ForegroundVisited=60,0,110
 
 [General]
 ColorScheme=WildOSHighContrast
-Name=Wild OS High Contrast
+Name=Loomra OS High Contrast
 shadeSortColumn=false
 
 [KDE]

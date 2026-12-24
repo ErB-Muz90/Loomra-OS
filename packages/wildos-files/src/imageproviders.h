@@ -4,7 +4,7 @@
 #include <QQuickImageProvider>
 #include <QThreadPool>
 
-// image://icon/<name>[,<fallback>]: a Wild OS theme icon. At list sizes
+// image://icon/<name>[,<fallback>]: a Loomra OS theme icon. At list sizes
 // it uses the theme's simplified 16 px drawings, scaled crisply.
 class IconProvider : public QQuickImageProvider
 {

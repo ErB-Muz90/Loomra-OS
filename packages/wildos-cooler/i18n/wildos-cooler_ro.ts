@@ -108,8 +108,8 @@
             <translation>Salvare</translation>
         </message>
         <message>
-            <source>What works on Wild OS</source>
-            <translation>Ce funcționează pe Wild OS</translation>
+            <source>What works on Loomra OS</source>
+            <translation>Ce funcționează pe Loomra OS</translation>
         </message>
         <message>
             <source>Screen faces</source>
@@ -160,8 +160,8 @@
             <translation>Indisponibil</translation>
         </message>
         <message>
-            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Wild OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
-            <translation>&lt;b&gt;Cooler funcționează cu coolere NZXT Kraken care au ecran.&lt;/b&gt; Alte mărci nu sunt încă acceptate. Face parte din Wild OS, este construit pe drivere open-source și nu este realizat sau susținut de NZXT. Kraken este o marcă comercială a NZXT.</translation>
+            <source>&lt;b&gt;Cooler works with NZXT Kraken coolers that have a screen.&lt;/b&gt; Other makes are not supported yet. It is part of Loomra OS, built on open-source drivers, and is not made or endorsed by NZXT. Kraken is a trademark of NZXT.</source>
+            <translation>&lt;b&gt;Cooler funcționează cu coolere NZXT Kraken care au ecran.&lt;/b&gt; Alte mărci nu sunt încă acceptate. Face parte din Loomra OS, este construit pe drivere open-source și nu este realizat sau susținut de NZXT. Kraken este o marcă comercială a NZXT.</translation>
         </message>
     </context>
     <context>
@@ -946,8 +946,8 @@
             <translation>Fiecare lumină din acest PC, așa cum arată acum. Un singur efect rulează pe toate.</translation>
         </message>
         <message>
-            <source>A part Wild OS can see but does not control. Its lights are left as they are.</source>
-            <translation>O componentă pe care Wild OS o vede, dar nu o controlează. Luminile ei rămân neschimbate.</translation>
+            <source>A part Loomra OS can see but does not control. Its lights are left as they are.</source>
+            <translation>O componentă pe care Loomra OS o vede, dar nu o controlează. Luminile ei rămân neschimbate.</translation>
         </message>
         <message>
             <source>A part whose lights can only do white. Only the effects it can show are offered.</source>
@@ -986,16 +986,16 @@
             <translation>Durează câteva secunde.</translation>
         </message>
         <message>
-            <source>OpenRGB, which Wild OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
-            <translation>OpenRGB, prin care Wild OS setează luminile, nu a pornit. Dezactivați și activați din nou iluminarea în Setări.</translation>
+            <source>OpenRGB, which Loomra OS sets lights through, did not start. Turn the lighting off and on again in Settings.</source>
+            <translation>OpenRGB, prin care Loomra OS setează luminile, nu a pornit. Dezactivați și activați din nou iluminarea în Setări.</translation>
         </message>
         <message>
-            <source>Wild OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
-            <translation>Wild OS setează luminile prin OpenRGB, care nu este instalat sau nu rulează pe acest PC. Fără el, Cooler nu atinge nicio lumină.</translation>
+            <source>Loomra OS sets lights through OpenRGB, which is not installed or not running on this PC. Cooler touches no light without it.</source>
+            <translation>Loomra OS setează luminile prin OpenRGB, care nu este instalat sau nu rulează pe acest PC. Fără el, Cooler nu atinge nicio lumină.</translation>
         </message>
         <message>
-            <source>No part of this PC that Wild OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
-            <translation>Nicio componentă a acestui PC pe care Wild OS o poate controla în siguranță nu are lumini. Luminile de pe memorie și de pe majoritatea plăcilor grafice sunt lăsate intenționat în pace: se accesează printr-o conexiune din interiorul PC-ului unde un mesaj greșit poate deteriora hardware-ul.</translation>
+            <source>No part of this PC that Loomra OS can safely control has lights. Lights on memory and on most graphics cards are left alone on purpose: they are reached over a connection inside the PC where a wrong message can damage hardware.</source>
+            <translation>Nicio componentă a acestui PC pe care Loomra OS o poate controla în siguranță nu are lumini. Luminile de pe memorie și de pe majoritatea plăcilor grafice sunt lăsate intenționat în pace: se accesează printr-o conexiune din interiorul PC-ului unde un mesaj greșit poate deteriora hardware-ul.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -1010,8 +1010,8 @@
             <translation>%1 · %2</translation>
         </message>
         <message>
-            <source>Each part tells Wild OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
-            <translation>Fiecare componentă îi spune lui Wild OS ce zone are și câte lumini are fiecare. Sunt desenate aici ca benzi, inele și lumini singulare, nu ca o hartă a locului unde se află.</translation>
+            <source>Each part tells Loomra OS which zones it has and how many lights are in each. They are drawn here as strips, rings and single lights, not as a map of where they sit.</source>
+            <translation>Fiecare componentă îi spune lui Loomra OS ce zone are și câte lumini are fiecare. Sunt desenate aici ca benzi, inele și lumini singulare, nu ca o hartă a locului unde se află.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1190,12 +1190,12 @@
             <translation>Văzut, necontrolat</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
-            <translation>Wild OS vede că această componentă este aici, dar nu îi controlează luminile. Se accesează printr-o conexiune din interiorul PC-ului unde un mesaj greșit poate deteriora hardware-ul, așa că Cooler nu o folosește niciodată și lasă aceste lumini exact cum sunt.</translation>
+            <source>Loomra OS can see this part is here, but it does not control its lights. They are reached over a connection inside the PC where a wrong message can damage hardware, so Cooler never uses it and leaves these lights exactly as they are.</source>
+            <translation>Loomra OS vede că această componentă este aici, dar nu îi controlează luminile. Se accesează printr-o conexiune din interiorul PC-ului unde un mesaj greșit poate deteriora hardware-ul, așa că Cooler nu o folosește niciodată și lasă aceste lumini exact cum sunt.</translation>
         </message>
         <message>
-            <source>Wild OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
-            <translation>Wild OS vede că această componentă este aici, dar nu are o metodă sigură de a-i seta luminile, așa că Cooler le lasă exact cum sunt.</translation>
+            <source>Loomra OS can see this part is here, but it has no safe way to set its lights, so Cooler leaves them exactly as they are.</source>
+            <translation>Loomra OS vede că această componentă este aici, dar nu are o metodă sigură de a-i seta luminile, așa că Cooler le lasă exact cum sunt.</translation>
         </message>
         <message>
             <source>How fast it breathes</source>
@@ -1342,8 +1342,8 @@
             <translation>Faceți clic pe unul pentru a-l trimite la cooler</translation>
         </message>
         <message>
-            <source>Show the Wild OS mark</source>
-            <translation>Afișează sigla Wild OS</translation>
+            <source>Show the Loomra OS mark</source>
+            <translation>Afișează sigla Loomra OS</translation>
         </message>
         <message>
             <source>A small W on the face</source>

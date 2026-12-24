@@ -13,10 +13,10 @@
 // Settings > Privacy and security > Advanced protection's Encrypted DNS
 // (dns, dns_strict and dns_provider in /etc/wildos/advanced-protection).
 // On is the default above, with the chosen provider in Quad9's place.
-// Strict (Maximum protection) makes every network Wild OS looks after use
+// Strict (Maximum protection) makes every network Loomra OS looks after use
 // the provider over TLS only, with nothing sent in plain text: the
 // profiles defaulted above and those left on the network's own servers.
-// Off, the person's choice, puts the profiles on Wild OS's default back on
+// Off, the person's choice, puts the profiles on Loomra OS's default back on
 // the network's own servers, unencrypted, and new profiles stay there.
 // Servers someone typed in, or a provider picked for one network in
 // Advanced network settings, stay as they are. Each profile changed is

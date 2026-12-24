@@ -58,7 +58,7 @@ public:
     Q_INVOKABLE void setDateTime(int day, int month, int year, int hour, int minute);
 
     // The 12 or 24-hour clock (12, 24, or 0 for the regional format's own),
-    // written to wildosrc [Clock] Hours for Wild OS and passed on to GTK.
+    // written to wildosrc [Clock] Hours for Loomra OS and passed on to GTK.
     Q_INVOKABLE void setHours(int hours);
     // GNOME and GTK apps, Flatpak ones through the portal, read the clock
     // from org.gnome.desktop.interface clock-format, which knows only 12h
