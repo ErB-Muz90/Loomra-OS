@@ -92,7 +92,7 @@ if [ "${1:-}" = --fetch-rebuilds ] || [ -n "${WILDOS_REBUILDS_FROM:-}" ]; then
 fi
 
 docker run --rm --privileged \
-    --memory "${WILDOS_BUILD_MEMORY:-10g}" --memory-swap "${WILDOS_BUILD_MEMORY:-10g}" \
+    --memory "${WILDOS_BUILD_MEMORY:-10g}" --memory-swap "${WILDOS_BUILD_SWAP:-${WILDOS_BUILD_MEMORY:-10g}}" \
     -e WILDOS_REVISION="${WILDOS_REVISION:-}" \
     -e WILDOS_PATCH_COUNTS="$patch_counts" \
     -e WILDOS_ONLY \

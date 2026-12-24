@@ -1,0 +1,1658 @@
+Description: egis0575 driver (EgisTec EH575 1c7a:0575)
+ The egis0575 driver from libfprint merge request 695, head
+ 690394b66f933df5910ddebea3f5b774b843dc11 of branch egis0575-mr
+ (LGPL-2.1-or-later). It continues merge request 357 by Nils Schötteler,
+ itself based on merge request 317 by Animesh Sahu, with Aleksandr Zharov's
+ fixes for enrolment stitching earlier swipes into later images, reopening
+ the sensor right after a session, and status polls that never gave up. It
+ drives the EgisTec EH575 swipe reader that libfprint lists as unsupported,
+ found in Acer Swift 3 laptops. Wild OS changes: the meson
+ registration is moved to 1.94.9's layout and the udev hwdb is regenerated.
+ A swipe is read until the finger leaves the sensor (6 to 60 frames, 10 ms
+ apart) instead of 10 frames 50 ms apart, which cut ordinary swipes short
+ and spaced the frames too far apart to stitch, so enrolment passed but
+ sign-in never matched; a swipe too short to use is reported as one. The
+ replay gains the empty frames that now end the capture.
+ The driver claims only 1c7a:0575; egis0570 keeps 0570 and 0571 and egismoc
+ its match-on-chip readers. The binary replay tests/egis0575/capture.pcapng
+ and its expected image capture.png come from build/patches/libfprint/files,
+ as quilt can't carry them.
+Origin: https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/695
+Forwarded: not-needed
+---
+diff --git a/data/autosuspend.hwdb b/data/autosuspend.hwdb
+index 2729c6d..fc54467 100644
+--- a/data/autosuspend.hwdb
++++ b/data/autosuspend.hwdb
+@@ -77,6 +77,11 @@ usb:v1C7Ap0571*
+  ID_AUTOSUSPEND=1
+  ID_PERSIST=0
+ 
++# Supported by libfprint driver egis0575
++usb:v1C7Ap0575*
++ ID_AUTOSUSPEND=1
++ ID_PERSIST=0
++
+ # Supported by libfprint driver egismoc
+ usb:v1C7Ap0582*
+ usb:v1C7Ap0583*
+@@ -431,7 +436,6 @@ usb:v147Ep1002*
+ usb:v1491p0088*
+ usb:v16D1p1027*
+ usb:v1C7Ap0300*
+-usb:v1C7Ap0575*
+ usb:v1C7Ap0576*
+ usb:v1C7Ap0584*
+ usb:v1C7Ap0577*
+diff --git a/libfprint/drivers/egis0575.c b/libfprint/drivers/egis0575.c
+new file mode 100644
+index 0000000..2341dda
+--- /dev/null
++++ b/libfprint/drivers/egis0575.c
+@@ -0,0 +1,986 @@
++/*
++ * Egis Technology Inc. (aka. LighTuning) 0575 driver for libfprint
++ * Copyright (C) 2021 Animesh Sahu <animeshsahu19@yahoo.com>
++ * Copyright (C) 2022 Nils Schötteler <schoetni1@gmail.com>
++ *
++ * This library is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ *
++ * This library is distributed in the hope that it will be useful,
++ * but WITHOUT ANY WARRANTY; without even the implied warranty of
++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
++ * Lesser General Public License for more details.
++ *
++ * You should have received a copy of the GNU Lesser General Public
++ * License along with this library; if not, write to the Free Software
++ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++ */
++
++/*
++ * A swipe is read frame by frame until the finger has left the sensor, see
++ * EGIS0575_CAPTURE_DELAY, EGIS0575_MIN_FRAMES and EGIS0575_MAX_FRAMES.
++ */
++
++#define FP_COMPONENT "egis0575"
++
++#include "egis0575.h"
++#include "drivers_api.h"
++
++/*
++ * ==================== Basic definitions ====================
++ */
++
++/* Struct to share data across lifecycle */
++struct _FpDeviceEgis0575
++{
++  FpImageDevice   parent;
++
++  gboolean        running;
++  gboolean        stop;
++
++  GSList         *strips;
++  gsize           strips_len;
++
++  unsigned char * calibration_sequence;
++
++  const Packet   *pkt_array;
++  int             pkt_array_len;
++  int             current_index;
++  int             img_without_finger_in_row;
++  int             poll_count;
++};
++
++// Helper State machine
++// Sends all packages in pkt_array to the Sensor
++enum packet_ssm_states {
++  PACKET_SSM_REQ, // Sends Package at current_index
++  PACKET_SSM_RESP, // Recieves Response and increments current_index
++  PACKET_SSM_LOOP, // if current_index == pkt_array_len: to next state; else: loops to PACKET_SSM_REQ
++  PACKET_SSM_DONE // final State, SSM finishes
++};
++
++// Setup State Mashine
++// Runs at the start, if calibration pkg is in storage, this loads it to the calibration_sequence. if not it gets it from sensor and stores it.
++enum setup_ssm_states {
++  SSM_SETUP_START,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_1,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_2_REQ,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_2_RESP,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_3,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_4_REQ,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_4_RESP,
++  SSM_PRE_CALIBRATION_BYTES_PHASE_5,
++  SSM_GET_CALIBRATION_BYTES_REQ,
++  SSM_GET_CALIBRATION_BYTES_RESP,
++  SSM_CHECK_CALIBRATION_BYTES,
++  SSM_SETUP_DONE
++};
++
++
++// State machine for Initilisation
++// State names base on wild guess on what everything does
++enum inti_ssm_states {
++  SSM_PRE_RESET,          // pre reset pacages get send
++  SSM_RESET_REQ,          // waits untli all is reset
++  SSM_RESET_RESP,
++  SSM_POST_RESET,         // sends post reset packages
++  SSM_CALIBRATION_REQ_1,  // sends the two calibration packages
++  SSM_CALIBRATION_REQ_2,
++  SSM_CALIBRATION_RESP,
++  SSM_POST_CALIBRATION,   // sends after calibration, gets first picture
++  SSM_POST_REPEAT,
++  SSM_INIT_DONE
++};
++
++// State machine for getting img from Sensor
++enum img_ssm_states {
++  IMG_SSM_FINGER_REQ,       // Asks Sensor if it thinks a finger is prensent (has some kind of sensing that, not always right)
++  IMG_SSM_FINGER_RESP,      // If Sensor thinks it is present then goes to next state, otherwise jump delayed to previous state
++  IMG_SSM_PRE_FIRST_IMAGE,  // Sends EGIS0575_PRE_FIRST_IMAGE_PACKETS with packet_ssm
++  IMG_SSM_FIRST_IMAGE_REQ,  // Sends Request for first image (different request for first image of sequence)
++  IMG_SSM_FIRST_IMAGE_RESP, // Recieves first image
++  IMG_SSM_PRE_REPEAT_IMAGE, // Sends EGIS0575_REPEAT_PACKETS with packet_ssm
++  IMG_SSM_REPEAT_IMAGE_REQ, // Sends Request for the image for all following images from sequence
++  IMG_SSM_REPEAT_IMAGE_RESP, // Recieves image + image post processing. jumps to IMG_SSM_PRE_REPEAT_IMAGE with EGIS0575_CAPTURE_DELAY, until the finger has left or EGIS0575_MAX_FRAMES is reached.
++  IMG_SSM_POST_REPEAT,      // Sends EGIS0575_POST_REPEAT_PACKETS with packet_ssm
++  IMG_SSM_PROCESS_DATA,     // If there is data it is processed and released. if there is no data then it jumps to IMG_SSM_FINGER_REQ
++  IMG_SSM_FREE_DATA,
++  IMG_SSM_DONE              // final State, SSM finishes
++};
++
++G_DECLARE_FINAL_TYPE (FpDeviceEgis0575, fpi_device_egis0575, FPI, DEVICE_EGIS0575, FpImageDevice);
++G_DEFINE_TYPE (FpDeviceEgis0575, fpi_device_egis0575, FP_TYPE_IMAGE_DEVICE);
++
++static unsigned char
++egis_get_pixel (struct fpi_frame_asmbl_ctx *ctx, struct fpi_frame *frame, unsigned int x, unsigned int y)
++{
++  return frame->data[x + y * ctx->frame_width];
++}
++
++static struct fpi_frame_asmbl_ctx assembling_ctx = {
++  .frame_width = EGIS0575_IMGWIDTH,
++  .frame_height = EGIS0575_RFMGHEIGHT,
++  .image_width = (EGIS0575_IMGWIDTH / 3) * 4,   /* PIXMAN expects width/stride to be multiple of 4 */
++  .get_pixel = egis_get_pixel,
++};
++
++/*
++ * ==================== Data processing ====================
++ */
++
++/* finger_present checks in software if there is a finger in the frame or not.
++ * The sensor has also some kind of dedection hardware, but it is not always reliabel.
++ * This function sums the square of the differece between neighbouring pixels. With no Finger on the Sensor this value is between 25 and 125.
++ * With a Finger on the Sensor it is from 125 to 400.
++ * If the value is over EGIS0575_MIN_SD the function returns true, otherwise false. */
++static gboolean
++finger_present (FpiUsbTransfer *transfer)
++{
++  unsigned char *buffer = transfer->buffer;
++  int length = transfer->actual_length;
++
++  double variance = 0;
++
++
++  for (size_t i = 1; i < length; i++)
++    variance += (buffer[i] - buffer[i - 1]) * (buffer[i] - buffer[i - 1]);
++  variance /= length;
++
++  fp_dbg ("%f", variance);
++
++
++  return variance > EGIS0575_MIN_SD && variance < EGIS0575_MAX_SD;
++}
++
++/* function borrowed from elan.c driver "elan_process_frame_linear" to make the stitching easier */
++static void
++process_frame_linear (unsigned char *raw_frame, GSList ** frames)
++{
++  unsigned int frame_size = assembling_ctx.frame_width * assembling_ctx.frame_height;
++  struct fpi_frame *frame = g_malloc (frame_size + sizeof (struct fpi_frame));
++
++  unsigned short min = 0xffff, max = 0;
++
++  for (int i = 0; i < frame_size; i++)
++    {
++      if (raw_frame[i] < min)
++        min = raw_frame[i];
++      if (raw_frame[i] > max)
++        max = raw_frame[i];
++    }
++
++  g_assert (max != min);
++
++  unsigned short px;
++
++  for (int i = 0; i < frame_size; i++)
++    {
++      px = raw_frame[i];
++      px = (px - min) * 0xff / (max - min);
++      frame->data[i] = (unsigned char) px;
++    }
++
++  *frames = g_slist_prepend (*frames, frame);
++}
++
++/*Processes the frames to a Image*/
++static void
++process_imgs (FpiSsm *ssm, FpDevice *dev)
++{
++  FpImageDevice *img_self = FP_IMAGE_DEVICE (dev);
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  FpiImageDeviceState state;
++
++  g_object_get (dev, "fpi-image-device-state", &state, NULL);
++  if (state == FPI_IMAGE_DEVICE_STATE_CAPTURE)
++    {
++      if (!self->stop)
++        {
++          g_autoptr(FpImage) img = NULL;
++          self->strips = g_slist_reverse (self->strips);
++          fpi_do_movement_estimation (&assembling_ctx, self->strips);
++
++          img = fpi_assemble_frames (&assembling_ctx, self->strips);
++          img->flags |= (FPI_IMAGE_COLORS_INVERTED | FPI_IMAGE_PARTIAL);
++
++          FpImage *resizedImage = fpi_image_resize (img, EGIS0575_RESIZE, EGIS0575_RESIZE);
++
++          fpi_image_device_image_captured (img_self, resizedImage);
++        }
++
++      /* The device stays active between enroll stages: drop the frames of
++       * this swipe so they are not stitched into the next image. */
++      g_slist_free_full (g_steal_pointer (&self->strips), g_free);
++      self->strips_len = 0;
++
++      fpi_image_device_report_finger_status (img_self, FALSE);
++    }
++}
++
++/* A swipe too short to make an image of is reported, so the person is
++ * asked to swipe again instead of the reader seeming to ignore them. */
++static void
++swipe_too_short (FpDevice *dev)
++{
++  FpImageDevice *img_self = FP_IMAGE_DEVICE (dev);
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++  FpiImageDeviceState state;
++
++  fp_dbg ("Swipe too short: %zu frames, want %d", self->strips_len, EGIS0575_MIN_FRAMES);
++  g_slist_free_full (g_steal_pointer (&self->strips), g_free);
++  self->strips_len = 0;
++
++  g_object_get (dev, "fpi-image-device-state", &state, NULL);
++  if (state == FPI_IMAGE_DEVICE_STATE_CAPTURE && !self->stop)
++    fpi_image_device_retry_scan (img_self, FP_DEVICE_RETRY_TOO_SHORT);
++  fpi_image_device_report_finger_status (img_self, FALSE);
++}
++
++/*
++ * ==================== IO ====================
++ */
++/* Some setup steps poll a status byte until it has the expected value.
++ * Poll with a small delay and give up eventually: a sensor that does not
++ * become ready (e.g. right after a previous session) used to keep the
++ * state machine spinning forever, and fprintd hung while claiming. */
++static void
++poll_again (FpiSsm *ssm, FpDevice *dev, int req_state)
++{
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  if (++self->poll_count > EGIS0575_MAX_POLLS)
++    {
++      fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (FP_DEVICE_ERROR_GENERAL,
++                                                          "Sensor did not become ready"));
++      return;
++    }
++
++  fpi_ssm_jump_to_state_delayed (ssm, req_state, EGIS0575_POLL_DELAY);
++}
++
++static void
++poll_done (FpiSsm *ssm, FpDevice *dev)
++{
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  self->poll_count = 0;
++  fpi_ssm_next_state (ssm);
++}
++
++static void
++resp_setup (FpiUsbTransfer *transfer, FpDevice *dev, gpointer user_data, GError *error)
++{
++  // error handling
++  if(error)
++    {
++      fp_dbg ("Error occurred in setup");
++      fpi_ssm_mark_failed (transfer->ssm, error);
++
++      return;
++    }
++
++  // response handling
++  switch(fpi_ssm_get_cur_state (transfer->ssm))
++    {
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_2_RESP:
++      if(transfer->buffer[5] != 0x05)  // Wait till value is 0x05
++        poll_again (transfer->ssm, dev, SSM_PRE_CALIBRATION_BYTES_PHASE_2_REQ);
++      else
++        poll_done (transfer->ssm, dev);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_4_RESP:
++      if(transfer->buffer[5] != 0x00) // Wait till value is 0x00
++        poll_again (transfer->ssm, dev, SSM_PRE_CALIBRATION_BYTES_PHASE_4_REQ);
++      else
++        poll_done (transfer->ssm, dev);
++      break;
++
++    default:
++      fp_dbg ("This should never occure, this code should be called if ssm not in state 2 or 4 resp");
++      fpi_ssm_mark_failed (transfer->ssm, g_error_new_literal (G_IO_ERROR, G_IO_ERROR_CANCELLED, "Fatal Error in Setup, wrong ssm state"));
++      break;
++    }
++
++
++
++
++}
++static void
++resp_init (FpiUsbTransfer *transfer, FpDevice *dev, gpointer user_data, GError *error)
++{
++  // error handling
++  if(error)
++    {
++      fp_dbg ("Error occurred in init");
++      fpi_ssm_mark_failed (transfer->ssm, error);
++
++      return;
++    }
++
++  // response handling
++  if(transfer->buffer[5] == 0x00)  // Wait as long as value is 0
++    poll_again (transfer->ssm, dev, SSM_RESET_REQ);
++  else  // if value is not 0 anymore, continue
++    poll_done (transfer->ssm, dev);
++
++}
++
++static void
++resp_finger_present (FpiUsbTransfer *transfer, FpDevice *dev, gpointer user_data, GError *error)
++{
++  // error handling
++  if(error)
++    {
++      fpi_ssm_mark_failed (transfer->ssm, error);
++      return;
++    }
++
++  if(transfer->buffer[5] <= 0x03) // if value is less then 0x01 then there is no finger on the sensor -> jump back with a little delay
++    fpi_ssm_jump_to_state_delayed (transfer->ssm, IMG_SSM_FINGER_REQ, 10);
++  else // value is bigger then 0x01 -> finger present, capture frames
++    fpi_ssm_next_state (transfer->ssm);
++}
++
++static void
++resp_image (FpiUsbTransfer *transfer, FpDevice *dev, gpointer user_data, GError *error)
++{
++  FpImageDevice *img_self = FP_IMAGE_DEVICE (dev);
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  // error handling
++  if(error)
++    {
++      fpi_ssm_mark_failed (transfer->ssm, error);
++      return;
++    }
++
++  // check if finger is presen in the frame
++
++  if(!finger_present (transfer))
++    {
++      self->img_without_finger_in_row += 1;
++      /* Several frames in a row without a finger: the swipe is over, or
++       * there never was a finger. IMG_SSM_PROCESS_DATA decides which from
++       * the frames kept. */
++      if(self->img_without_finger_in_row > EGIS0575_MAX_CAPTURES_WITHOUT_FINGER_IN_ROW)
++        {
++          fp_dbg ("Finger gone after %zu frames", self->strips_len);
++          fpi_ssm_jump_to_state (transfer->ssm, IMG_SSM_POST_REPEAT);
++          return;
++        }
++
++      fpi_ssm_jump_to_state (transfer->ssm, IMG_SSM_PRE_REPEAT_IMAGE);
++      return;
++    }
++  else
++    {
++      if(self->strips_len == 0) // dont spam that
++        fpi_image_device_report_finger_status (img_self, TRUE);
++      // save frame to Buffer
++      // process_frame_linear taken from clan.c driver, to make the job of stiching img together easier for libfprint
++      process_frame_linear (transfer->buffer, &self->strips);
++      self->strips_len += 1;
++      self->img_without_finger_in_row = 0;
++    }
++
++  if(self->strips_len >= EGIS0575_MAX_FRAMES)
++    fpi_ssm_jump_to_state (transfer->ssm, IMG_SSM_POST_REPEAT);
++  else
++    fpi_ssm_jump_to_state_delayed (transfer->ssm, IMG_SSM_PRE_REPEAT_IMAGE, EGIS0575_CAPTURE_DELAY);
++}
++
++/*
++ * ==================== SSM loopback ====================
++ */
++
++
++static void
++packet_ssm_run_state (FpiSsm *ssm, FpDevice *dev)
++{
++  fpi_ssm_silence_debug (ssm);
++
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++  FpiUsbTransfer *transfer;
++
++  switch(fpi_ssm_get_cur_state (ssm))
++    {
++    case PACKET_SSM_REQ: // sends current package
++      {
++        Packet pkt = self->pkt_array[self->current_index];
++        transfer = fpi_usb_transfer_new (dev);
++
++        fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, pkt.sequence, pkt.length, NULL);
++
++        transfer->ssm = ssm;
++        transfer->short_is_error = TRUE;
++
++        fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++        break;
++      }
++
++    case PACKET_SSM_RESP: // recevies response
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, self->pkt_array[self->current_index].response_length);
++
++      transfer->ssm = ssm;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      self->current_index++;
++      break;
++
++    case PACKET_SSM_LOOP: // looks if it is complete
++      if(self->current_index == self->pkt_array_len)
++        fpi_ssm_mark_completed (ssm);
++      else
++        fpi_ssm_jump_to_state (ssm, PACKET_SSM_REQ);
++      break;
++    }
++}
++
++static void
++loop_complete (FpiSsm *ssm, FpDevice *dev, GError *error)
++{
++  FpImageDevice *img_dev = FP_IMAGE_DEVICE (dev);
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  self->running = FALSE;
++
++  /* A pending deactivation is completed here (also on error), otherwise
++   * the device would never leave the DEACTIVATING state. */
++  if (self->stop)
++    fpi_image_device_deactivate_complete (img_dev, error);
++  else if (error)
++    fpi_image_device_session_error (img_dev, error);
++}
++
++static void
++setup_ssm_run_state (FpiSsm *ssm, FpDevice *dev)
++{
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++  FpiUsbTransfer *transfer;
++  FpiSsm *child_ssm;
++
++  switch(fpi_ssm_get_cur_state (ssm))
++    {
++    case SSM_SETUP_START:
++      /* The calibration data is fetched once per device instance and reused
++       * on later opens. Fetching it again right after a previous session
++       * often returns broken data, which made every quick re-open fail. */
++      if (self->calibration_sequence)
++        {
++          fpi_ssm_mark_completed (ssm);
++          return;
++        }
++
++      self->calibration_sequence = g_malloc0 (EGIS0575_IMGSIZE);
++      self->poll_count = 0;
++      fpi_ssm_next_state (ssm);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_1:
++
++      self->pkt_array = EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_1;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_1);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_2_REQ:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_2.sequence, EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_2.length, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_2_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_2.response_length);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, resp_setup, NULL);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_3:
++
++      self->pkt_array = EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_3;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_3);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_4_REQ:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_4.sequence, EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_4.length, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_4_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_4.response_length);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, resp_setup, NULL);
++      break;
++
++    case SSM_PRE_CALIBRATION_BYTES_PHASE_5:
++
++      self->pkt_array = EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_5;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_5);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case SSM_GET_CALIBRATION_BYTES_REQ:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x72, 0x14, 0xec}, 7, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_GET_CALIBRATION_BYTES_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPIN, self->calibration_sequence, EGIS0575_IMGSIZE, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_CHECK_CALIBRATION_BYTES:
++      /* Because we get the calibration_sequence every time there are cases that it is broken.
++         In that case the last (I think up to ~300) bytes are the same. I my testing it is 0x3f or in ascii '?'.
++         If the calibration_sequence ends on at least 100 (arbitrary amount) of the same byte, we discard it and
++         ask the user to retry in some time. (this should be fixed when storage is implemented)
++
++         It is caused because i was to lazy making a loop that waits for a specific resopnse, see egis0575.h EGIS0575_GET_CALIBRATION_BYTES_PACKETS
++       */
++
++      {
++        unsigned char last_byte = self->calibration_sequence[EGIS0575_IMGSIZE - 1];
++        gboolean cal_broken = TRUE;
++
++        for(int i = EGIS0575_IMGSIZE - 2; i > EGIS0575_IMGSIZE - 100; i--)
++          {
++            if(self->calibration_sequence[i] != last_byte)
++              {
++                cal_broken = FALSE;
++                break;
++              }
++          }
++
++        if(cal_broken)
++          {
++            fp_dbg ("Setup calibration package is broken, please retry");
++            g_clear_pointer (&self->calibration_sequence, g_free);
++
++            fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (FP_DEVICE_ERROR_GENERAL, "Setup calibration package broken, retry later"));
++            return;
++          }
++
++        fpi_ssm_mark_completed (ssm);
++        break;
++      }
++    }
++}
++
++static void
++init_ssm_run_state (FpiSsm *ssm, FpDevice *dev)
++{
++  fpi_ssm_silence_debug (ssm);
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++  FpiUsbTransfer *transfer;
++  FpiSsm *child_ssm;
++
++  switch(fpi_ssm_get_cur_state (ssm))
++    {
++    case SSM_PRE_RESET:
++      self->poll_count = 0;
++      self->pkt_array = EGIS0575_PRE_RESET_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_PRE_RESET_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case SSM_RESET_REQ:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00}, 6, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++
++      break;
++
++    case SSM_RESET_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, 7);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, resp_init, NULL);
++      break;
++
++    case SSM_POST_RESET:
++      self->pkt_array = EGIS0575_POST_RESET_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_POST_RESET_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case SSM_CALIBRATION_REQ_1:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, EGIS0575_CALIBRATION_PACKET_1.sequence, EGIS0575_CALIBRATION_PACKET_1.length, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_CALIBRATION_REQ_2:
++      transfer = fpi_usb_transfer_new (dev);
++
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, self->calibration_sequence, EGIS0575_IMGSIZE, NULL);
++
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_CALIBRATION_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, 7);
++      transfer->ssm = ssm;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case SSM_POST_CALIBRATION:
++      self->pkt_array = EGIS0575_POST_CALIBRATION_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_POST_CALIBRATION_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case SSM_POST_REPEAT:
++      self->pkt_array = EGIS0575_POST_REPEAT_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_POST_REPEAT_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    default:
++      g_assert_not_reached ();
++    }
++}
++
++static void
++img_ssm_run_state (FpiSsm *ssm, FpDevice *dev)
++{
++  fpi_ssm_silence_debug (ssm);
++
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++  FpiUsbTransfer *transfer;
++  FpiSsm *child_ssm;
++
++  switch(fpi_ssm_get_cur_state (ssm))
++    {
++    case IMG_SSM_FINGER_REQ:
++      if(self->stop)
++        {
++          /* loop_complete() reports the deactivation */
++          fpi_ssm_mark_completed (ssm);
++          return;
++        }
++
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01}, 6, NULL);
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case IMG_SSM_FINGER_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, 7);
++      transfer->ssm = ssm;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, resp_finger_present, NULL);
++      break;
++
++    case IMG_SSM_PRE_FIRST_IMAGE:
++      self->pkt_array = EGIS0575_PRE_FIRST_IMAGE_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_PRE_FIRST_IMAGE_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case IMG_SSM_FIRST_IMAGE_REQ:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x64, 0x14, 0xec}, 7, NULL);
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case IMG_SSM_FIRST_IMAGE_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, 5356);
++      transfer->ssm = ssm;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, resp_image, NULL);
++      break;
++
++    case IMG_SSM_PRE_REPEAT_IMAGE:
++      self->pkt_array = EGIS0575_REPEAT_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_REPEAT_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case IMG_SSM_REPEAT_IMAGE_REQ:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk_full (transfer, EGIS0575_EPOUT, (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x64, 0x14, 0xec}, 7, NULL);
++      transfer->ssm = ssm;
++      transfer->short_is_error = TRUE;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, fpi_ssm_usb_transfer_cb, NULL);
++      break;
++
++    case IMG_SSM_REPEAT_IMAGE_RESP:
++      transfer = fpi_usb_transfer_new (dev);
++      fpi_usb_transfer_fill_bulk (transfer, EGIS0575_EPIN, 5356);
++      transfer->ssm = ssm;
++      fpi_usb_transfer_submit (transfer, EGIS0575_TIMEOUT, NULL, resp_image, NULL);
++      break;
++
++    case IMG_SSM_POST_REPEAT:
++      self->pkt_array = EGIS0575_POST_REPEAT_PACKETS;
++      self->pkt_array_len = G_N_ELEMENTS (EGIS0575_POST_REPEAT_PACKETS);
++      self->current_index = 0;
++      child_ssm = fpi_ssm_new (FP_DEVICE (dev), packet_ssm_run_state, PACKET_SSM_DONE);
++      fpi_ssm_start_subsm (ssm, child_ssm);
++      break;
++
++    case IMG_SSM_PROCESS_DATA:
++      if(self->strips_len >= EGIS0575_MIN_FRAMES)
++        process_imgs (ssm, dev);
++      else if(self->strips_len > 0)
++        swipe_too_short (dev);
++      /* The next capture starts counting afresh: a count carried over
++       * ended it at its first empty frame. */
++      self->img_without_finger_in_row = 0;
++      fpi_ssm_jump_to_state (ssm, IMG_SSM_FINGER_REQ);
++      break;
++
++    case IMG_SSM_FREE_DATA:
++      g_slist_free_full (g_steal_pointer (&self->strips), g_free);
++      self->strips_len = 0;
++      /* cleanup state: must advance, or loop_complete() is never called */
++      fpi_ssm_next_state (ssm);
++      break;
++
++    default:
++      g_assert_not_reached ();
++    }
++}
++
++
++/*
++ * ==================== Top-level command callback & meta-data ====================
++ */
++
++/* Open failed: drop the calibration data so that the next open fetches it
++ * again, and release the interface claimed in dev_init(). */
++static void
++open_failed (FpDevice *dev, GError *error)
++{
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  g_clear_pointer (&self->calibration_sequence, g_free);
++  g_usb_device_release_interface (fpi_device_get_usb_device (dev), 0, 0, NULL);
++  fpi_image_device_open_complete (FP_IMAGE_DEVICE (dev), error);
++}
++
++static void
++dev_init_done (FpiSsm *ssm, FpDevice *dev, GError *error)
++{
++  fp_dbg ("EGIS INIT DONE");
++
++  if (error)
++    {
++      open_failed (dev, error);
++      return;
++    }
++
++  fpi_image_device_open_complete (FP_IMAGE_DEVICE (dev), NULL);
++}
++
++static void
++dev_setup_done (FpiSsm *ssm, FpDevice *dev, GError *error)
++{
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  if(error || !self->calibration_sequence)
++    {
++      fp_dbg ("Error occurred in setup phase");
++      open_failed (dev, error ? error : fpi_device_error_new (FP_DEVICE_ERROR_GENERAL));
++      return;
++    }
++
++
++  fp_dbg ("EGIS SETUP SSM DONE");
++  FpiSsm *init_ssm = fpi_ssm_new (FP_DEVICE (dev), init_ssm_run_state, SSM_INIT_DONE);
++
++  fpi_ssm_start (init_ssm, dev_init_done);
++}
++
++static void
++dev_init (FpImageDevice *dev)
++{
++  fp_dbg ("EGIS INIT");
++  GError *error = NULL;
++
++  if (!g_usb_device_claim_interface (fpi_device_get_usb_device (FP_DEVICE (dev)), 0, 0, &error))
++    {
++      fpi_image_device_open_complete (dev, error);
++      return;
++    }
++
++  FpiSsm *setup_ssm = fpi_ssm_new (FP_DEVICE (dev), setup_ssm_run_state, SSM_SETUP_DONE);
++
++  fpi_ssm_start (setup_ssm, dev_setup_done);
++}
++
++
++static void
++dev_deinit (FpImageDevice *dev)
++{
++  fp_dbg ("EGIS DEINIT");
++  GError *error = NULL;
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  if (self->running)
++    {
++      self->stop = TRUE;
++    }
++  else
++    {
++      g_usb_device_release_interface (fpi_device_get_usb_device (FP_DEVICE (dev)), 0, 0, &error);
++
++      fpi_image_device_close_complete (dev, error);
++    }
++}
++
++static void
++dev_stop (FpImageDevice *dev)
++{
++  fp_dbg ("EGIS STOP");
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  if (self->running)
++    self->stop = TRUE;
++  else
++    fpi_image_device_deactivate_complete (dev, NULL);
++}
++
++static void
++dev_start (FpImageDevice *dev)
++{
++  fp_dbg ("EGIS START");
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (dev);
++
++  FpiSsm *ssm = fpi_ssm_new_full (FP_DEVICE (dev), img_ssm_run_state, IMG_SSM_DONE, IMG_SSM_FREE_DATA, "image capture");
++
++  self->stop = FALSE;
++
++  self->running = TRUE;
++
++  fpi_ssm_start (ssm, loop_complete);
++
++  fp_dbg ("EGIS START DONE");
++  fpi_image_device_activate_complete (dev, NULL);
++
++}
++
++static const FpIdEntry id_table[] = {
++  { .vid = 0x1c7a, .pid = 0x0575, },
++  { .vid = 0,      .pid = 0, },
++};
++
++static void
++fpi_device_egis0575_init (FpDeviceEgis0575 *self)
++{
++}
++
++static void
++fpi_device_egis0575_finalize (GObject *this)
++{
++  FpDeviceEgis0575 *self = FPI_DEVICE_EGIS0575 (this);
++
++  g_clear_pointer (&self->calibration_sequence, g_free);
++  g_slist_free_full (g_steal_pointer (&self->strips), g_free);
++
++  G_OBJECT_CLASS (fpi_device_egis0575_parent_class)->finalize (this);
++}
++
++static void
++fpi_device_egis0575_class_init (FpDeviceEgis0575Class *klass)
++{
++  FpDeviceClass *dev_class = FP_DEVICE_CLASS (klass);
++  FpImageDeviceClass *img_class = FP_IMAGE_DEVICE_CLASS (klass);
++
++  dev_class->id = "egis0575";
++  dev_class->full_name = "LighTuning Technology Inc. EgisTec EH575";
++  dev_class->type = FP_DEVICE_TYPE_USB;
++  dev_class->id_table = id_table;
++  dev_class->scan_type = FP_SCAN_TYPE_SWIPE;
++
++  img_class->img_open = dev_init;
++  img_class->img_close = dev_deinit;
++  img_class->activate = dev_start;
++  img_class->deactivate = dev_stop;
++
++  img_class->img_width = EGIS0575_IMGWIDTH;
++  img_class->img_height = -1;
++
++  img_class->bz3_threshold = EGIS0575_BZ3_THRESHOLD;
++
++  G_OBJECT_CLASS (klass)->finalize = fpi_device_egis0575_finalize;
++}
+diff --git a/libfprint/drivers/egis0575.h b/libfprint/drivers/egis0575.h
+new file mode 100644
+index 0000000..db356ba
+--- /dev/null
++++ b/libfprint/drivers/egis0575.h
+@@ -0,0 +1,226 @@
++/*
++ * Egis Technology Inc. (aka. LighTuning) 0575 driver for libfprint
++ * Copyright (C) 2021 Animesh Sahu <animeshsahu19@yahoo.com>
++ * Copyright (C) 2022 Nils Schötteler <schoetni1@gmail.com>
++ *
++ * This library is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ *
++ * This library is distributed in the hope that it will be useful,
++ * but WITHOUT ANY WARRANTY; without even the implied warranty of
++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
++ * Lesser General Public License for more details.
++ *
++ * You should have received a copy of the GNU Lesser General Public
++ * License along with this library; if not, write to the Free Software
++ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
++ */
++
++#pragma once
++
++/*
++ * Device data
++ */
++
++#define EGIS0575_CONFIGURATION 1
++#define EGIS0575_INTERFACE 0
++
++/*
++ * Device endpoints
++ */
++
++#define EGIS0575_EPOUT 0x01 /* ( 1 | FPI_USB_ENDPOINT_OUT ) */
++#define EGIS0575_EPIN 0x82  /* ( 2 | FPI_USB_ENDPOINT_IN ) */
++
++
++#define EGIS0575_IMGWIDTH 103
++#define EGIS0575_IMGHEIGHT 52
++#define EGIS0575_IMGSIZE (EGIS0575_IMGWIDTH * EGIS0575_IMGHEIGHT)
++
++#define EGIS0575_BZ3_THRESHOLD 15
++#define EGIS0575_RFMGHEIGHT 45 // how much we cut from the top and bottom
++#define EGIS0575_RFMDIS (EGIS0575_IMGHEIGHT - EGIS0575_RFMGHEIGHT) / 2
++#define EGIS0575_RESIZE 1
++
++/* MIN SD not the standard deviation anymore, other algorithm produced better distinction for me. without finger 25 to 125, with finger 100 to 300*/
++#define EGIS0575_MIN_SD 100
++#define EGIS0575_MAX_SD 1000
++
++#define EGIS0575_TIMEOUT 10000
++
++/* status polling: delay between polls (ms) and number of polls before giving up */
++#define EGIS0575_POLL_DELAY 10
++#define EGIS0575_MAX_POLLS 300
++
++/* A swipe is read until the finger leaves the sensor, not for a fixed
++ * number of frames. Ten frames 50 ms apart ended the capture part way
++ * through an ordinary swipe, and at that rate a finger moving at ordinary
++ * speed travelled most of the 45 usable rows between frames, too far for
++ * the frames to be stitched together. A frame takes about 13 ms to read,
++ * so 10 ms between frames leaves the strips overlapping for swipes several
++ * times faster, while a slow swipe still moves the 2 rows per frame that
++ * the movement estimation assumes. */
++#define EGIS0575_CAPTURE_DELAY 10 // ms between frames
++#define EGIS0575_MIN_FRAMES 6     // fewer finger frames is a swipe too short to use
++#define EGIS0575_MAX_FRAMES 60    // a finger resting on the sensor still ends the capture
++
++// some frames can be dissmissed as not a finger, if more then 5 are dissmissed, we clear the frame buffer.
++#define EGIS0575_MAX_CAPTURES_WITHOUT_FINGER_IN_ROW 5
++
++/*
++ * Image polling sequences
++ *
++ * First 4 bytes of packet to be sent is "EGIS", rest are unknown but a specific pattern was observed!
++ * First 4 bytes of response is "SIGE"
++ *
++ * Partial sequence usually takes less than half of the sequences to return the image,
++ * in-case it is not available for use, full sequence is going to be redirected after
++ * the resonse to the third packet of partial sequence series.
++ */
++/* *INDENT-OFF* */
++typedef struct Packet
++{
++  int            length;
++  unsigned char *sequence;
++
++  int            response_length;
++} Packet;
++
++static const Packet EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_1[] = {
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00}, .response_length = 7},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfd}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x35, 0x02}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x80, 0x00}, .response_length = 7},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x80}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfc}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x01, 0x02, 0x0f, 0x03}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x22}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x09, 0x83}, .response_length = 7},
++  {.length = 13, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x26, 0x06, 0x06, 0x60, 0x06, 0x05, 0x2f, 0x06}, .response_length = 13},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00}, .response_length = 7},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01}, .response_length = 7},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40}, .response_length = 7},
++  {.length = 18, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x09, 0x0b, 0x83, 0x24, 0x00, 0x44, 0x0f, 0x08, 0x20, 0x20, 0x00, 0x00, 0x52}, .response_length = 18},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x15}, .response_length = 9},
++};
++
++//send this till response is 0x05 
++static const Packet EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_2 = {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x2d}, .response_length = 7};
++
++static const Packet EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_3[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x62, 0x67, 0x03}, .response_length = 10},
++  {.length = 10, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x33, 0x03, 0x73, 0x10, 0x01}, .response_length = 10},
++};
++
++ //send this till resonse is 0x00
++static const Packet EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_4 = {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x35}, .response_length = 7};
++
++static const Packet EGIS0575_GET_CALIBRATION_BYTES_PACKETS_PHASE_5[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xf4}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x44}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x50, 0x01}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x50, 0x01}, .response_length = 7}
++}; // then send "EGIS\x72\x14\xec" and get the packet bytes 
++
++
++static const Packet EGIS0575_PRE_RESET_PACKETS[] = {
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00}, .response_length = 7},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x97, 0x00, 0x00}, .response_length = 7} // this resets the fingerprintsensor maybe
++};
++
++
++static const Packet EGIS0575_POST_RESET_PACKETS[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfd}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x35, 0x02}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x80, 0x00}, .response_length = 7},
++  {.length = 6, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x80}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfc}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x01, 0x02, 0x0f, 0x03}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x22}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x09, 0x83}, .response_length = 7},
++  {.length = 13, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x26, 0x06, 0x06, 0x60, 0x06, 0x05, 0x2f, 0x06}, .response_length = 13},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xf4}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x44}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x50, 0x03}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x50, 0x03}, .response_length = 7}
++};
++
++static const Packet EGIS0575_CALIBRATION_PACKET_1 =  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x73, 0x14, 0xec}, .response_length = 7};
++
++
++static const Packet EGIS0575_POST_CALIBRATION_PACKETS[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40, 0xec}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x22}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0b, 0x03}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfc}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40, 0xfc}, .response_length = 7},
++  {.length = 18, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x09, 0x0b, 0x83, 0x24, 0x00, 0x44, 0x0f, 0x08, 0x20, 0x20, 0x01, 0x05, 0x12}, .response_length = 18},
++  {.length = 13, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x26, 0x06, 0x06, 0x60, 0x06, 0x05, 0x2f, 0x06}, .response_length = 13},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x23, 0x00}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x24, 0x33}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x20, 0x00}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x21, 0x66}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0x66}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01, 0x66}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x57}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x2d, 0x02}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x62, 0x67, 0x03}, .response_length = 10},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x0f, 0x03}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x13}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0x02}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x64, 0x14, 0xec}, .response_length = 5356} // to post repeat
++};
++
++static const Packet EGIS0575_PRE_FIRST_IMAGE_PACKETS[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40, 0x06}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xf4}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x44}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x40, 0x00}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40, 0x00}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x71, 0x02, 0x02, 0x01, 0x0c}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x22}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0b, 0x03}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfc}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0xfc}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01, 0xfc}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40, 0xfc}, .response_length = 7},
++  {.length = 18, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x09, 0x0b, 0x83, 0x24, 0x00, 0x44, 0x0f, 0x08, 0x20, 0x20, 0x01, 0x05, 0x12}, .response_length = 18},
++  {.length = 13, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x26, 0x06, 0x06, 0x60, 0x06, 0x05, 0x2f, 0x06}, .response_length = 13},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x23, 0x00}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x24, 0x33}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x20, 0x00}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x21, 0x66}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0x66}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x57}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x2d, 0x02}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x62, 0x67, 0x03}, .response_length = 10},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x0f, 0x03}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x13}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0x02}, .response_length = 7},
++};
++static const Packet EGIS0575_REPEAT_PACKETS[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x2d, 0x20}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0x20}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x01, 0x20}, .response_length = 7},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x57}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x2d, 0x02}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x62, 0x67, 0x03}, .response_length = 10},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x2c, 0x02, 0x00, 0x13}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x00, 0x02}, .response_length = 7},
++};
++
++static const Packet EGIS0575_POST_REPEAT_PACKETS[] = {
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x2d, 0x20}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x60, 0x40, 0x20}, .response_length = 7},
++  {.length = 13, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x26, 0x06, 0x06, 0x60, 0x06, 0x05, 0x2f, 0x06}, .response_length = 13},
++  {.length = 18, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x09, 0x0b, 0x83, 0xf4, 0x03, 0x44, 0x03, 0x0b, 0x14, 0x20, 0x01, 0x0a, 0x72}, .response_length = 18},
++  {.length = 9, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x63, 0x01, 0x02, 0x0c, 0x03}, .response_length = 9},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0c, 0x22}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0b, 0x03}, .response_length = 7},
++  {.length = 7, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x61, 0x0a, 0xfc}, .response_length = 7},
++  {.length = 13, .sequence = (unsigned char[]){0x45, 0x47, 0x49, 0x53, 0x71, 0x45, 0x06, 0x00, 0xb9, 0x87, 0x13, 0x00, 0x03}, .response_length = 13},
++};
+diff --git a/libfprint/fprint-list-udev-hwdb.c b/libfprint/fprint-list-udev-hwdb.c
+index 6f4f8ee..aa09035 100644
+--- a/libfprint/fprint-list-udev-hwdb.c
++++ b/libfprint/fprint-list-udev-hwdb.c
+@@ -115,7 +115,6 @@ static const FpIdEntry allowlist_id_table[] = {
+   { .vid = 0x1491, .pid = 0x0088 },
+   { .vid = 0x16d1, .pid = 0x1027 },
+   { .vid = 0x1c7a, .pid = 0x0300 },
+-  { .vid = 0x1c7a, .pid = 0x0575 },
+   { .vid = 0x1c7a, .pid = 0x0576 },
+   { .vid = 0x1c7a, .pid = 0x0584 },
+   { .vid = 0x1c7a, .pid = 0x0577 },
+diff --git a/libfprint/meson.build b/libfprint/meson.build
+index e11c2f4..b82a710 100644
+--- a/libfprint/meson.build
++++ b/libfprint/meson.build
+@@ -127,6 +127,8 @@ driver_sources = {
+         [ 'drivers/etes603.c' ],
+     'egis0570' :
+         [ 'drivers/egis0570.c' ],
++    'egis0575' :
++        [ 'drivers/egis0575.c' ],
+     'egismoc' :
+         [ 'drivers/egismoc/egismoc.c' ],
+     'vfs0050' :
+diff --git a/meson.build b/meson.build
+index 1510a75..e36e941 100644
+--- a/meson.build
++++ b/meson.build
+@@ -130,6 +130,7 @@ default_drivers = [
+     'vfs0050',
+     'etes603',
+     'egis0570',
++    'egis0575',
+     'egismoc',
+     'vcom5s',
+     'synaptics',
+@@ -166,6 +167,7 @@ endian_independent_drivers = virtual_drivers + [
+     'aes3500',
+     'aes4000',
+     'egis0570',
++    'egis0575',
+     'egismoc',
+     'elanmoc',
+     'etes603',
+diff --git a/tests/egis0575/device b/tests/egis0575/device
+new file mode 100644
+index 0000000..a54e0a5
+--- /dev/null
++++ b/tests/egis0575/device
+@@ -0,0 +1,325 @@
++P: /devices/pci0000:00/0000:00:08.1/0000:03:00.4/usb3/3-4
++N: bus/usb/003/002=12010002FF0000407A1C750572100102030109022E00010100A0320904000004FFFF000007050102000200070582020002000705830310000807058403100008
++E: BUSNUM=003
++E: CURRENT_TAGS=:snap_ultrastar-worldparty_ultrastar-worldparty-debug:snap_ultrastar-worldparty_ultrastar-worldparty:
++E: DEVNAME=/dev/bus/usb/003/002
++E: DEVNUM=002
++E: DEVTYPE=usb_device
++E: DRIVER=usb
++E: ID_AUTOSUSPEND=1
++E: ID_BUS=usb
++E: ID_MODEL=EgisTec_EH575
++E: ID_MODEL_ENC=EgisTec\x20EH575
++E: ID_MODEL_ID=0575
++E: ID_PATH=pci-0000:03:00.4-usb-0:4
++E: ID_PATH_TAG=pci-0000_03_00_4-usb-0_4
++E: ID_PERSIST=0
++E: ID_REVISION=1072
++E: ID_SERIAL=EgisTec_EgisTec_EH575_07778EBE
++E: ID_SERIAL_SHORT=07778EBE
++E: ID_USB_INTERFACES=:ffff00:
++E: ID_USB_MODEL=EgisTec_EH575
++E: ID_USB_MODEL_ENC=EgisTec\x20EH575
++E: ID_USB_MODEL_ID=0575
++E: ID_USB_REVISION=1072
++E: ID_USB_SERIAL=EgisTec_EgisTec_EH575_07778EBE
++E: ID_USB_SERIAL_SHORT=07778EBE
++E: ID_USB_VENDOR=EgisTec
++E: ID_USB_VENDOR_ENC=EgisTec
++E: ID_USB_VENDOR_ID=1c7a
++E: ID_VENDOR=EgisTec
++E: ID_VENDOR_ENC=EgisTec
++E: ID_VENDOR_FROM_DATABASE=LighTuning Technology Inc.
++E: ID_VENDOR_ID=1c7a
++E: MAJOR=189
++E: MINOR=257
++E: PRODUCT=1c7a/575/1072
++E: SUBSYSTEM=usb
++E: TAGS=:snap_ultrastar-worldparty_ultrastar-worldparty-debug:snap_ultrastar-worldparty_ultrastar-worldparty:
++E: TYPE=255/0/0
++A: authorized=1\n
++A: avoid_reset_quirk=0\n
++A: bConfigurationValue=1\n
++A: bDeviceClass=ff\n
++A: bDeviceProtocol=00\n
++A: bDeviceSubClass=00\n
++A: bMaxPacketSize0=64\n
++A: bMaxPower=100mA\n
++A: bNumConfigurations=1\n
++A: bNumInterfaces= 1\n
++A: bcdDevice=1072\n
++A: bmAttributes=a0\n
++A: busnum=3\n
++A: configuration=
++H: descriptors=12010002FF0000407A1C750572100102030109022E00010100A0320904000004FFFF000007050102000200070582020002000705830310000807058403100008
++A: dev=189:257\n
++A: devnum=2\n
++A: devpath=4\n
++L: driver=../../../../../../bus/usb/drivers/usb
++L: firmware_node=../../../../../LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:0e/device:1d/device:1e/device:22
++A: idProduct=0575\n
++A: idVendor=1c7a\n
++A: ltm_capable=no\n
++A: manufacturer=EgisTec\n
++A: maxchild=0\n
++A: physical_location/dock=no\n
++A: physical_location/horizontal_position=left\n
++A: physical_location/lid=no\n
++A: physical_location/panel=back\n
++A: physical_location/vertical_position=center\n
++L: port=../3-0:1.0/usb3-port4
++A: power/active_duration=139607\n
++A: power/autosuspend=2\n
++A: power/autosuspend_delay_ms=2000\n
++A: power/connected_duration=3122917\n
++A: power/control=auto\n
++A: power/level=auto\n
++A: power/persist=0\n
++A: power/runtime_active_time=140280\n
++A: power/runtime_status=active\n
++A: power/runtime_suspended_time=2982007\n
++A: power/wakeup=disabled\n
++A: power/wakeup_abort_count=\n
++A: power/wakeup_active=\n
++A: power/wakeup_active_count=\n
++A: power/wakeup_count=\n
++A: power/wakeup_expire_count=\n
++A: power/wakeup_last_time_ms=\n
++A: power/wakeup_max_time_ms=\n
++A: power/wakeup_total_time_ms=\n
++A: product=EgisTec EH575\n
++A: quirks=0x0\n
++A: removable=fixed\n
++A: rx_lanes=1\n
++A: serial=07778EBE\n
++A: speed=480\n
++A: tx_lanes=1\n
++A: urbnum=9976\n
++A: version= 2.00\n
++
++P: /devices/pci0000:00/0000:00:08.1/0000:03:00.4/usb3
++N: bus/usb/003/001=12010002090001406B1D020001060302010109021900010100E0000904000001090000000705810304000C
++E: BUSNUM=003
++E: CURRENT_TAGS=:snap_ultrastar-worldparty_ultrastar-worldparty-debug:snap_ultrastar-worldparty_ultrastar-worldparty:seat:
++E: DEVNAME=/dev/bus/usb/003/001
++E: DEVNUM=001
++E: DEVTYPE=usb_device
++E: DRIVER=usb
++E: ID_AUTOSUSPEND=1
++E: ID_BUS=usb
++E: ID_FOR_SEAT=usb-pci-0000_03_00_4
++E: ID_MODEL=xHCI_Host_Controller
++E: ID_MODEL_ENC=xHCI\x20Host\x20Controller
++E: ID_MODEL_FROM_DATABASE=2.0 root hub
++E: ID_MODEL_ID=0002
++E: ID_PATH=pci-0000:03:00.4
++E: ID_PATH_TAG=pci-0000_03_00_4
++E: ID_REVISION=0601
++E: ID_SERIAL=Linux_6.1.12-arch1-1_xhci-hcd_xHCI_Host_Controller_0000:03:00.4
++E: ID_SERIAL_SHORT=0000:03:00.4
++E: ID_USB_INTERFACES=:090000:
++E: ID_USB_MODEL=xHCI_Host_Controller
++E: ID_USB_MODEL_ENC=xHCI\x20Host\x20Controller
++E: ID_USB_MODEL_ID=0002
++E: ID_USB_REVISION=0601
++E: ID_USB_SERIAL=Linux_6.1.12-arch1-1_xhci-hcd_xHCI_Host_Controller_0000:03:00.4
++E: ID_USB_SERIAL_SHORT=0000:03:00.4
++E: ID_USB_VENDOR=Linux_6.1.12-arch1-1_xhci-hcd
++E: ID_USB_VENDOR_ENC=Linux\x206.1.12-arch1-1\x20xhci-hcd
++E: ID_USB_VENDOR_ID=1d6b
++E: ID_VENDOR=Linux_6.1.12-arch1-1_xhci-hcd
++E: ID_VENDOR_ENC=Linux\x206.1.12-arch1-1\x20xhci-hcd
++E: ID_VENDOR_FROM_DATABASE=Linux Foundation
++E: ID_VENDOR_ID=1d6b
++E: MAJOR=189
++E: MINOR=256
++E: PRODUCT=1d6b/2/601
++E: SUBSYSTEM=usb
++E: TAGS=:snap_ultrastar-worldparty_ultrastar-worldparty-debug:snap_ultrastar-worldparty_ultrastar-worldparty:seat:
++E: TYPE=9/0/1
++A: authorized=1\n
++A: authorized_default=1\n
++A: avoid_reset_quirk=0\n
++A: bConfigurationValue=1\n
++A: bDeviceClass=09\n
++A: bDeviceProtocol=01\n
++A: bDeviceSubClass=00\n
++A: bMaxPacketSize0=64\n
++A: bMaxPower=0mA\n
++A: bNumConfigurations=1\n
++A: bNumInterfaces= 1\n
++A: bcdDevice=0601\n
++A: bmAttributes=e0\n
++A: busnum=3\n
++A: configuration=
++H: descriptors=12010002090001406B1D020001060302010109021900010100E0000904000001090000000705810304000C
++A: dev=189:256\n
++A: devnum=1\n
++A: devpath=0\n
++L: driver=../../../../../bus/usb/drivers/usb
++L: firmware_node=../../../../LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:0e/device:1d/device:1e
++A: idProduct=0002\n
++A: idVendor=1d6b\n
++A: interface_authorized_default=1\n
++A: ltm_capable=no\n
++A: manufacturer=Linux 6.1.12-arch1-1 xhci-hcd\n
++A: maxchild=4\n
++A: power/active_duration=141064\n
++A: power/autosuspend=0\n
++A: power/autosuspend_delay_ms=0\n
++A: power/connected_duration=3123050\n
++A: power/control=auto\n
++A: power/level=auto\n
++A: power/runtime_active_time=140682\n
++A: power/runtime_status=active\n
++A: power/runtime_suspended_time=2982005\n
++A: power/wakeup=disabled\n
++A: power/wakeup_abort_count=\n
++A: power/wakeup_active=\n
++A: power/wakeup_active_count=\n
++A: power/wakeup_count=\n
++A: power/wakeup_expire_count=\n
++A: power/wakeup_last_time_ms=\n
++A: power/wakeup_max_time_ms=\n
++A: power/wakeup_total_time_ms=\n
++A: product=xHCI Host Controller\n
++A: quirks=0x0\n
++A: removable=unknown\n
++A: rx_lanes=1\n
++A: serial=0000:03:00.4\n
++A: speed=480\n
++A: tx_lanes=1\n
++A: urbnum=177\n
++A: version= 2.00\n
++
++P: /devices/pci0000:00/0000:00:08.1/0000:03:00.4
++E: DRIVER=xhci_hcd
++E: ID_MODEL_FROM_DATABASE=Renoir/Cezanne USB 3.1
++E: ID_PCI_CLASS_FROM_DATABASE=Serial bus controller
++E: ID_PCI_INTERFACE_FROM_DATABASE=XHCI
++E: ID_PCI_SUBCLASS_FROM_DATABASE=USB controller
++E: ID_VENDOR_FROM_DATABASE=Advanced Micro Devices, Inc. [AMD]
++E: MODALIAS=pci:v00001022d00001639sv00001025sd00001537bc0Csc03i30
++E: PCI_CLASS=C0330
++E: PCI_ID=1022:1639
++E: PCI_SLOT_NAME=0000:03:00.4
++E: PCI_SUBSYS_ID=1025:1537
++E: SUBSYSTEM=pci
++A: ari_enabled=0\n
++A: broken_parity_status=0\n
++A: class=0x0c0330\n
++H: config=22103916070410000030030C10008000040020D000000000000000000000000000000000000000000000000025103715000000004800000000000000FF01000000000000000000000950080025103715016403C80000000000000000000000003120000010A00200A18F000010290000030D400040000311000000000000000000000000000000001F007100000000001E00800100000100000000000000000005C08600000000000000000000000000000000000000000000000000000000001100078000E00F0000F00F00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000B0001000100010100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
++A: consistent_dma_mask_bits=64\n
++A: current_link_speed=8.0 GT/s PCIe\n
++A: current_link_width=16\n
++A: d3cold_allowed=1\n
++A: device=0x1639\n
++A: dma_mask_bits=64\n
++L: driver=../../../../bus/pci/drivers/xhci_hcd
++A: driver_override=(null)\n
++A: enable=1\n
++L: firmware_node=../../../LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:0e/device:1d
++L: iommu=../../0000:00:00.2/iommu/ivhd0
++L: iommu_group=../../../../kernel/iommu_groups/4
++A: irq=51\n
++A: link/l0s_aspm=0\n
++A: link/l1_aspm=0\n
++A: local_cpulist=0-15\n
++A: local_cpus=ffff\n
++A: max_link_speed=16.0 GT/s PCIe\n
++A: max_link_width=16\n
++A: modalias=pci:v00001022d00001639sv00001025sd00001537bc0Csc03i30\n
++A: msi_bus=1\n
++A: msi_irqs/52=msix\n
++A: msi_irqs/53=msix\n
++A: msi_irqs/54=msix\n
++A: msi_irqs/55=msix\n
++A: msi_irqs/56=msix\n
++A: msi_irqs/57=msix\n
++A: msi_irqs/58=msix\n
++A: msi_irqs/59=msix\n
++A: numa_node=-1\n
++A: pools=poolinfo - 0.1\nbuffer-2048         0    0 2048  0\nbuffer-512          0    0  512  0\nbuffer-128          0    0  128  0\nbuffer-32           0    0   32  0\nxHCI 1KB stream ctx arrays    0    0 1024  0\nxHCI 256 byte stream ctx arrays    0    0  256  0\nxHCI input/output contexts    2    3 2112  3\nxHCI ring segments   12   12 4096 12\nbuffer-2048         0    0 2048  0\nbuffer-512          0    0  512  0\nbuffer-128          0    0  128  0\nbuffer-32           0    0   32  0\n
++A: power/control=on\n
++A: power/runtime_active_time=3123654\n
++A: power/runtime_status=active\n
++A: power/runtime_suspended_time=0\n
++A: power/wakeup=enabled\n
++A: power/wakeup_abort_count=0\n
++A: power/wakeup_active=0\n
++A: power/wakeup_active_count=0\n
++A: power/wakeup_count=0\n
++A: power/wakeup_expire_count=0\n
++A: power/wakeup_last_time_ms=0\n
++A: power/wakeup_max_time_ms=0\n
++A: power/wakeup_total_time_ms=0\n
++A: power_state=D0\n
++A: reset_method=pm\n
++A: resource=0x00000000d0200000 0x00000000d02fffff 0x0000000000140204\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n
++A: revision=0x00\n
++A: subsystem_device=0x1537\n
++A: subsystem_vendor=0x1025\n
++A: vendor=0x1022\n
++
++P: /devices/pci0000:00/0000:00:08.1
++E: DRIVER=pcieport
++E: ID_MODEL_FROM_DATABASE=Renoir Internal PCIe GPP Bridge to Bus
++E: ID_PCI_CLASS_FROM_DATABASE=Bridge
++E: ID_PCI_INTERFACE_FROM_DATABASE=Normal decode
++E: ID_PCI_SUBCLASS_FROM_DATABASE=PCI bridge
++E: ID_VENDOR_FROM_DATABASE=Advanced Micro Devices, Inc. [AMD]
++E: MODALIAS=pci:v00001022d00001635sv00001022sd00001635bc06sc04i00
++E: PCI_CLASS=60400
++E: PCI_ID=1022:1635
++E: PCI_SLOT_NAME=0000:00:08.1
++E: PCI_SUBSYS_ID=1022:1635
++E: SUBSYSTEM=pci
++A: ari_enabled=0\n
++A: broken_parity_status=0\n
++A: class=0x060400\n
++H: config=221035160704100000000406100081000000000000000000000303001111000010D040D001E011F0FC000000FC000000000000005000000000000000FF01020000000000000000000000000000000000015803C80000000010A042002280000010290000030D7000400003710000000000004000180001000000000000003100000000001E00800143001F00000000000000000000000000000000000000000005C081000000E0FE0000000000000000000000000000000000000000000000000D000000221035160000000000000000000000000000000000000000000000000000000034B205000000000000000000000000000000000000000000000000000B000127010001010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001900014000000000000000007F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F7F0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000250001410100008001000080000000002600014400000000000000000000000000000000000000000000000000000000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF2700010000000000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C0000389C00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
++A: consistent_dma_mask_bits=32\n
++A: current_link_speed=8.0 GT/s PCIe\n
++A: current_link_width=16\n
++A: d3cold_allowed=1\n
++A: device=0x1635\n
++A: dma_mask_bits=32\n
++L: driver=../../../bus/pci/drivers/pcieport
++A: driver_override=(null)\n
++A: enable=2\n
++L: firmware_node=../../LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:0e
++L: iommu=../0000:00:00.2/iommu/ivhd0
++L: iommu_group=../../../kernel/iommu_groups/4
++A: irq=36\n
++A: local_cpulist=0-15\n
++A: local_cpus=ffff\n
++A: max_link_speed=16.0 GT/s PCIe\n
++A: max_link_width=16\n
++A: modalias=pci:v00001022d00001635sv00001022sd00001635bc06sc04i00\n
++A: msi_bus=1\n
++A: msi_irqs/36=msi\n
++A: numa_node=-1\n
++A: power/autosuspend_delay_ms=100\n
++A: power/control=auto\n
++A: power/runtime_active_time=3123661\n
++A: power/runtime_status=active\n
++A: power/runtime_suspended_time=0\n
++A: power/wakeup=enabled\n
++A: power/wakeup_abort_count=0\n
++A: power/wakeup_active=0\n
++A: power/wakeup_active_count=0\n
++A: power/wakeup_count=0\n
++A: power/wakeup_expire_count=0\n
++A: power/wakeup_last_time_ms=0\n
++A: power/wakeup_max_time_ms=0\n
++A: power/wakeup_total_time_ms=0\n
++A: power_state=D0\n
++A: reset_method=pm\n
++A: resource=0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n0x0000000000001000 0x0000000000001fff 0x0000000000000101\n0x00000000d0100000 0x00000000d04fffff 0x0000000000000200\n0x000000fce0000000 0x000000fcf01fffff 0x0000000000102201\n0x0000000000000000 0x0000000000000000 0x0000000000000000\n
++A: revision=0x00\n
++A: secondary_bus_number=3\n
++A: subordinate_bus_number=3\n
++A: subsystem_device=0x1635\n
++A: subsystem_vendor=0x1022\n
++A: vendor=0x1022\n
++
+diff --git a/tests/meson.build b/tests/meson.build
+index 5863301..199e4f3 100644
+--- a/tests/meson.build
++++ b/tests/meson.build
+@@ -51,6 +51,7 @@ drivers_tests = [
+     'goodixmoc',
+     'nb1010',
+     'egis0570',
++    'egis0575',
+     'egismoc',
+     'egismoc-05a1',
+     'egismoc-0586',

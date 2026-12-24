@@ -678,7 +678,7 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
         # LibreOffice.
         lo_build() {
             CCACHE_DIR=/ccache/libreoffice CCACHE_MAXSIZE=40G \
-            DEB_BUILD_PROFILES="$profiles" DEB_BUILD_OPTIONS="nocheck nodoc noautodbgsym parallel=$BUILD_THREADS" \
+            DEB_BUILD_PROFILES="$profiles" DEB_BUILD_OPTIONS="nocheck nodoc noautodbgsym parallel=1" \
                 dpkg-buildpackage -us -uc -B "$@" -R'debian/rules BUILD_NOGUI_PACKAGES=n' >/dev/null
         }
         # The built tree is kept in the work volume (lo-tree) with a list of

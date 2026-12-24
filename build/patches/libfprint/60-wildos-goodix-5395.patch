@@ -1,0 +1,913 @@
+Description: Goodix 27c6:5395 reader (Dell Precision 5540, XPS 15 7590 and 9570)
+ The HTSEC family of the goodix53x5 driver, from the same commit of
+ seaweeduk/goodix53x5-libfprint pull request 334 as the 533c patch,
+ 52584a593d29e1cf8b317f53cb46c54396a3e4f1 (LGPL-2.1-or-later). Only 5395 is
+ claimed: upstream has reports of it working on the XPS 15 7590 and 9570.
+ .
+ Unlike the 533c, this family writes a pairing key to the sensor. Opening
+ the reader compares the key's hash and, when it isn't the driver's all-zero
+ key, writes that one. Windows Hello's driver puts its own key back the next
+ time Windows starts, and the driver replaces it again here. The key is not
+ tied to the fingerprints either system has stored. With Windows' key in
+ /var/lib/fprint/goodix53x5.psk that key is used and nothing is written.
+ .
+ Wild OS changes: nothing is written until /etc/wildos/fingerprint-keys has
+ this reader's file, which Settings makes once someone setting up a finger
+ has read about the key and gone on; until then opening a reader with
+ another key fails. The only production write the family may send is to the
+ key's slot (0xb002), and firmware writes and the APP erase are refused
+ before they reach the USB endpoint; 5395 moves from the unsupported list to
+ the driver's hwdb section.
+Origin: https://github.com/seaweeduk/goodix53x5-libfprint/pull/334
+Forwarded: not-needed
+---
+diff --git a/data/autosuspend.hwdb b/data/autosuspend.hwdb
+index 9f60ef9..22df497 100644
+--- a/data/autosuspend.hwdb
++++ b/data/autosuspend.hwdb
+@@ -200,6 +200,7 @@ usb:v10A5pC844*
+ 
+ # Supported by libfprint driver goodix53x5
+ usb:v27C6p533C*
++usb:v27C6p5395*
+  ID_AUTOSUSPEND=1
+  ID_PERSIST=0
+ 
+@@ -457,7 +458,6 @@ usb:v27C6p5381*
+ usb:v27C6p5385*
+ usb:v27C6p538C*
+ usb:v27C6p538D*
+-usb:v27C6p5395*
+ usb:v27C6p5503*
+ usb:v27C6p550A*
+ usb:v27C6p550C*
+diff --git a/libfprint/drivers/goodix53x5/device/commands.c b/libfprint/drivers/goodix53x5/device/commands.c
+index 563485c..0a651db 100644
+--- a/libfprint/drivers/goodix53x5/device/commands.c
++++ b/libfprint/drivers/goodix53x5/device/commands.c
+@@ -293,6 +293,22 @@ goodix_cmd_preset_read (FpiSsm *ssm, FpDevice *dev, guint32 slot, guint32 length
+                   payload, sizeof (payload), TRUE);
+ }
+ 
++void
++goodix_cmd_production_write (FpiSsm *ssm, FpDevice *dev,
++                             guint32 data_type,
++                             const guint8 *data, gsize data_len)
++{
++  gsize payload_len = 4 + 4 + data_len;
++  g_autofree guint8 *payload = g_malloc (payload_len);
++
++  goodix_encode_u32_le (payload, data_type);
++  goodix_encode_u32_le (payload + 4, (guint32) data_len);
++  memcpy (payload + 8, data, data_len);
++
++  goodix_run_cmd (ssm, dev, GOODIX_PROTO_CATEGORY_PRODUCTION,
++                  GOODIX_PROTO_CMD_PRODUCTION_WRITE, payload, payload_len, TRUE);
++}
++
+ void
+ goodix_cmd_mcu_send (FpiSsm *ssm, FpDevice *dev, guint32 data_type,
+                      const guint8 *data, gsize data_len)
+@@ -735,6 +751,16 @@ goodix_cmd_parse_production_read_reply (FpDevice      *dev,
+                                              out_data, out_data_len);
+ }
+ 
++gboolean
++goodix_cmd_parse_production_write_reply (FpDevice      *dev,
++                                         const guint8 **out_payload,
++                                         gsize         *out_payload_len)
++{
++  return goodix_parse_reply_exact (dev, GOODIX_PROTO_CATEGORY_PRODUCTION,
++                                   GOODIX_PROTO_CMD_PRODUCTION_WRITE, out_payload,
++                                   out_payload_len, NULL);
++}
++
+ gboolean
+ goodix_cmd_parse_mcu_reply (FpDevice      *dev,
+                             guint32        expected_type,
+diff --git a/libfprint/drivers/goodix53x5/device/commands.h b/libfprint/drivers/goodix53x5/device/commands.h
+index 5b66ca7..e2d5f24 100644
+--- a/libfprint/drivers/goodix53x5/device/commands.h
++++ b/libfprint/drivers/goodix53x5/device/commands.h
+@@ -60,6 +60,12 @@ void goodix_cmd_read_otp (FpiSsm *ssm, FpDevice *dev);
+ void goodix_cmd_production_read (FpiSsm *ssm, FpDevice *dev,
+                                  guint32 read_type);
+ 
++/* Production write of @data under @data_type (e.g. 0xB002 = PSK white box).
++ * Expects data (a one-byte status reply). */
++void goodix_cmd_production_write (FpiSsm *ssm, FpDevice *dev,
++                                  guint32 data_type,
++                                  const guint8 *data, gsize data_len);
++
+ /* Send an MCU envelope of @data_type (GTLS handshake traffic). ACK only;
+  * the device replies asynchronously via a plain receive. */
+ void goodix_cmd_mcu_send (FpiSsm *ssm, FpDevice *dev, guint32 data_type,
+@@ -154,6 +160,10 @@ gboolean goodix_cmd_parse_production_read_reply (FpDevice      *dev,
+                                                  const guint8 **out_data,
+                                                  gsize         *out_data_len);
+ 
++gboolean goodix_cmd_parse_production_write_reply (FpDevice      *dev,
++                                                  const guint8 **out_payload,
++                                                  gsize         *out_payload_len);
++
+ gboolean goodix_cmd_parse_mcu_reply (FpDevice      *dev,
+                                      guint32        expected_type,
+                                      const guint8 **out_data,
+diff --git a/libfprint/drivers/goodix53x5/driver-private.h b/libfprint/drivers/goodix53x5/driver-private.h
+index 62c3338..6e84b65 100644
+--- a/libfprint/drivers/goodix53x5/driver-private.h
++++ b/libfprint/drivers/goodix53x5/driver-private.h
+@@ -32,7 +32,7 @@
+ #include "device/health.h"
+ #include "milan/match/match.h"
+ 
+-/* id_table driver_data selecting goodix_family_gm168sec. */
++/* id_table driver_data selecting goodix_family_gm168sec; 0 is htsec. */
+ #define GOODIX_FAMILY_GM168SEC 1
+ 
+ /* USB interface claimed at open and released at close. */
+@@ -325,12 +325,11 @@ struct _FpiDeviceGoodix53x5
+   GError                           *pending_enroll_error;
+ };
+ 
+-/* Returns the sensor's family. Wild OS builds only the 533c (GM168SEC)
+- * family: the HTSEC family provisions a PSK on 5335/5385/5395 sensors, and
+- * no code that writes a key to a sensor is built. */
++/* Returns the sensor's family; fixed by its USB id, so valid before open.
++ * Only the HTSEC family (5395) ever writes a key to the sensor. */
+ static inline const GoodixFamily *
+ goodix_family (FpiDeviceGoodix53x5 *self)
+ {
+-  (void) self;
+-  return &goodix_family_gm168sec;
++  return fpi_device_get_driver_data (FP_DEVICE (self)) == GOODIX_FAMILY_GM168SEC ?
++         &goodix_family_gm168sec : &goodix_family_htsec;
+ }
+diff --git a/libfprint/drivers/goodix53x5/family.h b/libfprint/drivers/goodix53x5/family.h
+index c7f9b2b..9fa77dd 100644
+--- a/libfprint/drivers/goodix53x5/family.h
++++ b/libfprint/drivers/goodix53x5/family.h
+@@ -181,5 +181,7 @@ typedef struct
+   FpiSsm      *(*open_new) (FpDevice *dev);
+ } GoodixFamily;
+ 
++/* 5395: direct framing on interface 1, GTLS, HTSEC MCU. */
++extern const GoodixFamily goodix_family_htsec;
+ /* 533c: wrapped framing on interface 0, TLS 1.2-PSK, GM168SEC MCU. */
+ extern const GoodixFamily goodix_family_gm168sec;
+diff --git a/libfprint/drivers/goodix53x5/family/htsec/gtls.c b/libfprint/drivers/goodix53x5/family/htsec/gtls.c
+new file mode 100644
+index 0000000..2f72b68
+--- /dev/null
++++ b/libfprint/drivers/goodix53x5/family/htsec/gtls.c
+@@ -0,0 +1,162 @@
++/*
++ * Goodix 53x5 driver for libfprint — the HTSEC secure channel (GTLS)
++ * Copyright (C) 2024 goodix-fp-linux-dev contributors
++ *
++ * This library is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ */
++
++#define FP_COMPONENT "goodix53x5"
++
++#include "drivers_api.h"
++#include "driver-private.h"
++#include "device/transport.h"
++#include "device/commands.h"
++#include "device/session.h"
++#include "family/htsec/htsec.h"
++
++#include <string.h>
++#include <openssl/crypto.h>
++#include <openssl/rand.h>
++
++typedef enum {
++  GOODIX_GTLS_HELLO,
++  GOODIX_GTLS_IDENTITY,
++  GOODIX_GTLS_VERIFY,
++  GOODIX_GTLS_COMPLETION,
++  GOODIX_GTLS_READY,
++  GOODIX_GTLS_NUM_STATES,
++} GoodixGtlsState;
++
++static void
++goodix_gtls_ssm_handler (FpiSsm *ssm, FpDevice *dev)
++{
++  FpiDeviceGoodix53x5 *self = FPI_DEVICE_GOODIX53X5 (dev);
++  const guint8 *mcu_data;
++  gsize mcu_len;
++  g_autoptr(GError) error = NULL;
++
++  if (g_cancellable_set_error_if_cancelled (goodix_session_io_cancellable (dev), &error))
++    {
++      fpi_ssm_mark_failed (ssm, g_steal_pointer (&error));
++      return;
++    }
++
++  switch ((GoodixGtlsState) fpi_ssm_get_cur_state (ssm))
++    {
++    case GOODIX_GTLS_HELLO:
++      goodix_transport_reset_mcu (dev);
++      goodix_crypto_gtls_init (&self->gtls, self->psk);
++      if (RAND_bytes (self->gtls.client_random, 32) != 1)
++        {
++          fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (
++                                 FP_DEVICE_ERROR_PROTO, "GTLS client random generation failed"));
++          return;
++        }
++      goodix_cmd_mcu_send (ssm, dev, 0xFF01, self->gtls.client_random, 32);
++      break;
++
++    case GOODIX_GTLS_IDENTITY:
++      self->gtls.state = 2;
++      goodix_recv_mcu (ssm, dev, GOODIX_CHANNEL_REPLY_TIMEOUT_MS, 72);
++      break;
++
++    case GOODIX_GTLS_VERIFY:
++      if (!goodix_cmd_parse_mcu_reply (dev, 0xFF02, &mcu_data, &mcu_len) || mcu_len != 64)
++        {
++          fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (
++                                FP_DEVICE_ERROR_PROTO, "Invalid GTLS server identity"));
++          return;
++        }
++      memcpy (self->gtls.server_random, mcu_data, 32);
++      memcpy (self->gtls.server_identity, mcu_data + 32, 32);
++      goodix_crypto_gtls_derive_keys (&self->gtls);
++      if (!goodix_crypto_gtls_verify_identity (&self->gtls))
++        {
++          fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (
++                                FP_DEVICE_ERROR_PROTO, "GTLS identity verification failed"));
++          return;
++        }
++      {
++        guint8 verify_data[36];
++
++        memcpy (verify_data, self->gtls.client_identity, 32);
++        memset (verify_data + 32, 0xEE, 4);
++        goodix_cmd_mcu_send (ssm, dev, 0xFF03, verify_data, 36);
++      }
++      break;
++
++    case GOODIX_GTLS_COMPLETION:
++      self->gtls.state = 4;
++      goodix_recv_mcu (ssm, dev, GOODIX_CHANNEL_REPLY_TIMEOUT_MS, 12);
++      break;
++
++    case GOODIX_GTLS_READY:
++      if (!goodix_cmd_parse_mcu_reply (dev, 0xFF04, &mcu_data, &mcu_len))
++        {
++          fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (
++                                FP_DEVICE_ERROR_PROTO, "Failed to parse GTLS done"));
++          return;
++        }
++      /* The native completion is exactly twelve bytes including the MCU
++       * header. Its four trailing bytes are not a result code. */
++      if (mcu_len != 4)
++        {
++          fpi_ssm_mark_failed (ssm, fpi_device_error_new_msg (
++                                FP_DEVICE_ERROR_PROTO, "Wrong GTLS done payload size: %zu", mcu_len));
++          return;
++        }
++      self->gtls.hmac_client_counter = self->gtls.hmac_client_counter_init;
++      self->gtls.hmac_server_counter = self->gtls.hmac_server_counter_init;
++      self->gtls.state = 5;
++      fpi_ssm_next_state (ssm);
++      break;
++
++    case GOODIX_GTLS_NUM_STATES:
++      g_assert_not_reached ();
++    }
++}
++
++FpiSsm *
++goodix_gtls_attempt_new (FpDevice *dev, GoodixChannelReason reason)
++{
++  (void) reason;
++  return fpi_ssm_new (dev, goodix_gtls_ssm_handler, GOODIX_GTLS_NUM_STATES);
++}
++
++/* A GTLS frame counts against an established session only once it consumed
++ * the HMAC counter. */
++GoodixFrameStatus
++goodix_decrypt_frame_gtls (FpiDeviceGoodix53x5 *self, const guint8 *payload,
++                           gsize len, guint8 **out, gsize *out_len)
++{
++  guint32 counter = self->gtls.hmac_server_counter;
++
++  *out = goodix_crypto_gtls_decrypt_sensor_data (&self->gtls, payload, len, out_len);
++  if (*out)
++    return GOODIX_FRAME_DECRYPTED;
++  return self->gtls.hmac_server_counter != counter && self->gtls.state == 5 ?
++         GOODIX_FRAME_REJECTED_IN_SESSION : GOODIX_FRAME_REJECTED;
++}
++
++/* Restarts the session at every second undecodable frame. Successful frames
++ * do not clear the history. */
++gboolean
++goodix_gtls_image_error (FpiDeviceGoodix53x5 *self)
++{
++  if (!self->image_error_history)
++    {
++      self->image_error_history = TRUE;
++      return FALSE;
++    }
++  self->image_error_history = FALSE;
++  return TRUE;
++}
++
++void
++goodix_gtls_discard (FpiDeviceGoodix53x5 *self)
++{
++  OPENSSL_cleanse (self->gtls.psk, sizeof (self->gtls.psk));
++}
+diff --git a/libfprint/drivers/goodix53x5/family/htsec/htsec.c b/libfprint/drivers/goodix53x5/family/htsec/htsec.c
+new file mode 100644
+index 0000000..2fe0806
+--- /dev/null
++++ b/libfprint/drivers/goodix53x5/family/htsec/htsec.c
+@@ -0,0 +1,259 @@
++/*
++ * Goodix 53x5 driver for libfprint — the HTSEC family (5395)
++ * Copyright (C) 2024 goodix-fp-linux-dev contributors
++ *
++ * This library is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ */
++
++#define FP_COMPONENT "goodix53x5"
++
++#include "drivers_api.h"
++#include "driver-private.h"
++#include "device/transport.h"
++#include "family/htsec/htsec.h"
++
++#include <string.h>
++
++/* USB endpoints — interface 1, CDC Data class */
++#define GOODIX_EP_OUT (0x03 | FPI_USB_ENDPOINT_OUT)
++#define GOODIX_EP_IN  (0x01 | FPI_USB_ENDPOINT_IN)
++
++/* The 53x5 native budgets: the command table, with fixed fallbacks for
++ * commands it does not list. */
++static gboolean
++goodix_htsec_command_budget (guint8 command, gboolean expect_data,
++                             guint *ack_ms, guint *response_ms)
++{
++  const GoodixCommandPolicy *policy = goodix_cmd_policy (command);
++
++  *ack_ms = policy ? policy->ack_ms : GOODIX_ACK_TIMEOUT;
++  *response_ms = policy && policy->response_ms ? policy->response_ms : GOODIX_DATA_TIMEOUT;
++  return policy && policy->retry &&
++         (expect_data == (policy->response_slot != GOODIX_RESPONSE_NONE));
++}
++
++static gboolean
++goodix_htsec_retry_write (const GError *error)
++{
++  return error && error->domain == G_USB_DEVICE_ERROR &&
++         (error->code == G_USB_DEVICE_ERROR_TIMED_OUT ||
++          error->code == G_USB_DEVICE_ERROR_IO ||
++          error->code == G_USB_DEVICE_ERROR_FAILED ||
++          error->code == G_USB_DEVICE_ERROR_NOT_SUPPORTED ||
++          error->code == G_USB_DEVICE_ERROR_INTERNAL);
++}
++
++/* Returns @msg split into 64-byte writes. Continuation chunks prepend the
++ * command byte | 1 and carry up to 63 more bytes of message data. */
++static guint8 *
++goodix_frame_direct (const guint8 *msg, gsize msg_len, gsize *out_len)
++{
++  gsize first_len = MIN (msg_len, GOODIX_USB_CHUNK_SIZE);
++  gsize total_chunks = 1 + (msg_len - first_len + 62) / 63;
++  gsize padded_len = total_chunks * GOODIX_USB_CHUNK_SIZE;
++  guint8 *chunked = g_malloc0 (padded_len);
++  gsize src_offset = first_len;
++
++  memcpy (chunked, msg, first_len);
++  for (gsize dst_offset = GOODIX_USB_CHUNK_SIZE;
++       dst_offset < padded_len; dst_offset += GOODIX_USB_CHUNK_SIZE)
++    {
++      gsize data_in_chunk = MIN (63, msg_len - src_offset);
++
++      chunked[dst_offset] = msg[0] | 1;
++      memcpy (chunked + dst_offset + 1, msg + src_offset, data_in_chunk);
++      src_offset += data_in_chunk;
++    }
++
++  *out_len = padded_len;
++  return chunked;
++}
++
++/* Native posts one 0x8000-byte read and traverses that capacity in 64-byte
++ * cells, gated by nonzero received length and first byte. Only transferred
++ * bytes are available here; never parse the unfilled allocation suffix. */
++static void
++goodix_receive_direct (FpiDeviceGoodix53x5 *self, GoodixTransport *operation,
++                       const guint8 *data, gsize len)
++{
++  if (len && data[0])
++    for (gsize offset = 0; offset < len; offset += GOODIX_USB_CHUNK_SIZE)
++      goodix_rx_cell (operation, data + offset, MIN (GOODIX_USB_CHUNK_SIZE, len - offset));
++}
++
++static gboolean
++goodix_htsec_repair_arm (guint8 status)
++{
++  return (status & 3) == 3;
++}
++
++static gboolean
++goodix_htsec_wake_arm_up (gboolean waiting_up)
++{
++  return waiting_up;
++}
++
++static gboolean
++goodix_htsec_notice_irq (FpiDeviceGoodix53x5 *self, const guint8 *payload, gsize len)
++{
++  memcpy (self->shared_response_storage, payload,
++          MIN (len, sizeof (self->shared_response_storage)));
++  memcpy (self->notice_irq, self->shared_response_storage, sizeof (self->notice_irq));
++  return TRUE;
++}
++
++/* 53x5 native gives no message a meaning beyond its reply. */
++static GoodixSensorEvent
++goodix_htsec_event (guint8 category, guint8 command, const guint8 *payload, gsize len)
++{
++  (void) category;
++  (void) command;
++  (void) payload;
++  (void) len;
++  return GOODIX_SENSOR_EVENT_NONE;
++}
++
++/* 53x5 native lets selectors alias: any reply in the slot answers. */
++static gboolean
++goodix_htsec_reply_answers (guint8 category, guint8 command, const GoodixCmd *awaited)
++{
++  (void) category;
++  (void) command;
++  (void) awaited;
++  return TRUE;
++}
++
++/* The download reply's payload is scratch, not a status. */
++static gboolean
++goodix_htsec_download_succeeded (const guint8 *payload, gsize len)
++{
++  (void) payload;
++  (void) len;
++  return TRUE;
++}
++
++/* Wild OS: Settings explains the key and asks before the first finger, and
++ * its root helper then makes this file. Anything that can claim the reader
++ * opens it, so asking in Settings alone would not be enough. */
++#ifndef GOODIX_HTSEC_KEY_AGREED
++#define GOODIX_HTSEC_KEY_AGREED "/etc/wildos/fingerprint-keys/27c6:5395"
++#endif
++
++gboolean
++goodix_htsec_key_agreed (void)
++{
++  return g_file_test (GOODIX_HTSEC_KEY_AGREED, G_FILE_TEST_IS_REGULAR);
++}
++
++/* The driver gives these sensors its own key, so it may write that one
++ * production slot, once someone has agreed to it. Wild OS refuses everything
++ * else that would change what the sensor stores: any other production write,
++ * a firmware write and an APP erase. The driver sends none of them. */
++static gboolean
++goodix_htsec_may_send (const GoodixCmd *cmd)
++{
++  static const guint8 white_box[4] = {
++    GOODIX_HTSEC_PSK_WHITE_BOX_TYPE & 0xff, GOODIX_HTSEC_PSK_WHITE_BOX_TYPE >> 8, 0, 0,
++  };
++
++  if (cmd->category == GOODIX_PROTO_CATEGORY_PRODUCTION)
++    return (cmd->command == 0x2 && cmd->payload_len == 4) ||
++           (cmd->command == GOODIX_PROTO_CMD_PRODUCTION_WRITE &&
++            cmd->payload_len > sizeof (white_box) &&
++            memcmp (cmd->payload, white_box, sizeof (white_box)) == 0 &&
++            goodix_htsec_key_agreed ());
++  return cmd->category != GOODIX_PROTO_CATEGORY_FIRMWARE &&
++         !(cmd->category == GOODIX_PROTO_CATEGORY_SYSTEM && cmd->command == 0x2);
++}
++
++/* 53x5 native checks no MCU platform and continues without a version. */
++GError *
++goodix_htsec_check_firmware (const char *firmware)
++{
++  (void) firmware;
++  return NULL;
++}
++
++static gboolean
++goodix_htsec_rearm_after_capture (FpiDeviceGoodix53x5 *self)
++{
++  (void) self;
++  return TRUE;
++}
++
++static GoodixFdtEventType
++goodix_htsec_fdt_event (FpiDeviceGoodix53x5 *self, const guint8 *payload,
++                        gsize len, GError **error)
++{
++  (void) self;
++  if (len != 4 + GOODIX_FDT_BASE_LEN)
++    {
++      g_set_error_literal (error, FP_DEVICE_ERROR, FP_DEVICE_ERROR_PROTO,
++                           "Unexpected FDT event length");
++      return GOODIX_FDT_EVENT_NONE;
++    }
++  switch (payload[0] | ((guint16) payload[1] << 8))
++    {
++    case 0:
++    case 1:
++    case 4:
++    case 8:
++    case 0x10:
++    case 0x20:
++    case 0x40:
++      return GOODIX_FDT_EVENT_NONE;
++    case GOODIX_FDT_IRQ_DOWN:
++      return GOODIX_FDT_EVENT_DOWN;
++    case GOODIX_FDT_IRQ_UP:
++      return GOODIX_FDT_EVENT_UP;
++    case GOODIX_FDT_IRQ_REVERSE:
++    case GOODIX_FDT_IRQ_REVERSE_ALT:
++      return GOODIX_FDT_EVENT_REVERSE;
++    default:
++      return GOODIX_FDT_EVENT_CONFIG;
++    }
++}
++
++const GoodixFamily goodix_family_htsec = {
++  .link = {
++    .usb_interface = 1,
++    .ep_in = GOODIX_EP_IN,
++    .ep_out = GOODIX_EP_OUT,
++    .frame = goodix_frame_direct,
++    .frame_record = NULL,
++    .receive = goodix_receive_direct,
++    .discard = NULL,
++  },
++  .protocol = {
++    .wake_payload_len = 2,
++    .ec_on_payload = { 0x01, 0x01, 0x00 },
++    .command_budget = goodix_htsec_command_budget,
++    .retry_write = goodix_htsec_retry_write,
++    .repair_arm = goodix_htsec_repair_arm,
++    .wake_arm_up = goodix_htsec_wake_arm_up,
++    .notice_irq = goodix_htsec_notice_irq,
++    .fdt_event = goodix_htsec_fdt_event,
++    .ack_timeout_waits_for_data = FALSE,
++    .event = goodix_htsec_event,
++    .reply_answers = goodix_htsec_reply_answers,
++    .download_succeeded = goodix_htsec_download_succeeded,
++    .may_send = goodix_htsec_may_send,
++  },
++  .channel = {
++    .name = "GTLS",
++    /* deviceInit runs the three-attempt wrapper twice; the event restart once. */
++    .attempts = { .open = 6, .after_failed_read = 3, .reconnect = 3 },
++    .retry_delay_ms = 10,
++    .attempt_new = goodix_gtls_attempt_new,
++    .decrypt_frame = goodix_decrypt_frame_gtls,
++    .image_error = goodix_gtls_image_error,
++    .rearm_after_capture = goodix_htsec_rearm_after_capture,
++    .restart_disarms = FALSE,
++    .config_lost = NULL,
++    .discard = goodix_gtls_discard,
++  },
++  .open_new = goodix_htsec_open_new,
++};
+diff --git a/libfprint/drivers/goodix53x5/family/htsec/htsec.h b/libfprint/drivers/goodix53x5/family/htsec/htsec.h
+new file mode 100644
+index 0000000..01a04a2
+--- /dev/null
++++ b/libfprint/drivers/goodix53x5/family/htsec/htsec.h
+@@ -0,0 +1,34 @@
++/*
++ * Goodix 53x5 driver for libfprint — the HTSEC family (5335/5385/5395)
++ * Copyright (C) 2024 goodix-fp-linux-dev contributors
++ *
++ * This library is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ */
++
++#pragma once
++
++#include "driver-private.h"
++
++/* The production slot the driver's key is written to. */
++#define GOODIX_HTSEC_PSK_WHITE_BOX_TYPE 0xB002
++
++/* Whether someone agreed to this reader getting the driver's key. */
++gboolean goodix_htsec_key_agreed (void);
++/* Accepts any firmware version, or none. */
++GError *goodix_htsec_check_firmware (const char *firmware);
++/* Returns a new SSM running the 53x5 bring-up. */
++FpiSsm *goodix_htsec_open_new (FpDevice *dev);
++
++/* Returns a new SSM for one GTLS handshake attempt. */
++FpiSsm *goodix_gtls_attempt_new (FpDevice *dev, GoodixChannelReason reason);
++/* Decrypts a GTLS image payload into raw12 bytes in @out. */
++GoodixFrameStatus goodix_decrypt_frame_gtls (FpiDeviceGoodix53x5 *self,
++                                             const guint8 *payload, gsize len,
++                                             guint8 **out, gsize *out_len);
++/* Counts an undecodable frame; TRUE at every second one. */
++gboolean goodix_gtls_image_error (FpiDeviceGoodix53x5 *self);
++/* Wipes the GTLS session's copy of the PSK. */
++void     goodix_gtls_discard (FpiDeviceGoodix53x5 *self);
+diff --git a/libfprint/drivers/goodix53x5/family/htsec/open.c b/libfprint/drivers/goodix53x5/family/htsec/open.c
+new file mode 100644
+index 0000000..0115848
+--- /dev/null
++++ b/libfprint/drivers/goodix53x5/family/htsec/open.c
+@@ -0,0 +1,239 @@
++/*
++ * Goodix 53x5 driver for libfprint — HTSEC bring-up
++ * Copyright (C) 2024 goodix-fp-linux-dev contributors
++ *
++ * This library is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU Lesser General Public
++ * License as published by the Free Software Foundation; either
++ * version 2.1 of the License, or (at your option) any later version.
++ */
++
++#define FP_COMPONENT "goodix53x5"
++
++#include "drivers_api.h"
++#include "driver-private.h"
++#include "device/commands.h"
++#include "device/session.h"
++#include "family/htsec/htsec.h"
++
++/* The production slot holding the SHA-256 of the sensor's PSK. */
++#define GOODIX_HTSEC_PSK_HASH_TYPE 0xB003
++
++/* PSK white box for writing the default all-zero PSK. */
++#define GOODIX_PSK_WHITE_BOX_LEN 96
++
++/* PSK white box for writing the default all-zero PSK. */
++static const guint8 goodix_psk_white_box[GOODIX_PSK_WHITE_BOX_LEN] = {
++  0xec, 0x35, 0xae, 0x3a, 0xbb, 0x45, 0xed, 0x3f,
++  0x12, 0xc4, 0x75, 0x1f, 0x1e, 0x5c, 0x2c, 0xc0,
++  0x5b, 0x3c, 0x54, 0x52, 0xe9, 0x10, 0x4d, 0x9f,
++  0x2a, 0x31, 0x18, 0x64, 0x4f, 0x37, 0xa0, 0x4b,
++  0x6f, 0xd6, 0x6b, 0x1d, 0x97, 0xcf, 0x80, 0xf1,
++  0x34, 0x5f, 0x76, 0xc8, 0x4f, 0x03, 0xff, 0x30,
++  0xbb, 0x51, 0xbf, 0x30, 0x8f, 0x2a, 0x98, 0x75,
++  0xc4, 0x1e, 0x65, 0x92, 0xcd, 0x2a, 0x2f, 0x9e,
++  0x60, 0x80, 0x9b, 0x17, 0xb5, 0x31, 0x60, 0x37,
++  0xb6, 0x9b, 0xb2, 0xfa, 0x5d, 0x4c, 0x8a, 0xc3,
++  0x1e, 0xdb, 0x33, 0x94, 0x04, 0x6e, 0xc0, 0x6b,
++  0xbd, 0xac, 0xc5, 0x7d, 0xa6, 0xa7, 0x56, 0xc5,
++};
++
++typedef enum {
++  GOODIX_HTSEC_OPEN_PROBE,
++  GOODIX_HTSEC_OPEN_RESET,
++  GOODIX_HTSEC_OPEN_READ_OTP,
++  GOODIX_HTSEC_OPEN_PARSE_OTP,
++  GOODIX_HTSEC_OPEN_READ_PSK_HASH,
++  GOODIX_HTSEC_OPEN_WRITE_PSK,
++  GOODIX_HTSEC_OPEN_VERIFY_PSK_WRITE,
++  GOODIX_HTSEC_OPEN_CHANNEL,
++  GOODIX_HTSEC_OPEN_NUM_STATES,
++} GoodixHtsecOpenState;
++
++#ifdef GOODIX53X5_DEBUG
++static const gchar *
++goodix_htsec_open_state_name (GoodixHtsecOpenState state)
++{
++  switch (state)
++    {
++    case GOODIX_HTSEC_OPEN_PROBE:
++      return "ping";
++    case GOODIX_HTSEC_OPEN_RESET:
++      return "reset";
++    case GOODIX_HTSEC_OPEN_READ_OTP:
++      return "read_otp";
++    case GOODIX_HTSEC_OPEN_PARSE_OTP:
++      return "parse_otp";
++    case GOODIX_HTSEC_OPEN_READ_PSK_HASH:
++      return "read_psk_hash";
++    case GOODIX_HTSEC_OPEN_WRITE_PSK:
++      return "write_psk";
++    case GOODIX_HTSEC_OPEN_VERIFY_PSK_WRITE:
++      return "verify_psk_write";
++    case GOODIX_HTSEC_OPEN_CHANNEL:
++      return "gtls_client_hello";
++    case GOODIX_HTSEC_OPEN_NUM_STATES:
++    default:
++      return "unknown";
++    }
++}
++#endif
++
++/* Brings a 53x5 up to an established GTLS session: wake it and read its
++ * firmware version, identify the chip, read the OTP, make sure the sensor
++ * holds this driver's PSK, writing the default one where it holds another
++ * and no key was imported, then run the handshake. */
++static void
++goodix_htsec_open_handler (FpiSsm *ssm, FpDevice *dev)
++{
++  FpiDeviceGoodix53x5 *self = FPI_DEVICE_GOODIX53X5 (dev);
++  GoodixHtsecOpenState state = fpi_ssm_get_cur_state (ssm);
++
++  goodix_debug_timing_open_state (self, dev, goodix_htsec_open_state_name (state),
++                                  g_get_monotonic_time ());
++
++  switch (state)
++    {
++    case GOODIX_HTSEC_OPEN_PROBE:
++      goodix_open_probe (ssm, dev, 5, goodix_htsec_check_firmware);
++      break;
++
++    case GOODIX_HTSEC_OPEN_RESET:
++      goodix_open_identify_chip (ssm, dev, FALSE);
++      break;
++
++    case GOODIX_HTSEC_OPEN_READ_OTP:
++      goodix_cmd_read_otp (ssm, dev);
++      break;
++
++    case GOODIX_HTSEC_OPEN_PARSE_OTP:
++      {
++        g_autoptr(GError) error = NULL;
++
++        if (!goodix_open_parse_otp (dev, &error) || !goodix_load_psk (self, &error))
++          {
++            fpi_ssm_mark_failed (ssm, g_steal_pointer (&error));
++            return;
++          }
++        fpi_ssm_next_state (ssm);
++      }
++      break;
++
++    case GOODIX_HTSEC_OPEN_READ_PSK_HASH:
++      goodix_cmd_production_read (ssm, dev, GOODIX_HTSEC_PSK_HASH_TYPE);
++      break;
++
++    case GOODIX_HTSEC_OPEN_WRITE_PSK:
++      {
++        gboolean matches;
++        GError *error = NULL;
++
++        if (!goodix_psk_hash_reply_matches (dev, GOODIX_HTSEC_PSK_HASH_TYPE, &matches, &error))
++          {
++            fpi_ssm_mark_failed (ssm, error);
++            return;
++          }
++        if (matches)
++          {
++            fp_dbg ("PSK hash matches, no need to write");
++            self->psk_write_verify_pending = FALSE;
++            fpi_ssm_jump_to_state (ssm, GOODIX_HTSEC_OPEN_CHANNEL);
++            return;
++          }
++
++        if (self->psk_imported)
++          {
++            fpi_ssm_mark_failed (
++              ssm,
++              fpi_device_error_new_msg (FP_DEVICE_ERROR_DATA_INVALID,
++                                        "Sensor PSK does not match imported Windows PSK; refusing to overwrite it"));
++            return;
++          }
++
++        if (!goodix_htsec_key_agreed ())
++          {
++            fpi_ssm_mark_failed (
++              ssm,
++              fpi_device_error_new_msg (FP_DEVICE_ERROR_NOT_SUPPORTED,
++                                        "Sensor holds another system's key and nobody has agreed to replace it"));
++            return;
++          }
++
++        fp_info ("Writing default PSK white box");
++        self->psk_write_verify_pending = TRUE;
++        goodix_cmd_production_write (ssm, dev, GOODIX_HTSEC_PSK_WHITE_BOX_TYPE,
++                                     goodix_psk_white_box, GOODIX_PSK_WHITE_BOX_LEN);
++      }
++      break;
++
++    case GOODIX_HTSEC_OPEN_VERIFY_PSK_WRITE:
++      {
++        const guint8 *pl;
++        gsize pl_len;
++
++        if (!goodix_cmd_parse_production_write_reply (dev, &pl, &pl_len) ||
++            pl_len < 1)
++          {
++            fpi_ssm_mark_failed (ssm,
++                                 fpi_device_error_new_msg (FP_DEVICE_ERROR_PROTO,
++                                                           "Failed to parse PSK write reply"));
++            return;
++          }
++
++        if (pl[0] != 0)
++          {
++            fpi_ssm_mark_failed (ssm,
++                                 fpi_device_error_new_msg (FP_DEVICE_ERROR_PROTO,
++                                                           "PSK write failed: %u",
++                                                           pl[0]));
++            return;
++          }
++
++        /* Re-read the PSK hash to verify the write before GTLS */
++        goodix_cmd_production_read (ssm, dev, GOODIX_HTSEC_PSK_HASH_TYPE);
++      }
++      break;
++
++    case GOODIX_HTSEC_OPEN_CHANNEL:
++      {
++        if (self->psk_write_verify_pending)
++          {
++            /* The previous state re-read the hash of the PSK just written. */
++            gboolean matches;
++            GError *error = NULL;
++
++            if (!goodix_psk_hash_reply_matches (dev, GOODIX_HTSEC_PSK_HASH_TYPE, &matches, &error))
++              {
++                g_clear_error (&error);
++                fpi_ssm_mark_failed (ssm,
++                                     fpi_device_error_new_msg (FP_DEVICE_ERROR_PROTO,
++                                                               "Failed to re-read PSK hash"));
++                return;
++              }
++
++            if (!matches)
++              {
++                fpi_ssm_mark_failed (ssm,
++                                     fpi_device_error_new_msg (FP_DEVICE_ERROR_PROTO,
++                                                               "PSK hash mismatch after write"));
++                return;
++              }
++
++            self->psk_write_verify_pending = FALSE;
++          }
++
++        goodix_open_channel (ssm, dev);
++      }
++      break;
++
++    case GOODIX_HTSEC_OPEN_NUM_STATES:
++      g_assert_not_reached ();
++      break;
++    }
++}
++
++FpiSsm *
++goodix_htsec_open_new (FpDevice *dev)
++{
++  return fpi_ssm_new (dev, goodix_htsec_open_handler, GOODIX_HTSEC_OPEN_NUM_STATES);
++}
+diff --git a/libfprint/drivers/goodix53x5/goodix53x5.c b/libfprint/drivers/goodix53x5/goodix53x5.c
+index 6a5f970..9dc8991 100644
+--- a/libfprint/drivers/goodix53x5/goodix53x5.c
++++ b/libfprint/drivers/goodix53x5/goodix53x5.c
+@@ -139,6 +139,7 @@ fpi_device_goodix53x5_init (FpiDeviceGoodix53x5 *self)
+ 
+ static const FpIdEntry goodix53x5_id_table[] = {
+   { .vid = 0x27c6, .pid = 0x533c, .driver_data = GOODIX_FAMILY_GM168SEC },
++  { .vid = 0x27c6, .pid = 0x5395, },
+   { .vid = 0, .pid = 0, .driver_data = 0 },
+ };
+ 
+diff --git a/libfprint/drivers/goodix53x5/meson.build b/libfprint/drivers/goodix53x5/meson.build
+index 96dc3f1..5528c67 100644
+--- a/libfprint/drivers/goodix53x5/meson.build
++++ b/libfprint/drivers/goodix53x5/meson.build
+@@ -15,6 +15,9 @@ goodix53x5_sources = files(
+     'family/gm168sec/gm168sec.c',
+     'family/gm168sec/open.c',
+     'family/gm168sec/tls.c',
++    'family/htsec/gtls.c',
++    'family/htsec/htsec.c',
++    'family/htsec/open.c',
+     'device/enroll.c',
+     'device/health.c',
+     'milan/enrollment/propagation.c',
+diff --git a/libfprint/fprint-list-udev-hwdb.c b/libfprint/fprint-list-udev-hwdb.c
+index 4d8171d..95f8d0b 100644
+--- a/libfprint/fprint-list-udev-hwdb.c
++++ b/libfprint/fprint-list-udev-hwdb.c
+@@ -136,7 +136,6 @@ static const FpIdEntry allowlist_id_table[] = {
+   { .vid = 0x27c6, .pid = 0x5385 },
+   { .vid = 0x27c6, .pid = 0x538c },
+   { .vid = 0x27c6, .pid = 0x538d },
+-  { .vid = 0x27c6, .pid = 0x5395 },
+   { .vid = 0x27c6, .pid = 0x5503 },
+   { .vid = 0x27c6, .pid = 0x550a },
+   { .vid = 0x27c6, .pid = 0x550c },

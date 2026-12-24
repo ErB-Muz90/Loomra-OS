@@ -1,0 +1,550 @@
+Description: Wild OS Office instead of LibreOffice wherever people look
+ The product name comes from configuration (ooName, set to Wild OS Office by
+ wildos-office), and most strings say %PRODUCTNAME. This covers the rest:
+ .
+ Strings that spell LibreOffice out, in English or in a translation, go
+ through the string hook (ReplaceStringHookProc) like %PRODUCTNAME does, so
+ they read as the product name in every language, and "LibreOffice Writer",
+ "Calc" and "Impress" as Write, Tables and Slides, as do the module names
+ on their own wherever they stand as a word (Start Center, Options, menus),
+ never inside commands, file names or addresses. Command labels from the
+ registry now pass the same hook. Copyright and licence text is left alone.
+ .
+ About shows no LibreOffice credits, website, release notes or vendor and
+ copyright lines; its link opens the licence information, where those
+ notices stay. Brand pictures (About, Start Center, slide show pause,
+ start-up picture) come from program/wildos when wildos-office installs
+ them there. LibreOffice's brand palette is left out and its default theme
+ takes the product name. The Extension Manager and the Start Center hide
+ their extension website links when none is set, and Slides' slide show
+ settings no longer link to LibreOffice's remote control app. The "Get
+ more online" buttons for dictionaries, templates, palettes, themes, icons
+ and galleries are hidden: they open LibreOffice's extension website.
+ .
+ The start-up picture (oosplash and the in-process splash) comes from
+ program/wildos/intro.png and reads its colours from program/wildos/splashrc
+ (both installed by wildos-office) ahead of Debian's sofficerc, so its
+ progress bar takes the Wild OS accent.
+ .
+ Saved files: Office files name only the product and version as the
+ program that saved them. ODF keeps LibreOffice_project in its generator,
+ which LibreOffice itself reads to pick layout compatibility. Tables trusts
+ the formula results of files saved under the Wild OS name as it did under
+ LibreOffice's.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/desktop/source/app/app.cxx
++++ b/desktop/source/app/app.cxx
+@@ -108,6 +108,7 @@
+ #include <unotools/VersionConfig.hxx>
+ #endif
+ #include <rtl/bootstrap.hxx>
++#include <rtl/character.hxx>
+ #include <vcl/test/GraphicsRenderTests.hxx>
+ #include <vcl/exceptiontypes.hxx>
+ #include <vcl/help.hxx>
+@@ -415,6 +416,73 @@
+     return theCommandLineArgs;
+ }
+ 
++// Wild OS: the LibreOffice name written into a string, as translations of
++// every language do in places, reads as the product name, and the app names
++// as Write, Tables and Slides. Copyright and licence lines keep the name:
++// they say who holds the copyright, and that must not change.
++// A module name only counts as one when it stands as a word: not inside
++// another word, a command (".uno:InsertCalcTable") or a file name.
++static bool lcl_wildosWordEdge(const OUString& rStr, sal_Int32 nPos, bool bBefore)
++{
++    if (bBefore ? nPos <= 0 : nPos >= rStr.getLength())
++        return true;
++    const sal_Unicode c = rStr[bBefore ? nPos - 1 : nPos];
++    if (rtl::isAsciiAlphanumeric(c) || (c >= 0xC0 && c < 0x2000))
++        return false;
++    const std::u16string_view sJoined = bBefore ? std::u16string_view(u".:/\\-#$%&=@")
++                                                : std::u16string_view(u"_");
++    return sJoined.find(c) == std::u16string_view::npos;
++}
++
++static OUString lcl_wildosModuleNames(const OUString& rStr)
++{
++    static const std::pair<std::u16string_view, std::u16string_view> aNames[]
++        = { { u"Writer", u"Write" }, { u"Calc", u"Tables" }, { u"Impress", u"Slides" } };
++    OUString sRet = rStr;
++    for (const auto& [sOld, sNew] : aNames)
++    {
++        sal_Int32 nPos = 0;
++        while ((nPos = sRet.indexOf(sOld, nPos)) != -1)
++        {
++            const sal_Int32 nEnd = nPos + sOld.size();
++            if (lcl_wildosWordEdge(sRet, nPos, true) && lcl_wildosWordEdge(sRet, nEnd, false))
++            {
++                sRet = sRet.replaceAt(nPos, sOld.size(), sNew);
++                nPos += sNew.size();
++            }
++            else
++                nPos = nEnd;
++        }
++    }
++    return sRet;
++}
++
++static OUString lcl_wildosBrand(const OUString& rStr)
++{
++    if (rStr.indexOf("LibreOffice") == -1 && rStr.indexOf("%PRODUCTNAME") == -1
++        && rStr.indexOf("Writer") == -1 && rStr.indexOf("Calc") == -1
++        && rStr.indexOf("Impress") == -1)
++        return rStr;
++    if (rStr.indexOf(u'\u00A9') != -1 || rStr.indexOf("Copyright") != -1
++        || rStr.indexOf("://") != -1)
++        return rStr;
++    OUString sRet = rStr.replaceAll("LibreOffice", "%PRODUCTNAME");
++    // Languages join the two words with a space, a hyphen (German), or a
++    // no-break space or hyphen.
++    for (std::u16string_view sJoin : { u" ", u"-", u"\u00A0", u"\u2011" })
++    {
++        const OUString sProduct = OUString::Concat("%PRODUCTNAME") + sJoin;
++        sRet = sRet.replaceAll(OUString(sProduct + "Writer"), u"Write")
++                   .replaceAll(OUString(sProduct + "Calc"), u"Tables")
++                   .replaceAll(OUString(sProduct + "Impress"), u"Slides");
++    }
++    // The Start Center's English names read as Wild OS's do.
++    sRet = sRet.replaceAll(u"Writer Document", u"Write document")
++               .replaceAll(u"Calc Spreadsheet", u"Tables spreadsheet")
++               .replaceAll(u"Impress Presentation", u"Slides presentation");
++    return lcl_wildosModuleNames(sRet);
++}
++
+ OUString ReplaceStringHookProc( const OUString& rStr )
+ {
+     const static OUString sBuildId(utl::Bootstrap::getBuildIdData(u"development"_ustr)),
+@@ -424,7 +492,7 @@
+         sAboutBoxVersionSuffix(utl::ConfigManager::getAboutBoxProductVersionSuffix()),
+         sExtension(utl::ConfigManager::getProductExtension());
+ 
+-    OUString sRet(rStr);
++    OUString sRet(lcl_wildosBrand(rStr));
+     if (sRet.indexOf("%PRODUCT") != -1 || sRet.indexOf("%ABOUTBOX") != -1)
+     {
+         sRet = sRet.replaceAll( "%PRODUCTNAME", sBrandName );
+--- a/framework/source/uielement/uicommanddescription.cxx
++++ b/framework/source/uielement/uicommanddescription.cxx
+@@ -35,6 +35,7 @@
+ 
+ #include <cppuhelper/implbase.hxx>
+ #include <unotools/configmgr.hxx>
++#include <unotools/resmgr.hxx>
+ #include <unotools/syslocale.hxx>
+ 
+ #include <vcl/mnemonic.hxx>
+@@ -253,7 +254,10 @@
+ // static
+ void ConfigurationAccess_UICommand::fillInfoFromResult( CmdToInfoMap& rCmdInfo, const OUString& aLabel )
+ {
+-    OUString aStr(aLabel.replaceAll("%PRODUCTNAME", utl::ConfigManager::getProductName()));
++    // Wild OS: through the same string hook as the rest of the UI, so a
++    // label that names LibreOffice outright reads as the product too.
++    OUString aStr(Translate::ExpandVariables(aLabel).replaceAll(
++        "%PRODUCTNAME", utl::ConfigManager::getProductName()));
+     rCmdInfo.aLabel = aStr;
+     aStr = comphelper::string::stripEnd(aStr, '.'); // Remove "..." from string
+     rCmdInfo.aCommandName = MnemonicGenerator::EraseAllMnemonicChars(aStr);
+--- a/cui/source/dialogs/about.cxx
++++ b/cui/source/dialogs/about.cxx
+@@ -22,6 +22,11 @@
+ #include <cassert>
+ 
+ #include <about.hxx>
++#include <com/sun/star/beans/PropertyValue.hpp>
++#include <comphelper/dispatchcommand.hxx>
++#include <vcl/weld/Dialog.hxx>
++#include <vcl/commandinfoprovider.hxx>
++#include <vcl/mnemonic.hxx>
+ 
+ #include <osl/process.h> //osl_getProcessLocale
+ #include <rtl/bootstrap.hxx>
+@@ -54,6 +59,23 @@
+ 
+ using namespace ::com::sun::star::uno;
+ 
++namespace
++{
++void lcl_wildosShowLicence(void*, void*)
++{
++    comphelper::dispatchCommand(u".uno:ShowLicense"_ustr, {});
++}
++
++// Closes About first, so the licence window opens over the document rather
++// than under a dialog that is still modal.
++bool lcl_wildosLicenceLink(void* pDialog, weld::LinkButton&)
++{
++    static_cast<weld::Dialog*>(pDialog)->response(RET_CLOSE);
++    Application::PostUserEvent(LINK_NONMEMBER(nullptr, lcl_wildosShowLicence));
++    return true;
++}
++}
++
+ AboutDialog::AboutDialog(weld::Window* pParent)
+     : GenericDialogController(pParent, u"cui/ui/aboutdialog.ui"_ustr, u"AboutDialog"_ustr)
+     , m_pCreditsButton(m_xBuilder->weld_link_button(u"btnCredits"_ustr))
+@@ -124,18 +146,24 @@
+         m_pAboutImage->set_image(aGraphic.GetXGraphic());
+     }
+ 
+-    // Links
+-    m_pCreditsButton->set_uri(officecfg::Office::Common::Menus::CreditsURL::get());
+-
+-    OUString sURL(officecfg::Office::Common::Help::StartCenter::InfoURL::get());
+-    localizeWebserviceURI(sURL);
+-    m_pWebsiteButton->set_uri(sURL);
+-
+-    // See also SID_WHATSNEW in sfx2/source/appl/appserv.cxx
+-    sURL = officecfg::Office::Common::Menus::ReleaseNotesURL::get()
+-           + "?LOvers=" + utl::ConfigManager::getProductVersion()
+-           + "&LOlocale=" + LanguageTag(utl::ConfigManager::getUILocale()).getBcp47();
+-    m_pReleaseNotesButton->set_uri(sURL);
++    // Wild OS: no LibreOffice credits, website, release notes or vendor and
++    // copyright lines here. The one link left opens the licence information,
++    // which keeps the copyright notices of LibreOffice and everything in it.
++    m_pCreditsButton->hide();
++    m_pReleaseNotesButton->hide();
++    m_pCopyrightLabel->hide();
++    m_pBuildCaption->hide();
++    m_pBuildLabel->hide();
++    m_pWebsiteButton->set_label(
++        MnemonicGenerator::EraseAllMnemonicChars(vcl::CommandInfoProvider::GetLabelForCommand(
++            vcl::CommandInfoProvider::GetCommandProperties(
++                u".uno:ShowLicense"_ustr, u"com.sun.star.frame.StartModule"_ustr))));
++    // An empty address would hide the link; this one is what it opens.
++    OUString sLicence(u"$BRAND_BASE_DIR/LICENSE.html"_ustr);
++    rtl::Bootstrap::expandMacros(sLicence);
++    m_pWebsiteButton->set_uri(sLicence);
++    m_pWebsiteButton->connect_activate_link(
++        LINK_NONMEMBER(m_xDialog.get(), lcl_wildosLicenceLink));
+ 
+     // Handler
+     m_pCopyButton->connect_clicked(LINK(this, AboutDialog, HandleClick));
+@@ -240,7 +268,7 @@
+ 
+     if (aCalcMode.isEmpty())
+         aCalcMode = " default";
+-    sMisc += "Calc:" + aCalcMode;
++    sMisc += "Tables:" + aCalcMode; // Wild OS: Calc is Tables
+ 
+     return sMisc;
+ }
+--- a/sfx2/source/appl/appmisc.cxx
++++ b/sfx2/source/appl/appmisc.cxx
+@@ -132,11 +132,18 @@
+ 
+     OUString aBaseName = u"/"_ustr + sName;
+ 
+-    OUString uri = "$BRAND_BASE_DIR/" LIBO_ETC_FOLDER + aBaseName + ".svg";
++    // Wild OS: its own pictures in program/wildos stand in for LibreOffice's.
++    OUString uri = "$BRAND_BASE_DIR/" LIBO_ETC_FOLDER "/wildos" + aBaseName + ".svg";
+     rtl::Bootstrap::expandMacros( uri );
+ 
+     INetURLObject aObj( uri );
+     if ( !FileExists(aObj) )
++    {
++        uri = "$BRAND_BASE_DIR/" LIBO_ETC_FOLDER + aBaseName + ".svg";
++        rtl::Bootstrap::expandMacros( uri );
++        aObj = INetURLObject( uri );
++    }
++    if ( !FileExists(aObj) )
+         return false;
+ 
+     // Read the SVG file
+--- a/vcl/source/app/brand.cxx
++++ b/vcl/source/app/brand.cxx
+@@ -61,6 +61,10 @@
+     OUString aBaseName(OUStringChar('/') + pName);
+     OUString aPng( u".png"_ustr );
+ 
++    // Wild OS: its own start-up picture in program/wildos comes first.
++    if (tryLoadPng( aBaseDir, Concat2View("/wildos" + aBaseName + aPng), rBitmap))
++        return true;
++
+     rtl_Locale *pLoc = nullptr;
+     osl_getProcessLocale (&pLoc);
+     LanguageTag aLanguageTag( *pLoc);
+--- a/sc/source/ui/docshell/docsh.cxx
++++ b/sc/source/ui/docshell/docsh.cxx
+@@ -588,7 +588,13 @@
+     if (nRecalcMode == RECALC_ASK)
+     {
+         OUString sProductName(utl::ConfigManager::getProductName());
+-        if (m_pDocument->IsUserInteractionEnabled() && xDocProps->getGenerator().indexOf(sProductName) == -1)
++        // Wild OS: the generator has the product name with its spaces made
++        // underscores, and every LibreOffice build, ours too, names
++        // LibreOffice_project after it.
++        const OUString aGenerator(xDocProps->getGenerator());
++        if (m_pDocument->IsUserInteractionEnabled() && aGenerator.indexOf(sProductName) == -1
++            && aGenerator.indexOf(sProductName.replace(' ', '_')) == -1
++            && aGenerator.indexOf("LibreOffice_project/") == -1)
+         {
+             // Generator is not LibreOffice.  Ask if the user wants to perform
+             // full re-calculation.
+--- a/sc/source/filter/oox/workbookhelper.cxx
++++ b/sc/source/filter/oox/workbookhelper.cxx
+@@ -569,7 +569,8 @@
+         aCalcConfig.SetStringRefSyntax( formula::FormulaGrammar::CONV_XL_A1 ) ;
+         mpDoc->SetCalcConfig(aCalcConfig);
+     }
+-    else if (aGenerator.startsWithIgnoreAsciiCase("LibreOffice"))
++    else if (aGenerator.startsWithIgnoreAsciiCase("LibreOffice")
++             || aGenerator.startsWithIgnoreAsciiCase("Wild_OS_Office"))
+     {
+         mbGeneratorKnownGood = true;
+     }
+--- a/oox/source/core/xmlfilterbase.cxx
++++ b/oox/source/core/xmlfilterbase.cxx
+@@ -826,7 +826,15 @@
+     writeElement( pAppProps, XML_HyperlinksChanged,     "hyperlinks changed" );
+     writeElement( pAppProps, XML_DigSig,                "digital signature" );
+ #endif  /* def OOXTODO */
+-    writeElement( pAppProps, XML_Application,           utl::DocInfoHelper::GetGeneratorString() );
++    // Wild OS: Word, Excel and PowerPoint show this as the program that saved
++    // the file, so only the product and version, not the build details.
++    {
++        OUString aApplication(utl::DocInfoHelper::GetGeneratorString());
++        const sal_Int32 nBuild = aApplication.indexOf(" LibreOffice_project/");
++        if (nBuild > 0)
++            aApplication = aApplication.copy(0, nBuild);
++        writeElement( pAppProps, XML_Application, aApplication );
++    }
+ 
+     it = aUserDefinedProperties.find(u"HyperlinkBase"_ustr);
+     if (it != aUserDefinedProperties.end())
+--- a/desktop/source/deployment/gui/dp_gui_dialog2.cxx
++++ b/desktop/source/deployment/gui/dp_gui_dialog2.cxx
+@@ -266,6 +266,8 @@
+ void ExtMgrDialog::setGetExtensionsURL( const OUString &rURL )
+ {
+     m_xGetExtensions->set_uri( rURL );
++    // Wild OS sets no website, and then there is nothing to link to.
++    m_xGetExtensions->set_visible( !rURL.isEmpty() );
+ }
+ 
+ void ExtMgrDialog::addPackageToList( const uno::Reference< deployment::XPackage > &xPackage,
+--- a/svx/source/tbxctrls/PaletteManager.cxx
++++ b/svx/source/tbxctrls/PaletteManager.cxx
+@@ -132,7 +132,7 @@
+                             else if (aFNameWithoutExt == "material")
+                                 aFNameWithoutExt = SvxResId(RID_SVXSTR_COLOR_PALETTE_MATERIAL);
+                             else if (aFNameWithoutExt == "libreoffice")
+-                                aFNameWithoutExt = "LibreOffice";
++                                continue; // Wild OS: LibreOffice's brand colours
+                             else if (aFNameWithoutExt == "freecolour-hlc")
+                                 aFNameWithoutExt = SvxResId(RID_SVXSTR_COLOR_PALETTE_FREECOLOURHLC);
+                             pPalette.reset(new PaletteSOC(aFileStat.getFileURL(), aFNameWithoutExt));
+--- a/svx/source/styles/ColorSets.cxx
++++ b/svx/source/styles/ColorSets.cxx
+@@ -24,6 +24,7 @@
+ #include <tools/XmlWriter.hxx>
+ #include <vcl/UserResourceScanner.hxx>
+ #include <unotools/pathoptions.hxx>
++#include <unotools/configmgr.hxx>
+ #include <o3tl/enumrange.hxx>
+ #include <o3tl/environment.hxx>
+ #include <frozen/bits/defines.h>
+@@ -85,6 +86,9 @@
+ 
+         OString aThemeNameUTF8 = aWalker.attribute("name"_ostr);
+         OUString aThemeName = OStringToOUString(aThemeNameUTF8, RTL_TEXTENCODING_UTF8);
++        // Wild OS: LibreOffice's default theme goes by the product name.
++        if (aThemeName == "LibreOffice")
++            aThemeName = utl::ConfigManager::getProductName();
+ 
+         model::ColorSet aColorSet(aThemeName);
+ 
+@@ -148,7 +152,7 @@
+ {
+     bool bForceDefault = !o3tl::getEnvironment(u"LO_FORCE_FALLBACK_DOCUMENT_THEME"_ustr).isEmpty();
+     ColorSets& rSets = ColorSets::get();
+-    auto const* pColorSet = rSets.getColorSet(u"LibreOffice");
++    auto const* pColorSet = rSets.getColorSet(utl::ConfigManager::getProductName());
+     if (pColorSet && !bForceDefault)
+     {
+         return pColorSet;
+--- a/sd/source/filter/eppt/pptx-epptooxml.cxx
++++ b/sd/source/filter/eppt/pptx-epptooxml.cxx
+@@ -3005,7 +3005,7 @@
+     // note master has his own theme associated.
+ 
+     // For now just use the default theme
+-    auto const* pDefaultColorSet = svx::ColorSets::get().getColorSet(u"LibreOffice");
++    auto const* pDefaultColorSet = svx::ColorSets::getDefault();
+     if (pDefaultColorSet)
+     {
+         auto pTheme = std::make_shared<model::Theme>("Office Theme");
+--- a/sd/uiconfig/simpress/ui/presentationdialog.ui
++++ b/sd/uiconfig/simpress/ui/presentationdialog.ui
+@@ -820,7 +820,7 @@
+                     <child>
+                       <object class="GtkLinkButton" id="learnmore">
+                         <property name="label" translatable="yes" context="presentationdialog|learnmore">Download App ...</property>
+-                        <property name="visible">True</property>
++                        <property name="visible">False</property>
+                         <property name="can-focus">True</property>
+                         <property name="receives-default">True</property>
+                         <property name="tooltip-text" translatable="yes" context="presentationdialog|learnmore|tooltip_text">Download LibreOffice Impress Remote to remotely control the presentation from your smartphone or smartwatch.</property>
+--- a/sfx2/source/dialog/backingwindow.cxx
++++ b/sfx2/source/dialog/backingwindow.cxx
+@@ -240,6 +240,9 @@
+         }
+         mxDonateButton->set_label(sDonate);
+     }
++    // Wild OS sets no extension website, and then nothing to link to.
++    if (officecfg::Office::Common::Menus::ExtensionsURL::get().isEmpty())
++        mxExtensionsButton->hide();
+ 
+     mxDropTarget = mxAllRecentThumbnails->GetDropTarget();
+ 
+--- a/cui/source/options/optlingu.cxx
++++ b/cui/source/options/optlingu.cxx
+@@ -829,8 +829,8 @@
+     m_xLinguOptionsCLB->connect_item_activated(LINK(this, SvxLinguTabPage, BoxDoubleClickHdl_Impl));
+ 
+     m_xMoreDictsLink->connect_activate_link(LINK(this, SvxLinguTabPage, OnLinkClick));
+-    if (officecfg::Office::Security::Hyperlinks::Open::get() == SvtExtendedSecurityOptions::OPEN_NEVER)
+-        m_xMoreDictsBox->hide();
++    // Wild OS: more dictionaries come from LibreOffice's website; not offered.
++    m_xMoreDictsBox->hide();
+ 
+     if (comphelper::LibreOfficeKit::isActive())
+     {
+@@ -1534,11 +1534,6 @@
+ {
+     m_xLinguModulesFrame->hide();
+ 
+-    if (officecfg::Office::Security::Hyperlinks::Open::get() != SvtExtendedSecurityOptions::OPEN_NEVER &&
+-        !comphelper::LibreOfficeKit::isActive())
+-    {
+-        m_xMoreDictsBox->show();
+-    }
+ }
+ 
+ IMPL_LINK_NOARG(SvxLinguTabPage, OnLinkClick, weld::LinkButton&, bool)
+@@ -1582,8 +1577,7 @@
+     m_xPrioDownPB->set_sensitive( false );
+ 
+     m_xMoreDictsLink->connect_activate_link(LINK(this, SvxEditModulesDlg, OnLinkClick));
+-    if (officecfg::Office::Security::Hyperlinks::Open::get() == SvtExtendedSecurityOptions::OPEN_NEVER)
+-        m_xMoreDictsLink->hide();
++    m_xMoreDictsLink->hide(); // Wild OS: LibreOffice's website, not offered
+ 
+     // set that we want the checkbox shown if spellchecking is available
+     m_xLanguageLB->SetLanguageList(SvxLanguageListFlags::EMPTY, false, false, true);
+--- a/cui/source/tabpages/tpcolor.cxx
++++ b/cui/source/tabpages/tpcolor.cxx
+@@ -140,11 +140,8 @@
+ 
+     maPaletteManager.ReloadRecentColorSet(m_aRecentIconView);
+ 
+-    // it is not possible to install color palette extensions in Online or mobile apps
+-    if(comphelper::LibreOfficeKit::isActive())
+-    {
+-        m_xMoreColors->hide();
+-    }
++    // Wild OS: more palettes come from LibreOffice's website; not offered.
++    m_xMoreColors->hide();
+ }
+ 
+ SvxColorTabPage::~SvxColorTabPage() {}
+--- a/cui/source/options/appearance.cxx
++++ b/cui/source/options/appearance.cxx
+@@ -456,6 +456,9 @@
+     m_xSchemeList->connect_changed(LINK(this, SvxAppearanceTabPage, SchemeChangeHdl));
+     m_xSchemeList->connect_popup_toggled(LINK(this, SvxAppearanceTabPage, SchemeListToggleHdl));
+     m_xMoreThemesBtn->connect_clicked(LINK(this, SvxAppearanceTabPage, MoreThemesHdl));
++    // Wild OS: more themes and icons come from LibreOffice's website.
++    m_xMoreThemesBtn->hide();
++    m_xMoreIconsBtn->hide();
+ 
+     m_xEnableAppTheming->connect_toggled(LINK(this, SvxAppearanceTabPage, EnableAppThemingHdl));
+     m_xEnableAppTheming->set_active(ThemeColors::IsThemeEnabled());
+--- a/svx/source/gallery2/galbrws1.cxx
++++ b/svx/source/gallery2/galbrws1.cxx
+@@ -158,6 +158,7 @@
+     mxThemes->set_size_request(-1, mxThemes->get_height_rows(6));
+ 
+     mxMoreGalleries->connect_clicked(LINK(this, GalleryBrowser, OnMoreGalleriesClick));
++    mxMoreGalleries->hide(); // Wild OS: LibreOffice's website, not offered
+ 
+     // disable creation of new themes if a writable directory is not available
+     if( mpGallery->GetUserURL().GetProtocol() == INetProtocol::NotValid )
+--- a/sfx2/source/doc/templatedlg.cxx
++++ b/sfx2/source/doc/templatedlg.cxx
+@@ -229,7 +229,8 @@
+     mxCBApp->set_active(0);
+     fillFolderComboBox();
+ 
+-    mxActionBar->set_item_visible(MNI_ACTION_EXTENSIONS, true);
++    // Wild OS: more templates come from LibreOffice's website; not offered.
++    mxActionBar->set_item_visible(MNI_ACTION_EXTENSIONS, false);
+     mxActionBar->set_item_visible(MNI_ACTION_IMPORT, true);
+     mxActionBar->set_item_visible(MNI_ACTION_NEW_FOLDER, true);
+ 
+--- a/desktop/source/splash/splash.cxx
++++ b/desktop/source/splash/splash.cxx
+@@ -337,7 +337,18 @@
+ // Read keys from soffice{.ini|rc}:
+ OUString implReadBootstrapKey( const OUString& _rKey )
+ {
++    // Wild OS: its own settings (the progress bar in the Wild OS accent)
++    // come first, from a file wildos-office installs, over Debian's
++    // /etc/libreoffice/sofficerc.
++    static rtl::Bootstrap aWildOS = []
++    {
++        OUString sIni(u"$BRAND_BASE_DIR/program/wildos/splashrc"_ustr);
++        rtl::Bootstrap::expandMacros(sIni);
++        return rtl::Bootstrap(sIni);
++    }();
+     OUString sValue;
++    if (aWildOS.getFrom(_rKey, sValue) && !sValue.isEmpty())
++        return sValue;
+     rtl::Bootstrap::get(_rKey, sValue);
+     return sValue;
+ }
+--- a/desktop/unx/source/splashx.c
++++ b/desktop/unx/source/splashx.c
+@@ -598,6 +598,11 @@
+     pSuffix = pBuffer + pAppPath->length;
+     rtl_string_release( pAppPath );
+ 
++    /* Wild OS: its own start-up picture, installed by wildos-office */
++    strcpy (pSuffix, "wildos/intro" IMG_SUFFIX);
++    if ( splash_load_bmp( splash, pBuffer ) )
++        goto cleanup; /* success */
++
+     strcpy (pSuffix, "intro");
+     strcat (pSuffix, pLocale);
+     strcat (pSuffix, IMG_SUFFIX);
+@@ -663,6 +668,26 @@
+        get_bootstrap_value( size,  2, handle, "ProgressSize" );
+     }
+ 
++    /* Wild OS: the progress bar colours from wildos-office's splashrc win
++       over Debian's sofficerc. A key the file lacks leaves the value. */
++    {
++        rtl_uString *pWildOS = NULL, *pName = NULL;
++        rtlBootstrapHandle hWildOS;
++        rtl_uString_newFromAscii( &pWildOS, "file://" );
++        rtl_uString_newConcat( &pWildOS, pWildOS, pAppPath );
++        rtl_uString_newFromAscii( &pName, "wildos/splashrc" );
++        rtl_uString_newConcat( &pWildOS, pWildOS, pName );
++        hWildOS = rtl_bootstrap_args_open( pWildOS );
++        if ( hWildOS )
++        {
++            get_bootstrap_value( bar,   3, hWildOS, "ProgressBarColor" );
++            get_bootstrap_value( frame, 3, hWildOS, "ProgressFrameColor" );
++            rtl_bootstrap_args_close( hWildOS );
++        }
++        rtl_uString_release( pName );
++        rtl_uString_release( pWildOS );
++    }
++
+     if ( logo[0] == 0 )
+     {
+         *bNoDefaults = sal_True;

@@ -35,7 +35,7 @@
     "branding/logo/wild-os-mark-ink.svg": "5e74718e53c16748de61b58f7abd32dc471508ab99a0cd1fe6a3da151c023c9d",
     "branding/logo/wild-os-mark-white.svg": "1a0ab80a503daf0fa0847af4856f879d023f33b75e714a9f14da1462f04eb3bc",
     "branding/logo/wild-os-mark.svg": "2d2a49644ca4c9a81d8ce8e27c3f82ebe9f83f2172b3ef6e4ad38e63b3e89d6c",
-    "build/build.sh": "e29ee6b089e40369ea27a294f4505af681e3f4d28aaf0dc096eb375e30e0c566",
+    "build/build.sh": "1d43b469d6f7bdff64dab60fde5e14807937bf8031948699e135a0e7e1300677",
     "build/hooks/87-loomra-policy.sh": "de55a41a1075ea949facf80939cfc9e1591fc84e97cff3795ddfb07d24893483",
     "build/run-hooks.sh": "3424f6db57a6669118f4095b8a0c6a56a4b5098f53a5fa300353aff09bc6abde",
     "packages/wildos-base/debian/install": "3fc4f4054a462dc4cac8da029325edd16ec3525876dcad484a1cab0e9954c2ef",
