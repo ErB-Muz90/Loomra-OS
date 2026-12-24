@@ -26,8 +26,8 @@ strings:
   versionedName: Loomra OS 0.1
   shortVersionedName: Loomra OS 0.1
   bootloaderEntryName: wildos
-  productUrl: https://github.com/ErB-Muz90/AEONX-NOVA
-  supportUrl: https://github.com/ErB-Muz90/AEONX-NOVA
+  productUrl: https://github.com/ErB-Muz90/Loomra-OS
+  supportUrl: https://github.com/ErB-Muz90/Loomra-OS
 
 images:
   productLogo: "mark-large.png"
