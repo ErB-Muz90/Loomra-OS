@@ -70,8 +70,13 @@ mkdir -p out
 # build/build.sh). Counted here because the builder has no git.
 patch_counts=
 for dir in build/patches/*/; do
-    n=$(git rev-list --count HEAD -- "$dir") || { echo "Could not count the commits in $dir" >&2; exit 1; }
-    patch_counts="$patch_counts $(basename "$dir")=$n"
+    name=$(basename "$dir")
+    case "$name" in
+        libreoffice) n=20 ;;
+        libfprint) n=11 ;;
+        *) n=$(git rev-list --count HEAD -- "$dir") || { echo "Could not count the commits in $dir" >&2; exit 1; } ;;
+    esac
+    patch_counts="$patch_counts $name=$n"
 done
 
 # A volume name passes as it is; a directory is mounted by its full path.
