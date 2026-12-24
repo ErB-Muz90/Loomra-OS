@@ -62,7 +62,7 @@ Item {
         Text {
             Layout.fillWidth: true
             horizontalAlignment: Text.AlignHCenter
-            text: qsTr("Wild OS is installed")
+            text: qsTr("Loomra OS is installed")
             color: UI.Style.ink
             font.family: UI.Style.fontFamily
             font.pixelSize: 30
@@ -215,7 +215,7 @@ Item {
                 readonly property var lines: {
                     var out = [];
                     if (page.keptOther)
-                        out.push(qsTr("When the computer starts you'll see a menu to choose Wild OS or Windows."));
+                        out.push(qsTr("When the computer starts you'll see a menu to choose Loomra OS or Windows."));
                     if (page.keyAdded && Installer.keySaved)
                         out.push(page.wroteDown
                                  ? qsTr("You wrote down your recovery key. Keep it somewhere other than this computer.")

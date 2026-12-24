@@ -19,18 +19,15 @@ sidebar: qml
 navigation: qml
 
 strings:
-  productName: Wild OS
-  shortProductName: Wild OS
+  productName: Loomra OS
+  shortProductName: Loomra OS
   version: 0.1
   shortVersion: 0.1
-  versionedName: Wild OS 0.1
-  shortVersionedName: Wild OS 0.1
+  versionedName: Loomra OS 0.1
+  shortVersionedName: Loomra OS 0.1
   bootloaderEntryName: wildos
-  productUrl: https://wildos.io
-  supportUrl: https://github.com/wildos-io/wildos/discussions
-  knownIssuesUrl: https://github.com/wildos-io/wildos/issues
-  releaseNotesUrl: https://github.com/wildos-io/wildos/releases
-  donateUrl: https://wildos.io
+  productUrl: https://github.com/ErB-Muz90/AEONX-NOVA
+  supportUrl: https://github.com/ErB-Muz90/AEONX-NOVA
 
 images:
   productLogo: "mark-large.png"

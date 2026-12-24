@@ -72,7 +72,7 @@ WPage {
                                                             : qsTr("Alongside the other system on %1").arg(diskText), step: diskStep });
             out.push({ label: windows ? qsTr("Windows") : qsTr("Other system"),
                        value: qsTr("Shrinks to %1. Its files and programs stay exactly as they are.").arg(gb(plan.otherSize || 0)), step: diskStep });
-            out.push({ label: qsTr("Wild OS"), value: wild, step: diskStep });
+            out.push({ label: qsTr("Loomra OS"), value: wild, step: diskStep });
             out.push({ label: qsTr("Will erase"), value: "<b>" + qsTr("Nothing") + "</b>", step: diskStep });
         } else if (mode === "erase") {
             out.push({ label: qsTr("Where"), value: windows ? qsTr("In place of Windows on %1").arg(diskText)
@@ -80,11 +80,11 @@ WPage {
             if (other !== "")
                 out.push({ label: windows ? qsTr("Windows") : qsTr("Other system"),
                            value: qsTr("Erased, with all its files and programs."), step: diskStep });
-            out.push({ label: qsTr("Wild OS"), value: wild, step: diskStep });
+            out.push({ label: qsTr("Loomra OS"), value: wild, step: diskStep });
             out.push({ label: qsTr("Will erase"), value: "<b>" + qsTr("Everything on this disk") + "</b>", step: diskStep });
         } else {
             out.push({ label: qsTr("Where"), value: qsTr("Partitions you set up on %1").arg(diskText), step: diskStep });
-            out.push({ label: qsTr("Wild OS"), value: wild, step: diskStep });
+            out.push({ label: qsTr("Loomra OS"), value: wild, step: diskStep });
             var erase = plan.erase || [];
             out.push({ label: qsTr("Will erase"), value: "<b>" + (erase.length ? erase.join(", ") : qsTr("Nothing")) + "</b>", step: diskStep });
         }
@@ -133,7 +133,7 @@ WPage {
                     anchors.left: parent.left
                     anchors.leftMargin: 10
                     anchors.verticalCenter: parent.verticalCenter
-                    text: qsTr("Wild OS %1").arg(page.gb(page.plan.wildosSize || 0)) + (page.encrypted ? qsTr(", encrypted") : "")
+                    text: qsTr("Loomra OS %1").arg(page.gb(page.plan.wildosSize || 0)) + (page.encrypted ? qsTr(", encrypted") : "")
                     color: UI.Style.textOnAccent
                     font.family: UI.Style.fontFamily
                     font.letterSpacing: UI.Style.tracking(12)

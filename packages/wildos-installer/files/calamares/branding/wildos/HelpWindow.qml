@@ -26,11 +26,11 @@ Window {
             title: qsTr("Help with installing"),
             intro: qsTr("Installing takes about 10 minutes. Nothing on your disk changes until you press Install on the last step, so you can look around first."),
             sections: [
-                { t: qsTr("Before we start"), b: qsTr("Checks this computer. Amber cards are Windows settings to change in Windows before Wild OS can sit beside it. Replacing Windows needs none of them.") },
+                { t: qsTr("Before we start"), b: qsTr("Checks this computer. Amber cards are Windows settings to change in Windows before Loomra OS can sit beside it. Replacing Windows needs none of them.") },
                 { t: qsTr("Keyboard"), b: qsTr("Pick the layout printed on your keys and try it in the box. It matters for the disk password, which you type before anything else loads.") },
                 { t: qsTr("Where to install"), b: qsTr("Keep Windows and share the disk, replace it, or set up partitions yourself.") },
                 { t: qsTr("Encryption"), b: qsTr("Your disk password locks everything when the computer is off. The recovery key is a spare way in, in case you forget the password.") },
-                { t: qsTr("Afterwards"), b: qsTr("When the computer restarts, Wild OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.") }
+                { t: qsTr("Afterwards"), b: qsTr("When the computer restarts, Loomra OS asks for your name and account, Wi-Fi and where you are, and can bring your files across from Windows.") }
             ],
             steps: []
         },
@@ -38,15 +38,15 @@ Window {
             title: qsTr("Which one is right for me?"),
             intro: "",
             sections: [
-                { t: qsTr("Install alongside Windows"), b: qsTr("Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Wild OS comes from Windows' free space.") },
-                { t: qsTr("Replace Windows"), b: qsTr("Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Wild OS gets the whole disk.") },
+                { t: qsTr("Install alongside Windows"), b: qsTr("Best if you still need Windows now and then. Both stay on the disk, and each time you switch on you pick which one starts. Windows keeps its files, and the space you give Loomra OS comes from Windows' free space.") },
+                { t: qsTr("Replace Windows"), b: qsTr("Best if you are done with Windows. Everything on the disk is erased, so copy your files to a USB drive or online storage first. Loomra OS gets the whole disk.") },
                 { t: qsTr("Something else"), b: qsTr("For people who know partitions: decide what each part of the disk is for, its size and whether it is encrypted.") }
             ],
             steps: []
         },
         "bitlocker": {
             title: qsTr("Pausing BitLocker in Windows"),
-            intro: qsTr("BitLocker is Windows' own drive encryption. While it is on, nothing outside Windows can safely make the Windows drive smaller, which is how Wild OS makes room. Suspending it lasts until Windows next restarts, then Windows turns it back on by itself."),
+            intro: qsTr("BitLocker is Windows' own drive encryption. While it is on, nothing outside Windows can safely make the Windows drive smaller, which is how Loomra OS makes room. Suspending it lasts until Windows next restarts, then Windows turns it back on by itself."),
             sections: [
                 { t: qsTr("Before you start"), b: qsTr("Make sure you know your Microsoft account password or have your BitLocker recovery key. Windows may ask for it.") }
             ],
@@ -81,7 +81,7 @@ Window {
         },
         "space": {
             title: qsTr("Making room in Windows"),
-            intro: qsTr("Wild OS needs 40 GB, taken from the free space on the Windows drive. Windows keeps what it already uses."),
+            intro: qsTr("Loomra OS needs 40 GB, taken from the free space on the Windows drive. Windows keeps what it already uses."),
             sections: [],
             steps: [
                 qsTr("Start Windows and open Settings, then System, then Storage."),
@@ -91,7 +91,7 @@ Window {
         },
         "encryption": {
             title: qsTr("About the disk password"),
-            intro: qsTr("Wild OS encrypts its part of the disk. Without the disk password or the recovery key, what is on it is unreadable, even to someone who takes the disk out."),
+            intro: qsTr("Loomra OS encrypts its part of the disk. Without the disk password or the recovery key, what is on it is unreadable, even to someone who takes the disk out."),
             sections: [
                 { t: qsTr("The recovery key"), b: qsTr("A second way to unlock the disk. Save it to a USB stick or write it down at the end of the install, and keep it away from this computer.") },
                 { t: qsTr("Not encrypting"), b: qsTr("Starts a little faster, but anyone who has your computer can read your files.") }

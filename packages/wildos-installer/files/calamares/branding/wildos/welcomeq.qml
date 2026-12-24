@@ -38,13 +38,13 @@ WPage {
         if (Installer.checking && Installer.checks.length === 0)
             return qsTr("Checking this computer.");
         if (windowsWarnings === 1)
-            return qsTr("We checked this computer. One thing in Windows needs changing before Wild OS can safely sit alongside it.");
+            return qsTr("We checked this computer. One thing in Windows needs changing before Loomra OS can safely sit alongside it.");
         if (windowsWarnings > 1)
-            return qsTr("We checked this computer. %1 things in Windows need changing before Wild OS can safely sit alongside it.")
+            return qsTr("We checked this computer. %1 things in Windows need changing before Loomra OS can safely sit alongside it.")
                 .arg(windowsWarnings === 2 ? qsTr("Two") : qsTr("Three"));
         if (warnings.length > 0)
             return qsTr("We checked this computer. One thing needs your attention.");
-        return qsTr("We checked this computer. Everything is ready for Wild OS.");
+        return qsTr("We checked this computer. Everything is ready for Loomra OS.");
     }
     gap: 14
     topInset: -4
@@ -121,7 +121,7 @@ WPage {
             spacing: 4
             Text {
                 Layout.fillWidth: true
-                text: qsTr("Wild OS cannot be installed on this computer")
+                text: qsTr("Loomra OS cannot be installed on this computer")
                 color: UI.Style.ink
                 font.family: UI.Style.fontFamily
                 font.letterSpacing: UI.Style.tracking(14)

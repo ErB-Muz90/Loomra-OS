@@ -345,7 +345,7 @@ Window {
                     Text {
                         Layout.fillWidth: true
                         text: win.saveProblem !== "" ? win.saveProblem
-                              : qsTr("Sections 15 and 16 cover warranty and liability. A copy is installed with Wild OS.")
+                              : qsTr("Sections 15 and 16 cover warranty and liability. A copy is installed with Loomra OS.")
                         elide: Text.ElideRight
                         color: win.saveProblem !== "" ? win.amber : UI.Style.inkMuted
                         font.family: UI.Style.fontFamily

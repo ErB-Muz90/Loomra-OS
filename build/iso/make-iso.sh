@@ -31,7 +31,7 @@ mok=$work/debs/usr/lib/shim/mmx64.efi.signed
 grub=$work/debs/usr/lib/grub/x86_64-efi-signed/gcdx64.efi.signed
 
 mkdir -p "$tree/.disk"
-echo "Wild OS live" > "$tree/.disk/info"
+echo "Loomra OS live" > "$tree/.disk/info"
 
 # The EFI system partition image the firmware boots from.
 efi_dir=$tree/boot/grub
@@ -86,7 +86,7 @@ fi
 # stick booted by UEFI starts GRUB from the appended EFI partition, GRUB
 # finds no file system with /.disk/info, and stops at "file /boot/ not
 # found". A CD, and BIOS from a stick, worked either way.
-xorriso -as mkisofs -o "$out" -V "$volid" -iso-level 3 -r -J \
+xorriso -as mkisofs -o "$out" -V "$volid" -publisher "Loomra OS Project" -appid "Loomra OS" -iso-level 3 -r -J \
     -partition_offset 16 \
     -b boot/grub/i386-pc/eltorito.img -no-emul-boot -boot-load-size 4 -boot-info-table \
     --grub2-boot-info --grub2-mbr /usr/lib/grub/i386-pc/boot_hybrid.img \

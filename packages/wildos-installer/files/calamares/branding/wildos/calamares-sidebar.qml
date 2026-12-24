@@ -68,7 +68,7 @@ Rectangle {
                 mipmap: true
             }
             Text {
-                text: qsTr("Install Wild OS")
+                text: qsTr("Install Loomra OS")
                 color: "#eef1f8"
                 font.family: "Albert Sans"
                 font.pixelSize: 17

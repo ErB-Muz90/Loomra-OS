@@ -1,6 +1,6 @@
 [Plymouth Theme]
-Name=Wild OS
-Description=Wild OS boot screen with disk unlock
+Name=Loomra OS
+Description=Loomra OS boot screen with disk unlock
 ModuleName=script
 
 [script]

@@ -149,7 +149,7 @@ Item {
 
             Text {
                 Layout.fillWidth: true
-                text: qsTr("Installing Wild OS")
+                text: qsTr("Installing Loomra OS")
                 color: UI.Style.ink
                 font.family: UI.Style.fontFamily
                 font.pixelSize: 28
@@ -325,7 +325,7 @@ Item {
                         },
                         {
                             title: qsTr("Runs Windows apps"),
-                            body: qsTr("Double-click a Windows installer and Wild OS builds a sandbox for it."),
+                            body: qsTr("Double-click a Windows installer and Loomra OS builds a sandbox for it."),
                             icon: "M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M3 9h18"
                         },
                         show.keptWindows ? {

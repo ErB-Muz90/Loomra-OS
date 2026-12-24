@@ -33,7 +33,7 @@ WPage {
     readonly property bool ready: dontEncrypt || (longEnough && matching)
 
     title: qsTr("Protect your files")
-    subtitle: qsTr("Wild OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.")
+    subtitle: qsTr("Loomra OS encrypts the whole of its disk space. You will type this password each time the computer starts, before anything else loads.")
     gap: 18
 
     function store() {
