@@ -22,7 +22,7 @@ Item {
         ShapePath {
             strokeColor: "transparent"
             fillColor: mark.colour
-            PathSvg { path: "M37 17 L50.34 40 L64.75 64.84 L79.16 40 L92.5 17 L105.84 40 L134.26 89 L120.76 112.28 L92.5 63.55 L64.91 111.12 L23.66 40Z" }
+            PathSvg { path: "M54 17 L92 17 L69 76 L100 76 L108 67 L145 67 L125 105 L115 112 L41 112 L26 102 L24 92Z" }
         }
 
         ShapePath {
