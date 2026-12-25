@@ -28,7 +28,7 @@ FaceBase {
     readonly property color markColour: themed ? FaceMath.mix(low, Qt.rgba(1, 1, 1, 1), 0.55) : "#b9c6ff"
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: RadialGradient {

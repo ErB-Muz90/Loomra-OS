@@ -26,7 +26,7 @@ T.AbstractButton {
         Shape {
             anchors.fill: parent
             visible: !custom.chosen
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
             scale: custom.hovered ? 1.06 : 1
             Behavior on scale {
                 NumberAnimation { duration: UI.Style.hoverDuration }

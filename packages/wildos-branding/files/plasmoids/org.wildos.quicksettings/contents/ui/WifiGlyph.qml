@@ -18,7 +18,7 @@ Item {
     Shape {
         width: 24
         height: 24
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         transform: Scale { xScale: glyph.width / 24; yScale: glyph.height / 24 }
 
         ShapePath {

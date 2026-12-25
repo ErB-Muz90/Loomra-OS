@@ -36,7 +36,7 @@ FaceBase {
                 width: 640
                 height: 640
                 rotation: index * 360 / ring.count
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
 
                 ShapePath {
                     strokeColor: Qt.rgba(ring.colour.r, ring.colour.g, ring.colour.b, 0.22)
@@ -66,7 +66,7 @@ FaceBase {
     }
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: RadialGradient {

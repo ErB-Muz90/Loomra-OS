@@ -37,7 +37,7 @@ FaceBase {
                 rotation: 9 * index
                 scale: 0.1 + 2.4 * flight
                 opacity: Math.min(1, flight / 0.12)
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
 
                 ShapePath {
                     strokeColor: Qt.hsla(ring.hue, 1, 0.62, 0.3)
@@ -65,7 +65,7 @@ FaceBase {
     }
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: RadialGradient {

@@ -278,7 +278,7 @@ Item {
         id: cover
         anchors.fill: parent
         visible: handoff.f >= handoff.k.cover && zoomFactor < 120
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         readonly property real zoomFactor: 1 + 139 * handoff.bezier(
             (handoff.f - handoff.k.zoom[0]) / (handoff.k.zoom[1] - handoff.k.zoom[0]), 0.55, 0, 0.75, 0.2)

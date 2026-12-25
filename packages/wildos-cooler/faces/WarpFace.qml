@@ -58,7 +58,7 @@ FaceBase {
     // The board masks the streaks away towards the middle. Over a black
     // ground that is the same as black laid on top, fading out with distance.
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: RadialGradient {
@@ -84,7 +84,7 @@ FaceBase {
     }
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: Qt.rgba(1, 1, 1, 0.12)

@@ -118,7 +118,7 @@ Column {
 
                     Shape {
                         anchors.fill: parent
-                        preferredRendererType: Shape.CurveRenderer
+                        preferredRendererType: Shape.GeometryRenderer
 
                         ShapePath {
                             fillColor: "transparent"

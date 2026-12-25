@@ -92,7 +92,7 @@ Item {
             Shape {
                 anchors.fill: parent
                 visible: cover.status !== Image.Ready
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
                 layer.enabled: true
                 layer.samples: 4
 

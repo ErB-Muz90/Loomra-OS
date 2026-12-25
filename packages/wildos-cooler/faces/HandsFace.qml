@@ -49,7 +49,7 @@ FaceBase {
     Shape {
         width: 640
         height: 640
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         Hand { a: face.angle(face.hours / 12); length: 140; strokeWidth: 16 }
         Hand { a: face.angle(face.minutes / 60); length: 214; strokeWidth: 12 }

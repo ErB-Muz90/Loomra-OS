@@ -55,7 +55,7 @@ Item {
     Shape {
         anchors.fill: parent
         visible: graph.points.length > 1
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         // The area follows the line, then the rounded bottom corners of the
         // background, so it never pokes out of them.

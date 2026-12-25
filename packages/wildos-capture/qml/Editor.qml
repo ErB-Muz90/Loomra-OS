@@ -696,7 +696,7 @@ UI.AppWindow {
                                     id: strokeShape
                                     Shape {
                                         opacity: mark.modelData.kind === "highlighter" ? 0.4 : 1
-                                        preferredRendererType: Shape.CurveRenderer
+                                        preferredRendererType: Shape.GeometryRenderer
                                         ShapePath {
                                             strokeColor: mark.modelData.colour
                                             strokeWidth: mark.modelData.width
@@ -715,7 +715,7 @@ UI.AppWindow {
                                         readonly property var d: mark.modelData
                                         readonly property real angle: Math.atan2(d.to.y - d.from.y, d.to.x - d.from.x)
                                         readonly property real head: win.arrowHead(d)
-                                        preferredRendererType: Shape.CurveRenderer
+                                        preferredRendererType: Shape.GeometryRenderer
                                         ShapePath {
                                             strokeColor: arrow.d.colour
                                             strokeWidth: arrow.d.width

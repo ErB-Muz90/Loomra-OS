@@ -21,7 +21,7 @@ Item {
     Shape {
         width: glyph.viewWidth
         height: glyph.viewHeight
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         transform: Scale {
             xScale: glyph.width / glyph.viewWidth
             yScale: glyph.height / glyph.viewHeight

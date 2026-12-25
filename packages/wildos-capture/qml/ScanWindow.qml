@@ -805,7 +805,7 @@ UI.AppWindow {
 
                             Shape {
                                 anchors.fill: parent
-                                preferredRendererType: Shape.CurveRenderer
+                                preferredRendererType: Shape.GeometryRenderer
                                 ShapePath {
                                     strokeColor: addArea.containsMouse ? UI.Style.borderControl : UI.Style.borderField
                                     strokeWidth: 1.5

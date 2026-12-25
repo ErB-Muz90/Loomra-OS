@@ -318,7 +318,7 @@ Window {
 
             Shape {
                 anchors.fill: parent
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
                 ShapePath {
                     strokeColor: UI.Style.inkOnWallpaper
                     strokeWidth: 1.5

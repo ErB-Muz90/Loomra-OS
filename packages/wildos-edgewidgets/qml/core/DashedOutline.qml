@@ -10,7 +10,7 @@ Shape {
     property real strokeWidth: 1.5
     property color color: "white"
 
-    preferredRendererType: Shape.CurveRenderer
+    preferredRendererType: Shape.GeometryRenderer
 
     ShapePath {
         strokeColor: outline.color

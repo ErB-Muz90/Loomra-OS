@@ -80,7 +80,7 @@ EdgeWidget {
                 Shape {
                     anchors.fill: parent
                     visible: art.status !== Image.Ready
-                    preferredRendererType: Shape.CurveRenderer
+                    preferredRendererType: Shape.GeometryRenderer
 
                     ShapePath {
                         strokeWidth: -1

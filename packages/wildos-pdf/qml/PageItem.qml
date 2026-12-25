@@ -155,7 +155,7 @@ Item {
     Shape {
         anchors.fill: parent
         visible: page.inkPoints.length > 1
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: page.penInk
             strokeWidth: 2 * page.pointScale

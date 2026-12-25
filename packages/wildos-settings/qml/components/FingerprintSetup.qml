@@ -190,7 +190,7 @@ T.Popup {
 
                 Shape {
                     anchors.fill: parent
-                    preferredRendererType: Shape.CurveRenderer
+                    preferredRendererType: Shape.GeometryRenderer
 
                     ShapePath {
                         strokeColor: UI.Style.tone(0.08)
@@ -240,7 +240,7 @@ T.Popup {
                     Shape {
                         width: 48
                         height: 48
-                        preferredRendererType: Shape.CurveRenderer
+                        preferredRendererType: Shape.GeometryRenderer
                         transform: Scale {
                             xScale: print.unit
                             yScale: print.unit
@@ -266,7 +266,7 @@ T.Popup {
                             y: -print.clipTop
                             width: 48
                             height: 48
-                            preferredRendererType: Shape.CurveRenderer
+                            preferredRendererType: Shape.GeometryRenderer
                             transform: Scale {
                                 xScale: print.unit
                                 yScale: print.unit

@@ -23,7 +23,7 @@ Item {
 
     Shape {
         anchors.fill: parent
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: ring.trackColor
@@ -45,7 +45,7 @@ Item {
     Shape {
         anchors.fill: parent
         visible: ring.clamped > 0.001
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: ring.color

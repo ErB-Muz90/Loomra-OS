@@ -44,7 +44,7 @@ T.AbstractButton {
             Layout.preferredHeight: 22 * row.scale_
             scale: row.scale_ * 22 / 24
             transformOrigin: Item.TopLeft
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeColor: row.selected && row.badge.length > 0 ? "#8fb4ff" : "#ffffff"
@@ -108,7 +108,7 @@ T.AbstractButton {
             Layout.preferredHeight: 18
             scale: 18 / 24
             transformOrigin: Item.TopLeft
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeColor: Qt.rgba(1, 1, 1, 0.6)

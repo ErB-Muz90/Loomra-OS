@@ -14,7 +14,7 @@ Item {
     Shape {
         width: 150
         height: 150
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         transform: [
             Translate { x: -18; y: 10.5 },
             Scale { xScale: mark.size / 150; yScale: mark.size / 150 }

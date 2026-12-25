@@ -17,7 +17,7 @@ Item {
     Shape {
         width: 24
         height: 24
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         transform: Scale {
             xScale: icon.size / 24
             yScale: icon.size / 24

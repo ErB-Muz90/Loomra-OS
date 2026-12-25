@@ -47,7 +47,7 @@ Item {
         height: 12
         scale: 11 / 12
         opacity: button.windowActive || button.lit ? 1 : 0.55
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: button.isClose && (button.lit || button.down) ? "#ffffff" : Style.iconInk

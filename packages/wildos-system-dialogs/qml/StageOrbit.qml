@@ -17,7 +17,7 @@ Item {
     Shape {
         width: 24
         height: 24
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         transform: Scale {
             xScale: orbit.width / 24
             yScale: orbit.height / 24
@@ -39,7 +39,7 @@ Item {
         Shape {
             width: 24
             height: 24
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
             transform: Scale {
                 xScale: orbit.width / 24
                 yScale: orbit.height / 24

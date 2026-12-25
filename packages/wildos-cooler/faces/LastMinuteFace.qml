@@ -40,7 +40,7 @@ FaceBase {
             readonly property real lineY: 468 - 52 * index
 
             Shape {
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
                 ShapePath {
                     strokeColor: Qt.rgba(1, 1, 1, 0.10)
                     strokeWidth: 2

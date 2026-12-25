@@ -627,7 +627,7 @@ FocusScope {
             y: region.view.vertical ? 0 : (region.view.thickness - boxAcross) / 2
             width: region.view.vertical ? boxAcross : region.width
             height: region.view.vertical ? region.height : boxAcross
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeColor: Qt.rgba(region.view.accent.r, region.view.accent.g, region.view.accent.b, 0.75)

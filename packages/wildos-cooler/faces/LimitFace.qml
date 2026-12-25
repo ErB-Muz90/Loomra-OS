@@ -17,7 +17,7 @@ FaceBase {
     readonly property int litTicks: Math.min(46, Math.round(48 * FaceMath.heat(cpuTemp)))
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: RadialGradient {
@@ -48,7 +48,7 @@ FaceBase {
     }
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: "#ff5b5b"

@@ -53,7 +53,7 @@ Row {
 
             Shape {
                 anchors.fill: parent
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
 
                 ShapePath {
                     scale: Qt.size(stars.starSize / 24, stars.starSize / 24)

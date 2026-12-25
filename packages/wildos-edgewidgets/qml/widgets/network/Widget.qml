@@ -52,7 +52,7 @@ EdgeWidget {
         Shape {
             width: 24
             height: 24
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
             transform: Scale {
                 xScale: arrow.width / 24
                 yScale: arrow.height / 24

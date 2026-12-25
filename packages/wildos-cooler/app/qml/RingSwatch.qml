@@ -39,7 +39,7 @@ T.AbstractButton {
 
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
             ShapePath {
                 strokeColor: UI.Style.tone(0.25)
                 strokeWidth: 1

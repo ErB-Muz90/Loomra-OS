@@ -20,7 +20,7 @@ Item {
         y: 64 * 0.13
         width: 64 * 0.74
         height: 64 * 0.74
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         transform: [
             Translate { x: -18; y: 10.5 },
             Scale { xScale: 64 * 0.74 / 150; yScale: 64 * 0.74 / 150 }

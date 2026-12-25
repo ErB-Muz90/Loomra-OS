@@ -34,7 +34,7 @@ FaceBase {
     Shape {
         width: 640
         height: 640
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: RadialGradient {
@@ -50,7 +50,7 @@ FaceBase {
     Shape {
         x: FaceMath.phase(face.time, 11, 0) * 420
         opacity: 0.38
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: LinearGradient {
@@ -65,7 +65,7 @@ FaceBase {
 
     Shape {
         x: FaceMath.phase(face.time, 6, 0) * 300
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: LinearGradient {
@@ -108,7 +108,7 @@ FaceBase {
 
     Shape {
         opacity: 0.9
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillRule: ShapePath.OddEvenFill

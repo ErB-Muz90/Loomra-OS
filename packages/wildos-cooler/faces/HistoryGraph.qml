@@ -47,7 +47,7 @@ Item {
     visible: points.length > 1
 
     Shape {
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: LinearGradient {

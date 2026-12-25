@@ -32,7 +32,7 @@ FaceBase {
     Shape {
         width: 640
         height: 640
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: "transparent"
@@ -51,7 +51,7 @@ FaceBase {
         width: 640
         height: 640
         opacity: 0.4
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         LinearGradient {
             id: water
@@ -72,7 +72,7 @@ FaceBase {
     Shape {
         width: 640
         height: 640
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
         ShapePath {
             strokeColor: "transparent"
             fillGradient: LinearGradient {
@@ -98,7 +98,7 @@ FaceBase {
     Shape {
         width: 640
         height: 640
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: "transparent"

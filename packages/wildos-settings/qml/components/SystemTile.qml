@@ -35,7 +35,7 @@ Item {
 
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeWidth: -1
@@ -59,7 +59,7 @@ Item {
             Shape {
                 width: 150
                 height: 150
-                preferredRendererType: Shape.CurveRenderer
+                preferredRendererType: Shape.GeometryRenderer
                 transform: [
                     Translate { x: -18; y: 10.5 },
                     Scale { xScale: 25 / 150; yScale: 25 / 150 }
@@ -109,7 +109,7 @@ Item {
 
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeWidth: -1

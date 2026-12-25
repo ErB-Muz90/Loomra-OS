@@ -36,7 +36,7 @@ FaceBase {
             readonly property color glow: modelData[0]
             width: 640
             height: 640
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
             ShapePath {
                 strokeColor: "transparent"
                 fillGradient: RadialGradient {

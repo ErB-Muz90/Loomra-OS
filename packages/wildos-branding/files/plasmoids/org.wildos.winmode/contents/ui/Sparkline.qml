@@ -19,7 +19,7 @@ Item {
     Shape {
         anchors.fill: parent
         visible: spark.line.length > 1
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: "transparent"

@@ -60,7 +60,7 @@ FaceBase {
 
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
             ShapePath {
                 strokeColor: "#ffffff"
                 strokeWidth: 8

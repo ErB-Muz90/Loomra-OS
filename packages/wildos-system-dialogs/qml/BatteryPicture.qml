@@ -24,7 +24,7 @@ Rectangle {
 
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeColor: mark.tone

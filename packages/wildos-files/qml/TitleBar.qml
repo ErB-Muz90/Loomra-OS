@@ -127,7 +127,7 @@ Item {
     // and no part of the bar is filled twice.
     Shape {
         anchors.fill: parent
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             fillColor: Metrics.titleBar

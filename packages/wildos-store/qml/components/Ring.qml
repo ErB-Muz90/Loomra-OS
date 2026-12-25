@@ -71,7 +71,7 @@ Item {
 
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeColor: ring.mode === "dashed" ? "transparent" : ring.trackColor
@@ -118,7 +118,7 @@ Item {
     Shape {
         visible: ring.centre === "play"
         anchors.fill: parent
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: "transparent"

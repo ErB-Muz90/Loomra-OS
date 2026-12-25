@@ -117,7 +117,7 @@ Window {
         // circular gradient vertically.
         Shape {
             anchors.fill: parent
-            preferredRendererType: Shape.CurveRenderer
+            preferredRendererType: Shape.GeometryRenderer
 
             ShapePath {
                 strokeWidth: -1

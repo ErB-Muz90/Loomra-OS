@@ -17,7 +17,7 @@ Item {
         y: 10.5 * mark.size / 150
         scale: mark.size / 150
         transformOrigin: Item.TopLeft
-        preferredRendererType: Shape.CurveRenderer
+        preferredRendererType: Shape.GeometryRenderer
 
         ShapePath {
             strokeColor: "transparent"
